@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /firmware/
 Disallow: /hydrythm-mini/
+Disallow: /help-src/
 
 Sitemap: https://coraiq.tech/sitemap.xml
