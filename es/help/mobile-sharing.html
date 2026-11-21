@@ -189,7 +189,7 @@
 <p><strong>Compartir</strong> abre el menú de compartir de tu teléfono, así que puedes mandar la tarjeta a cualquier sitio al que tu teléfono envíe imágenes. No sale nada de tu cuenta hasta que eliges un destino.</p>
 <aside class="cal cal-note"><p class="cal-t">Una instantánea no da acceso</p><p>Una instantánea es solo una imagen. No da a nadie acceso a tu cuenta, tu historial ni tus equipos. Si alguien va a cuidar el acuario mientras estás fuera, usa <a href="/es/help/mobile-vacation">Irse de viaje</a>. Ahí se crea una página de solo lectura para esa persona. Si una empresa de mantenimiento cuida tu acuario, <a href="/es/help/mobile-partners">Socios conectados</a> le permite verlo con un código que tú le das.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-widgets"><span>Anterior</span><b>Referencia de widgets</b></a><a class="pn-n" href="/es/help/mobile-devices"><span>Siguiente</span><b>Añadir, editar y eliminar dispositivos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.293 y Cora Mobile 1.4.29. Última revisión el 2026-11-03.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-11-03.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -197,8 +197,8 @@
 
 <footer class="hfoot">
   <div class="hfoot-in">
-    <p class="disc">All product names and trademarks are the property of their respective owners. Cora is not affiliated with, sponsored by, or endorsed by these manufacturers unless expressly stated otherwise.</p>
-    <p class="disc">Some devices are connected through APIs that are not officially supported by their manufacturers; support will be updated as official APIs arrive.</p>
+    <p class="disc">Todos los nombres de productos y marcas son propiedad de sus respectivos dueños. Cora no está afiliada, patrocinada ni respaldada por estos fabricantes, salvo que se indique expresamente lo contrario.</p>
+    <p class="disc">Algunos dispositivos se conectan mediante API que no cuentan con soporte oficial de sus fabricantes; el soporte se actualizará cuando lleguen las API oficiales.</p>
     <p class="legal">&copy; 2026 Cora IQ ·
       <a href="/es/">coraiq.tech</a> ·
       <a href="/privacy-policy.html">Privacidad</a> ·
@@ -580,7 +580,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=edee142dcc').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

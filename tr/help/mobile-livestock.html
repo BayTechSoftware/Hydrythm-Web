@@ -194,7 +194,7 @@
 <p>Canlılarınızla ilgili soru da sorabilirsiniz. Cora Assistant, <em>"Çekiç mercanını ne zaman ekledim?"</em> ya da <em>"Bu yıl neleri kaybettim?"</em> gibi soruları bu listeye bakarak yanıtlar.</p>
 <p>Canlılarınızdaki değişiklikler <a href="/tr/help/mobile-activity#tank-timeline">akvaryum zaman çizelgesinde</a> de görünür. Bir kaybın ya da yeni gelen bir canlının hikayesini <a href="/tr/help/mobile-journal">günlüğe</a> yazın.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-maintenance"><span>Önceki</span><b>Bakım</b></a><a class="pn-n" href="/tr/help/mobile-activity"><span>Sonraki</span><b>Etkinlik ve zaman çizelgesi</b></a></nav>
-      <p class="stamp">Cora Max 0.28.293 ve Cora Mobile 1.4.29 için yazılmıştır. Son kontrol: 2026-10-13.</p>
+      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-13.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -202,8 +202,8 @@
 
 <footer class="hfoot">
   <div class="hfoot-in">
-    <p class="disc">All product names and trademarks are the property of their respective owners. Cora is not affiliated with, sponsored by, or endorsed by these manufacturers unless expressly stated otherwise.</p>
-    <p class="disc">Some devices are connected through APIs that are not officially supported by their manufacturers; support will be updated as official APIs arrive.</p>
+    <p class="disc">Tüm ürün adları ve markaları ilgili sahiplerinin mülkiyetindedir. Açıkça belirtilmediği sürece Cora, bu üreticilerle bağlantılı değildir, onlar tarafından desteklenmez veya onaylanmaz.</p>
+    <p class="disc">Bazı cihazlar, üreticileri tarafından resmi olarak desteklenmeyen API&#x27;ler üzerinden bağlanır; resmi API&#x27;ler geldikçe destek güncellenecektir.</p>
     <p class="legal">&copy; 2026 Cora IQ ·
       <a href="/tr/">coraiq.tech</a> ·
       <a href="/privacy-policy.html">Gizlilik</a> ·
@@ -585,7 +585,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=eefaf71776').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

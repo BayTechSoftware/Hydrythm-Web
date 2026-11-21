@@ -191,7 +191,7 @@
 <div class="tw"><table class="stack"><thead><tr><th>Dispositivo</th><th>Toca</th></tr></thead><tbody><tr><td data-th="Dispositivo">Cabezal DŌS</td><td data-th="Toca"><strong>Llenar</strong> y después <strong>Lleno</strong>, o pon el <strong>Volumen restante</strong></td></tr><tr><td data-th="Dispositivo">Recipiente de residuos del DŌS</td><td data-th="Toca">Restablece su espacio libre a lleno después de vaciarlo</td></tr><tr><td data-th="Dispositivo">Cabezal ReefDose</td><td data-th="Toca"><strong>Restante en la botella</strong></td></tr></tbody></table></div>
 <p>Trident, ReefATO+ y AquaWiz informan de sus propios niveles, así que no hay nada que restablecer en Cora.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-probes"><span>Anterior</span><b>Asignación de parámetros y sondas</b></a><a class="pn-n" href="/es/help/mobile-alerts"><span>Siguiente</span><b>Alertas y umbrales</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.293 y Cora Mobile 1.4.29. Última revisión el 2026-10-13.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-13.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -199,8 +199,8 @@
 
 <footer class="hfoot">
   <div class="hfoot-in">
-    <p class="disc">All product names and trademarks are the property of their respective owners. Cora is not affiliated with, sponsored by, or endorsed by these manufacturers unless expressly stated otherwise.</p>
-    <p class="disc">Some devices are connected through APIs that are not officially supported by their manufacturers; support will be updated as official APIs arrive.</p>
+    <p class="disc">Todos los nombres de productos y marcas son propiedad de sus respectivos dueños. Cora no está afiliada, patrocinada ni respaldada por estos fabricantes, salvo que se indique expresamente lo contrario.</p>
+    <p class="disc">Algunos dispositivos se conectan mediante API que no cuentan con soporte oficial de sus fabricantes; el soporte se actualizará cuando lleguen las API oficiales.</p>
     <p class="legal">&copy; 2026 Cora IQ ·
       <a href="/es/">coraiq.tech</a> ·
       <a href="/privacy-policy.html">Privacidad</a> ·
@@ -582,7 +582,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=edee142dcc').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

@@ -204,7 +204,7 @@
 <h2 id="signing-out">Se déconnecter</h2>
 <p><strong>Paramètres → Votre compte → Se déconnecter</strong> déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. <a href="/fr/help/mobile-data-export">Vos données</a> explique la différence entre se déconnecter et supprimer votre compte.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-tanks"><span>Précédent</span><b>Gérer vos aquariums</b></a><a class="pn-n" href="/fr/help/mobile-dashboard"><span>Suivant</span><b>Lire votre tableau de bord</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.293 et Cora Mobile 1.4.29. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-13.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -212,8 +212,8 @@
 
 <footer class="hfoot">
   <div class="hfoot-in">
-    <p class="disc">All product names and trademarks are the property of their respective owners. Cora is not affiliated with, sponsored by, or endorsed by these manufacturers unless expressly stated otherwise.</p>
-    <p class="disc">Some devices are connected through APIs that are not officially supported by their manufacturers; support will be updated as official APIs arrive.</p>
+    <p class="disc">Tous les noms de produits et marques sont la propriété de leurs titulaires respectifs. Cora n&#x27;est affiliée, sponsorisée ni approuvée par ces fabricants, sauf mention contraire expresse.</p>
+    <p class="disc">Certains appareils sont connectés via des API qui ne sont pas officiellement prises en charge par leurs fabricants ; la prise en charge sera mise à jour à l&#x27;arrivée d&#x27;API officielles.</p>
     <p class="legal">&copy; 2026 Cora IQ ·
       <a href="/fr/">coraiq.tech</a> ·
       <a href="/privacy-policy.html">Confidentialité</a> ·
@@ -595,7 +595,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=4c7a7ce8c7').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';
