@@ -2,7 +2,7 @@
 title: Connected partners
 description: Let a maintenance company read one tank with a one-time code, choose whether it sees Cora's analysis or logs services in your Journal, and disconnect it any time.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ A record doesn't tick off any task in [Maintenance](/help/mobile-maintenance). I
 
 In the [Journal](/help/mobile-journal), an entry from a company carries a small building icon and **From** the company's name. If the company has no name on record, it says "From a connected service company". An entry for a service that wasn't done has a **Skipped** chip.
 
-Tap one to open **Journal entry**. It shows the title, who it is from, "Performed" with the date, "Equipment" with the item and any details, and **Notes**. The text is the company's own words, shown exactly as written and never translated. You can't edit it: the screen says "Written by the company, so it can't be edited. To remove it, swipe it away in your Journal." Delete it the way you delete any entry. If you delete one, the company can't bring it back by sending it again. The company can also withdraw an entry it logged by mistake.
+Tap one to open **Journal entry**. It shows the title, who it is from, "Performed" with the date, "Equipment" with the item and any details, and **Notes**. The text is the company's own words, shown exactly as written and never translated. You can't edit it: the screen says "Written by the company. You can delete it, but not edit it. To delete it, swipe it away in your Journal." Delete it the way you delete any entry. If you delete one, the company can't bring it back by sending it again. The company can also withdraw an entry it logged by mistake.
 
 ## Letting a company add water tests {#add-tests}
 

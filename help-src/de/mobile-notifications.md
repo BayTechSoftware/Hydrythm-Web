@@ -2,7 +2,7 @@
 title: Benachrichtigungen
 description: Wähle, welche Benachrichtigungen dein Handy erreichen, halte die Nächte ruhig, lies unter der Glocke nach, was du verpasst hast, und behebe Zustellprobleme.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 24
 group: Alerts and automation
 ---
@@ -32,6 +32,7 @@ Dieser Schalter deckt nicht alles ab, was dir das Becken sagen könnte. Ein Trid
 :::
 
 Die Abfallflasche zählt als Vorrat, obwohl sie sich füllt statt leerer zu werden. Sie ist etwas, das du leeren musst, bevor sie die Tests stoppt.
+
 
 ### Benachrichtigungen ohne Schalter {#other-notifications}
 

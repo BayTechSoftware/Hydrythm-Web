@@ -2,7 +2,7 @@
 title: Deine Ausrüstung steuern
 description: Die Seite eines Geräts öffnen, um seinen Live-Zustand zu sehen und Steckdosen, Pumpen, Dosierköpfe und Tester zu schalten, Marke für Marke.
 section: Cora Mobile
-reviewed: 2026-11-01
+reviewed: 2026-11-29
 order: 13
 group: Equipment
 twin: max-device-control
@@ -35,6 +35,10 @@ Jedes Ergebnis wird unter [Aktivität](/help/mobile-activity) festgehalten, zusa
 
 Ohne Cora Max am Becken funktioniert Neptune Apex-, Red Sea- und Jecod-Ausrüstung nur lokal: Dein Handy muss im selben Netzwerk sein (oder in Bluetooth-Reichweite), um einen Befehl zu schicken. Mit einem Cora Max am Becken schickt Cora Mobile ihn über dieses Cora Max, auch wenn du nicht zu Hause bist.
 
+## Läuft gerade {#running-now}
+
+Solange etwas läuft, sitzt im Kopf des Dashboards eine Anzeige **Läuft gerade**: ein Fütterungsmodus, eine zeitgesteuerte Szene oder eine Dosierung. Tippe darauf, dann öffnet sich ein Blatt mit einer Zeile für jede laufende Aufgabe und ihrer Uhr. Wo Cora diese Art von Aufgabe stoppen kann, hat die Zeile eine Schaltfläche **Stopp**. Nach dem Tippen wird daraus **Gestoppt**, oder in Orange **Nicht bestätigt**, wenn das Gerät es nicht bestätigt hat. Eine Fütterung, die du außerhalb von Cora gestartet hast, zeigt keine Anzeige.
+
 ## Neptune Apex {#neptune-apex}
 
 ![Eine Apex-Seite in Cora Mobile, mit Status, Trident- und DŌS-Modulen, Parameterzuordnung und dem Becken, das er versorgt](img/mobile-apex.webp "Die Apex-Seite: Status, Module, Parameterzuordnung und Becken.")
@@ -45,6 +49,7 @@ Die Apex-Seite zeigt den Status des Controllers, dann **Module**, **Parameterzuo
 - **Parameterzuordnung** ist, wo du wählst, was jede Sonde liefert. Sonden melden sich in Cora als Quellen, und du kannst sie auf ein Dashboard legen. Siehe [Parameterzuordnung und Sonden](/help/mobile-probes).
 - **Becken** zeigt, welche Becken der Apex versorgt. Tippe auf **Ändern**, um sie zu bearbeiten.
 - **Steckdosen** schaltest du über ein Widget **Steckdose** auf dem Dashboard zwischen **Auto**, **Aus** und **Ein**. Auto gibt die Steuerung an deine Apex-Programmierung zurück. Siehe [Widget-Referenz](/help/mobile-widgets#outlet).
+- **Aus für N Min.** Im Blatt einer Steckdose schaltet **Aus für 30 Min.** die Steckdose sofort aus, und Cora schaltet sie nach Ablauf der Zeit wieder ein. Wähl 1, 5, 10, 15, 20, 30, 45, 60, 90 oder 120 Minuten mit **Kürzer** und **Länger**. Cora sagt *Aus. Cora schaltet sie in 30 Min. wieder ein.* Konnte sie den Timer nicht setzen oder ist kein Cora Max online, das die Steckdose wieder einschalten kann, sagt sie es, und du schaltest sie selbst wieder ein. Die Schaltfläche erscheint nicht, wenn die Steckdose schon aus ist, und jeder spätere Befehl an die Steckdose bricht den Timer ab.
 
 Dein Apex führt weiter seine eigene Programmierung aus. Cora ändert eine Steckdose nur, wenn du darum bittest.
 
@@ -82,6 +87,12 @@ Cora dosiert mit einem Kopf erst von Hand, wenn er gemessen wurde. **Zum Dosiere
 Das Gerät hat keinen Füllstandssensor und hört nicht von selbst auf. Leg für jeden Kopf unter **Warnungen** auf der DŌS-Seite eine Nachfüllwarnung fest, damit Cora dich warnt, bevor der Behälter leer läuft. Siehe [Dosierpumpen-Warnungen](#doser-alerts).
 :::
 
+### Wenn ein Kopf vielleicht noch dosiert {#dos-held-head}
+
+Nach einer manuellen Dosierung stoppt Cora Max den Kopf und prüft, ob er gestoppt hat. Kann es das nicht bestätigen, sagt das ein roter Hinweis: *Cora konnte nicht bestätigen, dass Iod nach einer manuellen Dosierung gestoppt hat, der Kopf dosiert also vielleicht noch. Öffne jetzt Apex Fusion und setze den Kopf wieder auf Auto. Cora versucht weiter, ihn zu stoppen.* Dazu bekommst du einmal eine kritische Benachrichtigung, *Iod: dosiert vielleicht noch*. Öffne Apex Fusion und setze den Kopf wieder auf Auto. Steht er nicht mehr auf Manual On, lösche die Warnung mit der Schaltfläche des Hinweises und bestätige **Warnung für Iod löschen?** Cora versucht dann nicht mehr, ihn zu stoppen, und es wird nichts an den Apex gesendet. Auf dem Handy geht die Anfrage über das Cora Max des Beckens: *Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.*
+
+Außerhalb des Netzwerks des Apex laufen **Füllen** und **Pausieren** oder **Fortsetzen** ebenfalls über das Cora Max des Beckens, und Cora liest das Ergebnis zurück. Daneben steht *Cora Max hat zuletzt um 14:05 geantwortet.* Ist das lange her, kommt dazu *Es antwortet vielleicht gerade nicht, deshalb könnte eine jetzt gesendete Änderung warten oder abgebrochen werden.*
+
 ### Wofür jeder Kopf verwendet wird {#dos-head-use}
 
 Gib jedem Kopf einen **Verwendungstyp**, damit Cora weiß, was er tut, und richtig darüber spricht. Zur Wahl stehen **Supplement**, **Wasserwechsel: neues Salzwasser rein**, **Wasserwechsel: altes Wasser raus**, **Kalkwasser**, **Calciumreaktor**, **Futter**, **Nachfüllen** und **Andere**. Stell ihn unter **Verwendet für** in den Einstellungen des Kopfes ein.
@@ -113,6 +124,8 @@ Bist du nicht im Netzwerk des Geräts, schickt Cora Mobile Red Sea-Befehle über
 
 Für jeden Kopf kannst du **Dosierung pro Tag** und **Rest in der Flasche** einstellen, **Jetzt dosieren** ausführen und **Zeitplan aktivieren**. Nachfüllwarnungen legst du pro Kopf mit der Glocke fest, wie unter [Dosierpumpen-Warnungen](#doser-alerts) beschrieben.
 
+Jeder Kopf hat eine **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent, Sprache und die von dir eingestellte Tagesdosis an einem Tag dosieren dürfen. Tippe auf die Kachel **Maximale Tagesdosis**, gib mL pro Tag ein (mehr als 0, bis 10.000) und speichere, oder tippe auf **Standard verwenden**. Darüber sagt Cora *40 mL liegen über der maximalen Tagesdosis von 30 mL dieses Kopfes. Erhöhe zuerst die maximale Tagesdosis in den Einstellungen dieses Kopfes.* Ein Neptune DŌS behält sein eigenes **Tageslimit für Automationen und den Assistenten**, anfangs 10 mL.
+
 Der Bereich **Dosierung** zeigt **Anstehende Dosierungen**, was jeder Kopf heute dosiert hat (**Heute bisher dosiert**) und **Dosiert pro Kopf** für die **Letzte 7 Tage** oder **Gesamt**. Cora liest das, solange ein Cora Max oder dein Handy in deinem Heimnetz ist.
 
 
@@ -129,6 +142,12 @@ Die ReefMat-Seite zeigt, wie viel Rolle übrig ist, in Tagen und Metern. Tippe a
 ## ReefATO+ {#reefato}
 
 Die ReefATO+-Seite zeigt den Füllstand des Nachfüllbehälters und die letzten Nachfüllungen. Leg mit der Glocke eine Warnung für den Nachfüllbehälter fest. Cora schätzt aus dem jüngsten Nachfüllverbrauch, wie viele Tage der Nachfüllbehälter noch reicht, und du kannst auch den Assistenten danach fragen.
+
+### Zeitgesteuertes Nachfüllen {#reefato-timed}
+
+Neben **Nachfüllung starten** und **Nachfüllung stoppen** gibt es ein zeitgesteuertes Nachfüllen. Stell 1 bis 60 Sekunden ein (anfangs 10) und tippe auf **10 Sekunden nachfüllen**. Cora fragt **Zeitgesteuertes Nachfüllen starten?**: *Osmosewasser läuft 10 Sekunden lang ins Becken, dann stoppt Cora Max die Pumpe.* Danach sagt es *Füllt 10 Sekunden lang nach. Cora Max stoppt die Pumpe, wenn die Zeit um ist.* Ein zeitgesteuertes Nachfüllen läuft immer über das Cora Max des Beckens und das Internet, es muss also eines online sein. Ist keines online, sagt Cora *Zeitgesteuertes Nachfüllen läuft über das Internet, und Cora konnte es nicht erreichen. Es wurde nichts gestartet.* Läuft schon eines, sagt ein zweites *Auf diesem ReefATO+ läuft schon ein zeitgesteuertes Nachfüllen. Es wurde nichts Neues gestartet.* Die Aktivität zeigt **Zeitgesteuertes Nachfüllen**.
+
+Die Seite listet außerdem jeden Messwert, den das Gerät meldet, und jeder davon lässt sich in einer Regel verwenden. Der rohe Lecklesewert heißt **Rohwert des ATO-Lecksensors** und gilt nicht als Lecksensor.
 
 ## Wenn sich ein Red Sea-Gerät selbst stoppt {#red-sea-stops}
 
@@ -187,6 +206,10 @@ Eine Bluetooth-Pumpe muss in Reichweite deines Handys sein, um eine Fütterung z
 
 **Fehlerprüfungen** legt fest, wie oft Cora die Pumpe erneut liest, damit es dich vor einem Fehler warnen kann, etwa einer blockierten oder trocken laufenden Pumpe. Stellst du es auf aus, hören diese Warnungen für diese Pumpe auf. Fehlerprüfungen brauchen ein Cora Max am Becken. Deine Wahl wird gespeichert, und die Prüfungen beginnen, sobald eins hinzugefügt wird. **Für jede Pumpe an diesem Becken verwenden** kopiert die Einstellung auf alle.
 
+### Gegenläufig zu einer anderen Pumpe laufen {#jecod-anti-sync}
+
+Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Auf Pumpe speichern** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
+
 ## AquaWiz {#aquawiz}
 
 Die AquaWiz-Karte zeigt deine Alkalinitäts-Messwerte und den pH-Wert, wenn dein Gerät ihn meldet. Cora kann einen AquaWiz nicht steuern, ändere seine Einstellungen also in der AquaWiz-App.
@@ -204,6 +227,9 @@ Unter den Messwerten zeigt die Karte, wann der letzte gemessen wurde (zum Beispi
 Die Karte zeigt auch Pumpe und pH-Sonde, und Cora warnt dich, wenn die Pumpe einen Fehler meldet oder die pH-Sonde ausgefallen oder fast am Ende ihrer Lebensdauer ist. Das gilt für jeden AquaWiz, mit oder ohne Cora Max. Liest ein Cora Max das Gerät jede Stunde aus, zeigt die Karte auch den Wasserbox-Füllstand, und Cora warnt dich, wenn er länger als eine Stunde niedrig oder hoch bleibt.
 
 Erfasst dein Gerät seinen Behälter, warnt dich Cora, wenn der Zusatz zur Neige geht, bei der Warnstufe, die du am Controller eingestellt hast. Du kannst sie weiterhin an ihrer Regel in der [Warnzentrale](/help/mobile-alerts) ändern, und deine Änderung bleibt erhalten.
+
+Eine Regel oder Szene kann mit dem Schritt **AquaWiz jetzt auslesen** einen frischen Messwert anfordern. Das passiert höchstens alle 15 Minuten pro AquaWiz, und eine Regel, die früher läuft, überspringt das Auslesen.
+
 
 
 ## Was passiert, nachdem du etwas geändert hast {#what-happens-after-you-change-something}

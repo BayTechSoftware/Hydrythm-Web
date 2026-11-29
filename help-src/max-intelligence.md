@@ -2,8 +2,8 @@
 title: Reef Buddy and reports
 description: The morning Reef Buddy briefing on Cora Max, giving feedback on insights, recording probe care, ICP results, health reports and history charts.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ Set the time and the read-aloud switch in **Settings → Cora Max Settings → R
 ![The Reef Buddy screen on Cora Max, with today's daily health score, the insights and Since your last ICP](img/max-intelligence.webp "Today's score and summary, the insights, and what moved since your last ICP.")
 
 The Reef Buddy page is the same as on your phone: a headline and summary, **Today at a glance**, then every finding (insights, readings that moved and the daily observation) as one card with what Cora saw, the numbers and a small chart. The list is on the left and the chosen card on the right. What the scores mean is explained in [Reef Buddy](/help/mobile-reef-buddy).
+
+A probe that has been silent for more than 24 hours isn't briefed as a current value. Cora words it as the last reading and how long ago it was, such as *last reading 30 hours ago*.
 
 After you log a test or add an ICP result, the screen shows **New readings since this briefing** and an **Update briefing** button. Tap it to redo the briefing with the new numbers. It works once a day. After that the screen says *You can update the briefing once a day. Next update: tomorrow.*
 

@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts" class="cur" aria-current="page">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -195,13 +196,14 @@
 <h2 id="doser-alerts">Device and supply alerts</h2>
 <p>Equipment with something that runs out has an <strong>Alert settings</strong> button on its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea™ ReefDose, ReefATO+ and ReefMat. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, <strong>Missed dose alerts</strong> also tells you when the head misses its scheduled doses.</p>
 <p>What each doser alert means is in <a href="/help/mobile-device-control#doser-alerts">Doser alerts</a>.</p>
+<p>If Cora Max can't confirm that a DŌS head stopped after a manual dose, a red banner on that head's page says it may still be dosing and tells you to open Apex Fusion and set the head back to Auto. Cora Max keeps trying to stop it, and <strong>Try to stop it now</strong> tries again at once. You also get a critical notification, <em>"[Head]: may still be dosing"</em>, once. After you've checked the head in Apex Fusion, tap <strong>I checked the head in Fusion</strong> and confirm with <strong>Clear it</strong>. Cora Max then stops trying, and nothing is sent to the Apex.</p>
 <h2 id="alert-sound-spoken-alerts-and-waking-the-screen">Alert sound, spoken alerts and waking the screen</h2>
 <p>These belong to this screen only. Find them in <strong>Settings → Cora Max Settings</strong>.</p>
 <ul><li><strong>Alert sound</strong> (under <strong>SOUND &amp; VOICE</strong>) plays a tone when a new alert arrives. Its slider sets the volume.</li><li><strong>Spoken alerts</strong> (under <strong>SOUND &amp; VOICE</strong>) has Cora say the alert out loud.</li><li><strong>Wake screen on alarm</strong> (under <strong>DISPLAY</strong>) lights up a dimmed screen when an alert arrives. Critical alerts always wake it.</li></ul>
 <p>To stop a Cora Max showing alerts on its screen at all, open Cora Mobile, go to <strong>Devices →</strong> your Cora Max, and turn off <strong>Alerts</strong>. Notification history and your phone's notifications don't change.</p>
-<aside class="cal cal-note"><p class="cal-t">One alert for the whole account</p><p>Each device doesn't raise its own copy of an alert. Cora Max, your phone and any other screen show the same one, and it clears on all of them when the reading is back in range.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">One alert for the whole account</p><p>Each device doesn't raise its own copy of an alert. Cora Max, your phone and any other screen show the same one, and it clears on all of them once the reading is back inside the range by a small margin. A device that reports all the time needs two out-of-range readings in a row before a new alert fires.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-devices"><span>Previous</span><b>Devices and device health</b></a><a class="pn-n" href="/help/max-automation"><span>Next</span><b>Scenes on Cora Max</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-13.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -592,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

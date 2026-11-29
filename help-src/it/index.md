@@ -2,7 +2,7 @@
 title: Guida di Cora
 description: Configura e usa Cora Mobile e Cora Max: aggiungi la tua vasca, collega l'attrezzatura, imposta gli avvisi, leggi Reef Buddy e i risultati ICP e risolvi i problemi.
 section: -
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 0
 ---
 
@@ -77,7 +77,7 @@ Ogni lettura mostra la sua fonte e la sua età. Se due fonti non concordano, com
 | Primi passi | [Configurare Cora Max](/help/max-setup) · [La schermata principale di Cora Max](/help/max-tour) · [La Reef Room](/help/max-reef-room) |
 | La tua dashboard | [Modificare la dashboard di Cora Max](/help/max-dashboard-editing) |
 | Attrezzatura | [Prese e comandi](/help/max-controls) · [Controllare l'attrezzatura da Cora Max](/help/max-device-control) · [Dispositivi e salute dei dispositivi](/help/max-devices) |
-| Avvisi e automazione | [Avvisi su Cora Max](/help/max-alerts) · [Scene su Cora Max](/help/max-automation) |
+| Avvisi e automazione | [Avvisi su Cora Max](/help/max-alerts) · [Scene su Cora Max](/help/max-automation) · [Automazioni su Cora Max](/help/max-rules) |
 | Registri | [Diario, popolazione e manutenzione](/help/max-records) · [Attività su Cora Max](/help/max-activity) |
 | Intelligence | [Reef Buddy e report](/help/max-intelligence) · [Parlare con Cora](/help/max-voice) |
 | Impostazioni e account | [Impostazioni di Cora Max](/help/max-settings) · [Aggiornamenti e ripristino](/help/max-updates) |

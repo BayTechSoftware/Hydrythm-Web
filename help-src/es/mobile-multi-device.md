@@ -2,7 +2,7 @@
 title: Más de un dispositivo Cora
 description: Con más de un dispositivo Cora, elige cuál responde a tu voz y cuál consulta cada acuario, y mira qué funciona cuando estás fuera de casa.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Esto quiere decir que:
 
 - **Las lecturas y el historial** están siempre disponibles, estés donde estés, porque ya están guardados en Cora Cloud.
 - **Controlar equipos** (encender o apagar una toma, empezar una alimentación, dosificar con un cabezal, pausar una bomba) también funciona fuera de casa, si hay un Cora Max en línea junto al acuario que llegue a ese equipo. Si no lo hay, la orden no puede llegar.
+- Cada fila de dispositivo de la pestaña **Dispositivos** dice si puedes controlarlo desde fuera: **Control remoto: listo**, o **Control remoto: no disponible** con el motivo, por ejemplo que ningún dispositivo Cora de este acuario lo está ejecutando ahora, o que el dispositivo Cora que lo ejecuta lleva un rato sin conectarse.
+- **Llenar** un cabezal DŌS, y **Pausar** y **Reanudar**, también funcionan fuera de la red de tu Apex. Pasan por el Cora Max del acuario. La tarjeta dice *"Cora Max respondió por última vez a las {time}."* Si fue hace rato, añade que un cambio enviado ahora podría esperar o cancelarse.
 - **Los ajustes propios de un dispositivo** (no sus lecturas) a veces necesitan un teléfono en la *misma* red que el dispositivo. No basta con un Cora Max junto al acuario. Cuando pasa esto, la página lo indica.
 
 Hay dos mensajes que te avisan de que la orden no ha salido del todo bien:

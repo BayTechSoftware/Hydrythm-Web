@@ -2,7 +2,7 @@
 title: Come faccio a...?
 description: Un elenco di attività comuni in Cora Mobile e su Cora Max, ognuna con i passaggi esatti, dalla creazione dell'account all'annullamento di un piano.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Scegli l'attività che vuoi fare. Ogni link apre i passaggi. Se qualcosa non fun
 - [Rinviare un avviso su Cora Max](/help/max-alerts)
 - [Sistemare le notifiche che non arrivano](/help/troubleshooting#im-not-getting-notifications)
 - [Chiudere un avviso che non se ne va](/help/troubleshooting#an-alert-is-not-clearing)
+- [Cancellare un avviso "potrebbe stare ancora dosando"](/help/troubleshooting#head-may-still-be-dosing)
+- [Spegnere una pompa per qualche minuto](/help/mobile-assistant#what-cora-can-change)
 - [Creare un'automazione](/help/mobile-automation)
 - [Sapere quando il mio Cora Max va offline](/help/troubleshooting#my-cora-max-is-offline)
 

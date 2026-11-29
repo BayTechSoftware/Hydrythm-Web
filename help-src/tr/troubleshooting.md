@@ -2,7 +2,7 @@
 title: Sorun giderme
 description: Eski bir ölçümü, çevrimdışı olan bir cihazı, ulaşmayan bir komutu, eşleşmeyen bir Cora Max'i ya da kapanmayan bir uyarıyı düzeltin.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ Telefonunuzda **Besle** yalnızca Neptune Apex'i olan bir akvaryumda görünür 
 - *"Bu akvaryumdaki hiçbir Cora Apex'e ulaşamıyor ve siz onun ağında değilsiniz."* Apex'in Wi-Fi'sine katılın ya da akvaryuma bir Cora Max eşleştirin.
 - *"Apex yanıt vermedi ama zaten besleme yapıyor olabilir."* Tekrar denemeden önce kontrolörü kontrol edin.
 
+### "[Kafa]: hâlâ dozluyor olabilir" {#head-may-still-be-dosing}
+
+Cora, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadı, bu yüzden hâlâ dozluyor olabilir.
+
+1. Apex Fusion'ı hemen açın ve kafayı yeniden Auto konumuna alın.
+2. Cora onu durdurmayı denemeye devam eder. Cora Max'te **Şimdi durdurmayı dene** hemen yeniden dener.
+3. Kafa Apex Fusion'da artık Manual On konumunda değilse, kafanın sayfasındaki şeritte, telefonda ya da Cora Max'te, **Kafayı Fusion'da kontrol ettim** düğmesine dokunup onaylayın. Telefonda temizleme akvaryumun Cora Max'i üzerinden gider, bu yüzden şerit Cora Max bunu yapınca kaybolur. İstek gönderilemezse şerit kalır. Tekrar deneyin.
+
+Cora kafayı durdurmayı başarırsa *"[Kafa]: durduğu doğrulandı"* alırsınız.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile yeni bir Cora Max'i Bluetooth üzerinden bulur, sonra ona Wi-Fi'nizi
 - **Akvaryum Bulunamadı**: önce Cora Mobile'da bir akvaryum oluşturun, sonra eşleştirin.
 - *"Telefonunuz Wi-Fi'nizdeki Cora Max'e ulaşamadı."* Telefonunuzu ve Cora Max'i aynı Wi-Fi ağına koyun. iPhone'da Cora'nın Yerel Ağ erişimi olduğunu da kontrol edin (**Ayarlar → Cihaz erişimi**). Sonra **Tekrar dene**'ye dokunun.
 - *"Cora Max bu eşleştirme oturumunu kabul etmedi."* Yeniden denemek işe yaramaz. Ekranı kapatın ve **Cihazlar → Cihaz Ekle → Cora** yolundan yeniden başlayın.
+- *"Kurulum 6 dakikadan uzun sürdü, bu yüzden durduruldu ve Bluetooth bağlantısı kesildi. Cihazı yakında tutup tekrar deneyin."* Cora Max'in yanında kalın ve **Tekrar dene**'ye dokunun.
 
 Diğer her mesaj için **Tekrar dene**'ye dokunun. Kurulumun tamamı [Cora Max'i kurma](/help/max-setup) sayfasında.
 
@@ -228,6 +239,15 @@ Bu mesajı, bir Neptune Apex eklerken ya da düzenlerken **Devam et**'e dokundu�
 3. Bunları yeniden yazın ve **Devam et**'e dokunun.
 
 **Yine de kaydet**, yazdığınızı test geçmeden kaydeder. Bunu yalnızca girişin doğru olduğundan eminseniz kullanın. Sonradan Apex'teki girişi değiştirirseniz yenisini [Cora Max "Apex şifresi" gösteriyor](#cora-max-shows-apex-password) bölümünde anlatıldığı gibi girin.
+
+### "Burada başka bir Apex yanıt veriyor" {#another-unit-answers-here}
+
+Cora Max, Cora'nın akvaryum için kaydettiği adreste farklı bir Apex yanıt verdiğinde bu kartı **Ayarlar → Cora Max Ayarları** içinde gösterir. Seri numarası Cora'nın bildiği değildir. Cora ona hiçbir şey göndermez ve sizinkini aramaya devam eder.
+
+- Apex'inizi değiştirdiyseniz ya da sıfırladıysanız **Bu benim yeni Apex cihazım**'a, ardından **Kullan**'a dokunun. Cora bir sonraki okumadan itibaren yeni Apex'i kullanır.
+- Sizinki değilse, örneğin benzer bir adresteki komşunun kontrolcüsü, **Aramaya devam et**'e dokunun ve telefonunuzda **Bağlantı** altındaki Apex adresini kontrol edin.
+
+Yeni olanı yalnızca Apex'inizi gerçekten değiştirdiyseniz ya da sıfırladıysanız seçin. Aksi halde başka bir akvaryumun kontrolcüsü yanlışlıkla yönetilebilir.
 
 ### Cora Max "Bulut kaydı reddedildi" gösteriyor {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ Bu başlıklı bir kart ekranı kaplar: *Cora Max, Bluetooth cihazlarınıza (ı
 1. **Şimdi yeniden başlat**'a dokunun. Cora Max yeniden başlar.
 2. Şimdi uygun değilse **Sonra**'ya dokunun. Kart 30 dakika kaybolur ve sorun sürdüğü sürece geri gelir.
 3. **Şimdi yeniden başlat**'a dokunduğunuzda hiçbir şey yeniden başlamazsa, gücünü kapatıp açarak Cora Max'i yeniden başlatın.
+
 
 ### Telefonda bir Cora Max'in adını değiştirmek gösterdiğini değiştirmiyor {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Yalnızca daha yeni Cora Max sürümleri ekranda sahne düzenleyebilir. Eski sü
 
 ### Bir uyarı kapanmıyor {#an-alert-is-not-clearing}
 
-Bir uyarı, ölçüm aralığa döndüğünde kapanır. Kapanmıyorsa üç olası neden vardır.
+Bir uyarı, ölçüm aralığa küçük bir pay ile döndüğünde kapanır. Kapanmıyorsa dört olası neden vardır.
 
 - Ölçüm gerçekten aralığın dışında. Widget'ın geçmişine bakın.
 - Aralık akvaryumunuza uymuyor. [Uyarılar ve eşikler](/help/mobile-alerts) sayfasına bakın.
 - Kaynak yanlış. Kalibrasyon gereken bir prob gerçekten aralık dışında olan bir sayı bildirir. Probu düzeltin ve aralığa dokunmayın.
+- Ölçüm tam sınırın üstünde. Uyarı, ölçüm içeri küçük bir pay ile döndüğünde kapanır, örneğin pH için 0,05 ya da sıcaklık için 0,2 °C, bu yüzden kenarda gezinen bir değer uyarıyı açık tutar.
 
 ### Onayladığım bir uyarı bildirim göndermeyi bırakmıyor {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

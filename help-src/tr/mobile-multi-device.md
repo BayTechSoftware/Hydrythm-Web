@@ -2,7 +2,7 @@
 title: Birden fazla Cora cihazı
 description: Birden fazla Cora cihazınız olduğunda sesinize hangisinin yanıt vereceğini ve her akvaryumu hangisinin yoklayacağını seçin, evden uzaktayken neyin çalıştığını görün.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Bunun sizin için anlamı şudur.
 
 - **Ölçümler ve geçmiş**, nerede olursanız olun her zaman oradadır. Zaten Cora Cloud'da saklanırlar.
 - **Ekipmanı kontrol etmek**, akvaryumdaki bir Cora Max çevrimiçi olduğu ve o ekipmana ulaşabildiği sürece evden uzaktayken de çalışır. Bu, bir prizi açıp kapatmak, beslemeyi başlatmak, bir kafadan dozaj yapmak ya da bir pompayı duraklatmak gibi şeyleri kapsar. Hiçbir Cora Max ona ulaşamıyorsa komut iletilemez.
+- **Cihazlar** sekmesindeki her cihaz satırı, onu uzaktan kontrol edip edemeyeceğinizi söyler: **Uzaktan kontrol: hazır** ya da nedeniyle birlikte **Uzaktan kontrol: kullanılamıyor**, örneğin bu akvaryumdaki hiçbir Cora cihazı şu an onu çalıştırmıyor ya da onu çalıştıran Cora cihazı bir süredir bağlanmadı.
+- Bir DŌS kafasının **Doldur**'u, **Duraklat**'ı ve **Sürdür**'ü Apex'inizin ağı dışında da çalışır. Akvaryumun Cora Max'i üzerinden gider. Kart *"Cora Max en son {time} saatinde yanıt verdi."* der. Bu bir süre önceyse, şimdi gönderilen bir değişikliğin beklemede kalabileceğini ya da iptal edilebileceğini ekler.
 - **Bir cihazın kendi ayarları** (ölçümleri değil, kendi yerel ayarları) bazen cihazla *aynı* ağda bir telefon gerektirir. Bunlar için akvaryumdaki bir Cora Max yetmez. O cihazın sayfası bunun ne zaman geçerli olduğunu söyler.
 
 İki mesaj bir komutun düzgün iletilmediğini söyler.

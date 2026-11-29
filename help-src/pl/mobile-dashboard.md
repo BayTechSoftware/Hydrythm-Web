@@ -2,7 +2,7 @@
 title: Jak czytać panel
 description: Jak czytać panel Cory: widżety, wiek i źródła odczytów, znaczenie kolorów i karty, które pojawiają się i znikają.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Każdy panel zaczyna się od:
 
 - Nazwy akwarium z małym symbolem obok. Dotknij nazwy, żeby zmienić nazwę akwarium. Tylko to robi.
 - **Karmienie**, tylko przy akwarium z Neptune Apex. Otwiera **Tryb karmienia** z cyklami Twojego Apex od **Karmienie A** do **Karmienie D**. To Twój Apex decyduje, co się wstrzymuje i kiedy wraca, tak jak to w nim ustawiono. Gdy cykl działa, przycisk pokazuje, który, na przykład **Karmienie A**. Dotknij go i wybierz **Odwołaj karmienie**, żeby zakończyć go wcześniej. Poza domem polecenie wysyła za Ciebie Cora Max przy akwarium.
+- **Trwa teraz**, mała etykieta widoczna, gdy coś trwa, na przykład tryb karmienia, scena albo dawka. Dotknij jej, by zobaczyć kartę z jednym wierszem na każdą trwającą rzecz i jej zegarem oraz przyciskiem **Zatrzymaj** tam, gdzie Cora może zatrzymać taki rodzaj. Potem wiersz mówi **Zatrzymano** albo **Niepotwierdzone**, jeśli urządzenie tego nie potwierdziło. Karmienie rozpoczęte poza Corą nie pokazuje etykiety.
 - Ikony gazety, która otwiera najnowsze podsumowanie **Reef Buddy**.
 - Ikony udostępniania, która tworzy zdjęcie akwarium. Zobacz [Udostępnianie akwarium](/help/mobile-sharing).
 - Linijki, która otwiera **Jednostki** dla tego akwarium. Zobacz [Profil akwarium](/help/mobile-tank-profile#units).

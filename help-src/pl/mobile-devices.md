@@ -1,21 +1,88 @@
 ---
 title: Dodawanie, edytowanie i usuwanie urządzeń
-description: Dodaj sprzęt do Cory, przypisz go do akwarium, zmień jego nazwę, sprawdź, czy działa poprawnie, i usuń go, wszystko z zakładki Urządzenia.
+description: Zobacz każde urządzenie według tego, co robi, filtruj po akwarium, marce lub problemach, sprawdzaj jego stan, dodawaj sprzęt, przypisuj, zmieniaj nazwy i usuwaj.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-W zakładce **Urządzenia** dodajesz, przypisujesz, nazywasz, sprawdzasz i usuwasz każdy element sprzętu. Urządzenia są pogrupowane według marek, a każdą grupę możesz zwinąć.
+Na karcie **Urządzenia** dodajesz, przypisujesz, zmieniasz nazwy, sprawdzasz i usuwasz każdy element sprzętu. Karta jest podzielona na sekcje według tego, co urządzenie robi, a każda sekcja startuje zwinięta.
 
-![Zakładka Urządzenia](img/mobile-devices.webp "Sprzęt pogrupowany według marek. Każdą grupę można zwinąć.")
+![Karta Urządzenia](img/mobile-devices.webp "Wiersz stanu, filtry Akwarium, Marka i Pokaż, a potem jedna zwinięta karta na każdy rodzaj urządzeń.")
+
+## Strona Urządzenia {#the-devices-page}
+
+### Wiersz stanu {#devices-health-line}
+
+Pod tytułem jeden wiersz podsumowuje Twój sprzęt: na zielono **18 urządzeń · Wszystko działa** albo na pomarańczowo **18 urządzeń · 2 wymagają uwagi**. Robi się czerwony, gdy w grę wchodzi woda lub usterka. Stuknij część o uwadze, a **Pokaż** przełączy się na **Wymaga uwagi**. Wiersz liczy tylko urządzenia, a te, które od dawna są nieaktywne, nie są liczone. Jest ukryty, gdy lista się wczytuje i gdy nie masz urządzeń.
+
+### Filtry {#devices-filters}
+
+Pod wierszem stanu są trzy selektory. Przy dużej czcionce przechodzą do drugiego wiersza.
+
+- **Akwarium**: **Wszystkie** albo jedno akwarium. Pojawia się tylko wtedy, gdy masz więcej niż jedno akwarium.
+- **Marka**: **Wszystkie marki** albo jedna marka. Wszystko, co robi Cora, liczy się jako jedna marka, **Cora**, i stoi w menu na początku, a po niej pozostałe marki od A do Z. Pojawia się tylko wtedy, gdy masz więcej niż jedną markę.
+- **Pokaż**: **Wszystkie** albo **Wymaga uwagi**.
+
+Telefon pamięta Twój wybór, dopóki Cora Mobile jest otwarta.
+
+### Sekcje {#devices-sections}
+
+Sekcja pojawia się tylko wtedy, gdy masz urządzenie tego rodzaju. Zawsze idą w tej kolejności:
+
+| Sekcja | Co w niej jest |
+|---|---|
+| **Huby i sterowniki** | Cora Max i Neptune Apex |
+| **Zasilanie i gniazda** | Gniazda, które możesz przełączać |
+| **Czujniki** | Sondy i czujniki, które podają odczyt, takie jak temperatura, pH, zasolenie czy TDS |
+| **Pompy i przepływ** | Pompy falujące i pompy powrotne, takie jak Jecod i ReefRun |
+| **Dozowanie** | ReefDose, DŌS i karmniki Jecod |
+| **Dolewka (ATO)** | ReefATO+ |
+| **Testery** | AquaWiz i Trident |
+
+Każda sekcja to karta z ikoną, nazwą, licznikiem, notatką o stanie po prawej i strzałką. Stuknij kartę, żeby ją otworzyć. Zwinięta karta pokazuje wiersz podglądu z nazwami urządzeń, pierwsze trzy, a dla reszty **+5**, na przykład *Pompa powrotna, Odpieniacz, Grzałka +5*.
+
+Sekcja z wykrytą wodą lub usterką otwiera się sama i zostaje otwarta, dopóki jej nie zamkniesz. Przy włączonym **Wymaga uwagi** otwarte są wszystkie sekcje z problemem.
+
+Notatka o stanie mówi na zielono **Wszystko OK**, gdy wiadomo, że działa co najmniej jedno urządzenie. W przeciwnym razie wymienia problemy, najpoważniejszy pierwszy, najwyżej dwa, a potem **+2**: **Wykryto wodę** albo **2 wycieki**, **1 usterka**, **3 offline**, **1 słaba bateria**. Obok stoi przygaszone **Nieaktywne: 1**.
+
+W sekcji najpierw jest urządzenie z wodą lub usterką, potem te, które wymagają uwagi, a potem reszta od A do Z. Urządzenie offline od ponad tygodnia trafia na koniec i jest przygaszone.
+
+### Wiersz urządzenia {#device-rows}
+
+Wiersz pokazuje ikonę urządzenia z małym znacznikiem stanu w rogu, nazwę (do dwóch linijek), jedną linijkę prostymi słowami, w razie potrzeby plakietkę akwarium i strzałkę. Stuknij go, żeby otworzyć stronę urządzenia.
+
+Linijka mówi, co urządzenie odczytuje albo co robi, na przykład *Temperatura 25,1 °C*, *Sucho*, *Wykryto wodę*, *Bateria 15 %* albo *Online*. Odczyty mają proste nazwy: **Temp. powietrza**, **Temperatura**, **Wilgotność**, **CO₂**, **TDS**, **pH**, **ORP**, **Zasolenie**, **Czujnik wycieku**. Wiersze nie pokazują kodów modeli ani numerów seryjnych. Urządzenie, które ucichło, mówi **Ostatnio widziano 3 godz. temu**, a po tygodniu **Offline od 21 lip**.
+
+
+Sekcja **Huby i sterowniki** zawsze wymienia Cora Max akwarium jako **To urządzenie**. Wiersz Neptune Apex pojawia się tylko wtedy, gdy naprawdę go masz.
+
+### Do którego akwarium należy urządzenie {#devices-tank-badge}
+
+Przy **Wszystkie** akwariach każde fizyczne urządzenie jest na liście tylko raz, nawet jeśli obsługuje kilka akwariów. Jego plakietka je wymienia: **RS**, potem **RS · WB100**, potem **RS +2** powyżej dwóch. Dwa takie same urządzenia są numerowane w całym domu, na przykład Cora Max 1 i Cora Max 2.
+
+Urządzenie, które nie należy do żadnego akwarium, pokazuje **Brak akwarium**. Zostaje na liście przy każdym filtrze akwarium, żeby można było je znaleźć i przypisać.
+
+### Nieaktywne urządzenia {#devices-inactive}
+
+Urządzenie offline od ponad 7 dni jest nieaktywne. Jest przygaszone, stoi na końcu swojej sekcji, mówi **Offline od 21 lip** i nie liczy się jako wymagające uwagi. Sekcja pokazuje zamiast tego przygaszone **Nieaktywne: 1**. Czujnik wycieku, który zgłosił wodę lub usterkę, nadal się liczy.
+
+### Co wymaga uwagi {#devices-needs-attention}
+
+Urządzenie wymaga uwagi, gdy zgłasza wyciek lub usterkę, gdy jest offline albo gdy ma słabą baterię. Urządzenie, którego Cora nie może sprawdzić, nigdy nie liczy się jako sprawne ani jako problem.
+
+
+### Sterowanie urządzeniem z daleka {#remote-control}
+
+Strona urządzenia mówi, czy możesz nim sterować z daleka przez Cora Max akwarium: **Sterowanie zdalne: gotowe** albo **Sterowanie zdalne: niedostępne** z powodem. Powody to *żadne urządzenie Cora przy tym zbiorniku nie obsługuje go teraz* i *urządzenie Cora, które to obsługuje, od jakiegoś czasu się nie zgłasza*. Więcej w [Więcej niż jedno urządzenie Cora](/help/mobile-multi-device).
+
 
 ## Dodawanie sprzętu {#adding-equipment}
 
 1. W zakładce **Urządzenia** dotknij **Dodaj urządzenie**.
-2. Wybierz markę: **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** albo **AquaWiz**.
+2. Wybierz **Produkty Cora** dla urządzeń Cora albo **Inne marki** dla reszty: **Neptune Apex**, **Red Sea**, **Jecod** lub **AquaWiz**.
 3. Wykonaj kroki dla danej marki. W zależności od marki to skanowanie sieci, adres IP, logowanie albo klucz urządzenia. [Podłączanie sprzętu](/help/mobile-connections) opisuje kroki dla każdej marki.
 4. Wybierz akwarium, do którego należy.
 
@@ -49,7 +116,7 @@ Cora sprawdza główny Cora Max akwarium albo, jeśli żaden nie jest wybrany, C
 Dotknij dowolnego urządzenia na liście, żeby otworzyć jego stronę. Najpierw są jego elementy sterowania, a potem sekcje, które działają tak samo dla każdej marki.
 
 - **Stan** pokazuje stan urządzenia, **Model** i **Oprogramowanie** oraz, gdy urządzenie nie działa normalnie, to, kiedy Cora ostatnio miała z nim kontakt (**Ostatnio widziano**). Numer seryjny i inne identyfikatory (ID urządzenia, ID sprzętowy, adres MAC) są ukryte, dopóki nie dotkniesz **Pokaż szczegóły**. Dotknij **Ukryj szczegóły**, aby je ponownie schować.
-- **Akwaria** pokazuje, do którego akwarium (albo akwariów) jest przypisane. Dotknij **Zmień**, żeby przypisać je inaczej.
+- **Akwaria** pokazuje, do którego akwarium (lub akwariów) jest przypisane, albo **Brak przypisanego akwarium**. Stuknij **Zmień**, żeby przypisać je od nowa.
 - **Połączenie** to miejsce, w którym edytujesz jego adres IP, dane logowania albo klucz urządzenia.
 - **Usuń urządzenie**, na samym dole.
 
@@ -69,16 +136,16 @@ Nazwa może mieć do 40 znaków. Zostaw ją pustą, żeby wrócić do własnej n
 
 Nowa nazwa obowiązuje tylko w Corze. Nie zmienia nazwy w aplikacji producenta.
 
-## Czy urządzenie działa poprawnie {#health}
+## Sprawdzanie, czy urządzenie jest w porządku {#health}
 
-Każde urządzenie to jeden wiersz w zakładce Urządzenia, z ikoną, nazwą, modelem i akwarium. Kropka w wierszu pokazuje jego stan.
+Zacznij od góry karty Urządzenia. Wiersz stanu mówi **Wszystko działa** albo ile urządzeń wymaga uwagi, a notatka każdej sekcji podpowiada, gdzie patrzeć. Każdy wiersz ma na ikonie mały znacznik stanu:
 
-| Kropka | Co oznacza |
+| Znacznik | Co oznacza |
 |---|---|
-| Szara | Cora jeszcze nie wie |
-| Zielona | Działa normalnie |
-| Pomarańczowa | Ostrzeżenie albo usterka |
-| Czerwona | Offline |
+| Szary | Cora jeszcze nie wie |
+| Zielony | Zgłasza się normalnie |
+| Pomarańczowy | Wymaga uwagi, na przykład słaba bateria |
+| Czerwony | Offline albo alarm, taki jak woda lub usterka |
 
 Więcej zobaczysz po otwarciu urządzenia. Jego sekcja **Stan** pokazuje, kiedy Cora ostatnio miała z nim kontakt. Dobrze, gdy czas jest niedawny i nie ma ostrzeżenia.
 

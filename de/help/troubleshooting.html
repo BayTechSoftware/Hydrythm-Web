@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">Füttern startet nicht vom Handy aus</h3>
 <p>Auf dem Handy erscheint <strong>Füttern</strong> nur bei einem Becken mit Neptune Apex, und es startet einen der Fütterungszyklen, die auf dem Apex programmiert sind.</p>
 <ul><li><em>"Kein Cora an diesem Becken kann den Apex erreichen, und du bist nicht in seinem Netzwerk."</em> Verbinde dich mit dem WLAN des Apex oder koppel ein Cora Max mit dem Becken.</li><li><em>"Der Apex hat nicht geantwortet, füttert aber möglicherweise schon."</em> Prüf den Controller, bevor du es noch einmal versuchst.</li></ul>
+<h3 id="head-may-still-be-dosing">"[Kopf]: dosiert möglicherweise noch"</h3>
+<p>Cora konnte nicht bestätigen, dass ein DŌS-Kopf nach einer manuellen Dosierung gestoppt hat, er dosiert also vielleicht noch.</p>
+<ol><li>Öffne jetzt Apex Fusion und setze den Kopf wieder auf Auto.</li><li>Cora versucht weiter, ihn zu stoppen. Auf Cora Max probiert <strong>Jetzt versuchen zu stoppen</strong> es sofort noch einmal.</li><li>Steht der Kopf in Apex Fusion nicht mehr auf Manual On, tippe im Banner auf der Seite des Kopfes, auf dem Handy oder auf Cora Max, auf <strong>Ich habe den Kopf in Fusion geprüft</strong> und bestätige. Auf dem Handy läuft das Löschen über das Cora Max des Beckens, der Banner verschwindet also, sobald Cora Max es erledigt hat. Lässt sich die Anfrage nicht senden, bleibt der Banner. Versuche es noch einmal.</li></ol>
+<p>Gelingt es Cora, den Kopf zu stoppen, bekommst du <em>„[Kopf]: ist gestoppt“</em>.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Mein Cora Max ist offline</h3>
 <p>Auf dem Handy hat seine Zeile im Tab <strong>Geräte</strong> einen roten Punkt. Solange es offline ist, wird Ausrüstung, die es abfragt, nicht mehr aktualisiert, du bekommst vielleicht Warnungen, dass sich diese Ausrüstung nicht mehr meldet, und Befehle, die du von unterwegs schickst, können mit <em>"Es wurde nichts gesendet"</em> zurückkommen.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Lass es dir beim nächsten Mal sagen</p><p>Öffne in Cora Mobile <strong>Einstellungen → Automationen</strong> und leg eine Regel mit dem Auslöser <strong>Wenn ein Gerät offline geht</strong> an, wähl dein Cora Max und füg die Aktion <strong>Mich benachrichtigen</strong> hinzu. Mehr dazu unter <a href="/de/help/mobile-automation">Automationen und Szenen</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">Das Koppeln eines Cora Max schlägt fehl</h3>
 <p>Cora Mobile findet ein neues Cora Max über Bluetooth und gibt ihm dann dein WLAN. Bevor du anfängst, brauchst du mindestens ein Becken in Cora Mobile, eingeschaltetes Bluetooth und dein Handy in der Nähe des Bildschirms. Bleibt das Koppeln mittendrin stehen, sagt dir Cora Mobile, warum, mit <strong>Abbrechen</strong> und <strong>Erneut versuchen</strong> darunter.</p>
-<ul><li><em>"Bluetooth ist aus. Schalte es ein und tippe dann erneut auf Scannen."</em> Schalte Bluetooth ein und scanne noch einmal.</li><li><em>"Bluetooth-Berechtigung ist für Cora deaktiviert. Aktiviere sie in den Einstellungen und tippe dann erneut auf Scannen."</em> Erlaube Cora in den Einstellungen deines Handys Bluetooth. <strong>Einstellungen → Gerätezugriff</strong> in Cora Mobile bringt dich dorthin.</li><li><em>"Es wurden keine Cora Einrichtungsgeräte in der Nähe über Bluetooth gefunden."</em> Stell dich neben Cora Max, prüf, ob es seinen Einrichtungsbildschirm zeigt, und scanne noch einmal.</li><li><strong>Keine Becken gefunden</strong>: Leg zuerst ein Becken in Cora Mobile an und koppel dann.</li><li><em>"Dein Telefon konnte das Cora Max in deinem WLAN nicht erreichen."</em> Bring dein Handy und Cora Max ins selbe WLAN. Prüf auf dem iPhone außerdem, ob Cora Zugriff auf das lokale Netzwerk hat (<strong>Einstellungen → Gerätezugriff</strong>). Tippe dann auf <strong>Erneut versuchen</strong>.</li><li><em>"Das Cora Max hat diese Kopplungssitzung nicht akzeptiert."</em> Erneut versuchen hilft nicht. Schließ den Bildschirm und fang wieder bei <strong>Geräte → Gerät hinzufügen → Cora</strong> an.</li></ul>
+<ul><li><em>"Bluetooth ist aus. Schalte es ein und tippe dann erneut auf Scannen."</em> Schalte Bluetooth ein und scanne noch einmal.</li><li><em>"Bluetooth-Berechtigung ist für Cora deaktiviert. Aktiviere sie in den Einstellungen und tippe dann erneut auf Scannen."</em> Erlaube Cora in den Einstellungen deines Handys Bluetooth. <strong>Einstellungen → Gerätezugriff</strong> in Cora Mobile bringt dich dorthin.</li><li><em>"Es wurden keine Cora Einrichtungsgeräte in der Nähe über Bluetooth gefunden."</em> Stell dich neben Cora Max, prüf, ob es seinen Einrichtungsbildschirm zeigt, und scanne noch einmal.</li><li><strong>Keine Becken gefunden</strong>: Leg zuerst ein Becken in Cora Mobile an und koppel dann.</li><li><em>"Dein Telefon konnte das Cora Max in deinem WLAN nicht erreichen."</em> Bring dein Handy und Cora Max ins selbe WLAN. Prüf auf dem iPhone außerdem, ob Cora Zugriff auf das lokale Netzwerk hat (<strong>Einstellungen → Gerätezugriff</strong>). Tippe dann auf <strong>Erneut versuchen</strong>.</li><li><em>"Das Cora Max hat diese Kopplungssitzung nicht akzeptiert."</em> Erneut versuchen hilft nicht. Schließ den Bildschirm und fang wieder bei <strong>Geräte → Gerät hinzufügen → Cora</strong> an.</li><li><em>„Die Einrichtung hat länger als 6 Minuten gedauert und wurde beendet, die Bluetooth-Verbindung wurde getrennt. Halte das Gerät in der Nähe und versuche es erneut.“</em> Bleib nah an Cora Max und tippe auf <strong>Erneut versuchen</strong>.</li></ul>
 <p>Bei jeder anderen Meldung tippe auf <strong>Erneut versuchen</strong>. Die ganze Einrichtung steht unter <a href="/de/help/max-setup">Cora Max einrichten</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max zeigt alte Daten</h3>
 <p>Sieh dir die Statusanzeige in der oberen Leiste an. <strong>Online</strong> und <strong>Cloud</strong> sind beide in Ordnung. Hast du mehr als ein Cora Max, zeigt das, das die Daten nicht sammelt, <strong>Cloud</strong>, und seine Messwerte sind genauso aktuell. <strong>Veraltet</strong> oder <strong>Offline</strong> heißt, dass Cora Max seine Quelle verloren hat und die letzten Daten zeigt, die es bekommen hat.</p>
@@ -259,6 +264,10 @@
 <p>Diese Meldung siehst du, wenn du beim Hinzufügen oder Bearbeiten eines Neptune Apex auf <strong>Weiter</strong> tippst. Cora hat die Anmeldung probiert, die du eingegeben hast (falls du ein Passwort eingetragen hast), danach die Werksanmeldung des Apex und zuletzt keine Anmeldung, und der Apex hat alle abgelehnt.</p>
 <ol><li>Tippe auf <strong>Abbrechen</strong>.</li><li>Prüfe Benutzernamen und Passwort, die am Apex eingerichtet sind, unter <strong>Network Setup</strong>, <strong>Login</strong>. Wenn dein Apex keine Anmeldung hat, lass beide Felder leer.</li><li>Gib sie erneut ein und tippe auf <strong>Weiter</strong>.</li></ol>
 <p><strong>Trotzdem speichern</strong> übernimmt deine Eingabe, ohne dass der Test bestanden ist. Nutze es nur, wenn du sicher bist, dass die Anmeldung stimmt. Änderst du die Anmeldung am Apex später, trage die neue ein, wie unter <a href="#cora-max-shows-apex-password">Cora Max zeigt "Apex-Passwort"</a> beschrieben.</p>
+<h3 id="another-unit-answers-here">"Hier antwortet ein anderer Apex"</h3>
+<p>Cora Max zeigt diese Karte unter <strong>Einstellungen → Cora Max-Einstellungen</strong>, wenn an der Adresse, die Cora für das Becken gespeichert hat, ein anderer Apex antwortet. Seine Seriennummer ist nicht die, die Cora kennt. Cora schickt ihm nichts und sucht weiter nach deinem.</p>
+<ul><li>Hast du deinen Apex ersetzt oder zurückgesetzt, tippe auf <strong>Das ist mein neuer Apex</strong> und dann auf <strong>Verwenden</strong>. Cora nutzt den neuen Apex ab dem nächsten Lesen.</li><li>Gehört er nicht dir, etwa der Controller eines Nachbarn mit ähnlicher Adresse, tippe auf <strong>Weitersuchen</strong> und prüfe auf dem Handy die Apex-Adresse unter <strong>Verbindung</strong>.</li></ul>
+<p>Wähle den neuen nur, wenn du deinen Apex wirklich ersetzt oder zurückgesetzt hast. Sonst könnte versehentlich der Controller eines anderen Beckens gesteuert werden.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max zeigt "Cloud-Speichern abgelehnt"</h3>
 <p>Cora Cloud lehnt es ab, einen Teil der Daten dieses Bildschirms zu speichern. Mit deinem Becken und mit Cora Max ist alles in Ordnung, und auf dem Bildschirm musst du nichts ändern. Die Lösung ist ein Update von Cora Cloud.</p>
 <ol><li>Öffne <strong>Einstellungen → Cora Max-Einstellungen</strong> und scroll zu <strong>STATUS</strong>. Die Zeile <strong>Cloud-Speichern</strong> sagt, welche Daten abgelehnt werden, zum Beispiel die Messwerte oder Steckdosen eines Geräts.</li><li><a href="/support.html">Wende dich an den Support</a> und sag uns, was in dieser Zeile steht.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Aktualisiere Cora Max (<a href="/de/help/max-updates">Updates und Wiederherstellung</a>), oder</li><li>bearbeite diese Szene weiter auf dem Handy. Auf Cora Max läuft sie so oder so.</li></ol>
 <h2 id="alerts-and-notifications">Warnungen, Benachrichtigungen und das tägliche Briefing</h2>
 <h3 id="an-alert-is-not-clearing">Eine Warnung verschwindet nicht</h3>
-<p>Eine Warnung verschwindet, wenn der Messwert wieder im Bereich ist. Verschwindet sie nicht, gibt es drei wahrscheinliche Gründe.</p>
-<ul><li>Der Messwert liegt wirklich außerhalb des Bereichs. Sieh dir den Verlauf des Widgets an.</li><li>Der Bereich passt nicht zu deinem Becken. Siehe <a href="/de/help/mobile-alerts">Warnungen und Schwellenwerte</a>.</li><li>Die Quelle liegt daneben. Eine Sonde, die kalibriert werden muss, meldet eine Zahl, die wirklich außerhalb des Bereichs liegt. Reparier die Sonde und lass den Bereich in Ruhe.</li></ul>
+<p>Eine Warnung verschwindet, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Verschwindet sie nicht, gibt es vier wahrscheinliche Gründe.</p>
+<ul><li>Der Messwert liegt wirklich außerhalb des Bereichs. Sieh dir den Verlauf des Widgets an.</li><li>Der Bereich passt nicht zu deinem Becken. Siehe <a href="/de/help/mobile-alerts">Warnungen und Schwellenwerte</a>.</li><li>Die Quelle liegt daneben. Eine Sonde, die kalibriert werden muss, meldet eine Zahl, die wirklich außerhalb des Bereichs liegt. Reparier die Sonde und lass den Bereich in Ruhe.</li><li>Der Messwert sitzt genau auf der Grenze. Die Warnung verschwindet erst, wenn er um eine kleine Spanne wieder im Bereich liegt, zum Beispiel 0,05 bei pH oder 0,2 °C bei der Temperatur, ein Wert am Rand hält sie also offen.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">Eine Warnung benachrichtigt weiter, obwohl ich sie bestätigt habe</h3>
 <p><strong>Verschieben</strong> und <strong>Verwerfen</strong> auf Cora Max machen nur dieses eine Cora Max still. Dein Handy bekommt weiter Benachrichtigungen, solange der Messwert außerhalb des Bereichs liegt.</p>
 <ol><li>Um seltener davon zu hören, öffne die Warnregel in Cora Mobile und stell eine längere <strong>Abklingzeit zwischen Warnungen</strong> ein (bis zu 1 Woche).</li><li>Passt der Bereich nicht zu deinem Becken, ändere den Bereich selbst.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">Immer noch nicht gelöst</h2>
 <p>Schreib eine E-Mail an <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> oder melde es aus Cora Mobile heraus, wie unter <a href="/de/help/mobile-support">Ein Problem melden</a> beschrieben. Sag uns, welches Becken, welches Gerät, welcher Bildschirm und was du erwartet hast.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-n" href="/de/help/how-do-i"><span>Weiter</span><b>Wie mache ich...?</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-10-24.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

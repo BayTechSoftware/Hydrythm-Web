@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -238,6 +239,8 @@
 <p>Cora no lo está valorando: su alerta está desactivada, no tiene rango o la lectura es demasiado antigua. Consulta <a href="/es/help/troubleshooting#a-widget-is-grey">Solución de problemas</a>.</p>
 <h3 id="can-i-stop-notifications-at-night">¿Puedo silenciar las notificaciones por la noche?</h3>
 <p>Cora Mobile no tiene horas de silencio propias. Usa el modo Concentración o No molestar de tu teléfono, y deja pasar a Cora si aún quieres las alertas urgentes. En Cora Max, <strong>Atenuación nocturna</strong> atenúa la pantalla por la noche, y puedes desactivar <strong>Sonido de alerta</strong> en <strong>SONIDO Y VOZ</strong>, en <strong>Ajustes → Ajustes de Cora Max</strong>. Más información en <a href="/es/help/mobile-notifications#quiet-at-night">Notificaciones</a>.</p>
+<h3 id="why-no-alert-for-one-reading">¿Por qué no recibí una alerta por una sola lectura rara?</h3>
+<p>Un dispositivo que informa todo el tiempo, como un controlador o una sonda, tiene que leer fuera de tu rango dos veces seguidas antes de que salte una alerta nueva, así que una lectura suelta se ignora. Una prueba registrada a mano, un resultado ICP o una lectura de AquaWiz cuentan al momento. Una alerta se resuelve cuando la lectura vuelve al rango con un pequeño margen. Más en <a href="/es/help/mobile-alerts#what-triggers-an-alert">Alertas y umbrales</a>.</p>
 <h3 id="how-do-i-silence-an-alert">¿Cómo silencio una alerta un tiempo sin desactivarla?</h3>
 <p>En Cora Max, toca <strong>Posponer</strong>. Silencia esa alerta en esa pantalla durante el <strong>Tiempo de espera entre alertas</strong> de la regla (hasta 1 semana). La alerta sigue abierta y su rango no cambia. En tu teléfono, fija en su lugar un <strong>Tiempo de espera entre alertas</strong> más largo en la regla. Más información en <a href="/es/help/mobile-alerts">Alertas y umbrales</a>.</p>
 <h3 id="snooze-or-dismiss">¿Qué diferencia hay entre Posponer y Descartar?</h3>
@@ -280,7 +283,7 @@
 <hr>
 <p>¿Sigues sin encontrar la respuesta? <a href="/es/help/troubleshooting">Solución de problemas</a> recorre las soluciones síntoma a síntoma, o escribe a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/equipment-by-brand"><span>Anterior</span><b>Equipos por marca</b></a><a class="pn-n" href="/es/help/glossary"><span>Siguiente</span><b>Glosario</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-11-03.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -671,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

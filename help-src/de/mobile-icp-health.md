@@ -2,7 +2,7 @@
 title: ICP und Gesundheitsberichte
 description: Ein ICP-Test-PDF hochladen oder vom Labor schicken lassen, die Bewertung lesen, jedes Element über die Zeit verfolgen und einen Gesundheitsbericht erstellen.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 34
 group: Intelligence
 twin: max-intelligence

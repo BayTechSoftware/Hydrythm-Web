@@ -1,21 +1,88 @@
 ---
 title: Aggiungere, modificare e rimuovere dispositivi
-description: Aggiungi attrezzatura a Cora, assegnala a una vasca, rinominala, controlla che funzioni e rimuovila, tutto dalla scheda Dispositivi.
+description: Guarda ogni dispositivo per ciò che fa, filtra per vasca, marca o problemi, controlla come sta, aggiungi l'attrezzatura, assegnala, rinominala e rimuovila.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-La scheda **Dispositivi** è dove aggiungi, assegni, rinomini, controlli e rimuovi ogni pezzo della tua attrezzatura. I dispositivi sono raggruppati per marca, e puoi chiudere ogni gruppo.
+La scheda **Dispositivi** è il posto dove aggiungi, assegni, rinomini, controlli e rimuovi ogni attrezzatura. È divisa in sezioni in base a ciò che fa un dispositivo, e ogni sezione parte chiusa.
 
-![La scheda Dispositivi](img/mobile-devices.webp "L'attrezzatura è raggruppata per marca. Ogni gruppo si può chiudere.")
+![La scheda Dispositivi](img/mobile-devices.webp "La riga di salute, i filtri Vasca, Marca e Mostra, poi una scheda chiusa per ogni tipo di dispositivo.")
+
+## La pagina Dispositivi {#the-devices-page}
+
+### La riga di salute {#devices-health-line}
+
+Sotto il titolo una riga riassume la tua attrezzatura: **18 dispositivi · Tutto funziona** in verde, oppure **18 dispositivi · 2 da controllare** in arancione. Diventa rossa quando c'è di mezzo acqua o un guasto. Tocca la parte che parla di attenzione e **Mostra** passa a **Da controllare**. La riga conta solo i dispositivi, e quelli inattivi da un po' non vengono contati. Resta nascosta mentre l'elenco si carica e quando non hai dispositivi.
+
+### Filtri {#devices-filters}
+
+Tre selettori stanno sotto la riga di salute. Con un testo grande vanno su una seconda riga.
+
+- **Vasca**: **Tutti**, oppure una vasca. Compare solo se hai più di una vasca.
+- **Marca**: **Tutte le marche**, oppure una marca. Tutto ciò che produce Cora conta come una sola marca, **Cora**, e nel menu sta per prima, poi le altre marche dalla A alla Z. Compare solo se hai più di una marca.
+- **Mostra**: **Tutti** oppure **Da controllare**.
+
+Il telefono ricorda le tue scelte finché Cora Mobile resta aperta.
+
+### Sezioni {#devices-sections}
+
+Una sezione compare solo se hai un dispositivo di quel tipo. L'ordine è sempre questo:
+
+| Sezione | Cosa contiene |
+|---|---|
+| **Hub e controller** | Cora Max e Neptune Apex |
+| **Alimentazione e prese** | Prese che puoi comandare |
+| **Sensori** | Sonde e sensori che danno una lettura, come temperatura, pH, salinità o TDS |
+| **Pompe e movimento** | Pompe di movimento e pompe di risalita, come Jecod e ReefRun |
+| **Dosaggio** | ReefDose, DŌS e mangiatoie Jecod |
+| **Rabbocco (ATO)** | ReefATO+ |
+| **Tester** | AquaWiz e Trident |
+
+Ogni sezione è una scheda con un'icona, il nome, un conteggio, una nota di stato a destra e una freccia. Tocca la scheda per aprirla. Una scheda chiusa mostra una riga di anteprima con i nomi dei dispositivi, i primi tre e poi **+5** per gli altri, per esempio *Pompa di risalita, Schiumatoio, Riscaldatore +5*.
+
+Una sezione con acqua rilevata o un guasto si apre da sola e resta aperta finché non la chiudi. Con **Da controllare** attivo, ogni sezione con un problema è aperta.
+
+La nota di stato dice **Tutto ok** in verde quando almeno un dispositivo risulta funzionante. Altrimenti elenca i problemi, il più grave per primo, al massimo due e poi **+2**: **Acqua rilevata** oppure **2 perdite**, **1 guasto**, **3 offline**, **1 batteria scarica**. Accanto compare, attenuato, **1 inattivo**.
+
+All'interno di una sezione viene prima un dispositivo con acqua o un guasto, poi quelli che richiedono attenzione, poi gli altri dalla A alla Z. Un dispositivo offline da più di una settimana va in fondo ed è attenuato.
+
+### La riga di un dispositivo {#device-rows}
+
+Una riga mostra l'icona del dispositivo con un piccolo indicatore di stato nell'angolo, il nome (fino a due righe), una riga in parole semplici, un badge della vasca quando serve e una freccia. Toccala per aprire la pagina del dispositivo.
+
+La riga dice cosa legge il dispositivo o cosa sta facendo, per esempio *Temperatura 25,1 °C*, *Asciutto*, *Acqua rilevata*, *Batteria 15 %* oppure *Online*. Le letture usano parole semplici: **Temp. aria**, **Temperatura**, **Umidità**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinità**, **Sensore perdite**. Le righe non mostrano codici modello né numeri di serie. Un dispositivo che si è fatto silenzioso dice **Ultimo contatto 3 h fa**, e dopo una settimana **Offline dal 21 lug**.
+
+
+La sezione **Hub e controller** elenca sempre il Cora Max della vasca come **Questo Cora Max**. Una riga Neptune Apex compare solo se ne hai davvero uno.
+
+### A quale vasca appartiene un dispositivo {#devices-tank-badge}
+
+Con **Tutti** le vasche, ogni dispositivo fisico è elencato una sola volta, anche se serve più vasche. Il suo badge le nomina tutte: **RS**, poi **RS · WB100**, poi **RS +2** oltre le due. Due dispositivi identici sono numerati in tutta la casa, per esempio Cora Max 1 e Cora Max 2.
+
+Un dispositivo che non appartiene a nessuna vasca mostra **Nessuna vasca**. Resta nell'elenco con ogni filtro di vasca, così puoi trovarlo e assegnarlo.
+
+### Dispositivi inattivi {#devices-inactive}
+
+Un dispositivo offline da più di 7 giorni è inattivo. È attenuato, sta in fondo alla sua sezione, dice **Offline dal 21 lug** e non conta come bisognoso di attenzione. La sezione mostra invece, attenuato, **1 inattivo**. Un sensore di perdite che ha segnalato acqua o un guasto continua a contare.
+
+### Cosa richiede attenzione {#devices-needs-attention}
+
+Un dispositivo richiede attenzione quando segnala una perdita o un guasto, quando è offline o quando la batteria è scarica. Un dispositivo che Cora non può controllare non conta mai come a posto, e nemmeno come un problema.
+
+
+### Comandare un dispositivo da lontano {#remote-control}
+
+La pagina di un dispositivo dice se puoi comandarlo da lontano, tramite il Cora Max della vasca: **Controllo da remoto: pronto**, oppure **Controllo da remoto: non disponibile** con un motivo. I motivi sono *nessun dispositivo Cora di questa vasca lo sta eseguendo ora* e *il dispositivo Cora che lo esegue non si fa sentire da un po'*. Altri dettagli in [Più di un dispositivo Cora](/help/mobile-multi-device).
+
 
 ## Aggiungere attrezzatura {#adding-equipment}
 
 1. Nella scheda **Dispositivi**, tocca **Aggiungi dispositivo**.
-2. Scegli la marca: **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
+2. Scegli **Prodotti Cora** per i dispositivi di Cora, oppure **Altre marche** per tutto il resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
 3. Segui i passaggi della marca. A seconda della marca si tratta di una ricerca in rete, un indirizzo IP, un accesso o una chiave dispositivo. [Collegare la tua attrezzatura](/help/mobile-connections) ha i passaggi per ogni marca.
 4. Scegli la vasca a cui appartiene.
 
@@ -49,7 +116,7 @@ Cora controlla il Cora Max principale della vasca o, se non ne è scelto uno, il
 Tocca un dispositivo qualsiasi nell'elenco per aprirne la pagina. Prima vengono i suoi comandi, poi sezioni che funzionano allo stesso modo per ogni marca.
 
 - **Stato** mostra il suo stato, **Modello** e **Firmware** e, quando il dispositivo non funziona normalmente, quando Cora l'ha sentito l'ultima volta (**Ultimo contatto**). Il numero di serie e gli altri identificativi (ID del dispositivo, ID hardware, indirizzo MAC) restano nascosti finché non tocchi **Mostra dettagli**. Tocca **Nascondi dettagli** per richiuderli.
-- **Vasche** mostra a quale vasca (o vasche) è assegnato. Tocca **Modifica** per riassegnarlo.
+- **Vasche** mostra a quale vasca (o a quali vasche) è assegnato, oppure **Nessuna vasca assegnata**. Tocca **Modifica** per riassegnarlo.
 - **Connessione** è dove modifichi il suo indirizzo IP, l'accesso o la chiave dispositivo.
 - **Rimuovi dispositivo**, in fondo.
 
@@ -69,16 +136,16 @@ I nomi possono avere fino a 40 caratteri. Lascia vuoto il nome per tornare al no
 
 Il nuovo nome vale solo in Cora. Non cambia il nome nell'app del produttore.
 
-## Controllare se un dispositivo funziona {#health}
+## Controllare se un dispositivo sta bene {#health}
 
-Ogni dispositivo è una riga nella scheda Dispositivi, con la sua icona, il nome, il modello e la vasca. Il pallino sulla riga ne mostra lo stato.
+Parti dall'alto della scheda Dispositivi. La riga di salute dice **Tutto funziona** oppure quanti dispositivi richiedono attenzione, e la nota di ogni sezione ti dice dove guardare. Ogni riga ha un piccolo indicatore di stato sull'icona:
 
-| Pallino | Cosa significa |
+| Indicatore | Cosa significa |
 |---|---|
 | Grigio | Cora non lo sa ancora |
-| Verde | Funziona normalmente |
-| Arancione | Un avviso o un guasto |
-| Rosso | Offline |
+| Verde | Risponde normalmente |
+| Arancione | Richiede attenzione, per esempio una batteria scarica |
+| Rosso | Offline, oppure un allarme come acqua o un guasto |
 
 Per saperne di più, apri il dispositivo. La sua sezione **Stato** mostra quando Cora l'ha sentito l'ultima volta. Quello che vuoi vedere è un orario recente e nessun avviso.
 

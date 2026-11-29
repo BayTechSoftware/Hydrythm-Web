@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts" class="cur" aria-current="page">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -195,13 +196,14 @@
 <h2 id="doser-alerts">Avvisi di dispositivi e scorte</h2>
 <p>L'attrezzatura con qualcosa che finisce ha un pulsante <strong>Impostazioni avvisi</strong> nella sua pagina su Cora Max. Sono il Trident (reagenti e rifiuti), le teste DŌS, Red Sea™ ReefDose, ReefATO+ e ReefMat. Scegli il livello di cui vuoi essere avvisato, e ricevi una notifica quando viene superato. Su una testa DŌS, <strong>Avvisi di dose mancata</strong> ti dice anche quando la testa salta le sue dosi programmate.</p>
 <p>Cosa significa ogni avviso della pompa dosometrica è spiegato in <a href="/it/help/mobile-device-control#doser-alerts">Avvisi della pompa dosometrica</a>.</p>
+<p>Se Cora Max non riesce a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, un banner rosso nella pagina di quella testa dice che potrebbe ancora dosare e ti chiede di aprire Apex Fusion e rimetterla su Auto. Cora Max continua a provare a fermarla, e <strong>Prova a fermarla ora</strong> riprova subito. Ricevi anche una volta una notifica critica, <em>"[Testa]: potrebbe stare ancora dosando"</em>. Dopo aver controllato la testa in Apex Fusion, tocca <strong>Ho controllato la testa in Fusion</strong> e conferma con <strong>Annullala</strong>. Cora Max smette allora di provare, e all'Apex non viene inviato nulla.</p>
 <h2 id="suono-degli-avvisi-avvisi-parlati-e-risveglio-dello-schermo">Suono degli avvisi, avvisi parlati e risveglio dello schermo</h2>
 <p>Queste impostazioni valgono solo per questo schermo. Le trovi in <strong>Impostazioni → Impostazioni Cora Max</strong>.</p>
 <ul><li><strong>Suono degli avvisi</strong> (sotto <strong>AUDIO E VOCE</strong>) suona un tono quando arriva un nuovo avviso. Il suo cursore imposta il volume.</li><li><strong>Avvisi parlati</strong> (sotto <strong>AUDIO E VOCE</strong>) fa dire a Cora l'avviso ad alta voce.</li><li><strong>Attiva schermo con allarme</strong> (sotto <strong>SCHERMO</strong>) riaccende uno schermo attenuato quando arriva un avviso. Gli avvisi critici lo riaccendono sempre.</li></ul>
 <p>Per far sì che un Cora Max non mostri proprio gli avvisi sul suo schermo, apri Cora Mobile, vai in <strong>Dispositivi →</strong> il tuo Cora Max e spegni <strong>Avvisi</strong>. La cronologia delle notifiche e le notifiche del telefono non cambiano.</p>
-<aside class="cal cal-note"><p class="cal-t">Un solo avviso per tutto l'account</p><p>Ogni dispositivo non genera una sua copia dell'avviso. Cora Max, il telefono e qualsiasi altro schermo mostrano lo stesso avviso, che si chiude su tutti quando la lettura torna nell'intervallo.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">Un solo avviso per tutto l'account</p><p>Ogni dispositivo non genera una propria copia di un avviso. Cora Max, il telefono e ogni altro schermo mostrano lo stesso, e si chiude su tutti quando la lettura è tornata nell'intervallo con un piccolo margine. Un dispositivo che invia dati di continuo ha bisogno di due letture di fila fuori intervallo prima che scatti un nuovo avviso.</p></aside>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-devices"><span>Precedente</span><b>Dispositivi e salute dei dispositivi</b></a><a class="pn-n" href="/it/help/max-automation"><span>Successivo</span><b>Scene su Cora Max</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-10-13.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -592,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -201,7 +202,7 @@
 <p>Une trace ne coche aucune tâche d’<a href="/fr/help/mobile-maintenance">Entretien</a>. C’est une entrée du journal, rien de plus. Cora peut en tenir compte comme des autres choses que vous écrivez dans votre journal.</p>
 <h3 id="how-entries-look">À quoi ressemblent ces entrées</h3>
 <p>Dans le <a href="/fr/help/mobile-journal">journal</a>, une entrée d’une société porte une petite icône d’immeuble et <strong>De la part de</strong> suivi du nom de la société. Si la société n’a pas de nom enregistré, on lit « De la part d’une société de service connectée ». Une entrée pour une intervention non réalisée porte une pastille <strong>Non effectuée</strong>.</p>
-<p>Touchez-en une pour ouvrir <strong>Entrée du journal</strong>. Elle montre le titre, de qui elle vient, « Réalisée le » avec la date, « Équipement » avec l’élément et ses détails, et <strong>Notes</strong>. Le texte est celui de la société, affiché tel quel et jamais traduit. Vous ne pouvez pas le modifier : l’écran dit « Rédigée par la société, donc non modifiable. Pour la retirer, faites-la glisser dans votre journal. » Supprimez-la comme n’importe quelle entrée. Si vous en supprimez une, la société ne peut pas la rétablir en la renvoyant. La société peut aussi retirer une entrée qu’elle a consignée par erreur.</p>
+<p>Touchez-en une pour ouvrir <strong>Entrée du journal</strong>. Elle montre le titre, de qui elle vient, « Réalisée le » avec la date, « Équipement » avec l’élément et ses détails, et <strong>Notes</strong>. Le texte est celui de la société, affiché tel quel et jamais traduit. Vous ne pouvez pas le modifier : l’écran dit « Rédigée par la société. Vous pouvez la supprimer, mais pas la modifier. Pour la supprimer, faites-la glisser dans votre journal. » Supprimez-la comme n’importe quelle entrée. Si vous en supprimez une, la société ne peut pas la rétablir en la renvoyant. La société peut aussi retirer une entrée qu’elle a consignée par erreur.</p>
 <h2 id="add-tests">Autoriser une société à ajouter des tests d’eau</h2>
 <p>Pour autoriser une société à ajouter les tests d’eau qu’elle fait sur votre aquarium :</p>
 <ol><li>Ouvrez <strong>Paramètres</strong>, touchez votre aquarium, puis <strong>Partenaires connectés</strong>.</li><li>Sur la carte de la société, activez <strong>Autoriser cette société à ajouter des tests d’eau</strong> (avec le nom de la société quand Cora Mobile le connaît).</li><li>Lisez ce que cela implique, puis touchez <strong>Autoriser</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Si quelque chose cloche</h2>
 <ul><li><strong>En pause : non inclus dans votre forfait.</strong> Votre forfait n’inclut plus les partenaires connectés. La société reste dans la liste mais ne peut pas lire l’aquarium. Touchez la pastille, qui indique <strong>Voir les forfaits</strong>, pour ouvrir les forfaits. Passer à Cora Essential ou supérieur lève la pause.</li><li><strong>Impossible de créer un code, ou de charger les sociétés connectées.</strong> Vérifiez votre connexion et réessayez. <strong>Réessayer</strong> est dans la liste.</li><li><strong>La société dit que le code ne fonctionne pas.</strong> Il a peut-être expiré ou déjà servi. Créez-en un autre avec <strong>Obtenir un nouveau code</strong>.</li><li><strong>La société n’apparaît pas dans la liste après sa connexion.</strong> Tirez vers le bas pour actualiser.</li><li><strong>Vous ne trouvez pas Partenaires connectés.</strong> C’est dans la page de paramètres de l’aquarium : ouvrez d’abord l’aquarium. Un aquarium retiré ne l’affiche pas.</li></ul>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-support"><span>Précédent</span><b>Signaler un problème</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

@@ -1,8 +1,8 @@
 ---
 title: Cihazlar ve cihaz sağlığı
-description: Cora Max'in okuduğu ekipmanı görün ve adını değiştirin, her akvaryumu hangi Cora Max'in okuyacağını seçin ve ölçümleri duran bir akvaryumu düzeltin.
+description: Cihazlar sayfasını sağlık satırı ve filtrelerden bölümlere ve satırlara kadar okuyun, bir cihazı yeniden adlandırın, ekipman ekleyin ve sessiz kalan akvaryumu düzeltin.
 section: Cora Max
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -12,26 +12,85 @@ Cora Max'te **Ayarlar → Cihazlar**, gördüğü ekipmanı ve her cihazın duru
 
 ## Cihaz listesi {#the-device-list}
 
-![Cora Max'te akvaryuma göre süzülmüş ve markaya göre gruplanmış cihaz listesi](img/max-devices.webp "Akvaryuma göre süzün, ardından her cihaz markasına göre gruplanmış, tek satırlık özeti ve akvaryumuyla.")
+![Cora Max'te bölümlere ayrılmış cihaz listesi](img/max-devices.webp "Sağlık satırı, Akvaryum, Marka ve Göster filtreleri, ardından her cihaz türü için kapalı bir kart.")
 
-Cora Max telefonunuzla aynı ekipmanı görür, çünkü ikisi de aynı hesabı okur.
+Cora Max, telefonunuzla aynı ekipmanı görür, çünkü ikisi de aynı hesabı okur. Liste, cihazların ne işe yaradığına göre bölümlere ayrılır ve her bölüm kapalı başlar.
 
-Listede önce Cora aileleri, sonra her marka A'dan Z'ye sıralanır.
+### Sağlık satırı {#devices-health-line}
 
-Üstteki filtre çipleriyle **Tüm akvaryumlar**'ı ya da yalnızca birini gösterin. Cihazlar markaya göre gruplanır. Her kayıtta bir durum noktası (Cora henüz bilmiyorsa gri, çalışıyorsa yeşil, uyarı ya da arıza varsa turuncu, çevrimdışıysa kırmızı), cihazda ne olduğunu anlatan tek satırlık bir özet (*21 priz · 4 besleme*, *19 test kaldı*), ait olduğu akvaryum ve **Son görülme** zamanı bulunur.
+Başlığın altındaki tek bir satır ekipmanınızı özetler: yeşil renkte **18 cihaz · Hepsi çalışıyor** ya da turuncu renkte **18 cihaz · 2 cihaza bakılmalı**. Su ya da bir arıza söz konusuysa kırmızıya döner. Dikkat gerektiren kısma dokunun, **Göster** seçimi **Bakılması gerekenler** olur. Satır yalnızca cihazları sayar, bir süredir pasif olan cihazlar sayılmaz. Liste yüklenirken ve hiç cihazınız yokken gizli kalır.
 
-Sayfasını açmak için bir cihaza dokunun. Her cihaz sayfası bir **Durum** bölümüyle açılır. Her sayfanın neler yapabildiği [Cora Max'ten ekipman kontrolü](/help/max-device-control) sayfasında.
+### Filtreler {#devices-filters}
 
-Listede **Bazı cihazlar hâlâ yükleniyor: bu liste eksik olabilir.** yazıyorsa biraz bekleyin.
+Sağlık satırının altında üç seçici bulunur. Cora Max seçimlerinizi hatırlamaz.
+
+- **Akvaryum**: **Tüm akvaryumlar** ya da tek bir akvaryum. Yalnızca birden fazla akvaryumunuz varsa görünür.
+- **Marka**: **Tüm markalar** ya da tek bir marka. Cora'nın yaptığı her şey tek marka sayılır, **Cora**, ve menüde en başta yer alır, ardından diğer markalar A'dan Z'ye sıralanır. Yalnızca birden fazla markanız varsa görünür.
+- **Göster**: **Tümü** ya da **Bakılması gerekenler**.
+
+### Bölümler {#devices-sections}
+
+Bir bölüm yalnızca o türden bir cihazınız varsa görünür. Sıra her zaman şöyledir:
+
+| Bölüm | İçindekiler |
+|---|---|
+| **Hub'lar ve kontrol üniteleri** | Cora Max ve Neptune Apex |
+| **Güç ve prizler** | Açıp kapatabildiğiniz prizler |
+| **Sensörler** | Ölçüm bildiren problar ve sensörler, örneğin sıcaklık, pH, tuzluluk ya da TDS |
+| **Pompalar ve akış** | Dalga pompaları ve dönüş pompaları, örneğin Jecod ve ReefRun |
+| **Dozlama** | ReefDose, DŌS ve Jecod yemlikleri |
+| **Su tamamlama (ATO)** | ReefATO+ |
+| **Test cihazları** | AquaWiz ve Trident |
+
+Her bölüm; bir simge, adı, bir sayı, sağda bir durum notu ve bir okla gelen karttır. Açmak için karta dokunun. Kapalı bir kart, cihaz adlarından oluşan bir önizleme satırı gösterir: ilk üçü, kalanı için de **+5**, örneğin *Dönüş pompası, Skimmer, Isıtıcı +5*.
+
+Su algılanan ya da arızası olan bir bölüm kendiliğinden açılır ve siz kapatana kadar açık kalır. **Bakılması gerekenler** açıkken sorunu olan her bölüm açıktır.
+
+Durum notu, en az bir cihazın çalıştığı biliniyorsa yeşil renkte **Hepsi iyi** der. Aksi halde sorunları en ciddisinden başlayarak, en çok ikisini ve sonra **+2** olarak sıralar: **Su algılandı** ya da **2 sızıntı**, **1 arıza**, **3 çevrimdışı**, **1 pil zayıf**. Yanında soluk renkte **1 pasif** görünür.
+
+Bir bölümün içinde önce su ya da arızası olan cihaz gelir, sonra dikkat gerektirenler, sonra kalanlar A'dan Z'ye. Bir haftadan uzun süredir çevrimdışı olan cihaz en sona gider ve soluk görünür.
+
+### Bir cihaz satırı {#device-rows}
+
+Bir satırda cihazın simgesi ve köşesinde küçük bir durum işareti bulunur: veri geliyorsa yeşil, dikkat gerekiyorsa turuncu, çevrimdışıysa ya da alarm veriyorsa kırmızı, Cora henüz bilemiyorsa gri. Sonra adı (en çok iki satır), sade sözcüklerle bir satır, gerekirse bir akvaryum rozeti ve bir ok gelir. Satırlarda kalem ya da anahtar yoktur.
+
+Satır, cihazın neyi ölçtüğünü ya da ne yaptığını söyler, örneğin *Sıcaklık 25,1 °C*, *Kuru*, *Su algılandı*, *Pil %15* ya da *Çevrimiçi*. Ölçümler sade sözcüklerle yazılır: **Hava sıcaklığı**, **Sıcaklık**, **Nem**, **CO₂**, **TDS**, **pH**, **ORP**, **Tuzluluk**, **Sızıntı sensörü**. Satırlarda model kodu ya da seri numarası gösterilmez. Sessizleşen bir cihaz **Son görülme 3 sa önce** der, bir hafta sonra **21 Tem tarihinden beri çevrimdışı** yazar.
+
+
+**Hub'lar ve kontrol üniteleri** bölümü, bu Cora Max'i her zaman **Bu Cora Max** olarak listeler. Neptune Apex satırı yalnızca gerçekten bir Apex'iniz varsa görünür.
+
+### Bir cihazın hangi akvaryuma ait olduğu {#devices-tank-badge}
+
+**Tüm akvaryumlar** seçiliyken her fiziksel cihaz, birkaç akvaryuma hizmet etse bile bir kez listelenir. Rozeti hepsini sayar: **RS**, sonra **RS · WB100**, ikiden sonra **RS +2**. Aynı iki cihaz tüm hanede numaralanır, örneğin Cora Max 1 ve Cora Max 2.
+
+Hiçbir akvaryuma ait olmayan cihazda **Akvaryum yok** yazar. Cihaz her akvaryum filtresinde listede kalır, böylece onu bulup bağlayabilirsiniz.
+
+### Pasif cihazlar {#devices-inactive}
+
+7 günden uzun süredir çevrimdışı olan cihaz pasiftir. Soluk görünür, bölümünde en sona gider, **21 Tem tarihinden beri çevrimdışı** yazar ve dikkat gerektiren sayılmaz. Bölümde onun yerine soluk renkte **1 pasif** görünür. Su ya da arıza bildirmiş bir sızıntı sensörü yine sayılır.
+
+### Nelere bakmak gerekir {#devices-needs-attention}
+
+Bir cihaz sızıntı ya da arıza bildirdiğinde, çevrimdışı olduğunda ya da pili zayıf olduğunda dikkat gerektirir. Cora'nın kontrol edemediği bir cihaz hiçbir zaman sorunsuz sayılmaz, sorun da sayılmaz.
+
+
+### Bir cihazı açma {#device-sheet}
+
+Cihazın sayfasını açmak için bir satıra dokunun. Cihazın durumunu, ait olduğu akvaryumu ya da akvaryumları (ya da **Bir akvaryuma bağlı değil**), kendi kontrollerini ve **Yeniden adlandır** düğmesini gösterir. Cora Max'e yalnızca bir ağ geçidi üzerinden ulaşan cihazda **üzerinden** ve ağ geçidinin adı yazar. **Aç** düğmesi, kendi tam sayfası olan cihazlarda görünür. Her sayfanın neler yapabildiği [Cora Max'ten ekipman kontrolü](/help/max-device-control) sayfasında anlatılır.
+
+Sayfada ayrıca, cihazı akvaryumun Cora Max'i üzerinden uzaktan kontrol edip edemeyeceğinizi söyleyen bir satır vardır: **Uzaktan kontrol: hazır** ya da bir nedenle birlikte **Uzaktan kontrol: kullanılamıyor**. Nedenler şunlardır: *bu akvaryumdaki hiçbir Cora cihazı şu an bunu çalıştırmıyor* ve *bunu çalıştıran Cora cihazı bir süredir bağlanmadı*.
+
+Liste **Bazı cihazlar hâlâ yükleniyor: bu liste eksik olabilir.** diyorsa biraz bekleyin.
+
 
 
 ### Bir cihazın adını değiştirme {#renaming-a-device}
 
-Bir cihazın satırındaki ya da sayfasındaki kaleme dokunun ve yeni adı yazın. Cihazın kendi adına dönmek için adı boş bırakın. Ad telefonunuzla paylaşılır, bu yüzden orada da değişir.
+Cihazın satırına dokunun, sayfasında **Yeniden adlandır**'a dokunun ve yeni adı yazın. Cihazın kendi sayfasında adın yanında aynı işi yapan bir kalem bulunur. Cihazın kendi adına dönmek için adı boş bırakın. Ad telefonunuzla paylaşılır, orada da değişir.
 
 ### Cihaz ekleme ve kaldırma {#adding-and-removing-devices}
 
-Cihazları burada veya telefonunuzda eklersiniz. Zaten bir akvaryumda olan bir cihazı taşımak veya bağlantısını kaldırmak, bu ekranın sizi telefona yönlendirdiği cihazları eklemek telefonunuzda kalır. Cora Max her cihazı gösterir ve kontrol eder. Bu ekranın üstündeki **Cihaz ekle** telefonunuzdaki markaların aynısını listeler ve her marka aşağıda anlatıldığı gibi burada eklenir. AquaWiz KH kontrolcüleri de buradan eklenir: **AquaWiz**'e dokunun, AquaWiz kullanıcı adınız ve parolanızla giriş yapın, sonra kontrolcüleri ve akvaryumu seçin. Cora parolayı yalnızca bir kez kullanır ve sadece kullanıcı adını saklar. Zaten bir akvaryumda olan bir kontrolcü telefonunuzdan taşınır. Cora, AquaWiz ile bağlantılı değildir. Wi-Fi'lı Jecod pompaları ve dalga pompaları da burada eklenir: **Jecod**'a, sonra **Ara**'ya dokunun. Cora Max onları kendi ev ağında arar. Biri eksikse yeniden arayın: liste daha önce bulduklarını korur. Pompaları ve akvaryumu seçin. Yalnızca Bluetooth'lu bir pompa da burada eklenir: pompayı bu Cora Max'in yakınında tutun ve **Bluetooth'ta ara**'ya dokunun. Cora Max eklemeden önce onu Bluetooth üzerinden bir kez okur. Cora, Jecod veya Jebao ile bağlantılı değildir. Red Sea ReefBeat cihazları da burada eklenir: **Red Sea**'ya, sonra **Ara**'ya dokunun. Cora Max onları kendi ev ağında arar, bu yüzden aynı Wi-Fi ağında olmaları gerekir. Bulunan cihazları ve akvaryumu seçin. Zaten bir akvaryumda olan bir cihaz telefonunuzdan taşınır. Cora, Red Sea ile bağlantılı değildir.  Katılması gereken Wi-Fi ağını (2,4 GHz bir ağ) seçin ve şifresini ekran klavyesinde yazın: Cora Max kendi kayıtlı Wi-Fi şifresini okuyamaz. Ardından akvaryumu seçin.  Neptune Apex de burada eklenir: **Neptune Apex**'e dokunun, adresini yazın ya da **Ara**'ya dokunup onu seçin, web girişini girin ve **İleri**'ye dokunun. Cora Max bir şey eklemeden önce girişi bir kez dener, sonra akvaryumu seçersiniz. Zaten bir kontrol cihazı olan akvaryum, telefonunuzdaki Cora Mobile'dan değiştirilir. Cora, Neptune Systems ile bağlantılı değildir. Henüz hiç cihaz yoksa bu ekranda **Eklemek için Cihaz ekle'ye dokunun.** yazar. Ayrıntılar [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) sayfasında.
+Cihazları burada veya telefonunuzda eklersiniz. Zaten bir akvaryumda olan bir cihazı taşımak veya bağlantısını kaldırmak, bu ekranın sizi telefona yönlendirdiği cihazları eklemek telefonunuzda kalır. Cora Max her cihazı gösterir ve kontrol eder. Bu ekranın üstündeki Bu ekranın üstündeki **Cihaz ekle** önce **Cora ürünleri**'ni açar, son kutucuğu **Diğer markalar** ise diğer tüm markaları listeler. Her marka aşağıda anlatıldığı gibi burada eklenir. AquaWiz KH kontrolcüleri de buradan eklenir: **AquaWiz**'e dokunun, AquaWiz kullanıcı adınız ve parolanızla giriş yapın, sonra kontrolcüleri ve akvaryumu seçin. Cora parolayı yalnızca bir kez kullanır ve sadece kullanıcı adını saklar. Zaten bir akvaryumda olan bir kontrolcü telefonunuzdan taşınır. Cora, AquaWiz ile bağlantılı değildir. Wi-Fi'lı Jecod pompaları ve dalga pompaları da burada eklenir: **Jecod**'a, sonra **Ara**'ya dokunun. Cora Max onları kendi ev ağında arar. Biri eksikse yeniden arayın: liste daha önce bulduklarını korur. Pompaları ve akvaryumu seçin. Yalnızca Bluetooth'lu bir pompa da burada eklenir: pompayı bu Cora Max'in yakınında tutun ve **Bluetooth'ta ara**'ya dokunun. Cora Max eklemeden önce onu Bluetooth üzerinden bir kez okur. Cora, Jecod veya Jebao ile bağlantılı değildir. Red Sea ReefBeat cihazları da burada eklenir: **Red Sea**'ya, sonra **Ara**'ya dokunun. Cora Max onları kendi ev ağında arar, bu yüzden aynı Wi-Fi ağında olmaları gerekir. Bulunan cihazları ve akvaryumu seçin. Zaten bir akvaryumda olan bir cihaz telefonunuzdan taşınır. Cora, Red Sea ile bağlantılı değildir.  Katılması gereken Wi-Fi ağını (2,4 GHz bir ağ) seçin ve şifresini ekran klavyesinde yazın: Cora Max kendi kayıtlı Wi-Fi şifresini okuyamaz. Ardından akvaryumu seçin.  Neptune Apex de burada eklenir: **Neptune Apex**'e dokunun, adresini yazın ya da **Ara**'ya dokunup onu seçin, web girişini girin ve **İleri**'ye dokunun. Cora Max bir şey eklemeden önce girişi bir kez dener, sonra akvaryumu seçersiniz. Zaten bir kontrol cihazı olan akvaryum, telefonunuzdaki Cora Mobile'dan değiştirilir. Cora, Neptune Systems ile bağlantılı değildir. Henüz hiç cihaz yoksa bu ekranda **Eklemek için Cihaz ekle'ye dokunun.** yazar. Ayrıntılar [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) sayfasında.
 
 ## Birincil Cora Max: ekipmanınızla hangi cihaz konuşur {#primary-cora-max}
 

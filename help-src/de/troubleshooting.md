@@ -2,7 +2,7 @@
 title: Problembehebung
 description: Einen veralteten Messwert, ein Offline-Gerät, einen Befehl, der nicht durchkam, ein Cora Max, das sich nicht koppeln lässt, oder eine hartnäckige Warnung beheben.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ Auf dem Handy erscheint **Füttern** nur bei einem Becken mit Neptune Apex, und 
 - *"Kein Cora an diesem Becken kann den Apex erreichen, und du bist nicht in seinem Netzwerk."* Verbinde dich mit dem WLAN des Apex oder koppel ein Cora Max mit dem Becken.
 - *"Der Apex hat nicht geantwortet, füttert aber möglicherweise schon."* Prüf den Controller, bevor du es noch einmal versuchst.
 
+### "[Kopf]: dosiert möglicherweise noch" {#head-may-still-be-dosing}
+
+Cora konnte nicht bestätigen, dass ein DŌS-Kopf nach einer manuellen Dosierung gestoppt hat, er dosiert also vielleicht noch.
+
+1. Öffne jetzt Apex Fusion und setze den Kopf wieder auf Auto.
+2. Cora versucht weiter, ihn zu stoppen. Auf Cora Max probiert **Jetzt versuchen zu stoppen** es sofort noch einmal.
+3. Steht der Kopf in Apex Fusion nicht mehr auf Manual On, tippe im Banner auf der Seite des Kopfes, auf dem Handy oder auf Cora Max, auf **Ich habe den Kopf in Fusion geprüft** und bestätige. Auf dem Handy läuft das Löschen über das Cora Max des Beckens, der Banner verschwindet also, sobald Cora Max es erledigt hat. Lässt sich die Anfrage nicht senden, bleibt der Banner. Versuche es noch einmal.
+
+Gelingt es Cora, den Kopf zu stoppen, bekommst du *„[Kopf]: ist gestoppt“*.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile findet ein neues Cora Max über Bluetooth und gibt ihm dann dein WLA
 - **Keine Becken gefunden**: Leg zuerst ein Becken in Cora Mobile an und koppel dann.
 - *"Dein Telefon konnte das Cora Max in deinem WLAN nicht erreichen."* Bring dein Handy und Cora Max ins selbe WLAN. Prüf auf dem iPhone außerdem, ob Cora Zugriff auf das lokale Netzwerk hat (**Einstellungen → Gerätezugriff**). Tippe dann auf **Erneut versuchen**.
 - *"Das Cora Max hat diese Kopplungssitzung nicht akzeptiert."* Erneut versuchen hilft nicht. Schließ den Bildschirm und fang wieder bei **Geräte → Gerät hinzufügen → Cora** an.
+- *„Die Einrichtung hat länger als 6 Minuten gedauert und wurde beendet, die Bluetooth-Verbindung wurde getrennt. Halte das Gerät in der Nähe und versuche es erneut.“* Bleib nah an Cora Max und tippe auf **Erneut versuchen**.
 
 Bei jeder anderen Meldung tippe auf **Erneut versuchen**. Die ganze Einrichtung steht unter [Cora Max einrichten](/help/max-setup).
 
@@ -228,6 +239,15 @@ Diese Meldung siehst du, wenn du beim Hinzufügen oder Bearbeiten eines Neptune 
 3. Gib sie erneut ein und tippe auf **Weiter**.
 
 **Trotzdem speichern** übernimmt deine Eingabe, ohne dass der Test bestanden ist. Nutze es nur, wenn du sicher bist, dass die Anmeldung stimmt. Änderst du die Anmeldung am Apex später, trage die neue ein, wie unter [Cora Max zeigt "Apex-Passwort"](#cora-max-shows-apex-password) beschrieben.
+
+### "Hier antwortet ein anderer Apex" {#another-unit-answers-here}
+
+Cora Max zeigt diese Karte unter **Einstellungen → Cora Max-Einstellungen**, wenn an der Adresse, die Cora für das Becken gespeichert hat, ein anderer Apex antwortet. Seine Seriennummer ist nicht die, die Cora kennt. Cora schickt ihm nichts und sucht weiter nach deinem.
+
+- Hast du deinen Apex ersetzt oder zurückgesetzt, tippe auf **Das ist mein neuer Apex** und dann auf **Verwenden**. Cora nutzt den neuen Apex ab dem nächsten Lesen.
+- Gehört er nicht dir, etwa der Controller eines Nachbarn mit ähnlicher Adresse, tippe auf **Weitersuchen** und prüfe auf dem Handy die Apex-Adresse unter **Verbindung**.
+
+Wähle den neuen nur, wenn du deinen Apex wirklich ersetzt oder zurückgesetzt hast. Sonst könnte versehentlich der Controller eines anderen Beckens gesteuert werden.
 
 ### Cora Max zeigt "Cloud-Speichern abgelehnt" {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ Eine Karte mit diesem Titel liegt über dem Bildschirm: *Cora Max erreicht deine
 1. Tippe auf **Jetzt neu starten**. Cora Max startet neu.
 2. Passt es gerade nicht, tippe auf **Später**. Die Karte verschwindet für 30 Minuten und kommt wieder, solange das Problem besteht.
 3. Startet nichts neu, wenn du auf **Jetzt neu starten** tippst, starte Cora Max neu, indem du die Stromversorgung aus- und wieder einschaltest.
+
 
 ### Ein Cora Max auf dem Handy umzubenennen ändert nicht, was es zeigt {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Nur neuere Cora Max-Versionen können Szenen am Bildschirm bearbeiten. Ältere V
 
 ### Eine Warnung verschwindet nicht {#an-alert-is-not-clearing}
 
-Eine Warnung verschwindet, wenn der Messwert wieder im Bereich ist. Verschwindet sie nicht, gibt es drei wahrscheinliche Gründe.
+Eine Warnung verschwindet, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Verschwindet sie nicht, gibt es vier wahrscheinliche Gründe.
 
 - Der Messwert liegt wirklich außerhalb des Bereichs. Sieh dir den Verlauf des Widgets an.
 - Der Bereich passt nicht zu deinem Becken. Siehe [Warnungen und Schwellenwerte](/help/mobile-alerts).
 - Die Quelle liegt daneben. Eine Sonde, die kalibriert werden muss, meldet eine Zahl, die wirklich außerhalb des Bereichs liegt. Reparier die Sonde und lass den Bereich in Ruhe.
+- Der Messwert sitzt genau auf der Grenze. Die Warnung verschwindet erst, wenn er um eine kleine Spanne wieder im Bereich liegt, zum Beispiel 0,05 bei pH oder 0,2 °C bei der Temperatur, ein Wert am Rand hält sie also offen.
 
 ### Eine Warnung benachrichtigt weiter, obwohl ich sie bestätigt habe {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

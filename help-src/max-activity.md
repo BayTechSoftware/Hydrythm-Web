@@ -2,8 +2,8 @@
 title: Activity on Cora Max
 description: Check on Cora Max whether a command really reached your equipment, who or what asked for it, and why one was refused.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Each row shows the equipment and what was asked, for example *Return: Turned off
 
 **What asked for it.** For example **Tapped on this Cora**, **Voice on this Cora**, **Cora app**, **Voice in the Cora app**, **Automation rule** or **Sent from the cloud**.
 
+
 **How it travelled.** **LAN** means it went over your own network. **VIA CLOUD** means it went through Cora Cloud. If you have more than one Cora Max, the entry also says which one carried it out.
 
 ## The four outcomes
@@ -35,6 +36,8 @@ The legend at the top of the screen repeats these.
 | **No change** | It was already in the state you asked for |
 
 Under a **Refused** or **Unconfirmed** entry, a line says why, and what to check before you try again. For example: *No device answered in time, so it MAY still have run. Check the equipment before repeating this.*
+
+A ReefATO+ timed top-off shows as **Timed top-off**. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the entry says so and tells you to open Apex Fusion and set the head back to Auto.
 
 ## When something didn't happen
 

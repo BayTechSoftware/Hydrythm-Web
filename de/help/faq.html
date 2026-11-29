@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -238,6 +239,8 @@
 <p>Cora bewertet es nicht: Die Warnung dafür ist aus, es hat keinen Bereich, oder der Messwert ist zu alt. Siehe <a href="/de/help/troubleshooting#a-widget-is-grey">Problembehebung</a>.</p>
 <h3 id="can-i-stop-notifications-at-night">Kann ich Benachrichtigungen nachts abstellen?</h3>
 <p>Cora Mobile hat keine eigenen Ruhezeiten. Nutze den Fokus oder Nicht stören deines Handys und lass Cora durch, wenn du dringende Warnungen trotzdem bekommen willst. Auf Cora Max dimmt <strong>Nachtdimmung</strong> den Bildschirm nachts, und du kannst <strong>Warnton</strong> unter <strong>TON &amp; SPRACHE</strong> in <strong>Einstellungen → Cora Max-Einstellungen</strong> ausschalten. Mehr dazu unter <a href="/de/help/mobile-notifications#quiet-at-night">Benachrichtigungen</a>.</p>
+<h3 id="why-no-alert-for-one-reading">Warum bekam ich bei einem einzelnen seltsamen Messwert keine Warnung?</h3>
+<p>Ein Gerät, das ständig meldet, etwa ein Controller oder eine Sonde, muss zweimal hintereinander außerhalb deines Bereichs messen, bevor eine neue Warnung auslöst, ein einzelner Ausreißer wird also ignoriert. Ein von Hand erfasster Test, ein ICP-Ergebnis oder ein AquaWiz-Messwert zählt sofort. Eine Warnung verschwindet, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Mehr dazu in <a href="/de/help/mobile-alerts#what-triggers-an-alert">Warnungen und Schwellenwerte</a>.</p>
 <h3 id="how-do-i-silence-an-alert">Wie mache ich eine Warnung eine Weile still, ohne sie auszuschalten?</h3>
 <p>Tippe auf Cora Max auf <strong>Verschieben</strong>. Das macht diese Warnung auf diesem Bildschirm für die <strong>Abklingzeit zwischen Warnungen</strong> der Regel still (bis zu 1 Woche). Die Warnung bleibt offen, und ihr Bereich ändert sich nicht. Auf dem Handy stellst du stattdessen an der Regel eine längere <strong>Abklingzeit zwischen Warnungen</strong> ein. Mehr dazu unter <a href="/de/help/mobile-alerts">Warnungen und Schwellenwerte</a>.</p>
 <h3 id="snooze-or-dismiss">Was ist der Unterschied zwischen Verschieben und Verwerfen?</h3>
@@ -280,7 +283,7 @@
 <hr>
 <p>Keine Antwort gefunden? Die <a href="/de/help/troubleshooting">Problembehebung</a> geht Lösungen Symptom für Symptom durch, oder du schreibst eine E-Mail an <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/equipment-by-brand"><span>Zurück</span><b>Ausrüstung nach Marke</b></a><a class="pn-n" href="/de/help/glossary"><span>Weiter</span><b>Glossar</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-11-03.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -671,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

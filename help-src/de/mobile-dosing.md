@@ -2,7 +2,7 @@
 title: Dosierprodukte und Dosierrechner
 description: Die Stärke deiner Alkalinitäts-, Calcium- und Magnesiumprodukte prüfen, eigene hinzufügen und mit dem Dosierrechner ausrechnen, wie viel du zugeben musst.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 28
 group: Records
 ---
@@ -70,3 +70,5 @@ Sobald Cora sowohl deine Dosierungen als auch deine Messwerte sieht, kann es aus
 Hast du eine verbundene Dosierpumpe, etwa einen Neptune DŌS oder einen Red Sea ReefDose, erscheinen ihre Köpfe mit eigenen Messwerten, auch was jeder Kopf noch übrig hat und was er dosiert hat. Wie du sie betreibst und nachfüllst, steht unter [Deine Ausrüstung steuern](/help/mobile-device-control), und ihre Warnungen für leere Behälter und verpasste Dosierungen stehen unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
 Eine Automation kann auch aus einem DŌS-Kopf dosieren, begrenzt auf 10 ml pro Kopf und Tag, solange du für diesen Kopf in seinen Einstellungen kein eigenes Tageslimit festlegst. Siehe [Automationen und Szenen](/help/mobile-automation#actions).
+
+Ein ReefDose-Kopf hat eine eigene **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent und Sprache dosieren dürfen, und du änderst sie in den Einstellungen des Kopfes. Siehe [ReefDose](/help/mobile-device-control#reefdose).

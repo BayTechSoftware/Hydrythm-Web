@@ -2,7 +2,7 @@
 title: Glossaire
 description: Ce que Cora entend par aquarium, source, widget, seuil, Cora Max principal, mode nourrissage, scène et les autres mots que vous verrez dans Cora Mobile et sur Cora Max.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -31,7 +31,7 @@ L’AquaWiz KH Controller, un testeur d’alcalinité. Cora le lit par le cloud 
 
 ## Automatisation {#automation}
 
-Une règle qui s’exécute toute seule, comme « si la température dépasse 27, allume le ventilateur ». Chaque règle a un [déclencheur](#trigger), des [conditions](#condition) facultatives et une ou plusieurs actions. Vous les trouvez dans Cora Mobile sous **Paramètres → Automatisations**. Voir [Automatisations et scènes](/help/mobile-automation).
+Une règle qui s’exécute toute seule, comme « si la température dépasse 27, allume le ventilateur ». Chaque règle a un [déclencheur](#trigger), des [conditions](#condition) facultatives et une ou plusieurs actions. Vous les trouvez dans Cora Mobile sous **Paramètres → Automatisations**, et sur Cora Max sous **Paramètres → Automatisations**. Voir [Automatisations et scènes](/help/mobile-automation).
 
 
 ## Étalonnage {#calibration}
@@ -61,6 +61,7 @@ La partie de Cora à qui vous posez des questions et demandez d’agir. Vous pou
 ## Cora Cloud
 
 Le service qui garde votre téléphone, votre Cora Max et votre équipement synchronisés, et qui stocke votre historique. La synchronisation entre appareils et l’Assistant en ont besoin. Les mesures que vous avez déjà, et l’équipement sur son propre réseau, continuent de fonctionner sans lui.
+
 
 ## Cora Max
 
@@ -202,7 +203,7 @@ Le testeur de Neptune pour l’alcalinité, le calcium et le magnésium. Il fonc
 
 ## Déclencheur {#trigger}
 
-Ce qui réveille une [automatisation](#automation) : un paramètre qui franchit une valeur, une alerte, une heure de la journée, ou un appareil qui se déconnecte ou revient. Voir [Automatisations et scènes](/help/mobile-automation).
+Ce qui réveille une [automatisation](#automation) : un paramètre qui franchit une valeur, une alerte, une heure de la journée, le début d’un nourrissage, ou un appareil qui se déconnecte ou revient. Voir [Automatisations et scènes](/help/mobile-automation).
 
 ## Mode vacances {#vacation-mode}
 

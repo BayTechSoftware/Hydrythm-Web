@@ -2,7 +2,7 @@
 title: Jak to zrobić?
 description: Lista typowych zadań w Cora Mobile i na Cora Max, każde z linkiem do dokładnych kroków, od założenia konta po parowanie Cora Max i anulowanie planu.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Wybierz zadanie, które chcesz wykonać. Każdy link otwiera kroki. Jeśli coś 
 - [Uśpij alert na Cora Max](/help/max-alerts)
 - [Napraw powiadomienia, które nie przychodzą](/help/troubleshooting#im-not-getting-notifications)
 - [Usuń alert, który nie znika](/help/troubleshooting#an-alert-is-not-clearing)
+- [Wyczyścić ostrzeżenie „może nadal dozować”](/help/troubleshooting#head-may-still-be-dosing)
+- [Wyłączyć pompę na kilka minut](/help/mobile-assistant#what-cora-can-change)
 - [Utwórz automatyzację](/help/mobile-automation)
 - [Dostań powiadomienie, gdy Cora Max przejdzie w tryb offline](/help/troubleshooting#my-cora-max-is-offline)
 

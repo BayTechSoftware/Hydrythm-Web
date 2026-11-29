@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -201,7 +202,7 @@
 <p>Ein Eintrag hakt keine Aufgabe unter <a href="/de/help/mobile-maintenance">Wartung</a> ab. Er ist ein Tagebucheintrag und nichts weiter. Cora kann ihn berücksichtigen wie andere Dinge, die du ins Tagebuch schreibst.</p>
 <h3 id="how-entries-look">So sehen diese Einträge aus</h3>
 <p>Im <a href="/de/help/mobile-journal">Tagebuch</a> trägt ein Eintrag einer Firma ein kleines Gebäudesymbol und <strong>Von</strong> dem Namen der Firma. Hat die Firma keinen Namen hinterlegt, steht dort „Von einer verbundenen Servicefirma“. Ein Eintrag für eine nicht durchgeführte Wartung hat einen Hinweis <strong>Übersprungen</strong>.</p>
-<p>Tippe auf einen Eintrag, um <strong>Tagebucheintrag</strong> zu öffnen. Er zeigt den Titel, von wem er stammt, „Durchgeführt am“ mit dem Datum, „Gerät“ mit dem Gerät und seinen Angaben sowie <strong>Notizen</strong>. Der Text sind die eigenen Worte der Firma, genau so angezeigt und nie übersetzt. Du kannst ihn nicht bearbeiten: Der Bildschirm sagt „Von der Firma verfasst und deshalb nicht bearbeitbar. Zum Entfernen wische ihn im Tagebuch weg.“ Lösche ihn wie jeden anderen Eintrag. Hast du einen gelöscht, kann die Firma ihn nicht durch erneutes Senden zurückbringen. Die Firma kann auch einen Eintrag zurückziehen, den sie versehentlich angelegt hat.</p>
+<p>Tippe auf einen Eintrag, um <strong>Tagebucheintrag</strong> zu öffnen. Er zeigt den Titel, von wem er stammt, „Durchgeführt am“ mit dem Datum, „Gerät“ mit dem Gerät und seinen Angaben sowie <strong>Notizen</strong>. Der Text sind die eigenen Worte der Firma, genau so angezeigt und nie übersetzt. Du kannst ihn nicht bearbeiten: Der Bildschirm sagt „Von der Firma verfasst. Du kannst den Eintrag löschen, aber nicht bearbeiten. Zum Löschen wische ihn im Tagebuch weg.“ Lösche ihn wie jeden anderen Eintrag. Hast du einen gelöscht, kann die Firma ihn nicht durch erneutes Senden zurückbringen. Die Firma kann auch einen Eintrag zurückziehen, den sie versehentlich angelegt hat.</p>
 <h2 id="add-tests">Eine Firma Wassertests hinzufügen lassen</h2>
 <p>So lässt du eine Firma die Wassertests hinzufügen, die sie an deinem Becken macht:</p>
 <ol><li>Öffne <strong>Einstellungen</strong>, tippe auf dein Becken und dann auf <strong>Verbundene Partner</strong>.</li><li>Schalte auf der Karte der Firma <strong>Diese Firma darf Wassertests hinzufügen</strong> ein (mit dem Namen der Firma, wenn Cora Mobile ihn kennt).</li><li>Lies, was das bedeutet, und tippe dann auf <strong>Erlauben</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Wenn etwas nicht stimmt</h2>
 <ul><li><strong>Pausiert: nicht in deinem Tarif enthalten.</strong> Dein Tarif enthält keine verbundenen Partner mehr. Die Firma bleibt in der Liste, kann das Becken aber nicht lesen. Tippe auf den Hinweis, auf dem <strong>Tarife ansehen</strong> steht, um die Tarife zu öffnen. Mit einem Upgrade auf Cora Essential oder höher endet die Pause.</li><li><strong>Der Code konnte nicht erstellt oder die verbundenen Firmen konnten nicht geladen werden.</strong> Überprüfe deine Verbindung und versuche es erneut. <strong>Erneut versuchen</strong> steht in der Liste.</li><li><strong>Die Firma sagt, der Code funktioniert nicht.</strong> Er ist vielleicht abgelaufen oder schon benutzt. Erzeuge mit <strong>Neuen Code anfordern</strong> einen neuen.</li><li><strong>Die Firma steht nach der Verbindung nicht in der Liste.</strong> Zieh die Liste nach unten, um sie zu aktualisieren.</li><li><strong>Du findest Verbundene Partner nicht.</strong> Es steht auf der Einstellungsseite des Beckens, öffne also zuerst das Becken. Bei einem entfernten Becken fehlt es.</li></ul>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-support"><span>Zurück</span><b>Ein Problem melden</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-11-03.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

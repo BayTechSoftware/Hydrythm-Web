@@ -2,7 +2,7 @@
 title: Controllare la tua attrezzatura
 description: Apri la pagina di un dispositivo per vederne lo stato in tempo reale e comandare prese, pompe, teste di dosaggio e tester, marca per marca.
 section: Cora Mobile
-reviewed: 2026-11-01
+reviewed: 2026-11-29
 order: 13
 group: Equipment
 twin: max-device-control
@@ -35,6 +35,10 @@ Ogni esito viene registrato in [Attività](/help/mobile-activity), insieme a cos
 
 Senza un Cora Max nella vasca, l'attrezzatura Neptune Apex, Red Sea e Jecod funziona solo in locale: il telefono deve essere sulla stessa rete (o a portata Bluetooth) per inviare un comando. Con un Cora Max nella vasca, Cora Mobile lo invia tramite quel Cora Max, anche quando sei fuori casa.
 
+## In corso {#running-now}
+
+Finché qualcosa è in corso, nell'intestazione della dashboard compare una pillola **In corso**: una modalità alimentazione, una scena a tempo o un dosaggio. Toccala per aprire un foglio con una riga per ogni attività in corso e il suo orologio. Dove Cora sa fermare quel tipo di attività, la riga ha un pulsante **Ferma**. Dopo averlo toccato diventa **Fermato**, oppure **Non confermato** in arancione se il dispositivo non ha confermato. Un'alimentazione avviata fuori da Cora non mostra la pillola.
+
 ## Neptune Apex {#neptune-apex}
 
 ![La pagina di un Apex in Cora Mobile, con lo stato, i moduli Trident e DŌS, Mappatura parametri e la vasca che serve](img/mobile-apex.webp "La pagina dell'Apex: Stato, Moduli, Mappatura parametri e Vasche.")
@@ -45,6 +49,7 @@ La pagina dell'Apex mostra lo stato del controller, poi **Moduli**, **Mappatura 
 - **Mappatura parametri** è dove scegli cosa alimenta ogni sonda. Le sonde arrivano in Cora come fonti, e puoi metterle su una dashboard. Vedi [Mappatura parametri e sonde](/help/mobile-probes).
 - **Vasche** mostra quali vasche serve l'Apex. Tocca **Modifica** per cambiarle.
 - Le **prese** passano tra **Auto**, **Off** e **On** da un widget **Presa** sulla dashboard. Auto restituisce il controllo alla programmazione del tuo Apex. Vedi [Guida ai widget](/help/mobile-widgets#outlet).
+- **Spenta per N min.** Nel foglio di una presa, **Spegni per 30 min** spegne subito la presa, e Cora la riaccende allo scadere del tempo. Scegli 1, 5, 10, 15, 20, 30, 45, 60, 90 o 120 minuti con **Più breve** e **Più lungo**. Cora dice *Spenta. Cora la riaccende tra 30 min.* Se non è riuscita a impostare il timer, o se nessun Cora Max online può riaccendere la presa, lo dice, e la riaccendi tu. Il pulsante non è offerto quando la presa è già spenta, e ogni comando successivo alla presa annulla il timer.
 
 Il tuo Apex continua a seguire la sua programmazione. Cora cambia una presa solo quando glielo chiedi.
 
@@ -82,6 +87,12 @@ Cora non dosa a mano da una testa finché la testa non è stata misurata. **Misu
 L'unità non ha un sensore di livello e non si ferma da sola. Imposta un avviso di rifornimento per ogni testa in **Avvisi** nella pagina del DŌS, così Cora ti avvisa prima che il contenitore resti a secco. Vedi [Avvisi della pompa dosometrica](#doser-alerts).
 :::
 
+### Se una testa potrebbe ancora dosare {#dos-held-head}
+
+Dopo un dosaggio manuale, Cora Max ferma la testa e controlla che si sia fermata. Se non riesce a confermarlo, un banner rosso lo dice: *Cora non è riuscito a confermare che Iodio si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare. Apri subito Apex Fusion e rimetti la testa su Auto. Cora continua a provare a fermarla.* Ricevi anche una sola notifica critica, *Iodio: potrebbe ancora dosare*. Apri Apex Fusion e rimetti la testa su Auto. Quando non è più su Manual On, cancella l'avviso con il pulsante del banner e conferma **Cancellare l'avviso per Iodio?** Cora smette allora di provare, e all'Apex non viene inviato nulla. Sul telefono la richiesta passa dal Cora Max della vasca: *Hai chiesto a Cora Max di cancellare l'avviso. Qui scompare quando Cora Max lo ha fatto.*
+
+Fuori dalla rete dell'Apex, anche **Riempi** e **Pausa** o **Riprendi** passano dal Cora Max della vasca, e Cora rilegge il risultato. Accanto vedi *Cora Max ha risposto l'ultima volta alle 14:05.* Se è vecchio, aggiunge *Potrebbe non rispondere in questo momento, quindi una modifica inviata ora potrebbe restare in attesa o essere annullata.*
+
 ### A cosa serve ogni testa {#dos-head-use}
 
 Dai a ogni testa un **tipo di uso** così Cora sa cosa fa e ne parla correttamente. Le scelte sono **Integratore**, **Cambio d'acqua: nuova acqua salata in entrata**, **Cambio d'acqua: acqua vecchia in uscita**, **Kalkwasser**, **Reattore di calcio**, **Alimento**, **Rabbocco** e **Altro**. Impostalo in **Usata per** nelle impostazioni della testa.
@@ -113,6 +124,8 @@ Quando sei lontano dalla rete dell'unità, Cora Mobile invia i comandi Red Sea t
 
 Per ogni testa puoi impostare **Dose al giorno** e **Rimanente nella bottiglia**, usare **Dosa ora** e **Attiva programmazione**. Gli avvisi di rifornimento si impostano per testa con la campanella, come descritto in [Avvisi della pompa dosometrica](#doser-alerts).
 
+Ogni testa ha una **Dose giornaliera massima**, all'inizio 300 mL al giorno. Limita quanto possono dosare in un giorno le automazioni, l'Assistente, la voce e la dose giornaliera che imposti. Tocca il riquadro **Dose giornaliera massima**, inserisci i mL al giorno (più di 0, fino a 10.000) e salva, oppure tocca **Usa il valore predefinito**. Oltre il limite Cora dice *40 mL superano la dose giornaliera massima di 30 mL di questa testa. Alza prima la dose giornaliera massima nelle impostazioni di questa testa.* Un Neptune DŌS mantiene il proprio **Limite giornaliero per automazioni e Assistente**, all'inizio 10 mL.
+
 La sezione **Dosaggio** mostra le **Prossime dosi**, quanto ha dosato oggi ogni testa (**Dosato oggi finora**) e **Dosato per testa** negli **Ultimi 7 giorni** o in **Totale**. Cora legge questi dati mentre un Cora Max o il tuo telefono è sulla rete di casa.
 
 
@@ -129,6 +142,12 @@ La pagina del ReefMat mostra quanto rotolo resta, in giorni e metri. Tocca **Ava
 ## ReefATO+ {#reefato}
 
 La pagina del ReefATO+ mostra il livello del serbatoio e i rabbocchi recenti. Imposta un avviso per il serbatoio con la campanella. Cora stima quanti giorni restano al serbatoio dal consumo recente di rabbocco, e puoi chiederlo anche all'Assistente.
+
+### Rabbocco a tempo {#reefato-timed}
+
+Accanto a **Avvia rabbocco** e **Ferma rabbocco** c'è un rabbocco a tempo. Scegli da 1 a 60 secondi (all'inizio 10) e tocca **Rabbocca per 10 secondi**. Cora chiede **Avviare un rabbocco a tempo?**: *L'acqua osmotica scorre nella vasca per 10 secondi, poi Cora Max ferma la pompa.* Poi dice *Rabbocco per 10 secondi. Cora Max ferma la pompa allo scadere del tempo.* Un rabbocco a tempo passa sempre dal Cora Max della vasca e da Internet, quindi ne serve uno online. Se non ce n'è, Cora dice *Il rabbocco a tempo passa da Internet e Cora non è riuscita a raggiungerlo. Non è stato avviato nulla.* Mentre uno è in corso, un secondo dice *Su questo ReefATO+ è già in corso un rabbocco a tempo. Non è stato avviato nulla di nuovo.* L'attività mostra **Rabbocco a tempo**.
+
+La pagina elenca anche ogni lettura che l'unità riporta, e ognuna si può usare in una regola. La lettura grezza della perdita si chiama **Valore grezzo del sensore perdite ATO** e non viene trattata come un sensore di perdite.
 
 ## Quando un'unità Red Sea si ferma da sola {#red-sea-stops}
 
@@ -187,6 +206,10 @@ Una pompa Bluetooth deve essere a portata del telefono per avviare un'alimentazi
 
 **Controlli guasti** imposta ogni quanto Cora rilegge la pompa per poterti avvisare di un guasto, come una pompa bloccata o una che gira a secco. Se lo spegni, quegli avvisi si fermano per quella pompa. I controlli guasti richiedono un Cora Max nella vasca. La tua scelta viene salvata e i controlli partono quando ne aggiungi uno. **Usa questo per ogni pompa su questa vasca** copia l'impostazione su tutte.
 
+### Far andare in opposizione a un'altra pompa {#jecod-anti-sync}
+
+Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Salva sulla pompa**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
+
 ## AquaWiz {#aquawiz}
 
 La scheda AquaWiz mostra le tue letture di alcalinità, e il pH se la tua unità lo riporta. Cora non può comandare un AquaWiz, quindi cambia le sue impostazioni nell'app AquaWiz.
@@ -204,6 +227,9 @@ Sotto le letture la scheda dice quando è stata misurata l'ultima (per esempio *
 La scheda mostra anche pompa e sonda del pH, e Cora ti avvisa quando la pompa segnala un guasto, oppure la sonda del pH si è guastata o sta per finire la sua vita. Vale per ogni AquaWiz, con o senza Cora Max. Quando un Cora Max legge l'unità ogni ora, la scheda mostra anche il livello del water box, e Cora ti avvisa quando resta basso o alto per oltre un'ora.
 
 Se la tua unità segue il suo contenitore, Cora ti avvisa quando l'integratore sta finendo, al livello di avviso impostato sul controller. Puoi comunque cambiarlo dalla sua regola nel [Centro avvisi](/help/mobile-alerts), e la tua modifica resta.
+
+Una regola o una scena può chiedere una lettura fresca con il passo **Leggi l'AquaWiz ora**. Legge al massimo una volta ogni 15 minuti per AquaWiz, e una regola eseguita prima salta la lettura.
+
 
 
 ## Cosa succede dopo che hai cambiato qualcosa {#what-happens-after-you-change-something}

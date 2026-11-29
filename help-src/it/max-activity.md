@@ -2,8 +2,8 @@
 title: Attività su Cora Max
 description: Controlla su Cora Max se un comando è davvero arrivato alla tua attrezzatura, chi o cosa l'ha chiesto e perché uno è stato rifiutato.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio *Risalita: 
 
 **Cosa l'ha chiesto.** Per esempio **Toccato su questo Cora**, **Voce su questo Cora**, **App Cora**, **Voce nell'app Cora**, **Regola di automazione** o **Inviato dal cloud**.
 
+
 **Che strada ha fatto.** **LAN** vuol dire che è passato sulla tua rete. **TRAMITE CLOUD** vuol dire che è passato da Cora Cloud. Se hai più di un Cora Max, la voce dice anche quale l'ha eseguito.
 
 ## I quattro esiti
@@ -35,6 +36,8 @@ La legenda in alto nella schermata li ripete.
 | **Nessun cambiamento** | Era già nello stato che hai chiesto |
 
 Sotto una voce **Rifiutato** o **Non confermato**, una riga dice perché, e cosa controllare prima di riprovare. Per esempio: *Nessun dispositivo ha risposto in tempo, quindi POTREBBE essere stato eseguito comunque. Controlla l'apparecchiatura prima di ripetere questo.*
+
+Un rabbocco a tempo di un ReefATO+ compare come **Rabbocco a tempo**. Se Cora Max non è riuscito a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, la voce lo dice e ti chiede di aprire Apex Fusion e rimettere la testa su Auto.
 
 ## Quando qualcosa non è successo
 

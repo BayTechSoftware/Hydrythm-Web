@@ -2,7 +2,7 @@
 title: Parameter Mapping and probes
 description: See every device's readings in one list, choose which parameter each reading shows as and which device drives it, and record probe calibration and cleaning.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ A leak sensor's alarm depends on its own name, so its row says *The leak alarm d
 A device that is waiting for a firmware update says *Changes here take effect after this device's firmware update.* Your choice is saved and applies once the update is installed.
 :::
 
+
 ## Choosing what a reading shows as {#shows-as}
 
 To change what a reading shows as:
@@ -82,6 +83,8 @@ Use **New parameter…** when a reading should not be mixed with another that ha
 ![The New parameter dialog](img/mobile-probes-new-parameter.webp "New parameter: the reading gets a parameter of its own, with the unit from the device.")
 
 The reading now feeds the new parameter. The name keeps the spelling you typed. If you type the name of a parameter you already have, the reading joins that one and its name isn't changed. No alert range is copied from another parameter.
+
+The new parameter shows up straight away when you add a widget to the dashboard, so you can pick it without waiting.
 
 ## Tests and lab results {#tests-and-lab-results}
 

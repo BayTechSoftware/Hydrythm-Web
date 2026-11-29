@@ -2,7 +2,7 @@
 title: Alertes et seuils
 description: Réglez la plage saine de chaque mesure, choisissez à quelle fréquence une alerte peut vous prévenir, et découvrez pourquoi un appareil "ne remonte plus de mesures".
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ Les valeurs par défaut ne sont qu’un point de départ. Un aquarium pauvre en 
 
 ## Ce qui déclenche une alerte {#what-triggers-an-alert}
 
-Une alerte se déclenche quand une mesure franchit un seuil. Cora vérifie chaque mesure à son arrivée, donc une seule mesure hors de votre plage suffit.
+Une alerte se déclenche quand une mesure franchit un seuil. Cora vérifie chaque mesure à son arrivée. Pour un appareil qui remonte des mesures en continu, comme un contrôleur ou une sonde, une nouvelle alerte demande deux mesures de suite hors de votre plage, du même côté : une mesure isolée n’en déclenche donc pas. Un test que vous saisissez, un résultat ICP ou une mesure AquaWiz compte tout de suite, car chacun est un test à part.
 
 Une règle de taux de variation surveille la vitesse à laquelle un paramètre bouge plutôt que sa position. Utilisez-la quand la vitesse d’un changement compte plus que le chiffre.
 
@@ -94,6 +94,8 @@ Un AquaWiz KH Controller déclenche le même type d’alerte, pour tout AquaWiz 
 
 Quand le supplément d’alcalinité s’épuise, l’alerte utilise le seuil réglé sur le contrôleur. Vous pouvez toujours le changer dans le Centre d’alertes. Un niveau de boîte à eau qui reste bas ou haut pendant plus d’une heure déclenche aussi une alerte, mais cela demande la lecture horaire par le Cora Max (voir [Contrôler l’équipement depuis Cora Max](/help/max-device-control#aquawiz-hourly)) : la lecture cloud d’AquaWiz toutes les 12 heures ne le transmet pas.
 
+Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, vous recevez une fois une notification critique, *« [Tête] : dose peut-être encore »*. Une bannière rouge sur la page de cette tête, sur le téléphone et sur Cora Max, vous dit d’ouvrir Apex Fusion et de remettre la tête sur Auto, et Cora continue d’essayer de l’arrêter. Une fois la tête vérifiée dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** sur la bannière et confirmez. Sur le téléphone, la demande passe par le Cora Max de l’aquarium, et le téléphone indique *« Cora Max a été invité à effacer l’avertissement. Il disparaît ici dès que Cora Max l’a fait. »*
+
 
 ## Un appareil ne remonte plus de mesures {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Le temps d’attente de Cora dépend de l’appareil :
 | Red Sea ReefBeat | Environ 30 minutes |
 | AquaWiz | Environ 25 heures, car AquaWiz ne laisse Cora lire son cloud que toutes les 12 heures |
 | Pompes Jecod | Trois lectures manquées d’affilée, à l’intervalle de lecture de la pompe (90 minutes avec les 30 par défaut) |
-| Prise Zigbee | N’est pas revenue 30 minutes après le redémarrage du hub. Donnez-lui un nom avec **Renommer** pour que l’alerte la nomme |
 
 Ce qu’il faut vérifier dépend de la façon dont Cora lit l’appareil.
 
@@ -146,10 +147,10 @@ Cora Mobile n’a pas de bouton Reporter sur une alerte active. Reporter se trou
 
 ## Effacer une alerte {#clearing-an-alert}
 
-Une alerte s’efface toute seule quand la mesure revient dans la plage. Il n’y a rien à fermer. Vous recevez alors une notification, par exemple *« Aquarium principal : Alcalinité revenue à la normale »*. Si le problème revient plus tard, vous recevez une nouvelle alerte.
+Une alerte s’efface toute seule quand la mesure est revenue dans la plage avec une petite marge, par exemple 0,05 pour le pH ou 0,2 °C (0,36 °F) pour la température. Une mesure posée juste sur la limite ne déclenche ainsi pas l’alerte puis ne l’efface pas en boucle. Il n’y a rien à fermer. Vous recevez alors une notification, par exemple *« Aquarium principal : Alcalinité revenue à la normale »*. Si le problème revient plus tard, vous recevez une nouvelle alerte.
 
-:::note Les pics brefs déclenchent aussi des alertes
-Une seule mesure hors plage suffit à déclencher une alerte, donc une sonde qui fait un pic en déclenchera une. Si une source n’est pas fiable, réétalonnez-la ou faites suivre au widget une autre source. N’élargissez pas le seuil.
+:::note Un pic isolé reste silencieux
+Un appareil qui remonte des mesures en continu a besoin de deux mesures de suite hors plage avant qu’une nouvelle alerte se déclenche : un pic isolé est donc ignoré. Une sonde qui continue à faire des pics en déclenchera une quand même. Si une source n’est pas fiable, réétalonnez-la ou faites suivre au widget une autre source. N’élargissez pas le seuil.
 :::
 
 Parfois la mesure est fausse et l’aquarium va bien, par exemple quand une sonde a besoin d’être étalonnée. Dans ce cas, corrigez la source. Si vous élargissez un seuil pour faire taire une mauvaise sonde, vous manquerez aussi le prochain vrai problème.

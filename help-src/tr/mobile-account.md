@@ -2,7 +2,7 @@
 title: Giriş yapma ve hesap kurtarma
 description: Giriş yapamıyor musunuz? Unuttuğunuz şifreyi sıfırlayın, e-posta adresinizi doğrulayın ya da düzeltin, adınızı değiştirin ve Cora Mobile'dan çıkış yapın.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Gördüğünüzle eşleşen durumdan başlayın.
 ## Giriş yöntemleri {#ways-to-sign-in}
 
 **E-posta adresi ve şifreyle** ya da **Apple ile devam et** veya **Google ile devam et** ile giriş yapabilirsiniz. Her seferinde aynı yöntemi kullanın.
+
+**Apple ile devam et** iPhone'da ve Android'de vardır. Android'de Apple oturum açma sayfasını bir tarayıcı sekmesinde açar, sekmeyi kapatmak yalnızca iptal eder. Android'de hesabınızı silmek Apple girişini de iptal eder.
 
 **Apple ile devam et**'i kullanıyorsanız, laboratuvar ve ICP sonuçları Cora hesabınıza ulaşabilsin diye Apple sorduğunda **E-postamı Paylaş**'ı seçin. Adresi zaten gizlemeyi seçtiyseniz gerçek adresinizi [Laboratuvar ve ICP e-postaları](/help/mobile-account#lab-and-icp-emails) altında ekleyin.
 

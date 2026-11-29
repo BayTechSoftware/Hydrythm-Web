@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -201,6 +202,7 @@
 <ol><li>En <strong>Mostrar esta lectura como</strong>, baja hasta el final y toca <strong>Nuevo parámetro…</strong>.</li><li>Escribe un <strong>Nombre</strong>. Cualquier nombre, por ejemplo <em>pH sump</em> o <em>pH 2</em>, de hasta 32 caracteres.</li><li>Toca <strong>Crear</strong>. <strong>Crear</strong> sigue en gris mientras el nombre esté vacío. <strong>Cancelar</strong> cierra la ventana y no cambia nada.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: El cuadro Nuevo parámetro"><img src="/help/img/mobile-probes-new-parameter.webp" alt="El cuadro Nuevo parámetro" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Nuevo parámetro: la lectura obtiene un parámetro propio, con la unidad que viene del dispositivo.</figcaption></figure>
 <p>La lectura alimenta ahora el nuevo parámetro. El nombre conserva la grafía que escribiste. Si escribes el nombre de un parámetro que ya tienes, la lectura se une a él y su nombre no se modifica. No se copia ningún rango de alerta de otro parámetro.</p>
+<p>El nuevo parámetro aparece enseguida cuando añades un widget al panel, así que puedes elegirlo sin esperar.</p>
 <h2 id="tests-and-lab-results">Pruebas y resultados de laboratorio</h2>
 <p>Los resultados de tus propias pruebas y tus resultados de ICP aparecen al final, en <strong>Pruebas y resultados de laboratorio</strong>. La sección empieza cerrada, porque solo un informe de ICP tiene decenas de elementos. Tócala para abrirla. Los resultados se agrupan en <strong>Resultados de ICP</strong> y <strong>Tus resultados de pruebas</strong>.</p>
 <p>Cada resultado se asigna a un parámetro igual que la lectura de un dispositivo. Toca uno para abrir <strong>Mostrar esta lectura como</strong> y elegir el parámetro con el que aparece, por ejemplo para mantener el pH de un kit de pruebas separado del de una sonda. Cora lo dice en la sección: los resultados nuevos siguen tu elección, y los anteriores se quedan donde están. Un resultado de prueba o de ICP nunca se descarta, así que <strong>No mostrar esta lectura</strong> no se ofrece para él.</p>
@@ -218,7 +220,7 @@
 <p>La vista del parámetro muestra entonces cuánto hace que se calibró esa sonda. El cuidado de las sondas también funciona bien como <a href="/es/help/mobile-maintenance">tarea de mantenimiento</a> periódica.</p>
 <aside class="cal cal-note"><p class="cal-t">Las fechas de calibración explican las diferencias</p><p>Cuando una sonda y un kit de pruebas no coinciden, mira cuándo calibraste la sonda por última vez. Casi siempre esa es la respuesta.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-schedules"><span>Anterior</span><b>Programar equipos</b></a><a class="pn-n" href="/es/help/mobile-consumables"><span>Siguiente</span><b>Consumibles y alertas de reposición</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-11-03.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -609,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -181,6 +182,7 @@
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Reef Buddy ekranı: bugünün günlük sağlık puanı, içgörüler ve Son ICP&#x27;nizden beri"><img src="/help/img/max-intelligence.webp" alt="Cora Max&#x27;te Reef Buddy ekranı: bugünün günlük sağlık puanı, içgörüler ve Son ICP&#x27;nizden beri" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Bugünün puanı ve özeti, içgörüler ve son ICP'nizden beri değişenler.</figcaption></figure>
 <p>Reef Buddy sayfası telefonunuzdakiyle aynıdır: bir başlık ve özet, <strong>Bugün bir bakışta</strong>, sonra her bulgu (içgörüler, değişen ölçümler ve günlük gözlem) Cora'nın ne gördüğünü, sayıları ve küçük bir grafiği içeren bir kart olarak gelir. Liste solda, seçilen kart sağdadır. Puanların ne anlama geldiği <a href="/tr/help/mobile-reef-buddy">Reef Buddy</a> sayfasında anlatılır.</p>
+<p>24 saatten uzun süredir sessiz olan bir prob, güncel bir değer olarak anlatılmaz. Cora bunu son ölçüm ve ne kadar önce olduğu olarak yazar, örneğin <em>son ölçüm 30 saat önce</em>.</p>
 <p>Bir test kaydettikten ya da bir ICP sonucu ekledikten sonra ekranda <strong>Bu özetten sonra yeni ölçümler var.</strong> yazısı ve bir <strong>Özeti güncelle</strong> düğmesi görünür. Özeti yeni sayılarla yeniden hazırlamak için ona dokunun. Günde bir kez çalışır. Sonrasında ekranda <em>Özeti günde bir kez güncelleyebilirsiniz. Sonraki güncelleme: yarın.</em> yazar.</p>
 <h3 id="bir-icgoruye-gore-hareket-etme">Bir içgörüye göre hareket etme</h3>
 <p>Sağda açmak için listedeki bir karta dokunun.</p>
@@ -207,7 +209,7 @@
 <p>Döngüdeki yeni bir akvaryumda ölçümleri burada alabilirsiniz. Döngü ekranındaki <strong>Bir test kaydet</strong>, telefonunuza uzanmadan amonyak, nitrit ve nitratı kaydeder.</p>
 <p>Bir <strong>sorun</strong> yolculuğu duvardaki ekranda yalnızca görüntülenir. Birini başlatmak, bir adımı tamamlamak, bir sonuç kaydetmek ve onu çözmek ya da kapatmak telefonunuzda yapılır. Ayrıntılar <a href="/tr/help/mobile-journeys">Rehberli yolculuklar</a> sayfasında.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/max-activity"><span>Önceki</span><b>Cora Max&#x27;te etkinlik</b></a><a class="pn-n" href="/tr/help/max-voice"><span>Sonraki</span><b>Cora ile konuşma</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-24.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -598,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

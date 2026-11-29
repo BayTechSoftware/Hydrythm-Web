@@ -2,8 +2,8 @@
 title: Reef Buddy e report
 description: Il briefing mattutino di Reef Buddy su Cora Max, il riscontro sulle osservazioni, la cura delle sonde, i risultati ICP, i report di salute e i grafici dello storico.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ Imposta l'orario e l'interruttore della lettura ad alta voce in **Impostazioni �
 ![La schermata di Reef Buddy su Cora Max, con il punteggio di salute di oggi, le osservazioni e Dal tuo ultimo ICP](img/max-intelligence.webp "Il punteggio e il riassunto di oggi, le osservazioni e cosa è cambiato dall'ultimo ICP.")
 
 La pagina Reef Buddy è la stessa del telefono: un titolo e un riepilogo, **Oggi in breve**, poi ogni riscontro (osservazioni, letture che si sono mosse e osservazione del giorno) come una scheda con ciò che Cora ha visto, i numeri e un piccolo grafico. L'elenco è a sinistra e la scheda scelta a destra. Il significato dei punteggi è spiegato in [Reef Buddy](/help/mobile-reef-buddy).
+
+Una sonda muta da più di 24 ore non viene presentata come valore attuale. Cora la scrive come l'ultima lettura e da quanto tempo risale, per esempio *ultima lettura 30 ore fa*.
 
 Dopo che registri un test o aggiungi un risultato ICP, la schermata mostra **Nuove misurazioni dopo questo briefing** e un pulsante **Aggiorna il briefing**. Toccalo per rifare il briefing con i numeri nuovi. Funziona una volta al giorno. Dopo, la schermata dice *Puoi aggiornare il briefing una volta al giorno. Prossimo aggiornamento: domani.*
 

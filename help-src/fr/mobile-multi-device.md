@@ -2,7 +2,7 @@
 title: Plus d’un appareil Cora
 description: Avec plusieurs appareils Cora, choisissez lequel répond à votre voix et lequel interroge chaque aquarium, et voyez ce qui fonctionne loin de chez vous.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Voici ce que cela signifie pour vous.
 
 - **Les mesures et l’historique** sont toujours là, où que vous soyez. Ils sont déjà stockés dans Cora Cloud.
 - **La commande de l’équipement** fonctionne aussi loin de chez vous, tant qu’un Cora Max à l’aquarium est en ligne et peut joindre cet équipement. Cela couvre par exemple commander une prise, lancer un nourrissage, doser avec une tête ou mettre une pompe en pause. Si aucun Cora Max ne peut le joindre, la commande ne passe pas.
+- Chaque ligne d’appareil de l’onglet **Appareils** indique si vous pouvez le commander à distance : **Contrôle à distance : prêt**, ou **Contrôle à distance : indisponible** avec la raison, par exemple qu’aucun appareil Cora de ce bac ne l’exécute en ce moment, ou que l’appareil Cora qui l’exécute ne s’est pas manifesté depuis un moment.
+- **Remplir** une tête DŌS, ainsi que **Pause** et **Reprendre**, fonctionnent aussi hors du réseau de votre Apex. Ils passent par le Cora Max de l’aquarium. La carte indique *« Cora Max a répondu pour la dernière fois à {time}. »* Si c’était il y a un moment, elle ajoute qu’un changement envoyé maintenant pourrait attendre ou être annulé.
 - **Les réglages propres d’un appareil** (ses réglages natifs, pas ses mesures) demandent parfois un téléphone sur le *même* réseau que l’appareil. Un Cora Max à l’aquarium ne suffit pas pour ceux-là. La page de cet appareil indique quand c’est le cas.
 
 Deux messages vous disent qu’une commande n’est pas passée proprement.

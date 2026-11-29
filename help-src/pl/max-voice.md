@@ -2,8 +2,8 @@
 title: Rozmowa z Corą
 description: Korzystaj z głosu i „Hey Cora” na Cora Max, sprawdź, co można zrobić głosem, jak działa udostępnianie danych AI i limit miesięczny oraz co robić, gdy Cora nie odpowiada.
 section: Cora Max
-reviewed: 2026-10-18
-order: 13
+reviewed: 2026-11-29
+order: 14
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -62,11 +62,14 @@ Przy pytaniach uzupełniających nie musisz się powtarzać. Po pytaniu o akwari
 - Napisać w dzienniku: *„Zapisz podmianę dwudziestu litrów wody.”* *„Zapisz dodatkowe karmienie mysis.”* *„Zapisz pominięcie porannego karmienia.”*
 - Sterować sprzętem Red Sea: podać dawkę z głowicy ReefDose, zmienić jej dawkę dzienną, uruchomić napełnianie ReefATO+, przesunąć ReefMat albo ustawić prędkość pompy ReefRun.
 - Sterować pompami Jecod.
+- Wyłączyć gniazdo Apex, pompę Jecod albo pompę Red Sea na określony czas: *„Wyłącz pompę powrotną na 20 minut.”* Włącza się sama po 1 do 120 minutach.
+- Dolać wodę z ReefATO+ na 1 do 60 sekund: *„Dolej wodę na 20 sekund.”* Cora Max zatrzymuje pompę, gdy czas minie.
 - Uruchomić automatyzację lub scenę po nazwie, tak jak Cora Assistant w telefonie: *"Uruchom scenę podmiana wody."*
 
 ## Czego Cora nie może zrobić głosem na Cora Max
 
 - Dozować z głowicy Neptune DŌS. Użyj strony urządzenia na Cora Max.
+- Włączyć lub wyłączyć automatyzację albo scenę, odczytać teraz AquaWiz albo powiedzieć, że pojemnik DŌS napełniono. Poproś o to Cora Assistant w telefonie.
 - Zmienić własnych ustawień Cora Max, dodać urządzeń ani edytować panelu.
 
 Cora Assistant w telefonie potrafi niektóre z tych rzeczy. Więcej w [Pytaniach do Cory](/help/mobile-assistant#what-cora-can-change).
@@ -75,6 +78,7 @@ Cora Assistant w telefonie potrafi niektóre z tych rzeczy. Więcej w [Pytaniach
 ## Otwieranie ekranu z odpowiedzi {#help-answers}
 
 Gdy pytasz, jak coś zrobić, Cora odpowiada na podstawie Pomocy. Jeśli odpowiedź dotyczy ekranu Cora Max, karta głosowa pokazuje jego tytuł i **Otwórz ten ekran**. Dotknij, żeby tam przejść. Pojawia się tylko wtedy, gdy jest ekran do otwarcia. Cora Max nie ma przeglądarki, więc nie ma linku do strony internetowej.
+
 
 ## Potwierdzenia
 

@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -177,7 +178,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Ein Dashboard in Cora Mobile"><img src="/help/img/mobile-dashboard.webp" alt="Ein Dashboard in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Die Beckenkopfzeile und die Reef Buddy-Karte, dann Anzeigen, Werte, Diagramme und Gerätekacheln.</figcaption></figure>
 <h2 id="the-tank-header">Die Beckenkopfzeile</h2>
 <p>Jedes Dashboard beginnt mit:</p>
-<ul><li>Dem Beckennamen, mit einem kleinen Zeichen daneben. Tippe auf den Namen, um das Becken umzubenennen. Mehr tut er nicht.</li><li><strong>Füttern</strong>, nur bei einem Becken mit Neptune™ Apex. Es öffnet <strong>Fütterungsmodus</strong> mit den Zyklen <strong>Feed A</strong> bis <strong>Feed D</strong> deines Apex. Dein Apex entscheidet, was pausiert und wann es zurückkommt, so wie du es dort eingerichtet hast. Während ein Zyklus läuft, zeigt die Taste, welcher es ist, zum Beispiel <strong>Feed A</strong>. Tippe darauf und wähl <strong>Fütterung abbrechen</strong>, um ihn vorzeitig zu beenden. Unterwegs schickt ein Cora Max am Becken den Befehl für dich.</li><li>Dem Zeitungssymbol, das das neueste <strong>Reef Buddy</strong>-Briefing öffnet.</li><li>Dem Teilen-Symbol, das einen Schnappschuss des Beckens macht. Siehe <a href="/de/help/mobile-sharing">Dein Becken teilen</a>.</li><li>Dem Lineal, das <strong>Einheiten</strong> für dieses Becken öffnet. Siehe <a href="/de/help/mobile-tank-profile#units">Dein Beckenprofil</a>.</li><li>Dem Stift rechts, der <a href="/de/help/mobile-tank-profile">das Beckenprofil</a> öffnet.</li></ul>
+<ul><li>Dem Beckennamen, mit einem kleinen Zeichen daneben. Tippe auf den Namen, um das Becken umzubenennen. Mehr tut er nicht.</li><li><strong>Füttern</strong>, nur bei einem Becken mit Neptune™ Apex. Es öffnet <strong>Fütterungsmodus</strong> mit den Zyklen <strong>Feed A</strong> bis <strong>Feed D</strong> deines Apex. Dein Apex entscheidet, was pausiert und wann es zurückkommt, so wie du es dort eingerichtet hast. Während ein Zyklus läuft, zeigt die Taste, welcher es ist, zum Beispiel <strong>Feed A</strong>. Tippe darauf und wähl <strong>Fütterung abbrechen</strong>, um ihn vorzeitig zu beenden. Unterwegs schickt ein Cora Max am Becken den Befehl für dich.</li><li><strong>Läuft gerade</strong>, ein kleines Etikett, das erscheint, solange etwas läuft, etwa ein Futtermodus, eine Szene oder eine Dosierung. Tippe darauf für eine Karte mit einer Zeile pro laufender Sache und ihrer Uhr, und mit einem Knopf <strong>Stopp</strong>, wo Cora diese Art von Sache stoppen kann. Danach steht in der Zeile <strong>Gestoppt</strong> oder <strong>Nicht bestätigt</strong>, wenn das Gerät es nicht bestätigt hat. Ein Futtermodus, der außerhalb von Cora gestartet wurde, zeigt kein Etikett.</li><li>Dem Zeitungssymbol, das das neueste <strong>Reef Buddy</strong>-Briefing öffnet.</li><li>Dem Teilen-Symbol, das einen Schnappschuss des Beckens macht. Siehe <a href="/de/help/mobile-sharing">Dein Becken teilen</a>.</li><li>Dem Lineal, das <strong>Einheiten</strong> für dieses Becken öffnet. Siehe <a href="/de/help/mobile-tank-profile#units">Dein Beckenprofil</a>.</li><li>Dem Stift rechts, der <a href="/de/help/mobile-tank-profile">das Beckenprofil</a> öffnet.</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Drei Bedienelemente, die sich ähneln</p><p>Der Beckenname benennt das Becken um. Der Stift rechts öffnet das <strong>Profil</strong> des Beckens. Um das Dashboard selbst zu bearbeiten, tippe auf <strong>Dashboard bearbeiten</strong> direkt unter den Widgets.</p></aside>
 <p>Hast du mehr als ein Becken, wisch zur Seite, um zwischen ihnen zu wechseln. Siehe <a href="/de/help/mobile-tanks">Deine Becken verwalten</a>.</p>
 <h2 id="the-reef-buddy-card">Die Reef Buddy-Karte</h2>
@@ -213,7 +214,7 @@
 <p>Ein alter Messwert verschwindet nicht, nur weil er älter ist als das Diagrammfenster. Er bleibt mit seinem Alter auf dem Widget, ein veralteter Wert sieht also veraltet aus und nicht fehlend.</p>
 <p>Für alles andere siehe <a href="/de/help/troubleshooting#a-widget-shows-no-value">Problembehebung</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-account"><span>Zurück</span><b>Anmelden und Konto wiederherstellen</b></a><a class="pn-n" href="/de/help/mobile-metric-detail"><span>Weiter</span><b>Einen Wasserwert genauer ansehen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-10-18.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -604,7 +605,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

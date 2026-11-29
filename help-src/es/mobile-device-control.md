@@ -2,7 +2,7 @@
 title: Controlar tus equipos
 description: Abre la página de un dispositivo para ver su estado en directo y manejar tomas, bombas, cabezales de dosificación y analizadores, marca a marca.
 section: Cora Mobile
-reviewed: 2026-11-01
+reviewed: 2026-11-29
 order: 13
 group: Equipment
 twin: max-device-control
@@ -35,6 +35,10 @@ Cada resultado queda registrado en [Actividad](/help/mobile-activity), junto con
 
 Sin un Cora Max en el acuario, los equipos Neptune Apex, Red Sea y Jecod solo funcionan en local: tu teléfono tiene que estar en la misma red (o al alcance del Bluetooth) para enviar una orden. Con un Cora Max en el acuario, Cora Mobile la envía a través de ese Cora Max, incluso cuando estás fuera de casa.
 
+## En curso {#running-now}
+
+Mientras algo está en marcha, en la cabecera del panel aparece una píldora **En curso**: un modo de alimentación, una escena temporizada o una dosis. Tócala para abrir una hoja con una fila por cada tarea en marcha y su reloj. Donde Cora sabe detener ese tipo de tarea, la fila tiene un botón **Detener**. Al tocarlo pasa a **Detenido**, o a **Sin confirmar** en naranja si el dispositivo no lo confirmó. Una alimentación iniciada fuera de Cora no muestra la píldora.
+
 ## Neptune Apex {#neptune-apex}
 
 ![La página de un Apex en Cora Mobile, con su estado, sus módulos Trident y DŌS, Asignación de parámetros y el acuario al que sirve](img/mobile-apex.webp "La página del Apex: Estado, Módulos, Asignación de parámetros y Acuarios.")
@@ -45,6 +49,7 @@ La página del Apex muestra el estado del controlador, y después **Módulos**, 
 - **Asignación de parámetros** es donde eliges qué alimenta cada sonda. Las sondas llegan a Cora como fuentes, y puedes ponerlas en un panel. Consulta [Asignación de parámetros y sondas](/help/mobile-probes).
 - **Acuarios** muestra a qué acuarios sirve el Apex. Toca **Cambiar** para editarlos.
 - Las **tomas** se cambian entre **Auto**, **Apagado** y **Encendido** desde un widget **Toma** del panel. Auto devuelve el control a la programación de tu Apex. Consulta [Referencia de widgets](/help/mobile-widgets#outlet).
+- **Apagado N min.** En la hoja de un enchufe, **Apagar 30 min** apaga el enchufe al instante, y Cora lo vuelve a encender cuando se acaba el tiempo. Elige 1, 5, 10, 15, 20, 30, 45, 60, 90 o 120 minutos con **Más corto** y **Más largo**. Cora dice *Apagado. Cora lo enciende de nuevo en 30 min.* Si no pudo poner el temporizador, o si no hay ningún Cora Max en línea que pueda volver a encender el enchufe, lo dice, y lo enciendes tú. El botón no se ofrece cuando el enchufe ya está apagado, y cualquier orden posterior al enchufe cancela el temporizador.
 
 Tu Apex sigue con su propia programación. Cora solo cambia una toma cuando se lo pides.
 
@@ -82,6 +87,12 @@ Cora no dosifica a mano con un cabezal hasta que el cabezal se haya medido. **Me
 La unidad no tiene sensor de nivel y no se para sola. Fija una alerta de reposición para cada cabezal en **Alertas** en la página del DŌS, para que Cora te avise antes de que el recipiente se vacíe. Consulta [Alertas de dosificadoras](#doser-alerts).
 :::
 
+### Si un cabezal podría seguir dosificando {#dos-held-head}
+
+Tras una dosis manual, Cora Max detiene el cabezal y comprueba que se haya detenido. Si no puede confirmarlo, un aviso rojo lo dice: *Cora no pudo confirmar que Yodo se detuviera tras una dosis manual, así que puede que siga dosificando. Abre Apex Fusion ahora y vuelve a poner el cabezal en Auto. Cora sigue intentando detenerlo.* También recibes una sola notificación crítica, *Yodo: puede que siga dosificando*. Abre Apex Fusion y vuelve a poner el cabezal en Auto. Cuando ya no esté en Manual On, borra el aviso con el botón del aviso y confirma **¿Borrar el aviso de Yodo?** Cora deja entonces de intentarlo, y no se envía nada al Apex. En el teléfono la petición pasa por el Cora Max del acuario: *Se pidió a Cora Max que borre el aviso. Desaparece aquí en cuanto Cora Max lo haya hecho.*
+
+Fuera de la red del Apex, **Rellenar** y **Pausar** o **Reanudar** también pasan por el Cora Max del acuario, y Cora relee el resultado. Al lado ves *Cora Max respondió por última vez a las 14:05.* Si es antiguo, añade *Puede que no responda ahora, así que un cambio enviado ahora podría esperar o cancelarse.*
+
 ### Para qué se usa cada cabezal {#dos-head-use}
 
 Dale a cada cabezal un **tipo de uso** para que Cora sepa qué hace y hable de él correctamente. Las opciones son **Suplemento**, **Cambio de agua: entrada de agua salada nueva**, **Cambio de agua: salida de agua vieja**, **Kalkwasser**, **Reactor de calcio**, **Alimento**, **Relleno** y **Otro**. Fíjalo en **Usado para** en los ajustes del cabezal.
@@ -113,6 +124,8 @@ Cuando estás fuera de la red de la unidad, Cora Mobile envía las órdenes de R
 
 Para cada cabezal puedes fijar la **Dosis por día** y lo **Restante en la botella**, hacer **Dosificar ahora** y **Activar horario**. Las alertas de reposición se fijan por cabezal con la campana, como se explica en [Alertas de dosificadoras](#doser-alerts).
 
+Cada cabezal tiene una **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar en un día las automatizaciones, el Asistente, la voz y la dosis diaria que fijes. Toca la casilla **Dosis diaria máxima**, escribe los mL por día (más de 0, hasta 10.000) y guarda, o toca **Usar el valor predeterminado**. Por encima del límite Cora dice *40 mL supera la dosis diaria máxima de 30 mL de este cabezal. Sube primero la dosis diaria máxima en los ajustes de este cabezal.* Un Neptune DŌS conserva su propio **Límite diario para automatizaciones y el asistente**, de 10 mL para empezar.
+
 La sección **Dosificación** muestra las **Próximas dosis**, lo que ha dosificado hoy cada cabezal (**Dosificado hoy hasta ahora**) y **Dosificado por cabezal** en los **Últimos 7 días** o en **Total**. Cora lo lee mientras un Cora Max o tu teléfono está en tu red doméstica.
 
 
@@ -129,6 +142,12 @@ La página de ReefMat muestra cuánto rollo queda, en días y metros. Toca **Ava
 ## ReefATO+ {#reefato}
 
 La página de ReefATO+ muestra el nivel del depósito y las reposiciones recientes. Fija una alerta del depósito con la campana. Cora calcula cuántos días le quedan al depósito según el uso reciente de la reposición, y también puedes preguntárselo al Asistente.
+
+### Relleno temporizado {#reefato-timed}
+
+Junto a **Iniciar reposición** y **Detener reposición** hay una reposición temporizada. Elige de 1 a 60 segundos (10 para empezar) y toca **Rellenar 10 segundos**. Cora pregunta **¿Iniciar un relleno temporizado?**: *El agua de ósmosis entra en el acuario durante 10 segundos y luego Cora Max para la bomba.* Después dice *Rellenando durante 10 segundos. Cora Max para la bomba cuando se acaba el tiempo.* Un relleno temporizado siempre pasa por el Cora Max del acuario y por internet, así que tiene que haber uno en línea. Si no lo hay, Cora dice *El relleno temporizado pasa por internet y Cora no pudo conectarse. No se inició nada.* Mientras uno está en marcha, un segundo dice *Ya hay un relleno temporizado en marcha en este ReefATO+. No se inició nada nuevo.* La actividad muestra **Relleno temporizado**.
+
+La página también lista cada lectura que informa la unidad, y cada una se puede usar en una regla. La lectura bruta de fuga se llama **Valor bruto del sensor de fugas del ATO** y no se trata como un sensor de fugas.
 
 ## Cuando una unidad Red Sea se detiene sola {#red-sea-stops}
 
@@ -187,6 +206,10 @@ Una bomba Bluetooth tiene que estar al alcance de tu teléfono para empezar una 
 
 **Comprobaciones de fallos** fija cada cuánto vuelve a leer Cora la bomba para poder avisarte de un fallo, como una bomba atascada o una que funciona en seco. Si lo pones en desactivado, esos avisos se detienen para esa bomba. Las comprobaciones de fallos necesitan un Cora Max en el acuario. Tu elección se guarda y las comprobaciones empiezan cuando se añade uno. **Usar esto para todas las bombas de este acuario** copia el ajuste a todas ellas.
 
+### Funcionar en oposición a otra bomba {#jecod-anti-sync}
+
+En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Guardar en la bomba**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
+
 ## AquaWiz {#aquawiz}
 
 La tarjeta de AquaWiz muestra tus lecturas de alcalinidad, y el pH si tu unidad lo informa. Cora no puede controlar un AquaWiz, así que cambia sus ajustes en la app de AquaWiz.
@@ -204,6 +227,9 @@ Debajo de las lecturas, la tarjeta dice cuándo se midió la última (por ejempl
 La tarjeta también muestra la bomba y la sonda de pH, y Cora te avisa cuando la bomba informa de un fallo, o la sonda de pH ha fallado o está cerca del final de su vida. Esto vale para cualquier AquaWiz, con o sin Cora Max. Cuando un Cora Max lee la unidad cada hora, la tarjeta muestra además el nivel de la caja de agua, y Cora te avisa cuando se queda bajo o alto más de una hora.
 
 Si tu unidad sigue su recipiente, Cora te avisa cuando el suplemento se está acabando, en el nivel de aviso que fijaste en el controlador. Aún puedes cambiarlo desde su regla en el [Centro de alertas](/help/mobile-alerts), y tu cambio se conserva.
+
+Una regla o escena puede pedir una lectura nueva con el paso **Leer el AquaWiz ahora**. Lee como máximo una vez cada 15 minutos por AquaWiz, y una regla que se ejecute antes omite la lectura.
+
 
 
 ## Qué pasa después de cambiar algo {#what-happens-after-you-change-something}

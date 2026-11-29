@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -194,14 +195,14 @@
 <h2 id="what-works-away-from-home">Co działa poza domem</h2>
 <p>Gdy jesteś poza siecią Wi-Fi akwarium, telefon nie łączy się ze sprzętem bezpośrednio. Polecenie trafia do Cora Cloud, która przekazuje je do Cora Max przy akwarium. To ten Cora Max łączy się ze sprzętem.</p>
 <p>Co to dla Ciebie oznacza:</p>
-<ul><li><strong>Odczyty i historia</strong> są zawsze dostępne, gdziekolwiek jesteś. Są już zapisane w Cora Cloud.</li><li><strong>Sterowanie sprzętem</strong> działa też poza domem, jeśli Cora Max przy akwarium jest online i może połączyć się z tym sprzętem. Dotyczy to na przykład przełączenia gniazda, uruchomienia karmienia, dawki z głowicy albo wstrzymania pompy. Jeśli żaden Cora Max nie może się z nim połączyć, polecenie nie dotrze.</li><li><strong>Własne ustawienia urządzenia</strong> (jego natywne ustawienia, a nie odczyty) czasem wymagają telefonu w <em>tej samej</em> sieci co urządzenie. Cora Max przy akwarium wtedy nie wystarczy. Strona tego urządzenia mówi, kiedy tak jest.</li></ul>
+<ul><li><strong>Odczyty i historia</strong> są zawsze dostępne, gdziekolwiek jesteś. Są już zapisane w Cora Cloud.</li><li><strong>Sterowanie sprzętem</strong> działa też poza domem, jeśli Cora Max przy akwarium jest online i może połączyć się z tym sprzętem. Dotyczy to na przykład przełączenia gniazda, uruchomienia karmienia, dawki z głowicy albo wstrzymania pompy. Jeśli żaden Cora Max nie może się z nim połączyć, polecenie nie dotrze.</li><li>Każdy wiersz urządzenia na karcie <strong>Urządzenia</strong> mówi, czy możesz sterować nim z daleka: <strong>Sterowanie zdalne: gotowe</strong> albo <strong>Sterowanie zdalne: niedostępne</strong> z powodem, na przykład że żadne urządzenie Cora przy tym zbiorniku nie obsługuje go teraz albo że urządzenie Cora, które to obsługuje, od jakiegoś czasu się nie zgłasza.</li><li><strong>Napełnij</strong> głowicy DŌS oraz <strong>Wstrzymaj</strong> i <strong>Wznów</strong> działają też poza siecią Twojego Apex. Idą przez Cora Max akwarium. Karta mówi <em>„Cora Max ostatnio odpowiedział o {time}.”</em> Jeśli było to dawno, dodaje, że zmiana wysłana teraz może poczekać lub zostać anulowana.</li><li><strong>Własne ustawienia urządzenia</strong> (jego natywne ustawienia, a nie odczyty) czasem wymagają telefonu w <em>tej samej</em> sieci co urządzenie. Cora Max przy akwarium wtedy nie wystarczy. Strona tego urządzenia mówi, kiedy tak jest.</li></ul>
 <p>Dwa komunikaty mówią, że polecenie nie przeszło bez problemu.</p>
 <ul><li><strong>„Nic nie zostało wysłane”</strong> oznacza, że polecenie nigdy nie wyszło z telefonu albo żaden Cora Max przy akwarium nie mógł go przyjąć. Nic się nie wykonało. Zobaczysz to, gdy Główne Cora Max akwarium jest offline, a żadne inne urządzenie przy tym akwarium nie może go zastąpić.</li><li><strong>„Mogło już zostać wykonane”</strong> oznacza, że polecenie wyszło, ale żaden Cora Max nie potwierdził go na czas. Cora naprawdę nie wie, czy się wykonało. Sprawdź sam sprzęt, zanim spróbujesz ponownie, żeby nie wysłać polecenia dwa razy.</li></ul>
 <p>Jeśli któryś z tych komunikatów się powtarza, sprawdź, czy Cora Max przy akwarium jest online. Możesz też ustawić <strong>Główne Cora Max</strong> na <strong>Każde aktywne (automatycznie)</strong>, żeby polecenie mogło przejąć każde urządzenie online. Wszystkie możliwe wyniki polecenia wymienia <a href="/pl/help/mobile-device-control">Sterowanie sprzętem</a>.</p>
 <h2 id="gdzie-widac-stan-kazdego-urzadzenia">Gdzie widać stan każdego urządzenia</h2>
 <p>Cora Max pokazuje stan odpytywania każdego akwarium w <strong>Ustawienia → Ustawienia Cora Max → Stan</strong>. Więcej w <a href="/pl/help/max-devices">Urządzeniach i ich stanie</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-settings"><span>Poprzedni</span><b>Ustawienia Cora Mobile</b></a><a class="pn-n" href="/pl/help/mobile-plans"><span>Następny</span><b>Plany i subskrypcje</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-10-13.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -592,7 +593,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

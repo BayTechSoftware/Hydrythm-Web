@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -177,7 +178,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: Una dashboard di Cora Mobile"><img src="/help/img/mobile-dashboard.webp" alt="Una dashboard di Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>L'intestazione della vasca e la scheda di Reef Buddy, poi indicatori, valori, grafici e riquadri dei dispositivi.</figcaption></figure>
 <h2 id="the-tank-header">L'intestazione della vasca</h2>
 <p>Ogni dashboard comincia con:</p>
-<ul><li>Il nome della vasca, con un piccolo simbolo accanto. Tocca il nome per rinominare la vasca. Fa solo questo.</li><li><strong>Alimenta</strong>, solo su una vasca con un Neptune™ Apex. Apre la <strong>Modalità alimentazione</strong> con i cicli da <strong>Alimentazione A</strong> ad <strong>Alimentazione D</strong> del tuo Apex. È il tuo Apex a decidere cosa si mette in pausa e quando riparte, come l'hai impostato lì. Mentre un ciclo è in corso, il pulsante mostra quale, per esempio <strong>Alimentazione A</strong>. Toccalo e scegli <strong>Annulla alimentazione</strong> per terminarlo prima. Lontano da casa, un Cora Max nella vasca invia il comando per te.</li><li>L'icona del giornale, che apre l'ultimo briefing di <strong>Reef Buddy</strong>.</li><li>L'icona di condivisione, che crea un'istantanea della vasca. Vedi <a href="/it/help/mobile-sharing">Condividere la tua vasca</a>.</li><li>Il righello, che apre <strong>Unità</strong> per questa vasca. Vedi <a href="/it/help/mobile-tank-profile#units">Il profilo della vasca</a>.</li><li>La matita a destra, che apre il <a href="/it/help/mobile-tank-profile">profilo della vasca</a>.</li></ul>
+<ul><li>Il nome della vasca, con un piccolo simbolo accanto. Tocca il nome per rinominare la vasca. Fa solo questo.</li><li><strong>Alimenta</strong>, solo su una vasca con un Neptune™ Apex. Apre la <strong>Modalità alimentazione</strong> con i cicli da <strong>Alimentazione A</strong> ad <strong>Alimentazione D</strong> del tuo Apex. È il tuo Apex a decidere cosa si mette in pausa e quando riparte, come l'hai impostato lì. Mentre un ciclo è in corso, il pulsante mostra quale, per esempio <strong>Alimentazione A</strong>. Toccalo e scegli <strong>Annulla alimentazione</strong> per terminarlo prima. Lontano da casa, un Cora Max nella vasca invia il comando per te.</li><li><strong>In corso</strong>, una piccola etichetta che compare mentre qualcosa è in funzione, come una modalità pasto, una scena o un dosaggio. Toccala per una scheda con una riga per ogni cosa in corso e il suo timer, e un pulsante <strong>Ferma</strong> dove Cora può fermare quel tipo di cosa. Dopo la riga dice <strong>Fermato</strong>, oppure <strong>Non confermato</strong> se il dispositivo non lo ha confermato. Un pasto avviato fuori da Cora non mostra l'etichetta.</li><li>L'icona del giornale, che apre l'ultimo briefing di <strong>Reef Buddy</strong>.</li><li>L'icona di condivisione, che crea un'istantanea della vasca. Vedi <a href="/it/help/mobile-sharing">Condividere la tua vasca</a>.</li><li>Il righello, che apre <strong>Unità</strong> per questa vasca. Vedi <a href="/it/help/mobile-tank-profile#units">Il profilo della vasca</a>.</li><li>La matita a destra, che apre il <a href="/it/help/mobile-tank-profile">profilo della vasca</a>.</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Tre comandi che si somigliano</p><p>Il nome della vasca rinomina la vasca. La matita a destra apre il <strong>profilo</strong> della vasca. Per modificare la dashboard stessa, tocca <strong>Modifica dashboard</strong> subito sotto i widget.</p></aside>
 <p>Se hai più di una vasca, scorri di lato per passare dall'una all'altra. Vedi <a href="/it/help/mobile-tanks">Gestire le tue vasche</a>.</p>
 <h2 id="the-reef-buddy-card">La scheda di Reef Buddy</h2>
@@ -213,7 +214,7 @@
 <p>Una lettura vecchia non sparisce solo perché è più vecchia del periodo del grafico. Resta sul widget con la sua età, così un valore vecchio sembra vecchio e non sembra mancante.</p>
 <p>Per tutto il resto, vedi <a href="/it/help/troubleshooting#a-widget-shows-no-value">Risoluzione dei problemi</a>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-account"><span>Precedente</span><b>Accesso e recupero dell&#x27;account</b></a><a class="pn-n" href="/it/help/mobile-metric-detail"><span>Successivo</span><b>Approfondire un parametro</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-10-18.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -604,7 +605,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

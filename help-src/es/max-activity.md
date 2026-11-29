@@ -2,8 +2,8 @@
 title: Actividad en Cora Max
 description: Comprueba en Cora Max si una orden llegó de verdad a tu equipo, quién o qué la pidió y por qué se rechazó.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, 
 
 **Quién lo pidió.** Por ejemplo **Tocado en este Cora**, **Voz en este Cora**, **App de Cora**, **Voz en la app de Cora**, **Regla de automatización** o **Enviado desde la nube**.
 
+
 **Por dónde fue.** **LAN** significa que fue por tu propia red. **VÍA LA NUBE** significa que pasó por Cora Cloud. Si tienes más de un Cora Max, la entrada también dice cuál la ejecutó.
 
 ## Los cuatro resultados
@@ -35,6 +36,8 @@ La leyenda de la parte superior de la pantalla los repite.
 | **Sin cambios** | Ya estaba como lo pediste |
 
 Debajo de una entrada **Rechazado** o **Sin confirmar**, una línea explica por qué y qué revisar antes de volver a intentarlo. Por ejemplo: *Ningún dispositivo respondió a tiempo, así que PUEDE que se haya ejecutado. Comprueba el equipo antes de repetirlo.*
+
+Un relleno temporizado de un ReefATO+ aparece como **Relleno temporizado**. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, la entrada lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.
 
 ## Cuando algo no ha pasado
 

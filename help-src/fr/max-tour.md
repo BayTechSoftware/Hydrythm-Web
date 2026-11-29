@@ -2,7 +2,7 @@
 title: L’écran d’accueil de Cora Max
 description: Ce que signifient la barre du haut, l’étiquette d’état, les alertes, le menu de l’aquarium et le tableau de bord de Cora Max, et comment changer d’aquarium.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Chaque widget avec un paramètre mesuré affiche son **âge** et sa **source**, 
 ### Quand l’écran est atténué {#when-the-screen-is-dimmed}
 
 Après le délai **Atténuer après** sans contact, l’écran s’atténue. Votre premier appui ne fait que le réveiller, pour qu’il ne puisse pas actionner une commande par accident. Touchez à nouveau pour utiliser l’écran.
+
+### En cours {#running-now}
+
+Tant que quelque chose tourne, une pastille **En cours** s’affiche dans la barre du haut. Ce peut être un mode nourrissage, une scène, un dosage, un téléchargement de mise à jour ou un calibrage. Touchez-la pour une carte avec une ligne par élément en cours et son chrono. Là où Cora Max peut arrêter ce type d’élément, la ligne a **Arrêter**, et **Ouvrir la page** mène à la page de l’appareil. Après **Arrêter**, la ligne indique **Arrêté**, ou **Non confirmé** si l’appareil ne l’a pas confirmé. S’il y a plus d’éléments que de place, la carte se termine par **2 autres en cours** (ou le nombre voulu). Un nourrissage lancé en dehors de Cora n’affiche pas de pastille.
+
+### Animations {#animations}
+
+L’ampleur des mouvements de l’écran est un réglage. Ouvrez **Paramètres → Paramètres Cora Max** et, sous **AFFICHAGE**, choisissez pour **Animations** **Auto**, **Complètes**, **Réduites** ou **Désactivées**. Un Cora Max qui n’a pas été réglé démarre sur **Désactivées**, ce qui ménage son processeur. **Réduites** n’affiche que de courts fondus. **Auto** démarre selon la mesure et ne descend qu’à **Désactivées** si l’écran peine. Si le réglage Android **Supprimer les animations** est activé, rien ne bouge, quel que soit votre choix ici. Le choix ne vaut que pour ce Cora Max.
 
 ## Le menu de l’aquarium {#the-tank-menu}
 

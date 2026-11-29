@@ -2,12 +2,12 @@
 title: Collegare la tua attrezzatura
 description: Come collegare a Cora un'unità Neptune Apex, Red Sea ReefBeat, Jecod o AquaWiz, usarla senza Cora Max e risolvere una connessione che si interrompe.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 12
 group: Equipment
 ---
 
-Questa pagina mostra come collegare a Cora ogni marca di attrezzatura e cosa serve a ogni collegamento. Iniziano tutti allo stesso modo: **Dispositivi → Aggiungi dispositivo**, poi scegli la marca.
+Questa pagina mostra come collegare a Cora ogni marca di attrezzatura e cosa serve a ogni collegamento. Iniziano tutti allo stesso modo: **Dispositivi → Aggiungi dispositivo**, poi scegli **Prodotti Cora** o **Altre marche**, e poi la marca.
 
 ![L'elenco delle marche in Aggiungi dispositivo](img/mobile-add-device-brands.webp "L'elenco delle marche.")
 

@@ -2,7 +2,7 @@
 title: Sıkça sorulan sorular
 description: Neye ihtiyacınız olduğu, Cora Max, Cora'yı evden uzaktayken kullanma, ekipman, uyarılar, Reef Buddy, diller, planlar ve verileriniz hakkında kısa yanıtlar.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora onu değerlendirmiyor: onun için uyarı kapalı, aralığı yok ya da öl�
 ### Geceleri bildirimleri durdurabilir miyim? {#can-i-stop-notifications-at-night}
 
 Cora Mobile'ın kendine ait sessiz saatleri yoktur. Telefonunuzun Odak ya da Rahatsız Etmeyin modunu kullanın ve acil uyarıları yine de istiyorsanız Cora'ya izin verin. Cora Max'te **Gece karartması** ekranı geceleri karartır ve **Ayarlar → Cora Max Ayarları** içinde **SES VE KONUŞMA** altından **Uyarı sesi**'ni kapatabilirsiniz. Ayrıntılar [Bildirimler](/help/mobile-notifications#quiet-at-night) sayfasında.
+
+### Tek bir tuhaf ölçüm için neden uyarı almadım? {#why-no-alert-for-one-reading}
+
+Sürekli ölçüm gönderen bir cihaz, örneğin bir kontrolcü ya da prob, yeni bir uyarı tetiklenmeden önce art arda iki kez aralığınızın dışında ölçmelidir, bu yüzden tek bir sapan ölçüm yok sayılır. Elle girdiğiniz bir test, bir ICP sonucu ya da bir AquaWiz ölçümü hemen sayılır. Bir uyarı, ölçüm aralığa küçük bir pay ile döndüğünde kapanır. Ayrıntılar [Uyarılar ve eşikler](/help/mobile-alerts#what-triggers-an-alert) sayfasında.
 
 ### Bir uyarıyı kapatmadan bir süreliğine nasıl susturabilirim? {#how-do-i-silence-an-alert}
 

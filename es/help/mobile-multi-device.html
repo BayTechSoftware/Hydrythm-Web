@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -194,14 +195,14 @@
 <h2 id="what-works-away-from-home">Qué funciona fuera de casa</h2>
 <p>Cuando no estás conectado al Wi-Fi de tu acuario, el teléfono no habla directamente con tu equipo. La orden va a Cora Cloud, que se la pasa a un Cora Max que está junto al acuario. Ese Cora Max es el que llega al equipo.</p>
 <p>Esto quiere decir que:</p>
-<ul><li><strong>Las lecturas y el historial</strong> están siempre disponibles, estés donde estés, porque ya están guardados en Cora Cloud.</li><li><strong>Controlar equipos</strong> (encender o apagar una toma, empezar una alimentación, dosificar con un cabezal, pausar una bomba) también funciona fuera de casa, si hay un Cora Max en línea junto al acuario que llegue a ese equipo. Si no lo hay, la orden no puede llegar.</li><li><strong>Los ajustes propios de un dispositivo</strong> (no sus lecturas) a veces necesitan un teléfono en la <em>misma</em> red que el dispositivo. No basta con un Cora Max junto al acuario. Cuando pasa esto, la página lo indica.</li></ul>
+<ul><li><strong>Las lecturas y el historial</strong> están siempre disponibles, estés donde estés, porque ya están guardados en Cora Cloud.</li><li><strong>Controlar equipos</strong> (encender o apagar una toma, empezar una alimentación, dosificar con un cabezal, pausar una bomba) también funciona fuera de casa, si hay un Cora Max en línea junto al acuario que llegue a ese equipo. Si no lo hay, la orden no puede llegar.</li><li>Cada fila de dispositivo de la pestaña <strong>Dispositivos</strong> dice si puedes controlarlo desde fuera: <strong>Control remoto: listo</strong>, o <strong>Control remoto: no disponible</strong> con el motivo, por ejemplo que ningún dispositivo Cora de este acuario lo está ejecutando ahora, o que el dispositivo Cora que lo ejecuta lleva un rato sin conectarse.</li><li><strong>Llenar</strong> un cabezal DŌS, y <strong>Pausar</strong> y <strong>Reanudar</strong>, también funcionan fuera de la red de tu Apex. Pasan por el Cora Max del acuario. La tarjeta dice <em>"Cora Max respondió por última vez a las {time}."</em> Si fue hace rato, añade que un cambio enviado ahora podría esperar o cancelarse.</li><li><strong>Los ajustes propios de un dispositivo</strong> (no sus lecturas) a veces necesitan un teléfono en la <em>misma</em> red que el dispositivo. No basta con un Cora Max junto al acuario. Cuando pasa esto, la página lo indica.</li></ul>
 <p>Hay dos mensajes que te avisan de que la orden no ha salido del todo bien:</p>
 <ul><li><strong>"No se envió nada"</strong>: la orden no salió de tu teléfono o ningún Cora Max junto al acuario pudo recibirla. No se ejecutó nada. Es lo que verás si el Cora Max principal del acuario está desconectado y ningún otro dispositivo de ese acuario puede sustituirlo.</li><li><strong>"Puede que ya se haya ejecutado"</strong>: la orden se envió, pero ningún Cora Max respondió a tiempo para confirmarla. Cora no sabe si se ejecutó. Revisa el estado del equipo antes de volver a intentarlo, para no enviarla dos veces.</li></ul>
 <p>Si alguno de estos mensajes aparece una y otra vez, comprueba que haya un Cora Max en línea junto al acuario. También puedes poner <strong>Cora Max principal</strong> en <strong>Cualquiera activo (automático)</strong> para que cualquier dispositivo en línea pueda recibir la orden. Todos los resultados posibles de una orden están en <a href="/es/help/mobile-device-control">Controlar tus equipos</a>.</p>
 <h2 id="donde-se-ve-el-estado-de-cada-dispositivo">Dónde se ve el estado de cada dispositivo</h2>
 <p>Cora Max muestra el estado de consulta de cada acuario en <strong>Ajustes → Ajustes de Cora Max → Estado</strong>. Más información en <a href="/es/help/max-devices">Dispositivos y estado de los dispositivos</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-settings"><span>Anterior</span><b>Ajustes de Cora Mobile</b></a><a class="pn-n" href="/es/help/mobile-plans"><span>Siguiente</span><b>Planes y suscripciones</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-13.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -592,7 +593,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

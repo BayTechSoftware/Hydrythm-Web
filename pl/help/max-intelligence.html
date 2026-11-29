@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -181,6 +182,7 @@
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Ekran Reef Buddy na Cora Max, z dzisiejszą oceną zdrowia, spostrzeżeniami i sekcją Od ostatniego ICP"><img src="/help/img/max-intelligence.webp" alt="Ekran Reef Buddy na Cora Max, z dzisiejszą oceną zdrowia, spostrzeżeniami i sekcją Od ostatniego ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Dzisiejsza ocena i podsumowanie, spostrzeżenia i to, co się zmieniło od ostatniego ICP.</figcaption></figure>
 <p>Strona Reef Buddy jest taka sama jak w telefonie: nagłówek i podsumowanie, <strong>Dziś w skrócie</strong>, a potem każde ustalenie (spostrzeżenia, odczyty, które się zmieniły, i codzienna obserwacja) jako karta z tym, co zobaczyła Cora, liczbami i małym wykresem. Lista jest po lewej, wybrana karta po prawej. Co oznaczają oceny, wyjaśnia <a href="/pl/help/mobile-reef-buddy">Reef Buddy</a>.</p>
+<p>Sonda milcząca dłużej niż 24 godziny nie jest podawana jako bieżąca wartość. Cora opisuje ją jako ostatni odczyt i to, jak dawno był, na przykład <em>ostatni odczyt 30 godzin temu</em>.</p>
 <p>Po zapisaniu testu albo dodaniu wyniku ICP ekran pokazuje <strong>Są nowe pomiary od tego podsumowania</strong> i przycisk <strong>Zaktualizuj podsumowanie</strong>. Dotknij go, żeby przygotować podsumowanie od nowa z nowymi liczbami. Działa to raz dziennie. Potem ekran mówi <em>Podsumowanie możesz aktualizować raz dziennie. Następna aktualizacja: jutro.</em></p>
 <h3 id="reagowanie-na-spostrzezenie">Reagowanie na spostrzeżenie</h3>
 <p>Dotknij karty na liście, aby otworzyć ją po prawej.</p>
@@ -207,7 +209,7 @@
 <p>Przy nowym akwarium, które się cykluje, możesz tu zapisywać odczyty. <strong>Zapisz test</strong> na ekranie cyklowania zapisuje amoniak, azotyny i azotany bez sięgania po telefon.</p>
 <p>Ścieżkę <strong>problemu</strong> możesz przy ścianie tylko przeglądać. Rozpoczęcie jej, zakończenie kroku, zapisanie wyniku oraz rozwiązanie albo zamknięcie odbywają się w telefonie. Więcej w <a href="/pl/help/mobile-journeys">Ścieżkach z przewodnikiem</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-activity"><span>Poprzedni</span><b>Aktywność na Cora Max</b></a><a class="pn-n" href="/pl/help/max-voice"><span>Następny</span><b>Rozmowa z Corą</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-10-24.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -598,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

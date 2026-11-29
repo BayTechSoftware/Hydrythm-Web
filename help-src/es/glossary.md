@@ -2,7 +2,7 @@
 title: Glosario
 description: Qué quiere decir Cora con acuario, fuente, widget, umbral, Cora Max principal, modo alimentación, escena y las demás palabras que verás en Cora Mobile y en Cora Max.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -39,7 +39,7 @@ Una lista con las lecturas de cada dispositivo, donde eliges con qué parámetro
 
 ## Automatización {#automation}
 
-Una regla que funciona sola, como "si la temperatura pasa de 27, enciende el ventilador". Cada regla tiene un [disparador](#trigger), [condiciones](#condition) opcionales y una o más acciones. Las encontrarás en Cora Mobile en **Ajustes → Automatizaciones**. Consulta [Automatizaciones y escenas](/help/mobile-automation).
+Una regla que funciona sola, como "si la temperatura pasa de 27, enciende el ventilador". Cada regla tiene un [disparador](#trigger), [condiciones](#condition) opcionales y una o más acciones. Las encontrarás en Cora Mobile en **Ajustes → Automatizaciones** y en Cora Max en **Ajustes → Automatizaciones**. Consulta [Automatizaciones y escenas](/help/mobile-automation).
 
 
 ## Bloqueo infantil {#child-lock}
@@ -70,6 +70,7 @@ La parte de Cora a la que haces preguntas y pides que haga cosas. Puedes escribi
 
 El servicio que mantiene sincronizados tu teléfono, tu Cora Max y tus equipos, y que guarda tu historial. La sincronización entre dispositivos y el Asistente lo necesitan. Las lecturas que ya tienes, y los equipos en su propia red, siguen funcionando sin él.
 
+
 ## Cora Max {#cora-max}
 
 La pantalla de pared para la sala del arrecife. Muestra tus acuarios en directo, lee tus equipos a todas horas y puedes hablarle. Consulta [Configurar Cora Max](/help/max-setup).
@@ -96,7 +97,7 @@ Un diseño de panel de Cora Max que has guardado en **Mis paneles**. Puedes volv
 
 ## Disparador {#trigger}
 
-Lo que pone en marcha una [automatización](#automation): un parámetro que pasa de un valor, una alerta, una hora del día, o un dispositivo que se desconecta o vuelve. Consulta [Automatizaciones y escenas](/help/mobile-automation).
+Lo que pone en marcha una [automatización](#automation): un parámetro que pasa de un valor, una alerta, una hora del día, el inicio de una alimentación, o un dispositivo que se desconecta o vuelve. Consulta [Automatizaciones y escenas](/help/mobile-automation).
 
 ## Dispositivo que responde {#answering-device}
 

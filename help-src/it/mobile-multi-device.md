@@ -2,7 +2,7 @@
 title: Più di un dispositivo Cora
 description: Con più di un dispositivo Cora, scegli quale risponde alla tua voce e quale legge ogni vasca, e scopri cosa funziona fuori casa.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Ecco cosa significa per te.
 
 - **Letture e storico** sono sempre disponibili, ovunque tu sia. Sono già salvati in Cora Cloud.
 - **Comandare l'attrezzatura** funziona anche fuori casa, purché un Cora Max nella vasca sia online e possa raggiungere quell'attrezzatura. Vale per cose come accendere o spegnere una presa, avviare un'alimentazione, dosare da una testa o mettere in pausa una pompa. Se nessun Cora Max la raggiunge, il comando non può arrivare.
+- Ogni riga di dispositivo nella scheda **Dispositivi** dice se puoi controllarlo da lontano: **Controllo da remoto: pronto**, oppure **Controllo da remoto: non disponibile** con il motivo, per esempio che nessun dispositivo Cora di questa vasca lo sta eseguendo ora, o che il dispositivo Cora che lo esegue non si fa sentire da un po'.
+- **Riempi** di una testa DŌS, e **Sospendi** e **Riprendi**, funzionano anche fuori dalla rete del tuo Apex. Passano dal Cora Max della vasca. La scheda dice *"Cora Max ha risposto l’ultima volta alle {time}."* Se è successo da un po', aggiunge che una modifica inviata ora potrebbe restare in attesa o essere annullata.
 - **Le impostazioni proprie di un dispositivo** (le sue impostazioni native, non le sue letture) a volte richiedono un telefono sulla *stessa* rete del dispositivo. Un Cora Max nella vasca non basta per quelle. La pagina di quel dispositivo dice quando succede.
 
 Due messaggi ti dicono che un comando non è andato liscio.

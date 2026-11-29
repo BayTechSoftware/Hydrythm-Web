@@ -1,8 +1,8 @@
 ---
 title: Otomasyonlar ve sahneler
-description: Cora'nın bir ölçüm, uyarı, saat ya da çevrimdışı kalan cihaz karşısında kendi başına harekete geçmesini sağlayın ve eylemleri tek dokunuşluk sahnelerde toplayın.
+description: Cora'nın bir ölçüm, uyarı, besleme, saat ya da çevrimdışı kalan cihaz karşısında kendi başına harekete geçmesini sağlayın ve eylemleri tek dokunuşluk sahnelerde toplayın.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -36,13 +36,29 @@ Her otomasyonun üç parçası vardır.
 
 | Tetikleyici | Ne zaman çalışır |
 |---|---|
-| **Bir parametre değiştiğinde** | Bir parametre belirlediğiniz bir değeri geçtiğinde. **Yön**'ü seçin: **Yükseliyor**, **Düşüyor** ya da **Herhangi bir değişiklik** |
-| **Bir uyarı tetiklendiğinde** | Bir uyarı **Tetiklendiğinde**, **Temizlendiğinde** ya da ikisinde de. Bunu **Eşik** ya da **Değişim hızı** uyarılarıyla sınırlayabilirsiniz. |
+| **Bir parametre değiştiğinde** | Bir parametre belirlediğiniz bir değeri geçtiğinde. **Yön**'ü seçin: **Yükseliyor**, **Düşüyor** ya da **Her değişiklik** |
+| **Bir uyarı tetiklendiğinde** | Bir uyarı **Tetiklendiğinde**, **Temizlendiğinde** ya da ikisinde de. Hangi uyarı olduğunu **Uyarı türü** içinde seçin, bir sonraki liste gösteriyor |
 | **Günün belirli bir saatinde** | Kendi saat diliminizde günün bir saatinde |
-| **Bir cihaz çevrimdışı olduğunda** | Cora Max'iniz **Çevrimdışı** olduğunda, yeniden **Çevrimiçi** olduğunda ya da her iki durumda |
+| **Bir cihaz çevrimdışı olduğunda** | Bir Cora cihazı (örneğin Cora Max'iniz) **Çevrimdışı** olduğunda, yeniden **Çevrimiçi** olduğunda ya da her iki durumda |
+| **Bir besleme başladığında** | Akvaryumda bir besleme başladığında. **Besleme kaynağı**'nı seçin: **Herhangi bir besleme**, **Neptune Apex besleme döngüsü**, **Jecod pompa beslemesi** ya da **Cora'nın başlattığı bir besleme** (Cora Mobile'dan, bir otomasyondan ya da Cora Assistant'tan). Her beslemede bir pompayı ya da skimmer'ı kapatmak için kullanın |
+
+**Bir uyarı tetiklendiğinde** ile **Uyarı türü** şunları sunar:
+
+- **Herhangi bir uyarı**, **Sızıntı**, **Eşik** ve **Değişim hızı**
+- **Bir cihaz rapor vermeyi bırakır**: bir cihaz sustu. Cihaz türünü seçin, örneğin Neptune Apex, Red Sea ya da AquaWiz. [Uyarılar](/help/mobile-alerts#stopped-reporting) sayfasındaki aynı *veri göndermiyor* uyarısını kullanır, bu yüzden tetiklenmeden önceki bekleme kendi uyarı ayarınızdır
+- **Herhangi bir cihaz sorunu** ya da **Belirli bir cihaz sorunu** ve sonra aşağıdaki listeden istediğiniz sorun
+- **Tek bir ölçümle ilgili uyarı**: seçtiğiniz tek bir ölçüm için
+
+Seçebileceğiniz cihaz sorunları:
+
+- **Trident arızası** ve **Trident NP arızası**
+- **DŌS kafası beklemede**, **DŌS dozu atlandı**, **DŌS dozlama arızası** ve **DŌS su değişimi: giriş ve çıkış farklı**
+- Bir Jecod dalga pompası arızası
+- **AquaWiz pompa arızası**, **AquaWiz su seviyesi**, **AquaWiz pH probu arızalı** ve **AquaWiz pH probunun ömrü bitmek üzere**
+- **ReefATO+ arızası**, **ReefMat arızası**, **ReefDose arızası** ve **ReefRun arızası**
 
 :::tip Cora Max'iniz düştüğünde haberiniz olsun
-**Bir cihaz çevrimdışı olduğunda** ve **Beni Bilgilendir** içeren bir kural, ekipmanınızı okuyan Cora Max'in elektriği ya da Wi-Fi'si kesildiğinde size haber verir.
+**Bir cihaz çevrimdışı olduğunda** ve **Bana bildirim gönder** içeren bir kural, ekipmanınızı okuyan Cora Max'in elektriği ya da Wi-Fi'si kesildiğinde size haber verir. Başka bir markanın ekipmanı için **Bir uyarı tetiklendiğinde** ve ardından **Bir cihaz rapor vermeyi bırakır** seçeneğini kullanın.
 :::
 
 ## Koşullar {#conditions}
@@ -53,6 +69,8 @@ Koşullar eylemlerin çalışıp çalışmayacağına karar verir. **Koşul ekle
 - **Parametre bir aralığın içinde / dışında**
 - **Uyarı etkin**
 - **Priz açık / kapalı**: bir Apex prizi için
+- **Cihaz çevrimiçi / çevrimdışı**: **Cihaz türü**'nü seçin, **Cora cihazı** ya da **Bir akvaryumdaki başka bir marka**, sonra cihazı
+- **Cihaz çalışıyor, dolduruyor, besleme modunda, duraklatılmış veya bir modda**: bir **Cihaz ve durum** seçin, sonra cihazın o durumda olup olmadığını. Durumlar **Çalışıyor**, **Dolduruyor**, **Besleme modu açık** ve **Duraklatıldı**, her birinin karşıtıyla birlikte. Yakın zamanda rapor vermemiş bir cihaz bilinmiyor sayılır ve koşul o zaman karşılanmaz. Akvaryumdaki hiçbir cihaz ne yaptığını bildirmiyorsa liste *Bu akvaryumdaki hiçbir cihaz henüz ne yaptığını bildirmiyor.* der
 - **Günün saati**: 22:00 ile 06:00 gibi bir zaman aralığı
 - **Önceki bir adımın sonucuna göre**: önceki bir adımın **TAMAM** mı geçtiğini yoksa **Atlandı** mı olduğunu kontrol eder. "Bunu dene, işe yaramadıysa onun yerine şunu yap" için kullanın
 
@@ -61,6 +79,8 @@ Birden fazla koşul varsa **Eşleşme**'yi **Hepsi (VE)** ya da **Herhangi biri 
 ## Dallar ve adım başına kontroller {#branches}
 
 Bir otomasyon farklı durumlarda farklı şeyler yapabilir. İlk bloğu **Eğer**'dir. Başka bir durum eklemek için **Aksi halde eğer**'e dokunun ya da geri kalan her şey için bir **Aksi halde** bloğu ekleyin. Cora koşulları sağlanan ilk bloğu çalıştırır.
+
+Bir blok her zaman çalışsın istiyorsanız **Her zaman**'ı seçin: *Koşul yok: eylemler tetikleyici her çalıştığında yürütülür.* Ondan sonra bir **Aksi halde eğer** eklemek onu yeniden bir **Eğer**'e çevirir.
 
 Tek bir eylemi de bir koşula bağlayabilirsiniz. O adımda **Yalnızca şu durumda…**'ya dokunun ve ona kendi koşulunu verin. Koşul yoksa adım her zaman çalışır.
 
@@ -76,21 +96,31 @@ Ekipman gerektiren bir eylem yalnızca o ekipmanı olan bir akvaryumda görünü
 
 | Eylem | Ne yapar |
 |---|---|
-| **Apex Ekipmanını Kontrol Et** | Bir prizi açar ya da kapatır |
-| **Apex Besleme Döngüsünü Çalıştır** | Bir besleme başlatır. Apex onu kendi zamanlayıcısıyla bitirir |
-| **Bir Trident Testi Çalıştır** | Bir test başlatır. Her çalışma reaktif kullanır |
-| **Bir DŌS Kafasından Dozaj Ver** | Bir DŌS kafasında ölçülü bir doz çalıştırır |
-| **Bir Red Sea Ekipmanını Kontrol Et** | Bir ReefBeat ünitesini yönetir |
-| **Bir Dalga Pompasını Kontrol Et** | Bir Jecod pompasının akışını, dalga modunu ya da gücünü ayarlar ya da **Besleme için duraklat**. Besleme bittiğinde akvaryumdaki Cora Max pompayı eski haline getirir |
-| **Beni Bilgilendir** | Kendi **Başlık** ve **Mesaj**'ınızla kendinize bir bildirim gönderir |
-| **Sonraki Adımdan Önce Bekle** | Devam etmeden önce duraklar |
-| **Bir Sahne Çalıştır** | Bu kuralın içinden bir sahne çalıştırır |
-| **Bir Otomasyonu Yönet** | Başka bir kuralı açar ya da kapatır |
-| **Bakım görevi oluştur** | Akvaryumun [bakım](/help/mobile-maintenance) listesine bir iş koyar, örneğin pH bir değerin altına düştüğünde CO2 yıkayıcı medyasını değiştirmek |
+| **Apex ekipmanını kontrol et** | Bir prizi açar ya da kapatır |
+| **Bir Apex besleme döngüsünü başlat veya bitir** | **Besleme döngüsünü başlat** ya da **Besleme döngüsünü şimdi bitir**. Besleme zamanlayıcısını Apex çalıştırır ve kendiliğinden devam eder |
+| **Bir Trident testi başlat** | Bir test başlatır. Her çalışma reaktif kullanır |
+| **Bir DŌS kafasıyla dozla** | Bir DŌS kafasında ölçülü bir doz çalıştırır, programını duraklatır ya da sürdürür veya kap hacmini ayarlar |
+| **Bir Red Sea ekipmanını kontrol et** | Bir ReefBeat ünitesini yönetir. Aşağıdaki listeye bakın |
+| **Bir dalga pompasını kontrol et** | Bir Jecod pompasının akışını, dalga modunu ya da gücünü ayarlar ya da **Besleme için duraklat**. Besleme bittiğinde akvaryumdaki Cora Max pompayı eski haline getirir |
+| **AquaWiz'i şimdi oku** | AquaWiz KH Kontrolörü'nden yeni bir ölçüm ister. AquaWiz başına en fazla 15 dakikada bir. Daha erken çalışan bir kural okumayı atlar |
+| **Cora Assistant'ı başlat** | Bu akvaryumdaki her Cora Max'te ya da birinde sesli oturum başlatır. Yalnızca Cora Max'i olan bir akvaryumda sunulur. Cora Max onu yalnızca istek 2 dakikadan eski değilse başlatır |
+| **Bana bildirim gönder** | Kendi **Başlık** ve **Mesaj**'ınızla kendinize bir bildirim gönderir |
+| **Sonraki adımdan önce bekle** | Devam etmeden önce duraklar |
+| **Bir sahne çalıştır** | Bu kuralın içinden bir sahne çalıştırır |
+| **Bir otomasyonu veya sahneyi aç ya da kapat** | Başka bir kuralı ya da sahneyi açar ya da kapatır |
+| **Bir bakım görevi oluştur** | Akvaryumun [bakım](/help/mobile-maintenance) listesine bir iş koyar, örneğin pH bir değerin altına düştüğünde CO2 yıkayıcı medyasını değiştirmek |
+
+**Bir Red Sea adımı neler yapabilir.** Yalnızca akvaryumunuzdaki cihazların sahip olduğu seçenekler listelenir:
+
+- **ReefDose:** **şimdi dozla**, **günlük dozu ayarla**, **zamanlama aç/kapat**, **şişe hacmini ayarla**, **kafayı sıfırla** (bir kural bunu en fazla 30 dakikada bir yapar).
+- **ReefRun:** **pompa aç/kapat**, **pompa hızını ayarla** (%5 ile %100), **sensör kontrolü**, **aşırı köpük ve dolu kap**, **arızadan sonra pompayı sıfırla** ve **acil durdurmayı kaldır** (bu pompayı yeniden başlatır ve bir kural bunu en fazla 30 dakikada bir yapar).
+- **ReefMat:** **ruloyu ilerlet**, **otomatik ilerletme**, **sıkışmadan sonra devam et**, **sensör temizlendi**, **zamanlanmış ilerletme**. Bir kural ReefMat'i en fazla 30 dakikada bir devam ettirir.
+- **ReefATO+:** **ATO: manuel dolum başlat**, **dolumu durdur**, **otomatik dolum**, **depo hacmini ayarla**, **arızayı temizle / sürdür** ve **belirli bir süre doldur** (1 ile 60 saniye, süre dolunca Cora Max pompayı durdurur).
+
 
 
 :::warning Bir doz geri alınamaz ve sınırlıdır
-Bir dozu akvaryumdan geri çıkaramazsınız. Bir kural yalnızca bir Cora Max'te **Dozajlamak için ölç** ile ölçülmüş bir kafadan dozaj yapabilir. Doz akvaryumdaki bir Cora Max'te çalışır. Kurallardan dozaj, kural nasıl yazılmış olursa olsun **kafa başına günde 10 mL** ile sınırlıdır.
+Bir dozu akvaryumdan geri çıkaramazsınız. Bir kural yalnızca bir Cora Max'te **Dozajlamak için ölç** ile ölçülmüş bir kafadan dozaj yapabilir. Doz akvaryumdaki bir Cora Max'te çalışır. Her kafanın kurallar, sahneler ve Cora Assistant için kendi günlük sınırı vardır: bir Neptune DŌS kafasında **Otomasyonlar ve Asistan için günlük sınır** (kafanın ayarlarında değiştirmezseniz günde 10 mL) ve bir ReefDose kafasında **En yüksek günlük doz**. Oluşturucu adımı eklerken sınırı gösterir ve sınırı aşacak bir adım çalışırken reddedilir. Onaylayacak kimse yoktur.
 :::
 
 :::note Bakım görevi oluştur ne yapar
@@ -98,14 +128,14 @@ Akvaryumu seçin, sonra **Mevcut görev** (var olan bir görevin zamanı şimdiy
 :::
 
 :::note Bekleme kısadır
-**Sonraki Adımdan Önce Bekle** en fazla 60 saniye duraklar ve bir dal toplamda 60 saniye bekleyebilir. Duraklamadan sonra bir sonraki adım taze ölçümleri görür. Su değişimi sırasında ana pompanın 30 dakika kapalı kalması gibi daha uzun bir bekleme için **Şu süre boyunca çalıştır** ayarlı bir sahne kullanın (aşağıda).
+**Sonraki adımdan önce bekle** en fazla 60 saniye duraklar ve bir dal toplamda 60 saniye bekleyebilir. Duraklamadan sonra bir sonraki adım taze ölçümleri görür. Su değişimi sırasında ana pompanın 30 dakika kapalı kalması gibi daha uzun bir bekleme için **Süre** ayarlı bir sahne kullanın (aşağıda).
 :::
 
 ## Sahneler {#scenes}
 
-Sahne, "Su değişimi", "Fotoğraf modu" ya da "Gece" gibi adı olan bir eylem grubudur. **Yeni otomasyon**'a ya da **Yeni sahne**'ye dokunun ve en üstte **Sahne**'yi seçin. Bir sahnenin tetikleyicisi yoktur. Onu listedeki **Şimdi çalıştır** ile, bir kuralın içinden **Bir Sahne Çalıştır** ile ya da **Günün belirli bir saatinde** içeren bir kural aracılığıyla bir zaman çizelgesine göre çalıştırırsınız.
+Sahne, "Su değişimi", "Fotoğraf modu" ya da "Gece" gibi adı olan bir eylem grubudur. **Yeni otomasyon**'a ya da **Yeni sahne**'ye dokunun ve en üstte **Sahne**'yi seçin. Bir sahnenin tetikleyicisi yoktur. Onu listedeki **Şimdi çalıştır** ile, bir kuralın içinden **Bir sahne çalıştır** ile ya da **Günün belirli bir saatinde** içeren bir kural aracılığıyla bir zaman çizelgesine göre çalıştırırsınız.
 
-**Şu süre boyunca çalıştır**, bir sahnenin ne kadar süreceğini ayarlar: birkaç dakika ya da saat ya da **Ben değiştirene kadar**. Süre dolduğunda Cora sahnenin prizlerini eski hallerine getirir. Diğer ekipman sahnenin bıraktığı gibi kalır. Süreli bir sahne çalışırken liste bir geri sayım ve onu erken bitiren bir **Durdur** düğmesi gösterir.
+**Süre**, bir sahnenin ne kadar süreceğini ayarlar: birkaç dakika ya da saat ya da **Ben değiştirene kadar**. Süre dolduğunda Cora sahnenin prizlerini eski hallerine getirir. Diğer ekipman sahnenin bıraktığı gibi kalır. Süreli bir sahne çalışırken liste bir geri sayım ve onu erken bitiren bir **Durdur** düğmesi gösterir.
 
 Bir sahne ısıtıcı, soğutucu, ana pompa ya da su tamamlama gibi önemli bir prizi değiştiriyorsa Cora onu çalıştırmadan önce sorar ve o adımları listeler. Bunu sahnedeki **Çalıştırmadan önce sor** ile kapatabilirsiniz.
 
@@ -113,9 +143,9 @@ Bir sahne başka bir sahneyi 3 seviye derinliğe kadar çağırabilir. Cora kend
 
 Bir sahne çalıştıktan sonra, başarısız olan ya da çalışmayan her şey dahil, adım adım ne olduğunu görürsünüz.
 
-## Cora Max'te yapılan sahneler {#scenes-on-cora-max}
+## Cora Max'te yapılan sahneler ve otomasyonlar {#scenes-on-cora-max}
 
-Sahneleri bir Cora Max'te de oluşturup düzenleyebilirsiniz. Hesapta paylaşılan aynı sahne setidir. Eski bir Cora Max telefonda yapılmış bir sahneyi yine de çalıştırabilir. Ancak cihazda düzenleme daha yenidir, bu yüzden eski bir Cora Max bir sahneyi değiştirmenize izin vermeden gösterebilir. Onun yerine telefondan düzenleyin.
+Sahneleri ve otomasyonları bir Cora Max'te de oluşturup düzenleyebilirsiniz. Cora Max'te **Ayarlar → Sahneler** sahne listesi, **Ayarlar → Otomasyonlar** ise otomasyon listesidir; her birinin bir anahtarı, bir düzenleyicisi ve bir **Çalışma geçmişi** vardır. Telefonunuzdakiyle aynı sahneler ve otomasyonlardır, hesapta paylaşılır. Eski bir Cora Max telefonda yapılmış bir sahneyi yine de çalıştırabilir. Ancak cihazda düzenleme daha yenidir, bu yüzden eski bir Cora Max bir sahneyi değiştirmenize izin vermeden gösterebilir. Onun yerine telefondan düzenleyin. Ayrıntılar [Cora Max'te sahneler](/help/max-automation) ve [Cora Max'te otomasyonlar](/help/max-rules) sayfalarında.
 
 ## Bir kuralı kapatma {#turning-a-rule-off}
 
@@ -123,6 +153,6 @@ Her kuralın bir etkinleştirme anahtarı vardır. Bir kuralı kapatmak ayarlar�
 
 ## Bir kuralın ne yaptığını görme {#seeing-what-a-rule-did}
 
-Bir kuralın yaptığı her eylem, nedeni olarak **Otomasyon kuralı** ile kaydedilir. Onu [Etkinlik](/help/mobile-activity) içinde bulursunuz.
+Bir kuralın yaptığı her eylem, nedeni olarak **Otomasyon kuralı** ile kaydedilir. Onu [Etkinlik](/help/mobile-activity) içinde bulursunuz. Cora Max'te her otomasyonun **Çalışma geçmişi** çalışmalarını ve kaç adımın başarılı, başarısız olduğunu ya da atlandığını listeler. Bkz. [Cora Max'te otomasyonlar](/help/max-rules#run-history).
 
 Başarısız olan ya da bekleyecek olan bir adım beklemede kalmaz. Hemen süresi dolar, çalıştırma başarısız olarak kaydedilir ve otomasyonun adını, adımı ve nedenini söyleyen bir bildirim alırsınız. Örneğin cihazı çevrimdışıysa, onu yürütecek bir Cora Max yoksa, cihaz reddederse ya da yanıt vermezse veya bir ısıtıcı ya da soğutucu az önce açılıp kapatıldıysa adım başarısız olur. Kaldırılmış bir akvaryumdaki bir adım için bildirim gelmez.

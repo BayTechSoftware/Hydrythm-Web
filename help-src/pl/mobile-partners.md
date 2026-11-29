@@ -2,7 +2,7 @@
 title: Połączeni partnerzy
 description: Pozwól firmie serwisowej odczytać akwarium jednorazowym kodem, wybierz, czy widzi analizę Cora i czy zapisuje usługi w dzienniku, i odłącz ją w dowolnej chwili.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Zapis nie odhacza żadnego zadania w [Konserwacji](/help/mobile-maintenance). To
 
 W [dzienniku](/help/mobile-journal) wpis od firmy ma małą ikonę budynku i **Od firmy** z jej nazwą. Jeśli firma nie ma zapisanej nazwy, widać „Od połączonej firmy serwisowej”. Wpis o usłudze, której nie wykonano, ma znaczek **Pominięto**.
 
-Dotknij wpisu, żeby otworzyć **Wpis w dzienniku**. Pokazuje tytuł, od kogo pochodzi, „Wykonano” z datą, „Sprzęt” z nazwą i szczegółami oraz **Notatki**. Tekst to własne słowa firmy, pokazane dokładnie tak, jak je napisano, i nigdy nie tłumaczone. Nie możesz go edytować: ekran mówi „Wpis napisała firma, więc nie można go edytować. Aby go usunąć, przesuń go w dzienniku.” Usuń go jak każdy inny wpis. Jeśli usuniesz wpis, firma nie przywróci go, wysyłając go ponownie. Firma może też wycofać wpis, który zapisała przez pomyłkę.
+Dotknij wpisu, żeby otworzyć **Wpis w dzienniku**. Pokazuje tytuł, od kogo pochodzi, „Wykonano” z datą, „Sprzęt” z nazwą i szczegółami oraz **Notatki**. Tekst to własne słowa firmy, pokazane dokładnie tak, jak je napisano, i nigdy nie tłumaczone. Nie możesz go edytować: ekran mówi „Wpis napisała firma. Możesz go usunąć, ale nie edytować. Aby go usunąć, przesuń go w dzienniku.” Usuń go jak każdy inny wpis. Jeśli usuniesz wpis, firma nie przywróci go, wysyłając go ponownie. Firma może też wycofać wpis, który zapisała przez pomyłkę.
 
 ## Pozwolenie firmie na dodawanie testów wody {#add-tests}
 

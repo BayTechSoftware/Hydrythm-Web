@@ -2,7 +2,7 @@
 title: Alerty na Cora Max
 description: Co zrobić, gdy na Cora Max wyskoczy alert, jak go uśpić albo odrzucić, jak zmienić progi alertów przy ścianie i ustawić dźwięk alertu.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Sprzęt, w którym coś się kończy, ma na swojej stronie na Cora Max przycisk 
 
 Co oznacza każdy alert dozownika, opisują [Alerty dozownika](/help/mobile-device-control#doser-alerts).
 
+Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, czerwony baner na stronie tej głowicy mówi, że może nadal dozować, i prosi o otwarcie Apex Fusion oraz przestawienie jej na Auto. Cora Max próbuje ją dalej zatrzymać, a **Spróbuj zatrzymać teraz** próbuje od razu jeszcze raz. Dostajesz też raz krytyczne powiadomienie, *„[Głowica]: może nadal dozować”*. Gdy sprawdzisz głowicę w Apex Fusion, dotknij **Głowicę sprawdzono w Fusion** i potwierdź przyciskiem **Wyczyść**. Cora Max przestaje wtedy próbować, a do Apex nic nie jest wysyłane.
+
 
 ## Dźwięk alertu, alerty głosowe i wybudzanie ekranu
 
@@ -70,5 +72,5 @@ Te ustawienia dotyczą tylko tego ekranu. Znajdziesz je w **Ustawienia → Ustaw
 Żeby Cora Max w ogóle nie pokazywał alertów na ekranie, otwórz Cora Mobile, przejdź do **Urządzenia →** Twój Cora Max i wyłącz **Alerty**. Historia powiadomień i powiadomienia w telefonie się nie zmieniają.
 
 :::note Jeden alert dla całego konta
-Urządzenia nie wywołują osobnych kopii alertu. Cora Max, telefon i każdy inny ekran pokazują ten sam alert, który znika na wszystkich, gdy odczyt wróci do zakresu.
+Każde urządzenie nie tworzy własnej kopii alertu. Cora Max, telefon i każdy inny ekran pokazują ten sam, a znika on wszędzie, gdy odczyt wróci do zakresu z małym zapasem. Urządzenie, które raportuje cały czas, potrzebuje dwóch odczytów z rzędu poza zakresem, zanim zadziała nowy alert.
 :::

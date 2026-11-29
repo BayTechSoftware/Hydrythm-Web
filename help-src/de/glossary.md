@@ -2,7 +2,7 @@
 title: Glossar
 description: Was Cora mit Becken, Quelle, Widget, Schwellenwert, Primäres Cora Max, Fütterungsmodus, Szene und den anderen Begriffen in Cora Mobile und am Cora Max meint.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -27,11 +27,11 @@ Der AquaWiz KH Controller, ein Alkalinitätstester. Cora liest ihn über die eig
 
 ## Auslöser {#trigger}
 
-Was eine [Automation](#automation) startet: ein Wasserwert, der einen Wert überschreitet, eine Warnung, eine Uhrzeit oder ein Gerät, das offline geht oder zurückkommt. Siehe [Automationen und Szenen](/help/mobile-automation).
+Was eine [Automation](#automation) startet: ein Wasserwert, der einen Wert überschreitet, eine Warnung, eine Uhrzeit, ein beginnender Futtermodus oder ein Gerät, das offline geht oder zurückkommt. Siehe [Automationen und Szenen](/help/mobile-automation).
 
 ## Automation
 
-Eine Regel, die von selbst läuft, zum Beispiel "Wenn die Temperatur über 27 steigt, schalte den Lüfter ein". Jede Regel hat einen [Auslöser](#trigger), optionale [Bedingungen](#condition) und eine oder mehrere Aktionen. Du findest sie in Cora Mobile unter **Einstellungen → Automationen**. Siehe [Automationen und Szenen](/help/mobile-automation).
+Eine Regel, die von selbst läuft, zum Beispiel "Wenn die Temperatur über 27 steigt, schalte den Lüfter ein". Jede Regel hat einen [Auslöser](#trigger), optionale [Bedingungen](#condition) und eine oder mehrere Aktionen. Du findest sie in Cora Mobile unter **Einstellungen → Automationen** und auf Cora Max unter **Einstellungen → Automationen**. Siehe [Automationen und Szenen](/help/mobile-automation).
 
 ## Becken {#tank}
 
@@ -53,6 +53,7 @@ Der Teil von Cora, dem du Fragen stellst und den du bittest, Dinge zu erledigen.
 ## Cora Cloud
 
 Der Dienst, der dein Handy, dein Cora Max und deine Ausrüstung auf demselben Stand hält und deinen Verlauf speichert. Der Abgleich zwischen Geräten und der Assistent brauchen ihn. Messwerte, die du schon hast, und Ausrüstung im eigenen Netzwerk funktionieren auch ohne ihn weiter.
+
 
 ## Cora Max
 

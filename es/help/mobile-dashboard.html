@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -177,7 +178,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Un panel de Cora Mobile"><img src="/help/img/mobile-dashboard.webp" alt="Un panel de Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La cabecera del acuario y la tarjeta de Reef Buddy, y después medidores, valores, gráficos y tarjetas de dispositivos.</figcaption></figure>
 <h2 id="the-tank-header">La cabecera del acuario</h2>
 <p>Cada panel empieza con:</p>
-<ul><li>El nombre del acuario, con un pequeño icono al lado. Toca el nombre para cambiar el nombre del acuario. No hace nada más.</li><li><strong>Alimentar</strong>, solo en un acuario con un Neptune™ Apex. Abre el <strong>Modo alimentación</strong> con los ciclos <strong>Feed A</strong> a <strong>Feed D</strong> de tu Apex. Tu Apex decide qué se pausa y cuándo vuelve, según lo configuraste allí. Mientras un ciclo está en marcha, el botón muestra cuál, por ejemplo <strong>Feed A</strong>. Tócalo y elige <strong>Cancelar alimentación</strong> para terminarlo antes. Fuera de casa, un Cora Max del acuario envía la orden por ti.</li><li>El icono del periódico, que abre el último resumen de <strong>Reef Buddy</strong>.</li><li>El icono de compartir, que crea una instantánea del acuario. Consulta <a href="/es/help/mobile-sharing">Compartir tu acuario</a>.</li><li>La regla, que abre <strong>Unidades</strong> para este acuario. Consulta <a href="/es/help/mobile-tank-profile#units">El perfil de tu acuario</a>.</li><li>El lápiz de la derecha, que abre <a href="/es/help/mobile-tank-profile">el perfil del acuario</a>.</li></ul>
+<ul><li>El nombre del acuario, con un pequeño icono al lado. Toca el nombre para cambiar el nombre del acuario. No hace nada más.</li><li><strong>Alimentar</strong>, solo en un acuario con un Neptune™ Apex. Abre el <strong>Modo alimentación</strong> con los ciclos <strong>Feed A</strong> a <strong>Feed D</strong> de tu Apex. Tu Apex decide qué se pausa y cuándo vuelve, según lo configuraste allí. Mientras un ciclo está en marcha, el botón muestra cuál, por ejemplo <strong>Feed A</strong>. Tócalo y elige <strong>Cancelar alimentación</strong> para terminarlo antes. Fuera de casa, un Cora Max del acuario envía la orden por ti.</li><li><strong>En curso</strong>, una pequeña etiqueta que aparece mientras algo está en marcha, como un modo alimentación, una escena o una dosis. Tócala para ver una tarjeta con una fila por cada cosa en curso y su reloj, y un botón <strong>Detener</strong> donde Cora puede detener ese tipo de cosa. Después la fila dice <strong>Detenido</strong>, o <strong>Sin confirmar</strong> si el dispositivo no lo confirmó. Una alimentación iniciada fuera de Cora no muestra la etiqueta.</li><li>El icono del periódico, que abre el último resumen de <strong>Reef Buddy</strong>.</li><li>El icono de compartir, que crea una instantánea del acuario. Consulta <a href="/es/help/mobile-sharing">Compartir tu acuario</a>.</li><li>La regla, que abre <strong>Unidades</strong> para este acuario. Consulta <a href="/es/help/mobile-tank-profile#units">El perfil de tu acuario</a>.</li><li>El lápiz de la derecha, que abre <a href="/es/help/mobile-tank-profile">el perfil del acuario</a>.</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Tres controles que se parecen</p><p>El nombre del acuario cambia el nombre del acuario. El lápiz de la derecha abre el <strong>perfil</strong> del acuario. Para editar el propio panel, toca <strong>Editar panel</strong> justo debajo de los widgets.</p></aside>
 <p>Si tienes más de un acuario, desliza hacia los lados para pasar de uno a otro. Consulta <a href="/es/help/mobile-tanks">Gestionar tus acuarios</a>.</p>
 <h2 id="the-reef-buddy-card">La tarjeta de Reef Buddy</h2>
@@ -213,7 +214,7 @@
 <p>Una lectura antigua no desaparece solo porque sea más antigua que la ventana del gráfico. Se queda en el widget con su antigüedad, así que un valor viejo parece viejo y no parece que falte.</p>
 <p>Para cualquier otra cosa, consulta <a href="/es/help/troubleshooting#a-widget-shows-no-value">Solución de problemas</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-account"><span>Anterior</span><b>Inicio de sesión y recuperación de la cuenta</b></a><a class="pn-n" href="/es/help/mobile-metric-detail"><span>Siguiente</span><b>Ver un parámetro a fondo</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-18.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -604,7 +605,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

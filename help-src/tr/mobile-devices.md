@@ -1,21 +1,88 @@
 ---
 title: Cihaz ekleme, düzenleme ve kaldırma
-description: Cihazlar sekmesinden ekipmanı Cora'ya ekleyin, bir akvaryuma atayın, adını değiştirin, sağlıklı çalışıp çalışmadığını kontrol edin ve kaldırın.
+description: Her cihazı ne işe yaradığına göre görün, akvaryum, marka ya da sorunlara göre süzün, sağlığını kontrol edin, ekipman ekleyin, atayın, yeniden adlandırın ve kaldırın.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-**Cihazlar** sekmesi, her ekipmanı eklediğiniz, atadığınız, adını değiştirdiğiniz, kontrol ettiğiniz ve kaldırdığınız yerdir. Cihazlar markaya göre gruplanır ve her grubu daraltabilirsiniz.
+**Cihazlar** sekmesi, her ekipmanı eklediğiniz, atadığınız, yeniden adlandırdığınız, kontrol ettiğiniz ve kaldırdığınız yerdir. Cihazlar ne işe yaradıklarına göre bölümlere ayrılır ve her bölüm kapalı başlar.
 
-![Cihazlar sekmesi](img/mobile-devices.webp "Ekipman markaya göre gruplanır. Her grup daraltılabilir.")
+![Cihazlar sekmesi](img/mobile-devices.webp "Sağlık satırı, Akvaryum, Marka ve Göster filtreleri, ardından her cihaz türü için kapalı bir kart.")
+
+## Cihazlar sayfası {#the-devices-page}
+
+### Sağlık satırı {#devices-health-line}
+
+Başlığın altındaki tek bir satır ekipmanınızı özetler: yeşil renkte **18 cihaz · Hepsi çalışıyor** ya da turuncu renkte **18 cihaz · 2 cihaza bakılmalı**. Su ya da bir arıza söz konusuysa kırmızıya döner. Dikkat gerektiren kısma dokunun, **Göster** seçimi **Bakılması gerekenler** olur. Satır yalnızca cihazları sayar, bir süredir pasif olan cihazlar sayılmaz. Liste yüklenirken ve hiç cihazınız yokken gizli kalır.
+
+### Filtreler {#devices-filters}
+
+Sağlık satırının altında üç seçici bulunur. Büyük yazı boyutunda ikinci bir satıra kayarlar.
+
+- **Akvaryum**: **Tümü** ya da tek bir akvaryum. Yalnızca birden fazla akvaryumunuz varsa görünür.
+- **Marka**: **Tüm markalar** ya da tek bir marka. Cora'nın yaptığı her şey tek marka sayılır, **Cora**, ve menüde en başta yer alır, ardından diğer markalar A'dan Z'ye sıralanır. Yalnızca birden fazla markanız varsa görünür.
+- **Göster**: **Tümü** ya da **Bakılması gerekenler**.
+
+Telefon, Cora Mobile açık olduğu sürece seçimlerinizi korur.
+
+### Bölümler {#devices-sections}
+
+Bir bölüm yalnızca o türden bir cihazınız varsa görünür. Sıra her zaman şöyledir:
+
+| Bölüm | İçindekiler |
+|---|---|
+| **Merkezler ve kontrolcüler** | Cora Max ve Neptune Apex |
+| **Güç ve prizler** | Açıp kapatabildiğiniz prizler |
+| **Sensörler** | Ölçüm bildiren problar ve sensörler, örneğin sıcaklık, pH, tuzluluk ya da TDS |
+| **Pompalar ve akış** | Dalga pompaları ve dönüş pompaları, örneğin Jecod ve ReefRun |
+| **Dozlama** | ReefDose, DŌS ve Jecod yemlikleri |
+| **Su tamamlama (ATO)** | ReefATO+ |
+| **Test cihazları** | AquaWiz ve Trident |
+
+Her bölüm; bir simge, adı, bir sayı, sağda bir durum notu ve bir okla gelen karttır. Açmak için karta dokunun. Kapalı bir kart, cihaz adlarından oluşan bir önizleme satırı gösterir: ilk üçü, kalanı için de **+5**, örneğin *Dönüş pompası, Skimmer, Isıtıcı +5*.
+
+Su algılanan ya da arızası olan bir bölüm kendiliğinden açılır ve siz kapatana kadar açık kalır. **Bakılması gerekenler** açıkken sorunu olan her bölüm açıktır.
+
+Durum notu, en az bir cihazın çalıştığı biliniyorsa yeşil renkte **Hepsi iyi** der. Aksi halde sorunları en ciddisinden başlayarak, en çok ikisini ve sonra **+2** olarak sıralar: **Su algılandı** ya da **2 sızıntı**, **1 arıza**, **3 çevrimdışı**, **1 pil zayıf**. Yanında soluk renkte **1 pasif** görünür.
+
+Bir bölümün içinde önce su ya da arızası olan cihaz gelir, sonra dikkat gerektirenler, sonra kalanlar A'dan Z'ye. Bir haftadan uzun süredir çevrimdışı olan cihaz en sona gider ve soluk görünür.
+
+### Bir cihaz satırı {#device-rows}
+
+Bir satırda cihazın simgesi ve köşesinde küçük bir durum işareti, adı (en çok iki satır), sade sözcüklerle bir satır, gerekirse bir akvaryum rozeti ve bir ok bulunur. Cihazın sayfasını açmak için dokunun.
+
+Satır, cihazın neyi ölçtüğünü ya da ne yaptığını söyler, örneğin *Sıcaklık 25,1 °C*, *Kuru*, *Su algılandı*, *Pil %15* ya da *Çevrimiçi*. Ölçümler sade sözcüklerle yazılır: **Hava sıcaklığı**, **Sıcaklık**, **Nem**, **CO₂**, **TDS**, **pH**, **ORP**, **Tuzluluk**, **Sızıntı sensörü**. Satırlarda model kodu ya da seri numarası gösterilmez. Sessizleşen bir cihaz **Son görülme 3 sa önce** der, bir hafta sonra **21 Tem tarihinden beri çevrimdışı** yazar.
+
+
+**Merkezler ve kontrolcüler** bölümü, akvaryumun kendi Cora Max'ini her zaman **Bu Cora Max** olarak listeler. Neptune Apex satırı yalnızca gerçekten bir Apex'iniz varsa görünür.
+
+### Bir cihazın hangi akvaryuma ait olduğu {#devices-tank-badge}
+
+**Tümü** seçiliyken her fiziksel cihaz, birkaç akvaryuma hizmet etse bile bir kez listelenir. Rozeti hepsini sayar: **RS**, sonra **RS · WB100**, ikiden sonra **RS +2**. Aynı iki cihaz tüm hanede numaralanır, örneğin Cora Max 1 ve Cora Max 2.
+
+Hiçbir akvaryuma ait olmayan cihazda **Akvaryum yok** yazar. Cihaz her akvaryum filtresinde listede kalır, böylece onu bulup atayabilirsiniz.
+
+### Pasif cihazlar {#devices-inactive}
+
+7 günden uzun süredir çevrimdışı olan cihaz pasiftir. Soluk görünür, bölümünde en sona gider, **21 Tem tarihinden beri çevrimdışı** yazar ve dikkat gerektiren sayılmaz. Bölümde onun yerine soluk renkte **1 pasif** görünür. Su ya da arıza bildirmiş bir sızıntı sensörü yine sayılır.
+
+### Nelere bakmak gerekir {#devices-needs-attention}
+
+Bir cihaz sızıntı ya da arıza bildirdiğinde, çevrimdışı olduğunda ya da pili zayıf olduğunda dikkat gerektirir. Cora'nın kontrol edemediği bir cihaz hiçbir zaman sorunsuz sayılmaz, sorun da sayılmaz.
+
+
+### Bir cihazı uzaktan kontrol etme {#remote-control}
+
+Bir cihazın sayfası, onu akvaryumun Cora Max'i üzerinden uzaktan kontrol edip edemeyeceğinizi söyler: **Uzaktan kontrol: hazır** ya da bir nedenle birlikte **Uzaktan kontrol: kullanılamıyor**. Nedenler şunlardır: *bu akvaryumdaki hiçbir Cora cihazı şu an bunu çalıştırmıyor* ve *bunu çalıştıran Cora cihazı bir süredir bağlanmadı*. Ayrıntılar için [Birden fazla Cora cihazı](/help/mobile-multi-device) sayfasına bakın.
+
 
 ## Ekipman ekleme {#adding-equipment}
 
 1. **Cihazlar** sekmesinde **Cihaz Ekle**'ye dokunun.
-2. Markayı seçin: **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** ya da **AquaWiz**.
+2. Cora'nın kendi cihazları için **Cora ürünleri**'ni, geri kalanı için **Diğer markalar**'ı seçin: **Neptune Apex**, **Red Sea**, **Jecod** ya da **AquaWiz**.
 3. Markanın adımlarını izleyin. Markaya göre bu bir ağ taraması, bir IP adresi, bir giriş ya da bir cihaz anahtarıdır. Her markanın adımları [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 4. Ait olduğu akvaryumu seçin.
 
@@ -49,7 +116,7 @@ Yeni bir Cora Max'i **Cora** ile eşleştirirsiniz. Wi-Fi'nizde zaten bulunan ü
 Sayfasını açmak için listedeki herhangi bir cihaza dokunun. Önce kontrolleri, ardından her markada aynı çalışan bölümler gelir.
 
 - **Durum**, durumunu, **Model** ve **Yazılım** bilgilerini ve cihaz normal çalışmıyorsa Cora'nın ondan en son ne zaman haber aldığını (**Son görülme**) gösterir. Seri numarası ve diğer tanımlayıcılar (cihaz kimliği, donanım kimliği, MAC adresi) **Ayrıntıları göster**'e dokunana kadar gizlidir. Tekrar kapatmak için **Ayrıntıları gizle**'ye dokunun.
-- **Akvaryumlar**, hangi akvaryuma (ya da akvaryumlara) atandığını gösterir. Yeniden atamak için **Değiştir**'e dokunun.
+- **Akvaryumlar** cihazın hangi akvaryuma (ya da akvaryumlara) atandığını ya da **Akvaryum atanmadı** bilgisini gösterir. Yeniden atamak için **Değiştir**'e dokunun.
 - **Bağlantı**, IP adresini, giriş bilgisini ya da cihaz anahtarını düzenlediğiniz yerdir.
 - En altta **Cihazı kaldır**.
 
@@ -71,14 +138,14 @@ Yeni ad yalnızca Cora'da geçerlidir. Üreticinin kendi uygulamasındaki adı d
 
 ## Bir cihazın sağlıklı olup olmadığını kontrol etme {#health}
 
-Her cihaz Cihazlar sekmesinde simgesi, adı, modeli ve akvaryumuyla bir satırdır. Satırdaki nokta durumunu gösterir.
+Cihazlar sekmesinin en üstünden başlayın. Sağlık satırı **Hepsi çalışıyor** der ya da kaç cihaza bakılması gerektiğini söyler, her bölümün notu da nereye bakacağınızı gösterir. Her satırın simgesinde küçük bir durum işareti vardır:
 
-| Nokta | Anlamı |
+| İşaret | Ne anlama gelir |
 |---|---|
 | Gri | Cora henüz bilmiyor |
 | Yeşil | Normal çalışıyor |
-| Turuncu | Bir uyarı ya da arıza var |
-| Kırmızı | Çevrimdışı |
+| Turuncu | Dikkat gerekiyor, örneğin zayıf bir pil |
+| Kırmızı | Çevrimdışı ya da su veya arıza gibi bir alarm |
 
 Daha fazlası için cihazı açın. **Durum** bölümü Cora'nın ondan en son ne zaman haber aldığını gösterir. Görmek istediğiniz şey yakın bir saat ve hiç uyarı olmamasıdır.
 

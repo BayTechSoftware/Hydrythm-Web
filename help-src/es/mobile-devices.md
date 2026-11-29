@@ -1,21 +1,88 @@
 ---
 title: Añadir, editar y eliminar dispositivos
-description: Añade equipos a Cora, asígnalos a un acuario, cámbiales el nombre, comprueba que funcionan bien y quítalos, todo desde la pestaña Dispositivos.
+description: Ve cada dispositivo según lo que hace, filtra por acuario, marca o problemas, comprueba su estado, añade equipos, asígnalos, renómbralos y quítalos.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-La pestaña **Dispositivos** es donde añades, asignas, renombras, revisas y quitas cada equipo. Los dispositivos se agrupan por marca, y cada grupo se puede plegar.
+En la pestaña **Dispositivos** añades, asignas, renombras, compruebas y quitas cada equipo. Está dividida en secciones según lo que hace cada dispositivo, y cada sección empieza cerrada.
 
-![La pestaña Dispositivos](img/mobile-devices.webp "Los equipos se agrupan por marca. Cada grupo se puede plegar.")
+![La pestaña Dispositivos](img/mobile-devices.webp "La línea de estado, los filtros Acuario, Marca y Mostrar, y una tarjeta cerrada por cada tipo de dispositivo.")
+
+## La página Dispositivos {#the-devices-page}
+
+### La línea de estado {#devices-health-line}
+
+Bajo el título, una línea resume tus equipos: **18 dispositivos · Todo funciona** en verde, o **18 dispositivos · 2 requieren atención** en naranja. Se pone roja cuando hay agua o un fallo de por medio. Toca la parte que habla de atención y **Mostrar** pasa a **Requiere atención**. La línea cuenta solo dispositivos, y los que llevan un tiempo inactivos no se cuentan. Se oculta mientras carga la lista y cuando no tienes dispositivos.
+
+### Filtros {#devices-filters}
+
+Tres selectores están bajo la línea de estado. Con texto grande pasan a una segunda línea.
+
+- **Acuario**: **Todos**, o un acuario. Solo aparece si tienes más de un acuario.
+- **Marca**: **Todas las marcas**, o una marca. Todo lo que fabrica Cora cuenta como una sola marca, **Cora**, y el menú la pone primero, seguida de las demás marcas de la A a la Z. Solo aparece si tienes más de una marca.
+- **Mostrar**: **Todos** o **Requiere atención**.
+
+El teléfono recuerda tus elecciones mientras Cora Mobile siga abierta.
+
+### Secciones {#devices-sections}
+
+Una sección solo aparece si tienes un dispositivo de ese tipo. Siempre van en este orden:
+
+| Sección | Qué contiene |
+|---|---|
+| **Hubs y controladores** | Cora Max y Neptune Apex |
+| **Energía y enchufes** | Enchufes que puedes conmutar |
+| **Sensores** | Sondas y sensores que dan una lectura, como temperatura, pH, salinidad o TDS |
+| **Bombas y flujo** | Bombas de oleaje y bombas de retorno, como Jecod y ReefRun |
+| **Dosificación** | ReefDose, DŌS y comederos Jecod |
+| **Relleno (ATO)** | ReefATO+ |
+| **Analizadores** | AquaWiz y Trident |
+
+Cada sección es una tarjeta con un icono, su nombre, un contador, una nota de estado a la derecha y una flecha. Toca la tarjeta para abrirla. Una tarjeta cerrada muestra una línea de vista previa con nombres de dispositivos, los tres primeros y luego **+5** para el resto, por ejemplo *Bomba de retorno, Skimmer, Calentador +5*.
+
+Una sección con agua detectada o un fallo se abre sola y sigue abierta hasta que la cierres. Con **Requiere atención** activado, todas las secciones con algún problema están abiertas.
+
+La nota de estado dice **Todo bien** en verde cuando se sabe que al menos un dispositivo funciona. Si no, enumera los problemas, el más grave primero, hasta dos y luego **+2**: **Agua detectada** o **2 fugas**, **1 fallo**, **3 sin conexión**, **1 batería baja**. Al lado aparece, atenuado, **1 inactivo**.
+
+Dentro de una sección va primero un dispositivo con agua o un fallo, luego los que requieren atención y después el resto de la A a la Z. Un dispositivo sin conexión desde hace más de una semana va al final y se ve atenuado.
+
+### La fila de un dispositivo {#device-rows}
+
+Una fila muestra el icono del dispositivo con una pequeña marca de estado en la esquina, su nombre (hasta dos líneas), una línea en palabras sencillas, una insignia de acuario cuando hace falta y una flecha. Tócala para abrir la página del dispositivo.
+
+La línea dice qué lee el dispositivo o qué está haciendo, por ejemplo *Temperatura 25,1 °C*, *Seco*, *Agua detectada*, *Batería 15 %* o *En línea*. Las lecturas usan palabras sencillas: **Temp. aire**, **Temperatura**, **Humedad**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinidad**, **Sensor de fugas**. Las filas no muestran códigos de modelo ni números de serie. Un dispositivo que se ha quedado callado dice **Visto por última vez hace 3 h**, y pasada una semana **Sin conexión desde el 21 jul**.
+
+
+La sección **Hubs y controladores** siempre lista el Cora Max del acuario como **Este dispositivo**. Una fila de Neptune Apex solo aparece si de verdad tienes uno.
+
+### A qué acuario pertenece un dispositivo {#devices-tank-badge}
+
+Con **Todos** los acuarios, cada dispositivo físico aparece una sola vez, aunque dé servicio a varios acuarios. Su insignia los nombra todos: **RS**, luego **RS · WB100**, luego **RS +2** a partir de dos. Dos dispositivos iguales se numeran en todo el hogar, por ejemplo Cora Max 1 y Cora Max 2.
+
+Un dispositivo que no pertenece a ningún acuario muestra **Sin acuario**. Se queda en la lista con cualquier filtro de acuario, para que puedas encontrarlo y asignarlo.
+
+### Dispositivos inactivos {#devices-inactive}
+
+Un dispositivo sin conexión desde hace más de 7 días está inactivo. Se ve atenuado, va al final de su sección, dice **Sin conexión desde el 21 jul** y no cuenta como que requiere atención. La sección muestra en su lugar, atenuado, **1 inactivo**. Un sensor de fugas que avisó de agua o de un fallo sigue contando.
+
+### Qué requiere atención {#devices-needs-attention}
+
+Un dispositivo requiere atención cuando avisa de una fuga o un fallo, cuando está sin conexión o cuando tiene la batería baja. Un dispositivo que Cora no puede comprobar nunca cuenta como correcto, ni tampoco como un problema.
+
+
+### Controlar un dispositivo a distancia {#remote-control}
+
+La página de un dispositivo dice si puedes controlarlo a distancia, a través del Cora Max del acuario: **Control remoto: listo**, o **Control remoto: no disponible** con un motivo. Los motivos son *ningún dispositivo Cora de este acuario lo está ejecutando ahora* y *el dispositivo Cora que lo ejecuta lleva un rato sin conectarse*. Más detalles en [Más de un dispositivo Cora](/help/mobile-multi-device).
+
 
 ## Añadir equipos {#adding-equipment}
 
 1. En la pestaña **Dispositivos**, toca **Agregar dispositivo**.
-2. Elige la marca: **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
+2. Elige **Productos Cora** para los dispositivos de Cora, u **Otras marcas** para el resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
 3. Sigue los pasos de la marca. Según la marca, es un escaneo de red, una dirección IP, un inicio de sesión o una clave de dispositivo. [Conectar tus equipos](/help/mobile-connections) tiene los pasos de cada marca.
 4. Elige el acuario al que pertenece.
 
@@ -49,7 +116,7 @@ Cora comprueba el Cora Max principal del acuario o, si no hay ninguno elegido, e
 Toca cualquier dispositivo de la lista para abrir su página. Primero están sus controles, y después secciones que funcionan igual para todas las marcas.
 
 - **Estado** muestra su estado, el **Modelo** y el **Firmware** y, cuando el dispositivo no funciona con normalidad, cuándo supo Cora de él por última vez (**Visto por última vez**). El número de serie y otros identificadores (ID del dispositivo, ID de hardware, dirección MAC) quedan ocultos hasta que tocas **Mostrar detalles**. Toca **Ocultar detalles** para cerrarlos de nuevo.
-- **Acuarios** muestra a qué acuario (o acuarios) está asignado. Toca **Cambiar** para reasignarlo.
+- **Acuarios** muestra a qué acuario (o acuarios) está asignado, o **Ningún acuario asignado**. Toca **Cambiar** para reasignarlo.
 - **Conexión** es donde editas su dirección IP, su inicio de sesión o su clave de dispositivo.
 - **Quitar dispositivo**, al final.
 
@@ -69,16 +136,16 @@ Los nombres pueden tener hasta 40 caracteres. Deja el nombre vacío para volver 
 
 El nombre nuevo solo se aplica en Cora. No cambia el nombre en la app del propio fabricante.
 
-## Comprobar que un dispositivo funciona bien {#health}
+## Comprobar si un dispositivo está bien {#health}
 
-Cada dispositivo es una fila de la pestaña Dispositivos, con su icono, su nombre, su modelo y su acuario. El punto de la fila indica su estado.
+Empieza por la parte de arriba de la pestaña Dispositivos. La línea de estado dice **Todo funciona** o cuántos dispositivos requieren atención, y la nota de cada sección te indica dónde mirar. Cada fila lleva una pequeña marca de estado sobre su icono:
 
-| Punto | Qué significa |
+| Marca | Qué significa |
 |---|---|
 | Gris | Cora todavía no lo sabe |
-| Verde | Funciona con normalidad |
-| Naranja | Un aviso o un fallo |
-| Rojo | Sin conexión |
+| Verde | Informa con normalidad |
+| Naranja | Requiere atención, por ejemplo una batería baja |
+| Roja | Sin conexión, o una alarma como agua o un fallo |
 
 Para ver más, abre el dispositivo. Su sección **Estado** muestra cuándo supo Cora de él por última vez. Lo que quieres ver es una hora reciente y ningún aviso.
 

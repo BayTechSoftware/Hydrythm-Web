@@ -2,8 +2,8 @@
 title: Aktywność na Cora Max
 description: Sprawdź na Cora Max, czy polecenie naprawdę dotarło do sprzętu, kto albo co o nie poprosiło i dlaczego zostało odrzucone.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Każdy wiersz pokazuje sprzęt i to, o co poproszono, na przykład *Pompa powrot
 
 **Co o to poprosiło.** Na przykład **Dotknięcie na tym Cora**, **Głos na tym Cora**, **Aplikacja Cora**, **Głos w aplikacji Cora**, **Reguła automatyzacji** albo **Wysłano z chmury**.
 
+
 **Jaką drogą poszło.** **LAN** oznacza, że polecenie poszło przez Twoją własną sieć. **PRZEZ CHMURĘ** oznacza, że poszło przez Cora Cloud. Jeśli masz więcej niż jedno Cora Max, wpis mówi też, które z nich je wykonało.
 
 ## Cztery wyniki
@@ -35,6 +36,8 @@ Legenda na górze ekranu je powtarza.
 | **Bez zmian** | Sprzęt był już w stanie, o który prosisz |
 
 Pod wpisem **Odmówiono** albo **Niepotwierdzone** jest linijka z powodem i z tym, co sprawdzić przed ponowną próbą. Na przykład: *Żadne urządzenie nie odpowiedziało na czas, więc MOGŁO się to jeszcze wykonać. Sprawdź sprzęt przed powtórzeniem.*
+
+Czasowa dolewka ReefATO+ widnieje jako **Dolewka czasowa**. Jeśli Cora Max nie mogła potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, wpis to mówi i prosi o otwarcie Apex Fusion i przestawienie głowicy na Auto.
 
 ## Gdy coś się nie wykonało
 

@@ -3,7 +3,7 @@ title: Aggiornamenti e ripristino
 description: Come si aggiorna da solo Cora Max, finestra di installazione e canale di aggiornamento, controllo della versione, PIN di ripristino e cosa fare se Cora Max non si avvia.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

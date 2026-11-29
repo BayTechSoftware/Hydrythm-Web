@@ -1,8 +1,8 @@
 ---
 title: Geräte und Gerätezustand
-description: Ausrüstung sehen und umbenennen, wählen, welches Cora Max welches Becken abfragt, ein Becken mit stehen gebliebenen Messwerten reparieren und ein Cora Max vom Handy verwalten.
+description: Die Geräteseite lesen, von der Gesundheitszeile und den Filtern bis zu Bereichen und Zeilen, ein Gerät umbenennen, Ausrüstung hinzufügen und ein stilles Becken reparieren.
 section: Cora Max
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -12,26 +12,85 @@ twin: mobile-devices
 
 ## Die Geräteliste {#the-device-list}
 
-![Die Geräteliste auf Cora Max, nach Becken gefiltert und nach Marke gruppiert](img/max-devices.webp "Nach Becken filtern, dann jedes Gerät nach Marke gruppiert, mit einer einzeiligen Zusammenfassung und seinem Becken.")
+![Die Geräteliste auf Cora Max, in Bereiche gegliedert](img/max-devices.webp "Die Gesundheitszeile, die Filter Becken, Marke und Anzeigen, dann eine zugeklappte Karte für jede Geräteart.")
 
-Cora Max sieht dieselbe Ausrüstung wie dein Handy, weil beide dasselbe Konto lesen.
+Cora Max sieht dieselbe Ausrüstung wie dein Handy, weil beide dasselbe Konto lesen. Die Liste ist nach der Aufgabe eines Geräts in Bereiche gegliedert, und jeder Bereich ist zunächst zugeklappt.
 
-In der Liste stehen zuerst die Cora-Familien, dann jede Marke von A bis Z.
+### Die Gesundheitszeile {#devices-health-line}
 
-Mit den Filter-Chips oben zeigst du **Alle Becken** oder nur eins. Die Geräte sind nach Marke gruppiert. Jeder Eintrag hat einen Statuspunkt (grau, wenn Cora es noch nicht weiß, grün, wenn es funktioniert, orange bei einer Warnung oder einem Fehler, rot, wenn es offline ist), eine einzeilige Zusammenfassung dessen, was das Gerät hat (*21 Steckdosen · 4 Fütterungen*, *19 Tests übrig*), das Becken, zu dem es gehört, und wann es **Zuletzt gesehen** wurde.
+Unter dem Titel fasst eine Zeile deine Ausrüstung zusammen: **18 Geräte · Alles in Ordnung** in Grün oder **18 Geräte · 2 brauchen Aufmerksamkeit** in Orange. Sie wird rot, wenn Wasser oder eine Störung im Spiel ist. Tippe auf den Teil mit der Aufmerksamkeit, dann springt **Anzeigen** auf **Braucht Aufmerksamkeit**. Die Zeile zählt nur Geräte, und Geräte, die schon länger inaktiv sind, zählen nicht mit. Sie bleibt ausgeblendet, solange die Liste lädt und wenn du keine Geräte hast.
 
-Tippe auf ein Gerät, um seine Seite zu öffnen. Jede Geräteseite beginnt mit einem Bereich **Status**. Was jede Seite kann, steht unter [Ausrüstung mit Cora Max steuern](/help/max-device-control).
+### Filter {#devices-filters}
+
+Drei Auswahlfelder sitzen unter der Gesundheitszeile. Cora Max merkt sich deine Auswahl nicht.
+
+- **Becken**: **Alle Becken** oder ein Becken. Es erscheint nur, wenn du mehr als ein Becken hast.
+- **Marke**: **Alle Marken** oder eine Marke. Alles, was Cora baut, zählt als eine Marke, **Cora**, und steht im Menü zuerst, danach die übrigen Marken von A bis Z. Es erscheint nur, wenn du mehr als eine Marke hast.
+- **Anzeigen**: **Alle** oder **Braucht Aufmerksamkeit**.
+
+### Bereiche {#devices-sections}
+
+Ein Bereich erscheint nur, wenn du ein Gerät dieser Art hast. Die Reihenfolge ist immer diese:
+
+| Bereich | Was dazugehört |
+|---|---|
+| **Hubs und Steuerungen** | Cora Max und Neptune Apex |
+| **Strom und Steckdosen** | Schaltbare Steckdosen |
+| **Sensoren** | Sonden und Sensoren, die einen Messwert melden, etwa Temperatur, pH, Salinität oder TDS |
+| **Pumpen und Strömung** | Wellenpumpen und Rücklaufpumpen, etwa Jecod und ReefRun |
+| **Dosierung** | ReefDose, DŌS und Jecod-Futterautomaten |
+| **Nachfüllung (ATO)** | ReefATO+ |
+| **Tester** | AquaWiz und Trident |
+
+Jeder Bereich ist eine Karte mit Symbol, Name, Anzahl, einem Statushinweis rechts und einem Pfeil. Tippe auf die Karte, um sie zu öffnen. Eine zugeklappte Karte zeigt eine Vorschauzeile mit Gerätenamen, die ersten drei und dann **+5** für den Rest, zum Beispiel *Rücklaufpumpe, Abschäumer, Heizer +5*.
+
+Ein Bereich mit erkanntem Wasser oder einer Störung öffnet sich von selbst und bleibt offen, bis du ihn schließt. Bei **Braucht Aufmerksamkeit** sind alle Bereiche mit einem Problem offen.
+
+Der Statushinweis sagt grün **Alles OK**, wenn mindestens ein Gerät nachweislich funktioniert. Sonst listet er die Probleme auf, das schwerste zuerst, bis zu zwei und dann **+2**: **Wasser erkannt** oder **2 Lecks**, **1 Störung**, **3 offline**, **1 Akku schwach**. Daneben steht gedämpft **1 inaktiv**.
+
+Innerhalb eines Bereichs kommt zuerst ein Gerät mit Wasser oder einer Störung, dann Geräte, die Aufmerksamkeit brauchen, dann der Rest von A bis Z. Ein Gerät, das länger als eine Woche offline ist, steht ganz hinten und ist abgedunkelt.
+
+### Eine Gerätezeile {#device-rows}
+
+Eine Zeile zeigt das Symbol des Geräts mit einem kleinen Statuspunkt in der Ecke: grün, wenn es meldet, orange, wenn es Aufmerksamkeit braucht, rot, wenn es offline ist oder Alarm schlägt, grau, wenn Cora es noch nicht wissen kann. Dann folgen der Name (bis zu zwei Zeilen), eine Zeile in einfachen Worten, bei Bedarf ein Becken-Abzeichen und ein Pfeil. Zeilen haben keinen Stift und keinen Schalter.
+
+Die Zeile sagt, was das Gerät misst oder tut, zum Beispiel *Temperatur 25,1 °C*, *Trocken*, *Wasser erkannt*, *Akku 15 %* oder *Online*. Messwerte stehen in einfachen Worten: **Lufttemp.**, **Temperatur**, **Luftfeuchte**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinität**, **Lecksensor**. Zeilen zeigen keine Modellcodes und keine Seriennummern. Ein Gerät, das still geworden ist, sagt **Zuletzt gesehen vor 3 Std.**, nach einer Woche **Offline seit 21. Jul.**.
+
+
+Der Bereich **Hubs und Steuerungen** listet dieses Cora Max immer als **Dieses Cora Max** auf. Eine Neptune-Apex-Zeile erscheint nur, wenn du wirklich einen hast.
+
+### Zu welchem Becken ein Gerät gehört {#devices-tank-badge}
+
+Bei **Alle Becken** wird jedes physische Gerät nur einmal aufgeführt, auch wenn es mehrere Becken versorgt. Sein Abzeichen nennt sie: **RS**, dann **RS · WB100**, dann **RS +2** ab drei. Zwei gleiche Geräte werden im ganzen Haushalt durchnummeriert, etwa Cora Max 1 und Cora Max 2.
+
+Ein Gerät ohne Becken zeigt **Kein Becken**. Es bleibt bei jedem Beckenfilter in der Liste, damit du es findest und verknüpfst.
+
+### Inaktive Geräte {#devices-inactive}
+
+Ein Gerät, das länger als 7 Tage offline ist, gilt als inaktiv. Es ist abgedunkelt, steht in seinem Bereich ganz hinten, sagt **Offline seit 21. Jul.** und zählt nicht als Gerät, das Aufmerksamkeit braucht. Der Bereich zeigt stattdessen gedämpft **1 inaktiv**. Ein Lecksensor, der Wasser oder eine Störung gemeldet hat, zählt weiter.
+
+### Was Aufmerksamkeit braucht {#devices-needs-attention}
+
+Ein Gerät braucht Aufmerksamkeit, wenn es ein Leck oder eine Störung meldet, wenn es offline ist oder wenn sein Akku schwach ist. Ein Gerät, das Cora nicht prüfen kann, gilt nie als in Ordnung und nie als Problem.
+
+
+### Ein Gerät öffnen {#device-sheet}
+
+Tippe auf eine Zeile, um das Blatt des Geräts zu öffnen. Es zeigt den Status des Geräts, das Becken oder die Becken, zu denen es gehört (oder **Keinem Becken zugeordnet**), seine eigenen Bedienelemente und **Umbenennen**. Ein Gerät, das Cora Max nur über ein Gateway erreicht, nennt **über** und den Namen des Gateways. **Öffnen** erscheint bei Geräten mit einer eigenen Seite. Was jede Seite kann, steht unter [Ausrüstung von Cora Max aus steuern](/help/max-device-control).
+
+Im Blatt steht auch, ob du das Gerät von unterwegs über das Cora Max des Beckens steuern kannst: **Fernsteuerung: bereit** oder **Fernsteuerung: nicht verfügbar** mit einem Grund. Die Gründe sind *kein Cora-Gerät an diesem Becken führt es gerade aus* und *das Cora-Gerät, das es ausführt, hat sich länger nicht gemeldet*.
 
 Steht in der Liste **Einige Geräte werden noch geladen: Diese Liste ist möglicherweise unvollständig.**, gib ihr einen Moment.
 
 
+
 ### Ein Gerät umbenennen {#renaming-a-device}
 
-Tippe auf den Stift in der Zeile eines Geräts oder auf seiner Seite und gib den neuen Namen ein. Lass den Namen leer, um zum eigenen Namen des Geräts zurückzukehren. Der Name wird mit deinem Handy geteilt und ändert sich dort also auch.
+Tippe auf die Zeile des Geräts, dann in seinem Blatt auf **Umbenennen**, und gib den neuen Namen ein. Die Seite eines Geräts hat neben dem Namen einen Stift, der dasselbe tut. Lass den Namen leer, um zum eigenen Namen des Geräts zurückzukehren. Der Name wird mit deinem Handy geteilt und ändert sich dort also auch.
 
 ### Geräte hinzufügen und entfernen {#adding-and-removing-devices}
 
-Geräte fügst du hier oder auf dem Handy hinzu. Auf dem Handy verschiebst oder trennst du weiterhin ein Gerät, das schon an einem Becken ist, und fügst die Geräte hinzu, für die dich dieser Bildschirm ans Handy verweist. Cora Max zeigt und steuert jedes Gerät. **Gerät hinzufügen** oben auf diesem Bildschirm listet dieselben Marken wie dein Handy, und jede Marke fügst du hier hinzu, wie unten beschrieben. AquaWiz-KH-Controller fügst du hier auch hinzu: Tippe auf **AquaWiz**, melde dich mit Benutzername und Passwort deines AquaWiz-Kontos an und wähle dann die Controller und das Becken. Cora nutzt das Passwort nur einmal und behält nur den Benutzernamen. Einen Controller, der schon an einem Becken ist, verschiebst du auf deinem Handy. Cora ist nicht mit AquaWiz verbunden. Auch Jecod-Pumpen und -Strömungspumpen im WLAN fügst du hier hinzu: Tippe auf **Jecod** und dann auf **Suchen**. Cora Max sucht sie in seinem Heimnetz. Fehlt eine, suche erneut: Die Liste behält, was schon gefunden wurde. Wähle die Pumpen und das Becken. Auch eine Pumpe nur mit Bluetooth fügst du hier hinzu: Halte sie in der Nähe dieses Cora Max und tippe auf **Bluetooth durchsuchen**. Cora Max liest sie einmal über Bluetooth, bevor sie hinzugefügt wird. Cora ist nicht mit Jecod oder Jebao verbunden. Auch Red Sea ReefBeat-Geräte fügst du hier hinzu: Tippe auf **Red Sea** und dann auf **Suchen**. Cora Max sucht sie in seinem Heimnetz, sie müssen also im selben WLAN sein. Wähle die gefundenen Geräte und das Becken. Ein Gerät, das schon an einem Becken ist, verschiebst du auf deinem Handy. Cora ist nicht mit Red Sea verbunden.  Wähle das WLAN, mit dem er sich verbinden soll (ein 2,4-GHz-Netz), und gib das Passwort auf der Bildschirmtastatur ein: Cora Max kann sein eigenes gespeichertes WLAN-Passwort nicht lesen. Auch einen Neptune Apex fügst du hier hinzu: Tippe auf **Neptune Apex**, gib seine Adresse ein oder tippe auf **Suchen** und wähle ihn, gib seine Web-Anmeldung ein und tippe auf **Weiter**. Cora Max prüft die Anmeldung einmal, bevor es etwas hinzufügt, dann wählst du das Becken. Ein Becken, das schon einen Controller hat, änderst du in Cora Mobile auf deinem Handy. Cora ist nicht mit Neptune Systems verbunden. Gibt es noch keine Geräte, steht auf diesem Bildschirm **Tippe auf Gerät hinzufügen, um eines hinzuzufügen.** Mehr dazu unter [Geräte hinzufügen, bearbeiten und entfernen](/help/mobile-devices).
+Geräte fügst du hier oder auf dem Handy hinzu. Auf dem Handy verschiebst oder trennst du weiterhin ein Gerät, das schon an einem Becken ist, und fügst die Geräte hinzu, für die dich dieser Bildschirm ans Handy verweist. Cora Max zeigt und steuert jedes Gerät. **Gerät hinzufügen** oben auf diesem Bildschirm öffnet zuerst **Cora-Produkte**, und die letzte Kachel, **Andere Marken**, listet alle übrigen Marken. Jede Marke fügst du hier hinzu, wie unten beschrieben. AquaWiz-KH-Controller fügst du hier auch hinzu: Tippe auf **AquaWiz**, melde dich mit Benutzername und Passwort deines AquaWiz-Kontos an und wähle dann die Controller und das Becken. Cora nutzt das Passwort nur einmal und behält nur den Benutzernamen. Einen Controller, der schon an einem Becken ist, verschiebst du auf deinem Handy. Cora ist nicht mit AquaWiz verbunden. Auch Jecod-Pumpen und -Strömungspumpen im WLAN fügst du hier hinzu: Tippe auf **Jecod** und dann auf **Suchen**. Cora Max sucht sie in seinem Heimnetz. Fehlt eine, suche erneut: Die Liste behält, was schon gefunden wurde. Wähle die Pumpen und das Becken. Auch eine Pumpe nur mit Bluetooth fügst du hier hinzu: Halte sie in der Nähe dieses Cora Max und tippe auf **Bluetooth durchsuchen**. Cora Max liest sie einmal über Bluetooth, bevor sie hinzugefügt wird. Cora ist nicht mit Jecod oder Jebao verbunden. Auch Red Sea ReefBeat-Geräte fügst du hier hinzu: Tippe auf **Red Sea** und dann auf **Suchen**. Cora Max sucht sie in seinem Heimnetz, sie müssen also im selben WLAN sein. Wähle die gefundenen Geräte und das Becken. Ein Gerät, das schon an einem Becken ist, verschiebst du auf deinem Handy. Cora ist nicht mit Red Sea verbunden.  Wähle das WLAN, mit dem er sich verbinden soll (ein 2,4-GHz-Netz), und gib das Passwort auf der Bildschirmtastatur ein: Cora Max kann sein eigenes gespeichertes WLAN-Passwort nicht lesen. Auch einen Neptune Apex fügst du hier hinzu: Tippe auf **Neptune Apex**, gib seine Adresse ein oder tippe auf **Suchen** und wähle ihn, gib seine Web-Anmeldung ein und tippe auf **Weiter**. Cora Max prüft die Anmeldung einmal, bevor es etwas hinzufügt, dann wählst du das Becken. Ein Becken, das schon einen Controller hat, änderst du in Cora Mobile auf deinem Handy. Cora ist nicht mit Neptune Systems verbunden. Gibt es noch keine Geräte, steht auf diesem Bildschirm **Tippe auf Gerät hinzufügen, um eines hinzuzufügen.** Mehr dazu unter [Geräte hinzufügen, bearbeiten und entfernen](/help/mobile-devices).
 
 ## Primäres Cora Max: welches Gerät mit deiner Ausrüstung spricht {#primary-cora-max}
 

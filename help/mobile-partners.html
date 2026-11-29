@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -201,7 +202,7 @@
 <p>A record doesn't tick off any task in <a href="/help/mobile-maintenance">Maintenance</a>. It's a Journal entry and nothing more. Cora can take it into account like the other things you write in your Journal.</p>
 <h3 id="how-entries-look">How these entries look</h3>
 <p>In the <a href="/help/mobile-journal">Journal</a>, an entry from a company carries a small building icon and <strong>From</strong> the company's name. If the company has no name on record, it says "From a connected service company". An entry for a service that wasn't done has a <strong>Skipped</strong> chip.</p>
-<p>Tap one to open <strong>Journal entry</strong>. It shows the title, who it is from, "Performed" with the date, "Equipment" with the item and any details, and <strong>Notes</strong>. The text is the company's own words, shown exactly as written and never translated. You can't edit it: the screen says "Written by the company, so it can't be edited. To remove it, swipe it away in your Journal." Delete it the way you delete any entry. If you delete one, the company can't bring it back by sending it again. The company can also withdraw an entry it logged by mistake.</p>
+<p>Tap one to open <strong>Journal entry</strong>. It shows the title, who it is from, "Performed" with the date, "Equipment" with the item and any details, and <strong>Notes</strong>. The text is the company's own words, shown exactly as written and never translated. You can't edit it: the screen says "Written by the company. You can delete it, but not edit it. To delete it, swipe it away in your Journal." Delete it the way you delete any entry. If you delete one, the company can't bring it back by sending it again. The company can also withdraw an entry it logged by mistake.</p>
 <h2 id="add-tests">Letting a company add water tests</h2>
 <p>To let a company add the water tests it takes at your tank:</p>
 <ol><li>Open <strong>Settings</strong>, tap your tank, then <strong>Connected partners</strong>.</li><li>On the company's card, turn on <strong>Let this company add water tests</strong> (it shows the company's name when Cora Mobile knows it).</li><li>Read what that means, then tap <strong>Allow</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">If something looks wrong</h2>
 <ul><li><strong>Paused: not included in your plan.</strong> Your plan no longer includes connected partners. The company stays on the list but can't read the tank. Tap the chip, which says <strong>See plans</strong>, to open the plans. Upgrading to Cora Essential or higher lifts the pause.</li><li><strong>Could not create a code, or could not load the connected companies.</strong> Check your connection and try again. <strong>Retry</strong> is on the list.</li><li><strong>The company says the code doesn't work.</strong> It may have expired or already been used. Make a new one with <strong>Get a new code</strong>.</li><li><strong>The company isn't on the list after it connected.</strong> Pull down to refresh.</li><li><strong>You can't find Connected partners.</strong> It's on the tank's settings page, so open the tank first. A removed tank doesn't show it.</li></ul>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-support"><span>Previous</span><b>Reporting a problem</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-11-03.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

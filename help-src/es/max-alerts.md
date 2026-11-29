@@ -2,7 +2,7 @@
 title: Alertas en Cora Max
 description: Qué hacer cuando aparece una alerta en Cora Max, cómo posponerla o descartarla, cambiar los umbrales de alerta en la pantalla de pared y configurar el sonido de alerta.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Los equipos con algo que se acaba tienen un botón **Configuración de alertas**
 
 Lo que significa cada alerta de dosificadora está en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
 
+Si Cora Max no puede confirmar que un cabezal DŌS se detuvo después de una dosis manual, un banner rojo en la página de ese cabezal dice que puede que siga dosificando y te pide que abras Apex Fusion y lo pongas otra vez en Auto. Cora Max sigue intentando detenerlo, y **Intentar detenerlo ahora** lo vuelve a intentar enseguida. También recibes una vez una notificación crítica, *"[Cabezal]: puede que siga dosificando"*. Cuando hayas revisado el cabezal en Apex Fusion, toca **Ya revisé el cabezal en Fusion** y confirma con **Borrarlo**. Cora Max deja entonces de intentarlo y no se envía nada al Apex.
+
 
 ## Sonido de alerta, alertas habladas y encender la pantalla
 
@@ -70,5 +72,5 @@ Estos ajustes son solo de esta pantalla. Están en **Ajustes → Ajustes de Cora
 Para que un Cora Max deje de mostrar alertas en su pantalla, abre Cora Mobile, ve a **Dispositivos →** tu Cora Max y desactiva **Alertas**. El historial de notificaciones y las notificaciones de tu teléfono no cambian.
 
 :::note Una sola alerta para toda la cuenta
-Cada dispositivo no genera su propia copia de una alerta. Cora Max, tu teléfono y cualquier otra pantalla muestran la misma, y desaparece en todos cuando la lectura vuelve al rango.
+Cada dispositivo no genera su propia copia de una alerta. Cora Max, tu móvil y cualquier otra pantalla muestran la misma, y se resuelve en todas cuando la lectura vuelve al rango con un pequeño margen. Un dispositivo que informa todo el tiempo necesita dos lecturas seguidas fuera de rango antes de que salte una alerta nueva.
 :::

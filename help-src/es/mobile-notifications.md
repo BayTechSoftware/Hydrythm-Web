@@ -2,7 +2,7 @@
 title: Notificaciones
 description: Elige qué notificaciones llegan a tu teléfono, ten noches tranquilas, lee lo que te perdiste en la campana y arregla las notificaciones que no llegan.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 24
 group: Alerts and automation
 ---
@@ -32,6 +32,7 @@ Ese interruptor no cubre todo lo que el acuario puede contarte. Un Trident que h
 :::
 
 La botella de residuos cuenta como suministro aunque se llena en lugar de vaciarse. Es algo que hay que vaciar antes de que detenga las pruebas.
+
 
 ### Notificaciones sin interruptor {#other-notifications}
 

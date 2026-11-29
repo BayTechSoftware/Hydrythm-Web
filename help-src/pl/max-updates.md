@@ -3,7 +3,7 @@ title: Aktualizacje i odzyskiwanie
 description: Jak Cora Max sam się aktualizuje, okno instalacji i kanał aktualizacji, sprawdzanie wersji, PIN odzyskiwania i co zrobić, gdy Cora Max się nie uruchamia.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

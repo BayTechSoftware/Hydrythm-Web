@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -238,6 +239,8 @@
 <p>Cora non lo sta valutando: il suo avviso è spento, non ha un intervallo, oppure la lettura è troppo vecchia. Vedi <a href="/it/help/troubleshooting#a-widget-is-grey">Risoluzione dei problemi</a>.</p>
 <h3 id="can-i-stop-notifications-at-night">Posso fermare le notifiche di notte?</h3>
 <p>Cora Mobile non ha ore di silenzio sue. Usa la modalità Full immersion o Non disturbare del telefono, e fai passare Cora se vuoi comunque gli avvisi urgenti. Su Cora Max, <strong>Attenuazione notturna</strong> abbassa la luminosità dello schermo di notte, e puoi spegnere <strong>Suono degli avvisi</strong> in <strong>AUDIO E VOCE</strong> in <strong>Impostazioni → Impostazioni Cora Max</strong>. Di più in <a href="/it/help/mobile-notifications#quiet-at-night">Notifiche</a>.</p>
+<h3 id="why-no-alert-for-one-reading">Perché non ho ricevuto un avviso per una sola lettura strana?</h3>
+<p>Un dispositivo che invia dati di continuo, come un controller o una sonda, deve leggere fuori dal tuo intervallo due volte di fila prima che scatti un nuovo avviso, quindi una lettura isolata viene ignorata. Un test registrato a mano, un risultato ICP o una lettura AquaWiz contano subito. Un avviso si chiude quando la lettura è tornata nell'intervallo con un piccolo margine. Di più in <a href="/it/help/mobile-alerts#what-triggers-an-alert">Avvisi e soglie</a>.</p>
 <h3 id="how-do-i-silence-an-alert">Come silenzio un avviso per un po' senza spegnerlo?</h3>
 <p>Su Cora Max, tocca <strong>Rinvia</strong>. Silenzia quell'avviso su quello schermo per l'<strong>Attesa tra gli avvisi</strong> della regola (fino a 1 settimana). L'avviso resta aperto e il suo intervallo non cambia. Sul telefono, imposta invece un'<strong>Attesa tra gli avvisi</strong> più lunga sulla regola. Di più in <a href="/it/help/mobile-alerts">Avvisi e soglie</a>.</p>
 <h3 id="snooze-or-dismiss">Che differenza c'è tra Rinvia e Ignora?</h3>
@@ -280,7 +283,7 @@
 <hr>
 <p>Ancora non trovi la risposta? <a href="/it/help/troubleshooting">Risoluzione dei problemi</a> passa in rassegna le soluzioni sintomo per sintomo, oppure scrivi a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/equipment-by-brand"><span>Precedente</span><b>Attrezzatura per marca</b></a><a class="pn-n" href="/it/help/glossary"><span>Successivo</span><b>Glossario</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-11-03.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -671,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

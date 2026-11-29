@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -175,6 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#outcomes">What the outcomes mean</a></li><li><a href="#causes">What caused it</a></li><li><a href="#route">How it travelled</a></li><li><a href="#tank-timeline">The tank timeline</a></li></ul></nav>
 <p>Activity lists every attempt to change something on your equipment: outlet switches, feed cycles, doses, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work.</p>
 <p>Go to <strong>Settings → Activity</strong>. If you have more than one tank, pick it with the tank chips at the top.</p>
+<p>A ReefATO+ timed top-off shows as <strong>Timed top-off</strong>. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Activity in Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Activity in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The outcome key at the top, then each action with its outcome, cause and route.</figcaption></figure>
 <h2 id="outcomes">What the outcomes mean</h2>
 <p>Each row carries an outcome. The same key is at the top of the screen under <strong>WHAT THE OUTCOMES MEAN</strong>.</p>
@@ -194,7 +196,7 @@
 <p>Use Activity when you want to know <em>"what did something do?"</em> Use the timeline when you want to know <em>"what was happening around this date?"</em></p>
 <aside class="cal cal-note"><p class="cal-t">Use the timeline with the journal</p><p>The timeline gathers what Cora recorded. The journal holds what you did and why. Read them side by side to see cause and effect around a date.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-livestock"><span>Previous</span><b>Livestock</b></a><a class="pn-n" href="/help/mobile-reef-buddy"><span>Next</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-18.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -585,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

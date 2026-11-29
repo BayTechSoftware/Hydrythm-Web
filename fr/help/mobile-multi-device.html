@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -194,14 +195,14 @@
 <h2 id="what-works-away-from-home">Ce qui fonctionne loin de chez vous</h2>
 <p>Quand vous êtes loin du Wi-Fi de votre aquarium, votre téléphone ne parle pas directement à votre équipement. Une commande part vers Cora Cloud, qui la transmet à un Cora Max à l’aquarium. C’est ce Cora Max qui atteint l’équipement.</p>
 <p>Voici ce que cela signifie pour vous.</p>
-<ul><li><strong>Les mesures et l’historique</strong> sont toujours là, où que vous soyez. Ils sont déjà stockés dans Cora Cloud.</li><li><strong>La commande de l’équipement</strong> fonctionne aussi loin de chez vous, tant qu’un Cora Max à l’aquarium est en ligne et peut joindre cet équipement. Cela couvre par exemple commander une prise, lancer un nourrissage, doser avec une tête ou mettre une pompe en pause. Si aucun Cora Max ne peut le joindre, la commande ne passe pas.</li><li><strong>Les réglages propres d’un appareil</strong> (ses réglages natifs, pas ses mesures) demandent parfois un téléphone sur le <em>même</em> réseau que l’appareil. Un Cora Max à l’aquarium ne suffit pas pour ceux-là. La page de cet appareil indique quand c’est le cas.</li></ul>
+<ul><li><strong>Les mesures et l’historique</strong> sont toujours là, où que vous soyez. Ils sont déjà stockés dans Cora Cloud.</li><li><strong>La commande de l’équipement</strong> fonctionne aussi loin de chez vous, tant qu’un Cora Max à l’aquarium est en ligne et peut joindre cet équipement. Cela couvre par exemple commander une prise, lancer un nourrissage, doser avec une tête ou mettre une pompe en pause. Si aucun Cora Max ne peut le joindre, la commande ne passe pas.</li><li>Chaque ligne d’appareil de l’onglet <strong>Appareils</strong> indique si vous pouvez le commander à distance : <strong>Contrôle à distance : prêt</strong>, ou <strong>Contrôle à distance : indisponible</strong> avec la raison, par exemple qu’aucun appareil Cora de ce bac ne l’exécute en ce moment, ou que l’appareil Cora qui l’exécute ne s’est pas manifesté depuis un moment.</li><li><strong>Remplir</strong> une tête DŌS, ainsi que <strong>Pause</strong> et <strong>Reprendre</strong>, fonctionnent aussi hors du réseau de votre Apex. Ils passent par le Cora Max de l’aquarium. La carte indique <em>« Cora Max a répondu pour la dernière fois à {time}. »</em> Si c’était il y a un moment, elle ajoute qu’un changement envoyé maintenant pourrait attendre ou être annulé.</li><li><strong>Les réglages propres d’un appareil</strong> (ses réglages natifs, pas ses mesures) demandent parfois un téléphone sur le <em>même</em> réseau que l’appareil. Un Cora Max à l’aquarium ne suffit pas pour ceux-là. La page de cet appareil indique quand c’est le cas.</li></ul>
 <p>Deux messages vous disent qu’une commande n’est pas passée proprement.</p>
 <ul><li><strong>"Rien n’a été envoyé"</strong> veut dire que la commande n’a jamais quitté votre téléphone, ou qu’aucun Cora Max à l’aquarium n’a pu la prendre. Rien ne s’est exécuté. Vous le verrez si le Cora Max principal de l’aquarium est hors ligne et qu’aucun autre appareil de cet aquarium ne peut prendre le relais.</li><li><strong>"Elle a peut-être déjà été exécutée"</strong> veut dire que la commande est partie, mais qu’aucun Cora Max ne l’a confirmée à temps. Cora ne sait vraiment pas si elle s’est exécutée. Vérifiez l’équipement lui-même avant de réessayer, pour ne pas l’envoyer deux fois.</li></ul>
 <p>Si l’un de ces messages revient sans cesse, vérifiez qu’un Cora Max à l’aquarium est en ligne. Vous pouvez aussi régler le <strong>Cora Max principal</strong> sur <strong>Tout appareil actif (automatique)</strong> pour que n’importe quel appareil en ligne puisse prendre la commande. Tous les résultats possibles d’une commande sont listés dans <a href="/fr/help/mobile-device-control">Contrôler votre équipement</a>.</p>
 <h2 id="ou-voir-letat-de-chaque-appareil">Où voir l’état de chaque appareil</h2>
 <p>Cora Max affiche l’état d’interrogation de chaque aquarium sous <strong>Paramètres → Paramètres Cora Max → État</strong>. Plus de détails dans <a href="/fr/help/max-devices">Appareils et état des appareils</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-settings"><span>Précédent</span><b>Paramètres de Cora Mobile</b></a><a class="pn-n" href="/fr/help/mobile-plans"><span>Suivant</span><b>Forfaits et abonnements</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -592,7 +593,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

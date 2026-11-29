@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">Besleme telefondan başlamıyor</h3>
 <p>Telefonunuzda <strong>Besle</strong> yalnızca Neptune Apex'i olan bir akvaryumda görünür ve Apex'te programlanmış besleme döngülerinden birini başlatır.</p>
 <ul><li><em>"Bu akvaryumdaki hiçbir Cora Apex'e ulaşamıyor ve siz onun ağında değilsiniz."</em> Apex'in Wi-Fi'sine katılın ya da akvaryuma bir Cora Max eşleştirin.</li><li><em>"Apex yanıt vermedi ama zaten besleme yapıyor olabilir."</em> Tekrar denemeden önce kontrolörü kontrol edin.</li></ul>
+<h3 id="head-may-still-be-dosing">"[Kafa]: hâlâ dozluyor olabilir"</h3>
+<p>Cora, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadı, bu yüzden hâlâ dozluyor olabilir.</p>
+<ol><li>Apex Fusion'ı hemen açın ve kafayı yeniden Auto konumuna alın.</li><li>Cora onu durdurmayı denemeye devam eder. Cora Max'te <strong>Şimdi durdurmayı dene</strong> hemen yeniden dener.</li><li>Kafa Apex Fusion'da artık Manual On konumunda değilse, kafanın sayfasındaki şeritte, telefonda ya da Cora Max'te, <strong>Kafayı Fusion'da kontrol ettim</strong> düğmesine dokunup onaylayın. Telefonda temizleme akvaryumun Cora Max'i üzerinden gider, bu yüzden şerit Cora Max bunu yapınca kaybolur. İstek gönderilemezse şerit kalır. Tekrar deneyin.</li></ol>
+<p>Cora kafayı durdurmayı başarırsa <em>"[Kafa]: durduğu doğrulandı"</em> alırsınız.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Cora Max'im çevrimdışı</h3>
 <p>Telefonunuzda <strong>Cihazlar</strong> sekmesindeki satırında kırmızı bir nokta vardır. Çevrimdışıyken okuduğu ekipman güncellenmeyi bırakır, o ekipman için "bildirim yapmıyor" uyarıları alabilirsiniz ve uzaktan gönderilen komutlar <em>"Hiçbir şey gönderilmedi"</em> olarak dönebilir.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Bir dahaki sefere haberiniz olsun</p><p>Cora Mobile'da <strong>Ayarlar → Otomasyonlar</strong>'ı açın ve <strong>Bir cihaz çevrimdışı olduğunda</strong> tetikleyicisiyle bir kural oluşturun, Cora Max'inizi seçin ve <strong>Beni Bilgilendir</strong> eylemini ekleyin. Ayrıntılar <a href="/tr/help/mobile-automation">Otomasyonlar ve sahneler</a> sayfasında.</p></aside>
 <h3 id="pairing-a-cora-max-fails">Cora Max eşleştirme başarısız oluyor</h3>
 <p>Cora Mobile yeni bir Cora Max'i Bluetooth üzerinden bulur, sonra ona Wi-Fi'nizi verir. Başlamadan önce Cora Mobile'da en az bir akvaryumunuz olsun, Bluetooth açık olsun ve telefonunuz ekranın yakınında olsun. Eşleştirme yarıda durursa Cora Mobile size nedenini, altında <strong>İptal</strong> ve <strong>Tekrar dene</strong> ile söyler.</p>
-<ul><li><em>"Bluetooth kapalı. Açın, ardından tekrar Tara'ya dokunun."</em> Bluetooth'u açın ve yeniden tarayın.</li><li><em>"Cora için Bluetooth izni kapalı. Ayarlar'dan etkinleştirin, ardından tekrar Tara'ya dokunun."</em> Telefonunuzun ayarlarında Cora için Bluetooth'a izin verin. Cora Mobile'daki <strong>Ayarlar → Cihaz erişimi</strong> sizi oraya götürür.</li><li><em>"Bluetooth üzerinden yakında Cora kurulum cihazı bulunamadı."</em> Cora Max'in yanında durun, kurulum ekranını gösterdiğini kontrol edin ve yeniden tarayın.</li><li><strong>Akvaryum Bulunamadı</strong>: önce Cora Mobile'da bir akvaryum oluşturun, sonra eşleştirin.</li><li><em>"Telefonunuz Wi-Fi'nizdeki Cora Max'e ulaşamadı."</em> Telefonunuzu ve Cora Max'i aynı Wi-Fi ağına koyun. iPhone'da Cora'nın Yerel Ağ erişimi olduğunu da kontrol edin (<strong>Ayarlar → Cihaz erişimi</strong>). Sonra <strong>Tekrar dene</strong>'ye dokunun.</li><li><em>"Cora Max bu eşleştirme oturumunu kabul etmedi."</em> Yeniden denemek işe yaramaz. Ekranı kapatın ve <strong>Cihazlar → Cihaz Ekle → Cora</strong> yolundan yeniden başlayın.</li></ul>
+<ul><li><em>"Bluetooth kapalı. Açın, ardından tekrar Tara'ya dokunun."</em> Bluetooth'u açın ve yeniden tarayın.</li><li><em>"Cora için Bluetooth izni kapalı. Ayarlar'dan etkinleştirin, ardından tekrar Tara'ya dokunun."</em> Telefonunuzun ayarlarında Cora için Bluetooth'a izin verin. Cora Mobile'daki <strong>Ayarlar → Cihaz erişimi</strong> sizi oraya götürür.</li><li><em>"Bluetooth üzerinden yakında Cora kurulum cihazı bulunamadı."</em> Cora Max'in yanında durun, kurulum ekranını gösterdiğini kontrol edin ve yeniden tarayın.</li><li><strong>Akvaryum Bulunamadı</strong>: önce Cora Mobile'da bir akvaryum oluşturun, sonra eşleştirin.</li><li><em>"Telefonunuz Wi-Fi'nizdeki Cora Max'e ulaşamadı."</em> Telefonunuzu ve Cora Max'i aynı Wi-Fi ağına koyun. iPhone'da Cora'nın Yerel Ağ erişimi olduğunu da kontrol edin (<strong>Ayarlar → Cihaz erişimi</strong>). Sonra <strong>Tekrar dene</strong>'ye dokunun.</li><li><em>"Cora Max bu eşleştirme oturumunu kabul etmedi."</em> Yeniden denemek işe yaramaz. Ekranı kapatın ve <strong>Cihazlar → Cihaz Ekle → Cora</strong> yolundan yeniden başlayın.</li><li><em>"Kurulum 6 dakikadan uzun sürdü, bu yüzden durduruldu ve Bluetooth bağlantısı kesildi. Cihazı yakında tutup tekrar deneyin."</em> Cora Max'in yanında kalın ve <strong>Tekrar dene</strong>'ye dokunun.</li></ul>
 <p>Diğer her mesaj için <strong>Tekrar dene</strong>'ye dokunun. Kurulumun tamamı <a href="/tr/help/max-setup">Cora Max'i kurma</a> sayfasında.</p>
 <h3 id="cora-max-shows-old-data">Cora Max eski veri gösteriyor</h3>
 <p>Üst çubuktaki durum etiketine bakın. <strong>Çevrimiçi</strong> ve <strong>Bulut</strong> ikisi de sorunsuzdur. Birden fazla Cora Max'iniz varsa veriyi toplamayan <strong>Bulut</strong> gösterir ve ölçümleri aynı derecede günceldir. <strong>Eski</strong> ya da <strong>Çevrimdışı</strong>, Cora Max'in kaynağını kaybettiği ve aldığı son veriyi gösterdiği anlamına gelir.</p>
@@ -259,6 +264,10 @@
 <p>Bu mesajı, bir Neptune Apex eklerken ya da düzenlerken <strong>Devam et</strong>'e dokunduğunuzda görürsünüz. Cora önce yazdığınız girişi (bir şifre yazdıysanız), sonra Apex'in fabrika girişini, en son da girişsiz denedi ve Apex hepsini reddetti.</p>
 <ol><li><strong>İptal</strong>'e dokunun.</li><li>Apex üzerinde ayarlı kullanıcı adını ve şifreyi <strong>Network Setup</strong>, <strong>Login</strong> altında kontrol edin. Apex'inizde giriş yoksa iki alanı da boş bırakın.</li><li>Bunları yeniden yazın ve <strong>Devam et</strong>'e dokunun.</li></ol>
 <p><strong>Yine de kaydet</strong>, yazdığınızı test geçmeden kaydeder. Bunu yalnızca girişin doğru olduğundan eminseniz kullanın. Sonradan Apex'teki girişi değiştirirseniz yenisini <a href="#cora-max-shows-apex-password">Cora Max "Apex şifresi" gösteriyor</a> bölümünde anlatıldığı gibi girin.</p>
+<h3 id="another-unit-answers-here">"Burada başka bir Apex yanıt veriyor"</h3>
+<p>Cora Max, Cora'nın akvaryum için kaydettiği adreste farklı bir Apex yanıt verdiğinde bu kartı <strong>Ayarlar → Cora Max Ayarları</strong> içinde gösterir. Seri numarası Cora'nın bildiği değildir. Cora ona hiçbir şey göndermez ve sizinkini aramaya devam eder.</p>
+<ul><li>Apex'inizi değiştirdiyseniz ya da sıfırladıysanız <strong>Bu benim yeni Apex cihazım</strong>'a, ardından <strong>Kullan</strong>'a dokunun. Cora bir sonraki okumadan itibaren yeni Apex'i kullanır.</li><li>Sizinki değilse, örneğin benzer bir adresteki komşunun kontrolcüsü, <strong>Aramaya devam et</strong>'e dokunun ve telefonunuzda <strong>Bağlantı</strong> altındaki Apex adresini kontrol edin.</li></ul>
+<p>Yeni olanı yalnızca Apex'inizi gerçekten değiştirdiyseniz ya da sıfırladıysanız seçin. Aksi halde başka bir akvaryumun kontrolcüsü yanlışlıkla yönetilebilir.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max "Bulut kaydı reddedildi" gösteriyor</h3>
 <p>Cora Cloud bu ekranın bazı verilerini kaydetmeyi reddediyor. Akvaryumunuzda ya da Cora Max'te bir sorun yok ve ekranda değiştirilmesi gereken bir şey yok. Çözüm bir Cora Cloud güncellemesidir.</p>
 <ol><li><strong>Ayarlar → Cora Max Ayarları</strong>'nı açın ve <strong>DURUM</strong>'a kaydırın. <strong>Bulut kaydı</strong> satırı hangi verilerin reddedildiğini söyler, örneğin bir cihazın ölçümleri ya da prizleri.</li><li><a href="/support.html">Destekle iletişime geçin</a> ve o satırda ne yazdığını bize söyleyin.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Cora Max'i güncelleyin (<a href="/tr/help/max-updates">Güncellemeler ve kurtarma</a>) ya da</li><li>O sahneyi telefonunuzda düzenlemeye devam edin. Her iki durumda da Cora Max'te çalışır.</li></ol>
 <h2 id="alerts-and-notifications">Uyarılar, bildirimler ve günlük özet</h2>
 <h3 id="an-alert-is-not-clearing">Bir uyarı kapanmıyor</h3>
-<p>Bir uyarı, ölçüm aralığa döndüğünde kapanır. Kapanmıyorsa üç olası neden vardır.</p>
-<ul><li>Ölçüm gerçekten aralığın dışında. Widget'ın geçmişine bakın.</li><li>Aralık akvaryumunuza uymuyor. <a href="/tr/help/mobile-alerts">Uyarılar ve eşikler</a> sayfasına bakın.</li><li>Kaynak yanlış. Kalibrasyon gereken bir prob gerçekten aralık dışında olan bir sayı bildirir. Probu düzeltin ve aralığa dokunmayın.</li></ul>
+<p>Bir uyarı, ölçüm aralığa küçük bir pay ile döndüğünde kapanır. Kapanmıyorsa dört olası neden vardır.</p>
+<ul><li>Ölçüm gerçekten aralığın dışında. Widget'ın geçmişine bakın.</li><li>Aralık akvaryumunuza uymuyor. <a href="/tr/help/mobile-alerts">Uyarılar ve eşikler</a> sayfasına bakın.</li><li>Kaynak yanlış. Kalibrasyon gereken bir prob gerçekten aralık dışında olan bir sayı bildirir. Probu düzeltin ve aralığa dokunmayın.</li><li>Ölçüm tam sınırın üstünde. Uyarı, ölçüm içeri küçük bir pay ile döndüğünde kapanır, örneğin pH için 0,05 ya da sıcaklık için 0,2 °C, bu yüzden kenarda gezinen bir değer uyarıyı açık tutar.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">Onayladığım bir uyarı bildirim göndermeyi bırakmıyor</h3>
 <p>Cora Max'teki <strong>Ertele</strong> ve <strong>Kapat</strong> yalnızca o Cora Max'i susturur. Ölçüm aralığın dışında kaldığı sürece telefonunuz bildirim almaya devam eder.</p>
 <ol><li>Onu daha seyrek duymak için uyarı kuralını Cora Mobile'da açın ve daha uzun bir <strong>Uyarılar arası bekleme süresi</strong> (1 haftaya kadar) ayarlayın.</li><li>Aralık akvaryumunuza uymuyorsa aralığın kendisini değiştirin.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">Hâlâ takıldınız mı</h2>
 <p><strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> adresine e-posta gönderin ya da <a href="/tr/help/mobile-support">Sorun bildirme</a> sayfasında anlatıldığı gibi Cora Mobile'dan bildirin. Hangi akvaryum, hangi cihaz, hangi ekran olduğunu ve ne görmeyi beklediğinizi bize söyleyin.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-n" href="/tr/help/how-do-i"><span>Sonraki</span><b>Nasıl yaparım...?</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-24.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -201,6 +202,7 @@
 <ol><li>Scrolle in <strong>Diesen Messwert anzeigen als</strong> ans Ende und tippe auf <strong>Neuer Parameter…</strong>.</li><li>Gib einen <strong>Namen</strong> ein. Ein beliebiger Name, zum Beispiel <em>pH Technikbecken</em> oder <em>pH 2</em>, bis zu 32 Zeichen.</li><li>Tippe auf <strong>Erstellen</strong>. <strong>Erstellen</strong> bleibt grau, bis der Name etwas enthält. <strong>Abbrechen</strong> schließt das Fenster und ändert nichts.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Das Fenster Neuer Parameter"><img src="/help/img/mobile-probes-new-parameter.webp" alt="Das Fenster Neuer Parameter" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Neuer Parameter: Der Messwert bekommt einen eigenen Parameter, mit der Einheit vom Gerät.</figcaption></figure>
 <p>Der Messwert speist nun den neuen Parameter. Der Name behält die Schreibweise, die du eingegeben hast. Gibst du den Namen eines Parameters ein, den du schon hast, wird der Messwert diesem zugeordnet, und sein Name bleibt unverändert. Es wird kein Warnbereich von einem anderen Parameter übernommen.</p>
+<p>Der neue Wert erscheint sofort, wenn du dem Dashboard ein Widget hinzufügst, du kannst ihn also ohne Warten auswählen.</p>
 <h2 id="tests-and-lab-results">Tests und Laborergebnisse</h2>
 <p>Deine eigenen Testkit-Ergebnisse und deine ICP-Ergebnisse stehen ganz unten unter <strong>Tests und Laborergebnisse</strong>. Der Abschnitt ist zunächst zugeklappt, weil allein ein ICP-Bericht Dutzende Elemente hat. Tippe darauf, um ihn zu öffnen. Die Ergebnisse sind gruppiert unter <strong>ICP-Ergebnisse</strong> und <strong>Deine Testergebnisse</strong>.</p>
 <p>Jedes Ergebnis wird wie der Messwert eines Geräts einem Parameter zugeordnet. Tippe auf eines, um <strong>Diesen Messwert anzeigen als</strong> zu öffnen und den Parameter zu wählen, als der es angezeigt wird, zum Beispiel um den pH-Wert eines Testkits getrennt von dem einer Sonde zu halten. Cora sagt es im Abschnitt: Neue Ergebnisse folgen deiner Wahl, frühere bleiben, wo sie sind. Ein Test- oder ICP-Ergebnis wird nie verworfen, deshalb gibt es dafür kein <strong>Diesen Messwert nicht anzeigen</strong>.</p>
@@ -218,7 +220,7 @@
 <p>Die Wasserwert-Ansicht zeigt dann, wie lange es her ist, dass diese Sonde kalibriert wurde. Sondenpflege eignet sich auch gut als wiederkehrende <a href="/de/help/mobile-maintenance">Wartungsaufgabe</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Kalibrierdaten erklären Abweichungen</p><p>Widersprechen sich eine Sonde und ein Testkit, prüf, wann du die Sonde zuletzt kalibriert hast. Das ist meist die Antwort.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-schedules"><span>Zurück</span><b>Ausrüstung planen</b></a><a class="pn-n" href="/de/help/mobile-consumables"><span>Weiter</span><b>Verbrauchsmaterial und Nachfüllwarnungen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-11-03.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -609,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

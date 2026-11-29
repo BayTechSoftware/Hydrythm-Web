@@ -1,8 +1,8 @@
 ---
 title: Appareils et état des appareils
-description: Voyez et renommez l’équipement que lit Cora Max, choisissez quel Cora Max lit chaque aquarium et réparez un aquarium dont les mesures se sont arrêtées.
+description: Lisez la page Appareils, de la ligne de santé et des filtres aux sections et aux lignes, renommez un appareil, ajoutez de l’équipement et réparez un aquarium muet.
 section: Cora Max
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -12,26 +12,85 @@ twin: mobile-devices
 
 ## La liste des appareils {#the-device-list}
 
-![La liste des appareils sur Cora Max, filtrée par aquarium et regroupée par marque](img/max-devices.webp "Filtrez par aquarium, puis chaque appareil regroupé par marque, avec un résumé d’une ligne et son aquarium.")
+![La liste des appareils sur Cora Max, découpée en sections](img/max-devices.webp "La ligne de santé, les filtres Bac, Marque et Afficher, puis une carte repliée pour chaque type d’appareil.")
 
-Cora Max voit le même équipement que votre téléphone, car ils lisent tous les deux le même compte.
+Cora Max voit le même équipement que votre téléphone, car tous deux lisent le même compte. La liste est découpée en sections selon ce que fait l’appareil, et chaque section démarre repliée.
 
-Dans la liste, les familles Cora viennent en premier, puis chaque marque de A à Z.
+### La ligne de santé {#devices-health-line}
 
-Utilisez les puces de filtre en haut pour afficher **Tous les aquariums** ou un seul. Les appareils sont regroupés par marque. Chaque entrée a un point d’état (gris quand Cora ne sait pas encore, vert quand il fonctionne, orange pour un avertissement ou une panne, rouge quand il est hors ligne), un résumé d’une ligne de ce que contient l’appareil (*21 prises · 4 nourrissages*, *19 tests restants*), l’aquarium auquel il appartient et sa **Dernière connexion**.
+Sous le titre, une ligne résume votre équipement : **18 appareils · Tout fonctionne** en vert, ou **18 appareils · 2 à vérifier** en orange. Elle devient rouge quand de l’eau ou une panne est en jeu. Touchez la partie qui parle de vérification et **Afficher** passe sur **À vérifier**. La ligne ne compte que les appareils, et ceux qui sont inactifs depuis un moment n’y figurent pas. Elle reste masquée pendant le chargement et quand vous n’avez aucun appareil.
 
-Touchez un appareil pour ouvrir sa page. Chaque page d’appareil commence par une section **État**. Ce que chaque page permet de faire est expliqué dans [Contrôler l’équipement depuis Cora Max](/help/max-device-control).
+### Filtres {#devices-filters}
 
-Si la liste indique **Chargement de certains appareils en cours : cette liste peut être incomplète.**, patientez un instant.
+Trois sélecteurs se trouvent sous la ligne de santé. Cora Max ne retient pas vos choix.
+
+- **Bac** : **Tous les aquariums**, ou un aquarium. Il n’apparaît que si vous avez plusieurs aquariums.
+- **Marque** : **Toutes les marques**, ou une marque. Tout ce que fabrique Cora compte pour une seule marque, **Cora**, qui figure en premier dans le menu, suivie des autres marques de A à Z. Il n’apparaît que si vous avez plusieurs marques.
+- **Afficher** : **Tous** ou **À vérifier**.
+
+### Sections {#devices-sections}
+
+Une section n’apparaît que si vous avez un appareil de ce type. Elles se suivent toujours dans cet ordre :
+
+| Section | Ce qu’elle contient |
+|---|---|
+| **Hubs et contrôleurs** | Cora Max et Neptune Apex |
+| **Alimentation et prises** | Prises commandables |
+| **Capteurs** | Sondes et capteurs qui donnent une mesure, comme la température, le pH, la salinité ou le TDS |
+| **Pompes et brassage** | Pompes de brassage et pompes de remontée, comme Jecod et ReefRun |
+| **Dosage** | ReefDose, DŌS et distributeurs Jecod |
+| **Osmolateur (ATO)** | ReefATO+ |
+| **Testeurs** | AquaWiz et Trident |
+
+Chaque section est une carte avec une icône, son nom, un compteur, une note d’état à droite et une flèche. Touchez la carte pour l’ouvrir. Une carte repliée montre une ligne d’aperçu avec des noms d’appareils, les trois premiers puis **+5** pour le reste, par exemple *Pompe de remontée, Écumeur, Chauffage +5*.
+
+Une section où de l’eau est détectée ou qui a une panne s’ouvre toute seule et reste ouverte jusqu’à ce que vous la refermiez. Avec **À vérifier**, toutes les sections qui ont un problème sont ouvertes.
+
+La note d’état dit **Tout va bien** en vert quand au moins un appareil est connu pour fonctionner. Sinon elle liste les problèmes, le plus grave d’abord, deux au plus puis **+2** : **Eau détectée** ou **2 fuites**, **1 panne**, **3 hors ligne**, **1 batterie faible**. Un **1 inactif** estompé se trouve à côté.
+
+Dans une section, un appareil avec de l’eau ou une panne passe en premier, puis ceux qui demandent votre attention, puis les autres de A à Z. Un appareil hors ligne depuis plus d’une semaine passe en dernier et est estompé.
+
+### Une ligne d’appareil {#device-rows}
+
+Une ligne montre l’icône de l’appareil avec une petite pastille d’état dans le coin : verte quand il répond, orange quand il demande votre attention, rouge quand il est hors ligne ou en alarme, grise quand Cora ne peut pas encore le savoir. Viennent ensuite son nom (sur deux lignes au plus), une ligne en mots simples, un badge d’aquarium si besoin et une flèche. Les lignes n’ont ni crayon ni interrupteur.
+
+La ligne dit ce que l’appareil mesure ou ce qu’il fait, par exemple *Température 25,1 °C*, *Sec*, *Eau détectée*, *Batterie 15 %* ou *En ligne*. Les mesures sont en mots simples : **Temp. air**, **Température**, **Humidité**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinité**, **Détecteur de fuite**. Les lignes n’affichent ni code de modèle ni numéro de série. Un appareil devenu silencieux indique **Vu il y a 3 h**, et au bout d’une semaine **Hors ligne depuis le 21 juil.**.
+
+
+La section **Hubs et contrôleurs** liste toujours ce Cora Max sous le nom **Ce Cora Max**. Une ligne Neptune Apex n’apparaît que si vous en avez vraiment un.
+
+### À quel aquarium appartient un appareil {#devices-tank-badge}
+
+Avec **Tous les aquariums**, chaque appareil physique est listé une seule fois, même s’il sert plusieurs aquariums. Son badge les énumère : **RS**, puis **RS · WB100**, puis **RS +2** au-delà de deux. Deux appareils identiques sont numérotés dans tout le foyer, par exemple Cora Max 1 et Cora Max 2.
+
+Un appareil qui n’appartient à aucun aquarium affiche **Aucun bac**. Il reste dans la liste sous chaque filtre d’aquarium, pour que vous puissiez le trouver et le lier.
+
+### Appareils inactifs {#devices-inactive}
+
+Un appareil hors ligne depuis plus de 7 jours est inactif. Il est estompé, passe en dernier dans sa section, indique **Hors ligne depuis le 21 juil.** et ne compte pas comme demandant votre attention. La section affiche à la place un **1 inactif** estompé. Un détecteur de fuite qui a signalé de l’eau ou une panne continue d’être compté.
+
+### Ce qui demande votre attention {#devices-needs-attention}
+
+Un appareil demande votre attention quand il signale une fuite ou une panne, quand il est hors ligne ou quand sa batterie est faible. Un appareil que Cora ne peut pas vérifier n’est jamais compté comme en bon état, ni comme un problème.
+
+
+### Ouvrir un appareil {#device-sheet}
+
+Touchez une ligne pour ouvrir la fiche de l’appareil. Elle montre son état, l’aquarium ou les aquariums auxquels il appartient (ou **Lié à aucun aquarium**), ses propres commandes et **Renommer**. Un appareil que Cora Max ne joint que par une passerelle indique **via** et le nom de la passerelle. **Ouvrir** apparaît pour les appareils qui ont une page à eux. Ce que peut faire chaque page se trouve dans [Commander l’équipement depuis Cora Max](/help/max-device-control).
+
+La fiche indique aussi si vous pouvez commander l’appareil à distance, par le Cora Max de l’aquarium : **Contrôle à distance : prêt**, ou **Contrôle à distance : indisponible** avec une raison. Les raisons sont *aucun appareil Cora de ce bac ne l’exécute en ce moment* et *l’appareil Cora qui l’exécute ne s’est pas manifesté depuis un moment*.
+
+Si la liste indique **Chargement de certains appareils en cours : cette liste peut être incomplète.**, laissez-lui un moment.
+
 
 
 ### Renommer un appareil {#renaming-a-device}
 
-Touchez le crayon sur la ligne d’un appareil, ou sur sa page, et tapez le nouveau nom. Laissez le nom vide pour revenir au nom propre de l’appareil. Le nom est partagé avec votre téléphone, il change donc là aussi.
+Touchez la ligne de l’appareil, puis **Renommer** dans sa fiche, et saisissez le nouveau nom. La page d’un appareil a un crayon à côté du nom qui fait la même chose. Laissez le nom vide pour revenir au nom propre de l’appareil. Le nom est partagé avec votre téléphone, il y change donc aussi.
 
 ### Ajouter et retirer des appareils {#adding-and-removing-devices}
 
-Vous ajoutez des appareils ici ou sur votre téléphone. C’est toujours sur le téléphone que vous déplacez ou dissociez un appareil déjà sur un aquarium, et que vous ajoutez les appareils pour lesquels cet écran vous renvoie au téléphone. Cora Max affiche et commande chaque appareil. **Ajouter un appareil**, en haut de cet écran, liste les mêmes marques que votre téléphone, et chaque marque s’ajoute ici comme décrit ci-dessous. Les contrôleurs KH AquaWiz s’ajoutent ici aussi : touchez **AquaWiz**, connectez-vous avec l’identifiant et le mot de passe de votre compte AquaWiz, puis choisissez les contrôleurs et l’aquarium. Cora n’utilise le mot de passe qu’une fois et ne garde que l’identifiant. Un contrôleur déjà sur un aquarium se déplace depuis votre téléphone. Cora n’est pas affilié à AquaWiz. Les pompes et brasseurs Jecod en Wi-Fi s’ajoutent aussi ici : touchez **Jecod**, puis **Rechercher**. Cora Max les cherche sur son réseau domestique. S’il en manque une, relancez la recherche : la liste garde ce qu’elle a déjà trouvé. Choisissez les pompes et l’aquarium. Une pompe en Bluetooth seulement s’ajoute aussi ici : gardez-la près de ce Cora Max et touchez **Rechercher en Bluetooth**. Cora Max la lit une fois en Bluetooth avant de l’ajouter. Cora n’est pas affilié à Jecod ni à Jebao. Les appareils Red Sea ReefBeat s’ajoutent aussi ici : touchez **Red Sea**, puis **Rechercher**. Cora Max les cherche sur son réseau domestique, ils doivent donc être sur le même Wi-Fi. Choisissez les appareils trouvés et l’aquarium. Un appareil déjà lié à un aquarium se déplace depuis votre téléphone. Cora n’est pas affilié à Red Sea.  Choisissez le réseau Wi-Fi qu’il doit rejoindre (un réseau 2,4 GHz) et saisissez son mot de passe sur le clavier de l’écran : Cora Max ne peut pas lire son propre mot de passe Wi-Fi enregistré. Un Neptune Apex s’ajoute aussi ici : touchez **Neptune Apex**, saisissez son adresse ou touchez **Rechercher** et choisissez-le, saisissez son identifiant web et touchez **Suivant**. Cora Max essaie l’identifiant une fois avant d’ajouter quoi que ce soit, puis vous choisissez l’aquarium. Un aquarium qui a déjà un contrôleur se modifie depuis Cora Mobile sur votre téléphone. Cora n’est pas affilié à Neptune Systems. Tant qu’il n’y a aucun appareil, cet écran indique **Touchez Ajouter un appareil pour en ajouter un.** Plus de détails dans [Ajouter, modifier et retirer des appareils](/help/mobile-devices).
+Vous ajoutez des appareils ici ou sur votre téléphone. C’est toujours sur le téléphone que vous déplacez ou dissociez un appareil déjà sur un aquarium, et que vous ajoutez les appareils pour lesquels cet écran vous renvoie au téléphone. Cora Max affiche et commande chaque appareil. **Ajouter un appareil**, en haut de cet écran, ouvre d’abord **Produits Cora**, et sa dernière tuile, **Autres marques**, liste toutes les autres marques. Chaque marque s’ajoute ici comme décrit ci-dessous. Les contrôleurs KH AquaWiz s’ajoutent ici aussi : touchez **AquaWiz**, connectez-vous avec l’identifiant et le mot de passe de votre compte AquaWiz, puis choisissez les contrôleurs et l’aquarium. Cora n’utilise le mot de passe qu’une fois et ne garde que l’identifiant. Un contrôleur déjà sur un aquarium se déplace depuis votre téléphone. Cora n’est pas affilié à AquaWiz. Les pompes et brasseurs Jecod en Wi-Fi s’ajoutent aussi ici : touchez **Jecod**, puis **Rechercher**. Cora Max les cherche sur son réseau domestique. S’il en manque une, relancez la recherche : la liste garde ce qu’elle a déjà trouvé. Choisissez les pompes et l’aquarium. Une pompe en Bluetooth seulement s’ajoute aussi ici : gardez-la près de ce Cora Max et touchez **Rechercher en Bluetooth**. Cora Max la lit une fois en Bluetooth avant de l’ajouter. Cora n’est pas affilié à Jecod ni à Jebao. Les appareils Red Sea ReefBeat s’ajoutent aussi ici : touchez **Red Sea**, puis **Rechercher**. Cora Max les cherche sur son réseau domestique, ils doivent donc être sur le même Wi-Fi. Choisissez les appareils trouvés et l’aquarium. Un appareil déjà lié à un aquarium se déplace depuis votre téléphone. Cora n’est pas affilié à Red Sea.  Choisissez le réseau Wi-Fi qu’il doit rejoindre (un réseau 2,4 GHz) et saisissez son mot de passe sur le clavier de l’écran : Cora Max ne peut pas lire son propre mot de passe Wi-Fi enregistré. Un Neptune Apex s’ajoute aussi ici : touchez **Neptune Apex**, saisissez son adresse ou touchez **Rechercher** et choisissez-le, saisissez son identifiant web et touchez **Suivant**. Cora Max essaie l’identifiant une fois avant d’ajouter quoi que ce soit, puis vous choisissez l’aquarium. Un aquarium qui a déjà un contrôleur se modifie depuis Cora Mobile sur votre téléphone. Cora n’est pas affilié à Neptune Systems. Tant qu’il n’y a aucun appareil, cet écran indique **Touchez Ajouter un appareil pour en ajouter un.** Plus de détails dans [Ajouter, modifier et retirer des appareils](/help/mobile-devices).
 
 ## Cora Max principal : quel appareil parle à votre équipement {#primary-cora-max}
 

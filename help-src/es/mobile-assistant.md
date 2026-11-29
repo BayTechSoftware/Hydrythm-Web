@@ -2,7 +2,7 @@
 title: Preguntar a Cora
 description: Usa Cora Assistant escribiendo o hablando, qué puede ver, qué puede hacer por ti, el interruptor de uso compartido de datos y la memoria.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 33
 group: Intelligence
 twin: max-voice
@@ -50,6 +50,11 @@ Además de responder, Cora puede hacer cosas en el acuario que elegiste. Pídelo
 | Empezar una prueba del Trident | *"Empieza una prueba del Trident"* |
 | Dosificar con un cabezal DŌS | *"Dosifica 5 mL con el cabezal del yodo"* |
 | Controlar equipos Red Sea y Jecod | *"Pausa la bomba de retorno"* |
+| Apagar algo durante un tiempo | *"Apaga la bomba de retorno durante 20 minutos"* |
+| Rellenar con un ReefATO+ durante un tiempo | *"Rellena durante 20 segundos"* |
+| Activar o desactivar una automatización o escena, o detener una escena en marcha | *"Desactiva la automatización de la luz nocturna"* |
+| Leer un AquaWiz ahora | *"Lee mi AquaWiz ahora"* |
+| Decir que se rellenó un depósito DŌS, fijar su volumen, o pausar o reanudar el programa de un cabezal | *"Acabo de rellenar la botella de alcalinidad"* |
 | Recordar algo sobre tu sistema | *"Recuerda que dosifico en dos partes"* |
 
 Cora solo ofrece lo que tiene el acuario. Si no hay un DŌS en el acuario, no puede dosificar.
@@ -57,6 +62,8 @@ Cora solo ofrece lo que tiene el acuario. Si no hay un DŌS en el acuario, no pu
 Anotar una prueba, una entrada del diario o una alimentación se hace en cuanto lo pides. Lo que cambia tus equipos o un rango de alerta es distinto: Cora te dice exactamente qué va a cambiar y espera a que digas que sí. No actúa ante una instrucción poco clara. Si una orden pudo ejecutarse pero Cora no pudo confirmarlo, te lo dice. Revisa el equipo antes de volver a pedirlo.
 
 El control de equipos funciona fuera de casa solo cuando un Cora Max del acuario puede llegar al equipo. Consulta [Qué funciona fuera de casa](/help/mobile-multi-device#what-works-away-from-home).
+
+Cuando Cora apaga algo durante un tiempo, se vuelve a encender solo pasadas los minutos que indicaste, de 1 a 120. Un relleno temporizado dura de 1 a 60 segundos, y Cora Max detiene la bomba cuando se acaba el tiempo. Cora lee un AquaWiz como máximo una vez cada 15 minutos. Una dosis que pides cuenta en el límite diario de ese cabezal.
 
 
 :::warning Cora aconseja. Tú decides
@@ -109,6 +116,8 @@ La etiqueta encima del cuadro de mensajes, **Usando los datos en directo de tu a
 Si no se puede llegar a tu controlador, la etiqueta dice **Controlador en directo sin conexión: usando datos guardados**. Cora trabaja entonces con las últimas lecturas que tiene.
 
 Cora Assistant puede mirar hacia atrás unos seis meses del historial de un parámetro. Así que puedes preguntar *"Compara los últimos seis meses de mi magnesio con mi último ICP."*
+
+Pregunta *"¿Cómo van mis dispositivos?"* y Cora te da un solo resumen del estado de tu equipo. Para un dispositivo Red Sea incluye cada lectura y cada alarma de fallo.
 
 :::note Te dice qué antigüedad tienen los datos
 Cora indica la antigüedad de las lecturas que usa. Si tu última lectura de alcalinidad tiene cuatro días, la respuesta lo dice y no la presenta como actual.

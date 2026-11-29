@@ -2,7 +2,7 @@
 title: Verbundene Partner
 description: Lass eine Wartungsfirma ein Becken mit einem Einmalcode einsehen, bestimme, ob sie Coras Analyse sieht oder Wartungen im Tagebuch einträgt, und trenne sie jederzeit.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Ein Eintrag hakt keine Aufgabe unter [Wartung](/help/mobile-maintenance) ab. Er 
 
 Im [Tagebuch](/help/mobile-journal) trägt ein Eintrag einer Firma ein kleines Gebäudesymbol und **Von** dem Namen der Firma. Hat die Firma keinen Namen hinterlegt, steht dort „Von einer verbundenen Servicefirma“. Ein Eintrag für eine nicht durchgeführte Wartung hat einen Hinweis **Übersprungen**.
 
-Tippe auf einen Eintrag, um **Tagebucheintrag** zu öffnen. Er zeigt den Titel, von wem er stammt, „Durchgeführt am“ mit dem Datum, „Gerät“ mit dem Gerät und seinen Angaben sowie **Notizen**. Der Text sind die eigenen Worte der Firma, genau so angezeigt und nie übersetzt. Du kannst ihn nicht bearbeiten: Der Bildschirm sagt „Von der Firma verfasst und deshalb nicht bearbeitbar. Zum Entfernen wische ihn im Tagebuch weg.“ Lösche ihn wie jeden anderen Eintrag. Hast du einen gelöscht, kann die Firma ihn nicht durch erneutes Senden zurückbringen. Die Firma kann auch einen Eintrag zurückziehen, den sie versehentlich angelegt hat.
+Tippe auf einen Eintrag, um **Tagebucheintrag** zu öffnen. Er zeigt den Titel, von wem er stammt, „Durchgeführt am“ mit dem Datum, „Gerät“ mit dem Gerät und seinen Angaben sowie **Notizen**. Der Text sind die eigenen Worte der Firma, genau so angezeigt und nie übersetzt. Du kannst ihn nicht bearbeiten: Der Bildschirm sagt „Von der Firma verfasst. Du kannst den Eintrag löschen, aber nicht bearbeiten. Zum Löschen wische ihn im Tagebuch weg.“ Lösche ihn wie jeden anderen Eintrag. Hast du einen gelöscht, kann die Firma ihn nicht durch erneutes Senden zurückbringen. Die Firma kann auch einen Eintrag zurückziehen, den sie versehentlich angelegt hat.
 
 ## Eine Firma Wassertests hinzufügen lassen {#add-tests}
 

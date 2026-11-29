@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Zapisy</summary><ul>
@@ -184,6 +185,7 @@
 <p>Legenda na górze ekranu je powtarza.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Wynik</th><th>Znaczenie</th></tr></thead><tbody><tr><td data-th="Wynik"><strong>Potwierdzono</strong></td><td data-th="Znaczenie">Sprzęt odpowiedział, że to wykonał</td></tr><tr><td data-th="Wynik"><strong>Niepotwierdzone</strong></td><td data-th="Znaczenie">Wysłano, ale nic nie odpowiedziało. Nie wiemy, czy zadziałało</td></tr><tr><td data-th="Wynik"><strong>Odmówiono</strong></td><td data-th="Znaczenie">Nie wykonano. Odrzuciła to reguła bezpieczeństwa, blokada albo sam sprzęt</td></tr><tr><td data-th="Wynik"><strong>Bez zmian</strong></td><td data-th="Znaczenie">Sprzęt był już w stanie, o który prosisz</td></tr></tbody></table></div>
 <p>Pod wpisem <strong>Odmówiono</strong> albo <strong>Niepotwierdzone</strong> jest linijka z powodem i z tym, co sprawdzić przed ponowną próbą. Na przykład: <em>Żadne urządzenie nie odpowiedziało na czas, więc MOGŁO się to jeszcze wykonać. Sprawdź sprzęt przed powtórzeniem.</em></p>
+<p>Czasowa dolewka ReefATO+ widnieje jako <strong>Dolewka czasowa</strong>. Jeśli Cora Max nie mogła potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, wpis to mówi i prosi o otwarcie Apex Fusion i przestawienie głowicy na Auto.</p>
 <h2 id="gdy-cos-sie-nie-wykonalo">Gdy coś się nie wykonało</h2>
 <p>Na ekranie dotykowym polecenie wysłane, ale nigdy niepotwierdzone, wygląda tak samo jak polecenie, które zadziałało. Ten ekran pokazuje różnicę.</p>
 <ol><li>Znajdź wpis z tym, o co prosisz.</li><li>Jeśli to <strong>Odmówiono</strong>, przeczytaj powód pod spodem. Nic się nie wykonało.</li><li>Jeśli to <strong>Niepotwierdzone</strong>, sprawdź sam sprzęt przed ponowną próbą, żeby nie zrobić tego dwa razy.</li></ol>
@@ -191,7 +193,7 @@
 <h2 id="aktywnosc-i-dziennik">Aktywność i dziennik</h2>
 <p>Aktywność pokazuje, co zrobił system. <a href="/pl/help/max-records#journal">Dziennik</a> pokazuje, co robisz ręcznie. Razem wyjaśniają większość niespodzianek.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-records"><span>Poprzedni</span><b>Dziennik, obsada i konserwacja</b></a><a class="pn-n" href="/pl/help/max-intelligence"><span>Następny</span><b>Reef Buddy i raporty</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-10-18.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -582,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

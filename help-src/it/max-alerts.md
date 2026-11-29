@@ -2,7 +2,7 @@
 title: Avvisi su Cora Max
 description: Cosa fare quando compare un avviso su Cora Max, come rinviarlo o ignorarlo, cambiare le soglie di avviso dallo schermo a parete e impostare il suono degli avvisi.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ L'attrezzatura con qualcosa che finisce ha un pulsante **Impostazioni avvisi** n
 
 Cosa significa ogni avviso della pompa dosometrica è spiegato in [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
 
+Se Cora Max non riesce a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, un banner rosso nella pagina di quella testa dice che potrebbe ancora dosare e ti chiede di aprire Apex Fusion e rimetterla su Auto. Cora Max continua a provare a fermarla, e **Prova a fermarla ora** riprova subito. Ricevi anche una volta una notifica critica, *"[Testa]: potrebbe stare ancora dosando"*. Dopo aver controllato la testa in Apex Fusion, tocca **Ho controllato la testa in Fusion** e conferma con **Annullala**. Cora Max smette allora di provare, e all'Apex non viene inviato nulla.
+
 
 ## Suono degli avvisi, avvisi parlati e risveglio dello schermo
 
@@ -70,5 +72,5 @@ Queste impostazioni valgono solo per questo schermo. Le trovi in **Impostazioni 
 Per far sì che un Cora Max non mostri proprio gli avvisi sul suo schermo, apri Cora Mobile, vai in **Dispositivi →** il tuo Cora Max e spegni **Avvisi**. La cronologia delle notifiche e le notifiche del telefono non cambiano.
 
 :::note Un solo avviso per tutto l'account
-Ogni dispositivo non genera una sua copia dell'avviso. Cora Max, il telefono e qualsiasi altro schermo mostrano lo stesso avviso, che si chiude su tutti quando la lettura torna nell'intervallo.
+Ogni dispositivo non genera una propria copia di un avviso. Cora Max, il telefono e ogni altro schermo mostrano lo stesso, e si chiude su tutti quando la lettura è tornata nell'intervallo con un piccolo margine. Un dispositivo che invia dati di continuo ha bisogno di due letture di fila fuori intervallo prima che scatti un nuovo avviso.
 :::

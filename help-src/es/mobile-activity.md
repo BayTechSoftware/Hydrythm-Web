@@ -2,7 +2,7 @@
 title: Actividad y línea de tiempo
 description: Ve cada cambio enviado a tus equipos, quién o qué lo pidió y si funcionó, y lee la línea de tiempo del acuario alrededor de una fecha.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Actividad muestra cada intento de cambiar algo en tus equipos: encender o apagar
 
 
 Ve a **Ajustes → Actividad**. Si tienes más de un acuario, elígelo con las etiquetas de acuario de arriba.
+
+Un relleno temporizado de un ReefATO+ aparece como **Relleno temporizado**. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, el detalle de la fila lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.
 
 ![Actividad en Cora Mobile](img/mobile-activity.webp "La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.")
 

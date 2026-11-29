@@ -2,12 +2,12 @@
 title: Connecter votre équipement
 description: Comment connecter à Cora un Neptune Apex, un Red Sea ReefBeat, un Jecod ou un AquaWiz, l’utiliser sans Cora Max et réparer une connexion qui s’arrête.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 12
 group: Equipment
 ---
 
-Cette page montre comment connecter chaque marque d’équipement à Cora et ce dont chaque connexion a besoin. Toutes commencent de la même façon : **Appareils → Ajouter un appareil**, puis choisissez la marque.
+Cette page montre comment connecter chaque marque d’équipement à Cora et ce dont chaque connexion a besoin. Toutes commencent de la même façon : **Appareils → Ajouter un appareil**, puis choisissez **Produits Cora** ou **Autres marques**, et ensuite la marque.
 
 ![La liste des marques dans Ajouter un appareil](img/mobile-add-device-brands.webp "La liste des marques.")
 

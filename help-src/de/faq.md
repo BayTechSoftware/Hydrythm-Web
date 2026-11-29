@@ -2,7 +2,7 @@
 title: Häufige Fragen
 description: Kurze Antworten dazu, was du brauchst, zu Cora Max, Cora unterwegs, Ausrüstung, Warnungen, Reef Buddy, Sprachen, Abos und deinen Daten.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora bewertet es nicht: Die Warnung dafür ist aus, es hat keinen Bereich, oder 
 ### Kann ich Benachrichtigungen nachts abstellen? {#can-i-stop-notifications-at-night}
 
 Cora Mobile hat keine eigenen Ruhezeiten. Nutze den Fokus oder Nicht stören deines Handys und lass Cora durch, wenn du dringende Warnungen trotzdem bekommen willst. Auf Cora Max dimmt **Nachtdimmung** den Bildschirm nachts, und du kannst **Warnton** unter **TON & SPRACHE** in **Einstellungen → Cora Max-Einstellungen** ausschalten. Mehr dazu unter [Benachrichtigungen](/help/mobile-notifications#quiet-at-night).
+
+### Warum bekam ich bei einem einzelnen seltsamen Messwert keine Warnung? {#why-no-alert-for-one-reading}
+
+Ein Gerät, das ständig meldet, etwa ein Controller oder eine Sonde, muss zweimal hintereinander außerhalb deines Bereichs messen, bevor eine neue Warnung auslöst, ein einzelner Ausreißer wird also ignoriert. Ein von Hand erfasster Test, ein ICP-Ergebnis oder ein AquaWiz-Messwert zählt sofort. Eine Warnung verschwindet, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Mehr dazu in [Warnungen und Schwellenwerte](/help/mobile-alerts#what-triggers-an-alert).
 
 ### Wie mache ich eine Warnung eine Weile still, ohne sie auszuschalten? {#how-do-i-silence-an-alert}
 

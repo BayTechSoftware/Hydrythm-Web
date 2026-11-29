@@ -2,7 +2,7 @@
 title: Lire votre tableau de bord
 description: Comment lire le tableau de bord de Cora, des widgets, de l’âge des mesures et des sources à la signification des couleurs et aux cartes qui vont et viennent.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Chaque tableau de bord commence par :
 
 - Le nom de l’aquarium, avec un petit symbole à côté. Touchez le nom pour renommer l’aquarium. C’est tout ce qu’il fait.
 - **Nourrir**, uniquement sur un aquarium équipé d’un Neptune Apex. Il ouvre le **Mode nourrissage** avec les cycles **Nourrissage A** à **Nourrissage D** de votre Apex. Votre Apex décide de ce qui se met en pause et du moment où cela repart, selon votre configuration sur l’Apex. Pendant qu’un cycle tourne, le bouton indique lequel, par exemple **Nourrissage A**. Touchez-le et choisissez **Annuler le nourrissage** pour l’arrêter avant la fin. Loin de chez vous, un Cora Max de l’aquarium envoie la commande pour vous.
+- **En cours**, une petite pastille qui s’affiche tant que quelque chose tourne, comme un mode nourrissage, une scène ou un dosage. Touchez-la pour une carte avec une ligne par élément en cours et son chrono, et un bouton **Arrêter** quand Cora peut arrêter ce type d’élément. Ensuite la ligne indique **Arrêté**, ou **Non confirmé** si l’appareil ne l’a pas confirmé. Un nourrissage lancé en dehors de Cora n’affiche pas de pastille.
 - L’icône de journal, qui ouvre le dernier briefing **Reef Buddy**.
 - L’icône de partage, qui crée un instantané de l’aquarium. Voir [Partager votre aquarium](/help/mobile-sharing).
 - La règle, qui ouvre les **Unités** de cet aquarium. Voir [Le profil de votre aquarium](/help/mobile-tank-profile#units).

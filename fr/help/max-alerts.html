@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts" class="cur" aria-current="page">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -195,13 +196,14 @@
 <h2 id="doser-alerts">Alertes d’appareils et de consommables</h2>
 <p>Un équipement qui consomme quelque chose a un bouton <strong>Paramètres d’alerte</strong> sur sa page dans Cora Max. C’est le cas d’un Trident (réactifs et déchets), des têtes DŌS, des Red Sea™ ReefDose, ReefATO+ et ReefMat. Choisissez le niveau dont vous voulez être averti, et vous recevez une seule notification quand il est franchi. Sur une tête DŌS, <strong>Alertes de dose manquée</strong> vous prévient aussi quand la tête manque ses doses programmées.</p>
 <p>La signification de chaque alerte de doseur est dans <a href="/fr/help/mobile-device-control#doser-alerts">Alertes des doseurs</a>.</p>
+<p>Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, une bannière rouge sur la page de cette tête indique qu’elle dose peut-être encore et vous dit d’ouvrir Apex Fusion et de la remettre sur Auto. Cora Max continue d’essayer de l’arrêter, et <strong>Essayer de l’arrêter maintenant</strong> réessaie tout de suite. Vous recevez aussi une fois une notification critique, <em>« [Tête] : dose peut-être encore »</em>. Après avoir vérifié la tête dans Apex Fusion, touchez <strong>J’ai vérifié la tête dans Fusion</strong> et confirmez avec <strong>Effacer</strong>. Cora Max cesse alors d’essayer, et rien n’est envoyé à l’Apex.</p>
 <h2 id="son-dalerte-alertes-vocales-et-reveil-de-lecran">Son d’alerte, alertes vocales et réveil de l’écran</h2>
 <p>Ces réglages ne concernent que cet écran. Vous les trouvez dans <strong>Paramètres → Paramètres Cora Max</strong>.</p>
 <ul><li><strong>Son d’alerte</strong> (sous <strong>SON ET VOIX</strong>) joue un son quand une nouvelle alerte arrive. Son curseur règle le volume.</li><li><strong>Alertes vocales</strong> (sous <strong>SON ET VOIX</strong>) fait dire l’alerte à voix haute par Cora.</li><li><strong>Réveiller l’écran en cas d’alarme</strong> (sous <strong>AFFICHAGE</strong>) rallume un écran atténué quand une alerte arrive. Les alertes critiques le réveillent toujours.</li></ul>
 <p>Pour qu’un Cora Max n’affiche plus du tout d’alertes à l’écran, ouvrez Cora Mobile, allez dans <strong>Appareils →</strong> votre Cora Max, et désactivez <strong>Alertes</strong>. L’historique des notifications et les notifications de votre téléphone ne changent pas.</p>
-<aside class="cal cal-note"><p class="cal-t">Une seule alerte pour tout le compte</p><p>Chaque appareil ne déclenche pas sa propre copie d’une alerte. Cora Max, votre téléphone et tout autre écran affichent la même, et elle disparaît de tous quand la mesure revient dans sa plage.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">Une seule alerte pour tout le compte</p><p>Chaque appareil ne crée pas sa propre copie d’une alerte. Cora Max, votre téléphone et tout autre écran affichent la même, et elle s’efface partout dès que la mesure est revenue dans la plage avec une petite marge. Un appareil qui remonte des mesures en continu a besoin de deux mesures de suite hors plage avant qu’une nouvelle alerte se déclenche.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-devices"><span>Précédent</span><b>Appareils et état des appareils</b></a><a class="pn-n" href="/fr/help/max-automation"><span>Suivant</span><b>Scènes sur Cora Max</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -592,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

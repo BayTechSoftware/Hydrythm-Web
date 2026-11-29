@@ -2,7 +2,7 @@
 title: Fare domande a Cora
 description: Usa Cora Assistant scrivendo o parlando, scopri cosa vede, cosa può fare per te, l'interruttore di condivisione dei dati e la memoria.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 33
 group: Intelligence
 twin: max-voice
@@ -50,6 +50,11 @@ Oltre a rispondere, Cora può fare cose sulla vasca che hai scelto. Chiedi con p
 | Avviare un test Trident | *"Avvia un test Trident"* |
 | Dosare da una testa DŌS | *"Dosa 5 mL dalla testa dello iodio"* |
 | Comandare l'attrezzatura Red Sea e Jecod | *"Metti in pausa la pompa di risalita"* |
+| Spegnere qualcosa per un tempo stabilito | *"Spegni la pompa di risalita per 20 minuti"* |
+| Far rabboccare un ReefATO+ per un tempo stabilito | *"Rabbocca per 20 secondi"* |
+| Attivare o disattivare un'automazione o una scena, o fermare una scena in corso | *"Disattiva l'automazione della luce notturna"* |
+| Leggere subito un AquaWiz | *"Leggi ora il mio AquaWiz"* |
+| Dire che un contenitore DŌS è stato riempito, impostarne il volume, o mettere in pausa o riprendere il programma di una testa | *"Ho appena riempito la bottiglia dell'alcalinità"* |
 | Ricordare qualcosa del tuo impianto | *"Ricorda che doso a due componenti"* |
 
 Cora offre solo quello che la vasca ha. Se sulla vasca non c'è un DŌS, non può dosare.
@@ -57,6 +62,8 @@ Cora offre solo quello che la vasca ha. Se sulla vasca non c'è un DŌS, non pu�
 Registrare un test, una voce di diario o un pasto avviene quando lo chiedi. Tutto quello che cambia la tua attrezzatura o un intervallo di avviso è diverso: Cora ti dice esattamente cosa sta per cambiare e aspetta il tuo sì. Non agisce su un'istruzione poco chiara. Se un comando potrebbe essere stato eseguito ma Cora non è riuscita a confermarlo, te lo dice. Controlla l'attrezzatura prima di chiedere di nuovo.
 
 Il controllo dell'attrezzatura funziona fuori casa solo quando un Cora Max nella vasca può raggiungere l'attrezzatura. Vedi [Cosa funziona fuori casa](/help/mobile-multi-device#what-works-away-from-home).
+
+Quando Cora spegne qualcosa per un tempo stabilito, si riaccende da solo dopo i minuti indicati, da 1 a 120. Un rabbocco a tempo dura da 1 a 60 secondi, e Cora Max ferma la pompa quando il tempo è scaduto. Cora legge un AquaWiz al massimo una volta ogni 15 minuti. Un dosaggio che chiedi conta nel limite giornaliero di quella testa.
 
 
 :::warning Cora consiglia. Decidi tu
@@ -109,6 +116,8 @@ L'etichetta sopra la casella dei messaggi, **Uso dei dati dal vivo della tua vas
 Se il tuo controller non è raggiungibile, l'etichetta dice **Controller dal vivo offline: uso dei dati salvati**. Cora lavora allora dalle ultime letture che ha.
 
 Cora Assistant può guardare indietro su circa sei mesi di storico di un parametro. Quindi puoi chiedere *"Confronta gli ultimi sei mesi del mio magnesio con il mio ultimo ICP."*
+
+Chiedi *"Come stanno i miei dispositivi?"* e Cora ti dà un unico riepilogo dello stato dell'attrezzatura. Per un dispositivo Red Sea comprende ogni lettura e ogni allarme di guasto.
 
 :::note Ti dice quanto sono vecchi i dati
 Cora indica l'età delle letture che usa. Se la tua ultima lettura di alcalinità ha quattro giorni, la risposta lo dice e non la fa passare per attuale.

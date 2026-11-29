@@ -2,7 +2,7 @@
 title: Cora Max'ten ekipman kontrolü
 description: Cora Max'te Neptune Apex, Trident ve DŌS, Red Sea ReefBeat, Jecod ve AquaWiz için cihaz sayfaları, markaya göre.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -27,9 +27,13 @@ Ekipmanı Cora Max'te (**Ayarlar → Cihazlar** içindeki **Cihaz ekle**) veya t
 | DŌS QD dahil **DŌS** | Her kafanın dozajı, zamanlaması, ne kadar yeteceği ve kap hacmi (duraklatma, doldurma, şimdi dozajlama ve tek seferlik yirmi saniyelik bir ölçümle) |
 | **Red Sea ReefBeat** | Ünitede ne varsa: dozaj kafaları, depo, rulo günleri, pompa modu |
 | **Jecod** | Pompa modu ve yoğunluğu ve günlük programı |
-| **AquaWiz** | Kendi sayfası yok. **Cihazlar** içinde listelenir ve ölçümleri panoya gider |
+| **AquaWiz** | Ölçümleri ve pompası, **Şimdi oku** ve **pH'ını da oku** anahtarı |
 
 Çoğu cihaz sayfasında cihazın adını değiştirmek için bir kalem bulunur. Yeni ad telefonunuzda da görünür. Ayrıntılar [Cihazlar ve cihaz sağlığı](/help/max-devices) sayfasında.
+
+## Şu an çalışıyor {#running-now}
+
+Bir şey çalışırken üst çubukta **Şu an çalışıyor** rozeti görünür: bir besleme modu, süreli bir sahne, bir dozlama, bir güncelleme indirmesi ya da bir kalibrasyon. Dokunursanız, çalışan her iş için bir satır ve onun saati olan bir kart açılır. Cora o tür işi durdurabiliyorsa satırda **Durdur** düğmesi, ayrıca cihazın sayfasını açan bir düğme bulunur. **Durdur**'a dokunduktan sonra düğme **Durduruldu** olur, cihaz onaylamadıysa turuncu **Onaylanmadı** olur. Cora dışında başlattığınız bir besleme görünmez.
 
 ## Neptune Apex {#neptune-apex}
 
@@ -38,6 +42,10 @@ Apex sayfası problarınızı ve prizlerinizi, en üstte de besleme döngülerin
 Prizlere panonun altındaki **Prizler ve Besleme** çekmecesinden de ulaşabilirsiniz. Bu pano için açılmış prizleri (hiç seçmediyseniz hepsini) listeler.
 
 Birkaç modülü olan büyük bir Apex tüm prizlerini ve problarını gösterir. DŌS kafaları priz listesinde hiçbir zaman görünmez, böylece orada birini açıp çalışır halde bırakamazsınız. Kafanın kendi sayfasından dozaj yapın.
+
+Bir prizin sayfasında ayrıca **30 dk kapat** vardır. Prizi hemen kapatır ve süre dolunca Cora onu yeniden açar. **Daha kısa** ve **Daha uzun** ile 1, 5, 10, 15, 20, 30, 45, 60, 90 ya da 120 dakika seçin. Cora *Kapalı. Cora 30 dk sonra yeniden açacak.* der. Zamanlayıcıyı kuramadıysa ya da prizi yeniden açacak çevrimiçi bir Cora Max yoksa bunu söyler ve prizi kendiniz açarsınız. Priz zaten kapalıysa düğme sunulmaz ve prize sonradan gelen her komut zamanlayıcıyı iptal eder.
+
+Akvaryumunuzun adresinde başka bir seri numaralı farklı bir Neptune Apex yanıt verirse Cora Max **Burada başka bir Neptune Apex yanıt veriyor** yazan bir kart gösterir. Apex'inizi değiştirdiyseniz ya da sıfırladıysanız **Bu benim yeni Neptune Apex cihazım**'a, sonra **Bu Neptune Apex kullanılsın mı?** penceresinde **Kullan**'a dokunun: *Cora bir sonraki okumadan itibaren yeni Neptune Apex cihazını kullanacak.* Aksi halde **Aramaya devam et**'e dokunun.
 
 ### Trident {#trident}
 
@@ -50,6 +58,10 @@ Cora'nın bir DŌS kafasıyla elle dozaj yapabilmesi için onu bir kez ölçmeni
 Elle bir dozdan sonra, Apex Fusion'da Kapalı'ya ayarladığınız bir kafa Kapalı kalır. Diğer her kafa Otomatik'e döner.
 
 Bir DŌS'un seviye sensörü yoktur ve boş bir kaptan dozaj yapmaya devam eder. DŌS sayfasındaki **Uyarı ayarları** ile bir dolum uyarısı kurun. Ayrıntılar [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümünde.
+
+### Bir kafa hâlâ dozluyor olabilirse {#dos-held-head}
+
+Elle yapılan bir dozlamadan sonra Cora Max kafayı durdurur ve durduğunu kontrol eder. Bunu doğrulayamazsa kırmızı bir uyarı bunu söyler: *Cora, İyot kafasının manuel dozlamadan sonra durduğunu doğrulayamadı; hâlâ dozluyor olabilir. Apex Fusion'ı hemen açın ve kafayı yeniden Auto konumuna alın. Cora onu durdurmayı denemeye devam ediyor.* Ayrıca bir kez kritik bir bildirim gelir, *İyot: hâlâ dozluyor olabilir*, telefonunuz da aynı uyarıyı gösterir. Apex Fusion'ı açın ve kafayı yeniden Auto konumuna alın. Artık Manual On konumunda değilse, uyarıdaki düğmeyle uyarıyı temizleyin ve **İyot için uyarı silinsin mi?** sorusunu onaylayın. Cora o zaman denemeyi bırakır ve Apex'e hiçbir şey gönderilmez.
 
 ### Bir kafanın ne için kullanıldığı {#what-a-head-is-used-for}
 
@@ -66,6 +78,16 @@ Bir su değişimi çiftini (yeni tuzlu su girişi, eski su çıkışı) **Eşle�
 Her Red Sea ünitesinin yaptığı işe uyan bir sayfası vardır: ReefDose kafaları ve kapları, ReefATO+ deposu, ReefMat rulo günleri ve ReefRun pompa hızları. ReefDose kafaları, ReefATO+ deposu ve ReefMat rulosu için sarf malzemesi uyarıları ünitenin sayfasındaki **Uyarı ayarları** ile kurulur.
 
 Bir Red Sea ünitesi kendini durdurursa sayfası neyin yanlış olduğunu söyler ve çözümü hemen yanına koyar. Bu **Sürdür**, **Acil durumu temizle**, **Sensör temizlendi**, **Zaten yeni bir rulo yükledim** ya da bir dozaj kafası için **Sıfırla**'dır.
+
+### En yüksek günlük doz {#reefdose-max-daily}
+
+Her kafanın başlangıçta günde 300 mL olan bir **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın, sesin ve sizin ayarladığınız günlük dozun bir günde en çok ne kadar dozlayabileceğini sınırlar. **En yüksek günlük doz** kutucuğuna dokunun, günlük mL değerini girin (0'dan büyük, en çok 10.000) ve kaydedin ya da **Varsayılanı kullan**'a dokunun. Sınırın üstünde Cora *40 mL, bu kafanın 30 mL'lik en yüksek günlük dozunun üzerinde. Önce bu kafanın ayarlarından en yüksek günlük dozu yükselt.* der. Bir Neptune DŌS'un, başlangıçta 10 mL olan kendi **Otomasyonlar ve Asistan için günlük sınır** değeri vardır.
+
+### Süreli dolum {#reefato-timed}
+
+**Su tamamlamayı başlat** ve **Su tamamlamayı durdur** düğmelerinin yanında süreli bir su tamamlama vardır. 1 ile 60 saniye arasında bir değer seçin (başlangıçta 10) ve **10 saniye doldur**'a dokunun. Cora **Süreli dolum başlatılsın mı?** diye sorar: *RO/DI suyu 10 saniye boyunca tanka akar, sonra Cora Max pompayı durdurur.* Sonra *10 saniye dolduruluyor. Süre dolunca Cora Max pompayı durdurur.* der. Süreli dolum her zaman akvaryumun Cora Max'i üzerinden internetle çalışır, bu yüzden çevrimiçi bir tane olmalıdır. Yoksa Cora *Süreli dolum internet üzerinden çalışır ve Cora ona ulaşamadı. Hiçbir şey başlatılmadı.* der. Biri çalışırken ikincisi *Bu ReefATO+ üzerinde zaten süreli bir dolum çalışıyor. Yeni bir şey başlatılmadı.* der. Etkinlikte **Süreli dolum** görünür.
+
+Sayfa ayrıca cihazın bildirdiği her ölçümü listeler ve her biri bir kuralda kullanılabilir. Ham sızıntı değeri **ATO sızıntı sensörü ham değeri** olarak adlandırılır ve sızıntı sensörü sayılmaz.
 
 
 
@@ -88,9 +110,13 @@ Jecod pompası günlük zamanlamalarını telefonunuzda olduğu gibi duvardaki e
 
 **Zamanlamayı şuraya kopyala…** bu günü bu Cora Max'in hizmet verdiği her akvaryumdaki diğer pompalara verir; her pompa *Akvaryum · Pompa* olarak listelenir. Pompaları işaretleyin ve **İncele**'ye dokunun. Henüz hiçbir şey gönderilmez. **Kopyaları incele** her pompayı durumuyla (**Kaydedilmedi**, **Pompaya kaydedildi** ya da nedeniyle birlikte **Başarısız**) ve kaç değişiklik alacağıyla listeler. **Düzenleyiciyi aç** o pompanın kendi düzenleyicisini kopyalanan günle açar ve günü yalnızca o düzenleyicideki kaydetme gönderir, yalnızca o pompaya. Bir kaydetme başarısız olursa taslak saklanır, böylece yeniden deneyebilirsiniz. Bazı pompalar kaydedilmemişken çıkarsanız Cora önce sorar: *Kaydedilmemiş kopyalar silinsin mi?*
 
+### Başka bir pompanın tersine çalıştırma {#jecod-anti-sync}
+
+Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Pompaya kaydet**'e dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
+
 ## AquaWiz {#aquawiz}
 
-Bir AquaWiz KH Controller'ın Cora Max'te kendi sayfası yoktur. **Cihazlar** içinde listelenir, orada adını değiştirebilirsiniz, ölçümleri de diğer kaynaklar gibi panoda görünür. Onu burada **Cihaz ekle → AquaWiz** ile veya telefonunuzda ekleyin, telefonunuzda yönetin. [Ekipmanınızı bağlama](/help/mobile-connections) sayfasına bakın.
+Bir AquaWiz KH Controller'ın Cora Max'te kendi sayfası vardır. Onu **Cihazlar** içindeki satırından açın. **Şimdi oku**, kontrolörden yeni bir okuma ister, kontrolör başına en çok 15 dakikada bir. Cora *Güncellendi*, ya da *Yakın zamanda güncellendi, sonraki yenileme 14:20 saatinde*, ya da *AquaWiz'e ulaşılamadı. Birazdan tekrar deneyin.* der. **pH'ını da oku** anahtarı kontrolörün pH probunu diğer pH kaynaklarınızın yanına ekler. Adını **Cihazlar** içindeki satırından değiştirebilirsiniz. **Cihaz ekle → AquaWiz** ile ya da telefonda ekleyin. Bkz. [Ekipmanınızı bağlama](/help/mobile-connections). Bir kural ya da sahne de onu **AquaWiz'i şimdi oku** adımıyla okuyabilir.
 
 ### Cora Max'ten saatlik okuma {#aquawiz-hourly}
 

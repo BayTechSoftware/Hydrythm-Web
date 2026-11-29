@@ -2,8 +2,8 @@
 title: Reef Buddy und Berichte
 description: Das morgendliche Reef Buddy-Briefing auf Cora Max, Rückmeldung zu Insights, Sondenpflege erfassen, ICP-Ergebnisse, Gesundheitsberichte und Verlaufsdiagramme.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ Uhrzeit und Vorleseschalter stellst du unter **Einstellungen → Cora Max-Einste
 ![Der Reef Buddy-Bildschirm auf Cora Max, mit der heutigen Gesundheitsbewertung, den Insights und Seit deinem letzten ICP](img/max-intelligence.webp "Die heutige Bewertung und Zusammenfassung, die Insights und was sich seit deinem letzten ICP bewegt hat.")
 
 Die Reef Buddy-Seite ist dieselbe wie auf deinem Handy: eine Schlagzeile mit Zusammenfassung, **Heute im Überblick**, dann jeder Befund (Insights, Messwerte, die sich bewegt haben, und die tägliche Beobachtung) als eine Karte mit dem, was Cora gesehen hat, den Zahlen und einem kleinen Diagramm. Links steht die Liste, rechts die gewählte Karte. Was die Bewertungen bedeuten, steht unter [Reef Buddy](/help/mobile-reef-buddy).
+
+Eine Sonde, die länger als 24 Stunden still ist, wird nicht als aktueller Wert genannt. Cora formuliert es als letzten Messwert und wie lange er her ist, etwa *letzter Messwert vor 30 Stunden*.
 
 Nachdem du einen Test eingetragen oder ein ICP-Ergebnis hinzugefügt hast, zeigt der Bildschirm **Neue Messwerte seit diesem Briefing** und eine Taste **Briefing aktualisieren**. Tippe darauf, um das Briefing mit den neuen Zahlen neu zu erstellen. Das geht einmal am Tag. Danach steht auf dem Bildschirm *Du kannst das Briefing einmal pro Tag aktualisieren. Nächste Aktualisierung: morgen.*
 

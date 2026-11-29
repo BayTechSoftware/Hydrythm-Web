@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -201,7 +202,7 @@
 <p>Un registro no marca como hecha ninguna tarea de <a href="/es/help/mobile-maintenance">Mantenimiento</a>. Es una entrada del diario y nada más. Cora puede tenerla en cuenta como las demás cosas que escribes en tu diario.</p>
 <h3 id="how-entries-look">Cómo se ven estas entradas</h3>
 <p>En el <a href="/es/help/mobile-journal">diario</a>, una entrada de una empresa lleva un pequeño icono de edificio y <strong>De</strong> seguido del nombre de la empresa. Si la empresa no tiene nombre registrado, dice «De una empresa de servicio conectada». Una entrada de un servicio que no se hizo lleva una etiqueta <strong>Omitido</strong>.</p>
-<p>Toca una para abrir <strong>Entrada del diario</strong>. Muestra el título, de quién es, «Realizado el» con la fecha, «Equipo» con el elemento y sus detalles, y <strong>Notas</strong>. El texto son las palabras de la empresa, mostradas tal cual y nunca traducidas. No puedes editarlo: la pantalla dice «Escrita por la empresa, por lo que no se puede editar. Para quitarla, desliza la entrada en tu diario.» Elimínala como cualquier entrada. Si eliminas una, la empresa no puede recuperarla volviéndola a enviar. La empresa también puede retirar una entrada que registró por error.</p>
+<p>Toca una para abrir <strong>Entrada del diario</strong>. Muestra el título, de quién es, «Realizado el» con la fecha, «Equipo» con el elemento y sus detalles, y <strong>Notas</strong>. El texto son las palabras de la empresa, mostradas tal cual y nunca traducidas. No puedes editarlo: la pantalla dice «Escrita por la empresa. Puedes eliminarla, pero no editarla. Para eliminarla, desliza la entrada en tu diario.» Elimínala como cualquier entrada. Si eliminas una, la empresa no puede recuperarla volviéndola a enviar. La empresa también puede retirar una entrada que registró por error.</p>
 <h2 id="add-tests">Dejar que una empresa añada pruebas de agua</h2>
 <p>Para dejar que una empresa añada las pruebas de agua que hace en tu acuario:</p>
 <ol><li>Abre <strong>Ajustes</strong>, toca tu acuario y luego <strong>Socios conectados</strong>.</li><li>En la tarjeta de la empresa, activa <strong>Permitir que esta empresa añada pruebas de agua</strong> (con el nombre de la empresa cuando Cora Mobile lo conoce).</li><li>Lee lo que implica y toca <strong>Permitir</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Si algo no va bien</h2>
 <ul><li><strong>En pausa: no incluido en tu plan.</strong> Tu plan ya no incluye socios conectados. La empresa sigue en la lista pero no puede leer el acuario. Toca la etiqueta, que dice <strong>Ver planes</strong>, para abrir los planes. Pasar a Cora Essential o superior levanta la pausa.</li><li><strong>No se pudo crear un código o cargar las empresas conectadas.</strong> Comprueba tu conexión e inténtalo de nuevo. <strong>Reintentar</strong> está en la lista.</li><li><strong>La empresa dice que el código no funciona.</strong> Puede haber caducado o ya estar usado. Crea uno nuevo con <strong>Obtener un código nuevo</strong>.</li><li><strong>La empresa no aparece en la lista tras conectarse.</strong> Desliza hacia abajo para actualizar.</li><li><strong>No encuentras Socios conectados.</strong> Está en la página de ajustes del acuario, así que abre primero el acuario. Un acuario quitado no lo muestra.</li></ul>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-support"><span>Anterior</span><b>Informar de un problema</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-11-03.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

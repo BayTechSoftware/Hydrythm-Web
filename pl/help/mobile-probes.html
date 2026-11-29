@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -201,6 +202,7 @@
 <ol><li>W <strong>Pokazuj ten odczyt jako</strong> przewiń na sam koniec i dotknij <strong>Nowy parametr…</strong>.</li><li>Wpisz <strong>Nazwę</strong>. Dowolna nazwa, na przykład <em>pH sump</em> lub <em>pH 2</em>, do 32 znaków.</li><li>Dotknij <strong>Utwórz</strong>. <strong>Utwórz</strong> pozostaje szare, dopóki nazwa jest pusta. <strong>Anuluj</strong> zamyka okno i niczego nie zmienia.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Okno Nowy parametr"><img src="/help/img/mobile-probes-new-parameter.webp" alt="Okno Nowy parametr" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Nowy parametr: odczyt dostaje własny parametr, z jednostką pochodzącą z urządzenia.</figcaption></figure>
 <p>Odczyt zasila teraz nowy parametr. Nazwa zachowuje wpisaną pisownię. Jeśli wpiszesz nazwę parametru, który już masz, odczyt do niego dołączy, a jego nazwa się nie zmieni. Żaden zakres alertów nie jest kopiowany z innego parametru.</p>
+<p>Nowy parametr pojawia się od razu, gdy dodajesz widżet do panelu, więc możesz go wybrać bez czekania.</p>
 <h2 id="tests-and-lab-results">Testy i wyniki laboratoryjne</h2>
 <p>Twoje własne wyniki testów i wyniki ICP są na samym dole, w <strong>Testy i wyniki laboratoryjne</strong>. Sekcja zaczyna zwinięta, bo sam raport ICP ma dziesiątki pierwiastków. Dotknij jej, aby ją otworzyć. Wyniki są pogrupowane pod <strong>Wyniki ICP</strong> i <strong>Twoje wyniki testów</strong>.</p>
 <p>Każdy wynik mapuje się na parametr tak samo jak odczyt urządzenia. Dotknij jednego, aby otworzyć <strong>Pokazuj ten odczyt jako</strong> i wybrać parametr, pod którym się wyświetla, na przykład żeby pH z testu kropelkowego było osobno od pH z sondy. Cora mówi o tym w sekcji: nowe wyniki trafiają pod wybrany parametr, wcześniejsze zostają tam, gdzie są. Wynik testu lub ICP nigdy nie jest odrzucany, więc <strong>Nie pokazuj tego odczytu</strong> nie jest dla niego dostępne.</p>
@@ -218,7 +220,7 @@
 <p>Widok parametru pokazuje wtedy, ile czasu minęło od kalibracji tej sondy. Konserwacja sond dobrze sprawdza się też jako powtarzalne <a href="/pl/help/mobile-maintenance">zadanie konserwacyjne</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Daty kalibracji wyjaśniają rozbieżności</p><p>Gdy sonda i test kropelkowy podają różne wartości, sprawdź, kiedy ostatnio kalibrowano sondę. Zwykle to jest odpowiedź.</p></aside>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-schedules"><span>Poprzedni</span><b>Harmonogramy sprzętu</b></a><a class="pn-n" href="/pl/help/mobile-consumables"><span>Następny</span><b>Materiały eksploatacyjne i alerty uzupełnienia</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-11-03.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -609,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

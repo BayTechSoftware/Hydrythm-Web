@@ -2,7 +2,7 @@
 title: Contrôler votre équipement
 description: Ouvrez la page d’un appareil pour voir son état en direct et commander prises, pompes, têtes de dosage et testeurs, marque par marque.
 section: Cora Mobile
-reviewed: 2026-11-01
+reviewed: 2026-11-29
 order: 13
 group: Equipment
 twin: max-device-control
@@ -35,6 +35,10 @@ Chaque résultat est enregistré dans [Activité](/help/mobile-activity), avec c
 
 Sans Cora Max à l’aquarium, l’équipement Neptune Apex, Red Sea et Jecod ne fonctionne qu’en local : votre téléphone doit être sur le même réseau (ou à portée Bluetooth) pour envoyer une commande. Avec un Cora Max à l’aquarium, Cora Mobile l’envoie par ce Cora Max, même quand vous êtes loin de chez vous.
 
+## En cours {#running-now}
+
+Tant que quelque chose tourne, une pastille **En cours** apparaît dans l’en-tête du tableau de bord : un mode nourrissage, une scène minutée ou un dosage. Touchez-la pour ouvrir une feuille avec une ligne par tâche en cours et son compte à rebours. Quand Cora sait arrêter ce type de tâche, la ligne a un bouton **Arrêter**. Après votre appui, il devient **Arrêté**, ou **Non confirmé** en orange si l’appareil n’a pas confirmé. Un nourrissage lancé hors de Cora n’affiche pas de pastille.
+
 ## Neptune Apex {#neptune-apex}
 
 ![La page d’un Apex dans Cora Mobile, avec son état, ses modules Trident et DŌS, l’association des paramètres et l’aquarium qu’il dessert](img/mobile-apex.webp "La page de l’Apex : État, Modules, Association des paramètres et Aquariums.")
@@ -45,6 +49,7 @@ La page de l’Apex affiche l’état du contrôleur, puis **Modules**, **Associ
 - **Association des paramètres** est l’endroit où vous choisissez ce qu’alimente chaque sonde. Les sondes arrivent dans Cora comme des sources, et vous pouvez les mettre sur un tableau de bord. Voir [Association des paramètres et sondes](/help/mobile-probes).
 - **Aquariums** indique les aquariums que dessert l’Apex. Touchez **Modifier** pour les changer.
 - Les **prises** passent de **Auto** à **Off** ou **On** depuis un widget **Prise** sur le tableau de bord. Auto rend le contrôle à votre programmation Apex. Voir [Référence des widgets](/help/mobile-widgets#outlet).
+- **Éteindre N min.** Dans la feuille d’une prise, **Éteindre 30 min** éteint la prise tout de suite, et Cora la rallume quand le temps est écoulé. Choisissez 1, 5, 10, 15, 20, 30, 45, 60, 90 ou 120 minutes avec **Plus court** et **Plus long**. Cora dit *Éteint. Cora le rallume dans 30 min.* Si elle n’a pas pu régler la minuterie, ou si aucun Cora Max en ligne ne peut rallumer la prise, elle le dit, et vous la rallumez vous-même. Le bouton n’est pas proposé quand la prise est déjà éteinte, et toute commande ultérieure à la prise annule la minuterie.
 
 Votre Apex continue de suivre sa propre programmation. Cora ne change une prise que quand vous le demandez.
 
@@ -82,6 +87,12 @@ Cora ne dose pas à la main avec une tête tant qu’elle n’a pas été mesur�
 L’appareil n’a pas de capteur de niveau et ne s’arrête pas tout seul. Réglez une alerte de réapprovisionnement pour chaque tête sous **Alertes** sur la page du DŌS, pour que Cora vous prévienne avant que le réservoir soit à sec. Voir [Alertes des doseurs](#doser-alerts).
 :::
 
+### Quand une tête dose peut-être encore {#dos-held-head}
+
+Après un dosage manuel, Cora Max arrête la tête et vérifie qu’elle s’est arrêtée. S’il ne peut pas le confirmer, une bannière rouge le dit : *Cora n’a pas pu confirmer l’arrêt de Iode après un dosage manuel : la tête dose peut-être encore. Ouvrez Apex Fusion maintenant et remettez la tête sur Auto. Cora continue d’essayer de l’arrêter.* Vous recevez aussi une seule notification critique, *Iode : dose peut-être encore*. Ouvrez Apex Fusion et remettez la tête sur Auto. Quand elle n’est plus sur Manual On, effacez l’avertissement avec le bouton de la bannière et confirmez **Effacer l’avertissement pour Iode ?** Cora cesse alors d’essayer, et rien n’est envoyé à l’Apex. Sur le téléphone, la demande passe par le Cora Max de l’aquarium : *Cora Max a été invité à effacer l’avertissement. Il disparaît ici dès que Cora Max l’a fait.*
+
+Hors du réseau de l’Apex, **Remplir** et **Pause** ou **Reprendre** passent aussi par le Cora Max de l’aquarium, et Cora relit le résultat. À côté, vous voyez *Cora Max a répondu pour la dernière fois à 14:05.* Quand c’est ancien, il ajoute *Il ne répond peut-être pas en ce moment, un changement envoyé maintenant pourrait donc attendre ou être annulé.*
+
 ### À quoi sert chaque tête {#dos-head-use}
 
 Donnez à chaque tête un **type d’usage** pour que Cora sache ce qu’elle fait et en parle correctement. Les choix sont **Complément**, **Changement d’eau : entrée d’eau salée neuve**, **Changement d’eau : sortie d’eau ancienne**, **Kalkwasser**, **Réacteur à calcium**, **Nourriture**, **Appoint** et **Autre**. Réglez-le sous **Utilisée pour** dans les paramètres de la tête.
@@ -113,6 +124,8 @@ Quand vous êtes loin du réseau de l’appareil, Cora Mobile envoie les command
 
 Pour chaque tête, vous pouvez régler la **Dose par jour** et le **Restant dans le flacon**, lancer **Doser maintenant**, et **Activer le programme**. Les alertes de réapprovisionnement se règlent par tête avec la cloche, comme décrit dans [Alertes des doseurs](#doser-alerts).
 
+Chaque tête a une **Dose quotidienne maximale**, de 300 mL par jour au départ. Elle limite ce que les automatisations, l’assistant, la voix et la dose quotidienne que vous réglez peuvent doser en une journée. Touchez la tuile **Dose quotidienne maximale**, saisissez les mL par jour (plus de 0, jusqu’à 10 000) et enregistrez, ou touchez **Utiliser la valeur par défaut**. Au-delà, Cora dit *40 mL dépasse la dose quotidienne maximale de 30 mL de cette tête. Augmentez d’abord la dose quotidienne maximale dans les réglages de cette tête.* Un Neptune DŌS garde sa propre **Limite quotidienne pour les automatisations et l’assistant**, de 10 mL au départ.
+
 La section **Dosage** affiche les **Prochaines doses**, ce que chaque tête a dosé aujourd’hui (**Dosé aujourd’hui jusqu’ici**), et **Dosé par tête** sur les **7 derniers jours** ou au **Total**. Cora lit ces données tant qu’un Cora Max ou votre téléphone est sur votre réseau domestique.
 
 
@@ -129,6 +142,12 @@ La page du ReefMat affiche le rouleau restant, en jours et en mètres. Touchez *
 ## ReefATO+ {#reefato}
 
 La page du ReefATO+ affiche le niveau du réservoir et les appoints récents. Réglez une alerte de réservoir avec la cloche. Cora estime combien de jours il reste au réservoir d’après la consommation récente de l’osmolateur, et vous pouvez aussi interroger l’Assistant à ce sujet.
+
+### Appoint minuté {#reefato-timed}
+
+À côté de **Démarrer l’appoint** et **Arrêter l’appoint**, il y a un appoint minuté. Réglez de 1 à 60 secondes (10 au départ) et touchez **Remplir 10 secondes**. Cora demande **Lancer un remplissage minuté ?** : *L’eau osmosée coule dans le bac pendant 10 secondes, puis Cora Max arrête la pompe.* Puis elle dit *Remplissage pendant 10 secondes. Cora Max arrête la pompe à la fin.* Un appoint minuté passe toujours par le Cora Max de l’aquarium et par Internet, il faut donc qu’il y en ait un en ligne. Sinon, Cora dit *Un remplissage minuté passe par Internet, et Cora n’a pas pu le joindre. Rien n’a été lancé.* Pendant qu’un appoint tourne, un deuxième dit *Un remplissage minuté est déjà en cours sur ce ReefATO+. Rien de nouveau n’a été lancé.* L’activité affiche **Remplissage minuté**.
+
+La page liste aussi chaque mesure que l’appareil remonte, et chacune peut servir dans une règle. La lecture brute de fuite s’appelle **Valeur brute du capteur de fuite ATO**, et elle n’est pas traitée comme un détecteur de fuite.
 
 ## Quand un appareil Red Sea s’arrête de lui-même {#red-sea-stops}
 
@@ -187,6 +206,10 @@ Une pompe Bluetooth doit être à portée de votre téléphone pour lancer un no
 
 **Vérifications de pannes** règle la fréquence à laquelle Cora relit la pompe pour vous prévenir d’une panne, comme une pompe bloquée ou qui tourne à sec. Si vous le désactivez, ces avertissements s’arrêtent pour cette pompe. Les vérifications de pannes nécessitent un Cora Max à l’aquarium. Votre choix est enregistré et les vérifications démarrent dès qu’un Cora Max est ajouté. **Utiliser ceci pour toutes les pompes de cet aquarium** copie le réglage sur toutes.
 
+### Faire tourner en opposition à une autre pompe {#jecod-anti-sync}
+
+Dans l’éditeur de programme, **Anti-sync depuis** charge la journée d’une autre pompe Jecod du même aquarium dans l’éditeur de cette pompe, avec chaque vitesse inversée : 30 % là-bas devient 70 % ici. Les périodes d’arrêt et de nourrissage restent telles quelles. Choisissez l’autre pompe dans **En opposition avec quelle pompe ?** Rien n’est envoyé à cette pompe avant que vous touchiez **Enregistrer sur la pompe**. Si aucune autre pompe Jecod de l’aquarium n’a de programme, Cora dit *Aucune autre pompe Jecod de ce bac n’a de programme à inverser.*
+
 ## AquaWiz {#aquawiz}
 
 La carte AquaWiz affiche vos mesures d’alcalinité, et le pH si votre appareil le signale. Cora ne peut pas commander un AquaWiz : changez ses réglages dans l’application AquaWiz.
@@ -204,6 +227,9 @@ Sous les mesures, la carte indique quand la dernière a été prise (par exemple
 La carte affiche aussi la pompe et la sonde de pH, et Cora vous alerte quand la pompe signale un défaut ou quand la sonde de pH est en panne ou presque en fin de vie. Cela vaut pour tout AquaWiz, avec ou sans Cora Max. Quand un Cora Max lit l’appareil toutes les heures, la carte affiche aussi le niveau de la boîte à eau, et Cora vous alerte quand il reste bas ou haut plus d’une heure.
 
 Si votre appareil suit son réservoir, Cora vous prévient quand le produit s’épuise, au seuil d’alerte réglé sur le contrôleur. Vous pouvez toujours le changer depuis sa règle dans le [Centre d’alertes](/help/mobile-alerts), et votre changement est conservé.
+
+Une règle ou une scène peut demander une mesure fraîche avec l’étape **Lire l'AquaWiz maintenant**. Elle lit au plus une fois toutes les 15 minutes par AquaWiz, et une règle exécutée plus tôt saute la lecture.
+
 
 
 ## Ce qui se passe après un changement {#what-happens-after-you-change-something}

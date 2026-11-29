@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -189,6 +190,10 @@
 <p>Ogni widget con un parametro misurato mostra la sua <strong>età</strong> e la sua <strong>fonte</strong>, proprio come sul telefono. Un numero con <code>2d</code> accanto ha due giorni. I riquadri di dispositivi e comandi mostrano invece il loro stato.</p>
 <h3 id="when-the-screen-is-dimmed">Quando lo schermo è attenuato</h3>
 <p>Dopo il tempo di <strong>Attenua dopo</strong> senza tocchi, lo schermo si attenua. Il primo tocco lo risveglia soltanto, così non può premere un comando per sbaglio. Tocca di nuovo per usare lo schermo.</p>
+<h3 id="running-now">In corso</h3>
+<p>Mentre qualcosa è in funzione, nella barra in alto compare l'etichetta <strong>In corso</strong>. Può essere una modalità pasto, una scena, un dosaggio, il download di un aggiornamento o una calibrazione. Toccala per una scheda con una riga per ogni cosa in corso e il suo timer. Dove Cora Max può fermare quel tipo di cosa, la riga ha <strong>Ferma</strong>, e <strong>Apri pagina</strong> porta alla pagina del dispositivo. Dopo <strong>Ferma</strong>, la riga dice <strong>Fermato</strong>, oppure <strong>Non confermato</strong> se il dispositivo non lo ha confermato. Se è in corso più di quanto sta nello spazio, la scheda finisce con <strong>Altre 2 in corso</strong> (o quante sono). Un pasto avviato fuori da Cora non mostra l'etichetta.</p>
+<h3 id="animations">Animazioni</h3>
+<p>Quanto si muove lo schermo è un'impostazione. Apri <strong>Impostazioni → Impostazioni Cora Max</strong> e sotto <strong>SCHERMO</strong> scegli per <strong>Animazioni</strong> <strong>Auto</strong>, <strong>Complete</strong>, <strong>Ridotte</strong> o <strong>Disattivate</strong>. Un Cora Max che non è stato impostato parte su <strong>Disattivate</strong>, che alleggerisce il suo processore. <strong>Ridotte</strong> mostra solo brevi dissolvenze. <strong>Auto</strong> parte come misurato e scende a <strong>Disattivate</strong> solo se lo schermo fatica. Se l'impostazione Android <strong>Rimuovi animazioni</strong> è attiva, nulla si muove qualunque cosa scelga qui. La scelta vale solo per questo Cora Max.</p>
 <h2 id="the-tank-menu">Il menu della vasca</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Il menu della vasca aperto sopra la dashboard, con Registra parametri, Diario, Reef Buddy e le altre schermate della vasca"><img src="/help/img/max-menu.webp" alt="Il menu della vasca aperto sopra la dashboard, con Registra parametri, Diario, Reef Buddy e le altre schermate della vasca" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Il menu della vasca, aperto dal nome della vasca nella barra in alto.</figcaption></figure>
 <p>Tocca il nome della vasca per aprire il menu della vasca sullo schermo.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">Se qualcosa sembra fuori posto</h2>
 <p>Se le letture sembrano vecchie, o l'etichetta di stato è ambra o rossa, parti da <a href="/it/help/troubleshooting">Risoluzione dei problemi</a>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-setup"><span>Precedente</span><b>Configurare Cora Max</b></a><a class="pn-n" href="/it/help/max-reef-room"><span>Successivo</span><b>La Reef Room</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-10-13.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

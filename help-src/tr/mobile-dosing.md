@@ -2,7 +2,7 @@
 title: Dozaj ürünleri ve dozaj hesaplayıcı
 description: Alkalinite, kalsiyum ve magnezyum ürünlerinizin yoğunluğunu kontrol edin, kendi ürünlerinizi ekleyin ve ne kadar ekleyeceğinizi dozaj hesaplayıcısıyla bulun.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 28
 group: Records
 ---
@@ -70,3 +70,5 @@ Tüketim değiştiğinde bir sonuca varmadan önce daha yakından bakın. Alkali
 Neptune DŌS ya da Red Sea ReefDose gibi bağlı bir dozaj pompanız varsa kafaları, her kafada ne kaldığı ve ne dozladığı dahil kendi ölçümleriyle görünür. Onları nasıl çalıştırıp dolduracağınız [Ekipmanınızı kontrol etme](/help/mobile-device-control) sayfasında, düşük kap ve kaçırılan doz uyarıları da [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümünde anlatılır.
 
 Bir otomasyon da bir DŌS kafasından dozaj yapabilir. Bu, kafanın ayarlarında kafa için kendi günlük sınırınızı belirlemediğiniz sürece kafa başına günde 10 mL ile sınırlıdır. [Otomasyonlar ve sahneler](/help/mobile-automation#actions) sayfasına bakın.
+
+Bir ReefDose kafasının başlangıçta günde 300 mL olan kendi **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın ve sesin en çok ne kadar dozlayabileceğini sınırlar ve kafanın ayarlarından değiştirirsiniz. Bkz. [ReefDose](/help/mobile-device-control#reefdose).

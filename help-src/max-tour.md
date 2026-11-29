@@ -2,7 +2,7 @@
 title: The Cora Max home screen
 description: What the top bar, status tag, alert tags, tank menu and dashboard on Cora Max mean, and how to switch tanks and open Outlets & Feed.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Every widget with a measured parameter shows its **age** and **source**, just li
 ### When the screen is dimmed {#when-the-screen-is-dimmed}
 
 After the **Dim after** time with no touch, the screen dims. Your first tap only wakes it, so it can't press a control by accident. Tap again to use the screen.
+
+### Running now {#running-now}
+
+While something is running, a **Running now** tag shows in the top bar. That can be a feed mode, a scene, a dose, an update download or a calibration. Tap it for a card with one row per running thing and its clock. Where Cora Max can stop that kind of thing, the row has **Stop**, and **Open page** goes to the device's page. After you tap **Stop**, the row says **Stopped**, or **Not confirmed** if the device didn't confirm. If more is running than fits, the card ends with **2 more running** (or however many). A feed started outside Cora shows no tag.
+
+### Animations {#animations}
+
+How much the screen moves is a setting. Open **Settings → Cora Max Settings**, and under **DISPLAY** pick **Auto**, **Full**, **Reduced** or **Off** for **Animations**. A Cora Max that hasn't been set starts on **Off**, which saves its processor. **Reduced** shows only short fades. **Auto** starts as measured and only ever steps down to **Off** if the screen struggles. If Android's own **Remove animations** setting is on, nothing moves whatever you choose here. The choice belongs to this Cora Max only.
 
 ## The tank menu {#the-tank-menu}
 

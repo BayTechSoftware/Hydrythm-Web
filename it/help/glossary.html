@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -179,7 +180,7 @@
 <h2 id="cooldown">Attesa</h2>
 <p>Il tempo minimo che Cora aspetta prima di inviare di nuovo lo stesso avviso, da 15 minuti a una settimana. Evita che un unico problema in corso ti mandi notifiche ogni pochi minuti. La imposti per ogni regola di avviso come <strong>Attesa tra gli avvisi</strong>. Vedi <a href="/it/help/mobile-alerts">Avvisi e soglie</a>.</p>
 <h2 id="automation">Automazione</h2>
-<p>Una regola che parte da sola, come "se la temperatura supera 27, accendi la ventola". Ogni regola ha un <a href="#trigger">trigger</a>, <a href="#condition">condizioni</a> facoltative e una o più azioni. Le trovi in Cora Mobile in <strong>Impostazioni → Automazioni</strong>. Vedi <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p>
+<p>Una regola che parte da sola, come "se la temperatura supera 27, accendi la ventola". Ogni regola ha un <a href="#trigger">trigger</a>, <a href="#condition">condizioni</a> facoltative e una o più azioni. Le trovi in Cora Mobile in <strong>Impostazioni → Automazioni</strong> e su Cora Max in <strong>Impostazioni → Automazioni</strong>. Vedi <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p>
 <h2 id="alert">Avviso</h2>
 <p>Cora che ti dice che qualcosa richiede attenzione. Di solito è una lettura fuori dall'intervallo che hai impostato. Può anche essere un parametro che si muove troppo in fretta, un guasto dell'attrezzatura, un dispositivo che ha smesso di inviare dati, un materiale di consumo che sta finendo o un risultato di laboratorio in arrivo. La maggior parte degli avvisi si chiude da sola quando il problema passa. Vedi <a href="/it/help/mobile-alerts">Avvisi e soglie</a>.</p>
 <h2 id="child-lock">Blocco bambini</h2>
@@ -267,7 +268,7 @@
 <h2 id="trident">Trident</h2>
 <p>Il tester di Neptune per alcalinità, calcio e magnesio. Funziona con un Neptune Apex. Vedi <a href="/it/help/equipment-by-brand">Attrezzatura per marca</a>.</p>
 <h2 id="trigger">Trigger</h2>
-<p>Quello che fa partire un'<a href="#automation">automazione</a>: un parametro che supera un valore, un avviso, un'ora del giorno, o un dispositivo che va offline o torna online. Vedi <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p>
+<p>Quello che fa partire un'<a href="#automation">automazione</a>: un parametro che supera un valore, un avviso, un'ora del giorno, l'inizio di un pasto, o un dispositivo che va offline o torna online. Vedi <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p>
 <h2 id="tank">Vasca</h2>
 <p>Un volume d'acqua che segui. Un impianto per i frag o una vasca di quarantena contano come vasche separate. Vedi <a href="/it/help/mobile-tank-profile">Il profilo della tua vasca</a>.</p>
 <h2 id="removed-tank">Vasca rimossa</h2>
@@ -275,7 +276,7 @@
 <h2 id="widget">Widget</h2>
 <p>Un riquadro di una dashboard che mostra una cosa, come un valore, un indicatore, un grafico o una presa. Vedi <a href="/it/help/mobile-widgets">Guida ai widget</a>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/faq"><span>Precedente</span><b>Domande frequenti</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-11-03.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -666,7 +667,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -2,8 +2,8 @@
 title: Reef Buddy i raporty
 description: Poranne podsumowanie Reef Buddy na Cora Max, ocenianie spostrzeżeń, zapisywanie konserwacji sond, wyniki ICP, raporty zdrowia i wykresy historii.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ Godzinę i przełącznik czytania na głos ustawisz w **Ustawienia → Ustawieni
 ![Ekran Reef Buddy na Cora Max, z dzisiejszą oceną zdrowia, spostrzeżeniami i sekcją Od ostatniego ICP](img/max-intelligence.webp "Dzisiejsza ocena i podsumowanie, spostrzeżenia i to, co się zmieniło od ostatniego ICP.")
 
 Strona Reef Buddy jest taka sama jak w telefonie: nagłówek i podsumowanie, **Dziś w skrócie**, a potem każde ustalenie (spostrzeżenia, odczyty, które się zmieniły, i codzienna obserwacja) jako karta z tym, co zobaczyła Cora, liczbami i małym wykresem. Lista jest po lewej, wybrana karta po prawej. Co oznaczają oceny, wyjaśnia [Reef Buddy](/help/mobile-reef-buddy).
+
+Sonda milcząca dłużej niż 24 godziny nie jest podawana jako bieżąca wartość. Cora opisuje ją jako ostatni odczyt i to, jak dawno był, na przykład *ostatni odczyt 30 godzin temu*.
 
 Po zapisaniu testu albo dodaniu wyniku ICP ekran pokazuje **Są nowe pomiary od tego podsumowania** i przycisk **Zaktualizuj podsumowanie**. Dotknij go, żeby przygotować podsumowanie od nowa z nowymi liczbami. Działa to raz dziennie. Potem ekran mówi *Podsumowanie możesz aktualizować raz dziennie. Następna aktualizacja: jutro.*
 

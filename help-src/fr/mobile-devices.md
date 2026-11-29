@@ -1,21 +1,88 @@
 ---
 title: Ajouter, modifier et retirer des appareils
-description: Ajoutez un équipement à Cora, attribuez-le à un aquarium, renommez-le, vérifiez qu’il fonctionne bien et retirez-le, le tout depuis l’onglet Appareils.
+description: Voyez chaque appareil selon ce qu’il fait, filtrez par bac, marque ou problèmes, vérifiez son état, ajoutez, attribuez, renommez et retirez l’équipement.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-L’onglet **Appareils** est l’endroit où vous ajoutez, attribuez, renommez, vérifiez et retirez chaque équipement. Les appareils sont regroupés par marque, et vous pouvez replier chaque groupe.
+L’onglet **Appareils** sert à ajouter, attribuer, renommer, vérifier et retirer chaque équipement. Il est découpé en sections selon ce que fait l’appareil, et chaque section démarre repliée.
 
-![L’onglet Appareils](img/mobile-devices.webp "L’équipement est regroupé par marque. Chaque groupe se replie.")
+![L’onglet Appareils](img/mobile-devices.webp "La ligne de santé, les filtres Bac, Marque et Afficher, puis une carte repliée pour chaque type d’appareil.")
+
+## La page Appareils {#the-devices-page}
+
+### La ligne de santé {#devices-health-line}
+
+Sous le titre, une ligne résume votre équipement : **18 appareils · Tout fonctionne** en vert, ou **18 appareils · 2 à vérifier** en orange. Elle devient rouge quand de l’eau ou une panne est en jeu. Touchez la partie qui parle de vérification et **Afficher** passe sur **À vérifier**. La ligne ne compte que les appareils, et ceux qui sont inactifs depuis un moment n’y figurent pas. Elle reste masquée pendant le chargement et quand vous n’avez aucun appareil.
+
+### Filtres {#devices-filters}
+
+Trois sélecteurs se trouvent sous la ligne de santé. Avec un grand texte, ils passent sur une deuxième ligne.
+
+- **Bac** : **Tous**, ou un aquarium. Il n’apparaît que si vous avez plusieurs aquariums.
+- **Marque** : **Toutes les marques**, ou une marque. Tout ce que fabrique Cora compte pour une seule marque, **Cora**, qui figure en premier dans le menu, suivie des autres marques de A à Z. Il n’apparaît que si vous avez plusieurs marques.
+- **Afficher** : **Tous** ou **À vérifier**.
+
+Le téléphone garde vos choix tant que Cora Mobile reste ouvert.
+
+### Sections {#devices-sections}
+
+Une section n’apparaît que si vous avez un appareil de ce type. Elles se suivent toujours dans cet ordre :
+
+| Section | Ce qu’elle contient |
+|---|---|
+| **Hubs et contrôleurs** | Cora Max et Neptune Apex |
+| **Alimentation et prises** | Prises commandables |
+| **Capteurs** | Sondes et capteurs qui donnent une mesure, comme la température, le pH, la salinité ou le TDS |
+| **Pompes et brassage** | Pompes de brassage et pompes de remontée, comme Jecod et ReefRun |
+| **Dosage** | ReefDose, DŌS et distributeurs Jecod |
+| **Osmolateur (ATO)** | ReefATO+ |
+| **Testeurs** | AquaWiz et Trident |
+
+Chaque section est une carte avec une icône, son nom, un compteur, une note d’état à droite et une flèche. Touchez la carte pour l’ouvrir. Une carte repliée montre une ligne d’aperçu avec des noms d’appareils, les trois premiers puis **+5** pour le reste, par exemple *Pompe de remontée, Écumeur, Chauffage +5*.
+
+Une section où de l’eau est détectée ou qui a une panne s’ouvre toute seule et reste ouverte jusqu’à ce que vous la refermiez. Avec **À vérifier**, toutes les sections qui ont un problème sont ouvertes.
+
+La note d’état dit **Tout va bien** en vert quand au moins un appareil est connu pour fonctionner. Sinon elle liste les problèmes, le plus grave d’abord, deux au plus puis **+2** : **Eau détectée** ou **2 fuites**, **1 panne**, **3 hors ligne**, **1 batterie faible**. Un **1 inactif** estompé se trouve à côté.
+
+Dans une section, un appareil avec de l’eau ou une panne passe en premier, puis ceux qui demandent votre attention, puis les autres de A à Z. Un appareil hors ligne depuis plus d’une semaine passe en dernier et est estompé.
+
+### Une ligne d’appareil {#device-rows}
+
+Une ligne montre l’icône de l’appareil avec une petite pastille d’état dans le coin, son nom (sur deux lignes au plus), une ligne en mots simples, un badge d’aquarium si besoin et une flèche. Touchez-la pour ouvrir la page de l’appareil.
+
+La ligne dit ce que l’appareil mesure ou ce qu’il fait, par exemple *Température 25,1 °C*, *Sec*, *Eau détectée*, *Batterie 15 %* ou *En ligne*. Les mesures sont en mots simples : **Temp. air**, **Température**, **Humidité**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinité**, **Détecteur de fuite**. Les lignes n’affichent ni code de modèle ni numéro de série. Un appareil devenu silencieux indique **Vu il y a 3 h**, et au bout d’une semaine **Hors ligne depuis le 21 juil.**.
+
+
+La section **Hubs et contrôleurs** liste toujours le Cora Max de l’aquarium sous le nom **Ce Cora Max**. Une ligne Neptune Apex n’apparaît que si vous en avez vraiment un.
+
+### À quel aquarium appartient un appareil {#devices-tank-badge}
+
+Avec **Tous** les aquariums, chaque appareil physique est listé une seule fois, même s’il sert plusieurs aquariums. Son badge les énumère : **RS**, puis **RS · WB100**, puis **RS +2** au-delà de deux. Deux appareils identiques sont numérotés dans tout le foyer, par exemple Cora Max 1 et Cora Max 2.
+
+Un appareil qui n’appartient à aucun aquarium affiche **Aucun bac**. Il reste dans la liste sous chaque filtre d’aquarium, pour que vous puissiez le trouver et l’attribuer.
+
+### Appareils inactifs {#devices-inactive}
+
+Un appareil hors ligne depuis plus de 7 jours est inactif. Il est estompé, passe en dernier dans sa section, indique **Hors ligne depuis le 21 juil.** et ne compte pas comme demandant votre attention. La section affiche à la place un **1 inactif** estompé. Un détecteur de fuite qui a signalé de l’eau ou une panne continue d’être compté.
+
+### Ce qui demande votre attention {#devices-needs-attention}
+
+Un appareil demande votre attention quand il signale une fuite ou une panne, quand il est hors ligne ou quand sa batterie est faible. Un appareil que Cora ne peut pas vérifier n’est jamais compté comme en bon état, ni comme un problème.
+
+
+### Commander un appareil à distance {#remote-control}
+
+La page d’un appareil indique si vous pouvez le commander à distance, par le Cora Max de l’aquarium : **Contrôle à distance : prêt**, ou **Contrôle à distance : indisponible** avec une raison. Les raisons sont *aucun appareil Cora de ce bac ne l’exécute en ce moment* et *l’appareil Cora qui l’exécute ne s’est pas manifesté depuis un moment*. Plus de détails dans [Plusieurs appareils Cora](/help/mobile-multi-device).
+
 
 ## Ajouter un équipement {#adding-equipment}
 
 1. Dans l’onglet **Appareils**, touchez **Ajouter un appareil**.
-2. Choisissez la marque : **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** ou **AquaWiz**.
+2. Choisissez **Produits Cora** pour les appareils de Cora, ou **Autres marques** pour le reste : **Neptune Apex**, **Red Sea**, **Jecod** ou **AquaWiz**.
 3. Suivez les étapes de la marque. Selon la marque, c’est une recherche sur le réseau, une adresse IP, une connexion à un compte ou une clé d’appareil. [Connecter votre équipement](/help/mobile-connections) donne les étapes pour chaque marque.
 4. Choisissez l’aquarium auquel il appartient.
 
@@ -49,7 +116,7 @@ Cora vérifie le Cora Max principal de l’aquarium ou, si aucun n’est choisi,
 Touchez n’importe quel appareil de la liste pour ouvrir sa page. Ses commandes viennent en premier, puis des sections qui fonctionnent de la même façon pour toutes les marques.
 
 - **État** affiche son état, son **Modèle** et son **Micrologiciel** et, si l’appareil ne fonctionne pas normalement, la dernière fois que Cora a eu de ses nouvelles (**Dernière connexion**). Son numéro de série et ses autres identifiants (ID d’appareil, ID matériel, adresse MAC) restent masqués jusqu’à ce que vous touchiez **Afficher les détails**. Touchez **Masquer les détails** pour les refermer.
-- **Aquariums** indique à quel aquarium (ou à quels aquariums) il est attribué. Touchez **Modifier** pour le réattribuer.
+- **Aquariums** indique à quel aquarium (ou à quels aquariums) il est attribué, ou **Aucun aquarium assigné**. Touchez **Modifier** pour le réattribuer.
 - **Connexion** est l’endroit où vous modifiez son adresse IP, ses identifiants ou sa clé d’appareil.
 - **Retirer l'appareil**, en bas.
 
@@ -69,16 +136,16 @@ Les noms peuvent faire jusqu’à 40 caractères. Laissez le nom vide pour reven
 
 Le nouveau nom ne s’applique que dans Cora. Il ne change pas le nom dans l’application du fabricant.
 
-## Vérifier qu’un appareil fonctionne bien {#health}
+## Vérifier qu’un appareil va bien {#health}
 
-Chaque appareil est une ligne de l’onglet Appareils, avec son icône, son nom, son modèle et son aquarium. Le point sur la ligne indique son état.
+Commencez en haut de l’onglet Appareils. La ligne de santé dit **Tout fonctionne** ou combien d’appareils demandent votre attention, et la note de chaque section indique où regarder. Chaque ligne porte une petite pastille d’état sur son icône :
 
-| Point | Signification |
+| Pastille | Ce qu’elle signifie |
 |---|---|
-| Gris | Cora ne sait pas encore |
-| Vert | Fonctionne normalement |
-| Orange | Un avertissement ou une panne |
-| Rouge | Hors ligne |
+| Grise | Cora ne sait pas encore |
+| Verte | Répond normalement |
+| Orange | Demande votre attention, par exemple une batterie faible |
+| Rouge | Hors ligne, ou alarme comme de l’eau ou une panne |
 
 Pour en savoir plus, ouvrez l’appareil. Sa section **État** indique la dernière fois que Cora a eu de ses nouvelles. Vous voulez une heure récente et aucun avertissement.
 

@@ -2,7 +2,7 @@
 title: Leer tu panel
 description: Cómo leer el panel de Cora, desde los widgets, la antigüedad de las lecturas y las fuentes hasta lo que significan los colores y las tarjetas que aparecen y desaparecen.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Cada panel empieza con:
 
 - El nombre del acuario, con un pequeño icono al lado. Toca el nombre para cambiar el nombre del acuario. No hace nada más.
 - **Alimentar**, solo en un acuario con un Neptune Apex. Abre el **Modo alimentación** con los ciclos **Feed A** a **Feed D** de tu Apex. Tu Apex decide qué se pausa y cuándo vuelve, según lo configuraste allí. Mientras un ciclo está en marcha, el botón muestra cuál, por ejemplo **Feed A**. Tócalo y elige **Cancelar alimentación** para terminarlo antes. Fuera de casa, un Cora Max del acuario envía la orden por ti.
+- **En curso**, una pequeña etiqueta que aparece mientras algo está en marcha, como un modo alimentación, una escena o una dosis. Tócala para ver una tarjeta con una fila por cada cosa en curso y su reloj, y un botón **Detener** donde Cora puede detener ese tipo de cosa. Después la fila dice **Detenido**, o **Sin confirmar** si el dispositivo no lo confirmó. Una alimentación iniciada fuera de Cora no muestra la etiqueta.
 - El icono del periódico, que abre el último resumen de **Reef Buddy**.
 - El icono de compartir, que crea una instantánea del acuario. Consulta [Compartir tu acuario](/help/mobile-sharing).
 - La regla, que abre **Unidades** para este acuario. Consulta [El perfil de tu acuario](/help/mobile-tank-profile#units).

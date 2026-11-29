@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -181,7 +182,7 @@
 <h2 id="aquawiz">AquaWiz™</h2>
 <p>AquaWiz KH Controller, tester alkaliczności. Cora odczytuje go przez własną chmurę AquaWiz. Zobacz <a href="/pl/help/equipment-by-brand">Sprzęt według marki</a>.</p>
 <h2 id="automation">Automatyzacja</h2>
-<p>Reguła, która działa sama, na przykład „jeśli temperatura przekroczy 27, włącz wentylator”. Każda reguła ma <a href="#trigger">wyzwalacz</a>, opcjonalne <a href="#condition">warunki</a> i jedną albo więcej akcji. Znajdziesz je w Cora Mobile w <strong>Ustawienia → Automatyzacje</strong>. Zobacz <a href="/pl/help/mobile-automation">Automatyzacje i sceny</a>.</p>
+<p>Reguła, która działa sama, na przykład „jeśli temperatura przekroczy 27, włącz wentylator”. Każda reguła ma <a href="#trigger">wyzwalacz</a>, opcjonalne <a href="#condition">warunki</a> i jedną albo więcej akcji. Znajdziesz je w Cora Mobile w <strong>Ustawienia → Automatyzacje</strong> i na Cora Max w <strong>Ustawienia → Automatyzacje</strong>. Zobacz <a href="/pl/help/mobile-automation">Automatyzacje i sceny</a>.</p>
 <h2 id="child-lock">Blokada rodzicielska</h2>
 <p>Ustawienie Cora Max, które po określonym czasie bez dotyku nie pozwala nikomu przełączać sprzętu z tego ekranu, ani dotykiem, ani głosem. Odczyty i pytania nadal działają. Zobacz <a href="/pl/help/max-settings#child-lock">Ustawienia Cora Max</a>.</p>
 <h2 id="cora-assistant">Cora Assistant</h2>
@@ -267,7 +268,7 @@
 <h2 id="command-outcome">Wynik polecenia</h2>
 <p>Jak zakończyło się polecenie wysłane do sprzętu. <strong>Potwierdzono</strong>: sprzęt odpowiedział, że to wykonał. <strong>Niepotwierdzone</strong>: wysłano, ale nic nie odpowiedziało, więc sprawdź urządzenie. <strong>Odmówiono</strong>: nie wykonano. <strong>Bez zmian</strong>: już tak było. Zobacz <a href="/pl/help/mobile-device-control">Sterowanie sprzętem</a>.</p>
 <h2 id="trigger">Wyzwalacz</h2>
-<p>To, co budzi <a href="#automation">automatyzację</a>: parametr przekraczający wartość, alert, godzina dnia albo urządzenie, które przechodzi w tryb offline albo wraca. Zobacz <a href="/pl/help/mobile-automation">Automatyzacje i sceny</a>.</p>
+<p>To, co budzi <a href="#automation">automatyzację</a>: parametr przekraczający wartość, alert, godzina dnia, początek karmienia albo urządzenie, które przechodzi w tryb offline albo wraca. Zobacz <a href="/pl/help/mobile-automation">Automatyzacje i sceny</a>.</p>
 <h2 id="saved-design">Zapisany projekt</h2>
 <p>Układ panelu Cora Max zachowany w <strong>Moje panele</strong>. Możesz go później zastosować ponownie albo wczytać na inne akwarium lub inny Cora Max. Pulpit w telefonie nie ma zapisanych projektów. Zobacz <a href="/pl/help/max-dashboard-editing#saving-layouts">Edytowanie panelu Cora Max</a>.</p>
 <h2 id="design-with-ai">Zaprojektuj z AI</h2>
@@ -275,7 +276,7 @@
 <h2 id="source">Źródło</h2>
 <p>Skąd pochodzi odczyt: z sondy, kontrolera, wyniku z laboratorium albo od Ciebie z testu kropelkowego. Każdy odczyt ma źródło, więc Cora może powiedzieć Ci, gdy dwa źródła się nie zgadzają. Jeśli ten sam odczyt zgłasza więcej niż jedno źródło, w <a href="/pl/help/mobile-probes">Mapowaniu parametrów</a> wybierasz, któremu ufać, albo zostajesz przy najnowszym odczycie.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/faq"><span>Poprzedni</span><b>Najczęstsze pytania</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-11-03.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -666,7 +667,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

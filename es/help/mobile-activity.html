@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -175,6 +176,7 @@
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#outcomes">Qué significan los resultados</a></li><li><a href="#causes">Qué lo provocó</a></li><li><a href="#route">Por dónde llegó</a></li><li><a href="#tank-timeline">La línea de tiempo del acuario</a></li></ul></nav>
 <p>Actividad muestra cada intento de cambiar algo en tus equipos: encender o apagar tomas, ciclos de alimentación, dosis y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron.</p>
 <p>Ve a <strong>Ajustes → Actividad</strong>. Si tienes más de un acuario, elígelo con las etiquetas de acuario de arriba.</p>
+<p>Un relleno temporizado de un ReefATO+ aparece como <strong>Relleno temporizado</strong>. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, el detalle de la fila lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Actividad en Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Actividad en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.</figcaption></figure>
 <h2 id="outcomes">Qué significan los resultados</h2>
 <p>Cada fila lleva un resultado. La misma leyenda está arriba en la pantalla, en <strong>QUÉ SIGNIFICAN LOS RESULTADOS</strong>.</p>
@@ -194,7 +196,7 @@
 <p>Usa Actividad cuando quieras saber <em>"¿qué hizo algo?"</em>. Usa la línea de tiempo cuando quieras saber <em>"¿qué estaba pasando por estas fechas?"</em>.</p>
 <aside class="cal cal-note"><p class="cal-t">Usa la línea de tiempo con el diario</p><p>La línea de tiempo reúne lo que registró Cora. El diario guarda lo que hiciste tú y por qué. Léelos juntos para ver qué causó qué alrededor de una fecha.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-livestock"><span>Anterior</span><b>Fauna</b></a><a class="pn-n" href="/es/help/mobile-reef-buddy"><span>Siguiente</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-18.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -585,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

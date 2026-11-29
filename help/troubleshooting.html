@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">Feed doesn't start from the phone</h3>
 <p>On your phone, <strong>Feed</strong> only shows on a tank with a Neptune Apex, and it starts one of the feed cycles programmed on the Apex.</p>
 <ul><li><em>"No Cora on this tank can reach the Apex, and you're not on its network."</em> Join the Apex's Wi-Fi, or pair a Cora Max to the tank.</li><li><em>"The Apex didn't answer, but it may already be feeding."</em> Check the controller before you try again.</li></ul>
+<h3 id="head-may-still-be-dosing">"[Head]: may still be dosing"</h3>
+<p>Cora could not confirm that a DŌS head stopped after a manual dose, so it may still be dosing.</p>
+<ol><li>Open Apex Fusion now and set the head back to Auto.</li><li>Cora keeps trying to stop it. On Cora Max, <strong>Try to stop it now</strong> tries again at once.</li><li>When the head is no longer at Manual On in Apex Fusion, tap <strong>I checked the head in Fusion</strong> on the banner on the head's page, on your phone or on Cora Max, and confirm. On your phone the clearing goes through the tank's Cora Max, so the banner goes away once Cora Max has done it. If the request can't be sent, the banner stays. Try again.</li></ol>
+<p>When Cora does manage to stop the head, you get <em>"[Head]: confirmed stopped"</em>.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">My Cora Max is offline</h3>
 <p>On your phone, its row on the <strong>Devices</strong> tab has a red dot. While it's offline, equipment it reads stops updating, you may get "stopped reporting" alerts for that equipment, and commands sent from away can come back as <em>"Nothing was sent"</em>.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Get told next time</p><p>In Cora Mobile, open <strong>Settings → Automations</strong> and make a rule with the trigger <strong>When a device goes offline</strong>, pick your Cora Max, and add the action <strong>Notify Me</strong>. More in <a href="/help/mobile-automation">Automations and scenes</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">Pairing a Cora Max fails</h3>
 <p>Cora Mobile finds a new Cora Max over Bluetooth, then gives it your Wi-Fi. Before you start, have at least one tank in Cora Mobile, Bluetooth on, and your phone near the screen. If pairing stops partway, Cora Mobile tells you why, with <strong>Cancel</strong> and <strong>Retry</strong> underneath.</p>
-<ul><li><em>"Bluetooth is off. Turn it on, then tap Scan again."</em> Turn Bluetooth on and scan again.</li><li><em>"Bluetooth permission is off for Cora. Enable it in Settings, then tap Scan again."</em> Allow Bluetooth for Cora in your phone's settings. <strong>Settings → Device access</strong> in Cora Mobile takes you there.</li><li><em>"No nearby Cora setup devices were found over Bluetooth."</em> Stand next to Cora Max, check that it shows its setup screen, and scan again.</li><li><strong>No Tanks Found</strong>: create a tank in Cora Mobile first, then pair.</li><li><em>"Your phone could not reach the Cora Max on your Wi-Fi."</em> Put your phone and Cora Max on the same Wi-Fi network. On iPhone, also check that Cora has Local Network access (<strong>Settings → Device access</strong>). Then tap <strong>Retry</strong>.</li><li><em>"The Cora Max did not accept this pairing session."</em> Retrying won't help. Close the screen and start again from <strong>Devices → Add Device → Cora</strong>.</li></ul>
+<ul><li><em>"Bluetooth is off. Turn it on, then tap Scan again."</em> Turn Bluetooth on and scan again.</li><li><em>"Bluetooth permission is off for Cora. Enable it in Settings, then tap Scan again."</em> Allow Bluetooth for Cora in your phone's settings. <strong>Settings → Device access</strong> in Cora Mobile takes you there.</li><li><em>"No nearby Cora setup devices were found over Bluetooth."</em> Stand next to Cora Max, check that it shows its setup screen, and scan again.</li><li><strong>No Tanks Found</strong>: create a tank in Cora Mobile first, then pair.</li><li><em>"Your phone could not reach the Cora Max on your Wi-Fi."</em> Put your phone and Cora Max on the same Wi-Fi network. On iPhone, also check that Cora has Local Network access (<strong>Settings → Device access</strong>). Then tap <strong>Retry</strong>.</li><li><em>"The Cora Max did not accept this pairing session."</em> Retrying won't help. Close the screen and start again from <strong>Devices → Add Device → Cora</strong>.</li><li><em>"Setup took longer than 6 minutes, so it was stopped and Bluetooth was disconnected. Keep the device nearby and try again."</em> Stay close to Cora Max and tap <strong>Retry</strong>.</li></ul>
 <p>For any other message, tap <strong>Retry</strong>. The whole setup is in <a href="/help/max-setup">Setting up Cora Max</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max shows old data</h3>
 <p>Look at the status tag in the top bar. <strong>Online</strong> and <strong>Cloud</strong> are both fine. If you have more than one Cora Max, the one that isn't collecting the data shows <strong>Cloud</strong>, and its readings are just as current. <strong>Stale</strong> or <strong>Offline</strong> means Cora Max has lost its source and is showing the last data it got.</p>
@@ -259,6 +264,10 @@
 <p>You see this when you tap <strong>Continue</strong> while adding or editing a Neptune Apex. Cora tried the login you typed (if you entered a password), then the Apex's factory login, then no login, and the Apex turned all of them down.</p>
 <ol><li>Tap <strong>Cancel</strong>.</li><li>Check the username and password set on the Apex, under <strong>Network Setup</strong>, <strong>Login</strong>. If your Apex has no login, leave both fields empty.</li><li>Type them again and tap <strong>Continue</strong>.</li></ol>
 <p><strong>Save anyway</strong> keeps what you typed without the test passing. Use it only if you know the login is right. If you change the login on the Apex later, enter the new one as described in <a href="#cora-max-shows-apex-password">Cora Max shows "Apex password"</a>.</p>
+<h3 id="another-unit-answers-here">"Another Apex answers here"</h3>
+<p>Cora Max shows this card in <strong>Settings → Cora Max Settings</strong> when a different Apex answers at the address Cora has saved for the tank. Its serial number isn't the one Cora knows. Cora sends it nothing and keeps looking for yours.</p>
+<ul><li>If you replaced or reset your Apex, tap <strong>This is my new Apex</strong>, then <strong>Use it</strong>. Cora uses the new Apex from the next read.</li><li>If it isn't yours, such as a neighbour's controller on a similar address, tap <strong>Keep looking</strong> and check the Apex address under <strong>Connection</strong> on your phone.</li></ul>
+<p>Only pick the new one if you really replaced or reset your Apex. Otherwise another tank's controller could be controlled by mistake.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max shows "Cloud save refused"</h3>
 <p>Cora Cloud is refusing to save some of this screen's data. Nothing is wrong with your tank or with Cora Max, and nothing needs changing on the screen. The fix is a Cora Cloud update.</p>
 <ol><li>Open <strong>Settings → Cora Max Settings</strong> and scroll to <strong>STATUS</strong>. The <strong>Cloud save</strong> line says which data is being refused, for example a device's readings or outlets.</li><li><a href="/support.html">Contact support</a> and tell us what that line says.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Update Cora Max (<a href="/help/max-updates">Updates and recovery</a>), or</li><li>Keep editing that scene on your phone. It runs on Cora Max either way.</li></ol>
 <h2 id="alerts-and-notifications">Alerts, notifications and the daily briefing</h2>
 <h3 id="an-alert-is-not-clearing">An alert is not clearing</h3>
-<p>An alert clears when the reading is back in range. If it won't clear, there are three likely reasons.</p>
-<ul><li>The reading really is out of range. Look at the widget's history.</li><li>The range doesn't suit your tank. See <a href="/help/mobile-alerts">Alerts and thresholds</a>.</li><li>The source is off. A probe that needs calibrating reports a number that really is out of range. Fix the probe and leave the range alone.</li></ul>
+<p>An alert clears once the reading is back inside the range by a small margin. If it won't clear, there are four likely reasons.</p>
+<ul><li>The reading really is out of range. Look at the widget's history.</li><li>The range doesn't suit your tank. See <a href="/help/mobile-alerts">Alerts and thresholds</a>.</li><li>The source is off. A probe that needs calibrating reports a number that really is out of range. Fix the probe and leave the range alone.</li><li>The reading sits right on the limit. The alert only clears once it's back inside by a small margin, for example 0.05 for pH or 0.2 °C for temperature, so a value hovering at the edge keeps it open.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">An alert won't stop notifying after I acknowledged it</h3>
 <p><strong>Snooze</strong> and <strong>Dismiss</strong> on Cora Max only quiet that one Cora Max. Your phone keeps getting notifications for as long as the reading is out of range.</p>
 <ol><li>To hear about it less often, open the alert rule in Cora Mobile and set a longer <strong>Cooldown between alerts</strong> (up to 1 week).</li><li>If the range doesn't suit your tank, change the range itself.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">Still stuck</h2>
 <p>Email <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, or report it from Cora Mobile as described in <a href="/help/mobile-support">Reporting a problem</a>. Tell us which tank, which device, which screen, and what you expected to see.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-n" href="/help/how-do-i"><span>Next</span><b>How do I...?</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-24.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

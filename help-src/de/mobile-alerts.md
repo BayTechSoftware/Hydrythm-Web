@@ -2,7 +2,7 @@
 title: Warnungen und Schwellenwerte
 description: Den gesunden Bereich für jeden Messwert festlegen, bestimmen, wie oft eine Warnung dich benachrichtigen darf, und herausfinden, warum ein Gerät "sich nicht mehr meldet".
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ Die Standardwerte sind nur ein Ausgangspunkt. Ein nährstoffarmes Becken mit 6 d
 
 ## Was eine Warnung auslöst {#what-triggers-an-alert}
 
-Eine Warnung löst aus, wenn ein Messwert einen Schwellenwert überschreitet. Cora prüft jeden Messwert, sobald er ankommt, ein einziger Messwert außerhalb deines Bereichs genügt also.
+Eine Warnung löst aus, wenn ein Messwert einen Schwellenwert überschreitet. Cora prüft jeden Messwert, sobald er ankommt. Bei einem Gerät, das ständig meldet, etwa einem Controller oder einer Sonde, braucht eine neue Warnung zwei Messwerte hintereinander außerhalb deines Bereichs auf derselben Seite, ein einzelner Ausreißer löst also keine aus. Ein von dir erfasster Test, ein ICP-Ergebnis oder ein AquaWiz-Messwert zählt sofort, weil jeder ein eigener Test ist.
 
 Eine Regel für die Änderungsrate achtet darauf, wie schnell sich ein Wasserwert bewegt, statt darauf, wo er steht. Nimm sie, wenn das Tempo einer Änderung wichtiger ist als die Zahl.
 
@@ -94,6 +94,8 @@ Ein AquaWiz KH Controller löst dieselbe Art Warnung aus, bei jedem AquaWiz und 
 
 Geht der Alkalinitäts-Zusatz zur Neige, nutzt die Warnung die Warnstufe, die du am Controller eingestellt hast. Du kannst sie weiterhin in der Warnzentrale ändern. Bleibt der Füllstand der Wasserbox länger als eine Stunde zu niedrig oder zu hoch, gibt es ebenfalls eine Warnung, dafür braucht es aber das stündliche Auslesen durch das Cora Max (siehe [Ausrüstung mit Cora Max steuern](/help/max-device-control#aquawiz-hourly)): Die 12-Stunden-Messung aus der AquaWiz-Cloud enthält ihn nicht.
 
+Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, bekommst du einmal eine kritische Benachrichtigung, *„[Kopf]: dosiert möglicherweise noch“*. Ein roter Banner auf der Seite dieses Kopfes, auf dem Handy und auf Cora Max, sagt dir, dass du Apex Fusion öffnen und den Kopf wieder auf Auto setzen sollst, und Cora versucht weiter, ihn zu stoppen. Hast du den Kopf in Apex Fusion geprüft, tippe im Banner auf **Ich habe den Kopf in Fusion geprüft** und bestätige. Auf dem Handy läuft die Anfrage über das Cora Max des Beckens, und das Handy meldet *„Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.“*
+
 
 ## Ein Gerät meldet sich nicht mehr {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Wie lange Cora wartet, hängt vom Gerät ab:
 | Red Sea ReefBeat | Etwa 30 Minuten |
 | AquaWiz | Etwa 25 Stunden, weil AquaWiz Cora nur alle 12 Stunden die Cloud abfragen lässt |
 | Jecod-Pumpen | Drei verpasste Messungen in Folge, im Messintervall der Pumpe (90 Minuten beim Standard von 30) |
-| Zigbee-Steckdose | Meldet sich 30 Minuten nach einem Neustart des Gateways noch nicht zurück. Gib ihr mit **Umbenennen** einen Namen, damit die Meldung sie nennt |
 
 Was du prüfst, hängt davon ab, wie Cora das Gerät liest.
 
@@ -146,10 +147,10 @@ Cora Mobile hat bei einer aktiven Warnung keine Taste zum Verschieben. Verschieb
 
 ## Eine Warnung beenden {#clearing-an-alert}
 
-Eine Warnung verschwindet von selbst, wenn der Messwert wieder in den Bereich kommt. Du musst nichts wegklicken. Du bekommst dann eine Benachrichtigung, zum Beispiel *"Hauptbecken: Alkalinität wieder normal"*. Kommt das Problem später zurück, bekommst du eine neue Warnung.
+Eine Warnung verschwindet von selbst, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt, zum Beispiel 0,05 bei pH oder 0,2 °C (0,36 °F) bei der Temperatur. So löst ein Messwert, der genau auf der Grenze sitzt, die Warnung nicht immer wieder aus und beendet sie wieder. Du musst nichts wegklicken. Du bekommst dann eine Benachrichtigung, zum Beispiel *„Hauptbecken: Alkalinität wieder normal“*. Kommt das Problem später zurück, bekommst du eine neue Warnung.
 
-:::note Auch kurze Ausreißer lösen Warnungen aus
-Ein einziger Messwert außerhalb des Bereichs reicht für eine Warnung, eine Sonde, die kurz ausschlägt, löst also eine aus. Ist eine Quelle unzuverlässig, kalibriere sie neu oder stell das Widget auf eine andere Quelle. Mach den Schwellenwert nicht weiter.
+:::note Ein einzelner Ausreißer bleibt still
+Ein Gerät, das ständig meldet, braucht zwei Messwerte hintereinander außerhalb des Bereichs, bevor eine neue Warnung auslöst, ein einzelner Ausschlag wird also ignoriert. Eine Sonde, die dauernd ausschlägt, löst trotzdem eine aus. Ist eine Quelle unzuverlässig, kalibriere sie neu oder stell das Widget auf eine andere Quelle. Mach den Schwellenwert nicht weiter.
 :::
 
 Manchmal ist der Messwert falsch und das Becken in Ordnung, etwa wenn eine Sonde kalibriert werden muss. Kümmere dich in dem Fall um die Quelle. Machst du einen Schwellenwert weiter, um eine schlechte Sonde ruhigzustellen, verpasst du auch das nächste echte Problem.

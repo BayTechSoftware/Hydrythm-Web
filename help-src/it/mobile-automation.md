@@ -1,8 +1,8 @@
 ---
 title: Automazioni e scene
-description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene che avvii con un tocco.
+description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, inizia un'alimentazione, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -37,12 +37,28 @@ Aggiungi uno o più trigger in **Quando: qualsiasi trigger**. Uno qualsiasi di q
 | Trigger | Scatta quando |
 |---|---|
 | **Quando un parametro cambia** | Un parametro supera un valore che imposti. Scegli la **Direzione**: **In aumento**, **In diminuzione** o **Qualsiasi variazione** |
-| **Quando un avviso scatta** | Un avviso è **Generato**, **Risolto**, o entrambi. Puoi limitarlo agli avvisi di **Soglia** o di **Velocità di variazione**. |
-| **A un'ora del giorno** | Un'ora del giorno, nel tuo fuso orario |
-| **Quando un dispositivo va offline** | Il tuo Cora Max va **Offline**, torna **Online**, o in entrambi i casi |
+| **Quando un avviso scatta** | Un avviso è **Generato**, **Risolto**, o entrambi. Scegli quale avviso in **Tipo di avviso**, come mostra l'elenco seguente |
+| **A un’ora del giorno** | Un'ora del giorno, nel tuo fuso orario |
+| **Quando un dispositivo va offline** | Un dispositivo Cora (il tuo Cora Max, per esempio) va **Offline**, torna **Online**, o in entrambi i casi |
+| **Quando inizia un'alimentazione** | Inizia un'alimentazione sulla vasca. Scegli **Alimentazione da**: **Qualsiasi alimentazione**, **Ciclo di alimentazione Neptune Apex**, **Alimentazione pompa Jecod** o **Un'alimentazione avviata da Cora** (da Cora Mobile, da un'automazione o da Cora Assistant). Usalo per spegnere una pompa o uno schiumatoio a ogni alimentazione |
+
+Con **Quando un avviso scatta**, **Tipo di avviso** offre:
+
+- **Qualsiasi avviso**, **Perdita**, **Soglia** e **Velocità di variazione**
+- **Un dispositivo smette di rispondere**: un dispositivo è rimasto in silenzio. Scegli il tipo di dispositivo, per esempio Neptune Apex, Red Sea o AquaWiz. Usa lo stesso avviso di *dispositivo che non invia più dati* di [Avvisi](/help/mobile-alerts#stopped-reporting), quindi l'attesa prima che scatti è la tua impostazione di avviso
+- **Qualsiasi problema di un dispositivo**, oppure **Un problema specifico di un dispositivo** e poi quello che vuoi, dall'elenco qui sotto
+- **Un avviso su una lettura**, per una singola lettura che scegli
+
+I problemi di un dispositivo che puoi scegliere:
+
+- **Guasto del Trident** e **Guasto del Trident NP**
+- **Testa DŌS in attesa**, **Dose DŌS saltata**, **Guasto di dosaggio DŌS** e **Cambio d’acqua DŌS: entrata e uscita diverse**
+- Un guasto di una pompa di movimento Jecod
+- **Guasto della pompa AquaWiz**, **Livello dell'acqua AquaWiz**, **Sonda pH AquaWiz guasta** e **Sonda pH AquaWiz a fine vita**
+- **Guasto ReefATO+**, **Guasto ReefMat**, **Guasto ReefDose** e **Guasto ReefRun**
 
 :::tip Fatti avvisare quando il tuo Cora Max si scollega
-Una regola con **Quando un dispositivo va offline** e **Avvisami** ti dice quando il Cora Max che legge la tua attrezzatura perde la corrente o il Wi-Fi.
+Una regola con **Quando un dispositivo va offline** e **Inviami una notifica** ti dice quando il Cora Max che legge la tua attrezzatura perde la corrente o il Wi-Fi. Per l'attrezzatura di un altro marchio, usa **Quando un avviso scatta** e poi **Un dispositivo smette di rispondere**.
 :::
 
 ## Condizioni {#conditions}
@@ -53,6 +69,8 @@ Le condizioni decidono se le azioni vengono eseguite. Tocca **Aggiungi condizion
 - **Parametro dentro / fuori un intervallo**
 - **Avviso attivo**
 - **Presa acceso / spento**, per una presa Apex
+- **Il dispositivo è online / offline**: scegli il **Tipo di dispositivo**, **Dispositivo Cora** o **Un altro marchio su una vasca**, poi il dispositivo
+- **Il dispositivo è in funzione, rabbocca, è in alimentazione, in pausa o in una modalità**: scegli **Dispositivo e stato**, poi se è in quello stato oppure no. Gli stati sono **In funzione**, **Sta rabboccando**, **Modalità alimentazione attiva** e **In pausa**, ciascuno con il suo contrario. Un dispositivo che non ha segnalato di recente conta come sconosciuto, e la condizione allora non è soddisfatta. Se nessun dispositivo della vasca segnala cosa sta facendo, l'elenco dice *Nessun dispositivo di questa vasca segnala ancora cosa sta facendo.*
 - **Ora del giorno**, una fascia come dalle 22:00 alle 06:00
 - **Come è andato un passo precedente**, che controlla se un passo precedente è andato **OK** o è stato **Saltato**. Usalo per "prova questo, e se non ha funzionato, fai invece quest'altro"
 
@@ -61,6 +79,8 @@ Con più condizioni, imposta **Corrispondenza** su **Tutte (E)** o **Una qualsia
 ## Rami e controlli per singolo passo {#branches}
 
 Un'automazione può fare cose diverse in casi diversi. Il suo primo blocco è **Se**. Tocca **Altrimenti-se** per aggiungere un altro caso, oppure aggiungi un blocco **Altrimenti** per tutto il resto. Cora esegue il primo blocco le cui condizioni sono vere.
+
+Quando un blocco deve essere sempre eseguito, scegli **Sempre**: *Nessuna condizione: le azioni partono ogni volta che scatta l'attivatore.* Aggiungere un **Altrimenti-se** dopo di esso lo riporta a un **Se**.
 
 Puoi anche condizionare una singola azione. Tocca **Solo se…** su quel passo e dagli una condizione sua. Senza condizione, il passo viene sempre eseguito.
 
@@ -77,20 +97,30 @@ Un'azione che richiede un'attrezzatura compare solo su una vasca che ha quell'at
 | Azione | Cosa fa |
 |---|---|
 | **Controlla apparecchiatura Apex** | Accende o spegne una presa |
-| **Esegui ciclo di alimentazione Apex** | Avvia un'alimentazione. L'Apex la termina con il suo timer |
-| **Esegui un test Trident** | Avvia un test. Ogni esecuzione consuma reagente |
-| **Dosa una testa DŌS** | Esegue una dose misurata su una testa DŌS |
-| **Controlla un'apparecchiatura Red Sea** | Comanda un'unità ReefBeat |
+| **Avvia o termina un ciclo di alimentazione Apex** | **Avvia il ciclo di alimentazione**, oppure **Termina ora il ciclo di alimentazione**. L'Apex gestisce il timer dell'alimentazione e riprende da solo |
+| **Avvia un test Trident** | Avvia un test. Ogni esecuzione consuma reagente |
+| **Dosa con una testa DŌS** | Esegue una dose misurata su una testa DŌS, mette in pausa o riprende il suo programma, oppure imposta il volume del suo contenitore |
+| **Controlla un’apparecchiatura Red Sea** | Comanda un'unità ReefBeat. Vedi l'elenco qui sotto |
 | **Controlla una pompa di movimento** | Imposta flusso, modalità onda o potenza di una pompa Jecod, oppure **Pausa per l'alimentazione**. Il Cora Max nella vasca rimette la pompa com'era quando l'alimentazione finisce |
-| **Avvisami** | Ti invia una notifica push con il tuo **Titolo** e **Messaggio** |
+| **Leggi l'AquaWiz ora** | Chiede all'AquaWiz KH Controller una lettura nuova. Al massimo una volta ogni 15 minuti per AquaWiz. Una regola eseguita prima salta la lettura |
+| **Avvia Cora Assistant** | Avvia una sessione vocale su ogni Cora Max di questa vasca, o su uno solo. Viene proposta solo su una vasca che ha un Cora Max. Il Cora Max la avvia solo se la richiesta ha meno di 2 minuti |
+| **Inviami una notifica** | Ti invia una notifica push con il tuo **Titolo** e **Messaggio** |
 | **Attendi prima del passo successivo** | Fa una pausa prima di continuare |
-| **Esegui una scena** | Avvia una scena dall'interno di questa regola |
-| **Gestisci un'automazione** | Attiva o disattiva un'altra regola |
-| **Crea un'attività di manutenzione** | Mette un lavoro nell'elenco della [manutenzione](/help/mobile-maintenance) della vasca, per esempio cambiare il materiale dello scrubber di CO2 quando il pH scende sotto un valore |
+| **Avvia una scena** | Avvia una scena dall'interno di questa regola |
+| **Attiva o disattiva un’automazione o una scena** | Attiva o disattiva un'altra regola o scena |
+| **Crea un’attività di manutenzione** | Mette un lavoro nell'elenco della [manutenzione](/help/mobile-maintenance) della vasca, per esempio cambiare il materiale dello scrubber di CO2 quando il pH scende sotto un valore |
+
+**Cosa può fare un passo Red Sea.** Viene elencato solo ciò che hanno i dispositivi della tua vasca:
+
+- **ReefDose:** **dosa adesso**, **imposta dose giornaliera**, **programmazione attiva/disattivata**, **imposta volume bottiglia**, **ripristina la testina** (una regola lo fa al massimo una volta ogni 30 minuti).
+- **ReefRun:** **pompa accesa/spenta**, **imposta velocità pompa** (dal 5 al 100 %), **controllo sensore**, **Over-Skim e bicchiere pieno**, **ripristina la pompa dopo un guasto**, e **annulla l’arresto di emergenza** (riavvia la pompa, e una regola lo fa al massimo una volta ogni 30 minuti).
+- **ReefMat:** **avanza il rotolo**, **avanzamento automatico**, **riprendi dopo un inceppamento**, **sensore pulito**, **avanzamento programmato**. Una regola riprende il ReefMat al massimo una volta ogni 30 minuti.
+- **ReefATO+:** **ATO: avvia un riempimento manuale**, **interrompi il riempimento**, **riempimento automatico**, **imposta volume del serbatoio**, **elimina guasto / riprendi**, e **rabbocco per un tempo scelto** (da 1 a 60 secondi, e Cora Max ferma la pompa quando il tempo scade).
+
 
 
 :::warning Una dose non si può annullare, ed è limitata
-Non puoi togliere una dose dalla vasca. Una regola può dosare solo da una testa che è stata misurata con **Misura per dosare** su un Cora Max. La dose viene eseguita da un Cora Max nella vasca. Il dosaggio dalle regole è limitato a **10 mL per testa al giorno**, comunque sia scritta la regola.
+Non puoi togliere una dose dalla vasca. Una regola può dosare solo da una testa che è stata misurata con **Misura per dosare** su un Cora Max. La dose viene eseguita da un Cora Max nella vasca. Ogni testa ha il proprio limite giornaliero per regole, scene e Cora Assistant: il **Limite giornaliero per automazioni e Assistant** su una testa Neptune DŌS (10 mL al giorno se non lo cambi nelle impostazioni della testa) e la **Dose giornaliera massima** su una testa ReefDose. Il builder mostra il limite mentre aggiungi il passo, e un passo che lo supererebbe viene rifiutato quando viene eseguito. Nessuno è lì a confermarlo.
 :::
 
 :::note Cosa fa Crea un'attività di manutenzione
@@ -103,7 +133,7 @@ Scegli la vasca, poi **Attività esistente** (un'attività esistente diventa sub
 
 ## Scene {#scenes}
 
-Una scena è un gruppo di azioni con un nome, come "Cambio d'acqua", "Modalità foto" o "Notte". Tocca **Nuova automazione** o **Nuova scena** e scegli **Scena** in alto. Una scena non ha trigger. La avvii con **Esegui ora** nell'elenco, dall'interno di una regola con **Esegui una scena**, oppure secondo un orario tramite una regola con **A un'ora del giorno**.
+Una scena è un gruppo di azioni con un nome, come "Cambio d'acqua", "Modalità foto" o "Notte". Tocca **Nuova automazione** o **Nuova scena** e scegli **Scena** in alto. Una scena non ha trigger. La avvii con **Esegui ora** nell'elenco, dall'interno di una regola con **Avvia una scena**, oppure secondo un orario tramite una regola con **A un'ora del giorno**.
 
 **Esegui per** imposta quanto dura una scena: un numero di minuti o di ore, oppure **Finché non lo cambio**. Allo scadere del tempo, Cora rimette le prese della scena com'erano. L'altra attrezzatura resta come l'ha lasciata la scena. Mentre una scena a tempo è in corso, l'elenco mostra un conto alla rovescia e un pulsante **Ferma** che la termina prima.
 
@@ -113,9 +143,9 @@ Una scena può richiamarne un'altra, fino a 3 livelli. Cora non esegue una scena
 
 Dopo che una scena è stata eseguita, vedi cosa è successo passo per passo, compreso quello che non è riuscito o non è stato eseguito.
 
-## Scene create su Cora Max {#scenes-on-cora-max}
+## Scene e automazioni create su Cora Max {#scenes-on-cora-max}
 
-Puoi creare e modificare scene anche su un Cora Max. È lo stesso insieme di scene, condiviso in tutto l'account. Un Cora Max più vecchio può comunque eseguire una scena creata sul telefono. La modifica sul dispositivo però è più recente, quindi un Cora Max più vecchio potrebbe mostrare una scena senza permetterti di cambiarla. Modificala invece dal telefono.
+Puoi creare e modificare scene e automazioni anche su un Cora Max. Su Cora Max, **Impostazioni → Scene** è l'elenco delle scene e **Impostazioni → Automazioni** è l'elenco delle automazioni, ciascuna con un interruttore, un editor e una **Cronologia esecuzioni**. Sono le stesse scene e automazioni del telefono, condivise in tutto l'account. Un Cora Max più vecchio può comunque eseguire una scena creata sul telefono. La modifica sul dispositivo però è più recente, quindi un Cora Max più vecchio potrebbe mostrare una scena senza permetterti di cambiarla. Modificala invece dal telefono. Di più in [Scene su Cora Max](/help/max-automation) e [Automazioni su Cora Max](/help/max-rules).
 
 ## Disattivare una regola {#turning-a-rule-off}
 
@@ -123,6 +153,6 @@ Ogni regola ha un interruttore di attivazione. Disattivare una regola ne conserv
 
 ## Vedere cosa ha fatto una regola {#seeing-what-a-rule-did}
 
-Ogni azione eseguita da una regola viene registrata con **Regola di automazione** come origine. La trovi in [Attività](/help/mobile-activity).
+Ogni azione eseguita da una regola viene registrata con **Regola di automazione** come origine. La trovi in [Attività](/help/mobile-activity). Su Cora Max, la **Cronologia esecuzioni** di ogni automazione elenca le sue esecuzioni e quanti passaggi sono riusciti, non riusciti o saltati. Vedi [Automazioni su Cora Max](/help/max-rules#run-history).
 
 Un passaggio che fallisce o che dovrebbe aspettare non resta in sospeso. Scade subito, l'esecuzione viene registrata come non riuscita e ricevi una notifica che indica l'automazione, il passaggio e il motivo. Un passaggio fallisce, per esempio, se il suo dispositivo è offline, se nessun Cora Max può eseguirlo, se il dispositivo lo rifiuta o non risponde, oppure se un riscaldatore o un refrigeratore è stato commutato un attimo fa. Per un passaggio su una vasca rimossa non ricevi notifiche.

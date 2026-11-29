@@ -2,12 +2,12 @@
 title: Ekipmanınızı bağlama
 description: Bir Neptune Apex, Red Sea ReefBeat, Jecod ya da AquaWiz ünitesini Cora'ya nasıl bağlayacağınız.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 12
 group: Equipment
 ---
 
-Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağlantının neye ihtiyaç duyduğunu gösterir. Hepsi aynı şekilde başlar: **Cihazlar → Cihaz Ekle**, ardından markayı seçin.
+Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağlantının neye ihtiyaç duyduğunu gösterir. Hepsi aynı şekilde başlar: **Cihazlar → Cihaz Ekle**, ardından **Cora ürünleri** ya da **Diğer markalar**'ı ve sonra markayı seçin.
 
 ![Cihaz Ekle'deki marka listesi](img/mobile-add-device-brands.webp "Marka listesi.")
 

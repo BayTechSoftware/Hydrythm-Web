@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -238,6 +239,8 @@
 <p>Cora onu değerlendirmiyor: onun için uyarı kapalı, aralığı yok ya da ölçüm çok eski. <a href="/tr/help/troubleshooting#a-widget-is-grey">Sorun giderme</a> sayfasına bakın.</p>
 <h3 id="can-i-stop-notifications-at-night">Geceleri bildirimleri durdurabilir miyim?</h3>
 <p>Cora Mobile'ın kendine ait sessiz saatleri yoktur. Telefonunuzun Odak ya da Rahatsız Etmeyin modunu kullanın ve acil uyarıları yine de istiyorsanız Cora'ya izin verin. Cora Max'te <strong>Gece karartması</strong> ekranı geceleri karartır ve <strong>Ayarlar → Cora Max Ayarları</strong> içinde <strong>SES VE KONUŞMA</strong> altından <strong>Uyarı sesi</strong>'ni kapatabilirsiniz. Ayrıntılar <a href="/tr/help/mobile-notifications#quiet-at-night">Bildirimler</a> sayfasında.</p>
+<h3 id="why-no-alert-for-one-reading">Tek bir tuhaf ölçüm için neden uyarı almadım?</h3>
+<p>Sürekli ölçüm gönderen bir cihaz, örneğin bir kontrolcü ya da prob, yeni bir uyarı tetiklenmeden önce art arda iki kez aralığınızın dışında ölçmelidir, bu yüzden tek bir sapan ölçüm yok sayılır. Elle girdiğiniz bir test, bir ICP sonucu ya da bir AquaWiz ölçümü hemen sayılır. Bir uyarı, ölçüm aralığa küçük bir pay ile döndüğünde kapanır. Ayrıntılar <a href="/tr/help/mobile-alerts#what-triggers-an-alert">Uyarılar ve eşikler</a> sayfasında.</p>
 <h3 id="how-do-i-silence-an-alert">Bir uyarıyı kapatmadan bir süreliğine nasıl susturabilirim?</h3>
 <p>Cora Max'te <strong>Ertele</strong>'ye dokunun. O uyarıyı o ekranda kuralın <strong>Uyarılar arası bekleme süresi</strong> boyunca (1 haftaya kadar) susturur. Uyarı açık kalır ve aralığı değişmez. Telefonunuzda bunun yerine kuralda daha uzun bir <strong>Uyarılar arası bekleme süresi</strong> ayarlayın. Ayrıntılar <a href="/tr/help/mobile-alerts">Uyarılar ve eşikler</a> sayfasında.</p>
 <h3 id="snooze-or-dismiss">Ertele ile Kapat arasındaki fark nedir?</h3>
@@ -280,7 +283,7 @@
 <hr>
 <p>Hâlâ yanıtınızı bulamadınız mı? <a href="/tr/help/troubleshooting">Sorun giderme</a> çözümleri belirti belirti anlatır ya da <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> adresine e-posta gönderin.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/equipment-by-brand"><span>Önceki</span><b>Markaya göre ekipman</b></a><a class="pn-n" href="/tr/help/glossary"><span>Sonraki</span><b>Sözlük</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-11-03.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -671,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

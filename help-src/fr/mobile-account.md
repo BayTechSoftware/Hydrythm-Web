@@ -2,7 +2,7 @@
 title: Connexion et récupération de compte
 description: Impossible de vous connecter ? Réinitialisez un mot de passe oublié, vérifiez ou corrigez votre adresse e-mail, changez votre nom et déconnectez-vous de Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Commencez par le cas qui correspond à ce que vous voyez.
 ## Modes de connexion {#ways-to-sign-in}
 
 Vous pouvez vous connecter avec une **adresse e-mail et un mot de passe**, ou avec **Continuer avec Apple** ou **Continuer avec Google**. Utilisez toujours le même mode.
+
+**Continuer avec Apple** existe sur iPhone et sur Android. Sur Android, il ouvre la connexion Apple dans un onglet du navigateur, et fermer l’onglet annule simplement. Supprimer votre compte sur Android révoque aussi la connexion Apple.
 
 Si vous utilisez **Continuer avec Apple**, choisissez **Partager mon adresse e-mail** quand Apple vous le demande, pour que les résultats de laboratoire et ICP puissent arriver sur votre compte Cora. Si vous avez déjà choisi de la masquer, ajoutez votre vraie adresse sous [E-mails labo et ICP](/help/mobile-account#lab-and-icp-emails).
 

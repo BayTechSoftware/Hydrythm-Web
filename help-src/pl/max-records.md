@@ -3,7 +3,7 @@ title: Dziennik, obsada i konserwacja
 description: Zapisz test, dodaj wpis w dzienniku, zapisz karmienie i odhacz konserwację na Cora Max, a także co nadal robisz na telefonie.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

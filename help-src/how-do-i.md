@@ -2,7 +2,7 @@
 title: How do I...?
 description: A list of common tasks in Cora Mobile and on Cora Max, each linked to the exact steps, from creating your account to pairing Cora Max and cancelling a plan.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Pick the task you want to do. Each link opens the steps for it. If something isn
 - [Snooze an alert on Cora Max](/help/max-alerts)
 - [Fix notifications that aren't arriving](/help/troubleshooting#im-not-getting-notifications)
 - [Clear an alert that won't go away](/help/troubleshooting#an-alert-is-not-clearing)
+- [Clear a "may still be dosing" warning](/help/troubleshooting#head-may-still-be-dosing)
+- [Turn a pump off for a few minutes](/help/mobile-assistant#what-cora-can-change)
 - [Make an automation](/help/mobile-automation)
 - [Get told when my Cora Max goes offline](/help/troubleshooting#my-cora-max-is-offline)
 

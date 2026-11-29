@@ -2,7 +2,7 @@
 title: Uyarılar ve eşikler
 description: Her ölçüm için sağlıklı aralığı ayarlayın, bir uyarının sizi ne sıklıkla bilgilendirebileceğini seçin ve bir cihazın neden "bildirim yapmıyor" olduğunu öğrenin.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ Varsayılanlar yalnızca bir başlangıç noktasıdır. 6 dKH'de çalışan dü�
 
 ## Bir uyarıyı ne tetikler {#what-triggers-an-alert}
 
-Bir uyarı, bir ölçüm bir eşiği geçtiğinde tetiklenir. Cora her ölçümü geldikçe kontrol eder, bu yüzden aralığınızın dışındaki tek bir ölçüm yeterlidir.
+Bir uyarı, bir ölçüm bir eşiği geçtiğinde tetiklenir. Cora her ölçümü geldikçe kontrol eder. Sürekli ölçüm gönderen bir cihazda, örneğin bir kontrolcü ya da prob, yeni bir uyarı için aralığınızın aynı tarafında art arda iki ölçüm gerekir, bu yüzden tek bir sapan ölçüm uyarı oluşturmaz. Kendi girdiğiniz bir test, bir ICP sonucu ya da bir AquaWiz ölçümü hemen sayılır, çünkü her biri ayrı bir testtir.
 
 Değişim hızı kuralı bir parametrenin nerede durduğu yerine ne kadar hızlı hareket ettiğini izler. Bir değişimin hızı sayıdan daha önemli olduğunda kullanın.
 
@@ -94,6 +94,8 @@ Bir AquaWiz KH Controller, her AquaWiz için ve Cora Max olmadan da, şu durumla
 
 Alkalinite takviyesi azaldığında uyarı, kontrolörde belirlediğiniz uyarı seviyesini kullanır. Bunu yine Uyarı Merkezi'nden değiştirebilirsiniz. Su kutusu seviyesi bir saatten uzun süre düşük ya da yüksek kalırsa da uyarı gelir, ancak bunun için Cora Max'in saatlik okuması gerekir (bkz. [Cora Max'ten ekipman kontrolü](/help/max-device-control#aquawiz-hourly)): AquaWiz'in 12 saatlik bulut okuması bunu taşımaz.
 
+Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazsa bir kez kritik bildirim alırsınız, *"[Kafa]: hâlâ dozluyor olabilir"*. O kafanın sayfasındaki kırmızı bir şerit, telefonda ve Cora Max'te, Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı söyler ve Cora onu durdurmayı denemeye devam eder. Kafayı Apex Fusion'da kontrol ettikten sonra şeritteki **Kafayı Fusion'da kontrol ettim** düğmesine dokunup onaylayın. Telefonda istek akvaryumun Cora Max'i üzerinden gider ve telefon *"Cora Max'ten uyarıyı temizlemesi istendi. Cora Max bunu yapınca burada kaybolur."* der.
+
 
 ## Bir cihaz bildirmeyi bıraktı {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Cora'nın ne kadar beklediği cihaza bağlıdır:
 | Red Sea ReefBeat | Yaklaşık 30 dakika |
 | AquaWiz | Yaklaşık 25 saat, çünkü AquaWiz Cora'nın bulutunu yalnızca 12 saatte bir okumasına izin verir |
 | Jecod pompaları | Pompanın okuma aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 30 dakikalık aralıkta 90 dakika) |
-| Zigbee akıllı prizi | Hub yeniden başladıktan 30 dakika sonra hâlâ dönmemişse. Uyarının onu adıyla anması için **Yeniden adlandır** ile ad verin |
 
 Neyi kontrol edeceğiniz Cora'nın cihazı nasıl okuduğuna bağlıdır.
 
@@ -146,10 +147,10 @@ Cora Mobile'da etkin bir uyarıda Ertele düğmesi yoktur. Ertele akvaryumdaki C
 
 ## Bir uyarının temizlenmesi {#clearing-an-alert}
 
-Bir uyarı, ölçüm aralığa geri döndüğünde kendiliğinden temizlenir. Sizin kapatmanız gereken bir şey yoktur. Temizlendiğinde tek bir bildirim alırsınız, örneğin *"Salon: Alkalinite normale döndü"*. Sorun daha sonra geri gelirse yeni bir uyarı alırsınız.
+Bir uyarı, ölçüm aralığa küçük bir pay ile geri döndüğünde kendiliğinden temizlenir, örneğin pH için 0,05 ya da sıcaklık için 0,2 °C (0,36 °F). Böylece sınırın tam üstünde duran bir ölçüm uyarıyı tekrar tekrar açıp kapatmaz. Sizin kapatmanız gereken bir şey yoktur. Temizlendiğinde tek bir bildirim alırsınız, örneğin *"Salon: Alkalinite normale döndü"*. Sorun daha sonra geri gelirse yeni bir uyarı alırsınız.
 
-:::note Kısa sıçramalar da uyarı oluşturur
-Aralık dışındaki tek bir ölçüm uyarı oluşturmaya yeter, bu yüzden sıçrayan bir prob bir uyarı tetikler. Bir kaynak güvenilmezse onu yeniden kalibre edin ya da widget'ı farklı bir kaynağa yönlendirin. Eşiği genişletmeyin.
+:::note Tek bir sıçrama sessiz kalır
+Sürekli ölçüm gönderen bir cihazda yeni bir uyarı için art arda iki aralık dışı ölçüm gerekir, bu yüzden tek bir sıçrama yok sayılır. Sıçramaya devam eden bir prob yine de bir uyarı tetikler. Bir kaynak güvenilmezse onu yeniden kalibre edin ya da widget'ı farklı bir kaynağa yönlendirin. Eşiği genişletmeyin.
 :::
 
 Bazen ölçüm yanlıştır ve akvaryum iyidir, örneğin bir probun kalibrasyona ihtiyacı olduğunda. Bu durumda kaynağı düzeltin. Kötü bir probu susturmak için bir eşiği genişletirseniz bir sonraki gerçek sorunu da kaçırırsınız.

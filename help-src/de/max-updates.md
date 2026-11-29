@@ -3,7 +3,7 @@ title: Updates und Wiederherstellung
 description: Wie sich Cora Max selbst aktualisiert, Installationsfenster und Update-Kanal, Version prüfen, Wiederherstellungs-PIN und was du tust, wenn Cora Max nicht startet.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

@@ -2,7 +2,7 @@
 title: Asignación de parámetros y sondas
 description: Ve las lecturas de cada dispositivo en una lista, elige con qué parámetro se muestra cada una y qué dispositivo la alimenta, y registra calibración y limpieza de sondas.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ La alarma de un sensor de fugas depende de su propio nombre, así que su fila di
 Un dispositivo que espera una actualización de firmware dice *Los cambios aquí se aplican tras actualizar el firmware de este dispositivo.* Tu elección se guarda y se aplica cuando la actualización esté instalada.
 :::
 
+
 ## Elegir como qué se muestra una lectura {#shows-as}
 
 Para cambiar como qué se muestra una lectura:
@@ -82,6 +83,8 @@ Usa **Nuevo parámetro…** cuando una lectura no deba mezclarse con otra del mi
 ![El cuadro Nuevo parámetro](img/mobile-probes-new-parameter.webp "Nuevo parámetro: la lectura obtiene un parámetro propio, con la unidad que viene del dispositivo.")
 
 La lectura alimenta ahora el nuevo parámetro. El nombre conserva la grafía que escribiste. Si escribes el nombre de un parámetro que ya tienes, la lectura se une a él y su nombre no se modifica. No se copia ningún rango de alerta de otro parámetro.
+
+El nuevo parámetro aparece enseguida cuando añades un widget al panel, así que puedes elegirlo sin esperar.
 
 ## Pruebas y resultados de laboratorio {#tests-and-lab-results}
 

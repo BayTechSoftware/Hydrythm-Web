@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -199,20 +200,21 @@
 <ul><li>une plage, avec un bas et un haut, pour des choses comme l’alcalinité ou la température</li><li>un plafond, avec seulement un haut, pour ce qui peut être bas sans problème, comme les nitrates ou les phosphates</li><li>un plancher, avec seulement un bas</li></ul>
 <aside class="cal cal-tip"><p class="cal-t">Réglez la plage où votre aquarium tourne vraiment</p><p>Les valeurs par défaut ne sont qu’un point de départ. Un aquarium pauvre en nutriments à 6 dKH n’est pas « dans l’erreur » parce qu’un tableau dit 8–9. Réglez la plage où vous tournez, et Cora vous prévient quand <em>vous</em> dérivez.</p></aside>
 <h2 id="what-triggers-an-alert">Ce qui déclenche une alerte</h2>
-<p>Une alerte se déclenche quand une mesure franchit un seuil. Cora vérifie chaque mesure à son arrivée, donc une seule mesure hors de votre plage suffit.</p>
+<p>Une alerte se déclenche quand une mesure franchit un seuil. Cora vérifie chaque mesure à son arrivée. Pour un appareil qui remonte des mesures en continu, comme un contrôleur ou une sonde, une nouvelle alerte demande deux mesures de suite hors de votre plage, du même côté : une mesure isolée n’en déclenche donc pas. Un test que vous saisissez, un résultat ICP ou une mesure AquaWiz™ compte tout de suite, car chacun est un test à part.</p>
 <p>Une règle de taux de variation surveille la vitesse à laquelle un paramètre bouge plutôt que sa position. Utilisez-la quand la vitesse d’un changement compte plus que le chiffre.</p>
 <p>Une fois qu’une alerte est en cours, elle ne vous prévient pas sans cesse de la même chose. Le <a href="#cooldowns">délai</a> de la règle décide quand elle peut vous prévenir à nouveau.</p>
 <h2 id="ou-apparaissent-les-alertes">Où apparaissent les alertes</h2>
 <ul><li>La cloche, en haut à droite des onglets principaux, garde votre historique. Le chiffre indique combien vous n’en avez pas lu. Plus de détails dans <a href="/fr/help/mobile-notifications">Notifications</a>.</li><li>Une notification push arrive sur votre téléphone si cette catégorie est activée.</li><li>Le widget du tableau de bord passe à l’orange ou au rouge.</li><li>Cora Max affiche les mêmes alertes à l’écran.</li></ul>
 <h2 id="equipment-faults">Quand un équipement demande de l’attention</h2>
 <p>Certaines alertes concernent l’équipement, pas une mesure. Quand un appareil comme un Trident ou une pompe Jecod™ signale une panne, Cora envoie une notification qui nomme l’aquarium et l’appareil, par exemple <em>« Aquarium principal : Pompe de remontée demande de l’attention »</em>. Elle dit aussi ce qui ne va pas, comme un rotor bloqué. Quand la panne disparaît, vous en recevez une deuxième : <em>« Aquarium principal : Pompe de remontée fonctionne de nouveau »</em>. Les deux relèvent de <strong>Pannes d’équipement</strong> dans <strong>Paramètres → Notifications</strong>.</p>
-<p>Un AquaWiz™ KH Controller déclenche le même type d’alerte, pour tout AquaWiz et sans Cora Max, quand :</p>
+<p>Un AquaWiz KH Controller déclenche le même type d’alerte, pour tout AquaWiz et sans Cora Max, quand :</p>
 <ul><li>sa pompe doseuse signale une panne ;</li><li>sa sonde pH est défaillante ou proche de la fin de sa vie.</li></ul>
 <p>Quand le supplément d’alcalinité s’épuise, l’alerte utilise le seuil réglé sur le contrôleur. Vous pouvez toujours le changer dans le Centre d’alertes. Un niveau de boîte à eau qui reste bas ou haut pendant plus d’une heure déclenche aussi une alerte, mais cela demande la lecture horaire par le Cora Max (voir <a href="/fr/help/max-device-control#aquawiz-hourly">Contrôler l’équipement depuis Cora Max</a>) : la lecture cloud d’AquaWiz toutes les 12 heures ne le transmet pas.</p>
+<p>Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, vous recevez une fois une notification critique, <em>« [Tête] : dose peut-être encore »</em>. Une bannière rouge sur la page de cette tête, sur le téléphone et sur Cora Max, vous dit d’ouvrir Apex Fusion et de remettre la tête sur Auto, et Cora continue d’essayer de l’arrêter. Une fois la tête vérifiée dans Apex Fusion, touchez <strong>J’ai vérifié la tête dans Fusion</strong> sur la bannière et confirmez. Sur le téléphone, la demande passe par le Cora Max de l’aquarium, et le téléphone indique <em>« Cora Max a été invité à effacer l’avertissement. Il disparaît ici dès que Cora Max l’a fait. »</em></p>
 <h2 id="stopped-reporting">Un appareil ne remonte plus de mesures</h2>
 <p>Quand un appareil connecté devient silencieux, Cora envoie <em>« [Appareil] : ne remonte plus de mesures »</em>. Cela ne veut pas dire que l’appareil est en panne, seulement que Cora n’en a pas eu de nouvelles depuis un moment. Vous recevez une deuxième notification, <em>« [Appareil] : remonte de nouveau des mesures »</em>, quand il revient.</p>
 <p>Le temps d’attente de Cora dépend de l’appareil :</p>
-<div class="tw"><table class="stack"><thead><tr><th>Appareil</th><th>Cora attend</th></tr></thead><tbody><tr><td data-th="Appareil">Neptune™ Apex</td><td data-th="Cora attend">Environ 30 minutes sans mise à jour</td></tr><tr><td data-th="Appareil">Red Sea™ ReefBeat</td><td data-th="Cora attend">Environ 30 minutes</td></tr><tr><td data-th="Appareil">AquaWiz</td><td data-th="Cora attend">Environ 25 heures, car AquaWiz ne laisse Cora lire son cloud que toutes les 12 heures</td></tr><tr><td data-th="Appareil">Pompes Jecod</td><td data-th="Cora attend">Trois lectures manquées d’affilée, à l’intervalle de lecture de la pompe (90 minutes avec les 30 par défaut)</td></tr><tr><td data-th="Appareil">Prise Zigbee</td><td data-th="Cora attend">N’est pas revenue 30 minutes après le redémarrage du hub. Donnez-lui un nom avec <strong>Renommer</strong> pour que l’alerte la nomme</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Appareil</th><th>Cora attend</th></tr></thead><tbody><tr><td data-th="Appareil">Neptune™ Apex</td><td data-th="Cora attend">Environ 30 minutes sans mise à jour</td></tr><tr><td data-th="Appareil">Red Sea™ ReefBeat</td><td data-th="Cora attend">Environ 30 minutes</td></tr><tr><td data-th="Appareil">AquaWiz</td><td data-th="Cora attend">Environ 25 heures, car AquaWiz ne laisse Cora lire son cloud que toutes les 12 heures</td></tr><tr><td data-th="Appareil">Pompes Jecod</td><td data-th="Cora attend">Trois lectures manquées d’affilée, à l’intervalle de lecture de la pompe (90 minutes avec les 30 par défaut)</td></tr></tbody></table></div>
 <p>Ce qu’il faut vérifier dépend de la façon dont Cora lit l’appareil.</p>
 <ul><li>Apex, ReefBeat et Jecod sont lus par un Cora Max en Wi-Fi. Vérifiez l’alimentation et le Wi-Fi de l’appareil, et que le Cora Max qui le lit est allumé et en ligne.</li><li>AquaWiz est lu par votre compte chez le fabricant. Vérifiez la connexion du compte sur la page de l’appareil dans Cora Mobile.</li></ul>
 <p>Ces notifications relèvent de <strong>Pannes d’équipement</strong> dans <strong>Paramètres → Notifications</strong>.</p>
@@ -228,15 +230,15 @@
 <p>Un délai court convient à une mesure qui bouge vite, comme la température. Un délai long, jusqu’à une semaine, convient à quelque chose qui reste anormal pendant des jours en attendant une pièce, comme un Trident à court de réactif ou un réservoir de dosage vide.</p>
 <aside class="cal cal-note"><p class="cal-t">Reporter se trouve sur Cora Max</p><p>Cora Mobile n’a pas de bouton Reporter sur une alerte active. Reporter se trouve sur l’écran Cora Max à l’aquarium, et coupe l’alerte pendant le délai que vous avez choisi ici. Sur votre téléphone, le délai de chaque règle est le moyen de changer la fréquence à laquelle vous entendez parler de quelque chose.</p></aside>
 <h2 id="clearing-an-alert">Effacer une alerte</h2>
-<p>Une alerte s’efface toute seule quand la mesure revient dans la plage. Il n’y a rien à fermer. Vous recevez alors une notification, par exemple <em>« Aquarium principal : Alcalinité revenue à la normale »</em>. Si le problème revient plus tard, vous recevez une nouvelle alerte.</p>
-<aside class="cal cal-note"><p class="cal-t">Les pics brefs déclenchent aussi des alertes</p><p>Une seule mesure hors plage suffit à déclencher une alerte, donc une sonde qui fait un pic en déclenchera une. Si une source n’est pas fiable, réétalonnez-la ou faites suivre au widget une autre source. N’élargissez pas le seuil.</p></aside>
+<p>Une alerte s’efface toute seule quand la mesure est revenue dans la plage avec une petite marge, par exemple 0,05 pour le pH ou 0,2 °C (0,36 °F) pour la température. Une mesure posée juste sur la limite ne déclenche ainsi pas l’alerte puis ne l’efface pas en boucle. Il n’y a rien à fermer. Vous recevez alors une notification, par exemple <em>« Aquarium principal : Alcalinité revenue à la normale »</em>. Si le problème revient plus tard, vous recevez une nouvelle alerte.</p>
+<aside class="cal cal-note"><p class="cal-t">Un pic isolé reste silencieux</p><p>Un appareil qui remonte des mesures en continu a besoin de deux mesures de suite hors plage avant qu’une nouvelle alerte se déclenche : un pic isolé est donc ignoré. Une sonde qui continue à faire des pics en déclenchera une quand même. Si une source n’est pas fiable, réétalonnez-la ou faites suivre au widget une autre source. N’élargissez pas le seuil.</p></aside>
 <p>Parfois la mesure est fausse et l’aquarium va bien, par exemple quand une sonde a besoin d’être étalonnée. Dans ce cas, corrigez la source. Si vous élargissez un seuil pour faire taire une mauvaise sonde, vous manquerez aussi le prochain vrai problème.</p>
 <h2 id="turning-an-alert-off">Désactiver une alerte</h2>
 <p>Désactivez l’interrupteur sur la ligne de la règle dans l’onglet <strong>Règles</strong>. Cora garde la règle et sa plage, pour que vous puissiez la réactiver sans tout reconfigurer.</p>
 <p>Tant qu’une règle est désactivée, Cora n’évalue pas cette mesure. Son widget reste gris neutre et ne déclenche jamais d’alerte.</p>
 <aside class="cal cal-warning"><p class="cal-t">Désactivez un paramètre sans supprimer sa plage</p><p>Supprimer une règle n’empêche pas toujours Cora d’évaluer cette mesure. Les plages de référence par défaut colorent toujours la valeur et peuvent toujours alimenter le briefing. Utilisez l’interrupteur de la règle.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-consumables"><span>Précédent</span><b>Consommables et alertes de réapprovisionnement</b></a><a class="pn-n" href="/fr/help/mobile-notifications"><span>Suivant</span><b>Notifications</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-24.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -627,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

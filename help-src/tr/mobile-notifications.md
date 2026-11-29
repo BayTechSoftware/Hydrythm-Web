@@ -2,7 +2,7 @@
 title: Bildirimler
 description: Telefonunuza hangi bildirimlerin geleceğini seçin, geceleri sessiz tutun, kaçırdıklarınızı zilin altında okuyun ve gelmeyen bildirimleri düzeltin.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 24
 group: Alerts and automation
 ---
@@ -32,6 +32,7 @@ Bu anahtar akvaryumun size söyleyebileceği her şeyi kapsamaz. Test yapmayı b
 :::
 
 Atık şişesi azalmak yerine dolsa da sarf malzemesi sayılır. Testleri durdurmadan önce boşaltılması gereken bir şeydir.
+
 
 ### Anahtarı olmayan bildirimler {#other-notifications}
 

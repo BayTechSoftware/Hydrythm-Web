@@ -2,7 +2,7 @@
 title: Troubleshooting
 description: Fix a stale reading, a device that went offline, a command that didn't go through, a Cora Max that won't pair, or an alert that won't clear.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ On your phone, **Feed** only shows on a tank with a Neptune Apex, and it starts 
 - *"No Cora on this tank can reach the Apex, and you're not on its network."* Join the Apex's Wi-Fi, or pair a Cora Max to the tank.
 - *"The Apex didn't answer, but it may already be feeding."* Check the controller before you try again.
 
+### "[Head]: may still be dosing" {#head-may-still-be-dosing}
+
+Cora could not confirm that a DŌS head stopped after a manual dose, so it may still be dosing.
+
+1. Open Apex Fusion now and set the head back to Auto.
+2. Cora keeps trying to stop it. On Cora Max, **Try to stop it now** tries again at once.
+3. When the head is no longer at Manual On in Apex Fusion, tap **I checked the head in Fusion** on the banner on the head's page, on your phone or on Cora Max, and confirm. On your phone the clearing goes through the tank's Cora Max, so the banner goes away once Cora Max has done it. If the request can't be sent, the banner stays. Try again.
+
+When Cora does manage to stop the head, you get *"[Head]: confirmed stopped"*.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile finds a new Cora Max over Bluetooth, then gives it your Wi-Fi. Befor
 - **No Tanks Found**: create a tank in Cora Mobile first, then pair.
 - *"Your phone could not reach the Cora Max on your Wi-Fi."* Put your phone and Cora Max on the same Wi-Fi network. On iPhone, also check that Cora has Local Network access (**Settings → Device access**). Then tap **Retry**.
 - *"The Cora Max did not accept this pairing session."* Retrying won't help. Close the screen and start again from **Devices → Add Device → Cora**.
+- *"Setup took longer than 6 minutes, so it was stopped and Bluetooth was disconnected. Keep the device nearby and try again."* Stay close to Cora Max and tap **Retry**.
 
 For any other message, tap **Retry**. The whole setup is in [Setting up Cora Max](/help/max-setup).
 
@@ -228,6 +239,15 @@ You see this when you tap **Continue** while adding or editing a Neptune Apex. C
 3. Type them again and tap **Continue**.
 
 **Save anyway** keeps what you typed without the test passing. Use it only if you know the login is right. If you change the login on the Apex later, enter the new one as described in [Cora Max shows "Apex password"](#cora-max-shows-apex-password).
+
+### "Another Apex answers here" {#another-unit-answers-here}
+
+Cora Max shows this card in **Settings → Cora Max Settings** when a different Apex answers at the address Cora has saved for the tank. Its serial number isn't the one Cora knows. Cora sends it nothing and keeps looking for yours.
+
+- If you replaced or reset your Apex, tap **This is my new Apex**, then **Use it**. Cora uses the new Apex from the next read.
+- If it isn't yours, such as a neighbour's controller on a similar address, tap **Keep looking** and check the Apex address under **Connection** on your phone.
+
+Only pick the new one if you really replaced or reset your Apex. Otherwise another tank's controller could be controlled by mistake.
 
 ### Cora Max shows "Cloud save refused" {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ A card with this title covers the screen: *Cora Max can't reach your Bluetooth d
 1. Tap **Restart now**. Cora Max restarts.
 2. If now is a bad time, tap **Later**. The card goes away for 30 minutes and comes back for as long as the problem lasts.
 3. If nothing restarts when you tap **Restart now**, restart Cora Max by switching its power off and on.
+
 
 ### Renaming a Cora Max on the phone doesn't change what it shows {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Only newer Cora Max versions can edit scenes on the screen. Older versions still
 
 ### An alert is not clearing {#an-alert-is-not-clearing}
 
-An alert clears when the reading is back in range. If it won't clear, there are three likely reasons.
+An alert clears once the reading is back inside the range by a small margin. If it won't clear, there are four likely reasons.
 
 - The reading really is out of range. Look at the widget's history.
 - The range doesn't suit your tank. See [Alerts and thresholds](/help/mobile-alerts).
 - The source is off. A probe that needs calibrating reports a number that really is out of range. Fix the probe and leave the range alone.
+- The reading sits right on the limit. The alert only clears once it's back inside by a small margin, for example 0.05 for pH or 0.2 °C for temperature, so a value hovering at the edge keeps it open.
 
 ### An alert won't stop notifying after I acknowledged it {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

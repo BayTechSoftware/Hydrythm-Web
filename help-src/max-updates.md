@@ -3,7 +3,7 @@ title: Updates and recovery
 description: How Cora Max updates itself, the install window and update channel, checking the version, the Recovery PIN, and what to do if Cora Max won't start or shows a support code.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

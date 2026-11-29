@@ -2,7 +2,7 @@
 title: Sözlük
 description: Cora'nın akvaryum, kaynak, widget, eşik, Birincil Cora Max, besleme modu, sahne ve Cora Mobile ve Cora Max'te göreceğiniz diğer sözcüklerle ne kastettiği.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -41,6 +41,7 @@ Cora'nın soru sorduğunuz ve bir şeyler yapmasını istediğiniz bölümü. Co
 ## Cora Cloud
 
 Telefonunuzu, Cora Max'inizi ve ekipmanınızı uyum içinde tutan ve geçmişinizi saklayan hizmet. Cihazlar arası eşitleme ve asistan ona ihtiyaç duyar. Zaten elinizde olan ölçümler ve kendi ağındaki ekipman o olmadan da çalışmaya devam eder.
+
 
 ## Cora Max
 
@@ -140,7 +141,7 @@ DŌS dozaj pompası ve Trident test cihazıyla Neptune Systems kontrolörü. Cor
 
 ## Otomasyon {#automation}
 
-"Sıcaklık 27'nin üstüne çıkarsa fanı aç" gibi kendi başına çalışan bir kural. Her kuralın bir [tetikleyicisi](#trigger), isteğe bağlı [koşulları](#condition) ve bir ya da daha fazla eylemi vardır. Onları Cora Mobile'da **Ayarlar → Otomasyonlar** altında bulursunuz. [Otomasyonlar ve sahneler](/help/mobile-automation) sayfasına bakın.
+"Sıcaklık 27'nin üstüne çıkarsa fanı aç" gibi kendi başına çalışan bir kural. Her kuralın bir [tetikleyicisi](#trigger), isteğe bağlı [koşulları](#condition) ve bir ya da daha fazla eylemi vardır. Onları Cora Mobile'da **Ayarlar → Otomasyonlar** altında, Cora Max'te de **Ayarlar → Otomasyonlar** altında bulursunuz. [Otomasyonlar ve sahneler](/help/mobile-automation) sayfasına bakın.
 
 ## Parametre {#parameter}
 
@@ -185,7 +186,7 @@ Akvaryum bakıcısı modu. İşlerin bir kontrol listesiyle tarihli bir plan haz
 
 ## Tetikleyici {#trigger}
 
-Bir [otomasyonu](#automation) uyandıran şey: bir değeri geçen bir parametre, bir uyarı, günün bir saati ya da çevrimdışı olan veya geri gelen bir cihaz. [Otomasyonlar ve sahneler](/help/mobile-automation) sayfasına bakın.
+Bir [otomasyonu](#automation) uyandıran şey: bir değeri geçen bir parametre, bir uyarı, günün bir saati, başlayan bir besleme ya da çevrimdışı olan veya geri gelen bir cihaz. [Otomasyonlar ve sahneler](/help/mobile-automation) sayfasına bakın.
 
 ## Trident
 

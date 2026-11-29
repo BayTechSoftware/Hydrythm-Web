@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">Le nourrissage ne démarre pas depuis le téléphone</h3>
 <p>Sur votre téléphone, <strong>Nourrir</strong> n’apparaît que sur un aquarium équipé d’un Neptune Apex, et lance l’un des cycles de nourrissage programmés sur l’Apex.</p>
 <ul><li><em>« Aucun Cora de cet aquarium ne peut joindre l’Apex, et vous n’êtes pas sur son réseau. »</em> Rejoignez le Wi-Fi de l’Apex, ou associez un Cora Max à l’aquarium.</li><li><em>« L’Apex n’a pas répondu, mais il se peut qu’il soit déjà en train de nourrir. »</em> Vérifiez le contrôleur avant de réessayer.</li></ul>
+<h3 id="head-may-still-be-dosing">« [Tête] : dose peut-être encore »</h3>
+<p>Cora n’a pas pu confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel : elle dose peut-être encore.</p>
+<ol><li>Ouvrez Apex Fusion maintenant et remettez la tête sur Auto.</li><li>Cora continue d’essayer de l’arrêter. Sur Cora Max, <strong>Essayer de l’arrêter maintenant</strong> réessaie tout de suite.</li><li>Quand la tête n’est plus sur Manual On dans Apex Fusion, touchez <strong>J’ai vérifié la tête dans Fusion</strong> sur la bannière de la page de la tête, sur le téléphone ou sur Cora Max, et confirmez. Sur le téléphone, l’effacement passe par le Cora Max de l’aquarium : la bannière disparaît dès qu’il l’a fait. Si la demande ne peut pas être envoyée, la bannière reste. Réessayez.</li></ol>
+<p>Quand Cora réussit à arrêter la tête, vous recevez <em>« [Tête] : arrêt confirmé »</em>.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Mon Cora Max est hors ligne</h3>
 <p>Sur votre téléphone, sa ligne dans l’onglet <strong>Appareils</strong> a un point rouge. Tant qu’il est hors ligne, l’équipement qu’il lit ne se met plus à jour, vous pouvez recevoir des alertes "ne remonte plus de mesures" pour cet équipement, et les commandes envoyées à distance peuvent revenir avec <em>« Rien n’a été envoyé »</em>.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Soyez prévenu la prochaine fois</p><p>Dans Cora Mobile, ouvrez <strong>Paramètres → Automatisations</strong> et créez une règle avec le déclencheur <strong>Quand un appareil passe hors ligne</strong>, choisissez votre Cora Max, et ajoutez l’action <strong>Me notifier</strong>. Plus de détails dans <a href="/fr/help/mobile-automation">Automatisations et scènes</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">L’association d’un Cora Max échoue</h3>
 <p>Cora Mobile trouve un nouveau Cora Max en Bluetooth, puis lui donne votre Wi-Fi. Avant de commencer, ayez au moins un aquarium dans Cora Mobile, le Bluetooth activé, et votre téléphone près de l’écran. Si l’association s’arrête en cours de route, Cora Mobile vous dit pourquoi, avec <strong>Annuler</strong> et <strong>Réessayer</strong> en dessous.</p>
-<ul><li><em>« Le Bluetooth est désactivé. Activez-le, puis appuyez à nouveau sur Rechercher. »</em> Activez le Bluetooth et relancez la recherche.</li><li><em>« L’autorisation Bluetooth est désactivée pour Cora. Activez-la dans les Paramètres, puis appuyez à nouveau sur Rechercher. »</em> Autorisez le Bluetooth pour Cora dans les réglages de votre téléphone. <strong>Paramètres → Accès aux appareils</strong> dans Cora Mobile vous y mène.</li><li><em>« Aucun appareil de configuration Cora à proximité n’a été trouvé via Bluetooth. »</em> Placez-vous à côté de Cora Max, vérifiez qu’il affiche son écran de configuration, et relancez la recherche.</li><li><strong>Aucun aquarium trouvé</strong> : créez d’abord un aquarium dans Cora Mobile, puis associez.</li><li><em>« Votre téléphone n’a pas pu joindre le Cora Max sur votre Wi-Fi. »</em> Mettez votre téléphone et Cora Max sur le même réseau Wi-Fi. Sur iPhone, vérifiez aussi que Cora a l’accès au réseau local (<strong>Paramètres → Accès aux appareils</strong>). Puis touchez <strong>Réessayer</strong>.</li><li><em>« Le Cora Max n’a pas accepté cette session d’association. »</em> Réessayer n’aidera pas. Fermez l’écran et recommencez depuis <strong>Appareils → Ajouter un appareil → Cora</strong>.</li></ul>
+<ul><li><em>« Le Bluetooth est désactivé. Activez-le, puis appuyez à nouveau sur Rechercher. »</em> Activez le Bluetooth et relancez la recherche.</li><li><em>« L’autorisation Bluetooth est désactivée pour Cora. Activez-la dans les Paramètres, puis appuyez à nouveau sur Rechercher. »</em> Autorisez le Bluetooth pour Cora dans les réglages de votre téléphone. <strong>Paramètres → Accès aux appareils</strong> dans Cora Mobile vous y mène.</li><li><em>« Aucun appareil de configuration Cora à proximité n’a été trouvé via Bluetooth. »</em> Placez-vous à côté de Cora Max, vérifiez qu’il affiche son écran de configuration, et relancez la recherche.</li><li><strong>Aucun aquarium trouvé</strong> : créez d’abord un aquarium dans Cora Mobile, puis associez.</li><li><em>« Votre téléphone n’a pas pu joindre le Cora Max sur votre Wi-Fi. »</em> Mettez votre téléphone et Cora Max sur le même réseau Wi-Fi. Sur iPhone, vérifiez aussi que Cora a l’accès au réseau local (<strong>Paramètres → Accès aux appareils</strong>). Puis touchez <strong>Réessayer</strong>.</li><li><em>« Le Cora Max n’a pas accepté cette session d’association. »</em> Réessayer n’aidera pas. Fermez l’écran et recommencez depuis <strong>Appareils → Ajouter un appareil → Cora</strong>.</li><li><em>« La configuration a duré plus de 6 minutes et a été arrêtée, la connexion Bluetooth a été coupée. Gardez l’appareil à proximité et réessayez. »</em> Restez près de Cora Max et touchez <strong>Réessayer</strong>.</li></ul>
 <p>Pour tout autre message, touchez <strong>Réessayer</strong>. Toute la configuration est dans <a href="/fr/help/max-setup">Configurer Cora Max</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max affiche des données anciennes</h3>
 <p>Regardez l’étiquette d’état dans la barre du haut. <strong>En ligne</strong> et <strong>Cloud</strong> sont tous deux normaux. Si vous avez plusieurs Cora Max, celui qui ne collecte pas les données affiche <strong>Cloud</strong>, et ses mesures sont tout aussi à jour. <strong>Obsolète</strong> ou <strong>Hors ligne</strong> veut dire que Cora Max a perdu sa source et affiche les dernières données qu’il a reçues.</p>
@@ -259,6 +264,10 @@
 <p>Vous voyez ce message en touchant <strong>Continuer</strong> pendant l’ajout ou la modification d’un Neptune Apex. Cora a essayé l’identifiant que vous avez saisi (si vous avez saisi un mot de passe), puis l’identifiant d’usine de l’Apex, puis aucun identifiant, et l’Apex les a tous refusés.</p>
 <ol><li>Touchez <strong>Annuler</strong>.</li><li>Vérifiez le nom d’utilisateur et le mot de passe définis sur l’Apex, sous <strong>Network Setup</strong>, <strong>Login</strong>. Si votre Apex n’a pas d’identifiant, laissez les deux champs vides.</li><li>Saisissez-les de nouveau et touchez <strong>Continuer</strong>.</li></ol>
 <p><strong>Enregistrer quand même</strong> garde ce que vous avez saisi sans que le test soit réussi. N’y recourez que si vous êtes sûr de l’identifiant. Si vous changez plus tard l’identifiant sur l’Apex, saisissez le nouveau comme décrit dans <a href="#cora-max-shows-apex-password">Cora Max affiche "Mot de passe Apex"</a>.</p>
+<h3 id="another-unit-answers-here">« Un autre Apex répond ici »</h3>
+<p>Cora Max affiche cette carte dans <strong>Paramètres → Paramètres Cora Max</strong> quand un Apex différent répond à l’adresse que Cora a enregistrée pour l’aquarium. Son numéro de série n’est pas celui que Cora connaît. Cora ne lui envoie rien et continue de chercher le vôtre.</p>
+<ul><li>Si vous avez remplacé ou réinitialisé votre Apex, touchez <strong>C’est mon nouvel Apex</strong>, puis <strong>L’utiliser</strong>. Cora utilise le nouvel Apex dès la prochaine lecture.</li><li>Si ce n’est pas le vôtre, par exemple le contrôleur d’un voisin sur une adresse proche, touchez <strong>Continuer à chercher</strong> et vérifiez l’adresse de l’Apex sous <strong>Connexion</strong> sur votre téléphone.</li></ul>
+<p>Ne choisissez le nouveau que si vous avez vraiment remplacé ou réinitialisé votre Apex. Sinon, le contrôleur d’un autre aquarium pourrait être commandé par erreur.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max affiche "Enregistrement cloud refusé"</h3>
 <p>Cora Cloud refuse d’enregistrer une partie des données de cet écran. Rien ne va mal avec votre aquarium ni avec Cora Max, et rien n’est à changer sur l’écran. La solution est une mise à jour de Cora Cloud.</p>
 <ol><li>Ouvrez <strong>Paramètres → Paramètres Cora Max</strong> et faites défiler jusqu’à <strong>ÉTAT</strong>. La ligne <strong>Enregistrement cloud</strong> indique quelles données sont refusées, par exemple les mesures ou les prises d’un appareil.</li><li><a href="/support.html">Contactez l’assistance</a> et dites-nous ce qu’indique cette ligne.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Mettez Cora Max à jour (<a href="/fr/help/max-updates">Mises à jour et récupération</a>), ou</li><li>Continuez à modifier cette scène sur votre téléphone. Elle se lance sur Cora Max dans les deux cas.</li></ol>
 <h2 id="alerts-and-notifications">Alertes, notifications et briefing quotidien</h2>
 <h3 id="an-alert-is-not-clearing">Une alerte ne disparaît pas</h3>
-<p>Une alerte disparaît quand la mesure revient dans la plage. Si elle ne disparaît pas, il y a trois raisons probables.</p>
-<ul><li>La mesure est vraiment hors plage. Regardez l’historique du widget.</li><li>La plage ne convient pas à votre aquarium. Voir <a href="/fr/help/mobile-alerts">Alertes et seuils</a>.</li><li>La source est faussée. Une sonde qui a besoin d’être étalonnée signale un chiffre qui est réellement hors plage. Réparez la sonde et ne touchez pas à la plage.</li></ul>
+<p>Une alerte disparaît quand la mesure est revenue dans la plage avec une petite marge. Si elle ne disparaît pas, il y a quatre raisons probables.</p>
+<ul><li>La mesure est vraiment hors plage. Regardez l’historique du widget.</li><li>La plage ne convient pas à votre aquarium. Voir <a href="/fr/help/mobile-alerts">Alertes et seuils</a>.</li><li>La source est faussée. Une sonde qui a besoin d’être étalonnée signale un chiffre qui est réellement hors plage. Réparez la sonde et ne touchez pas à la plage.</li><li>La mesure est juste sur la limite. L’alerte ne disparaît que quand la mesure est revenue à l’intérieur avec une petite marge, par exemple 0,05 pour le pH ou 0,2 °C pour la température : une valeur qui reste au bord la garde ouverte.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">Une alerte continue de prévenir alors que je l’ai prise en compte</h3>
 <p><strong>Reporter</strong> et <strong>Ignorer</strong> sur Cora Max ne font taire que ce Cora Max. Votre téléphone continue de recevoir des notifications tant que la mesure est hors plage.</p>
 <ol><li>Pour en entendre parler moins souvent, ouvrez la règle d’alerte dans Cora Mobile et réglez un <strong>Délai entre les alertes</strong> plus long (jusqu’à 1 semaine).</li><li>Si la plage ne convient pas à votre aquarium, changez la plage elle-même.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">Toujours bloqué</h2>
 <p>Écrivez à <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, ou signalez-le depuis Cora Mobile comme décrit dans <a href="/fr/help/mobile-support">Signaler un problème</a>. Dites-nous quel aquarium, quel appareil, quel écran, et ce que vous vous attendiez à voir.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-n" href="/fr/help/how-do-i"><span>Suivant</span><b>Comment faire...?</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-24.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

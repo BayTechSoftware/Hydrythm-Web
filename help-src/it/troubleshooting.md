@@ -2,7 +2,7 @@
 title: Risoluzione dei problemi
 description: Sistema una lettura vecchia, un dispositivo andato offline, un comando che non è arrivato, un Cora Max che non si associa o un avviso che non si chiude.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ Sul telefono, **Alimenta** compare solo su una vasca con un Neptune Apex, e avvi
 - *"Nessun Cora su questa vasca può raggiungere l'Apex, e non sei sulla sua rete."* Collegati al Wi-Fi dell'Apex, oppure associa un Cora Max alla vasca.
 - *"L'Apex non ha risposto, ma potrebbe già essere in fase di alimentazione."* Controlla il controller prima di riprovare.
 
+### "[Testa]: potrebbe stare ancora dosando" {#head-may-still-be-dosing}
+
+Cora non è riuscita a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare.
+
+1. Apri subito Apex Fusion e rimetti la testa su Auto.
+2. Cora continua a provare a fermarla. Su Cora Max, **Prova a fermarla ora** riprova subito.
+3. Quando la testa non è più su Manual On in Apex Fusion, tocca **Ho controllato la testa in Fusion** nel banner della pagina della testa, sul telefono o su Cora Max, e conferma. Sul telefono la cancellazione passa dal Cora Max della vasca, quindi il banner scompare quando Cora Max l'ha fatto. Se la richiesta non può essere inviata, il banner resta. Riprova.
+
+Quando Cora riesce a fermare la testa, ricevi *"[Testa]: arresto confermato"*.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile trova un Cora Max nuovo via Bluetooth, poi gli passa il tuo Wi-Fi. P
 - **Nessuna vasca trovata**: crea prima una vasca in Cora Mobile, poi associa.
 - *"Il telefono non è riuscito a raggiungere il Cora Max sulla rete Wi-Fi."* Metti il telefono e Cora Max sulla stessa rete Wi-Fi. Su iPhone, controlla anche che Cora abbia l'accesso alla Rete locale (**Impostazioni → Accesso dispositivi**). Poi tocca **Riprova**.
 - *"Il Cora Max non ha accettato questa sessione di associazione."* Riprovare non serve. Chiudi la schermata e ricomincia da **Dispositivi → Aggiungi dispositivo → Cora**.
+- *"La configurazione ha richiesto più di 6 minuti, quindi è stata interrotta e la connessione Bluetooth è stata chiusa. Tieni il dispositivo vicino e riprova."* Resta vicino a Cora Max e tocca **Riprova**.
 
 Per qualsiasi altro messaggio, tocca **Riprova**. Tutta la configurazione è in [Configurare Cora Max](/help/max-setup).
 
@@ -228,6 +239,15 @@ Vedi questo messaggio quando tocchi **Continua** mentre aggiungi o modifichi un 
 3. Scrivili di nuovo e tocca **Continua**.
 
 **Salva comunque** conserva ciò che hai scritto senza che la prova sia riuscita. Usalo solo se sei sicuro che l'accesso sia giusto. Se più avanti cambi l'accesso sull'Apex, inserisci quello nuovo come descritto in [Cora Max mostra "Password Apex"](#cora-max-shows-apex-password).
+
+### "Qui risponde un altro Apex" {#another-unit-answers-here}
+
+Cora Max mostra questa scheda in **Impostazioni → Impostazioni Cora Max** quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.
+
+- Se hai sostituito o reimpostato il tuo Apex, tocca **Questo è il mio nuovo Apex**, poi **Usalo**. Cora usa il nuovo Apex dalla prossima lettura.
+- Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca **Continua a cercare** e controlla l'indirizzo dell'Apex in **Connessione** sul telefono.
+
+Scegli il nuovo solo se hai davvero sostituito o reimpostato il tuo Apex. Altrimenti si potrebbe controllare per errore il controller di un'altra vasca.
 
 ### Cora Max mostra "Salvataggio cloud rifiutato" {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ Una scheda con questo titolo copre lo schermo: *Cora Max non riesce a raggiunger
 1. Tocca **Riavvia ora**. Cora Max si riavvia.
 2. Se non è il momento, tocca **Più tardi**. La scheda sparisce per 30 minuti e torna finché il problema dura.
 3. Se non si riavvia nulla quando tocchi **Riavvia ora**, riavvia Cora Max spegnendo e riaccendendo l'alimentazione.
+
 
 ### Rinominare un Cora Max dal telefono non cambia quello che mostra {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Solo le versioni più recenti di Cora Max possono modificare le scene sullo sche
 
 ### Un avviso non si chiude {#an-alert-is-not-clearing}
 
-Un avviso si chiude quando la lettura torna nell'intervallo. Se non si chiude, ci sono tre motivi probabili.
+Un avviso si chiude quando la lettura è tornata nell'intervallo con un piccolo margine. Se non si chiude, ci sono quattro motivi probabili.
 
 - La lettura è davvero fuori intervallo. Guarda lo storico del widget.
 - L'intervallo non è adatto alla tua vasca. Vedi [Avvisi e soglie](/help/mobile-alerts).
 - La fonte è sballata. Una sonda che va calibrata riporta un numero che è davvero fuori intervallo. Sistema la sonda e lascia stare l'intervallo.
+- La lettura è proprio sul limite. L'avviso si chiude solo quando la lettura è rientrata con un piccolo margine, per esempio 0,05 per il pH o 0,2 °C per la temperatura, quindi un valore che oscilla sul bordo lo tiene aperto.
 
 ### Un avviso continua a notificarmi anche dopo che l'ho preso in carico {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

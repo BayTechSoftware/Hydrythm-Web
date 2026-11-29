@@ -2,7 +2,7 @@
 title: Najczęstsze pytania
 description: Krótkie odpowiedzi o tym, czego potrzebujesz, o Cora Max, korzystaniu z Cory poza domem, sprzęcie, alertach, Reef Buddy, językach, planach i Twoich danych.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora go nie ocenia: jego alert jest wyłączony, nie ma zakresu albo odczyt jest
 ### Czy mogę wyłączyć powiadomienia w nocy? {#can-i-stop-notifications-at-night}
 
 Cora Mobile nie ma własnych cichych godzin. Użyj w telefonie trybu skupienia albo Nie przeszkadzać i przepuść Corę, jeśli nadal chcesz pilnych alertów. Na Cora Max **Przygaszanie nocne** przyciemnia ekran w nocy, a **Dźwięk alertu** wyłączysz w **DŹWIĘK I GŁOS** w **Ustawienia → Ustawienia Cora Max**. Więcej w [Powiadomieniach](/help/mobile-notifications#quiet-at-night).
+
+### Dlaczego nie dostałem alertu za jeden dziwny odczyt? {#why-no-alert-for-one-reading}
+
+Urządzenie, które raportuje cały czas, na przykład kontroler albo sonda, musi zmierzyć poza Twoim zakresem dwa razy z rzędu, zanim zadziała nowy alert, więc pojedynczy wyskok jest ignorowany. Test zapisany ręcznie, wynik ICP albo odczyt AquaWiz liczą się od razu. Alert znika, gdy odczyt wróci do zakresu z małym zapasem. Więcej w [Alerty i progi](/help/mobile-alerts#what-triggers-an-alert).
 
 ### Jak na chwilę wyciszyć alert bez wyłączania go? {#how-do-i-silence-an-alert}
 

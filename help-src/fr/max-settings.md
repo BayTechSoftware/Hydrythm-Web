@@ -2,15 +2,15 @@
 title: Paramètres de Cora Max
 description: Tous les réglages de Cora Max, du nom et de la luminosité au verrouillage enfant, à la langue, au Wi-Fi et à la réinitialisation d’usine.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Ouvrez les réglages avec la **roue dentée** tout à droite de la barre du haut.
 
-![Les réglages sur Cora Max, avec le groupe CORA et une ligne par aquarium](img/max-settings.webp "Le groupe CORA (Automatisations, Appareils, Cora Assistant), puis une ligne par aquarium.")
+![Les réglages sur Cora Max, avec le groupe CORA et une ligne par aquarium](img/max-settings.webp "Le groupe CORA en haut, puis une ligne par aquarium.")
 
 Les réglages ont trois groupes. **CORA** contient ce qui s’applique à tous les appareils Cora de votre foyer. **AQUARIUMS** a une ligne par aquarium. La dernière ligne, **Paramètres Cora Max**, concerne uniquement cet écran.
 
@@ -24,8 +24,9 @@ Ils s’appliquent à tous les appareils Cora de votre compte.
 
 | Ligne | Ouvre |
 |---|---|
-| **Automatisations** | Toutes les scènes de tous vos aquariums, avec un filtre par aquarium. Plus de détails dans [Scènes sur Cora Max](/help/max-automation) |
-| **Appareils** | L’équipement que Cora commande, pour tous vos aquariums. Touchez le crayon pour renommer un appareil. Plus de détails dans [Appareils et état des appareils](/help/max-devices) |
+| **Scènes** | Toutes les scènes de tous vos aquariums, avec un filtre par aquarium. Plus de détails dans [Scènes sur Cora Max](/help/max-automation) |
+| **Automatisations** | Toutes les automatisations de tous vos aquariums : déclencheurs, conditions et étapes qui s’exécutent d’elles-mêmes, avec un interrupteur pour chacune et un **Historique des exécutions**. Plus de détails dans [Automatisations sur Cora Max](/help/max-rules) |
+| **Appareils** | L’équipement connecté à Cora, pour tous vos aquariums. Touchez le crayon pour renommer un appareil. Plus de détails dans [Appareils et état des appareils](/help/max-devices) |
 | **Cora Assistant** | Quel appareil répond quand quelqu’un dit "Hey Cora". Plus de détails dans [Parler à Cora](/help/max-voice) |
 
 ## AQUARIUMS
@@ -51,7 +52,7 @@ Sous la carte se trouvent ces sections.
 
 | Section | Contenu |
 |---|---|
-| **AFFICHAGE** | **Luminosité**. **Atténuer après** et **Niveau d’atténuation** : combien de temps sans contact avant que l’écran s’atténue, et à quel point. **Atténuation nocturne**, avec **De**, **À** et **Luminosité nocturne**. **Afficher l’horloge** dans la barre du haut. **Réveiller l’écran en cas d’alarme** |
+| **AFFICHAGE** | **Luminosité**. **Atténuer après** et **Niveau d’atténuation** : combien de temps sans contact avant que l’écran s’atténue, et à quel point. **Atténuation nocturne**, avec **De**, **À** et **Luminosité nocturne**. **Afficher l’horloge** dans la barre du haut. **Animations**. **Réveiller l’écran en cas d’alarme** |
 | **SON ET VOIX** | **Haut-parleur** (**Interne**, **3.5 mm** ou **BT**), **Son d’alerte** et son volume, **Alertes vocales**, **Sons au toucher** (le clic quand vous touchez l’écran) et **Mot d’activation**, chacun activé ou désactivé. Plus de détails dans [Parler à Cora](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Briefing Reef Buddy** lit le briefing du matin à voix haute. **Heure du briefing** est l’heure à laquelle il arrive, la même sur tous les appareils |
 | **VERROUILLAGE ENFANT** | **Verrouillage enfant** activé ou désactivé, et **Verrouiller après**. Voir [Verrouillage enfant](#child-lock) plus bas |
@@ -87,6 +88,10 @@ Quand vous changez la **Langue**, tous les téléphones et tous les Cora Max de 
 ![L’historique des notifications sur Cora Max, avec les alarmes et les retours à la normale](img/max-notifications.webp "Les alarmes et leurs retours à la normale, du plus récent au plus ancien, chacun avec le nom de son aquarium.")
 
 Les retours à la normale sont enregistrés comme les alarmes. Quand un paramètre sort de sa plage puis y revient, vous voyez donc les deux moitiés.
+
+## Animations {#display}
+
+Sous **AFFICHAGE**, **Animations** règle la part de mouvement de Cora Max : **Auto**, **Complètes**, **Réduites** ou **Désactivées**. **Désactivées** est le choix par défaut tant que vous n’en avez pas choisi un autre, donc un écran fixé au mur démarre sans mouvement. **Réduites** n’affiche que de courts fondus. **Complètes** anime tout. **Auto** démarre au niveau que Cora Max mesure comme supportable et ne fait que baisser, jusqu’à **Désactivées**, si l’écran peine. Quand **Auto** est actif, une note sous la ligne indique quel niveau est utilisé en ce moment. Si le réglage Android « Supprimer les animations » est activé, plus rien ne bouge quel que soit votre choix ici, et la note l’indique. Comme le reste de Paramètres Cora Max, il ne s’applique qu’à cet écran.
 
 ## Verrouillage enfant {#child-lock}
 

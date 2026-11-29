@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -189,6 +190,10 @@
 <p>Cada widget con un parámetro medido muestra su <strong>antigüedad</strong> y su <strong>fuente</strong>, igual que en tu teléfono. Un número con <code>2d</code> al lado tiene dos días. Las tarjetas de dispositivos y controles muestran su propio estado.</p>
 <h3 id="when-the-screen-is-dimmed">Cuando la pantalla está atenuada</h3>
 <p>Cuando pasa el tiempo de <strong>Atenuar después de</strong> sin que nadie la toque, la pantalla se atenúa. Tu primer toque solo la despierta, así que no puede pulsar un control por accidente. Vuelve a tocar para usar la pantalla.</p>
+<h3 id="running-now">En curso</h3>
+<p>Mientras algo está en marcha, aparece una etiqueta <strong>En curso</strong> en la barra superior. Puede ser un modo alimentación, una escena, una dosis, la descarga de una actualización o una calibración. Tócala para ver una tarjeta con una fila por cada cosa en curso y su reloj. Donde Cora Max puede detener ese tipo de cosa, la fila tiene <strong>Detener</strong>, y <strong>Abrir página</strong> va a la página del dispositivo. Tras <strong>Detener</strong>, la fila dice <strong>Detenido</strong>, o <strong>Sin confirmar</strong> si el dispositivo no lo confirmó. Si hay más en marcha de lo que cabe, la tarjeta termina con <strong>2 más en marcha</strong> (o los que sean). Una alimentación iniciada fuera de Cora no muestra la etiqueta.</p>
+<h3 id="animations">Animaciones</h3>
+<p>Cuánto se mueve la pantalla es un ajuste. Abre <strong>Ajustes → Ajustes de Cora Max</strong> y, en <strong>PANTALLA</strong>, elige para <strong>Animaciones</strong> <strong>Auto</strong>, <strong>Completas</strong>, <strong>Reducidas</strong> o <strong>Desactivadas</strong>. Un Cora Max sin configurar empieza en <strong>Desactivadas</strong>, que alivia su procesador. <strong>Reducidas</strong> solo muestra fundidos cortos. <strong>Auto</strong> empieza según lo medido y solo baja a <strong>Desactivadas</strong> si la pantalla va justa. Si el ajuste de Android <strong>Quitar animaciones</strong> está activado, nada se mueve elijas lo que elijas aquí. La elección es solo de este Cora Max.</p>
 <h2 id="the-tank-menu">El menú del acuario</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: El menú del acuario abierto sobre el panel, con Registrar parámetros, Diario, Reef Buddy y las demás pantallas del acuario"><img src="/help/img/max-menu.webp" alt="El menú del acuario abierto sobre el panel, con Registrar parámetros, Diario, Reef Buddy y las demás pantallas del acuario" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>El menú del acuario, abierto desde el nombre del acuario en la barra superior.</figcaption></figure>
 <p>Toca el nombre del acuario para abrir el menú del acuario que hay en pantalla.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">Si algo no parece estar bien</h2>
 <p>Si las lecturas parecen antiguas, o la etiqueta de estado está en ámbar o en rojo, empieza por <a href="/es/help/troubleshooting">Solución de problemas</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-setup"><span>Anterior</span><b>Configurar Cora Max</b></a><a class="pn-n" href="/es/help/max-reef-room"><span>Siguiente</span><b>La sala del arrecife</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-13.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

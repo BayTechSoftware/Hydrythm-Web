@@ -2,7 +2,7 @@
 title: Wie mache ich...?
 description: Häufige Aufgaben in Cora Mobile und auf Cora Max, jeweils mit Link zu den genauen Schritten, vom Anlegen deines Kontos bis zum Kündigen eines Abos.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Such dir die Aufgabe aus, die du erledigen willst. Jeder Link führt zu den Schr
 - [Eine Warnung auf Cora Max verschieben](/help/max-alerts)
 - [Benachrichtigungen reparieren, die nicht ankommen](/help/troubleshooting#im-not-getting-notifications)
 - [Eine Warnung loswerden, die nicht verschwindet](/help/troubleshooting#an-alert-is-not-clearing)
+- [Eine Warnung „dosiert möglicherweise noch“ beenden](/help/troubleshooting#head-may-still-be-dosing)
+- [Eine Pumpe für ein paar Minuten ausschalten](/help/mobile-assistant#what-cora-can-change)
 - [Eine Automation anlegen](/help/mobile-automation)
 - [Benachrichtigt werden, wenn mein Cora Max offline geht](/help/troubleshooting#my-cora-max-is-offline)
 

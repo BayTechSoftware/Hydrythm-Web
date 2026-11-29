@@ -3,7 +3,7 @@ title: Günlük, canlılar ve bakım
 description: Cora Max'te test kaydedin, günlüğe kayıt ekleyin, besleme kaydedin ve bakım görevlerini tamamlayın. Hâlâ telefonunuzda yaptıklarınızı da görün.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

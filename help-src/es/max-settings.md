@@ -2,15 +2,15 @@
 title: Ajustes de Cora Max
 description: Todos los ajustes de Cora Max, desde el nombre y el brillo hasta el bloqueo infantil, el idioma, el Wi-Fi, volver a emparejar y el restablecimiento de fábrica.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Abre los ajustes con el **engranaje** que está a la derecha del todo en la barra superior.
 
-![Los ajustes en Cora Max, con el grupo CORA y una fila por acuario](img/max-settings.webp "El grupo CORA (Automatizaciones, Dispositivos, Cora Assistant) y después una fila por acuario.")
+![Los ajustes en Cora Max, con el grupo CORA y una fila por acuario](img/max-settings.webp "El grupo CORA arriba y después una fila por acuario.")
 
 Ajustes tiene tres grupos. **CORA** reúne lo que se aplica a todos los dispositivos Cora de tu hogar. **ACUARIOS** tiene una fila por acuario. La última fila, **Ajustes de Cora Max**, es todo lo que afecta solo a esta pantalla.
 
@@ -24,8 +24,9 @@ Se aplican a todos los dispositivos Cora de tu cuenta.
 
 | Fila | Abre |
 |---|---|
-| **Automatizaciones** | Todas las escenas de todos tus acuarios, con un filtro por acuario. Más información en [Escenas en Cora Max](/help/max-automation) |
-| **Dispositivos** | Los equipos que controla Cora, de todos tus acuarios. Toca el lápiz para cambiar el nombre de un dispositivo. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices) |
+| **Escenas** | Todas las escenas de todos tus acuarios, con un filtro por acuario. Más información en [Escenas en Cora Max](/help/max-automation) |
+| **Automatizaciones** | Todas las automatizaciones de todos tus acuarios: disparadores, condiciones y pasos que se ejecutan solos, con un interruptor para cada una y un **Historial de ejecuciones**. Más información en [Automatizaciones en Cora Max](/help/max-rules) |
+| **Dispositivos** | Los equipos conectados a Cora, de todos tus acuarios. Toca el lápiz para cambiar el nombre de un dispositivo. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices) |
 | **Cora Assistant** | Qué dispositivo responde cuando alguien dice "Hey Cora". Más información en [Hablar con Cora](/help/max-voice) |
 
 ## ACUARIOS
@@ -51,7 +52,7 @@ Debajo de la tarjeta están estas secciones.
 
 | Sección | Incluye |
 |---|---|
-| **PANTALLA** | **Brillo**. **Atenuar después de** y **Nivel de atenuación**: cuánto tiempo sin tocarla antes de que la pantalla se atenúe, y cuánto se atenúa. **Atenuación nocturna**, con **Desde**, **Hasta** y **Brillo nocturno**. **Mostrar reloj** en la barra superior. **Encender pantalla con alarma** |
+| **PANTALLA** | **Brillo**. **Atenuar después de** y **Nivel de atenuación**: cuánto tiempo sin tocarla antes de que la pantalla se atenúe, y cuánto se atenúa. **Atenuación nocturna**, con **Desde**, **Hasta** y **Brillo nocturno**. **Mostrar reloj** en la barra superior. **Animaciones**. **Encender pantalla con alarma** |
 | **SONIDO Y VOZ** | **Altavoz** (**Interno**, **3.5 mm** o **BT**), **Sonido de alerta** y su volumen, **Alertas habladas**, **Sonidos al tocar** (el clic al tocar la pantalla) y **Palabra de activación**, cada uno activado o desactivado. Más información en [Hablar con Cora](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Resumen de Reef Buddy** lee en voz alta el resumen de la mañana. **Hora del resumen** es cuándo llega, la misma en todos los dispositivos |
 | **BLOQUEO INFANTIL** | **Bloqueo infantil** activado o desactivado, y **Bloquear después de**. Consulta [Bloqueo infantil](#child-lock) más abajo |
@@ -87,6 +88,10 @@ Cuando cambias el **Idioma**, todos los teléfonos y todos los Cora Max de tu cu
 ![El historial de notificaciones en Cora Max, con alarmas y recuperaciones](img/max-notifications.webp "Las alarmas y sus recuperaciones, de la más reciente a la más antigua, cada una con el nombre de su acuario.")
 
 Se registran las recuperaciones además de las alarmas. Así, cuando un parámetro sale de rango y vuelve, ves las dos mitades.
+
+## Animaciones {#display}
+
+En **PANTALLA**, **Animaciones** fija cuánto se mueve Cora Max: **Auto**, **Completas**, **Reducidas** o **Desactivadas**. **Desactivadas** es el valor por defecto hasta que elijas otra cosa, así que una pantalla instalada en la pared arranca sin movimiento. **Reducidas** muestra solo fundidos cortos. **Completas** mueve todo. **Auto** empieza en el nivel que Cora Max mide que puede manejar y solo baja, hasta **Desactivadas**, si la pantalla va justa. Mientras **Auto** está activo, una nota bajo la fila dice qué nivel usa ahora mismo. Si el ajuste *Quitar animaciones* del propio Android está activado, nada se mueve elijas lo que elijas aquí, y la nota lo indica. Como el resto de Ajustes de Cora Max, se aplica solo a esta pantalla.
 
 ## Bloqueo infantil {#child-lock}
 

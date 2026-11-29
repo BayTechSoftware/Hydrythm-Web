@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -199,20 +200,21 @@
 <ul><li>alkalinite ya da sıcaklık gibi şeyler için alt ve üst değeri olan bir aralık</li><li>nitrat ya da fosfat gibi düşük olmasının sorun olmadığı şeyler için yalnızca üst değeri olan bir üst sınır</li><li>yalnızca alt değeri olan bir alt sınır</li></ul>
 <aside class="cal cal-tip"><p class="cal-t">Akvaryumunuzun gerçekte çalıştığı aralığı ayarlayın</p><p>Varsayılanlar yalnızca bir başlangıç noktasıdır. 6 dKH'de çalışan düşük besinli bir akvaryum, bir tablo 8–9 diyor diye "yanlış" değildir. Çalıştığınız aralığı ayarlayın, Cora da <em>siz</em> kaydığınızda size söylesin.</p></aside>
 <h2 id="what-triggers-an-alert">Bir uyarıyı ne tetikler</h2>
-<p>Bir uyarı, bir ölçüm bir eşiği geçtiğinde tetiklenir. Cora her ölçümü geldikçe kontrol eder, bu yüzden aralığınızın dışındaki tek bir ölçüm yeterlidir.</p>
+<p>Bir uyarı, bir ölçüm bir eşiği geçtiğinde tetiklenir. Cora her ölçümü geldikçe kontrol eder. Sürekli ölçüm gönderen bir cihazda, örneğin bir kontrolcü ya da prob, yeni bir uyarı için aralığınızın aynı tarafında art arda iki ölçüm gerekir, bu yüzden tek bir sapan ölçüm uyarı oluşturmaz. Kendi girdiğiniz bir test, bir ICP sonucu ya da bir AquaWiz™ ölçümü hemen sayılır, çünkü her biri ayrı bir testtir.</p>
 <p>Değişim hızı kuralı bir parametrenin nerede durduğu yerine ne kadar hızlı hareket ettiğini izler. Bir değişimin hızı sayıdan daha önemli olduğunda kullanın.</p>
 <p>Bir uyarı açıldığında aynı şey hakkında sizi bilgilendirmeye devam etmez. Sizi ne zaman yeniden bilgilendirebileceğine kuralın <a href="#cooldowns">bekleme süresi</a> karar verir.</p>
 <h2 id="uyarilar-nerede-gorunur">Uyarılar nerede görünür</h2>
 <ul><li>Ana sekmelerin sağ üstündeki zil geçmişinizi tutar. Sayı kaç tanesini okumadığınızı gösterir. Ayrıntılar <a href="/tr/help/mobile-notifications">Bildirimler</a> sayfasında.</li><li>O kategori açıksa telefonunuza bir anlık bildirim ulaşır.</li><li>Panodaki widget turuncuya ya da kırmızıya döner.</li><li>Cora Max aynı uyarıları ekranında gösterir.</li></ul>
 <h2 id="equipment-faults">Ekipman ilgi gerektirdiğinde</h2>
 <p>Bazı uyarılar bir ölçümle değil ekipmanla ilgilidir. Bir Trident ya da Jecod™ pompası gibi bir cihaz arıza bildirdiğinde Cora akvaryumu ve cihazı adlandıran bir bildirim gönderir, örneğin <em>"Salon: Ana pompa dikkat gerektiriyor"</em>. Ayrıca sıkışmış bir rotor gibi neyin yanlış olduğunu da söyler. Arıza giderildiğinde ikinci bir bildirim alırsınız: <em>"Salon: Ana pompa tekrar normal"</em>. İkisi de <strong>Ayarlar → Bildirimler</strong> içinde <strong>Ekipman Arızaları</strong> altına girer.</p>
-<p>Bir AquaWiz™ KH Controller, her AquaWiz için ve Cora Max olmadan da, şu durumlarda aynı türde uyarı verir:</p>
+<p>Bir AquaWiz KH Controller, her AquaWiz için ve Cora Max olmadan da, şu durumlarda aynı türde uyarı verir:</p>
 <ul><li>dozaj pompası arıza bildirdiğinde;</li><li>pH probu bozulduğunda ya da ömrünün sonuna yaklaştığında.</li></ul>
 <p>Alkalinite takviyesi azaldığında uyarı, kontrolörde belirlediğiniz uyarı seviyesini kullanır. Bunu yine Uyarı Merkezi'nden değiştirebilirsiniz. Su kutusu seviyesi bir saatten uzun süre düşük ya da yüksek kalırsa da uyarı gelir, ancak bunun için Cora Max'in saatlik okuması gerekir (bkz. <a href="/tr/help/max-device-control#aquawiz-hourly">Cora Max'ten ekipman kontrolü</a>): AquaWiz'in 12 saatlik bulut okuması bunu taşımaz.</p>
+<p>Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazsa bir kez kritik bildirim alırsınız, <em>"[Kafa]: hâlâ dozluyor olabilir"</em>. O kafanın sayfasındaki kırmızı bir şerit, telefonda ve Cora Max'te, Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı söyler ve Cora onu durdurmayı denemeye devam eder. Kafayı Apex Fusion'da kontrol ettikten sonra şeritteki <strong>Kafayı Fusion'da kontrol ettim</strong> düğmesine dokunup onaylayın. Telefonda istek akvaryumun Cora Max'i üzerinden gider ve telefon <em>"Cora Max'ten uyarıyı temizlemesi istendi. Cora Max bunu yapınca burada kaybolur."</em> der.</p>
 <h2 id="stopped-reporting">Bir cihaz bildirmeyi bıraktı</h2>
 <p>Bağlı bir cihaz sessizleştiğinde Cora <em>"[Cihaz]: bildirim yapmıyor"</em> gönderir. Bu cihazın bozuk olduğu anlamına gelmez, yalnızca Cora'nın bir süredir ondan haber almadığı anlamına gelir. Geri geldiğinde ikinci bir bildirim alırsınız: <em>"[Cihaz]: tekrar bildiriyor"</em>.</p>
 <p>Cora'nın ne kadar beklediği cihaza bağlıdır:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Cihaz</th><th>Cora'nın beklediği süre</th></tr></thead><tbody><tr><td data-th="Cihaz">Neptune™ Apex</td><td data-th="Cora&#x27;nın beklediği süre">Güncelleme olmadan yaklaşık 30 dakika</td></tr><tr><td data-th="Cihaz">Red Sea™ ReefBeat</td><td data-th="Cora&#x27;nın beklediği süre">Yaklaşık 30 dakika</td></tr><tr><td data-th="Cihaz">AquaWiz</td><td data-th="Cora&#x27;nın beklediği süre">Yaklaşık 25 saat, çünkü AquaWiz Cora'nın bulutunu yalnızca 12 saatte bir okumasına izin verir</td></tr><tr><td data-th="Cihaz">Jecod pompaları</td><td data-th="Cora&#x27;nın beklediği süre">Pompanın okuma aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 30 dakikalık aralıkta 90 dakika)</td></tr><tr><td data-th="Cihaz">Zigbee akıllı prizi</td><td data-th="Cora&#x27;nın beklediği süre">Hub yeniden başladıktan 30 dakika sonra hâlâ dönmemişse. Uyarının onu adıyla anması için <strong>Yeniden adlandır</strong> ile ad verin</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Cihaz</th><th>Cora'nın beklediği süre</th></tr></thead><tbody><tr><td data-th="Cihaz">Neptune™ Apex</td><td data-th="Cora&#x27;nın beklediği süre">Güncelleme olmadan yaklaşık 30 dakika</td></tr><tr><td data-th="Cihaz">Red Sea™ ReefBeat</td><td data-th="Cora&#x27;nın beklediği süre">Yaklaşık 30 dakika</td></tr><tr><td data-th="Cihaz">AquaWiz</td><td data-th="Cora&#x27;nın beklediği süre">Yaklaşık 25 saat, çünkü AquaWiz Cora'nın bulutunu yalnızca 12 saatte bir okumasına izin verir</td></tr><tr><td data-th="Cihaz">Jecod pompaları</td><td data-th="Cora&#x27;nın beklediği süre">Pompanın okuma aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 30 dakikalık aralıkta 90 dakika)</td></tr></tbody></table></div>
 <p>Neyi kontrol edeceğiniz Cora'nın cihazı nasıl okuduğuna bağlıdır.</p>
 <ul><li>Apex, ReefBeat ve Jecod'u bir Cora Max Wi-Fi üzerinden okur. Cihazın gücünü ve Wi-Fi'sini, ayrıca onu okuyan Cora Max'in açık ve çevrimiçi olduğunu kontrol edin.</li><li>AquaWiz, üreticideki hesabınız üzerinden okunur. Cora Mobile'da cihazın sayfasındaki hesap bağlantısını kontrol edin.</li></ul>
 <p>Bu bildirimler <strong>Ayarlar → Bildirimler</strong> içinde <strong>Ekipman Arızaları</strong> altına girer.</p>
@@ -228,15 +230,15 @@
 <p>Kısa bir bekleme süresi sıcaklık gibi hızlı değişen bir ölçüme uyar. Bir haftaya kadar uzun bir süre ise bir parça beklerken günlerce yanlış kalan bir şeye uyar, örneğin reaktifi biten bir Trident ya da boş bir dozaj kabı.</p>
 <aside class="cal cal-note"><p class="cal-t">Ertele Cora Max'tedir</p><p>Cora Mobile'da etkin bir uyarıda Ertele düğmesi yoktur. Ertele akvaryumdaki Cora Max ekranındadır ve uyarıyı burada seçtiğiniz bekleme süresi boyunca susturur. Telefonunuzda bir şey hakkında ne sıklıkla haber alacağınızı kural başına bekleme süresiyle değiştirirsiniz.</p></aside>
 <h2 id="clearing-an-alert">Bir uyarının temizlenmesi</h2>
-<p>Bir uyarı, ölçüm aralığa geri döndüğünde kendiliğinden temizlenir. Sizin kapatmanız gereken bir şey yoktur. Temizlendiğinde tek bir bildirim alırsınız, örneğin <em>"Salon: Alkalinite normale döndü"</em>. Sorun daha sonra geri gelirse yeni bir uyarı alırsınız.</p>
-<aside class="cal cal-note"><p class="cal-t">Kısa sıçramalar da uyarı oluşturur</p><p>Aralık dışındaki tek bir ölçüm uyarı oluşturmaya yeter, bu yüzden sıçrayan bir prob bir uyarı tetikler. Bir kaynak güvenilmezse onu yeniden kalibre edin ya da widget'ı farklı bir kaynağa yönlendirin. Eşiği genişletmeyin.</p></aside>
+<p>Bir uyarı, ölçüm aralığa küçük bir pay ile geri döndüğünde kendiliğinden temizlenir, örneğin pH için 0,05 ya da sıcaklık için 0,2 °C (0,36 °F). Böylece sınırın tam üstünde duran bir ölçüm uyarıyı tekrar tekrar açıp kapatmaz. Sizin kapatmanız gereken bir şey yoktur. Temizlendiğinde tek bir bildirim alırsınız, örneğin <em>"Salon: Alkalinite normale döndü"</em>. Sorun daha sonra geri gelirse yeni bir uyarı alırsınız.</p>
+<aside class="cal cal-note"><p class="cal-t">Tek bir sıçrama sessiz kalır</p><p>Sürekli ölçüm gönderen bir cihazda yeni bir uyarı için art arda iki aralık dışı ölçüm gerekir, bu yüzden tek bir sıçrama yok sayılır. Sıçramaya devam eden bir prob yine de bir uyarı tetikler. Bir kaynak güvenilmezse onu yeniden kalibre edin ya da widget'ı farklı bir kaynağa yönlendirin. Eşiği genişletmeyin.</p></aside>
 <p>Bazen ölçüm yanlıştır ve akvaryum iyidir, örneğin bir probun kalibrasyona ihtiyacı olduğunda. Bu durumda kaynağı düzeltin. Kötü bir probu susturmak için bir eşiği genişletirseniz bir sonraki gerçek sorunu da kaçırırsınız.</p>
 <h2 id="turning-an-alert-off">Bir uyarıyı kapatma</h2>
 <p><strong>Kurallar</strong> sekmesinde kuralın satırındaki anahtarı kapatın. Cora kuralı ve aralığını saklar, böylece onu yeniden kurmadan tekrar açabilirsiniz.</p>
 <p>Bir kural kapalıyken Cora o ölçümü değerlendirmez. Widget'ı nötr gri kalır ve asla uyarı vermez.</p>
 <aside class="cal cal-warning"><p class="cal-t">Bir parametreyi aralığını silmeden kapatın</p><p>Bir kuralı silmek Cora'nın o ölçümü değerlendirmesini her zaman durdurmaz. Varsayılan referans bantları değeri yine renklendirir ve özeti yine besleyebilir. Kuralın anahtarını kullanın.</p></aside>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-consumables"><span>Önceki</span><b>Sarf malzemeleri ve dolum uyarıları</b></a><a class="pn-n" href="/tr/help/mobile-notifications"><span>Sonraki</span><b>Bildirimler</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-24.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -627,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

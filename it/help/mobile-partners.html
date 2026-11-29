@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -201,7 +202,7 @@
 <p>Una registrazione non spunta nessuna attività della <a href="/it/help/mobile-maintenance">Manutenzione</a>. È una voce del diario e nient'altro. Cora può tenerne conto come delle altre cose che scrivi nel diario.</p>
 <h3 id="how-entries-look">Come appaiono queste voci</h3>
 <p>Nel <a href="/it/help/mobile-journal">diario</a>, una voce di un'azienda ha una piccola icona di edificio e <strong>Da</strong> seguito dal nome dell'azienda. Se l'azienda non ha un nome registrato, c'è scritto "Da un'azienda di servizi collegata". Una voce per un intervento non eseguito ha un'etichetta <strong>Saltato</strong>.</p>
-<p>Toccane una per aprire <strong>Voce del diario</strong>. Mostra il titolo, da chi viene, "Eseguito il" con la data, "Attrezzatura" con l'elemento e i dettagli, e <strong>Note</strong>. Il testo è quello dell'azienda, mostrato esattamente com'è e mai tradotto. Non puoi modificarlo: la schermata dice "Scritta dall'azienda, quindi non modificabile. Per rimuoverla, scorrila via nel diario." Eliminala come qualsiasi voce. Se ne elimini una, l'azienda non può riportarla indietro inviandola di nuovo. L'azienda può anche ritirare una voce che ha registrato per errore.</p>
+<p>Toccane una per aprire <strong>Voce del diario</strong>. Mostra il titolo, da chi viene, "Eseguito il" con la data, "Attrezzatura" con l'elemento e i dettagli, e <strong>Note</strong>. Il testo è quello dell'azienda, mostrato esattamente com'è e mai tradotto. Non puoi modificarlo: la schermata dice "Scritta dall’azienda. Puoi eliminarla, ma non modificarla. Per eliminarla, scorrila via nel diario." Eliminala come qualsiasi voce. Se ne elimini una, l'azienda non può riportarla indietro inviandola di nuovo. L'azienda può anche ritirare una voce che ha registrato per errore.</p>
 <h2 id="add-tests">Lasciare che un'azienda aggiunga test dell’acqua</h2>
 <p>Per consentire a un'azienda di aggiungere i test dell'acqua che fa sulla tua vasca:</p>
 <ol><li>Apri <strong>Impostazioni</strong>, tocca la tua vasca, poi <strong>Partner collegati</strong>.</li><li>Sulla scheda dell'azienda accendi <strong>Consenti a questa azienda di aggiungere test dell’acqua</strong> (con il nome dell'azienda quando Cora Mobile lo conosce).</li><li>Leggi cosa comporta, poi tocca <strong>Consenti</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Se qualcosa non va</h2>
 <ul><li><strong>In pausa: non incluso nel tuo piano.</strong> Il tuo piano non include più i partner collegati. L'azienda resta nell'elenco ma non può leggere la vasca. Tocca l'etichetta, che dice <strong>Vedi i piani</strong>, per aprire i piani. Passare a Cora Essential o superiore toglie la pausa.</li><li><strong>Impossibile creare un codice o caricare le aziende collegate.</strong> Controlla la connessione e riprova. <strong>Riprova</strong> è nell'elenco.</li><li><strong>L'azienda dice che il codice non funziona.</strong> Potrebbe essere scaduto o già usato. Creane uno nuovo con <strong>Ottieni un nuovo codice</strong>.</li><li><strong>L'azienda non è nell'elenco dopo il collegamento.</strong> Tira giù per aggiornare.</li><li><strong>Non trovi Partner collegati.</strong> È nella pagina delle impostazioni della vasca, quindi apri prima la vasca. Una vasca rimossa non lo mostra.</li></ul>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-support"><span>Precedente</span><b>Segnalare un problema</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-11-03.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

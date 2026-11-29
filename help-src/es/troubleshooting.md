@@ -2,7 +2,7 @@
 title: Solución de problemas
 description: Arregla una lectura desactualizada, un dispositivo que está sin conexión, una orden que no llegó, un Cora Max que no se empareja o una alerta que no desaparece.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ En tu teléfono, **Alimentar** solo aparece en un acuario con un Neptune Apex, y
 - *"Ningún Cora de este acuario puede contactar al Apex, y no estás en su red."* Conéctate al Wi-Fi del Apex, o empareja un Cora Max con el acuario.
 - *"El Apex no respondió, pero puede que ya esté alimentando."* Revisa el controlador antes de volver a intentarlo.
 
+### "[Cabezal]: puede que siga dosificando" {#head-may-still-be-dosing}
+
+Cora no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, así que puede que siga dosificando.
+
+1. Abre Apex Fusion ahora y pon el cabezal otra vez en Auto.
+2. Cora sigue intentando detenerlo. En Cora Max, **Intentar detenerlo ahora** lo vuelve a intentar enseguida.
+3. Cuando el cabezal ya no esté en Manual On en Apex Fusion, toca **Ya revisé el cabezal en Fusion** en el banner de la página del cabezal, en el móvil o en Cora Max, y confirma. En el móvil el borrado pasa por el Cora Max del acuario, así que el banner desaparece cuando Cora Max lo ha hecho. Si la solicitud no se puede enviar, el banner se queda. Inténtalo de nuevo.
+
+Cuando Cora consigue detener el cabezal, recibes *"[Cabezal]: parada confirmada"*.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile encuentra un Cora Max nuevo por Bluetooth, y después le da tu Wi-Fi
 - **No se encontraron acuarios**: crea primero un acuario en Cora Mobile y después empareja.
 - *"Tu teléfono no pudo comunicarse con el Cora Max en tu red Wi-Fi."* Pon tu teléfono y Cora Max en la misma red Wi-Fi. En iPhone, comprueba también que Cora tiene acceso a la Red local (**Ajustes → Acceso a dispositivos**). Después toca **Reintentar**.
 - *"El Cora Max no aceptó esta sesión de emparejamiento."* Reintentar no servirá. Cierra la pantalla y empieza de nuevo desde **Dispositivos → Agregar dispositivo → Cora**.
+- *"La configuración tardó más de 6 minutos, así que se detuvo y se cortó la conexión Bluetooth. Mantén el dispositivo cerca e inténtalo de nuevo."* Quédate cerca de Cora Max y toca **Reintentar**.
 
 Con cualquier otro mensaje, toca **Reintentar**. Toda la configuración está en [Configurar Cora Max](/help/max-setup).
 
@@ -228,6 +239,15 @@ Ves este mensaje cuando tocas **Continuar** al agregar o editar un Neptune Apex.
 3. Vuelve a escribirlos y toca **Continuar**.
 
 **Guardar de todos modos** conserva lo que escribiste sin que la prueba haya pasado. Úsalo solo si sabes que el inicio de sesión es correcto. Si más adelante cambias el inicio de sesión en el Apex, introduce el nuevo como se explica en [Cora Max muestra "Contraseña de Apex"](#cora-max-shows-apex-password).
+
+### "Aquí responde otro Apex" {#another-unit-answers-here}
+
+Cora Max muestra esta tarjeta en **Ajustes → Ajustes de Cora Max** cuando un Apex distinto responde en la dirección que Cora tiene guardada para el acuario. Su número de serie no es el que Cora conoce. Cora no le envía nada y sigue buscando el tuyo.
+
+- Si cambiaste o restableciste tu Apex, toca **Este es mi nuevo Apex** y después **Usarlo**. Cora usará el nuevo Apex desde la próxima lectura.
+- Si no es el tuyo, por ejemplo el controlador de un vecino con una dirección parecida, toca **Seguir buscando** y comprueba la dirección del Apex en **Conexión** en el móvil.
+
+Elige el nuevo solo si de verdad cambiaste o restableciste tu Apex. Si no, podría controlarse por error el controlador de otro acuario.
 
 ### Cora Max muestra "Guardado en la nube rechazado" {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ Una tarjeta con este título cubre la pantalla: *Cora Max no puede comunicarse c
 1. Toca **Reiniciar ahora**. Cora Max se reinicia.
 2. Si no es buen momento, toca **Más tarde**. La tarjeta desaparece durante 30 minutos y vuelve mientras dure el problema.
 3. Si no se reinicia nada al tocar **Reiniciar ahora**, reinicia Cora Max apagando y volviendo a encender su alimentación.
+
 
 ### Cambiar el nombre de un Cora Max en el teléfono no cambia lo que muestra {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Solo las versiones más recientes de Cora Max pueden editar escenas en la pantal
 
 ### Una alerta no desaparece {#an-alert-is-not-clearing}
 
-Una alerta desaparece cuando la lectura vuelve al rango. Si no desaparece, hay tres motivos probables.
+Una alerta desaparece cuando la lectura vuelve al rango con un pequeño margen. Si no desaparece, hay cuatro motivos probables.
 
 - La lectura está realmente fuera de rango. Mira el historial del widget.
 - El rango no encaja con tu acuario. Consulta [Alertas y umbrales](/help/mobile-alerts).
 - La fuente está mal. Una sonda que necesita calibración informa de un número que de verdad está fuera de rango. Arregla la sonda y deja el rango como está.
+- La lectura está justo en el límite. La alerta solo desaparece cuando la lectura vuelve dentro con un pequeño margen, por ejemplo 0,05 en pH o 0,2 °C en temperatura, así que un valor que ronda el borde la mantiene abierta.
 
 ### Una alerta no deja de avisar después de atenderla {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

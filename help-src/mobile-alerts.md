@@ -2,7 +2,7 @@
 title: Alerts and thresholds
 description: Set the healthy range for each reading, choose how often an alert can notify you, and find out why a device "stopped reporting".
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ The defaults are only a starting point. A low-nutrient tank running at 6 dKH isn
 
 ## What triggers an alert {#what-triggers-an-alert}
 
-An alert fires when a reading crosses a threshold. Cora checks each reading as it comes in, so one reading outside your range is enough.
+An alert fires when a reading crosses a threshold. Cora checks each reading as it comes in. For a device that reports all the time, such as a controller or a probe, a new alert needs two readings in a row outside your range on the same side, so one stray reading doesn't set one off. A test you log, an ICP result or an AquaWiz reading counts at once, because each one is a separate test.
 
 A rate-of-change rule watches how fast a parameter moves instead of where it sits. Use it when the speed of a change matters more than the number.
 
@@ -94,6 +94,8 @@ An AquaWiz KH Controller raises the same kind of alert, for every AquaWiz and wi
 
 When the alkalinity supplement runs low, the alert uses the warning level you set on the controller. You can still change it in the Alert Center. A water box level that stays low or high for over an hour also raises an alert, but that needs the hourly reading from Cora Max (see [Cora Max device pages](/help/max-device-control#aquawiz-hourly)): AquaWiz's 12-hourly cloud reading doesn't carry it.
 
+If Cora Max can't confirm that a DŌS head stopped after a manual dose, you get a critical notification once, *"[Head]: may still be dosing"*. A red banner on that head's page, on your phone and on Cora Max, tells you to open Apex Fusion and set the head back to Auto, and Cora keeps trying to stop it. Once you've checked the head in Apex Fusion, tap **I checked the head in Fusion** on the banner and confirm. On your phone the request goes through the tank's Cora Max, and the phone says *"Asked Cora Max to clear the warning. It goes away here once Cora Max has done it."*
+
 
 ## A device has stopped reporting {#stopped-reporting}
 
@@ -107,7 +109,6 @@ How long Cora waits depends on the device:
 | Red Sea ReefBeat | About 30 minutes |
 | AquaWiz | About 25 hours, because AquaWiz lets Cora read its cloud only every 12 hours |
 | Jecod pumps | Three missed readings in a row, on the pump's reading interval (90 minutes at the default 30) |
-| Zigbee smart plug | Still silent 30 minutes after its hub restarted. Give it a name with **Rename** so the alert says which plug |
 
 What to check depends on how Cora reads the device.
 
@@ -146,10 +147,10 @@ Cora Mobile has no Snooze button on an active alert. Snooze is on the Cora Max s
 
 ## Clearing an alert {#clearing-an-alert}
 
-An alert clears on its own when the reading comes back into range. There's nothing to dismiss. You get one notification when it does, for example *"Display tank: Alkalinity recovered"*. If the problem comes back later, you get a new alert.
+An alert clears on its own once the reading is back inside the range by a small margin, for example 0.05 for pH or 0.2 °C (0.36 °F) for temperature. That keeps a reading sitting on the limit from setting the alert off and clearing it again and again. There's nothing to dismiss. You get one notification when it does, for example *"Display tank: Alkalinity recovered"*. If the problem comes back later, you get a new alert.
 
-:::note Short spikes raise alerts too
-One out-of-range reading is enough to raise an alert, so a probe that spikes will set one off. If a source is unreliable, recalibrate it or point the widget at a different source. Don't widen the threshold.
+:::note A single spike stays quiet
+A device that reports all the time needs two out-of-range readings in a row before a new alert fires, so a single spike is ignored. A probe that keeps spiking will still set one off. If a source is unreliable, recalibrate it or point the widget at a different source. Don't widen the threshold.
 :::
 
 Sometimes the reading is wrong and the tank is fine, for example when a probe needs calibrating. Fix the source in that case. If you widen a threshold to silence a bad probe, you'll miss the next real problem too.

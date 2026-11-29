@@ -2,7 +2,7 @@
 title: Glossario
 description: Cosa intende Cora con vasca, fonte, widget, soglia, Cora Max principale, modalità alimentazione, scena e le altre parole che vedi in Cora Mobile e su Cora Max.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -19,7 +19,7 @@ Il tempo minimo che Cora aspetta prima di inviare di nuovo lo stesso avviso, da 
 
 ## Automazione {#automation}
 
-Una regola che parte da sola, come "se la temperatura supera 27, accendi la ventola". Ogni regola ha un [trigger](#trigger), [condizioni](#condition) facoltative e una o più azioni. Le trovi in Cora Mobile in **Impostazioni → Automazioni**. Vedi [Automazioni e scene](/help/mobile-automation).
+Una regola che parte da sola, come "se la temperatura supera 27, accendi la ventola". Ogni regola ha un [trigger](#trigger), [condizioni](#condition) facoltative e una o più azioni. Le trovi in Cora Mobile in **Impostazioni → Automazioni** e su Cora Max in **Impostazioni → Automazioni**. Vedi [Automazioni e scene](/help/mobile-automation).
 
 ## Avviso {#alert}
 
@@ -50,6 +50,7 @@ La parte di Cora a cui fai domande e chiedi di fare cose. Puoi scrivergli o parl
 ## Cora Cloud
 
 Il servizio che tiene allineati il telefono, il Cora Max e la tua attrezzatura, e conserva il tuo storico. La sincronizzazione tra dispositivi e l'Assistente ne hanno bisogno. Le letture che hai già, e l'attrezzatura sulla sua rete, continuano a funzionare senza.
+
 
 ## Cora Max
 
@@ -201,7 +202,7 @@ Il tester di Neptune per alcalinità, calcio e magnesio. Funziona con un Neptune
 
 ## Trigger
 
-Quello che fa partire un'[automazione](#automation): un parametro che supera un valore, un avviso, un'ora del giorno, o un dispositivo che va offline o torna online. Vedi [Automazioni e scene](/help/mobile-automation).
+Quello che fa partire un'[automazione](#automation): un parametro che supera un valore, un avviso, un'ora del giorno, l'inizio di un pasto, o un dispositivo che va offline o torna online. Vedi [Automazioni e scene](/help/mobile-automation).
 
 ## Vasca {#tank}
 

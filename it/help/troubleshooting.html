@@ -148,6 +148,7 @@
 <summary>Avvisi e automazione</summary><ul>
 <li><a href="/it/help/max-alerts">Avvisi su Cora Max</a></li>
 <li><a href="/it/help/max-automation">Scene su Cora Max</a></li>
+<li><a href="/it/help/max-rules">Automazioni su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registri</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">L'alimentazione non parte dal telefono</h3>
 <p>Sul telefono, <strong>Alimenta</strong> compare solo su una vasca con un Neptune Apex, e avvia uno dei cicli di alimentazione programmati sull'Apex.</p>
 <ul><li><em>"Nessun Cora su questa vasca può raggiungere l'Apex, e non sei sulla sua rete."</em> Collegati al Wi-Fi dell'Apex, oppure associa un Cora Max alla vasca.</li><li><em>"L'Apex non ha risposto, ma potrebbe già essere in fase di alimentazione."</em> Controlla il controller prima di riprovare.</li></ul>
+<h3 id="head-may-still-be-dosing">"[Testa]: potrebbe stare ancora dosando"</h3>
+<p>Cora non è riuscita a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare.</p>
+<ol><li>Apri subito Apex Fusion e rimetti la testa su Auto.</li><li>Cora continua a provare a fermarla. Su Cora Max, <strong>Prova a fermarla ora</strong> riprova subito.</li><li>Quando la testa non è più su Manual On in Apex Fusion, tocca <strong>Ho controllato la testa in Fusion</strong> nel banner della pagina della testa, sul telefono o su Cora Max, e conferma. Sul telefono la cancellazione passa dal Cora Max della vasca, quindi il banner scompare quando Cora Max l'ha fatto. Se la richiesta non può essere inviata, il banner resta. Riprova.</li></ol>
+<p>Quando Cora riesce a fermare la testa, ricevi <em>"[Testa]: arresto confermato"</em>.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Il mio Cora Max è offline</h3>
 <p>Sul telefono, la sua riga nella scheda <strong>Dispositivi</strong> ha un pallino rosso. Mentre è offline, l'attrezzatura che legge smette di aggiornarsi, potresti ricevere avvisi "ha smesso di inviare dati" per quell'attrezzatura, e i comandi inviati da lontano possono tornare come <em>"Nulla è stato inviato"</em>.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Fatti avvisare la prossima volta</p><p>In Cora Mobile, apri <strong>Impostazioni → Automazioni</strong> e crea una regola con il trigger <strong>Quando un dispositivo va offline</strong>, scegli il tuo Cora Max e aggiungi l'azione <strong>Avvisami</strong>. Di più in <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">L'associazione di un Cora Max non riesce</h3>
 <p>Cora Mobile trova un Cora Max nuovo via Bluetooth, poi gli passa il tuo Wi-Fi. Prima di cominciare, abbi almeno una vasca in Cora Mobile, il Bluetooth acceso e il telefono vicino allo schermo. Se l'associazione si ferma a metà, Cora Mobile ti dice perché, con <strong>Annulla</strong> e <strong>Riprova</strong> sotto.</p>
-<ul><li><em>"Il Bluetooth è disattivato. Attivalo, poi tocca di nuovo Scansiona."</em> Attiva il Bluetooth e cerca di nuovo.</li><li><em>"L'autorizzazione Bluetooth per Cora è disattivata. Attivala nelle Impostazioni, poi tocca di nuovo Scansiona."</em> Consenti il Bluetooth per Cora nelle impostazioni del telefono. <strong>Impostazioni → Accesso dispositivi</strong> in Cora Mobile ti porta lì.</li><li><em>"Nessun dispositivo di configurazione Cora trovato nelle vicinanze via Bluetooth."</em> Mettiti accanto a Cora Max, controlla che mostri la sua schermata di configurazione e cerca di nuovo.</li><li><strong>Nessuna vasca trovata</strong>: crea prima una vasca in Cora Mobile, poi associa.</li><li><em>"Il telefono non è riuscito a raggiungere il Cora Max sulla rete Wi-Fi."</em> Metti il telefono e Cora Max sulla stessa rete Wi-Fi. Su iPhone, controlla anche che Cora abbia l'accesso alla Rete locale (<strong>Impostazioni → Accesso dispositivi</strong>). Poi tocca <strong>Riprova</strong>.</li><li><em>"Il Cora Max non ha accettato questa sessione di associazione."</em> Riprovare non serve. Chiudi la schermata e ricomincia da <strong>Dispositivi → Aggiungi dispositivo → Cora</strong>.</li></ul>
+<ul><li><em>"Il Bluetooth è disattivato. Attivalo, poi tocca di nuovo Scansiona."</em> Attiva il Bluetooth e cerca di nuovo.</li><li><em>"L'autorizzazione Bluetooth per Cora è disattivata. Attivala nelle Impostazioni, poi tocca di nuovo Scansiona."</em> Consenti il Bluetooth per Cora nelle impostazioni del telefono. <strong>Impostazioni → Accesso dispositivi</strong> in Cora Mobile ti porta lì.</li><li><em>"Nessun dispositivo di configurazione Cora trovato nelle vicinanze via Bluetooth."</em> Mettiti accanto a Cora Max, controlla che mostri la sua schermata di configurazione e cerca di nuovo.</li><li><strong>Nessuna vasca trovata</strong>: crea prima una vasca in Cora Mobile, poi associa.</li><li><em>"Il telefono non è riuscito a raggiungere il Cora Max sulla rete Wi-Fi."</em> Metti il telefono e Cora Max sulla stessa rete Wi-Fi. Su iPhone, controlla anche che Cora abbia l'accesso alla Rete locale (<strong>Impostazioni → Accesso dispositivi</strong>). Poi tocca <strong>Riprova</strong>.</li><li><em>"Il Cora Max non ha accettato questa sessione di associazione."</em> Riprovare non serve. Chiudi la schermata e ricomincia da <strong>Dispositivi → Aggiungi dispositivo → Cora</strong>.</li><li><em>"La configurazione ha richiesto più di 6 minuti, quindi è stata interrotta e la connessione Bluetooth è stata chiusa. Tieni il dispositivo vicino e riprova."</em> Resta vicino a Cora Max e tocca <strong>Riprova</strong>.</li></ul>
 <p>Per qualsiasi altro messaggio, tocca <strong>Riprova</strong>. Tutta la configurazione è in <a href="/it/help/max-setup">Configurare Cora Max</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max mostra dati vecchi</h3>
 <p>Guarda l'etichetta di stato nella barra in alto. <strong>Online</strong> e <strong>Cloud</strong> vanno entrambi bene. Se hai più di un Cora Max, quello che non sta raccogliendo i dati mostra <strong>Cloud</strong>, e le sue letture sono aggiornate allo stesso modo. <strong>Non aggiornato</strong> o <strong>Offline</strong> vuol dire che Cora Max ha perso la sua fonte e mostra gli ultimi dati ricevuti.</p>
@@ -259,6 +264,10 @@
 <p>Vedi questo messaggio quando tocchi <strong>Continua</strong> mentre aggiungi o modifichi un Neptune Apex. Cora ha provato l'accesso che hai scritto (se hai scritto una password), poi quello di fabbrica dell'Apex e infine nessun accesso, e l'Apex li ha rifiutati tutti.</p>
 <ol><li>Tocca <strong>Annulla</strong>.</li><li>Controlla nome utente e password impostati sull'Apex, in <strong>Network Setup</strong>, <strong>Login</strong>. Se il tuo Apex non ha un accesso, lascia vuoti entrambi i campi.</li><li>Scrivili di nuovo e tocca <strong>Continua</strong>.</li></ol>
 <p><strong>Salva comunque</strong> conserva ciò che hai scritto senza che la prova sia riuscita. Usalo solo se sei sicuro che l'accesso sia giusto. Se più avanti cambi l'accesso sull'Apex, inserisci quello nuovo come descritto in <a href="#cora-max-shows-apex-password">Cora Max mostra "Password Apex"</a>.</p>
+<h3 id="another-unit-answers-here">"Qui risponde un altro Apex"</h3>
+<p>Cora Max mostra questa scheda in <strong>Impostazioni → Impostazioni Cora Max</strong> quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.</p>
+<ul><li>Se hai sostituito o reimpostato il tuo Apex, tocca <strong>Questo è il mio nuovo Apex</strong>, poi <strong>Usalo</strong>. Cora usa il nuovo Apex dalla prossima lettura.</li><li>Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca <strong>Continua a cercare</strong> e controlla l'indirizzo dell'Apex in <strong>Connessione</strong> sul telefono.</li></ul>
+<p>Scegli il nuovo solo se hai davvero sostituito o reimpostato il tuo Apex. Altrimenti si potrebbe controllare per errore il controller di un'altra vasca.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max mostra "Salvataggio cloud rifiutato"</h3>
 <p>Cora Cloud rifiuta di salvare alcuni dati di questo schermo. Non c'è niente che non va nella tua vasca o in Cora Max, e non c'è niente da cambiare sullo schermo. La soluzione è un aggiornamento di Cora Cloud.</p>
 <ol><li>Apri <strong>Impostazioni → Impostazioni Cora Max</strong> e scorri fino a <strong>STATO</strong>. La riga <strong>Salvataggio cloud</strong> dice quali dati vengono rifiutati, per esempio le letture o le prese di un dispositivo.</li><li><a href="/support.html">Contatta l'assistenza</a> e dicci cosa dice quella riga.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Aggiorna Cora Max (<a href="/it/help/max-updates">Aggiornamenti e ripristino</a>), oppure</li><li>Continua a modificare quella scena dal telefono. Su Cora Max funziona in ogni caso.</li></ol>
 <h2 id="alerts-and-notifications">Avvisi, notifiche e briefing giornaliero</h2>
 <h3 id="an-alert-is-not-clearing">Un avviso non si chiude</h3>
-<p>Un avviso si chiude quando la lettura torna nell'intervallo. Se non si chiude, ci sono tre motivi probabili.</p>
-<ul><li>La lettura è davvero fuori intervallo. Guarda lo storico del widget.</li><li>L'intervallo non è adatto alla tua vasca. Vedi <a href="/it/help/mobile-alerts">Avvisi e soglie</a>.</li><li>La fonte è sballata. Una sonda che va calibrata riporta un numero che è davvero fuori intervallo. Sistema la sonda e lascia stare l'intervallo.</li></ul>
+<p>Un avviso si chiude quando la lettura è tornata nell'intervallo con un piccolo margine. Se non si chiude, ci sono quattro motivi probabili.</p>
+<ul><li>La lettura è davvero fuori intervallo. Guarda lo storico del widget.</li><li>L'intervallo non è adatto alla tua vasca. Vedi <a href="/it/help/mobile-alerts">Avvisi e soglie</a>.</li><li>La fonte è sballata. Una sonda che va calibrata riporta un numero che è davvero fuori intervallo. Sistema la sonda e lascia stare l'intervallo.</li><li>La lettura è proprio sul limite. L'avviso si chiude solo quando la lettura è rientrata con un piccolo margine, per esempio 0,05 per il pH o 0,2 °C per la temperatura, quindi un valore che oscilla sul bordo lo tiene aperto.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">Un avviso continua a notificarmi anche dopo che l'ho preso in carico</h3>
 <p><strong>Rinvia</strong> e <strong>Ignora</strong> su Cora Max silenziano solo quel Cora Max. Il telefono continua a ricevere notifiche finché la lettura è fuori intervallo.</p>
 <ol><li>Per sentirne parlare meno spesso, apri la regola dell'avviso in Cora Mobile e imposta un'<strong>Attesa tra gli avvisi</strong> più lunga (fino a 1 settimana).</li><li>Se l'intervallo non è adatto alla tua vasca, cambia l'intervallo stesso.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">Ancora bloccato</h2>
 <p>Scrivi a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, oppure segnalalo da Cora Mobile come descritto in <a href="/it/help/mobile-support">Segnalare un problema</a>. Dicci quale vasca, quale dispositivo, quale schermata e cosa ti aspettavi di vedere.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-n" href="/it/help/how-do-i"><span>Successivo</span><b>Come faccio a...?</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.329 e Cora Mobile 1.4.30. Ultimo controllo il 2026-10-24.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.346 e Cora Mobile 1.4.43. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=de41f62c13').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -2,7 +2,7 @@
 title: Aktywność i oś czasu
 description: Zobacz każdą zmianę wysłaną do sprzętu, kto albo co o nią poprosiło i czy zadziałała, oraz przeczytaj oś czasu akwarium wokół danej daty.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Aktywność to lista każdej próby zmiany czegoś w Twoim sprzęcie: przełącz
 
 
 Przejdź do **Ustawienia → Aktywność**. Jeśli masz więcej niż jedno akwarium, wybierz je chipami akwariów na górze.
+
+Czasowa dolewka ReefATO+ widnieje jako **Dolewka czasowa**. Jeśli Cora Max nie mogła potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, szczegóły wiersza to mówią i proszą o otwarcie Apex Fusion i przestawienie głowicy na Auto.
 
 ![Aktywność w Cora Mobile](img/mobile-activity.webp "Legenda wyników na górze, a pod nią każda akcja z wynikiem, przyczyną i trasą.")
 

@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -203,7 +204,8 @@
 <h2 id="reading-the-scores">Reading the scores</h2>
 <p><strong>Stability</strong> shows how steady your readings have been over the last 30 days. It measures steadiness only. It doesn't check whether readings are in range, so a tank held steady at the wrong level can still score well. To see how you're doing against your target ranges, run a <a href="/help/mobile-icp-health#health-reports">Health Report</a>. Treat Stability as a trend to watch over time. Compare it with your own earlier scores, and not with someone else's tank.</p>
 <p><strong>Data</strong> shows how much recent information Cora had to work with. It drops when readings get old.</p>
-<aside class="cal cal-note"><p class="cal-t">A falling Data score usually means old readings</p><p>If you haven't tested anything for a week, the Data score drops and the Stability score becomes less reliable. Log some readings to bring both back up.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">A falling Data score usually means old readings</p><p>If you haven't tested anything for a week, the Data score drops and the Stability score becomes less reliable. Log some readings to bring both back up.</p>
+<p>A probe that has been silent for more than 24 hours isn't briefed as a current value. Cora words it as the last reading and how long ago it was, such as <em>last reading 30 hours ago</em>. A test you logged by hand keeps its test date.</p></aside>
 <h2 id="availability">Which tanks get a briefing</h2>
 <p>Reef Buddy is part of the paid plans. It's also included in the 30-day trial that starts when you create your account.</p>
 <p>Each plan covers a set number of tanks: 1 on the trial and on Essential, 5 on Advanced and 20 on Expert. Briefings go to the first tanks in the order set in <strong>Settings → Reorder tanks</strong>. To include a tank that's missing out, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.</p>
@@ -217,7 +219,7 @@
 <p>On a reading that moved, only <strong>Not useful</strong> hides the card (for 14 days). <strong>Already knew</strong> is only noted, and <strong>Doesn't match</strong> hides nothing: it offers to exclude the wrong readings, so Cora stops counting them. Hiding only lasts for a while. If the problem is still there afterwards, the finding comes back.</p>
 <aside class="cal cal-note"><p class="cal-t">Serious findings are never hidden</p><p>Warning and critical findings keep showing up, whatever you've answered before.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-activity"><span>Previous</span><b>Activity and timeline</b></a><a class="pn-n" href="/help/mobile-assistant"><span>Next</span><b>Asking Cora</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-24.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -608,7 +610,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

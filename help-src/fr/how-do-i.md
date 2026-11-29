@@ -2,7 +2,7 @@
 title: Comment faire...?
 description: Une liste de tâches courantes dans Cora Mobile et sur Cora Max, chacune avec les étapes exactes, de la création de votre compte à la résiliation d’un forfait.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Choisissez la tâche que vous voulez faire. Chaque lien ouvre les étapes corres
 - [Reporter une alerte sur Cora Max](/help/max-alerts)
 - [Réparer des notifications qui n’arrivent pas](/help/troubleshooting#im-not-getting-notifications)
 - [Effacer une alerte qui ne disparaît pas](/help/troubleshooting#an-alert-is-not-clearing)
+- [Effacer un avertissement « dose peut-être encore »](/help/troubleshooting#head-may-still-be-dosing)
+- [Éteindre une pompe pour quelques minutes](/help/mobile-assistant#what-cora-can-change)
 - [Créer une automatisation](/help/mobile-automation)
 - [Être prévenu quand mon Cora Max se déconnecte](/help/troubleshooting#my-cora-max-is-offline)
 

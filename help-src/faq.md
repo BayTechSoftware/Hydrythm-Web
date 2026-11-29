@@ -2,7 +2,7 @@
 title: Frequently asked questions
 description: Short answers about what you need, Cora Max, using Cora away from home, equipment, alerts, Reef Buddy, languages, plans and your data.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora isn't grading it: the alert for it is off, it has no range, or the reading 
 ### Can I stop notifications at night? {#can-i-stop-notifications-at-night}
 
 Cora Mobile has no quiet hours of its own. Use your phone's Focus or Do Not Disturb, and let Cora through if you still want urgent alerts. On Cora Max, **Night dimming** dims the screen at night, and you can turn **Alert sound** off under **SOUND & VOICE** in **Settings → Cora Max Settings**. More in [Notifications](/help/mobile-notifications#quiet-at-night).
+
+### Why didn't I get an alert for one odd reading? {#why-no-alert-for-one-reading}
+
+A device that reports all the time, such as a controller or a probe, has to read outside your range twice in a row before a new alert fires, so one stray reading is ignored. A test you log by hand, an ICP result or an AquaWiz reading counts at once. An alert clears once the reading is back inside the range by a small margin. More in [Alerts and thresholds](/help/mobile-alerts#what-triggers-an-alert).
 
 ### How do I quiet an alert for a while without turning it off? {#how-do-i-silence-an-alert}
 

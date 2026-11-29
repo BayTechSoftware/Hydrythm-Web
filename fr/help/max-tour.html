@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -189,6 +190,10 @@
 <p>Chaque widget avec un paramètre mesuré affiche son <strong>âge</strong> et sa <strong>source</strong>, comme sur votre téléphone. Un nombre avec <code>2 j</code> à côté a deux jours. Les tuiles d’appareils et de commandes affichent plutôt leur propre état.</p>
 <h3 id="when-the-screen-is-dimmed">Quand l’écran est atténué</h3>
 <p>Après le délai <strong>Atténuer après</strong> sans contact, l’écran s’atténue. Votre premier appui ne fait que le réveiller, pour qu’il ne puisse pas actionner une commande par accident. Touchez à nouveau pour utiliser l’écran.</p>
+<h3 id="running-now">En cours</h3>
+<p>Tant que quelque chose tourne, une pastille <strong>En cours</strong> s’affiche dans la barre du haut. Ce peut être un mode nourrissage, une scène, un dosage, un téléchargement de mise à jour ou un calibrage. Touchez-la pour une carte avec une ligne par élément en cours et son chrono. Là où Cora Max peut arrêter ce type d’élément, la ligne a <strong>Arrêter</strong>, et <strong>Ouvrir la page</strong> mène à la page de l’appareil. Après <strong>Arrêter</strong>, la ligne indique <strong>Arrêté</strong>, ou <strong>Non confirmé</strong> si l’appareil ne l’a pas confirmé. S’il y a plus d’éléments que de place, la carte se termine par <strong>2 autres en cours</strong> (ou le nombre voulu). Un nourrissage lancé en dehors de Cora n’affiche pas de pastille.</p>
+<h3 id="animations">Animations</h3>
+<p>L’ampleur des mouvements de l’écran est un réglage. Ouvrez <strong>Paramètres → Paramètres Cora Max</strong> et, sous <strong>AFFICHAGE</strong>, choisissez pour <strong>Animations</strong> <strong>Auto</strong>, <strong>Complètes</strong>, <strong>Réduites</strong> ou <strong>Désactivées</strong>. Un Cora Max qui n’a pas été réglé démarre sur <strong>Désactivées</strong>, ce qui ménage son processeur. <strong>Réduites</strong> n’affiche que de courts fondus. <strong>Auto</strong> démarre selon la mesure et ne descend qu’à <strong>Désactivées</strong> si l’écran peine. Si le réglage Android <strong>Supprimer les animations</strong> est activé, rien ne bouge, quel que soit votre choix ici. Le choix ne vaut que pour ce Cora Max.</p>
 <h2 id="the-tank-menu">Le menu de l’aquarium</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Le menu de l’aquarium ouvert par-dessus le tableau de bord, avec Enregistrer les paramètres, Journal, Reef Buddy et les autres écrans de l’aquarium"><img src="/help/img/max-menu.webp" alt="Le menu de l’aquarium ouvert par-dessus le tableau de bord, avec Enregistrer les paramètres, Journal, Reef Buddy et les autres écrans de l’aquarium" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Le menu de l’aquarium, ouvert depuis le nom de l’aquarium dans la barre du haut.</figcaption></figure>
 <p>Touchez le nom de l’aquarium pour ouvrir le menu de l’aquarium affiché.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">Si quelque chose semble anormal</h2>
 <p>Si les mesures semblent périmées, ou si l’étiquette d’état est orange ou rouge, commencez par <a href="/fr/help/troubleshooting">Résolution de problèmes</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-setup"><span>Précédent</span><b>Configurer Cora Max</b></a><a class="pn-n" href="/fr/help/max-reef-room"><span>Suivant</span><b>La salle du récif</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

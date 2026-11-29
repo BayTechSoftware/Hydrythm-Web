@@ -2,7 +2,7 @@
 title: Cora Hilfe
 description: Cora Mobile und Cora Max einrichten und nutzen: Becken hinzufügen, Ausrüstung verbinden, Warnungen festlegen, Reef Buddy und ICP-Ergebnisse lesen, Probleme lösen.
 section: -
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 0
 ---
 
@@ -77,7 +77,7 @@ Bei jedem Messwert siehst du Quelle und Alter. Widersprechen sich zwei Quellen, 
 | Erste Schritte | [Cora Max einrichten](/help/max-setup) · [Der Cora Max-Startbildschirm](/help/max-tour) · [Der Riffraum](/help/max-reef-room) |
 | Dein Dashboard | [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing) |
 | Ausrüstung | [Steckdosen und Steuerung](/help/max-controls) · [Ausrüstung mit Cora Max steuern](/help/max-device-control) · [Geräte und Gerätezustand](/help/max-devices) |
-| Warnungen und Automation | [Warnungen auf Cora Max](/help/max-alerts) · [Szenen auf Cora Max](/help/max-automation) |
+| Warnungen und Automation | [Warnungen auf Cora Max](/help/max-alerts) · [Szenen auf Cora Max](/help/max-automation) · [Automationen auf Cora Max](/help/max-rules) |
 | Aufzeichnungen | [Tagebuch, Besatz und Wartung](/help/max-records) · [Aktivität auf Cora Max](/help/max-activity) |
 | Intelligenz | [Reef Buddy und Berichte](/help/max-intelligence) · [Mit Cora sprechen](/help/max-voice) |
 | Einstellungen und Konto | [Cora Max-Einstellungen](/help/max-settings) · [Updates und Wiederherstellung](/help/max-updates) |

@@ -2,15 +2,15 @@
 title: Cora Max-Einstellungen
 description: Jede Cora Max-Einstellung, vom Umbenennen über Helligkeit, Nachtdimmung, Lautsprecher und Weckwort bis zu Kindersicherung, Sprache, WLAN, neu koppeln und Werksreset.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Die Einstellungen öffnest du mit dem **Zahnrad** ganz rechts in der oberen Leiste.
 
-![Die Einstellungen auf Cora Max, mit der Gruppe CORA und einer Zeile pro Becken](img/max-settings.webp "Die Gruppe CORA (Automationen, Geräte, Cora Assistant), dann eine Zeile pro Becken.")
+![Die Einstellungen auf Cora Max, mit der Gruppe CORA und einer Zeile pro Becken](img/max-settings.webp "Die Gruppe CORA oben, dann eine Zeile pro Becken.")
 
 Die Einstellungen haben drei Gruppen. **CORA** enthält, was für alle Cora-Geräte in deinem Haushalt gilt. **BECKEN** hat eine Zeile pro Becken. Die letzte Zeile, **Cora Max-Einstellungen**, ist alles, was nur diesen Bildschirm betrifft.
 
@@ -24,8 +24,9 @@ Diese gelten für jedes Cora-Gerät in deinem Konto.
 
 | Zeile | Öffnet |
 |---|---|
-| **Automationen** | Alle Szenen für alle deine Becken, mit einem Filter nach Becken. Mehr dazu unter [Szenen auf Cora Max](/help/max-automation) |
-| **Geräte** | Die Ausrüstung, die Cora steuert, für alle deine Becken. Tippe auf den Stift, um ein Gerät umzubenennen. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices) |
+| **Szenen** | Alle Szenen für alle deine Becken, mit einem Filter nach Becken. Mehr dazu unter [Szenen auf Cora Max](/help/max-automation) |
+| **Automationen** | Alle Automationen für alle deine Becken: Auslöser, Bedingungen und Schritte, die von selbst laufen, mit einem Schalter für jede und einem **Verlauf**. Mehr dazu unter [Automationen auf Cora Max](/help/max-rules) |
+| **Geräte** | Die mit Cora verbundene Ausrüstung für alle deine Becken. Tippe auf den Stift, um ein Gerät umzubenennen. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices) |
 | **Cora Assistant** | Welches Gerät antwortet, wenn jemand "Hey Cora" sagt. Mehr dazu unter [Mit Cora sprechen](/help/max-voice) |
 
 ## BECKEN
@@ -51,7 +52,7 @@ Unter der Karte stehen diese Bereiche.
 
 | Bereich | Enthält |
 |---|---|
-| **ANZEIGE** | **Helligkeit**. **Dimmen nach** und **Dimmstufe**: wie lange ohne Berührung, bis der Bildschirm sich dimmt, und wie dunkel er wird. **Nachtdimmung**, mit **Von**, **Bis** und **Nachthelligkeit**. **Uhr anzeigen** in der oberen Leiste. **Bildschirm bei Alarm wecken** |
+| **ANZEIGE** | **Helligkeit**. **Dimmen nach** und **Dimmstufe**: wie lange ohne Berührung, bis der Bildschirm sich dimmt, und wie dunkel er wird. **Nachtdimmung**, mit **Von**, **Bis** und **Nachthelligkeit**. **Uhr anzeigen** in der oberen Leiste. **Animationen**. **Bildschirm bei Alarm wecken** |
 | **TON & SPRACHE** | **Lautsprecher** (**Intern**, **3.5 mm** oder **BT**), **Warnton** und seine Lautstärke, **Gesprochene Warnungen**, **Tippgeräusche** (der Klick beim Berühren des Bildschirms) und **Weckwort**, jeweils ein oder aus. Mehr dazu unter [Mit Cora sprechen](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Reef Buddy Briefing** liest das morgendliche Briefing laut vor. **Briefing-Zeit** ist, wann es kommt, auf jedem Gerät gleich |
 | **KINDERSICHERUNG** | **Kindersicherung** ein oder aus und **Sperren nach**. Siehe [Kindersicherung](#child-lock) unten |
@@ -87,6 +88,10 @@ Wenn du die **Sprache** änderst, wechseln jedes Handy und jedes Cora Max in dei
 ![Der Benachrichtigungsverlauf auf Cora Max, mit Alarmen und Entwarnungen](img/max-notifications.webp "Alarme und ihre Entwarnungen, die neuesten zuerst, jeweils mit dem Beckennamen.")
 
 Neben Alarmen werden auch Entwarnungen festgehalten. Verlässt ein Wasserwert den Bereich und kommt zurück, siehst du also beide Hälften.
+
+## Animationen {#display}
+
+Unter **ANZEIGE** legt **Animationen** fest, wie viel sich auf Cora Max bewegt: **Auto**, **Voll**, **Reduziert** oder **Aus**. **Aus** ist die Voreinstellung, bis du etwas anderes wählst, damit ein Bildschirm an der Wand ohne Bewegung startet. **Reduziert** zeigt nur kurze Überblendungen. **Voll** bewegt alles. **Auto** startet auf der Stufe, die Cora Max als machbar misst, und schaltet nur herunter, auf **Aus**, wenn der Bildschirm Mühe hat. Solange **Auto** an ist, sagt ein Hinweis unter der Zeile, welche Stufe gerade gilt. Ist die Android-Einstellung *Animationen entfernen* an, bewegt sich nichts, egal was du hier wählst, und der Hinweis sagt das. Wie der Rest der Cora Max-Einstellungen gilt sie nur für diesen Bildschirm.
 
 ## Kindersicherung {#child-lock}
 

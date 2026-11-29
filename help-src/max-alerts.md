@@ -2,7 +2,7 @@
 title: Alerts on Cora Max
 description: What to do when an alert pops up on Cora Max, how to snooze or dismiss it, change alert thresholds at the wall, and set the alert sound.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Equipment with something that runs out has an **Alert settings** button on its p
 
 What each doser alert means is in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
+If Cora Max can't confirm that a DŌS head stopped after a manual dose, a red banner on that head's page says it may still be dosing and tells you to open Apex Fusion and set the head back to Auto. Cora Max keeps trying to stop it, and **Try to stop it now** tries again at once. You also get a critical notification, *"[Head]: may still be dosing"*, once. After you've checked the head in Apex Fusion, tap **I checked the head in Fusion** and confirm with **Clear it**. Cora Max then stops trying, and nothing is sent to the Apex.
+
 
 ## Alert sound, spoken alerts and waking the screen
 
@@ -70,5 +72,5 @@ These belong to this screen only. Find them in **Settings → Cora Max Settings*
 To stop a Cora Max showing alerts on its screen at all, open Cora Mobile, go to **Devices →** your Cora Max, and turn off **Alerts**. Notification history and your phone's notifications don't change.
 
 :::note One alert for the whole account
-Each device doesn't raise its own copy of an alert. Cora Max, your phone and any other screen show the same one, and it clears on all of them when the reading is back in range.
+Each device doesn't raise its own copy of an alert. Cora Max, your phone and any other screen show the same one, and it clears on all of them once the reading is back inside the range by a small margin. A device that reports all the time needs two out-of-range readings in a row before a new alert fires.
 :::

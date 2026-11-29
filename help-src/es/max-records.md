@@ -3,7 +3,7 @@ title: Diario, fauna y mantenimiento
 description: Anota una prueba, añade una entrada al diario, registra una comida y marca el mantenimiento en Cora Max, y qué sigues haciendo en el teléfono.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

@@ -2,7 +2,7 @@
 title: Cora Yardım
 description: Cora Mobile ve Cora Max'i kurun: akvaryum ekleyin, ekipmanı bağlayın, uyarıları ayarlayın, Reef Buddy ve ICP sonuçlarını okuyun, Cora Max'i eşleştirin, sorunları çözün.
 section: -
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 0
 ---
 
@@ -77,7 +77,7 @@ Her ölçüm kaynağını ve yaşını gösterir. Bir prob ile bir test kiti gib
 | Başlarken | [Cora Max'i kurma](/help/max-setup) · [Cora Max ana ekranı](/help/max-tour) · [Reef Room](/help/max-reef-room) |
 | Panonuz | [Cora Max panosunu düzenleme](/help/max-dashboard-editing) |
 | Ekipman | [Prizler ve kontroller](/help/max-controls) · [Cora Max'ten ekipman kontrolü](/help/max-device-control) · [Cihazlar ve cihaz sağlığı](/help/max-devices) |
-| Uyarılar ve otomasyon | [Cora Max'te uyarılar](/help/max-alerts) · [Cora Max'te sahneler](/help/max-automation) |
+| Uyarılar ve otomasyon | [Cora Max'te uyarılar](/help/max-alerts) · [Cora Max'te sahneler](/help/max-automation) · [Cora Max'te otomasyonlar](/help/max-rules) |
 | Kayıtlar | [Günlük, canlılar ve bakım](/help/max-records) · [Cora Max'te etkinlik](/help/max-activity) |
 | Zeka | [Reef Buddy ve raporlar](/help/max-intelligence) · [Cora ile konuşma](/help/max-voice) |
 | Ayarlar ve hesap | [Cora Max ayarları](/help/max-settings) · [Güncellemeler ve kurtarma](/help/max-updates) |

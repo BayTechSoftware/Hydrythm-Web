@@ -2,7 +2,7 @@
 title: Parameterzuordnung und Sonden
 description: Alle Messwerte der Geräte in einer Liste, wählen, als welcher Parameter jeder erscheint und welches Gerät ihn liefert, und Sondenkalibrierung und -reinigung festhalten.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ Der Alarm eines Lecksensors hängt von seinem eigenen Namen ab, daher sagt seine
 Ein Gerät, das auf ein Firmware-Update wartet, sagt *Änderungen hier wirken erst nach dem Firmware-Update dieses Geräts.* Deine Wahl wird gespeichert und gilt, sobald das Update installiert ist.
 :::
 
+
 ## Festlegen, als was ein Messwert angezeigt wird {#shows-as}
 
 So änderst du, als was ein Messwert angezeigt wird:
@@ -82,6 +83,8 @@ Nutze **Neuer Parameter…**, wenn ein Messwert nicht mit einem anderen gleichen
 ![Das Fenster Neuer Parameter](img/mobile-probes-new-parameter.webp "Neuer Parameter: Der Messwert bekommt einen eigenen Parameter, mit der Einheit vom Gerät.")
 
 Der Messwert speist nun den neuen Parameter. Der Name behält die Schreibweise, die du eingegeben hast. Gibst du den Namen eines Parameters ein, den du schon hast, wird der Messwert diesem zugeordnet, und sein Name bleibt unverändert. Es wird kein Warnbereich von einem anderen Parameter übernommen.
+
+Der neue Wert erscheint sofort, wenn du dem Dashboard ein Widget hinzufügst, du kannst ihn also ohne Warten auswählen.
 
 ## Tests und Laborergebnisse {#tests-and-lab-results}
 

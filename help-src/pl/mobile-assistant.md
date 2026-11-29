@@ -2,7 +2,7 @@
 title: Pytania do Cory
 description: Korzystaj z Cora Assistant, pisząc albo mówiąc, i sprawdź, co widzi, co może dla Ciebie zrobić, jak działa przełącznik udostępniania danych i pamięć.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 33
 group: Intelligence
 twin: max-voice
@@ -50,6 +50,11 @@ Oprócz odpowiadania Cora może coś zrobić w wybranym akwarium. Poproś własn
 | Uruchomienie testu Trident | *„Uruchom test Trident”* |
 | Dawkę z głowicy DŌS | *„Podaj 5 mL z głowicy z jodem”* |
 | Sterowanie sprzętem Red Sea i Jecod | *„Wstrzymaj pompę powrotną”* |
+| Wyłączyć coś na określony czas | *„Wyłącz pompę powrotną na 20 minut”* |
+| Dolać wodę z ReefATO+ na określony czas | *„Dolej wodę na 20 sekund”* |
+| Włączyć lub wyłączyć automatyzację albo scenę, albo zatrzymać trwającą scenę | *„Wyłącz automatyzację nocnego światła”* |
+| Odczytać AquaWiz teraz | *„Odczytaj teraz mój AquaWiz”* |
+| Powiedzieć, że pojemnik DŌS napełniono, ustawić jego objętość albo wstrzymać lub wznowić harmonogram głowicy | *„Butelka z alkalicznością właśnie została napełniona”* |
 | Zapamiętanie czegoś o Twoim systemie | *„Zapamiętaj, że dozuję metodą dwuskładnikową”* |
 
 Cora proponuje tylko to, co ma akwarium. Jeśli w akwarium nie ma DŌS, nie może dozować.
@@ -57,6 +62,8 @@ Cora proponuje tylko to, co ma akwarium. Jeśli w akwarium nie ma DŌS, nie moż
 Zapisanie testu, wpisu w dzienniku albo karmienia dzieje się od razu, gdy o to poprosisz. Wszystko, co zmienia sprzęt albo zakres alertu, działa inaczej: Cora mówi dokładnie, co zamierza zmienić, i czeka na Twoje „tak”. Na niejasne polecenie nie zareaguje. Jeśli polecenie mogło się wykonać, ale Cora nie mogła tego potwierdzić, powie o tym. Sprawdź sprzęt, zanim poprosisz ponownie.
 
 Sterowanie sprzętem działa poza domem tylko wtedy, gdy Cora Max przy akwarium może połączyć się ze sprzętem. Zobacz [Co działa poza domem](/help/mobile-multi-device#what-works-away-from-home).
+
+Gdy Cora wyłącza coś na określony czas, włącza się to samo po podanej liczbie minut, od 1 do 120. Dolewka czasowa trwa od 1 do 60 sekund, a Cora Max zatrzymuje pompę, gdy czas minie. Cora odczytuje AquaWiz najwyżej raz na 15 minut. Dawka, o którą prosisz, wlicza się do dziennego limitu tej głowicy.
 
 
 :::warning Cora doradza. Ty decydujesz
@@ -109,6 +116,8 @@ Chip nad polem wiadomości, **Korzystanie z danych akwarium na żywo**, pokazuje
 Jeśli kontroler jest nieosiągalny, chip pokazuje **Kontroler na żywo offline: korzystanie z zapisanych danych**. Cora pracuje wtedy na ostatnich odczytach, które ma.
 
 Cora Assistant sięga do około sześciu miesięcy historii parametru. Możesz więc zapytać *„Porównaj magnez z ostatnich sześciu miesięcy z moim najnowszym ICP.”*
+
+Zapytaj *„Jak się mają moje urządzenia?”*, a Cora poda jedno podsumowanie stanu sprzętu. Dla urządzenia Red Sea obejmuje ono każdy odczyt i każdy alarm usterki.
 
 :::note Mówi, jak stare są dane
 Cora podaje wiek odczytów, z których korzysta. Jeśli ostatni odczyt alkaliczności ma cztery dni, odpowiedź o tym powie i nie poda go jako bieżącego.

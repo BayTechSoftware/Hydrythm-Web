@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -238,6 +239,8 @@
 <p>Cora ne l’évalue pas : son alerte est désactivée, il n’a pas de plage, ou la mesure est trop ancienne. Voir <a href="/fr/help/troubleshooting#a-widget-is-grey">Résolution de problèmes</a>.</p>
 <h3 id="can-i-stop-notifications-at-night">Puis-je couper les notifications la nuit ?</h3>
 <p>Cora Mobile n’a pas d’heures calmes à lui. Utilisez le mode Concentration ou Ne pas déranger de votre téléphone, et laissez passer Cora si vous voulez quand même les alertes urgentes. Sur Cora Max, <strong>Atténuation nocturne</strong> baisse la luminosité de l’écran la nuit, et vous pouvez désactiver <strong>Son d’alerte</strong> sous <strong>SON ET VOIX</strong> dans <strong>Paramètres → Paramètres Cora Max</strong>. Plus de détails dans <a href="/fr/help/mobile-notifications#quiet-at-night">Notifications</a>.</p>
+<h3 id="why-no-alert-for-one-reading">Pourquoi n’ai-je pas reçu d’alerte pour une seule mesure bizarre ?</h3>
+<p>Un appareil qui remonte des mesures en continu, comme un contrôleur ou une sonde, doit mesurer hors de votre plage deux fois de suite avant qu’une nouvelle alerte se déclenche : une mesure isolée est donc ignorée. Un test saisi à la main, un résultat ICP ou une mesure AquaWiz compte tout de suite. Une alerte disparaît quand la mesure est revenue dans la plage avec une petite marge. Plus de détails dans <a href="/fr/help/mobile-alerts#what-triggers-an-alert">Alertes et seuils</a>.</p>
 <h3 id="how-do-i-silence-an-alert">Comment faire taire une alerte un moment sans la désactiver ?</h3>
 <p>Sur Cora Max, touchez <strong>Reporter</strong>. Cela coupe cette alerte sur cet écran pendant le <strong>Délai entre les alertes</strong> de la règle (jusqu’à 1 semaine). L’alerte reste ouverte et sa plage ne change pas. Sur votre téléphone, réglez plutôt un <strong>Délai entre les alertes</strong> plus long sur la règle. Plus de détails dans <a href="/fr/help/mobile-alerts">Alertes et seuils</a>.</p>
 <h3 id="snooze-or-dismiss">Quelle est la différence entre Reporter et Ignorer ?</h3>
@@ -280,7 +283,7 @@
 <hr>
 <p>Vous ne trouvez toujours pas votre réponse ? <a href="/fr/help/troubleshooting">Résolution de problèmes</a> passe en revue les solutions symptôme par symptôme, ou écrivez à <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/equipment-by-brand"><span>Précédent</span><b>L’équipement par marque</b></a><a class="pn-n" href="/fr/help/glossary"><span>Suivant</span><b>Glossaire</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -671,7 +674,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

@@ -2,8 +2,8 @@
 title: Parler à Cora
 description: Utilisez la voix et "Hey Cora" sur Cora Max : ce qu’elle permet, le partage de données avec l’IA, votre quota mensuel et que faire si Cora ne répond pas.
 section: Cora Max
-reviewed: 2026-10-18
-order: 13
+reviewed: 2026-11-29
+order: 14
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -62,11 +62,14 @@ Pas besoin de tout répéter pour une question de suivi. Après une question sur
 - Écrire dans le journal : *« Note que j’ai fait un changement d’eau de vingt litres. »* *« Note que j’ai donné du mysis en plus. »* *« Note que j’ai sauté le repas du matin. »*
 - Commander l’équipement Red Sea : doser avec une tête ReefDose, changer sa dose quotidienne, lancer un remplissage ReefATO+, faire avancer un ReefMat ou régler la vitesse d’une pompe ReefRun.
 - Commander les pompes Jecod.
+- Éteindre une prise Apex, une pompe Jecod ou une pompe Red Sea pour une durée donnée : *« Éteins la pompe de remontée pendant 20 minutes. »* Elle se rallume toute seule après 1 à 120 minutes.
+- Remplir avec un ReefATO+ pendant 1 à 60 secondes : *« Remplis pendant 20 secondes. »* Cora Max arrête la pompe quand le temps est écoulé.
 - Lancer une automatisation ou une scène par son nom, comme Cora Assistant sur votre téléphone : *« Lance la scène changement d’eau. »*
 
 ## Ce que Cora ne peut pas faire à la voix sur Cora Max
 
 - Doser avec une tête Neptune DŌS. Utilisez la page de l’appareil sur Cora Max.
+- Activer ou désactiver une automatisation ou une scène, lire un AquaWiz maintenant, ou dire qu’un bidon DŌS a été rempli. Demandez à Cora Assistant sur votre téléphone.
 - Changer les réglages de Cora Max lui-même, ajouter des appareils ou modifier le tableau de bord.
 
 Cora Assistant sur votre téléphone peut faire certaines de ces choses. Plus de détails dans [Interroger Cora](/help/mobile-assistant#what-cora-can-change).
@@ -75,6 +78,7 @@ Cora Assistant sur votre téléphone peut faire certaines de ces choses. Plus de
 ## Ouvrir l’écran depuis une réponse {#help-answers}
 
 Quand vous demandez comment faire quelque chose, Cora répond à partir de l’aide. Si la réponse concerne un écran de Cora Max, la carte vocale affiche son titre et **Ouvrir cet écran**. Touchez-le pour y aller. Il n’apparaît que s’il y a un écran à ouvrir. Cora Max n’a pas de navigateur, il n’y a donc pas de lien vers la page web.
+
 
 ## Confirmations
 

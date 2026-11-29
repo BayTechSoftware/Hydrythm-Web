@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -189,6 +190,10 @@
 <p>Ölçülen bir parametreyi gösteren her widget, tıpkı telefonunuzdaki gibi <strong>yaşını</strong> ve <strong>kaynağını</strong> gösterir. Yanında <code>2 g</code> yazan bir sayı iki günlüktür. Cihaz ve kontrol kutucukları ise kendi durumlarını gösterir.</p>
 <h3 id="when-the-screen-is-dimmed">Ekran karardığında</h3>
 <p><strong>Şu kadar süre sonra karart</strong> süresi boyunca dokunulmazsa ekran kararır. İlk dokunuşunuz yalnızca ekranı uyandırır, böylece yanlışlıkla bir kontrole basamaz. Ekranı kullanmak için yeniden dokunun.</p>
+<h3 id="running-now">Şu an çalışıyor</h3>
+<p>Bir şey çalışırken üst çubukta <strong>Şu an çalışıyor</strong> etiketi görünür. Bu bir besleme modu, bir sahne, bir doz, bir güncelleme indirmesi ya da bir kalibrasyon olabilir. Dokunduğunuzda çalışan her şey için bir satır ve saati olan bir kart açılır. Cora Max o türü durdurabiliyorsa satırda <strong>Durdur</strong> bulunur, <strong>Sayfayı aç</strong> ise cihazın sayfasına gider. <strong>Durdur</strong>'a dokunduktan sonra satırda <strong>Durduruldu</strong> yazar, cihaz onaylamadıysa <strong>Onaylanmadı</strong>. Sığandan fazlası çalışıyorsa kart <strong>2 tane daha sürüyor</strong> (ya da kaç tane varsa) ile biter. Cora dışında başlatılan bir besleme etiket göstermez.</p>
+<h3 id="animations">Animasyonlar</h3>
+<p>Ekranın ne kadar hareket edeceği bir ayardır. <strong>Ayarlar → Cora Max Ayarları</strong>'nı açın ve <strong>EKRAN</strong> altında <strong>Animasyonlar</strong> için <strong>Otomatik</strong>, <strong>Tam</strong>, <strong>Azaltılmış</strong> ya da <strong>Kapalı</strong>'yı seçin. Ayarlanmamış bir Cora Max <strong>Kapalı</strong> ile başlar, bu işlemcisini rahatlatır. <strong>Azaltılmış</strong> yalnızca kısa geçişler gösterir. <strong>Otomatik</strong> ölçüldüğü gibi başlar ve yalnızca ekran zorlanırsa <strong>Kapalı</strong>'ya düşer. Android'in kendi <strong>Animasyonları kaldır</strong> ayarı açıksa burada ne seçerseniz seçin hiçbir şey hareket etmez. Seçim yalnızca bu Cora Max için geçerlidir.</p>
 <h2 id="the-tank-menu">Akvaryum menüsü</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Pano üzerinde açık akvaryum menüsü: Parametreleri kaydet, Günlük, Reef Buddy ve akvaryumun diğer ekranları"><img src="/help/img/max-menu.webp" alt="Pano üzerinde açık akvaryum menüsü: Parametreleri kaydet, Günlük, Reef Buddy ve akvaryumun diğer ekranları" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Üst çubuktaki akvaryum adından açılan akvaryum menüsü.</figcaption></figure>
 <p>Ekrandaki akvaryumun menüsünü açmak için akvaryum adına dokunun.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">Bir şey yerinde görünmüyorsa</h2>
 <p>Ölçümler eski görünüyorsa ya da durum etiketi turuncu veya kırmızıysa <a href="/tr/help/troubleshooting">Sorun giderme</a> ile başlayın.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/max-setup"><span>Önceki</span><b>Cora Max&#x27;i kurma</b></a><a class="pn-n" href="/tr/help/max-reef-room"><span>Sonraki</span><b>Reef Room</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-13.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

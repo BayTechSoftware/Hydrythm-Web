@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Twoje codzienne podsumowanie Reef Buddy: co obejmuje, kiedy przychodzi, jak czytać oceny i dlaczego podsumowanie może nie przyjść.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max też ma sekcję **Reef Buddy** w swoich Ustawieniach. Jej **Godzina pod
 
 :::note Spadająca ocena Dane zwykle oznacza stare odczyty
 Jeśli przez tydzień nic nie testowano, ocena Dane spada, a Stabilność staje się mniej wiarygodna. Zapisz kilka odczytów, żeby obie wróciły.
+
+Sonda milcząca dłużej niż 24 godziny nie jest podawana jako bieżąca wartość. Cora opisuje ją jako ostatni odczyt i to, jak dawno był, na przykład *ostatni odczyt 30 godzin temu*. Test zapisany ręcznie zachowuje swoją datę.
 :::
 
 ## Które akwaria dostają podsumowanie {#availability}

@@ -2,7 +2,7 @@
 title: Alerty i progi
 description: Ustaw prawidłowy zakres dla każdego odczytu, wybierz, jak często alert może Cię powiadamiać, i sprawdź, dlaczego urządzenie „przestało raportować”.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ Wartości domyślne to tylko punkt wyjścia. Akwarium z niską zawartością bio
 
 ## Co wywołuje alert {#what-triggers-an-alert}
 
-Alert pojawia się, gdy odczyt przekroczy próg. Cora sprawdza każdy odczyt, gdy tylko nadejdzie, więc wystarczy jeden odczyt poza zakresem.
+Alert pojawia się, gdy odczyt przekroczy próg. Cora sprawdza każdy odczyt, gdy tylko nadejdzie. W urządzeniu, które raportuje cały czas, na przykład kontrolerze albo sondzie, nowy alert wymaga dwóch odczytów z rzędu poza zakresem po tej samej stronie, więc pojedynczy wyskok go nie wywoła. Test, który zapisujesz, wynik ICP albo odczyt AquaWiz liczą się od razu, bo każdy to osobny test.
 
 Reguła tempa zmiany obserwuje, jak szybko zmienia się parametr, a nie gdzie jest. Używaj jej, gdy szybkość zmiany jest ważniejsza niż sama liczba.
 
@@ -94,6 +94,8 @@ AquaWiz KH Controller wywołuje ten sam rodzaj alertu, dla każdego AquaWiz i be
 
 Gdy kończy się suplement alkaliczności, alert używa poziomu ostrzegawczego ustawionego na kontrolerze. Nadal możesz go zmienić w Centrum alertów. Poziom w pojemniku z wodą, który jest niski lub wysoki dłużej niż godzinę, też wywołuje alert, ale wymaga to odczytu co godzinę z Cora Max (zobacz [Sterowanie sprzętem z Cora Max](/help/max-device-control#aquawiz-hourly)): odczyt z chmury AquaWiz co 12 godzin go nie niesie.
 
+Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, dostajesz raz krytyczne powiadomienie, *„[Głowica]: może nadal dozować”*. Czerwony baner na stronie tej głowicy, w telefonie i na Cora Max, każe Ci otworzyć Apex Fusion i przestawić głowicę z powrotem na Auto, a Cora próbuje ją dalej zatrzymać. Gdy sprawdzisz głowicę w Apex Fusion, dotknij w banerze **Głowicę sprawdzono w Fusion** i potwierdź. W telefonie prośba idzie przez Cora Max akwarium, a telefon pokazuje *„Poproszono Cora Max o usunięcie ostrzeżenia. Zniknie tutaj, gdy Cora Max to zrobi.”*
+
 
 ## Urządzenie przestało raportować {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Jak długo Cora czeka, zależy od urządzenia:
 | Red Sea ReefBeat | Około 30 minut |
 | AquaWiz | Około 25 godzin, bo AquaWiz pozwala Corze czytać swoją chmurę tylko co 12 godzin |
 | Pompy Jecod | Trzy brakujące odczyty z rzędu, według interwału odczytu pompy (90 minut przy domyślnych 30) |
-| Wtyczka Zigbee | Nie wróciła 30 minut po restarcie bramki. Nadaj jej nazwę przez **Zmień nazwę**, aby alert ją wskazywał |
 
 Co sprawdzić, zależy od tego, jak Cora odczytuje urządzenie.
 
@@ -146,10 +147,10 @@ Cora Mobile nie ma przycisku Odłóż przy aktywnym alercie. Odłóż jest na ek
 
 ## Znikanie alertu {#clearing-an-alert}
 
-Alert znika sam, gdy odczyt wróci do zakresu. Nie ma czego zamykać. Dostajesz wtedy jedno powiadomienie, na przykład *„Akwarium główne: Wapń wrócił do normy”*. Jeśli problem wróci później, dostaniesz nowy alert.
+Alert znika sam, gdy odczyt wróci do zakresu z małym zapasem, na przykład 0,05 dla pH albo 0,2 °C (0,36 °F) dla temperatury. Dzięki temu odczyt stojący dokładnie na granicy nie wywołuje i nie kasuje alertu w kółko. Nie ma czego zamykać. Dostajesz wtedy jedno powiadomienie, na przykład *„Akwarium główne: Wapń wrócił do normy”*. Jeśli problem wróci później, dostaniesz nowy alert.
 
-:::note Krótkie skoki też wywołują alerty
-Do wywołania alertu wystarczy jeden odczyt poza zakresem, więc sonda, która skacze, go wywoła. Jeśli źródło jest niepewne, skalibruj je albo skieruj widżet na inne źródło. Nie poszerzaj progu.
+:::note Pojedynczy skok nie alarmuje
+Urządzenie, które raportuje cały czas, potrzebuje dwóch odczytów z rzędu poza zakresem, zanim zadziała nowy alert, więc pojedynczy skok jest ignorowany. Sonda, która skacze dalej, i tak go wywoła. Jeśli źródło jest niepewne, skalibruj je albo skieruj widżet na inne źródło. Nie poszerzaj progu.
 :::
 
 Czasem błędny jest odczyt, a akwarium jest w porządku, na przykład gdy sonda wymaga kalibracji. W takim przypadku napraw źródło. Jeśli poszerzysz próg, żeby uciszyć złą sondę, przegapisz też następny prawdziwy problem.

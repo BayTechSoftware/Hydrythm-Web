@@ -2,7 +2,7 @@
 title: Alertes sur Cora Max
 description: Que faire quand une alerte apparaît sur Cora Max, comment la reporter ou l’ignorer, changer les seuils d’alerte au mur et régler le son d’alerte.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Un équipement qui consomme quelque chose a un bouton **Paramètres d’alerte**
 
 La signification de chaque alerte de doseur est dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
+Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, une bannière rouge sur la page de cette tête indique qu’elle dose peut-être encore et vous dit d’ouvrir Apex Fusion et de la remettre sur Auto. Cora Max continue d’essayer de l’arrêter, et **Essayer de l’arrêter maintenant** réessaie tout de suite. Vous recevez aussi une fois une notification critique, *« [Tête] : dose peut-être encore »*. Après avoir vérifié la tête dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** et confirmez avec **Effacer**. Cora Max cesse alors d’essayer, et rien n’est envoyé à l’Apex.
+
 
 ## Son d’alerte, alertes vocales et réveil de l’écran
 
@@ -70,5 +72,5 @@ Ces réglages ne concernent que cet écran. Vous les trouvez dans **Paramètres 
 Pour qu’un Cora Max n’affiche plus du tout d’alertes à l’écran, ouvrez Cora Mobile, allez dans **Appareils →** votre Cora Max, et désactivez **Alertes**. L’historique des notifications et les notifications de votre téléphone ne changent pas.
 
 :::note Une seule alerte pour tout le compte
-Chaque appareil ne déclenche pas sa propre copie d’une alerte. Cora Max, votre téléphone et tout autre écran affichent la même, et elle disparaît de tous quand la mesure revient dans sa plage.
+Chaque appareil ne crée pas sa propre copie d’une alerte. Cora Max, votre téléphone et tout autre écran affichent la même, et elle s’efface partout dès que la mesure est revenue dans la plage avec une petite marge. Un appareil qui remonte des mesures en continu a besoin de deux mesures de suite hors plage avant qu’une nouvelle alerte se déclenche.
 :::

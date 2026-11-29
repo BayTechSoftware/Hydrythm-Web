@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -189,6 +190,10 @@
 <p>Każdy widżet z mierzonym parametrem pokazuje <strong>wiek</strong> i <strong>źródło</strong>, tak jak w telefonie. Liczba z <code>2d</code> obok ma dwa dni. Kafelki urządzeń i sterowania pokazują zamiast tego swój stan.</p>
 <h3 id="when-the-screen-is-dimmed">Gdy ekran jest przyciemniony</h3>
 <p>Po czasie <strong>Przygaszaj po</strong> bez dotyku ekran się przyciemnia. Pierwsze dotknięcie tylko go wybudza, więc nie naciśnie przypadkiem żadnego elementu sterowania. Dotknij ponownie, żeby korzystać z ekranu.</p>
+<h3 id="running-now">Trwa teraz</h3>
+<p>Gdy coś trwa, na górnym pasku pojawia się etykieta <strong>Trwa teraz</strong>. Może to być tryb karmienia, scena, dawka, pobieranie aktualizacji albo kalibracja. Dotknij jej, by zobaczyć kartę z jednym wierszem na każdą trwającą rzecz i jej zegarem. Tam, gdzie Cora Max może zatrzymać taki rodzaj, wiersz ma <strong>Zatrzymaj</strong>, a <strong>Otwórz stronę</strong> prowadzi do strony urządzenia. Po <strong>Zatrzymaj</strong> wiersz mówi <strong>Zatrzymano</strong> albo <strong>Niepotwierdzone</strong>, jeśli urządzenie tego nie potwierdziło. Gdy trwa więcej, niż się mieści, karta kończy się wierszem <strong>Jeszcze 2 trwa</strong> (albo ile ich jest). Karmienie rozpoczęte poza Corą nie pokazuje etykiety.</p>
+<h3 id="animations">Animacje</h3>
+<p>To, jak bardzo rusza się ekran, jest ustawieniem. Otwórz <strong>Ustawienia → Ustawienia Cora Max</strong> i pod <strong>EKRAN</strong> wybierz dla <strong>Animacje</strong> <strong>Auto</strong>, <strong>Pełne</strong>, <strong>Ograniczone</strong> albo <strong>Wyłączone</strong>. Cora Max, w którym nic nie ustawiono, startuje na <strong>Wyłączone</strong>, co odciąża jego procesor. <strong>Ograniczone</strong> pokazuje tylko krótkie przejścia. <strong>Auto</strong> startuje zgodnie z pomiarem i przechodzi na <strong>Wyłączone</strong> tylko wtedy, gdy ekran sobie nie radzi. Jeśli włączone jest ustawienie Androida <strong>Usuń animacje</strong>, nic się nie rusza, niezależnie od wyboru tutaj. Wybór dotyczy tylko tego Cora Max.</p>
 <h2 id="the-tank-menu">Menu akwarium</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Menu akwarium otwarte nad panelem, z pozycjami Zapisz parametry, Dziennik, Reef Buddy i innymi ekranami akwarium"><img src="/help/img/max-menu.webp" alt="Menu akwarium otwarte nad panelem, z pozycjami Zapisz parametry, Dziennik, Reef Buddy i innymi ekranami akwarium" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Menu akwarium, otwarte z nazwy akwarium na górnym pasku.</figcaption></figure>
 <p>Dotknij nazwy akwarium, żeby otworzyć menu akwarium widocznego na ekranie.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">Gdy coś wygląda nie tak</h2>
 <p>Jeśli odczyty wyglądają na nieaktualne albo etykieta stanu jest pomarańczowa lub czerwona, zacznij od <a href="/pl/help/troubleshooting">Rozwiązywania problemów</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-setup"><span>Poprzedni</span><b>Konfiguracja Cora Max</b></a><a class="pn-n" href="/pl/help/max-reef-room"><span>Następny</span><b>Reef Room</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-10-13.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

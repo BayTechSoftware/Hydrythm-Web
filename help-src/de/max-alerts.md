@@ -2,7 +2,7 @@
 title: Warnungen auf Cora Max
 description: Was du tust, wenn auf Cora Max eine Warnung erscheint, wie du sie verschiebst oder verwirfst, Warnschwellen an der Wand änderst und den Warnton einstellst.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Ausrüstung mit etwas, das zur Neige geht, hat auf ihrer Seite auf Cora Max eine
 
 Was jede Dosierpumpen-Warnung bedeutet, steht unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
+Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, steht auf der Seite dieses Kopfes ein roter Banner: Er dosiert vielleicht noch, öffne Apex Fusion und setze ihn wieder auf Auto. Cora Max versucht weiter, ihn zu stoppen, und **Jetzt versuchen zu stoppen** probiert es sofort noch einmal. Du bekommst außerdem einmal eine kritische Benachrichtigung, *„[Kopf]: dosiert möglicherweise noch“*. Hast du den Kopf in Apex Fusion geprüft, tippe auf **Ich habe den Kopf in Fusion geprüft** und bestätige mit **Löschen**. Cora Max hört dann auf, es zu versuchen, und an den Apex wird nichts gesendet.
+
 
 ## Warnton, gesprochene Warnungen und Aufwecken des Bildschirms
 
@@ -70,5 +72,5 @@ Diese Einstellungen gehören nur zu diesem Bildschirm. Du findest sie unter **Ei
 Damit ein Cora Max überhaupt keine Warnungen mehr auf seinem Bildschirm zeigt, öffne Cora Mobile, geh zu **Geräte →** dein Cora Max und schalte **Warnungen** aus. Der Benachrichtigungsverlauf und die Benachrichtigungen auf deinem Handy ändern sich nicht.
 
 :::note Eine Warnung für das ganze Konto
-Nicht jedes Gerät löst seine eigene Kopie einer Warnung aus. Cora Max, dein Handy und jeder andere Bildschirm zeigen dieselbe, und sie verschwindet überall, sobald der Messwert wieder im Bereich ist.
+Jedes Gerät erzeugt keine eigene Kopie einer Warnung. Cora Max, dein Handy und jeder andere Bildschirm zeigen dieselbe, und sie verschwindet überall, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Ein Gerät, das ständig meldet, braucht zwei Messwerte hintereinander außerhalb des Bereichs, bevor eine neue Warnung auslöst.
 :::

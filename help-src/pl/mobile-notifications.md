@@ -2,7 +2,7 @@
 title: Powiadomienia
 description: Wybierz, które powiadomienia docierają na telefon, zachowaj ciszę w nocy, przeczytaj pod dzwonkiem to, co Cię ominęło, i napraw powiadomienia, które nie przychodzą.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 24
 group: Alerts and automation
 ---
@@ -32,6 +32,7 @@ Ten przełącznik nie obejmuje wszystkiego, o czym może Ci powiedzieć akwarium
 :::
 
 Butelka odpadów liczy się jako zasób, choć się zapełnia, a nie kończy. Trzeba ją opróżnić, zanim zatrzyma testy.
+
 
 ### Powiadomienia bez przełącznika {#other-notifications}
 

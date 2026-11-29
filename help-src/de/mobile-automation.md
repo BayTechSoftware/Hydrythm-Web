@@ -1,8 +1,8 @@
 ---
 title: Automationen und Szenen
-description: Cora von selbst handeln lassen, wenn ein Messwert, eine Warnung, eine Uhrzeit oder ein Gerät offline geht, und Aktionen zu Ein-Tipp-Szenen bündeln.
+description: Cora von selbst handeln lassen, wenn ein Messwert, eine Warnung, eine Fütterung, eine Uhrzeit oder ein Gerät offline geht, und Aktionen zu Ein-Tipp-Szenen bündeln.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -37,12 +37,28 @@ Füg unter **Wenn: ein beliebiger Auslöser** einen oder mehrere Auslöser hinzu
 | Auslöser | Löst aus, wenn |
 |---|---|
 | **Wenn sich ein Wasserwert ändert** | Ein Wasserwert einen Wert überschreitet, den du festlegst. Wähl die **Richtung**: **Steigend**, **Fallend** oder **Jede Änderung** |
-| **Wenn eine Warnung ausgelöst wird** | Eine Warnung **Ausgelöst** oder **Behoben** wird, oder beides. Du kannst es auf Warnungen vom Typ **Schwellenwert** oder **Änderungsrate** beschränken. |
+| **Wenn eine Warnung ausgelöst wird** | Eine Warnung **Ausgelöst** oder **Behoben** wird, oder beides. Welche Warnung, wählst du unter **Warnungstyp**, wie die nächste Liste zeigt |
 | **Zu einer Tageszeit** | Eine Uhrzeit, in deiner eigenen Zeitzone |
-| **Wenn ein Gerät offline geht** | Dein Cora Max **Offline** geht, wieder **Online** kommt, oder in beiden Fällen |
+| **Wenn ein Gerät offline geht** | Ein Cora-Gerät (zum Beispiel dein Cora Max) **Offline** geht, wieder **Online** kommt, oder in beiden Fällen |
+| **Wenn eine Fütterung startet** | Am Becken eine Fütterung beginnt. Wähl **Fütterung von**: **Jede Fütterung**, **Neptune Apex Fütterungszyklus**, **Jecod Pumpen-Fütterung** oder **Eine von Cora gestartete Fütterung** (aus Cora Mobile, einer Automation oder Cora Assistant). Damit schaltest du bei jeder Fütterung eine Pumpe oder einen Abschäumer aus |
+
+Bei **Wenn eine Warnung ausgelöst wird** bietet **Warnungstyp** an:
+
+- **Jede Warnung**, **Leck**, **Schwellenwert** und **Änderungsrate**
+- **Ein Gerät meldet sich nicht mehr**: Ein Gerät ist verstummt. Wähl die Geräteart, zum Beispiel Neptune Apex, Red Sea oder AquaWiz. Es nutzt dieselbe Warnung *meldet sich nicht mehr* wie unter [Warnungen](/help/mobile-alerts#stopped-reporting), die Wartezeit davor ist also deine eigene Warnungseinstellung
+- **Irgendein Geräteproblem**, oder **Ein bestimmtes Geräteproblem** und dann das, das du willst, aus der Liste unten
+- **Ein Alarm zu einem Messwert**, für einen einzelnen Messwert, den du wählst
+
+Diese Geräteprobleme kannst du wählen:
+
+- **Trident-Störung** und **Trident-NP-Störung**
+- **DŌS-Kopf angehalten**, **DŌS-Dosis ausgelassen**, **DŌS-Dosierstörung** und **DŌS-Wasserwechsel: Zu- und Ablauf weichen ab**
+- Eine Störung einer Jecod Strömungspumpe
+- **AquaWiz-Pumpenstörung**, **AquaWiz-Wasserstand**, **AquaWiz-pH-Sonde ausgefallen** und **AquaWiz-pH-Sonde bald verbraucht**
+- **ReefATO+-Störung**, **ReefMat-Störung**, **ReefDose-Störung** und **ReefRun-Störung**
 
 :::tip Erfahre es, wenn dein Cora Max wegfällt
-Eine Regel mit **Wenn ein Gerät offline geht** und **Mich benachrichtigen** sagt dir, wenn das Cora Max, das deine Ausrüstung abfragt, Strom oder WLAN verliert.
+Eine Regel mit **Wenn ein Gerät offline geht** und **Mir eine Benachrichtigung senden** sagt dir, wenn das Cora Max, das deine Ausrüstung abfragt, Strom oder WLAN verliert. Für Ausrüstung einer anderen Marke nimm **Wenn eine Warnung ausgelöst wird** und dann **Ein Gerät meldet sich nicht mehr**.
 :::
 
 ## Bedingungen {#conditions}
@@ -53,6 +69,8 @@ Bedingungen entscheiden, ob die Aktionen laufen. Tippe auf **Bedingung hinzufüg
 - **Wasserwert innerhalb / außerhalb eines Bereichs**
 - **Warnung aktiv**
 - **Steckdose ist ein / aus**, für eine Apex-Steckdose
+- **Gerät ist online / offline**: wähl die **Geräteart**, **Cora-Gerät** oder **Eine andere Marke an einem Becken**, dann das Gerät
+- **Gerät läuft, füllt nach, füttert, ist pausiert oder in einem Modus**: wähl **Gerät und Zustand**, dann ob es in diesem Zustand ist oder nicht. Die Zustände sind **Läuft**, **Füllt nach**, **Fütterungsmodus an** und **Pausiert**, jeweils mit dem Gegenteil. Ein Gerät, das sich zuletzt nicht gemeldet hat, gilt als unbekannt, und die Bedingung ist dann nicht erfüllt. Meldet kein Gerät am Becken, was es gerade tut, steht in der Liste *Kein Gerät in diesem Becken meldet bisher, was es gerade tut.*
 - **Tageszeit**, ein Zeitfenster wie 22:00 bis 06:00
 - **Wie ein früherer Schritt verlaufen ist**, das prüft, ob ein früherer Schritt **OK** war oder **Übersprungen** wurde. Nutze es für "versuch das, und wenn es nicht geklappt hat, mach stattdessen jenes"
 
@@ -61,6 +79,8 @@ Bei mehreren Bedingungen stellst du **Übereinstimmung** auf **Alle (UND)** oder
 ## Verzweigungen und Prüfungen pro Schritt {#branches}
 
 Eine Automation kann in verschiedenen Fällen verschiedene Dinge tun. Ihr erster Block ist **Wenn**. Tippe auf **Sonst-wenn**, um einen weiteren Fall hinzuzufügen, oder füg einen Block **Sonst** für alles andere hinzu. Cora führt den ersten Block aus, dessen Bedingungen zutreffen.
+
+Soll ein Block immer laufen, wähl **Jederzeit**: *Keine Bedingung: Die Aktionen laufen bei jedem Auslösen.* Fügst du danach ein **Sonst-wenn** hinzu, wird daraus wieder ein **Wenn**.
 
 Du kannst auch eine einzelne Aktion absichern. Tippe bei diesem Schritt auf **Nur wenn …** und gib ihm eine eigene Bedingung. Ohne Bedingung läuft der Schritt immer.
 
@@ -77,20 +97,30 @@ Eine Aktion, die Ausrüstung braucht, erscheint nur bei einem Becken, das diese 
 | Aktion | Was sie tut |
 |---|---|
 | **Apex-Gerät steuern** | Eine Steckdose schalten |
-| **Apex Fütterungszyklus starten** | Eine Fütterung starten. Der Apex beendet sie mit seinem eigenen Timer |
-| **Einen Trident Test durchführen** | Einen Test starten. Jeder Lauf verbraucht Reagenz |
-| **Einen DŌS Kopf dosieren** | Eine abgemessene Dosis an einem DŌS-Kopf abgeben |
-| **Ein Red-Sea-Gerät steuern** | Ein ReefBeat-Gerät steuern |
+| **Einen Apex-Fütterungszyklus starten oder beenden** | **Fütterungszyklus starten** oder **Fütterungszyklus jetzt beenden**. Der Apex führt den Fütterungstimer selbst und macht danach allein weiter |
+| **Einen Trident-Test starten** | Einen Test starten. Jeder Lauf verbraucht Reagenz |
+| **Einen DŌS-Kopf dosieren** | Eine abgemessene Dosis an einem DŌS-Kopf abgeben, seinen Zeitplan pausieren oder fortsetzen oder sein Behältervolumen setzen |
+| **Ein Red-Sea-Gerät steuern** | Ein ReefBeat-Gerät steuern. Siehe die Liste unten |
 | **Eine Strömungspumpe steuern** | Strömung, Wellenmodus oder Leistung einer Jecod-Pumpe einstellen oder **Für Fütterung pausieren**. Das Cora Max am Becken stellt die Pumpe zurück, wenn die Fütterung endet |
-| **Mich benachrichtigen** | Dir eine Push-Nachricht mit deinem eigenen **Titel** und deiner eigenen **Nachricht** schicken |
+| **AquaWiz jetzt auslesen** | Den AquaWiz KH Controller um einen frischen Messwert bitten. Höchstens einmal alle 15 Minuten pro AquaWiz. Läuft eine Regel früher, wird das Auslesen übersprungen |
+| **Cora Assistant starten** | Eine Sprachsitzung auf jedem Cora Max an diesem Becken oder auf einem davon starten. Das gibt es nur an einem Becken mit einem Cora Max. Das Cora Max startet sie nur, wenn die Anfrage jünger als 2 Minuten ist |
+| **Mir eine Benachrichtigung senden** | Dir eine Push-Nachricht mit deinem eigenen **Titel** und deiner eigenen **Nachricht** schicken |
 | **Vor dem nächsten Schritt warten** | Eine Pause einlegen, bevor es weitergeht |
-| **Eine Szene ausführen** | Eine Szene aus dieser Regel heraus starten |
-| **Eine Automation verwalten** | Eine andere Regel ein- oder ausschalten |
-| **Wartungsaufgabe erstellen** | Eine Aufgabe auf die [Wartungsliste](/help/mobile-maintenance) des Beckens setzen, zum Beispiel das Material des CO2-Scrubbers wechseln, wenn der pH unter einen Wert fällt |
+| **Eine Szene starten** | Eine Szene aus dieser Regel heraus starten |
+| **Eine Automation oder Szene ein- oder ausschalten** | Eine andere Regel oder Szene ein- oder ausschalten |
+| **Eine Wartungsaufgabe anlegen** | Eine Aufgabe auf die [Wartungsliste](/help/mobile-maintenance) des Beckens setzen, zum Beispiel das Material des CO2-Scrubbers wechseln, wenn der pH unter einen Wert fällt |
+
+**Was ein Red-Sea-Schritt kann.** Aufgelistet ist nur, was die Geräte an deinem Becken haben:
+
+- **ReefDose:** **jetzt dosieren**, **Tagesdosis einstellen**, **Zeitplan ein/aus**, **Flaschenvolumen einstellen**, **Kopf zurücksetzen** (eine Regel macht das höchstens einmal alle 30 Minuten).
+- **ReefRun:** **Pumpe ein/aus**, **Pumpengeschwindigkeit einstellen** (5 bis 100 %), **Sensorsteuerung**, **Überschäumen und voller Becher**, **Pumpe nach einer Störung zurücksetzen** und **Notstopp aufheben** (das startet die Pumpe neu, und eine Regel hebt ihn höchstens einmal alle 30 Minuten auf).
+- **ReefMat:** **Rolle weiterspulen**, **automatischer Vorschub**, **nach einem Stau fortsetzen**, **Sensor gereinigt**, **geplanter Vorschub**. Eine Regel setzt die ReefMat höchstens einmal alle 30 Minuten fort.
+- **ReefATO+:** **ATO: manuelle Befüllung starten**, **Befüllung stoppen**, **automatische Befüllung**, **Behältervolumen einstellen**, **Fehler löschen / fortsetzen** und **für eine bestimmte Zeit nachfüllen** (1 bis 60 Sekunden, und Cora Max stoppt die Pumpe, wenn die Zeit um ist).
+
 
 
 :::warning Eine Dosierung lässt sich nicht rückgängig machen, und sie ist begrenzt
-Eine Dosierung bekommst du nicht mehr aus dem Becken heraus. Eine Regel kann nur aus einem Kopf dosieren, der auf einem Cora Max mit **Zum Dosieren messen** gemessen wurde. Die Dosierung läuft auf einem Cora Max am Becken. Dosieren per Regel ist auf **10 ml pro Kopf und Tag** begrenzt, egal wie die Regel geschrieben ist.
+Eine Dosierung bekommst du nicht mehr aus dem Becken heraus. Eine Regel kann nur aus einem Kopf dosieren, der auf einem Cora Max mit **Zum Dosieren messen** gemessen wurde. Die Dosierung läuft auf einem Cora Max am Becken. Jeder Kopf hat sein eigenes Tageslimit für Regeln, Szenen und Cora Assistant: das **Tageslimit für Automationen und den Assistant** an einem Neptune DŌS-Kopf (10 mL am Tag, solange du es nicht in den Einstellungen des Kopfes änderst) und die **Maximale Tagesdosis** an einem ReefDose-Kopf. Der Builder zeigt das Limit, wenn du den Schritt hinzufügst, und ein Schritt, der es überschreiten würde, wird beim Ausführen abgelehnt. Niemand ist da, um es zu bestätigen.
 :::
 
 :::note Was Wartungsaufgabe erstellen macht
@@ -103,7 +133,7 @@ Wähl das Becken, dann **Bestehende Aufgabe** (eine bestehende Aufgabe wird sofo
 
 ## Szenen {#scenes}
 
-Eine Szene ist eine benannte Gruppe von Aktionen, etwa "Wasserwechsel", "Fotomodus" oder "Nacht". Tippe auf **Neue Automation** oder **Neue Szene** und wähl oben **Szene**. Eine Szene hat keinen Auslöser. Du startest sie mit **Jetzt ausführen** in der Liste, aus einer Regel heraus mit **Eine Szene ausführen** oder nach Zeitplan über eine Regel mit **Zu einer Tageszeit**.
+Eine Szene ist eine benannte Gruppe von Aktionen, etwa "Wasserwechsel", "Fotomodus" oder "Nacht". Tippe auf **Neue Automation** oder **Neue Szene** und wähl oben **Szene**. Eine Szene hat keinen Auslöser. Du startest sie mit **Jetzt ausführen** in der Liste, aus einer Regel heraus mit **Eine Szene starten** oder nach Zeitplan über eine Regel mit **Zu einer Tageszeit**.
 
 **Ausführen für** legt fest, wie lange eine Szene dauert: eine Zahl von Minuten oder Stunden, oder **Bis ich es ändere**. Ist die Zeit um, schaltet Cora die Steckdosen der Szene zurück, wie sie waren. Andere Ausrüstung bleibt so, wie die Szene sie gelassen hat. Während eine zeitgesteuerte Szene läuft, zeigt die Liste einen Countdown und eine Taste **Stopp**, die sie vorzeitig beendet.
 
@@ -113,9 +143,9 @@ Eine Szene kann eine andere Szene aufrufen, bis zu 3 Ebenen tief. Eine Szene, di
 
 Nachdem eine Szene gelaufen ist, siehst du Schritt für Schritt, was passiert ist, auch was fehlgeschlagen ist oder nicht gelaufen ist.
 
-## Szenen, die auf Cora Max angelegt wurden {#scenes-on-cora-max}
+## Szenen und Automationen, die auf Cora Max angelegt wurden {#scenes-on-cora-max}
 
-Du kannst Szenen auch auf einem Cora Max anlegen und bearbeiten. Es sind dieselben Szenen, im ganzen Konto geteilt. Ein älteres Cora Max kann eine auf dem Handy angelegte Szene trotzdem starten. Das Bearbeiten am Gerät ist aber neuer, ein älteres Cora Max zeigt eine Szene also vielleicht, ohne dich etwas ändern zu lassen. Bearbeite sie dann auf dem Handy.
+Du kannst Szenen und Automationen auch auf einem Cora Max anlegen und bearbeiten. Auf Cora Max ist **Einstellungen → Szenen** die Liste der Szenen und **Einstellungen → Automationen** die Liste der Automationen, jeweils mit einem Schalter, einem Editor und einem **Verlauf**. Es sind dieselben Szenen und Automationen wie auf deinem Handy, im ganzen Konto geteilt. Ein älteres Cora Max kann eine auf dem Handy angelegte Szene trotzdem starten. Das Bearbeiten am Gerät ist aber neuer, ein älteres Cora Max zeigt eine Szene also vielleicht, ohne dich etwas ändern zu lassen. Bearbeite sie dann auf dem Handy. Mehr dazu unter [Szenen auf Cora Max](/help/max-automation) und [Automationen auf Cora Max](/help/max-rules).
 
 ## Eine Regel ausschalten {#turning-a-rule-off}
 
@@ -123,6 +153,6 @@ Jede Regel hat einen Schalter zum Aktivieren. Schaltest du eine Regel aus, bleib
 
 ## Sehen, was eine Regel getan hat {#seeing-what-a-rule-did}
 
-Jede Aktion, die eine Regel ausführt, wird mit **Automationsregel** als Auslöser festgehalten. Du findest sie unter [Aktivität](/help/mobile-activity).
+Jede Aktion, die eine Regel ausführt, wird mit **Automationsregel** als Auslöser festgehalten. Du findest sie unter [Aktivität](/help/mobile-activity). Auf Cora Max listet der **Verlauf** jeder Automation ihre Läufe und wie viele Schritte geklappt haben, fehlgeschlagen sind oder übersprungen wurden. Siehe [Automationen auf Cora Max](/help/max-rules#run-history).
 
 Ein Schritt, der fehlschlägt oder warten müsste, bleibt nicht offen. Er verfällt sofort, der Lauf wird als fehlgeschlagen festgehalten, und du bekommst eine Benachrichtigung, die die Automation, den Schritt und den Grund nennt. Ein Schritt scheitert zum Beispiel, wenn sein Gerät offline ist, kein Cora Max ihn ausführen kann, das Gerät ihn ablehnt oder nicht antwortet oder ein Heizer oder Kühler gerade erst geschaltet wurde. Für einen Schritt in einem entfernten Becken bekommst du keine Benachrichtigung.

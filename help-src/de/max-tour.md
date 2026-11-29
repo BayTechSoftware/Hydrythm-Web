@@ -2,7 +2,7 @@
 title: Der Cora Max-Startbildschirm
 description: Was die obere Leiste, die Statusanzeige, die Warnhinweise, das Beckenmenü und das Dashboard auf Cora Max bedeuten und wie du das Becken wechselst.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Jedes Widget mit einem gemessenen Wasserwert zeigt sein **Alter** und seine **Qu
 ### Wenn der Bildschirm gedimmt ist {#when-the-screen-is-dimmed}
 
 Nach der Zeit unter **Dimmen nach** ohne Berührung dimmt sich der Bildschirm. Dein erstes Tippen weckt ihn nur, damit es nicht aus Versehen eine Steuerung drückt. Tippe noch einmal, um den Bildschirm zu nutzen.
+
+### Läuft gerade {#running-now}
+
+Solange etwas läuft, erscheint in der oberen Leiste ein Etikett **Läuft gerade**. Das kann ein Futtermodus, eine Szene, eine Dosierung, ein Update-Download oder eine Kalibrierung sein. Tippe darauf für eine Karte mit einer Zeile pro laufender Sache und ihrer Uhr. Wo Cora Max diese Art von Sache stoppen kann, hat die Zeile **Stopp**, und **Seite öffnen** führt zur Seite des Geräts. Nach **Stopp** steht in der Zeile **Gestoppt** oder **Nicht bestätigt**, wenn das Gerät es nicht bestätigt hat. Läuft mehr, als Platz hat, endet die Karte mit **2 weitere laufen** (oder wie viele es sind). Ein Futtermodus, der außerhalb von Cora gestartet wurde, zeigt kein Etikett.
+
+### Animationen {#animations}
+
+Wie stark sich der Bildschirm bewegt, ist eine Einstellung. Öffne **Einstellungen → Cora Max-Einstellungen** und wähle unter **ANZEIGE** bei **Animationen** **Auto**, **Voll**, **Reduziert** oder **Aus**. Ein Cora Max, bei dem noch nichts eingestellt wurde, startet auf **Aus**, das entlastet den Prozessor. **Reduziert** zeigt nur kurze Überblendungen. **Auto** startet wie gemessen und schaltet nur auf **Aus** herunter, wenn der Bildschirm Mühe hat. Ist die Android-Einstellung **Animationen entfernen** an, bewegt sich nichts, egal was du hier wählst. Die Wahl gilt nur für dieses Cora Max.
 
 ## Das Beckenmenü {#the-tank-menu}
 

@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -181,6 +182,7 @@
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Der Reef Buddy-Bildschirm auf Cora Max, mit der heutigen Gesundheitsbewertung, den Insights und Seit deinem letzten ICP"><img src="/help/img/max-intelligence.webp" alt="Der Reef Buddy-Bildschirm auf Cora Max, mit der heutigen Gesundheitsbewertung, den Insights und Seit deinem letzten ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Die heutige Bewertung und Zusammenfassung, die Insights und was sich seit deinem letzten ICP bewegt hat.</figcaption></figure>
 <p>Die Reef Buddy-Seite ist dieselbe wie auf deinem Handy: eine Schlagzeile mit Zusammenfassung, <strong>Heute im Überblick</strong>, dann jeder Befund (Insights, Messwerte, die sich bewegt haben, und die tägliche Beobachtung) als eine Karte mit dem, was Cora gesehen hat, den Zahlen und einem kleinen Diagramm. Links steht die Liste, rechts die gewählte Karte. Was die Bewertungen bedeuten, steht unter <a href="/de/help/mobile-reef-buddy">Reef Buddy</a>.</p>
+<p>Eine Sonde, die länger als 24 Stunden still ist, wird nicht als aktueller Wert genannt. Cora formuliert es als letzten Messwert und wie lange er her ist, etwa <em>letzter Messwert vor 30 Stunden</em>.</p>
 <p>Nachdem du einen Test eingetragen oder ein ICP-Ergebnis hinzugefügt hast, zeigt der Bildschirm <strong>Neue Messwerte seit diesem Briefing</strong> und eine Taste <strong>Briefing aktualisieren</strong>. Tippe darauf, um das Briefing mit den neuen Zahlen neu zu erstellen. Das geht einmal am Tag. Danach steht auf dem Bildschirm <em>Du kannst das Briefing einmal pro Tag aktualisieren. Nächste Aktualisierung: morgen.</em></p>
 <h3 id="auf-ein-insight-reagieren">Auf ein Insight reagieren</h3>
 <p>Tippe in der Liste auf eine Karte, um sie rechts zu öffnen.</p>
@@ -207,7 +209,7 @@
 <p>Bei einem neuen Becken, das einfährt, kannst du hier Messwerte eintragen. <strong>Test erfassen</strong> auf dem Einfahr-Bildschirm hält Ammoniak, Nitrit und Nitrat fest, ohne dass du zum Handy greifen musst.</p>
 <p>Eine <strong>Problem</strong>-Journey kannst du an der Wand nur ansehen. Eine starten, einen Schritt abschließen, ein Ergebnis festhalten und sie lösen oder verwerfen machst du alles auf dem Handy. Mehr dazu unter <a href="/de/help/mobile-journeys">Geführte Journeys</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-activity"><span>Zurück</span><b>Aktivität auf Cora Max</b></a><a class="pn-n" href="/de/help/max-voice"><span>Weiter</span><b>Mit Cora sprechen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-10-24.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -598,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

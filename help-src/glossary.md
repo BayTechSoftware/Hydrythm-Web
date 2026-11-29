@@ -2,7 +2,7 @@
 title: Glossary
 description: What Cora means by tank, source, widget, threshold, Primary Cora Max, feed mode, scene and the other words you'll see in Cora Mobile and on Cora Max.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -31,7 +31,7 @@ The AquaWiz KH Controller, an alkalinity tester. Cora reads it through AquaWiz's
 
 ## Automation
 
-A rule that runs by itself, like "if temperature goes above 27, turn on the fan". Each rule has a [trigger](#trigger), optional [conditions](#condition) and one or more actions. Find them in Cora Mobile under **Settings → Automations**. See [Automations and scenes](/help/mobile-automation).
+A rule that runs by itself, like "if temperature goes above 27, turn on the fan". Each rule has a [trigger](#trigger), optional [conditions](#condition) and one or more actions. Find them in Cora Mobile under **Settings → Automations**, and on Cora Max under **Settings → Automations**. See [Automations and scenes](/help/mobile-automation).
 
 
 ## Calibration
@@ -61,6 +61,7 @@ The part of Cora you ask questions and ask to do things. You can type or talk to
 ## Cora Cloud
 
 The service that keeps your phone, your Cora Max and your equipment in step, and stores your history. Syncing between devices and the Assistant need it. Readings you already have, and equipment on its own network, keep working without it.
+
 
 ## Cora Max
 
@@ -201,7 +202,7 @@ Neptune's tester for alkalinity, calcium and magnesium. It runs with a Neptune A
 
 ## Trigger
 
-What wakes an [automation](#automation): a parameter crossing a value, an alert, a time of day, or a device going offline or coming back. See [Automations and scenes](/help/mobile-automation).
+What wakes an [automation](#automation): a parameter crossing a value, an alert, a time of day, a feed starting, or a device going offline or coming back. See [Automations and scenes](/help/mobile-automation).
 
 ## Vacation mode
 

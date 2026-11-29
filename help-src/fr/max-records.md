@@ -3,7 +3,7 @@ title: Journal, population et entretien
 description: Notez un test, ajoutez une entrée de journal, enregistrez un repas et cochez l’entretien sur Cora Max, et ce que vous faites encore sur votre téléphone.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

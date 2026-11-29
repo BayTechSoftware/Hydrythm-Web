@@ -2,7 +2,7 @@
 title: ICP ve sağlık raporları
 description: ICP testi PDF'i yükleyin ya da laboratuvarınızın göndermesini sağlayın, puanı okuyun, her elementi zaman içinde izleyin ve Sağlık Raporu çalıştırın.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 34
 group: Intelligence
 twin: max-intelligence

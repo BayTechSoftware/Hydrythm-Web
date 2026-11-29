@@ -2,7 +2,7 @@
 title: Mappatura parametri e sonde
 description: Vedi le letture di ogni dispositivo in un elenco, scegli il parametro con cui appare ogni lettura e quale dispositivo la alimenta, e registra calibrazione e pulizia.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ L'allarme di un sensore di allagamento dipende dal suo nome, quindi la sua riga 
 Un dispositivo che aspetta un aggiornamento del firmware dice *Le modifiche qui hanno effetto dopo l'aggiornamento del firmware di questo dispositivo.* La tua scelta viene salvata e si applica una volta installato l'aggiornamento.
 :::
 
+
 ## Scegliere con quale parametro appare una lettura {#shows-as}
 
 Per cambiare con quale parametro appare una lettura:
@@ -82,6 +83,8 @@ Usa **Nuovo parametro…** quando una lettura non deve essere mescolata con un'a
 ![La finestra Nuovo parametro](img/mobile-probes-new-parameter.webp "Nuovo parametro: la lettura ottiene un parametro tutto suo, con l'unità che arriva dal dispositivo.")
 
 La lettura ora alimenta il nuovo parametro. Il nome mantiene la grafia che hai scritto. Se scrivi il nome di un parametro che hai già, la lettura si unisce a quello e il suo nome non viene modificato. Nessun intervallo di avviso viene copiato da un altro parametro.
+
+Il nuovo parametro compare subito quando aggiungi un widget alla dashboard, quindi puoi sceglierlo senza aspettare.
 
 ## Test e risultati di laboratorio {#tests-and-lab-results}
 

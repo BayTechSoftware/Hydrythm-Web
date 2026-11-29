@@ -2,7 +2,7 @@
 title: Cora Max'te uyarılar
 description: Cora Max'te bir uyarı çıktığında ne yapacağınız, onu nasıl erteleyeceğiniz ya da kapatacağınız, uyarı eşiklerini duvardaki ekrandan değiştirme ve uyarı sesini ayarlama.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -58,6 +58,8 @@ Bir şeyi tükenen ekipmanın Cora Max'teki sayfasında bir **Uyarı ayarları**
 
 Her dozaj pompası uyarısının ne anlama geldiği [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümünde.
 
+Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazsa, o kafanın sayfasında kırmızı bir şerit hâlâ dozluyor olabileceğini söyler ve Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı ister. Cora Max onu durdurmayı denemeye devam eder, **Şimdi durdurmayı dene** ise hemen yeniden dener. Ayrıca bir kez kritik bildirim alırsınız, *"[Kafa]: hâlâ dozluyor olabilir"*. Kafayı Apex Fusion'da kontrol ettikten sonra **Kafayı Fusion'da kontrol ettim** düğmesine dokunup **Temizle** ile onaylayın. Cora Max bundan sonra denemeyi bırakır ve Apex'e hiçbir şey gönderilmez.
+
 
 ## Uyarı sesi, sesli uyarılar ve ekranı uyandırma
 
@@ -70,5 +72,5 @@ Bunlar yalnızca bu ekrana aittir. Onları **Ayarlar → Cora Max Ayarları** i�
 Bir Cora Max'in uyarıları ekranında hiç göstermemesi için Cora Mobile'ı açın, **Cihazlar →** Cora Max'iniz yoluna gidin ve **Uyarılar**'ı kapatın. Bildirim geçmişi ve telefonunuzun bildirimleri değişmez.
 
 :::note Tüm hesap için tek uyarı
-Her cihaz bir uyarının kendi kopyasını vermez. Cora Max, telefonunuz ve diğer ekranlar aynı uyarıyı gösterir ve ölçüm aralığa döndüğünde uyarı hepsinde kapanır.
+Her cihaz kendi uyarı kopyasını oluşturmaz. Cora Max, telefonunuz ve diğer tüm ekranlar aynı uyarıyı gösterir ve ölçüm aralığa küçük bir pay ile geri döndüğünde hepsinde birden temizlenir. Sürekli ölçüm gönderen bir cihazda yeni bir uyarı için art arda iki aralık dışı ölçüm gerekir.
 :::

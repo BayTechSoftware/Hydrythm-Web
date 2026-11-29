@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -199,20 +200,21 @@
 <ul><li>einen Bereich, mit Unter- und Obergrenze, für Dinge wie Alkalinität oder Temperatur</li><li>eine Obergrenze, nur mit einem Höchstwert, für Dinge, bei denen niedrig in Ordnung ist, wie Nitrat oder Phosphat</li><li>eine Untergrenze, nur mit einem Mindestwert</li></ul>
 <aside class="cal cal-tip"><p class="cal-t">Stell den Bereich ein, in dem dein Becken wirklich läuft</p><p>Die Standardwerte sind nur ein Ausgangspunkt. Ein nährstoffarmes Becken mit 6 dKH ist nicht "falsch", nur weil in einer Tabelle 8–9 steht. Stell den Bereich ein, in dem du fährst, und Cora sagt dir, wenn <em>du</em> abdriftest.</p></aside>
 <h2 id="what-triggers-an-alert">Was eine Warnung auslöst</h2>
-<p>Eine Warnung löst aus, wenn ein Messwert einen Schwellenwert überschreitet. Cora prüft jeden Messwert, sobald er ankommt, ein einziger Messwert außerhalb deines Bereichs genügt also.</p>
+<p>Eine Warnung löst aus, wenn ein Messwert einen Schwellenwert überschreitet. Cora prüft jeden Messwert, sobald er ankommt. Bei einem Gerät, das ständig meldet, etwa einem Controller oder einer Sonde, braucht eine neue Warnung zwei Messwerte hintereinander außerhalb deines Bereichs auf derselben Seite, ein einzelner Ausreißer löst also keine aus. Ein von dir erfasster Test, ein ICP-Ergebnis oder ein AquaWiz™-Messwert zählt sofort, weil jeder ein eigener Test ist.</p>
 <p>Eine Regel für die Änderungsrate achtet darauf, wie schnell sich ein Wasserwert bewegt, statt darauf, wo er steht. Nimm sie, wenn das Tempo einer Änderung wichtiger ist als die Zahl.</p>
 <p>Ist eine Warnung aktiv, benachrichtigt sie dich nicht ständig wegen derselben Sache. Die <a href="#cooldowns">Abklingzeit</a> der Regel entscheidet, wann sie dich wieder benachrichtigen darf.</p>
 <h2 id="wo-warnungen-erscheinen">Wo Warnungen erscheinen</h2>
 <ul><li>Die Glocke oben rechts in den Haupt-Tabs bewahrt deinen Verlauf auf. Die Zahl zeigt, wie viele du noch nicht gelesen hast. Mehr dazu unter <a href="/de/help/mobile-notifications">Benachrichtigungen</a>.</li><li>Eine Push-Benachrichtigung erreicht dein Handy, wenn diese Kategorie eingeschaltet ist.</li><li>Das Widget auf dem Dashboard wird bernsteinfarben oder rot.</li><li>Cora Max zeigt dieselben Warnungen auf seinem Bildschirm.</li></ul>
 <h2 id="equipment-faults">Wenn Ausrüstung Aufmerksamkeit braucht</h2>
 <p>Manche Warnungen betreffen Ausrüstung, keinen Messwert. Meldet ein Gerät wie ein Trident oder eine Jecod™-Pumpe einen Fehler, schickt Cora eine Benachrichtigung mit dem Becken und dem Gerät, zum Beispiel <em>"Hauptbecken: Rückförderpumpe braucht Aufmerksamkeit"</em>. Sie sagt auch, was los ist, etwa ein blockierter Rotor. Ist der Fehler behoben, bekommst du eine zweite: <em>"Hauptbecken: Rückförderpumpe ist wieder in Ordnung"</em>. Beide fallen unter <strong>Gerätefehler</strong> in <strong>Einstellungen → Benachrichtigungen</strong>.</p>
-<p>Ein AquaWiz™ KH Controller löst dieselbe Art Warnung aus, bei jedem AquaWiz und ohne Cora Max, wenn:</p>
+<p>Ein AquaWiz KH Controller löst dieselbe Art Warnung aus, bei jedem AquaWiz und ohne Cora Max, wenn:</p>
 <ul><li>seine Dosierpumpe einen Fehler meldet;</li><li>seine pH-Sonde ausgefallen ist oder bald am Ende ihrer Lebensdauer ist.</li></ul>
 <p>Geht der Alkalinitäts-Zusatz zur Neige, nutzt die Warnung die Warnstufe, die du am Controller eingestellt hast. Du kannst sie weiterhin in der Warnzentrale ändern. Bleibt der Füllstand der Wasserbox länger als eine Stunde zu niedrig oder zu hoch, gibt es ebenfalls eine Warnung, dafür braucht es aber das stündliche Auslesen durch das Cora Max (siehe <a href="/de/help/max-device-control#aquawiz-hourly">Ausrüstung mit Cora Max steuern</a>): Die 12-Stunden-Messung aus der AquaWiz-Cloud enthält ihn nicht.</p>
+<p>Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, bekommst du einmal eine kritische Benachrichtigung, <em>„[Kopf]: dosiert möglicherweise noch“</em>. Ein roter Banner auf der Seite dieses Kopfes, auf dem Handy und auf Cora Max, sagt dir, dass du Apex Fusion öffnen und den Kopf wieder auf Auto setzen sollst, und Cora versucht weiter, ihn zu stoppen. Hast du den Kopf in Apex Fusion geprüft, tippe im Banner auf <strong>Ich habe den Kopf in Fusion geprüft</strong> und bestätige. Auf dem Handy läuft die Anfrage über das Cora Max des Beckens, und das Handy meldet <em>„Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.“</em></p>
 <h2 id="stopped-reporting">Ein Gerät meldet sich nicht mehr</h2>
 <p>Wird ein verbundenes Gerät still, schickt Cora <em>"[Gerät]: meldet sich nicht mehr"</em>. Das heißt nicht, dass das Gerät kaputt ist, nur, dass Cora eine Weile nichts von ihm gehört hat. Du bekommst eine zweite Benachrichtigung, <em>"[Gerät]: meldet sich wieder"</em>, wenn es zurückkommt.</p>
 <p>Wie lange Cora wartet, hängt vom Gerät ab:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Gerät</th><th>Cora wartet</th></tr></thead><tbody><tr><td data-th="Gerät">Neptune™ Apex</td><td data-th="Cora wartet">Etwa 30 Minuten ohne Update</td></tr><tr><td data-th="Gerät">Red Sea™ ReefBeat</td><td data-th="Cora wartet">Etwa 30 Minuten</td></tr><tr><td data-th="Gerät">AquaWiz</td><td data-th="Cora wartet">Etwa 25 Stunden, weil AquaWiz Cora nur alle 12 Stunden die Cloud abfragen lässt</td></tr><tr><td data-th="Gerät">Jecod-Pumpen</td><td data-th="Cora wartet">Drei verpasste Messungen in Folge, im Messintervall der Pumpe (90 Minuten beim Standard von 30)</td></tr><tr><td data-th="Gerät">Zigbee-Steckdose</td><td data-th="Cora wartet">Meldet sich 30 Minuten nach einem Neustart des Gateways noch nicht zurück. Gib ihr mit <strong>Umbenennen</strong> einen Namen, damit die Meldung sie nennt</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Gerät</th><th>Cora wartet</th></tr></thead><tbody><tr><td data-th="Gerät">Neptune™ Apex</td><td data-th="Cora wartet">Etwa 30 Minuten ohne Update</td></tr><tr><td data-th="Gerät">Red Sea™ ReefBeat</td><td data-th="Cora wartet">Etwa 30 Minuten</td></tr><tr><td data-th="Gerät">AquaWiz</td><td data-th="Cora wartet">Etwa 25 Stunden, weil AquaWiz Cora nur alle 12 Stunden die Cloud abfragen lässt</td></tr><tr><td data-th="Gerät">Jecod-Pumpen</td><td data-th="Cora wartet">Drei verpasste Messungen in Folge, im Messintervall der Pumpe (90 Minuten beim Standard von 30)</td></tr></tbody></table></div>
 <p>Was du prüfst, hängt davon ab, wie Cora das Gerät liest.</p>
 <ul><li>Apex, ReefBeat und Jecod werden von einem Cora Max über WLAN abgefragt. Prüf Strom und WLAN des Geräts und ob das Cora Max, das es abfragt, eingeschaltet und online ist.</li><li>AquaWiz wird über dein Konto beim Hersteller abgefragt. Prüf die Kontoverbindung auf der Seite des Geräts in Cora Mobile.</li></ul>
 <p>Diese Benachrichtigungen fallen unter <strong>Gerätefehler</strong> in <strong>Einstellungen → Benachrichtigungen</strong>.</p>
@@ -228,15 +230,15 @@
 <p>Eine kurze Abklingzeit passt zu einem schnell schwankenden Messwert wie der Temperatur. Eine lange, bis zu einer Woche, passt zu etwas, das tagelang falsch bleibt, während du auf ein Teil wartest, etwa ein Trident ohne Reagenz oder ein leerer Dosierbehälter.</p>
 <aside class="cal cal-note"><p class="cal-t">Verschieben gibt es auf Cora Max</p><p>Cora Mobile hat bei einer aktiven Warnung keine Taste zum Verschieben. Verschieben gibt es auf dem Cora Max-Bildschirm am Becken, und es macht die Warnung für die Abklingzeit still, die du hier gewählt hast. Auf dem Handy änderst du mit der Abklingzeit der Regel, wie oft du von etwas hörst.</p></aside>
 <h2 id="clearing-an-alert">Eine Warnung beenden</h2>
-<p>Eine Warnung verschwindet von selbst, wenn der Messwert wieder in den Bereich kommt. Du musst nichts wegklicken. Du bekommst dann eine Benachrichtigung, zum Beispiel <em>"Hauptbecken: Alkalinität wieder normal"</em>. Kommt das Problem später zurück, bekommst du eine neue Warnung.</p>
-<aside class="cal cal-note"><p class="cal-t">Auch kurze Ausreißer lösen Warnungen aus</p><p>Ein einziger Messwert außerhalb des Bereichs reicht für eine Warnung, eine Sonde, die kurz ausschlägt, löst also eine aus. Ist eine Quelle unzuverlässig, kalibriere sie neu oder stell das Widget auf eine andere Quelle. Mach den Schwellenwert nicht weiter.</p></aside>
+<p>Eine Warnung verschwindet von selbst, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt, zum Beispiel 0,05 bei pH oder 0,2 °C (0,36 °F) bei der Temperatur. So löst ein Messwert, der genau auf der Grenze sitzt, die Warnung nicht immer wieder aus und beendet sie wieder. Du musst nichts wegklicken. Du bekommst dann eine Benachrichtigung, zum Beispiel <em>„Hauptbecken: Alkalinität wieder normal“</em>. Kommt das Problem später zurück, bekommst du eine neue Warnung.</p>
+<aside class="cal cal-note"><p class="cal-t">Ein einzelner Ausreißer bleibt still</p><p>Ein Gerät, das ständig meldet, braucht zwei Messwerte hintereinander außerhalb des Bereichs, bevor eine neue Warnung auslöst, ein einzelner Ausschlag wird also ignoriert. Eine Sonde, die dauernd ausschlägt, löst trotzdem eine aus. Ist eine Quelle unzuverlässig, kalibriere sie neu oder stell das Widget auf eine andere Quelle. Mach den Schwellenwert nicht weiter.</p></aside>
 <p>Manchmal ist der Messwert falsch und das Becken in Ordnung, etwa wenn eine Sonde kalibriert werden muss. Kümmere dich in dem Fall um die Quelle. Machst du einen Schwellenwert weiter, um eine schlechte Sonde ruhigzustellen, verpasst du auch das nächste echte Problem.</p>
 <h2 id="turning-an-alert-off">Eine Warnung ausschalten</h2>
 <p>Schalte den Schalter in der Zeile der Regel im Tab <strong>Regeln</strong> aus. Cora behält die Regel und ihren Bereich, du kannst sie also wieder einschalten, ohne sie neu einzurichten.</p>
 <p>Solange eine Regel aus ist, bewertet Cora diesen Messwert nicht. Sein Widget bleibt neutral grau und löst nie eine Warnung aus.</p>
 <aside class="cal cal-warning"><p class="cal-t">Schalte einen Wasserwert aus, ohne seinen Bereich zu löschen</p><p>Eine Regel zu löschen, hält Cora nicht immer davon ab, diesen Messwert zu bewerten. Standard-Referenzbereiche färben den Wert weiter ein und können weiter ins Briefing einfließen. Nimm den Schalter der Regel.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-consumables"><span>Zurück</span><b>Verbrauchsmaterial und Nachfüllwarnungen</b></a><a class="pn-n" href="/de/help/mobile-notifications"><span>Weiter</span><b>Benachrichtigungen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-10-24.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -627,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

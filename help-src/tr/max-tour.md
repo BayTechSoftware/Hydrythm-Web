@@ -2,7 +2,7 @@
 title: Cora Max ana ekranı
 description: Cora Max'te üst çubuğun, durum etiketinin, uyarı etiketlerinin, akvaryum menüsünün ve panonun ne anlama geldiği; akvaryumlar arasında geçiş ve Prizler ve Besleme'yi açma.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Widget'lar telefonunuzdakilerle aynı şekilde çalışır, yalnızca birkaç ad
 ### Ekran karardığında {#when-the-screen-is-dimmed}
 
 **Şu kadar süre sonra karart** süresi boyunca dokunulmazsa ekran kararır. İlk dokunuşunuz yalnızca ekranı uyandırır, böylece yanlışlıkla bir kontrole basamaz. Ekranı kullanmak için yeniden dokunun.
+
+### Şu an çalışıyor {#running-now}
+
+Bir şey çalışırken üst çubukta **Şu an çalışıyor** etiketi görünür. Bu bir besleme modu, bir sahne, bir doz, bir güncelleme indirmesi ya da bir kalibrasyon olabilir. Dokunduğunuzda çalışan her şey için bir satır ve saati olan bir kart açılır. Cora Max o türü durdurabiliyorsa satırda **Durdur** bulunur, **Sayfayı aç** ise cihazın sayfasına gider. **Durdur**'a dokunduktan sonra satırda **Durduruldu** yazar, cihaz onaylamadıysa **Onaylanmadı**. Sığandan fazlası çalışıyorsa kart **2 tane daha sürüyor** (ya da kaç tane varsa) ile biter. Cora dışında başlatılan bir besleme etiket göstermez.
+
+### Animasyonlar {#animations}
+
+Ekranın ne kadar hareket edeceği bir ayardır. **Ayarlar → Cora Max Ayarları**'nı açın ve **EKRAN** altında **Animasyonlar** için **Otomatik**, **Tam**, **Azaltılmış** ya da **Kapalı**'yı seçin. Ayarlanmamış bir Cora Max **Kapalı** ile başlar, bu işlemcisini rahatlatır. **Azaltılmış** yalnızca kısa geçişler gösterir. **Otomatik** ölçüldüğü gibi başlar ve yalnızca ekran zorlanırsa **Kapalı**'ya düşer. Android'in kendi **Animasyonları kaldır** ayarı açıksa burada ne seçerseniz seçin hiçbir şey hareket etmez. Seçim yalnızca bu Cora Max için geçerlidir.
 
 ## Akvaryum menüsü {#the-tank-menu}
 

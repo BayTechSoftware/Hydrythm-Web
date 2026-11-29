@@ -2,7 +2,7 @@
 title: Alertas y umbrales
 description: Fija el rango saludable de cada lectura, elige cada cuánto puede avisarte una alerta y descubre por qué un dispositivo "dejó de informar".
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ Los valores predeterminados son solo un punto de partida. Un acuario con pocos n
 
 ## Qué hace saltar una alerta {#what-triggers-an-alert}
 
-Una alerta salta cuando una lectura cruza un umbral. Cora revisa cada lectura en cuanto llega, así que basta con una lectura fuera de tu rango.
+Una alerta salta cuando una lectura cruza un umbral. Cora revisa cada lectura en cuanto llega. En un dispositivo que informa todo el tiempo, como un controlador o una sonda, una alerta nueva necesita dos lecturas seguidas fuera de tu rango por el mismo lado, así que una lectura suelta no hace saltar ninguna. Una prueba que registras, un resultado ICP o una lectura de AquaWiz cuentan al momento, porque cada una es una prueba aparte.
 
 Una regla de tasa de cambio vigila lo rápido que se mueve un parámetro en lugar de dónde está. Úsala cuando la velocidad de un cambio importa más que el número.
 
@@ -94,6 +94,8 @@ Un AquaWiz KH Controller genera el mismo tipo de aviso, con cualquier AquaWiz y 
 
 Cuando el suplemento de alcalinidad se acaba, el aviso usa el nivel que fijaste en el controlador. Aún puedes cambiarlo en el Centro de alertas. Un nivel de la caja de agua que se queda bajo o alto más de una hora también genera un aviso, pero para eso hace falta la lectura cada hora de Cora Max (mira [Controlar equipos desde Cora Max](/help/max-device-control#aquawiz-hourly)): la lectura de la nube de AquaWiz cada 12 horas no lo incluye.
 
+Si Cora Max no puede confirmar que un cabezal DŌS se detuvo después de una dosis manual, recibes una vez una notificación crítica, *"[Cabezal]: puede que siga dosificando"*. Un banner rojo en la página de ese cabezal, en el móvil y en Cora Max, te dice que abras Apex Fusion y pongas el cabezal otra vez en Auto, y Cora sigue intentando detenerlo. Cuando hayas revisado el cabezal en Apex Fusion, toca **Ya revisé el cabezal en Fusion** en el banner y confirma. En el móvil la solicitud pasa por el Cora Max del acuario, y el móvil dice *"Se pidió a Cora Max que borre el aviso. Desaparece aquí en cuanto Cora Max lo haya hecho."*
+
 
 ## Un dispositivo ha dejado de informar {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Cuánto espera Cora depende del dispositivo:
 | Red Sea ReefBeat | Unos 30 minutos |
 | AquaWiz | Unas 25 horas, porque AquaWiz solo deja que Cora lea su nube cada 12 horas |
 | Bombas Jecod | Tres lecturas perdidas seguidas, según el intervalo de lectura de la bomba (90 minutos con el predeterminado de 30) |
-| Enchufe Zigbee | No ha vuelto 30 minutos después de reiniciar el hub. Ponle nombre con **Renombrar** para que el aviso la nombre |
 
 Qué revisar depende de cómo lee Cora el dispositivo.
 
@@ -146,10 +147,10 @@ Cora Mobile no tiene un botón para posponer una alerta activa. Posponer está e
 
 ## Cuando una alerta se resuelve {#clearing-an-alert}
 
-Una alerta se resuelve sola cuando la lectura vuelve al rango. No hay nada que descartar. Recibes una notificación cuando pasa, por ejemplo *"Acuario principal: alcalinidad recuperada"*. Si el problema vuelve más tarde, recibes una alerta nueva.
+Una alerta se resuelve sola cuando la lectura vuelve al rango con un pequeño margen, por ejemplo 0,05 en pH o 0,2 °C (0,36 °F) en temperatura. Así una lectura que se queda justo en el límite no hace saltar y resolver la alerta una y otra vez. No hay nada que descartar. Recibes una notificación cuando pasa, por ejemplo *"Acuario principal: alcalinidad recuperada"*. Si el problema vuelve más tarde, recibes una alerta nueva.
 
-:::note Los picos cortos también generan alertas
-Una sola lectura fuera de rango basta para generar una alerta, así que una sonda que da un pico hará saltar una. Si una fuente no es fiable, recalíbrala o haz que el widget siga otra fuente. No amplíes el umbral.
+:::note Un pico aislado no hace ruido
+Un dispositivo que informa todo el tiempo necesita dos lecturas seguidas fuera de rango antes de que salte una alerta nueva, así que un pico aislado se ignora. Una sonda que sigue dando picos hará saltar una de todos modos. Si una fuente no es fiable, recalíbrala o haz que el widget siga otra fuente. No amplíes el umbral.
 :::
 
 A veces la lectura está mal y el acuario está bien, por ejemplo cuando hay que calibrar una sonda. En ese caso, arregla la fuente. Si amplías un umbral para silenciar una sonda defectuosa, también te perderás el siguiente problema real.

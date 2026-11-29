@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Dein tägliches Reef Buddy-Briefing, was es abdeckt, wann es kommt, wie du die Bewertungen liest und warum ein Briefing vielleicht nicht kommt.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max hat in seinen Einstellungen auch einen Bereich **Reef Buddy**. Seine **
 
 :::note Ein sinkender Daten-Wert heißt meist alte Messwerte
 Hast du eine Woche lang nichts getestet, sinkt der Daten-Wert, und die Stabilität wird weniger verlässlich. Trag ein paar Messwerte ein, um beide wieder anzuheben.
+
+Eine Sonde, die länger als 24 Stunden still ist, wird nicht als aktueller Wert genannt. Cora formuliert es als letzten Messwert und wie lange er her ist, etwa *letzter Messwert vor 30 Stunden*. Ein von dir erfasster Test behält sein Testdatum.
 :::
 
 ## Welche Becken ein Briefing bekommen {#availability}

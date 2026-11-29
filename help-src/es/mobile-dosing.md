@@ -2,7 +2,7 @@
 title: Productos de dosificación y la calculadora de dosis
 description: Comprueba la concentración de tus productos de alcalinidad, calcio y magnesio, añade los tuyos y usa la calculadora de dosis para saber cuánto añadir.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 28
 group: Records
 ---
@@ -70,3 +70,5 @@ Si cambia el consumo, míralo con calma antes de sacar conclusiones. Un mayor co
 Si tienes una dosificadora conectada, como una Neptune DŌS o una Red Sea ReefDose, sus cabezales aparecen con sus propias lecturas, incluido lo que le queda a cada cabezal y lo que ha dosificado. Cómo manejarlos y rellenarlos se explica en [Controlar tus equipos](/help/mobile-device-control), y sus alertas de recipiente bajo y de dosis omitida en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
 
 Una automatización también puede dosificar con un cabezal DŌS, con un máximo de 10 mL por cabezal al día, salvo que fijes un límite diario propio para ese cabezal en sus ajustes. Consulta [Automatizaciones y escenas](/help/mobile-automation#actions).
+
+Un cabezal ReefDose tiene su propia **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar las automatizaciones, el Asistente y la voz, y la cambias en los ajustes del cabezal. Consulta [ReefDose](/help/mobile-device-control#reefdose).

@@ -2,7 +2,7 @@
 title: Cora'ya sorun
 description: Cora Assistant'ı yazarak ya da konuşarak kullanın; neleri görebildiğini, sizin için neler yapabildiğini, veri paylaşım anahtarını ve hafızayı öğrenin.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 33
 group: Intelligence
 twin: max-voice
@@ -50,6 +50,11 @@ Yanıt vermenin yanı sıra Cora seçtiğiniz akvaryumda bazı işler yapabilir.
 | Bir Trident testi başlatma | *"Bir Trident testi başlat"* |
 | Bir DŌS kafasından dozaj yapma | *"İyot kafasından 5 mL dozla"* |
 | Red Sea ve Jecod ekipmanını kontrol etme | *"Ana pompayı duraklat"* |
+| Bir şeyi belirli bir süre kapatmak | *"Dönüş pompasını 20 dakikalığına kapat"* |
+| Bir ReefATO+ ile belirli bir süre su tamamlamak | *"20 saniye boyunca su tamamla"* |
+| Bir otomasyonu ya da sahneyi açıp kapatmak, çalışan bir sahneyi durdurmak | *"Gece lambası otomasyonunu kapat"* |
+| Bir AquaWiz'i şimdi okumak | *"AquaWiz'imi şimdi oku"* |
+| Bir DŌS kabının doldurulduğunu söylemek, hacmini ayarlamak, bir kafanın programını duraklatmak ya da sürdürmek | *"Alkalinite şişesini yeni doldurdum"* |
 | Sisteminizle ilgili bir şeyi hatırlama | *"İki bileşenli dozaj yaptığımı hatırla"* |
 
 Cora yalnızca akvaryumda olanı önerir. Akvaryumda DŌS yoksa dozaj yapamaz.
@@ -57,6 +62,8 @@ Cora yalnızca akvaryumda olanı önerir. Akvaryumda DŌS yoksa dozaj yapamaz.
 Bir testi, günlük kaydını ya da beslemeyi kaydetmek siz istediğinizde olur. Ekipmanınızı ya da bir uyarı aralığını değiştiren her şey farklıdır: Cora tam olarak neyi değiştirmek üzere olduğunu söyler ve evet demenizi bekler. Belirsiz bir talimata göre hareket etmez. Bir komut çalışmış olabilir ama Cora onu doğrulayamadıysa bunu söyler. Yeniden istemeden önce ekipmanı kontrol edin.
 
 Ekipman kontrolü evden uzaktayken yalnızca akvaryumdaki bir Cora Max ekipmana ulaşabildiğinde çalışır. [Evden uzaktayken neler çalışır](/help/mobile-multi-device#what-works-away-from-home) bölümüne bakın.
+
+Cora bir şeyi belirli bir süre kapattığında, verdiğiniz dakika sonra, 1 ile 120 arasında, kendiliğinden yeniden açılır. Süreli bir dolum 1 ile 60 saniye sürer ve süre dolunca Cora Max pompayı durdurur. Cora bir AquaWiz'i en fazla 15 dakikada bir okur. İstediğiniz bir doz, o kafanın günlük sınırına sayılır.
 
 
 :::warning Cora tavsiye verir, karar sizindir
@@ -109,6 +116,8 @@ Mesaj kutusunun üstündeki **Akvaryumunuzun canlı verisi kullanılıyor** çip
 Kontrolörünüze ulaşılamıyorsa çipte **Canlı kontrolör çevrimdışı: kaydedilmiş veri kullanılıyor** yazar. Cora bu durumda elindeki son ölçümlerle çalışır.
 
 Cora Assistant bir parametrenin yaklaşık altı aylık geçmişine bakabilir. Bu yüzden *"Magnezyumumun son altı ayını en son ICP'mle karşılaştır."* diye sorabilirsiniz.
+
+*"Cihazlarım nasıl?"* diye sorun, Cora ekipmanınızın durumunu tek bir özetle verir. Bir Red Sea cihazı için her ölçüm ve her arıza alarmı da buna dahildir.
 
 :::note Verinin ne kadar eski olduğunu söyler
 Cora kullandığı ölçümlerin yaşını bildirir. En son alkalinite ölçümünüz dört günlükse yanıt bunu söyler ve onu güncelmiş gibi sunmaz.

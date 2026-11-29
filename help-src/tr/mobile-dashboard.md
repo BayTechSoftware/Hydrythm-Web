@@ -2,7 +2,7 @@
 title: Panonuzu okuma
 description: Cora panosu nasıl okunur: widget'lar, ölçüm yaşı ve kaynaklardan renklerin anlamına ve gelip giden kartlara kadar.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Her pano şunlarla başlar:
 
 - Yanında küçük bir simgeyle akvaryumun adı. Akvaryumun adını değiştirmek için ada dokunun. Yaptığı tek şey budur.
 - **Besle**, yalnızca Neptune Apex'i olan bir akvaryumda. Apex'inizin **Besleme A**'dan **Besleme D**'ye kadar döngüleriyle **Besleme modu**'nu açar. Neyin duracağına ve ne zaman geri döneceğine, orada nasıl ayarladıysanız öyle Apex'iniz karar verir. Bir döngü çalışırken düğme hangisi olduğunu gösterir, örneğin **Besleme A**. Erken bitirmek için ona dokunun ve **Beslemeyi iptal et**'i seçin. Evden uzaktayken akvaryumdaki bir Cora Max komutu sizin için gönderir.
+- **Şu an çalışıyor**, bir besleme modu, bir sahne ya da bir doz gibi bir şey çalışırken görünen küçük bir etiket. Dokunduğunuzda çalışan her şey için bir satır ve saati olan bir kart açılır, Cora o türü durdurabiliyorsa bir **Durdur** düğmesi de bulunur. Sonrasında satırda **Durduruldu** yazar, cihaz onaylamadıysa **Onaylanmadı**. Cora dışında başlatılan bir besleme etiket göstermez.
 - En son **Reef Buddy** özetini açan gazete simgesi.
 - Akvaryumun anlık görüntüsünü hazırlayan paylaş simgesi. [Akvaryumunuzu paylaşın](/help/mobile-sharing) sayfasına bakın.
 - Bu akvaryum için **Birimler**'i açan cetvel. [Akvaryum profiliniz](/help/mobile-tank-profile#units) sayfasına bakın.

@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Your daily Reef Buddy briefing, what it covers, when it arrives, how to read the scores, and why a briefing might not come.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max has a **Reef Buddy** section in its Settings too. Its **Briefing time**
 
 :::note A falling Data score usually means old readings
 If you haven't tested anything for a week, the Data score drops and the Stability score becomes less reliable. Log some readings to bring both back up.
+
+A probe that has been silent for more than 24 hours isn't briefed as a current value. Cora words it as the last reading and how long ago it was, such as *last reading 30 hours ago*. A test you logged by hand keeps its test date.
 :::
 
 ## Which tanks get a briefing {#availability}

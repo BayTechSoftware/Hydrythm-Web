@@ -3,7 +3,7 @@ title: Actualizaciones y recuperación
 description: Cómo se actualiza solo Cora Max, ventana de instalación y canal de actualización, cómo ver la versión, el PIN de recuperación y qué hacer si Cora Max no arranca.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

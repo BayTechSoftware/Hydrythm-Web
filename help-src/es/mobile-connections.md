@@ -2,12 +2,12 @@
 title: Conectar tus equipos
 description: Cómo conectar a Cora una unidad Neptune Apex, Red Sea ReefBeat, Jecod o AquaWiz, usarla sin Cora Max y resolver una conexión que se corta.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 12
 group: Equipment
 ---
 
-Esta página explica cómo conectar a Cora cada marca de equipo y qué necesita cada conexión. Todas empiezan igual: **Dispositivos → Agregar dispositivo** y después eliges la marca.
+Esta página explica cómo conectar a Cora cada marca de equipo y qué necesita cada conexión. Todas empiezan igual: **Dispositivos → Agregar dispositivo** y después eliges **Productos Cora** u **Otras marcas**, y luego la marca.
 
 ![La lista de marcas de Agregar dispositivo](img/mobile-add-device-brands.webp "La lista de marcas.")
 

@@ -2,7 +2,7 @@
 title: Questions fréquentes
 description: Des réponses courtes sur ce qu’il vous faut, Cora Max, l’accès à distance, l’équipement, les alertes, Reef Buddy, les langues, les forfaits et vos données.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora ne l’évalue pas : son alerte est désactivée, il n’a pas de plage, o
 ### Puis-je couper les notifications la nuit ? {#can-i-stop-notifications-at-night}
 
 Cora Mobile n’a pas d’heures calmes à lui. Utilisez le mode Concentration ou Ne pas déranger de votre téléphone, et laissez passer Cora si vous voulez quand même les alertes urgentes. Sur Cora Max, **Atténuation nocturne** baisse la luminosité de l’écran la nuit, et vous pouvez désactiver **Son d’alerte** sous **SON ET VOIX** dans **Paramètres → Paramètres Cora Max**. Plus de détails dans [Notifications](/help/mobile-notifications#quiet-at-night).
+
+### Pourquoi n’ai-je pas reçu d’alerte pour une seule mesure bizarre ? {#why-no-alert-for-one-reading}
+
+Un appareil qui remonte des mesures en continu, comme un contrôleur ou une sonde, doit mesurer hors de votre plage deux fois de suite avant qu’une nouvelle alerte se déclenche : une mesure isolée est donc ignorée. Un test saisi à la main, un résultat ICP ou une mesure AquaWiz compte tout de suite. Une alerte disparaît quand la mesure est revenue dans la plage avec une petite marge. Plus de détails dans [Alertes et seuils](/help/mobile-alerts#what-triggers-an-alert).
 
 ### Comment faire taire une alerte un moment sans la désactiver ? {#how-do-i-silence-an-alert}
 

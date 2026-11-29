@@ -2,7 +2,7 @@
 title: Nasıl yaparım...?
 description: Cora Mobile'da ve Cora Max'te sık yapılan işlerin listesi. Hesap açmaktan Cora Max'i eşleştirmeye ve bir planı iptal etmeye kadar her biri tam adımlara bağlanır.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Yapmak istediğiniz işi seçin. Her bağlantı o işin adımlarını açar. Bir
 - [Cora Max'te bir uyarıyı erteleme](/help/max-alerts)
 - [Gelmeyen bildirimleri düzeltme](/help/troubleshooting#im-not-getting-notifications)
 - [Gitmeyen bir uyarıyı temizleme](/help/troubleshooting#an-alert-is-not-clearing)
+- ["Hâlâ dozluyor olabilir" uyarısını temizleme](/help/troubleshooting#head-may-still-be-dosing)
+- [Bir pompayı birkaç dakikalığına kapatma](/help/mobile-assistant#what-cora-can-change)
 - [Otomasyon oluşturma](/help/mobile-automation)
 - [Cora Max'im çevrimdışı olduğunda haber alma](/help/troubleshooting#my-cora-max-is-offline)
 

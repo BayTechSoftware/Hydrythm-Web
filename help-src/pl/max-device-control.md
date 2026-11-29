@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem z Cora Max
 description: Strony urządzeń na Cora Max dla Neptune Apex, Trident i DŌS, Red Sea ReefBeat, Jecod i AquaWiz, według marki.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -27,9 +27,13 @@ Sprzęt dodajesz na Cora Max (**Dodaj urządzenie** w **Ustawienia → Urządzen
 | **DŌS**, w tym DŌS QD | Dozowanie każdej głowicy, harmonogram, zapas i objętość pojemnika (z pauzą, napełnianiem, dawką od razu i jednorazowym dwudziestosekundowym pomiarem) |
 | **Red Sea ReefBeat** | To, co ma urządzenie: głowice dozujące, zbiornik, dni rolki, tryb pompy |
 | **Jecod** | Tryb i intensywność pompy oraz jej harmonogram |
-| **AquaWiz** | Nie ma własnej strony. Jest na liście w **Urządzenia**, a jego odczyty trafiają na panel |
+| **AquaWiz** | Jego odczyty i pompa, **Odczytaj teraz** oraz przełącznik **Odczytuj też jego pH** |
 
 Większość stron urządzeń ma ołówek do zmiany nazwy urządzenia. Nowa nazwa pojawia się też w telefonie. Więcej w [Urządzeniach i ich stanie](/help/max-devices).
+
+## Trwa teraz {#running-now}
+
+Dopóki coś trwa, w nagłówku widać plakietkę **Trwa teraz**: tryb karmienia, scenę z czasem, dozowanie, pobieranie aktualizacji albo kalibrację. Stuknij ją, żeby otworzyć kartę z wierszem dla każdego trwającego zadania i jego zegarem. Wiersz ma przycisk **Zatrzymaj**, gdy Cora potrafi zatrzymać taki rodzaj zadania, oraz przycisk otwierający stronę urządzenia. Po stuknięciu **Zatrzymaj** zmienia się w **Zatrzymano**, a gdy urządzenie nie potwierdziło, w pomarańczowe **Niepotwierdzone**. Karmienie uruchomione poza Corą się nie pojawia.
 
 ## Neptune Apex {#neptune-apex}
 
@@ -38,6 +42,10 @@ Strona Apex wymienia sondy i gniazda, z cyklami karmienia na górze. Każde gnia
 Do gniazd dotrzesz też z szuflady **Gniazda i karmienie** na dole panelu. Wymienia gniazda włączone dla tego panelu (albo wszystkie, jeśli żadnych nie wybrano).
 
 Duży Apex z kilkoma modułami pokazuje wszystkie swoje gniazda i sondy. Głowice DŌS nigdy nie pojawiają się na liście gniazd, więc nie włączysz tam żadnej i nie zostawisz jej pracującej. Dozuj ze strony samej głowicy.
+
+Arkusz gniazda ma też **Wyłącz na 30 min**. Wyłącza gniazdo od razu, a Cora włącza je z powrotem, gdy czas minie. Wybierz 1, 5, 10, 15, 20, 30, 45, 60, 90 albo 120 minut przyciskami **Krócej** i **Dłużej**. Cora mówi *Wyłączone. Cora włączy je z powrotem za 30 min.* Jeśli nie udało się ustawić licznika albo żaden Cora Max online nie może włączyć gniazda z powrotem, mówi o tym, a Ty włączasz je samodzielnie. Przycisk nie jest oferowany, gdy gniazdo jest już wyłączone, a każde późniejsze polecenie dla gniazda anuluje licznik.
+
+Jeśli pod adresem Twojego akwarium odpowiada inny Neptune Apex, z innym numerem seryjnym, Cora Max pokazuje kartę z napisem **Odpowiada tu inny Neptune Apex**. Jeśli Apex został wymieniony lub zresetowany, stuknij **To mój nowy Neptune Apex**, a potem **Użyj** w oknie **Użyć tego Neptune Apex?**: *Cora będzie używać nowego Neptune Apex od następnego odczytu.* W przeciwnym razie stuknij **Szukaj dalej**.
 
 ### Trident {#trident}
 
@@ -50,6 +58,10 @@ Głowicę DŌS trzeba raz zmierzyć, zanim Cora zacznie nią dozować ręcznie. 
 Po ręcznej dawce głowica ustawiona w Apex Fusion na Off zostaje na Off. Każda inna wraca do Auto.
 
 DŌS nie ma czujnika poziomu i dozuje dalej z pustego pojemnika. Ustaw alert uzupełnienia przyciskiem **Ustawienia alertów** na stronie DŌS. Więcej w [Alertach dozownika](/help/mobile-device-control#doser-alerts).
+
+### Gdy głowica może nadal dozować {#dos-held-head}
+
+Po ręcznym dozowaniu Cora Max zatrzymuje głowicę i sprawdza, czy się zatrzymała. Jeśli nie może tego potwierdzić, mówi o tym czerwony baner: *Cora nie mogła potwierdzić, że Jod zatrzymała się po ręcznym dozowaniu, więc może nadal dozować. Otwórz teraz Apex Fusion i ustaw głowicę z powrotem na Auto. Cora wciąż próbuje ją zatrzymać.* Dostajesz też jedno krytyczne powiadomienie, *Jod: może nadal dozować*, a telefon pokazuje ten sam baner. Otwórz Apex Fusion i ustaw głowicę z powrotem na Auto. Gdy nie jest już na Manual On, usuń ostrzeżenie przyciskiem na banerze i potwierdź **Usunąć ostrzeżenie dla Jod?** Cora przestaje wtedy próbować, a do Apexa nic nie jest wysyłane.
 
 ### Do czego służy głowica {#what-a-head-is-used-for}
 
@@ -66,6 +78,16 @@ Parę głowic do podmiany wody (nowa słona woda wchodzi, stara wychodzi) możes
 Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi: głowice i pojemniki ReefDose, zbiornik ReefATO+, dni rolki ReefMat i prędkości pomp ReefRun. Alerty zasobów dla głowic ReefDose, zbiornika ReefATO+ i rolki ReefMat ustawiasz przyciskiem **Ustawienia alertów** na stronie urządzenia.
 
 Jeśli urządzenie Red Sea samo się zatrzyma, jego strona mówi, co jest nie tak, i daje rozwiązanie tuż obok. To **Wznów**, **Usuń stan awaryjny**, **Czujnik wyczyszczony**, **Nowa rolka już załadowana** albo **Resetuj** dla głowicy dozującej.
+
+### Maksymalna dawka dzienna {#reefdose-max-daily}
+
+Każda głowica ma **Maksymalną dawkę dzienną**, na początku 300 mL na dobę. Ogranicza ona, ile mogą w ciągu doby dozować automatyzacje, Asystent, głos i ustawiona przez Ciebie dawka dzienna. Stuknij kafelek **Maksymalna dawka dzienna**, wpisz mL na dobę (więcej niż 0, do 10 000) i zapisz albo stuknij **Użyj domyślnej**. Powyżej limitu Cora mówi *40 mL przekracza maksymalną dawkę dzienną 30 mL tej głowicy. Najpierw podnieś maksymalną dawkę dzienną w ustawieniach tej głowicy.* Neptune DŌS zachowuje własny **Dzienny limit dla automatyzacji i Asystenta**, na początku 10 mL.
+
+### Dolewka czasowa {#reefato-timed}
+
+Obok **Uruchom dolewkę** i **Zatrzymaj dolewkę** jest dolewka czasowa. Ustaw od 1 do 60 sekund (na początku 10) i stuknij **Dolej przez 10 s**. Cora pyta **Uruchomić dolewkę czasową?**: *Woda RO/DI płynie do zbiornika przez 10 s, potem Cora Max zatrzymuje pompę.* Potem mówi *Dolewka przez 10 s. Cora Max zatrzyma pompę, gdy czas minie.* Dolewka czasowa zawsze idzie przez Cora Max akwarium i internet, więc jeden musi być online. Jeśli żadnego nie ma, Cora mówi *Dolewka czasowa działa przez internet, a Cora nie mogła się połączyć. Nic nie uruchomiono.* Gdy jedna trwa, druga mówi *Na tym ReefATO+ trwa już dolewka czasowa. Nic nowego nie uruchomiono.* Aktywność pokazuje **Dolewka czasowa**.
+
+Strona wymienia też każdy odczyt, który podaje urządzenie, a każdy można użyć w regule. Surowy odczyt wycieku nazywa się **Surowy odczyt czujnika wycieku ATO** i nie jest traktowany jak czujnik wycieku.
 
 
 
@@ -88,9 +110,13 @@ Programy dnia pomp Jecod możesz pisać przy ścianie tak samo jak w telefonie. 
 
 **Skopiuj harmonogram do…** przekazuje tę dobę innym pompom w każdym akwarium obsługiwanym przez ten Cora Max, każda wymieniona jako *Akwarium · Pompa*. Zaznacz pompy i dotknij **Przejrzyj**. Nic nie jest jeszcze wysyłane. **Przejrzyj kopie** wymienia każdą pompę z jej stanem, **Nie zapisano**, **Zapisano na pompie** albo **Niepowodzenie** z powodem, oraz z liczbą zmian, które dostaje. **Otwórz edytor** otwiera własny edytor tej pompy ze skopiowaną dobą, a dopiero jego zapis wysyła ją, tylko do tej pompy. Jeśli zapis się nie uda, wersja robocza zostaje, więc możesz spróbować ponownie. Jeśli wychodzisz, gdy część pomp nie jest zapisana, Cora najpierw pyta: *Odrzucić niezapisane kopie?*
 
+### Praca w przeciwfazie do innej pompy {#jecod-anti-sync}
+
+W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zapisz w pompie**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
+
 ## AquaWiz {#aquawiz}
 
-AquaWiz KH Controller nie ma na Cora Max własnej strony. Jest na liście w **Urządzenia**, gdzie możesz zmienić jego nazwę, a jego odczyty pokazują się na panelu jak każde inne źródło. Dodajesz go tutaj przez **Dodaj urządzenie → AquaWiz** albo w telefonie, a zarządzasz nim w telefonie. Zobacz [Podłączanie sprzętu](/help/mobile-connections).
+AquaWiz KH Controller ma na Cora Max własną stronę. Otwórz ją z jego wiersza w **Urządzenia**. **Odczytaj teraz** prosi kontroler o świeży odczyt, najwyżej raz na 15 minut na kontroler. Cora mówi *Zaktualizowano*, albo *Niedawno zaktualizowano, kolejne odświeżenie możliwe o 14:20*, albo *Nie udało się połączyć z AquaWiz. Spróbuj za chwilę.* Przełącznik **Odczytuj też jego pH** dodaje sondę pH kontrolera do Twoich pozostałych źródeł pH. Nazwę zmienisz w jego wierszu w **Urządzenia**. Dodaj go przez **Dodaj urządzenie → AquaWiz** albo w telefonie. Zobacz [Łączenie sprzętu](/help/mobile-connections). Reguła lub scena też może go odczytać, krokiem **Odczytaj AquaWiz teraz**.
 
 ### Godzinowy odczyt z Cora Max {#aquawiz-hourly}
 

@@ -2,7 +2,7 @@
 title: Notifiche
 description: Scegli quali notifiche arrivano sul telefono, tieni tranquille le notti, leggi quello che ti sei perso nella campanella e risolvi le notifiche che non arrivano.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 24
 group: Alerts and automation
 ---
@@ -32,6 +32,7 @@ Quell'interruttore non copre tutto quello che la vasca può dirti. Un Trident ch
 :::
 
 Il flacone dei rifiuti conta come scorta anche se si riempie invece di svuotarsi. È qualcosa da svuotare prima che blocchi i test.
+
 
 ### Notifiche senza interruttore {#other-notifications}
 

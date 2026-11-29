@@ -2,7 +2,7 @@
 title: Więcej niż jedno urządzenie Cora
 description: Gdy masz więcej niż jedno urządzenie Cora, wybierz, które odpowiada na Twój głos, a które odpytuje każde akwarium, i sprawdź, co działa poza domem.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Co to dla Ciebie oznacza:
 
 - **Odczyty i historia** są zawsze dostępne, gdziekolwiek jesteś. Są już zapisane w Cora Cloud.
 - **Sterowanie sprzętem** działa też poza domem, jeśli Cora Max przy akwarium jest online i może połączyć się z tym sprzętem. Dotyczy to na przykład przełączenia gniazda, uruchomienia karmienia, dawki z głowicy albo wstrzymania pompy. Jeśli żaden Cora Max nie może się z nim połączyć, polecenie nie dotrze.
+- Każdy wiersz urządzenia na karcie **Urządzenia** mówi, czy możesz sterować nim z daleka: **Sterowanie zdalne: gotowe** albo **Sterowanie zdalne: niedostępne** z powodem, na przykład że żadne urządzenie Cora przy tym zbiorniku nie obsługuje go teraz albo że urządzenie Cora, które to obsługuje, od jakiegoś czasu się nie zgłasza.
+- **Napełnij** głowicy DŌS oraz **Wstrzymaj** i **Wznów** działają też poza siecią Twojego Apex. Idą przez Cora Max akwarium. Karta mówi *„Cora Max ostatnio odpowiedział o {time}.”* Jeśli było to dawno, dodaje, że zmiana wysłana teraz może poczekać lub zostać anulowana.
 - **Własne ustawienia urządzenia** (jego natywne ustawienia, a nie odczyty) czasem wymagają telefonu w *tej samej* sieci co urządzenie. Cora Max przy akwarium wtedy nie wystarczy. Strona tego urządzenia mówi, kiedy tak jest.
 
 Dwa komunikaty mówią, że polecenie nie przeszło bez problemu.

@@ -3,7 +3,7 @@ title: Journal, livestock and maintenance
 description: Log a test, add a journal entry, record a feed and tick off maintenance on Cora Max, and what you still do on your phone.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

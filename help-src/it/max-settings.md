@@ -2,15 +2,15 @@
 title: Impostazioni di Cora Max
 description: Ogni impostazione di Cora Max, da nome, luminosità e attenuazione notturna a blocco bambini, lingua, Wi-Fi e ripristino di fabbrica.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Apri le impostazioni con l'**ingranaggio** all'estrema destra della barra in alto.
 
-![Le impostazioni su Cora Max, con il gruppo CORA e una riga per vasca](img/max-settings.webp "Il gruppo CORA (Automazioni, Dispositivi, Cora Assistant), poi una riga per vasca.")
+![Le impostazioni su Cora Max, con il gruppo CORA e una riga per vasca](img/max-settings.webp "Il gruppo CORA in alto, poi una riga per vasca.")
 
 Le impostazioni hanno tre gruppi. **CORA** contiene le cose che valgono per tutti i dispositivi Cora di casa. **VASCHE** ha una riga per vasca. L'ultima riga, **Impostazioni Cora Max**, è tutto quello che riguarda solo questo schermo.
 
@@ -24,8 +24,9 @@ Valgono per ogni dispositivo Cora del tuo account.
 
 | Riga | Apre |
 |---|---|
-| **Automazioni** | Tutte le scene di tutte le tue vasche, con un filtro per vasca. Di più in [Scene su Cora Max](/help/max-automation) |
-| **Dispositivi** | L'attrezzatura che Cora comanda, per tutte le tue vasche. Tocca la matita per rinominare un dispositivo. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices) |
+| **Scene** | Tutte le scene di tutte le tue vasche, con un filtro per vasca. Di più in [Scene su Cora Max](/help/max-automation) |
+| **Automazioni** | Tutte le automazioni di tutte le tue vasche: attivatori, condizioni e passaggi che si avviano da soli, con un interruttore per ciascuna e una **Cronologia esecuzioni**. Di più in [Automazioni su Cora Max](/help/max-rules) |
+| **Dispositivi** | L'attrezzatura collegata a Cora, per tutte le tue vasche. Tocca la matita per rinominare un dispositivo. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices) |
 | **Cora Assistant** | Quale dispositivo risponde quando qualcuno dice "Hey Cora." Di più in [Parlare con Cora](/help/max-voice) |
 
 ## VASCHE
@@ -51,7 +52,7 @@ Sotto la scheda ci sono queste sezioni.
 
 | Sezione | Cosa contiene |
 |---|---|
-| **SCHERMO** | **Luminosità**. **Attenua dopo** e **Livello di attenuazione**: quanto tempo senza tocchi prima che lo schermo si attenui, e quanto si attenua. **Attenuazione notturna**, con **Da**, **A** e **Luminosità notturna**. **Mostra orologio** nella barra in alto. **Attiva schermo con allarme** |
+| **SCHERMO** | **Luminosità**. **Attenua dopo** e **Livello di attenuazione**: quanto tempo senza tocchi prima che lo schermo si attenui, e quanto si attenua. **Attenuazione notturna**, con **Da**, **A** e **Luminosità notturna**. **Mostra orologio** nella barra in alto. **Animazioni**. **Attiva schermo con allarme** |
 | **AUDIO E VOCE** | **Altoparlante** (**Interna**, **3,5 mm** o **BT**), **Suono degli avvisi** e il suo volume, **Avvisi parlati**, **Suoni al tocco** (il clic quando tocchi lo schermo) e **Parola di attivazione**, ognuno acceso o spento. Di più in [Parlare con Cora](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Riepilogo Reef Buddy** legge ad alta voce il briefing del mattino. **Orario del riepilogo** è quando arriva, lo stesso su ogni dispositivo |
 | **BLOCCO BAMBINI** | **Blocco bambini** acceso o spento, e **Blocca dopo**. Vedi [Blocco bambini](#child-lock) più sotto |
@@ -87,6 +88,10 @@ Quando cambi **Lingua**, ogni telefono e ogni Cora Max del tuo account cambiano 
 ![Cronologia notifiche su Cora Max, con allarmi e rientri](img/max-notifications.webp "Gli allarmi e i loro rientri, dal più recente, ciascuno con il nome della vasca.")
 
 Oltre agli allarmi vengono registrati anche i rientri. Così, quando un parametro esce dall'intervallo e poi rientra, vedi entrambe le metà.
+
+## Animazioni {#display}
+
+In **SCHERMO**, **Animazioni** imposta quanto si muove Cora Max: **Auto**, **Complete**, **Ridotte** o **Disattivate**. **Disattivate** è il valore predefinito finché non scegli altro, così uno schermo a parete parte senza movimento. **Ridotte** mostra solo brevi dissolvenze. **Complete** muove tutto. **Auto** parte dal livello che Cora Max misura di riuscire a gestire e scende soltanto, fino a **Disattivate**, se lo schermo fatica. Mentre **Auto** è attivo, una nota sotto la riga dice quale livello sta usando in questo momento. Se l'impostazione «Rimuovi animazioni» di Android è attiva, nulla si muove qualunque cosa scegli qui, e la nota lo dice. Come il resto delle Impostazioni Cora Max, vale solo per questo schermo.
 
 ## Blocco bambini {#child-lock}
 

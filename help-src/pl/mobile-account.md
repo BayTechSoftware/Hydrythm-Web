@@ -2,7 +2,7 @@
 title: Logowanie i odzyskiwanie konta
 description: Nie możesz się zalogować? Zresetuj zapomniane hasło, zweryfikuj albo popraw adres e-mail, zmień swoje imię i wyloguj się z Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Zacznij od sytuacji, która pasuje do tego, co widzisz.
 ## Sposoby logowania {#ways-to-sign-in}
 
 Możesz zalogować się **adresem e-mail i hasłem** albo przez **Kontynuuj z Apple** lub **Kontynuuj z Google**. Za każdym razem używaj tego samego sposobu.
+
+**Kontynuuj z Apple** jest na iPhonie i na Androidzie. Na Androidzie otwiera logowanie Apple w karcie przeglądarki, a zamknięcie karty po prostu anuluje. Usunięcie konta na Androidzie unieważnia też logowanie przez Apple.
 
 Jeśli używasz **Kontynuuj z Apple**, wybierz **Udostępnij mój adres e-mail**, gdy Apple o to zapyta, żeby wyniki z laboratorium i ICP mogły trafić na Twoje konto Cora. Jeśli adres został już ukryty, dodaj prawdziwy adres w [E-mailach laboratorium i ICP](/help/mobile-account#lab-and-icp-emails).
 

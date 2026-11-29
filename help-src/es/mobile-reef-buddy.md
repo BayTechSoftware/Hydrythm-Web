@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Tu resumen diario de Reef Buddy: qué incluye, cuándo llega, cómo leer las puntuaciones y por qué puede no llegar un resumen.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max también tiene una sección **Reef Buddy** en sus Ajustes. Su **Hora de
 
 :::note Si Datos baja, suele ser por lecturas antiguas
 Si no has medido nada en una semana, la puntuación de Datos baja y la de Estabilidad se vuelve menos fiable. Registra algunas lecturas para que las dos se recuperen.
+
+Una sonda que lleva más de 24 horas en silencio no se presenta como un valor actual. Cora lo redacta como la última lectura y hace cuánto fue, por ejemplo *última lectura hace 30 horas*. Una prueba que registraste a mano conserva su fecha.
 :::
 
 ## Qué acuarios reciben un resumen {#availability}

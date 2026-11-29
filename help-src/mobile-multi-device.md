@@ -2,7 +2,7 @@
 title: More than one Cora device
 description: With more than one Cora device, choose which one answers your voice and which one polls each tank, and see what works away from home.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Here's what that means for you.
 
 - **Readings and history** are always there, wherever you are. They're already stored in Cora Cloud.
 - **Controlling equipment** works away from home too, as long as a Cora Max at the tank is online and can reach that equipment. That covers things like switching an outlet, starting a feed, dosing a head or pausing a pump. If no Cora Max can reach it, the command can't get through.
+- Each device row on the **Devices** tab says whether you can control it from away: **Remote control: ready**, or **Remote control: not available** with the reason, such as that no Cora device on this tank is running it right now, or that the Cora device that runs it hasn't reported in for a while.
+- A DŌS head's **Fill**, and its **Pause** and **Resume**, also work away from your Apex's network. They go through the tank's Cora Max. The card says *"Cora Max last answered {time}."* When that was a while ago, it adds that a change sent now could wait or be cancelled.
 - **A device's own settings** (its native settings, not its readings) sometimes need a phone on the *same* network as the device. A Cora Max at the tank isn't enough for those. The page for that device says when this applies.
 
 Two messages tell you a command didn't go through cleanly.

@@ -2,7 +2,7 @@
 title: Aktivität und Zeitleiste
 description: Jede Änderung sehen, die an deine Ausrüstung geschickt wurde, wer oder was sie ausgelöst hat und ob sie geklappt hat, und die Zeitleiste des Beckens rund um ein Datum lesen.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Die Aktivität listet jeden Versuch auf, etwas an deiner Ausrüstung zu ändern:
 
 
 Geh zu **Einstellungen → Aktivität**. Hast du mehr als ein Becken, wähl es mit den Becken-Chips oben.
+
+Ein zeitgesteuertes Nachfüllen einer ReefATO+ erscheint als **Zeitgesteuertes Nachfüllen**. Konnte Cora Max nicht bestätigen, dass ein DŌS-Kopf nach einer manuellen Dosierung gestoppt hat, steht das im Detail der Zeile, mit dem Hinweis, Apex Fusion zu öffnen und den Kopf wieder auf Auto zu setzen.
 
 ![Die Aktivität in Cora Mobile](img/mobile-activity.webp "Oben die Legende der Ergebnisse, dann jede Aktion mit Ergebnis, Auslöser und Weg.")
 

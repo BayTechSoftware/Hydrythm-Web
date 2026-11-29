@@ -2,7 +2,7 @@
 title: Avvisi e soglie
 description: Imposta l'intervallo ideale di ogni lettura, scegli ogni quanto un avviso può notificarti e scopri perché un dispositivo "ha smesso di inviare dati".
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -70,7 +70,7 @@ I valori predefiniti sono solo un punto di partenza. Una vasca a bassi nutrienti
 
 ## Cosa fa scattare un avviso {#what-triggers-an-alert}
 
-Un avviso scatta quando una lettura supera una soglia. Cora controlla ogni lettura appena arriva, quindi basta una sola lettura fuori dal tuo intervallo.
+Un avviso scatta quando una lettura supera una soglia. Cora controlla ogni lettura appena arriva. Per un dispositivo che invia dati di continuo, come un controller o una sonda, un nuovo avviso richiede due letture di fila fuori dal tuo intervallo dallo stesso lato, quindi una lettura isolata non ne fa scattare uno. Un test che registri, un risultato ICP o una lettura AquaWiz contano subito, perché ognuno è un test a sé.
 
 Una regola sulla velocità di variazione guarda quanto in fretta si muove un parametro invece di dove si trova. Usala quando la velocità di un cambiamento conta più del numero.
 
@@ -94,6 +94,8 @@ Un controller KH AquaWiz genera lo stesso tipo di avviso, per ogni AquaWiz e sen
 
 Quando l'integratore di alcalinità sta finendo, l'avviso usa il livello impostato sul controller. Puoi comunque cambiarlo nel Centro avvisi. Anche un livello del water box che resta basso o alto per oltre un'ora genera un avviso, ma serve la lettura oraria del Cora Max (vedi [Controllare l'attrezzatura da Cora Max](/help/max-device-control#aquawiz-hourly)): la lettura cloud di AquaWiz ogni 12 ore non lo trasporta.
 
+Se Cora Max non riesce a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, ricevi una volta una notifica critica, *"[Testa]: potrebbe stare ancora dosando"*. Un banner rosso nella pagina di quella testa, sul telefono e su Cora Max, ti dice di aprire Apex Fusion e rimettere la testa su Auto, e Cora continua a provare a fermarla. Dopo aver controllato la testa in Apex Fusion, tocca **Ho controllato la testa in Fusion** nel banner e conferma. Sul telefono la richiesta passa dal Cora Max della vasca, e il telefono dice *"Hai chiesto a Cora Max di cancellare l’avviso. Qui scompare quando Cora Max lo ha fatto."*
+
 
 ## Un dispositivo ha smesso di inviare dati {#stopped-reporting}
 
@@ -107,7 +109,6 @@ Quanto aspetta Cora dipende dal dispositivo:
 | Red Sea ReefBeat | Circa 30 minuti |
 | AquaWiz | Circa 25 ore, perché AquaWiz lascia leggere il suo cloud a Cora solo ogni 12 ore |
 | Pompe Jecod | Tre letture mancate di fila, sull'intervallo di lettura della pompa (90 minuti con il valore predefinito di 30) |
-| Presa Zigbee | Non è tornata 30 minuti dopo il riavvio dell'hub. Dalle un nome con **Rinomina** perché l'avviso la indichi |
 
 Cosa controllare dipende da come Cora legge il dispositivo.
 
@@ -146,10 +147,10 @@ Cora Mobile non ha un pulsante Rinvia su un avviso attivo. Rinvia è sullo scher
 
 ## Chiudere un avviso {#clearing-an-alert}
 
-Un avviso si chiude da solo quando la lettura torna nell'intervallo. Non c'è niente da archiviare. Quando succede ricevi una notifica, per esempio *"Vasca Display: alcalinità tornata nella norma"*. Se il problema ritorna più avanti, ricevi un nuovo avviso.
+Un avviso si chiude da solo quando la lettura è tornata nell'intervallo con un piccolo margine, per esempio 0,05 per il pH o 0,2 °C (0,36 °F) per la temperatura. Così una lettura ferma sul limite non fa scattare e chiudere l'avviso a ripetizione. Non c'è niente da archiviare. Quando succede ricevi una notifica, per esempio *"Vasca Display: alcalinità tornata nella norma"*. Se il problema ritorna più avanti, ricevi un nuovo avviso.
 
-:::note Anche i picchi brevi fanno scattare avvisi
-Basta una lettura fuori intervallo per far scattare un avviso, quindi una sonda che ha un picco ne fa scattare uno. Se una fonte non è affidabile, ricalibrala o fai seguire al parametro una fonte diversa. Non allargare la soglia.
+:::note Un singolo picco resta in silenzio
+Un dispositivo che invia dati di continuo ha bisogno di due letture di fila fuori intervallo prima che scatti un nuovo avviso, quindi un singolo picco viene ignorato. Una sonda che continua ad avere picchi ne farà scattare uno comunque. Se una fonte non è affidabile, ricalibrala o fai seguire al parametro una fonte diversa. Non allargare la soglia.
 :::
 
 A volte la lettura è sbagliata e la vasca sta bene, per esempio quando una sonda va calibrata. In quel caso sistema la fonte. Se allarghi una soglia per zittire una sonda difettosa, perderai anche il prossimo problema vero.

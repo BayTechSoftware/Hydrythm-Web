@@ -2,7 +2,7 @@
 title: Słownik
 description: Co Cora rozumie przez akwarium, źródło, widżet, próg, Główne Cora Max, tryb karmienia, scenę i inne słowa, które zobaczysz w Cora Mobile i na Cora Max.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 5
 ---
 
@@ -23,7 +23,7 @@ AquaWiz KH Controller, tester alkaliczności. Cora odczytuje go przez własną c
 
 ## Automatyzacja {#automation}
 
-Reguła, która działa sama, na przykład „jeśli temperatura przekroczy 27, włącz wentylator”. Każda reguła ma [wyzwalacz](#trigger), opcjonalne [warunki](#condition) i jedną albo więcej akcji. Znajdziesz je w Cora Mobile w **Ustawienia → Automatyzacje**. Zobacz [Automatyzacje i sceny](/help/mobile-automation).
+Reguła, która działa sama, na przykład „jeśli temperatura przekroczy 27, włącz wentylator”. Każda reguła ma [wyzwalacz](#trigger), opcjonalne [warunki](#condition) i jedną albo więcej akcji. Znajdziesz je w Cora Mobile w **Ustawienia → Automatyzacje** i na Cora Max w **Ustawienia → Automatyzacje**. Zobacz [Automatyzacje i sceny](/help/mobile-automation).
 
 
 ## Blokada rodzicielska {#child-lock}
@@ -37,6 +37,7 @@ Część Cory, którą pytasz o różne rzeczy i prosisz o ich wykonanie. W Cora
 ## Cora Cloud
 
 Usługa, która utrzymuje zgodność telefonu, Cora Max i sprzętu i przechowuje Twoją historię. Potrzebują jej synchronizacja między urządzeniami i Asystent. Odczyty, które już masz, i sprzęt we własnej sieci działają bez niej.
+
 
 ## Cora Max
 
@@ -201,7 +202,7 @@ Jak zakończyło się polecenie wysłane do sprzętu. **Potwierdzono**: sprzęt 
 
 ## Wyzwalacz {#trigger}
 
-To, co budzi [automatyzację](#automation): parametr przekraczający wartość, alert, godzina dnia albo urządzenie, które przechodzi w tryb offline albo wraca. Zobacz [Automatyzacje i sceny](/help/mobile-automation).
+To, co budzi [automatyzację](#automation): parametr przekraczający wartość, alert, godzina dnia, początek karmienia albo urządzenie, które przechodzi w tryb offline albo wraca. Zobacz [Automatyzacje i sceny](/help/mobile-automation).
 
 ## Zapisany projekt {#saved-design}
 

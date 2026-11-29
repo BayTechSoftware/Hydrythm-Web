@@ -2,8 +2,8 @@
 title: Reef Buddy e informes
 description: El resumen matutino de Reef Buddy en Cora Max, tu opinión sobre los análisis, el cuidado de las sondas, los resultados de ICP, los informes de salud y el historial.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ La hora y el interruptor de lectura en voz alta se configuran en **Ajustes → A
 ![La pantalla de Reef Buddy en Cora Max, con la puntuación de salud diaria de hoy, los análisis y Desde tu último ICP](img/max-intelligence.webp "La puntuación y el resumen de hoy, los análisis y lo que cambió desde tu último ICP.")
 
 La página de Reef Buddy es la misma que en tu teléfono: un titular y un resumen, **Hoy de un vistazo**, y luego cada hallazgo (análisis, lecturas que se movieron y la observación diaria) como una tarjeta con lo que Cora vio, los números y un pequeño gráfico. La lista está a la izquierda y la tarjeta elegida a la derecha. Qué significan las puntuaciones se explica en [Reef Buddy](/help/mobile-reef-buddy).
+
+Una sonda que lleva más de 24 horas en silencio no se presenta como un valor actual. Cora lo redacta como la última lectura y hace cuánto fue, por ejemplo *última lectura hace 30 horas*.
 
 Después de registrar una prueba o añadir un resultado de ICP, la pantalla muestra **Hay lecturas nuevas desde este resumen** y un botón **Actualizar el resumen**. Tócalo para rehacer el resumen con los números nuevos. Funciona una vez al día. Después la pantalla dice *Puedes actualizar el resumen una vez al día. Próxima actualización: mañana.*
 

@@ -2,15 +2,15 @@
 title: Cora Max settings
 description: Every Cora Max setting, from rename, brightness, night dimming, speaker and wake word to child lock, language, Wi-Fi, re-pairing and factory reset.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Open settings with the **gear** at the far right of the top bar.
 
-![Settings on Cora Max, with the CORA group and one row per tank](img/max-settings.webp "The CORA group (Automations, Devices, Cora Assistant), then one row per tank.")
+![Settings on Cora Max, with the CORA group and one row per tank](img/max-settings.webp "The CORA group at the top, then one row per tank.")
 
 Settings has three groups. **CORA** holds things that apply to all the Cora devices in your household. **TANKS** has one row per tank. The last row, **Cora Max Settings**, is everything about this screen alone.
 
@@ -24,8 +24,9 @@ These apply to every Cora device on your account.
 
 | Row | Opens |
 |---|---|
-| **Automations** | Every scene for all your tanks, with a filter by tank. More in [Scenes on Cora Max](/help/max-automation) |
-| **Devices** | The equipment Cora controls, for all your tanks. Tap the pencil to rename a device. More in [Devices and device health](/help/max-devices) |
+| **Scenes** | Every scene for all your tanks, with a filter by tank. More in [Scenes on Cora Max](/help/max-automation) |
+| **Automations** | Every automation for all your tanks: triggers, conditions and steps that run on their own, with a switch for each and a **Run history**. More in [Automations on Cora Max](/help/max-rules) |
+| **Devices** | The equipment connected to Cora, for all your tanks. Tap the pencil to rename a device. More in [Devices and device health](/help/max-devices) |
 | **Cora Assistant** | Which device answers when someone says "Hey Cora." More in [Talking to Cora](/help/max-voice) |
 
 ## TANKS
@@ -51,7 +52,7 @@ Below the card are these sections.
 
 | Section | Covers |
 |---|---|
-| **DISPLAY** | **Brightness**. **Dim after** and **Dim level**: how long with no touch before the screen dims, and how dim it gets. **Night dimming**, with **From**, **To** and **Night brightness**. **Show clock** in the top bar. **Wake screen on alarm** |
+| **DISPLAY** | **Brightness**. **Dim after** and **Dim level**: how long with no touch before the screen dims, and how dim it gets. **Night dimming**, with **From**, **To** and **Night brightness**. **Show clock** in the top bar. **Animations**. **Wake screen on alarm** |
 | **SOUND & VOICE** | **Speaker** (**Internal**, **3.5 mm** or **BT**), **Alert sound** and its volume, **Spoken alerts**, **Tap sounds** (the click when you touch the screen) and **Wake word**, each on or off. More in [Talking to Cora](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Reef Buddy briefing** reads the morning briefing aloud. **Briefing time** is when it arrives, the same on every device |
 | **CHILD LOCK** | **Child lock** on or off, and **Lock after**. See [Child lock](#child-lock) below |
@@ -87,6 +88,10 @@ When you change **Language**, every phone and every Cora Max on your account swi
 ![Notification history on Cora Max, listing alarms and recoveries](img/max-notifications.webp "Alarms and their recoveries, newest first, each with its tank name.")
 
 Recoveries are logged as well as alarms. So when a parameter goes out of range and comes back, you see both halves.
+
+## Animations {#display}
+
+Under **DISPLAY**, **Animations** sets how much of Cora Max moves: **Auto**, **Full**, **Reduced** or **Off**. **Off** is the default until you choose something else, so a screen on a wall starts without motion. **Reduced** shows only short fades. **Full** moves everything. **Auto** starts at the level Cora Max measures it can manage and only ever steps down, to **Off**, if the screen struggles. While **Auto** is on, a note under the row says which level it is using right now. If Android's own *Remove animations* setting is on, nothing moves whatever you choose here, and the note says so. Like the rest of Cora Max Settings, it applies to this screen only.
 
 ## Child lock {#child-lock}
 

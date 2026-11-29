@@ -2,7 +2,7 @@
 title: Activité et chronologie
 description: Voyez chaque changement envoyé à votre équipement, qui ou quoi l’a demandé et s’il a marché, et lisez la chronologie de l’aquarium autour d’une date.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Activité liste chaque tentative de changer quelque chose sur votre équipement�
 
 
 Allez dans **Paramètres → Activité**. Si vous avez plusieurs aquariums, choisissez-le avec les puces d’aquarium en haut.
+
+Un remplissage minuté d’un ReefATO+ apparaît comme **Remplissage minuté**. Si Cora Max n’a pas pu confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, le détail de la ligne le dit et vous demande d’ouvrir Apex Fusion et de remettre la tête sur Auto.
 
 ![Activité dans Cora Mobile](img/mobile-activity.webp "La légende des résultats en haut, puis chaque action avec son résultat, sa cause et son trajet.")
 

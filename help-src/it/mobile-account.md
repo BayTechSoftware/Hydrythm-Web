@@ -2,7 +2,7 @@
 title: Accesso e recupero dell'account
 description: Non riesci ad accedere? Reimposta una password dimenticata, verifica o correggi il tuo indirizzo email, cambia il tuo nome ed esci da Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Parti dal caso che corrisponde a quello che vedi.
 ## Metodi di accesso {#ways-to-sign-in}
 
 Puoi accedere con **indirizzo email e password**, oppure con **Continua con Apple** o **Continua con Google**. Usa ogni volta lo stesso metodo.
+
+**Continua con Apple** c'è su iPhone e su Android. Su Android apre l'accesso di Apple in una scheda del browser, e chiudere la scheda annulla e basta. Eliminare l'account su Android revoca anche l'accesso con Apple.
 
 Se usi **Continua con Apple**, scegli **Condividi la mia email** quando Apple te lo chiede, così i risultati di laboratorio e ICP possono arrivare al tuo account Cora. Se hai già scelto di nasconderla, aggiungi il tuo indirizzo reale in [Email di laboratorio e ICP](/help/mobile-account#lab-and-icp-emails).
 

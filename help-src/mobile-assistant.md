@@ -2,7 +2,7 @@
 title: Asking Cora
 description: Use Cora Assistant by typing or talking, what it can see, what it can do for you, the data sharing switch, and memory.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-11-29
 order: 33
 group: Intelligence
 twin: max-voice
@@ -50,6 +50,11 @@ Besides answering, Cora can do things on the tank you picked. Ask in your own wo
 | Start a Trident test | *"Start a Trident test"* |
 | Dose from a DŌS head | *"Dose 5 mL from the iodine head"* |
 | Control Red Sea and Jecod equipment | *"Pause the return pump"* |
+| Switch something off for a set time | *"Turn the return pump off for 20 minutes"* |
+| Top off a ReefATO+ for a set time | *"Top off for 20 seconds"* |
+| Turn an automation or scene on or off, or stop a running scene | *"Turn off the night-light automation"* |
+| Read an AquaWiz now | *"Read my AquaWiz now"* |
+| Say a DŌS container was refilled, set its volume, or pause or resume a head's schedule | *"I just refilled the alkalinity bottle"* |
 | Remember something about your system | *"Remember that I dose two-part"* |
 
 Cora only offers what the tank has. If there's no DŌS on the tank, it can't dose.
@@ -57,6 +62,8 @@ Cora only offers what the tank has. If there's no DŌS on the tank, it can't dos
 Logging a test, a journal entry or a feeding happens when you ask for it. Anything that changes your equipment or an alert range is different: Cora tells you exactly what it's about to change and waits for your yes. It won't act on an unclear instruction. If a command might have run but Cora couldn't confirm it, it says so. Check the equipment before you ask again.
 
 Equipment control works away from home only when a Cora Max at the tank can reach the equipment. See [What works away from home](/help/mobile-multi-device#what-works-away-from-home).
+
+When Cora switches something off for a set time, it comes back on by itself after the minutes you gave, from 1 to 120. A timed top-off runs for 1 to 60 seconds, and Cora Max stops the pump when the time is up. Cora reads an AquaWiz at most once every 15 minutes. A dose you ask for counts toward that head's daily limit.
 
 
 :::warning Cora advises. You decide
@@ -109,6 +116,8 @@ The chip above the message box, **Using your tank's live data**, shows what's in
 If your controller can't be reached, the chip says **Live controller offline: using saved data**. Cora then works from the last readings it has.
 
 Cora Assistant can look back over about six months of a parameter's history. So you can ask *"Compare the last six months of my magnesium with my latest ICP."*
+
+Ask *"How are my devices doing?"* and Cora gives one summary of your equipment's status. For a Red Sea device it includes every reading and fault alarm.
 
 :::note It tells you how old the data is
 Cora reports the age of the readings it uses. If your latest alkalinity reading is four days old, the answer says so and doesn't pass it off as current.

@@ -2,7 +2,7 @@
 title: Partenaires connectés
 description: Laissez une société d’entretien consulter un aquarium avec un code à usage unique, choisissez ce qu’elle voit et si elle enregistre des interventions, et déconnectez-la.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Une trace ne coche aucune tâche d’[Entretien](/help/mobile-maintenance). C’
 
 Dans le [journal](/help/mobile-journal), une entrée d’une société porte une petite icône d’immeuble et **De la part de** suivi du nom de la société. Si la société n’a pas de nom enregistré, on lit « De la part d’une société de service connectée ». Une entrée pour une intervention non réalisée porte une pastille **Non effectuée**.
 
-Touchez-en une pour ouvrir **Entrée du journal**. Elle montre le titre, de qui elle vient, « Réalisée le » avec la date, « Équipement » avec l’élément et ses détails, et **Notes**. Le texte est celui de la société, affiché tel quel et jamais traduit. Vous ne pouvez pas le modifier : l’écran dit « Rédigée par la société, donc non modifiable. Pour la retirer, faites-la glisser dans votre journal. » Supprimez-la comme n’importe quelle entrée. Si vous en supprimez une, la société ne peut pas la rétablir en la renvoyant. La société peut aussi retirer une entrée qu’elle a consignée par erreur.
+Touchez-en une pour ouvrir **Entrée du journal**. Elle montre le titre, de qui elle vient, « Réalisée le » avec la date, « Équipement » avec l’élément et ses détails, et **Notes**. Le texte est celui de la société, affiché tel quel et jamais traduit. Vous ne pouvez pas le modifier : l’écran dit « Rédigée par la société. Vous pouvez la supprimer, mais pas la modifier. Pour la supprimer, faites-la glisser dans votre journal. » Supprimez-la comme n’importe quelle entrée. Si vous en supprimez une, la société ne peut pas la rétablir en la renvoyant. La société peut aussi retirer une entrée qu’elle a consignée par erreur.
 
 ## Autoriser une société à ajouter des tests d’eau {#add-tests}
 

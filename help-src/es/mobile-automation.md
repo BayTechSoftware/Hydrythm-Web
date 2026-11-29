@@ -1,8 +1,8 @@
 ---
 title: Automatizaciones y escenas
-description: Haz que Cora actúe sola ante una lectura, una alerta, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
+description: Haz que Cora actúe sola ante una lectura, una alerta, una alimentación, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -37,12 +37,28 @@ Añade uno o más disparadores en **Cuando: cualquier detonante**. Cualquiera de
 | Disparador | Se activa cuando |
 |---|---|
 | **Cuando un parámetro cambia** | Un parámetro pasa de un valor que tú fijas. Elige la **Dirección**: **Subida**, **Bajada** o **Cualquier cambio** |
-| **Cuando se activa una alerta** | Una alerta queda **Activada**, **Resuelta**, o cualquiera de las dos. Puedes limitarlo a alertas de **Umbral** o de **Tasa de cambio**. |
+| **Cuando se activa una alerta** | Una alerta queda **Activada**, **Resuelta**, o cualquiera de las dos. Elige qué alerta en **Tipo de alerta**, como muestra la lista siguiente |
 | **A una hora del día** | Una hora del día, en tu propia zona horaria |
-| **Cuando un dispositivo se desconecta** | Tu Cora Max queda **Sin conexión**, vuelve a estar **En línea**, o cualquiera de las dos |
+| **Cuando un dispositivo se desconecta** | Un dispositivo Cora (por ejemplo tu Cora Max) queda **Sin conexión**, vuelve a estar **En línea**, o cualquiera de las dos |
+| **Cuando empieza una alimentación** | Empieza una alimentación en el acuario. Elige **Alimentación de**: **Cualquier alimentación**, **Ciclo de alimentación Neptune Apex**, **Alimentación de bomba Jecod** o **Una alimentación iniciada por Cora** (desde Cora Mobile, una automatización o Cora Assistant). Úsalo para apagar una bomba o un skimmer en cada alimentación |
+
+Con **Cuando se activa una alerta**, **Tipo de alerta** ofrece:
+
+- **Cualquier alerta**, **Fuga**, **Umbral** y **Tasa de cambio**
+- **Un dispositivo deja de informar**: un dispositivo se quedó callado. Elige el tipo de dispositivo, por ejemplo Neptune Apex, Red Sea o AquaWiz. Usa la misma alerta de *dejó de informar* que en [Alertas](/help/mobile-alerts#stopped-reporting), así que la espera antes de que salte es tu propio ajuste de alertas
+- **Cualquier problema de un dispositivo**, o **Un problema concreto de un dispositivo** y después el que quieras, de la lista de más abajo
+- **Una alerta sobre una lectura**, para una sola lectura que eliges
+
+Los problemas de dispositivo que puedes elegir:
+
+- **Fallo del Trident** y **Fallo del Trident NP**
+- **Cabezal DŌS en espera**, **Dosis DŌS omitida**, **Fallo de dosificación DŌS** y **Cambio de agua DŌS: entrada y salida desfasadas**
+- Un fallo de una bomba de circulación Jecod
+- **Fallo de la bomba AquaWiz**, **Nivel de agua AquaWiz**, **Sonda de pH AquaWiz averiada** y **Sonda de pH AquaWiz al final de su vida útil**
+- **Fallo del ReefATO+**, **Fallo del ReefMat**, **Fallo del ReefDose** y **Fallo del ReefRun**
 
 :::tip Entérate cuando tu Cora Max se desconecta
-Una regla con **Cuando un dispositivo se desconecta** y **Notificarme** te avisa cuando el Cora Max que lee tus equipos se queda sin corriente o sin Wi-Fi.
+Una regla con **Cuando un dispositivo se desconecta** y **Enviarme una notificación** te avisa cuando el Cora Max que lee tus equipos se queda sin corriente o sin Wi-Fi. Para los equipos de otra marca, usa **Cuando se activa una alerta** y después **Un dispositivo deja de informar**.
 :::
 
 ## Condiciones {#conditions}
@@ -53,6 +69,8 @@ Las condiciones deciden si se ejecutan las acciones. Toca **Agregar condición**
 - **Parámetro dentro / fuera de un rango**
 - **Alerta activa**
 - **La toma está encendida / apagada**, para una toma del Apex
+- **El dispositivo está en línea / sin conexión**: elige el **Tipo de dispositivo**, **Dispositivo Cora** u **Otra marca en un acuario**, y después el dispositivo
+- **El dispositivo funciona, rellena, está en alimentación, en pausa o en un modo**: elige un **Dispositivo y estado** y después si está o no en ese estado. Los estados son **En marcha**, **Rellenando**, **Modo alimentación activo** y **En pausa**, cada uno con su contrario. Un dispositivo que no ha informado hace poco cuenta como desconocido, y entonces la condición no se cumple. Si ningún dispositivo del acuario informa de lo que hace, la lista dice *Ningún dispositivo de este acuario informa todavía de lo que está haciendo.*
 - **Hora del día**, una franja como de 22:00 a 06:00
 - **Cómo fue un paso anterior**, que comprueba si un paso anterior salió **Correcto** u **Omitido**. Úsala para "prueba esto y, si no funciona, haz esto otro"
 
@@ -61,6 +79,8 @@ Con varias condiciones, pon **Coincidir** en **Todas (Y)** o **Cualquiera (O)**.
 ## Ramas y comprobaciones por paso {#branches}
 
 Una automatización puede hacer cosas distintas en casos distintos. Su primer bloque es **Si**. Toca **O si** para añadir otro caso, o añade un bloque **Si no** para todo lo demás. Cora ejecuta el primer bloque cuyas condiciones se cumplen.
+
+Cuando un bloque deba ejecutarse siempre, elige **Siempre**: *Sin condición: las acciones se ejecutan cada vez que se activa el disparador.* Si añades un **O si** después, vuelve a ser un **Si**.
 
 También puedes condicionar una sola acción. Toca **Solo si…** en ese paso y dale su propia condición. Sin condición, el paso siempre se ejecuta.
 
@@ -77,20 +97,30 @@ Una acción que necesita un equipo solo aparece en un acuario que tiene ese equi
 | Acción | Qué hace |
 |---|---|
 | **Controlar equipo del Apex** | Enciende o apaga una toma |
-| **Ejecutar ciclo de alimentación del Apex** | Empieza una alimentación. El Apex la termina con su propio temporizador |
-| **Ejecutar una prueba del Trident** | Lanza una prueba. Cada ejecución gasta reactivo |
-| **Dosificar un cabezal DŌS** | Da una dosis medida con un cabezal DŌS |
-| **Controlar un equipo Red Sea** | Maneja una unidad ReefBeat |
+| **Iniciar o terminar un ciclo de alimentación Apex** | **Iniciar el ciclo de alimentación**, o **Terminar ahora el ciclo de alimentación**. El Apex lleva el temporizador de la alimentación y se reanuda solo |
+| **Iniciar una prueba Trident** | Lanza una prueba. Cada ejecución gasta reactivo |
+| **Dosificar con un cabezal DŌS** | Da una dosis medida con un cabezal DŌS, pausa o reanuda su horario, o fija el volumen de su recipiente |
+| **Controlar un equipo Red Sea** | Maneja una unidad ReefBeat. Mira la lista de más abajo |
 | **Controlar una bomba de circulación** | Ajusta el caudal, el modo de olas o la potencia de una bomba Jecod, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación |
-| **Notificarme** | Te envía una notificación push con tu propio **Título** y **Mensaje** |
+| **Leer el AquaWiz ahora** | Pide una lectura nueva al AquaWiz KH Controller. Como máximo una vez cada 15 minutos por AquaWiz. Una regla que se ejecuta antes se salta la lectura |
+| **Iniciar Cora Assistant** | Inicia una sesión de voz en cada Cora Max de este acuario, o en uno. Solo se ofrece en un acuario que tiene un Cora Max. El Cora Max la inicia solo si la petición tiene menos de 2 minutos |
+| **Enviarme una notificación** | Te envía una notificación push con tu propio **Título** y **Mensaje** |
 | **Esperar antes del siguiente paso** | Hace una pausa antes de seguir |
 | **Ejecutar una escena** | Ejecuta una escena desde dentro de esta regla |
-| **Gestionar una automatización** | Activa o desactiva otra regla |
+| **Activar o desactivar una automatización o una escena** | Activa o desactiva otra regla o escena |
 | **Crear una tarea de mantenimiento** | Pone una tarea en la lista de [mantenimiento](/help/mobile-maintenance) del acuario, por ejemplo cambiar el medio del depurador de CO2 cuando el pH baja de un valor |
+
+**Qué puede hacer un paso de Red Sea.** Solo aparece lo que tienen los dispositivos de tu acuario:
+
+- **ReefDose:** **dosificar ahora**, **configurar dosis diaria**, **horario activado/desactivado**, **configurar volumen de la botella**, **restablecer el cabezal** (una regla lo hace como máximo una vez cada 30 minutos).
+- **ReefRun:** **bomba encendida/apagada**, **configurar velocidad de la bomba** (del 5 al 100 %), **control por sensor**, **sobreespumado y vaso lleno**, **restablecer la bomba tras un fallo** y **anular la parada de emergencia** (reinicia la bomba, y una regla la anula como máximo una vez cada 30 minutos).
+- **ReefMat:** **avanzar el rollo**, **avance automático**, **reanudar tras un atasco**, **sensor limpiado**, **avance programado**. Una regla reanuda el ReefMat como máximo una vez cada 30 minutos.
+- **ReefATO+:** **ATO: iniciar un llenado manual**, **detener el llenado**, **llenado automático**, **configurar volumen del depósito**, **borrar fallo / reanudar** y **rellenar durante un tiempo elegido** (de 1 a 60 segundos; Cora Max detiene la bomba al terminar el tiempo).
+
 
 
 :::warning Una dosis no se puede deshacer, y tiene un límite
-Una dosis no se puede sacar del acuario. Una regla solo puede dosificar con un cabezal que se haya medido con **Medir para dosificar** en un Cora Max. La dosis la ejecuta un Cora Max del acuario. La dosificación desde reglas tiene un máximo de **10 mL por cabezal al día**, esté como esté escrita la regla.
+Una dosis no se puede sacar del acuario. Una regla solo puede dosificar con un cabezal que se haya medido con **Medir para dosificar** en un Cora Max. La dosis la ejecuta un Cora Max del acuario. Cada cabezal tiene su propio límite diario para reglas, escenas y Cora Assistant: el **Límite diario para automatizaciones y el asistente** en un cabezal Neptune DŌS (10 mL al día si no lo cambias en los ajustes del cabezal) y la **Dosis diaria máxima** en un cabezal ReefDose. El editor muestra el límite al añadir el paso, y un paso que lo superaría se rechaza al ejecutarse. Nadie está ahí para confirmarlo.
 :::
 
 :::note Qué hace Crear una tarea de mantenimiento
@@ -113,9 +143,9 @@ Una escena puede llamar a otra escena, hasta 3 niveles. Cora no ejecuta una esce
 
 Después de que una escena se ejecuta, ves qué ha pasado paso a paso, incluido lo que haya fallado o no se haya ejecutado.
 
-## Escenas creadas en Cora Max {#scenes-on-cora-max}
+## Escenas y automatizaciones creadas en Cora Max {#scenes-on-cora-max}
 
-También puedes crear y editar escenas en un Cora Max. Es el mismo conjunto de escenas, compartido en toda la cuenta. Un Cora Max más antiguo todavía puede ejecutar una escena creada en el teléfono. Editar en el dispositivo es más reciente, así que un Cora Max antiguo puede mostrar una escena sin dejarte cambiarla. En ese caso, edítala desde el teléfono.
+También puedes crear y editar escenas y automatizaciones en un Cora Max. En Cora Max, **Ajustes → Escenas** es la lista de escenas y **Ajustes → Automatizaciones** es la lista de automatizaciones, cada una con un interruptor, un editor y un **Historial de ejecuciones**. Son las mismas escenas y automatizaciones que en tu teléfono, compartidas en toda la cuenta. Un Cora Max más antiguo todavía puede ejecutar una escena creada en el teléfono. Editar en el dispositivo es más reciente, así que un Cora Max antiguo puede mostrar una escena sin dejarte cambiarla. En ese caso, edítala desde el teléfono. Más información en [Escenas en Cora Max](/help/max-automation) y [Automatizaciones en Cora Max](/help/max-rules).
 
 ## Desactivar una regla {#turning-a-rule-off}
 
@@ -123,6 +153,6 @@ Cada regla tiene un interruptor para activarla. Desactivar una regla conserva su
 
 ## Ver qué hizo una regla {#seeing-what-a-rule-did}
 
-Cada acción que hace una regla queda registrada con **Regla de automatización** como origen. La encontrarás en [Actividad](/help/mobile-activity).
+Cada acción que hace una regla queda registrada con **Regla de automatización** como origen. La encontrarás en [Actividad](/help/mobile-activity). En Cora Max, el **Historial de ejecuciones** de cada automatización lista sus ejecuciones y cuántos pasos funcionaron, fallaron o se omitieron. Consulta [Automatizaciones en Cora Max](/help/max-rules#run-history).
 
 Un paso que falla o que tendría que esperar no se queda pendiente. Caduca al instante, la ejecución se registra como fallida y recibes una notificación que nombra la automatización, el paso y el motivo. Un paso falla, por ejemplo, si su dispositivo está sin conexión, si ningún Cora Max puede ejecutarlo, si el dispositivo lo rechaza o no responde, o si un calentador o enfriador se acaba de conmutar. Por un paso en un acuario eliminado no recibes notificaciones.

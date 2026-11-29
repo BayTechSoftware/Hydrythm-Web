@@ -2,7 +2,7 @@
 title: Mapowanie parametrów i sondy
 description: Zobacz odczyty każdego urządzenia na jednej liście, wybierz parametr, jako który się pokazują, i urządzenie, które je zasila, oraz zapisuj kalibrację i czyszczenie sond.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ Alarm czujnika wycieku zależy od jego własnej nazwy, więc jego wiersz mówi *
 Urządzenie czekające na aktualizację oprogramowania mówi *Zmiany tutaj zaczną działać po aktualizacji oprogramowania tego urządzenia.* Twój wybór jest zapisany i zadziała po zainstalowaniu aktualizacji.
 :::
 
+
 ## Wybór, jako co pokazuje się odczyt {#shows-as}
 
 Aby zmienić, jako co pokazuje się odczyt:
@@ -82,6 +83,8 @@ Użyj **Nowy parametr…**, gdy odczyt nie powinien się mieszać z innym o tej 
 ![Okno Nowy parametr](img/mobile-probes-new-parameter.webp "Nowy parametr: odczyt dostaje własny parametr, z jednostką pochodzącą z urządzenia.")
 
 Odczyt zasila teraz nowy parametr. Nazwa zachowuje wpisaną pisownię. Jeśli wpiszesz nazwę parametru, który już masz, odczyt do niego dołączy, a jego nazwa się nie zmieni. Żaden zakres alertów nie jest kopiowany z innego parametru.
+
+Nowy parametr pojawia się od razu, gdy dodajesz widżet do panelu, więc możesz go wybrać bez czekania.
 
 ## Testy i wyniki laboratoryjne {#tests-and-lab-results}
 

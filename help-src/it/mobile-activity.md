@@ -2,7 +2,7 @@
 title: Attività e cronologia
 description: Guarda ogni modifica inviata alla tua attrezzatura, chi o cosa l'ha chiesta e se ha funzionato, e leggi la cronologia della vasca intorno a una data.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Attività elenca ogni tentativo di cambiare qualcosa sulla tua attrezzatura: acc
 
 
 Vai in **Impostazioni → Attività**. Se hai più di una vasca, sceglila con le etichette delle vasche in alto.
+
+Un rabbocco a tempo di un ReefATO+ compare come **Rabbocco a tempo**. Se Cora Max non è riuscito a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, il dettaglio della riga lo dice e ti chiede di aprire Apex Fusion e rimettere la testa su Auto.
 
 ![Attività in Cora Mobile](img/mobile-activity.webp "La legenda degli esiti in alto, poi ogni azione con il suo esito, l'origine e il percorso.")
 

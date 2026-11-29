@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -181,6 +182,7 @@
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: The Reef Buddy screen on Cora Max, with today&#x27;s daily health score, the insights and Since your last ICP"><img src="/help/img/max-intelligence.webp" alt="The Reef Buddy screen on Cora Max, with today&#x27;s daily health score, the insights and Since your last ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Today's score and summary, the insights, and what moved since your last ICP.</figcaption></figure>
 <p>The Reef Buddy page is the same as on your phone: a headline and summary, <strong>Today at a glance</strong>, then every finding (insights, readings that moved and the daily observation) as one card with what Cora saw, the numbers and a small chart. The list is on the left and the chosen card on the right. What the scores mean is explained in <a href="/help/mobile-reef-buddy">Reef Buddy</a>.</p>
+<p>A probe that has been silent for more than 24 hours isn't briefed as a current value. Cora words it as the last reading and how long ago it was, such as <em>last reading 30 hours ago</em>.</p>
 <p>After you log a test or add an ICP result, the screen shows <strong>New readings since this briefing</strong> and an <strong>Update briefing</strong> button. Tap it to redo the briefing with the new numbers. It works once a day. After that the screen says <em>You can update the briefing once a day. Next update: tomorrow.</em></p>
 <h3 id="acting-on-an-insight">Acting on an insight</h3>
 <p>Tap a card in the list to open it on the right.</p>
@@ -207,7 +209,7 @@
 <p>On a new tank that's cycling, you can take readings here. <strong>Log a test</strong> on the cycling screen records ammonia, nitrite and nitrate without reaching for your phone.</p>
 <p>An <strong>issue</strong> journey is view only at the wall. Starting one, completing a step, recording an outcome, and resolving or dismissing it all happen on your phone. More about this in <a href="/help/mobile-journeys">Guided journeys</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-activity"><span>Previous</span><b>Activity on Cora Max</b></a><a class="pn-n" href="/help/max-voice"><span>Next</span><b>Talking to Cora</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-24.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -598,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

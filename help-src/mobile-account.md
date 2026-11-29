@@ -2,7 +2,7 @@
 title: Signing in and account recovery
 description: Can't sign in? Reset a forgotten password, verify or fix your email address, change your name, and sign out of Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Start with the one that matches what you see.
 ## Ways to sign in {#ways-to-sign-in}
 
 You can sign in with an **email address and password**, or with **Continue with Apple** or **Continue with Google**. Use the same method every time.
+
+**Continue with Apple** is on iPhone and on Android. On Android it opens Apple's sign-in in a browser tab, and closing the tab just cancels. Deleting your account on Android also revokes the Apple sign-in.
 
 If you use **Continue with Apple**, choose **Share My Email** when Apple asks, so lab and ICP results can reach your Cora account. If you already chose to hide it, add your real address under [Lab and ICP emails](/help/mobile-account#lab-and-icp-emails).
 

@@ -2,15 +2,15 @@
 title: Cora Max ayarları
 description: Yeniden adlandırma, parlaklık, gece karartması ve uyandırma sözcüğünden çocuk kilidine, dile, Wi-Fi'ye ve fabrika ayarlarına sıfırlamaya kadar her Cora Max ayarı.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Ayarları üst çubuğun en sağındaki **dişliyle** açın.
 
-![Cora Max'te Ayarlar: CORA grubu ve her akvaryum için bir satır](img/max-settings.webp "CORA grubu (Otomasyonlar, Cihazlar, Cora Assistant), ardından her akvaryum için bir satır.")
+![Cora Max'te Ayarlar: CORA grubu ve her akvaryum için bir satır](img/max-settings.webp "En üstte CORA grubu, ardından her akvaryum için bir satır.")
 
 Ayarlarda üç grup vardır. **CORA**, evinizdeki tüm Cora cihazları için geçerli olan şeyleri tutar. **AKVARYUMLAR**'da her akvaryum için bir satır vardır. Son satır, **Cora Max Ayarları**, yalnızca bu ekranla ilgili her şeydir.
 
@@ -24,8 +24,9 @@ Bunlar hesabınızdaki her Cora cihazı için geçerlidir.
 
 | Satır | Ne açılır |
 |---|---|
-| **Otomasyonlar** | Tüm akvaryumlarınızın her sahnesi, akvaryuma göre bir filtreyle. Ayrıntılar [Cora Max'te sahneler](/help/max-automation) sayfasında |
-| **Cihazlar** | Cora'nın tüm akvaryumlarınız için kontrol ettiği ekipman. Bir cihazın adını değiştirmek için kaleme dokunun. Ayrıntılar [Cihazlar ve cihaz sağlığı](/help/max-devices) sayfasında |
+| **Sahneler** | Tüm akvaryumlarınızın her sahnesi, akvaryuma göre bir filtreyle. Ayrıntılar [Cora Max'te sahneler](/help/max-automation) sayfasında |
+| **Otomasyonlar** | Tüm akvaryumlarınızın her otomasyonu: kendiliğinden çalışan tetikleyiciler, koşullar ve adımlar; her birinin bir anahtarı ve bir **Çalışma geçmişi** vardır. Ayrıntılar [Cora Max'te otomasyonlar](/help/max-rules) sayfasında |
+| **Cihazlar** | Cora'ya bağlı ekipman, tüm akvaryumlarınız için. Bir cihazın adını değiştirmek için kaleme dokunun. Ayrıntılar [Cihazlar ve cihaz sağlığı](/help/max-devices) sayfasında |
 | **Cora Assistant** | Biri "Hey Cora" dediğinde hangi cihazın yanıt vereceği. Ayrıntılar [Cora ile konuşma](/help/max-voice) sayfasında |
 
 ## AKVARYUMLAR
@@ -51,7 +52,7 @@ Kartın altında şu bölümler vardır.
 
 | Bölüm | Kapsadıkları |
 |---|---|
-| **EKRAN** | **Parlaklık**. **Şu kadar süre sonra karart** ve **Karartma seviyesi**: dokunulmadan ne kadar süre sonra ekranın kararacağı ve ne kadar kararacağı. **Başlangıç**, **Bitiş** ve **Gece parlaklığı** ile **Gece karartması**. Üst çubukta **Saati göster**. **Alarmda ekranı uyandır** |
+| **EKRAN** | **Parlaklık**. **Şu kadar süre sonra karart** ve **Karartma seviyesi**: dokunulmadan ne kadar süre sonra ekranın kararacağı ve ne kadar kararacağı. **Başlangıç**, **Bitiş** ve **Gece parlaklığı** ile **Gece karartması**. Üst çubukta **Saati göster**. **Animasyonlar**. **Alarmda ekranı uyandır** |
 | **SES VE KONUŞMA** | **Hoparlör** (**Dahili**, **3.5 mm** ya da **BT**), **Uyarı sesi** ve ses düzeyi, **Sesli uyarılar**, **Dokunma sesleri** (ekrana dokunduğunuzda duyulan tık sesi) ve **Uyandırma sözcüğü**, her biri açık ya da kapalı. Ayrıntılar [Cora ile konuşma](/help/max-voice#sound-and-wake-word-settings) sayfasında |
 | **REEF BUDDY** | **Reef Buddy özeti** sabah özetini yüksek sesle okur. **Özet saati**, her cihazda aynı olmak üzere ne zaman geleceğidir |
 | **ÇOCUK KİLİDİ** | Açık ya da kapalı **Çocuk kilidi** ve **Şu kadar süre sonra kilitle**. Aşağıdaki [Çocuk kilidi](#child-lock) bölümüne bakın |
@@ -87,6 +88,10 @@ Ekran karardığında ilk dokunuşunuz yalnızca onu uyandırır. Hiçbir şeye 
 ![Cora Max'te alarmları ve düzelmeleri listeleyen Bildirim geçmişi](img/max-notifications.webp "Alarmlar ve düzelmeleri, en yeni en üstte, her biri akvaryum adıyla.")
 
 Alarmların yanı sıra düzelmeler de kaydedilir. Böylece bir parametre aralık dışına çıkıp geri döndüğünde iki yarısını da görürsünüz.
+
+## Animasyonlar {#display}
+
+**EKRAN** altında **Animasyonlar**, Cora Max'in ne kadar hareket edeceğini ayarlar: **Otomatik**, **Tam**, **Azaltılmış** ya da **Kapalı**. Başka bir şey seçene kadar varsayılan **Kapalı**'dır, bu yüzden duvardaki bir ekran hareketsiz başlar. **Azaltılmış** yalnızca kısa geçişler gösterir. **Tam** her şeyi hareket ettirir. **Otomatik**, Cora Max'in kaldırabildiğini ölçtüğü seviyeyle başlar ve ekran zorlanırsa yalnızca aşağı iner, **Kapalı**'ya kadar. **Otomatik** açıkken satırın altındaki bir not şu anda hangi seviyeyi kullandığını söyler. Android'in kendi *Animasyonları kaldır* ayarı açıksa, burada ne seçerseniz seçin hiçbir şey hareket etmez ve not bunu söyler. Cora Max Ayarları'nın geri kalanı gibi yalnızca bu ekran için geçerlidir.
 
 ## Çocuk kilidi {#child-lock}
 

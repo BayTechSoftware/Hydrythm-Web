@@ -1,45 +1,64 @@
 ---
 title: Scènes sur Cora Max
-description: Créez, lancez, modifiez et supprimez des scènes sur Cora Max, depuis Paramètres → Automatisations ou une tuile de scène sur le tableau de bord.
+description: Créez, lancez, modifiez et supprimez des scènes sur Cora Max, depuis Paramètres, Scènes ou une tuile de scène du tableau de bord, avec tous les types d’étapes.
 section: Cora Max
-reviewed: 2026-11-01
+reviewed: 2026-11-29
 order: 9
 group: Alerts and automation
 twin: mobile-automation
 ---
 
-Une **scène** est un ensemble enregistré d’actions sur l’équipement qui s’exécutent ensemble, soit pendant une durée fixe, soit jusqu’à ce que vous l’arrêtiez. Vous pouvez créer, lancer et modifier des scènes sur Cora Max. Les scènes créées sur votre téléphone et sur Cora Max sont les mêmes scènes. Les règles d’automatisation (du type « quand ceci arrive, fais cela ») se configurent sur votre téléphone. Plus de détails dans [Scènes et automatisations](/help/mobile-automation).
+Une **scène** est un ensemble enregistré d’actions sur l’équipement qui s’exécutent ensemble, soit pendant une durée fixe, soit jusqu’à ce que vous l’arrêtiez. Vous pouvez créer, lancer et modifier des scènes sur Cora Max. Les scènes créées sur votre téléphone et sur Cora Max sont les mêmes scènes.
+
+Une scène n’a pas de déclencheur : vous la lancez vous-même, ou une automatisation la lance. Les règles du type « quand ceci arrive, fais cela » sont des **automatisations**, et vous pouvez aussi les créer sur Cora Max. Elles sont dans [Automatisations sur Cora Max](/help/max-rules). La page du téléphone couvre les deux : [Automatisations et scènes](/help/mobile-automation).
 
 ![La liste des scènes sur Cora Max, avec une puce de filtre par aquarium et un bouton Nouvelle scène](img/max-automation.webp "La liste des scènes, filtrée par aquarium. Tant qu’il n’y a aucune scène, elle l’indique et propose Nouvelle scène.")
 
-## Où trouver les scènes
+## Où trouver les scènes {#where-to-find-scenes}
 
-**Paramètres → Automatisations** ouvre **Scènes**, la liste de toutes les scènes de tous vos aquariums. Si vous avez plusieurs aquariums, il y a une puce de filtre pour chacun, plus **Tous les aquariums**.
+**Paramètres → Scènes** ouvre la liste de toutes les scènes de tous vos aquariums. Si vous avez plusieurs aquariums, il y a une puce de filtre pour chacun, plus **Tous les aquariums**. Juste en dessous se trouve **Paramètres → Automatisations**, qui est la liste des automatisations, pas des scènes.
 
-Touchez une scène pour la modifier, ou touchez **Nouvelle scène** pour en créer une. Si vous avez plusieurs aquariums et qu’aucun filtre n’est choisi, Cora Max demande **Pour quel aquarium est cette scène ?**
+Touchez une scène pour la modifier, ou touchez **Nouvelle scène** pour en créer une. Si vous avez plusieurs aquariums et qu’aucun filtre n’est choisi, Cora Max demande **Pour quel aquarium est cette scène ?**
 
-## Créer une scène
+## Créer une scène {#building-a-scene}
 
-![Un formulaire Nouvelle scène vide sur Cora Max](img/max-scene-builder.webp "Une nouvelle scène : un nom, Permanente ou Minutée, Demander avant d’exécuter, puis Ajouter une étape.")
+![Un formulaire Nouvelle scène vide sur Cora Max](img/max-scene-builder.webp "Une nouvelle scène : un nom, Permanente ou Minutée, Demander avant d’exécuter, puis Ajouter une étape.")
 
 1. Tapez un **Nom de la scène**.
-2. Touchez **Ajouter une étape** et choisissez ce que fait l’étape. Vous ne voyez que les types d’équipement de cet aquarium :
-   - **Prise Apex** : mettre une prise Neptune Apex sur **ON**, **OFF** ou **AUTO**.
-   - **Contrôler un équipement Red Sea** : par exemple **ReefDose : doser maintenant**, **ReefDose : définir la dose quotidienne**, **ReefRun : définir la vitesse de la pompe**, **ATO : démarrer un remplissage manuel** ou **ReefMat : avancer le rouleau**.
-   - **Contrôler une pompe de brassage** : régler le débit ou le mode de vague d’une pompe Jecod, l’allumer ou l’éteindre, ou **Mettre en pause pour le nourrissage**.
+2. Touchez **Ajouter une étape** et choisissez ce que fait l’étape. Vous ne voyez que les types d’équipement de cet aquarium :
+   - **Contrôler un équipement Apex** : mettre une prise Neptune Apex sur **ON**, **OFF** ou **AUTO**.
+   - **Contrôler un équipement Red Sea** : choisissez un **Appareil Red Sea** et l’**Action** à faire. Voir la liste ci-dessous.
+   - **Contrôler une pompe de brassage** : régler le débit, le mode de vague ou la fréquence d’une pompe Jecod, l’allumer ou l’éteindre, ou **Mettre en pause pour le nourrissage**. Le Cora Max de l’aquarium remet la pompe en marche à la fin du nourrissage.
+   - **Lancer ou terminer un cycle de nourrissage Apex** : choisissez le **Cycle** (Feed A, B, etc.) et **Lancer le cycle de nourrissage**, ou **Terminer le cycle de nourrissage maintenant**. L’Apex gère le minuteur de nourrissage et reprend seul.
    - **Lancer un test Trident** : alcalinité, combiné ou nutriments. Chaque test consomme du réactif.
-   - **Lancer un cycle de nourrissage Apex** : choisissez le cycle. L’Apex gère le minuteur de nourrissage et reprend seul.
+   - **Doser avec une tête DŌS** : choisissez la **Tête DŌS** et l’**Action** : **Doser maintenant** (avec une quantité), **Mettre en pause le programme de la tête**, **Reprendre le programme de la tête**, ou **Définir le volume du réservoir** (le volume actuel du réservoir, et en option sa taille).
+   - **Attendre avant l’étape suivante** : faire une pause de 60 secondes au plus. Une scène peut attendre 60 secondes au total.
+   - **M’envoyer une notification** : une notification pour vous, avec un **Titre** et un **Message** facultatifs.
+   - **Lancer Cora Assistant** : démarre une session vocale sur **Chaque Cora Max de cet aquarium** ou sur **Ce Cora Max**. Proposé uniquement sur un aquarium qui a un Cora Max, et le Cora Max ne la démarre que si la demande a moins de 2 minutes.
+   - **Lire l'AquaWiz maintenant** : demande une mesure à jour au contrôleur de KH AquaWiz, comme **Lire maintenant** sur sa page. Il lit au plus une fois toutes les 15 minutes par AquaWiz. Une scène ou une automatisation exécutée plus tôt saute la lecture.
+   - **Lancer une scène** : lancer une autre scène depuis celle-ci.
+   - **Activer ou désactiver une automatisation ou une scène** : activer ou désactiver une autre automatisation ou scène.
+   - **Créer une tâche d’entretien** : ajouter une tâche à la liste d’entretien de l’aquarium. Donnez-lui un **Nom de la tâche**, ou rendez une tâche existante due.
 3. Ajoutez d’autres étapes de la même façon. Vous pouvez les réordonner ou les retirer. Une étape que cet écran ne peut pas modifier indique **Non modifiable ici**. Modifiez-la sur votre téléphone.
-4. Choisissez combien de temps elle dure. **Minutée** tourne pendant les minutes réglées dans **Durée (minutes)**. **Permanente** tourne jusqu’à ce que vous l’arrêtiez.
+4. Choisissez combien de temps elle dure. **Minutée** tourne pendant les minutes réglées dans **Durée (minutes)**, de 1 à 1440. **Permanente** tourne jusqu’à ce que vous l’arrêtiez. Quand une scène minutée se termine, Cora remet ses prises comme elles étaient. *Seules les étapes de prise sont restaurées à la fin.*
 5. Laissez **Demander avant d’exécuter** activé, sauf si vous êtes sûr que la scène ne touche jamais à quelque chose qui mérite une vérification.
 6. Touchez **Enregistrer**.
 
+**Ce que peut faire une étape Red Sea.** Seul ce que possèdent les appareils de votre aquarium est listé :
+
+- **ReefDose :** **doser maintenant**, **définir la dose quotidienne**, **programme activé/désactivé**, **définir le volume du flacon**, **réinitialiser la tête** (une règle le fait au plus une fois toutes les 30 minutes).
+- **ReefRun :** **pompe marche/arrêt**, **définir la vitesse de la pompe** (5 à 100 %), **contrôle par capteur**, **anti-débordement et godet plein**, **réinitialiser la pompe après un défaut**, et **lever l’arrêt d’urgence** (cela redémarre la pompe, et une règle le lève au plus une fois toutes les 30 minutes).
+- **ReefMat :** **avancer le rouleau**, **avance automatique**, **reprendre après un blocage**, **capteur nettoyé**, **avance programmée**. Une règle relance le ReefMat au plus une fois toutes les 30 minutes.
+- **ReefATO+ :** **ATO : démarrer un remplissage manuel**, **arrêter le remplissage**, **remplissage automatique**, **définir le volume du réservoir**, **effacer la panne / reprendre**, et **remplir pendant une durée choisie** (1 à 60 secondes, et Cora Max arrête la pompe à la fin du temps).
+
 :::note Les doses dans une scène
-Une tête Neptune DŌS ne peut jamais être une étape de scène. Une étape **ReefDose : doser maintenant** le peut, et elle a son propre **Max par dose (ml)**. Laissez-le vide pour 10 mL. Une dose au-dessus de ce plafond est refusée, jamais réduite. Gardez **Demander avant d’exécuter** activé pour toute scène qui dose.
+Une tête Neptune DŌS est une étape de scène : utilisez **Doser avec une tête DŌS**. Une étape **ReefDose : doser maintenant** l’est aussi, et elle a son propre **Dose max (mL)**. Laissez-le vide pour 10 mL. Une dose au-dessus de ce plafond est refusée, jamais réduite.
+
+Chaque tête de dosage a aussi sa propre limite quotidienne pour les scènes, les automatisations et Cora Assistant, appliquée à l’exécution de la scène : **Limite quotidienne pour les automatisations et l’Assistant** sur une tête DŌS (10 mL par jour sauf si vous la changez dans les réglages de la tête) et **Dose quotidienne maximale** sur une tête ReefDose. Une étape qui dépasserait la limite de sa tête est refusée. Gardez **Demander avant d’exécuter** activé pour toute scène qui dose.
 :::
 
 
-## Lancer une scène
+## Lancer une scène {#running-a-scene}
 
 Les scènes apparaissent comme des tuiles sur le tableau de bord. Touchez **Lancer** pour en démarrer une.
 
@@ -49,7 +68,7 @@ Pendant qu’une scène minutée tourne, sa tuile compte à rebours jusqu’à l
 
 Lancer ou arrêter une scène passe par Cora Cloud, comme toute autre commande. Vous trouverez le résultat dans [Activité](/help/max-activity).
 
-Vous pouvez aussi lancer une scène à la voix : *« Lance la scène changement d’eau. »* Le verrouillage enfant la bloque comme toute autre commande. Sinon, utilisez la tuile, **Paramètres → Automatisations**, ou votre téléphone.
+Vous pouvez aussi lancer une scène à la voix : *« Lance la scène changement d’eau. »* Le verrouillage enfant la bloque comme toute autre commande. Sinon, utilisez la tuile, **Paramètres → Scènes**, ou votre téléphone.
 
 Si une scène refuse de se lancer ou de s’arrêter, consultez [Résolution de problèmes](/help/troubleshooting).
 
@@ -59,9 +78,9 @@ Tant que le [verrouillage enfant](/help/max-settings#child-lock) a verrouillé l
 
 Une étape qui échoue ou doit attendre ne reste pas en attente. Elle expire aussitôt, l’exécution est enregistrée comme échouée, et vous recevez une notification qui nomme l’automatisation, l’étape et la raison. Une étape échoue par exemple quand son appareil est hors ligne, qu’aucun Cora Max ne peut l’exécuter, que l’appareil la refuse ou ne répond pas, ou qu’un chauffage ou un refroidisseur vient d’être commuté. Une étape sur un aquarium retiré ne vous envoie aucune notification.
 
-## Modifier ou supprimer une scène
+## Modifier ou supprimer une scène {#editing-or-deleting-a-scene}
 
-Pour changer une scène, ouvrez-la depuis **Paramètres → Automatisations** ou faites un appui long sur sa tuile dans le tableau de bord. Changez ce qu’il faut et touchez **Enregistrer**. Pour la retirer, touchez **Supprimer la scène**. C’est irréversible.
+Pour changer une scène, ouvrez-la depuis **Paramètres → Scènes** ou faites un appui long sur sa tuile dans le tableau de bord. Changez ce qu’il faut et touchez **Enregistrer**. Pour la retirer, touchez **Supprimer la scène**. C’est irréversible.
 
 :::note Un Cora Max plus ancien peut lancer une scène mais pas la modifier
 Les anciennes versions de Cora Max affichent et lancent toujours toutes les scènes, mais ne peuvent pas en changer une. Mettez Cora Max à jour ([Mises à jour et récupération](/help/max-updates)), ou modifiez la scène sur votre téléphone.

@@ -2,7 +2,7 @@
 title: Ekran główny Cora Max
 description: Co oznaczają górny pasek, etykieta stanu, etykiety alertów, menu akwarium i panel na Cora Max oraz jak przełączać akwaria i otwierać Gniazda i karmienie.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Każdy widżet z mierzonym parametrem pokazuje **wiek** i **źródło**, tak jak
 ### Gdy ekran jest przyciemniony {#when-the-screen-is-dimmed}
 
 Po czasie **Przygaszaj po** bez dotyku ekran się przyciemnia. Pierwsze dotknięcie tylko go wybudza, więc nie naciśnie przypadkiem żadnego elementu sterowania. Dotknij ponownie, żeby korzystać z ekranu.
+
+### Trwa teraz {#running-now}
+
+Gdy coś trwa, na górnym pasku pojawia się etykieta **Trwa teraz**. Może to być tryb karmienia, scena, dawka, pobieranie aktualizacji albo kalibracja. Dotknij jej, by zobaczyć kartę z jednym wierszem na każdą trwającą rzecz i jej zegarem. Tam, gdzie Cora Max może zatrzymać taki rodzaj, wiersz ma **Zatrzymaj**, a **Otwórz stronę** prowadzi do strony urządzenia. Po **Zatrzymaj** wiersz mówi **Zatrzymano** albo **Niepotwierdzone**, jeśli urządzenie tego nie potwierdziło. Gdy trwa więcej, niż się mieści, karta kończy się wierszem **Jeszcze 2 trwa** (albo ile ich jest). Karmienie rozpoczęte poza Corą nie pokazuje etykiety.
+
+### Animacje {#animations}
+
+To, jak bardzo rusza się ekran, jest ustawieniem. Otwórz **Ustawienia → Ustawienia Cora Max** i pod **EKRAN** wybierz dla **Animacje** **Auto**, **Pełne**, **Ograniczone** albo **Wyłączone**. Cora Max, w którym nic nie ustawiono, startuje na **Wyłączone**, co odciąża jego procesor. **Ograniczone** pokazuje tylko krótkie przejścia. **Auto** startuje zgodnie z pomiarem i przechodzi na **Wyłączone** tylko wtedy, gdy ekran sobie nie radzi. Jeśli włączone jest ustawienie Androida **Usuń animacje**, nic się nie rusza, niezależnie od wyboru tutaj. Wybór dotyczy tylko tego Cora Max.
 
 ## Menu akwarium {#the-tank-menu}
 

@@ -2,7 +2,7 @@
 title: Etkinlik ve zaman çizelgesi
 description: Ekipmanınıza gönderilen her değişikliği, onu kimin ya da neyin istediğini ve çalışıp çalışmadığını görün, bir tarihin çevresinde akvaryumun zaman çizelgesini okuyun.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemeyi listele
 
 
 **Ayarlar → Etkinlik** yoluna gidin. Birden fazla akvaryumunuz varsa üstteki akvaryum çipleriyle seçin.
+
+Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadıysa satırın ayrıntısı bunu söyler ve Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı ister.
 
 ![Cora Mobile'da etkinlik](img/mobile-activity.webp "Üstte sonuç açıklaması, altında her işlem sonucu, nedeni ve yoluyla.")
 

@@ -2,7 +2,7 @@
 title: Preguntas frecuentes
 description: Respuestas breves sobre lo que necesitas, Cora Max, usar Cora fuera de casa, los equipos, las alertas, Reef Buddy, los idiomas, los planes y tus datos.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora no lo está valorando: su alerta está desactivada, no tiene rango o la lec
 ### ¿Puedo silenciar las notificaciones por la noche? {#can-i-stop-notifications-at-night}
 
 Cora Mobile no tiene horas de silencio propias. Usa el modo Concentración o No molestar de tu teléfono, y deja pasar a Cora si aún quieres las alertas urgentes. En Cora Max, **Atenuación nocturna** atenúa la pantalla por la noche, y puedes desactivar **Sonido de alerta** en **SONIDO Y VOZ**, en **Ajustes → Ajustes de Cora Max**. Más información en [Notificaciones](/help/mobile-notifications#quiet-at-night).
+
+### ¿Por qué no recibí una alerta por una sola lectura rara? {#why-no-alert-for-one-reading}
+
+Un dispositivo que informa todo el tiempo, como un controlador o una sonda, tiene que leer fuera de tu rango dos veces seguidas antes de que salte una alerta nueva, así que una lectura suelta se ignora. Una prueba registrada a mano, un resultado ICP o una lectura de AquaWiz cuentan al momento. Una alerta se resuelve cuando la lectura vuelve al rango con un pequeño margen. Más en [Alertas y umbrales](/help/mobile-alerts#what-triggers-an-alert).
 
 ### ¿Cómo silencio una alerta un tiempo sin desactivarla? {#how-do-i-silence-an-alert}
 

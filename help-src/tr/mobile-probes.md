@@ -2,7 +2,7 @@
 title: Parametre Eşlemesi ve problar
 description: Her cihazın ölçümlerini tek listede görün, her ölçümün hangi parametre olarak göründüğünü ve hangi cihazın beslediğini seçin, prob kalibrasyonunu ve temizliğini kaydedin.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ Bir sızıntı sensörünün alarmı kendi adına bağlıdır, bu yüzden satır
 Yazılım güncellemesi bekleyen bir cihazda *Buradaki değişiklikler bu cihazın yazılım güncellemesinden sonra geçerli olur.* yazar. Seçiminiz kaydedilir ve güncelleme kurulunca uygulanır.
 :::
 
+
 ## Bir ölçümün neyi göstereceğini seçme {#shows-as}
 
 Bir ölçümün neyi göstereceğini değiştirmek için:
@@ -82,6 +83,8 @@ Bir ölçüm aynı adlı bir başkasıyla karışmasın istiyorsanız **Yeni par
 ![Yeni parametre penceresi](img/mobile-probes-new-parameter.webp "Yeni parametre: Ölçüm kendi parametresini alır, birimi cihazdan gelir.")
 
 Ölçüm artık yeni parametreyi besler. Ad, yazdığınız yazımı korur. Zaten sahip olduğunuz bir parametrenin adını yazarsanız ölçüm ona katılır ve adı değişmez. Başka bir parametreden uyarı aralığı kopyalanmaz.
+
+Yeni parametre, panoya bir widget eklediğinizde hemen görünür, bu yüzden beklemeden seçebilirsiniz.
 
 ## Testler ve laboratuvar sonuçları {#tests-and-lab-results}
 

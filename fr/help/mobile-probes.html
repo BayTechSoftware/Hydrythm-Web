@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -201,6 +202,7 @@
 <ol><li>Dans <strong>Afficher cette mesure comme</strong>, faites défiler jusqu’à la fin et touchez <strong>Nouveau paramètre…</strong>.</li><li>Saisissez un <strong>Nom</strong>. Le nom de votre choix, par exemple <em>pH décantation</em> ou <em>pH 2</em>, jusqu’à 32 caractères.</li><li>Touchez <strong>Créer</strong>. <strong>Créer</strong> reste grisé tant que le nom est vide. <strong>Annuler</strong> ferme la fenêtre et ne change rien.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La fenêtre Nouveau paramètre"><img src="/help/img/mobile-probes-new-parameter.webp" alt="La fenêtre Nouveau paramètre" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Nouveau paramètre : la mesure obtient un paramètre à elle, avec l’unité de l’appareil.</figcaption></figure>
 <p>La mesure alimente maintenant le nouveau paramètre. Le nom garde l’orthographe que vous avez saisie. Si vous saisissez le nom d’un paramètre que vous avez déjà, la mesure le rejoint et son nom n’est pas modifié. Aucune plage d’alerte n’est copiée depuis un autre paramètre.</p>
+<p>Le nouveau paramètre apparaît tout de suite quand vous ajoutez un widget au tableau de bord, vous pouvez donc le choisir sans attendre.</p>
 <h2 id="tests-and-lab-results">Tests et résultats de laboratoire</h2>
 <p>Les résultats de vos propres kits de test et vos résultats d’ICP sont listés tout en bas, dans <strong>Tests et résultats de laboratoire</strong>. La section est fermée au départ, car un seul rapport d’ICP compte des dizaines d’éléments. Touchez-la pour l’ouvrir. Les résultats sont regroupés sous <strong>Résultats d’ICP</strong> et <strong>Vos résultats de tests</strong>.</p>
 <p>Chaque résultat s’associe à un paramètre comme la mesure d’un appareil. Touchez-en un pour ouvrir <strong>Afficher cette mesure comme</strong> et choisir le paramètre sous lequel il s’affiche, par exemple pour garder le pH d’un kit de test séparé de celui d’une sonde. Cora le dit dans la section : les nouveaux résultats suivent votre choix, et les anciens restent où ils sont. Un résultat de test ou d’ICP n’est jamais écarté, donc <strong>Ne pas afficher cette mesure</strong> ne lui est pas proposé.</p>
@@ -218,7 +220,7 @@
 <p>La page du paramètre indique ensuite depuis combien de temps cette sonde a été étalonnée. L’entretien des sondes fait aussi une bonne <a href="/fr/help/mobile-maintenance">tâche d’entretien</a> régulière.</p>
 <aside class="cal cal-note"><p class="cal-t">Les dates d’étalonnage expliquent les désaccords</p><p>Quand une sonde et un kit de test ne sont pas d’accord, regardez quand vous avez étalonné la sonde pour la dernière fois. C’est en général la réponse.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-schedules"><span>Précédent</span><b>Programmer l’équipement</b></a><a class="pn-n" href="/fr/help/mobile-consumables"><span>Suivant</span><b>Consommables et alertes de réapprovisionnement</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -609,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

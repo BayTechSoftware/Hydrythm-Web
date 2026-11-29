@@ -2,7 +2,7 @@
 title: ¿Cómo hago...?
 description: Una lista de tareas habituales en Cora Mobile y en Cora Max, cada una enlazada a los pasos exactos, desde crear tu cuenta hasta emparejar Cora Max o cancelar un plan.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 2
 ---
 
@@ -72,6 +72,8 @@ Elige la tarea que quieres hacer. Cada enlace abre los pasos para hacerla. Si al
 - [Posponer una alerta en Cora Max](/help/max-alerts)
 - [Arreglar notificaciones que no llegan](/help/troubleshooting#im-not-getting-notifications)
 - [Quitar una alerta que no desaparece](/help/troubleshooting#an-alert-is-not-clearing)
+- [Borrar un aviso "puede que siga dosificando"](/help/troubleshooting#head-may-still-be-dosing)
+- [Apagar una bomba durante unos minutos](/help/mobile-assistant#what-cora-can-change)
 - [Crear una automatización](/help/mobile-automation)
 - [Recibir un aviso cuando mi Cora Max se desconecta](/help/troubleshooting#my-cora-max-is-offline)
 

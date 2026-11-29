@@ -148,6 +148,7 @@
 <summary>Uyarılar ve otomasyon</summary><ul>
 <li><a href="/tr/help/max-alerts">Cora Max&#x27;te uyarılar</a></li>
 <li><a href="/tr/help/max-automation">Cora Max&#x27;te sahneler</a></li>
+<li><a href="/tr/help/max-rules">Cora Max&#x27;te otomasyonlar</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
@@ -179,6 +180,7 @@
 <ul><li><em>Şifrenizi unuttunuz.</em> <a href="/tr/help/mobile-account#forgotten-password">Şifrenizi unuttuysanız</a> bölümüne bakın.</li><li><em>Cora, adresin farklı bir giriş yöntemiyle açılmış bir hesabı olduğunu söylüyor.</em> İlk kez başka bir yolla kaydoldunuz. İlk seferde nasıl giriş yaptıysanız öyle girin: e-posta ve şifrenizle, Google ile ya da Apple ile.</li><li><em>Girdiniz ama akvaryumlarınız yok.</em> Büyük olasılıkla ikinci, boş bir hesaptasınız. Bu, diğer giriş yöntemi Apple'ın <strong>E-postamı Gizle</strong> özelliği ya da başka bir Google hesabı gibi farklı bir adres kullandığında olur. Akvaryumlarınız kaybolmadı. Çıkış yapın ve ilk seferdeki gibi giriş yapın.</li><li><em>Cora çok fazla giriş denemesi yapıldığını söylüyor.</em> Birkaç dakika bekleyin ya da şifrenizi sıfırlayıp hemen giriş yapmak için <strong>Şifrenizi mi unuttunuz?</strong>'a dokunun.</li><li><em>Cora hesabın devre dışı bırakıldığını söylüyor.</em> Mesajda yazmanız gereken bir adres yer alır. Hesabın geri açılması için kaydolduğunuz adresten o adrese e-posta gönderin.</li><li><em>Giriş hiç ilerlemiyor.</em> Önce <strong>Kabul ediyorum: Şartlar ve Koşullar ve Gizlilik Politikası</strong> kutusunu işaretleyin. Her giriş yöntemi bunu gerektirir.</li></ul>
 <h2 id="ways-to-sign-in">Giriş yöntemleri</h2>
 <p><strong>E-posta adresi ve şifreyle</strong> ya da <strong>Apple ile devam et</strong> veya <strong>Google ile devam et</strong> ile giriş yapabilirsiniz. Her seferinde aynı yöntemi kullanın.</p>
+<p><strong>Apple ile devam et</strong> iPhone'da ve Android'de vardır. Android'de Apple oturum açma sayfasını bir tarayıcı sekmesinde açar, sekmeyi kapatmak yalnızca iptal eder. Android'de hesabınızı silmek Apple girişini de iptal eder.</p>
 <p><strong>Apple ile devam et</strong>'i kullanıyorsanız, laboratuvar ve ICP sonuçları Cora hesabınıza ulaşabilsin diye Apple sorduğunda <strong>E-postamı Paylaş</strong>'ı seçin. Adresi zaten gizlemeyi seçtiyseniz gerçek adresinizi <a href="/tr/help/mobile-account#lab-and-icp-emails">Laboratuvar ve ICP e-postaları</a> altında ekleyin.</p>
 <h2 id="forgotten-password">Şifrenizi unuttuysanız</h2>
 <p>Giriş ekranında <strong>Şifrenizi mi unuttunuz?</strong>'a dokunun, e-posta adresinizi girin ve <strong>Bağlantı Gönder</strong>'e dokunun. Bağlantıyı aynı cihazda açın ve yeni bir şifre belirleyin.</p>
@@ -204,7 +206,7 @@
 <h2 id="signing-out">Çıkış yapma</h2>
 <p><strong>Ayarlar → hesabınız → Çıkış Yap</strong> bu cihazdan çıkış yapar. Hiçbir şey silinmez ve yeniden giriş yaptığınızda akvaryumlarınız, ölçümleriniz ve cihazlarınız yerli yerindedir. Çıkış yapmanın hesabınızı silmekten farkı <a href="/tr/help/mobile-data-export">Verileriniz</a> sayfasında anlatılır.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-tanks"><span>Önceki</span><b>Akvaryumlarınızı yönetme</b></a><a class="pn-n" href="/tr/help/mobile-dashboard"><span>Sonraki</span><b>Panonuzu okuma</b></a></nav>
-      <p class="stamp">Cora Max 0.28.329 ve Cora Mobile 1.4.30 için yazılmıştır. Son kontrol: 2026-10-13.</p>
+      <p class="stamp">Cora Max 0.28.346 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -595,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=1cae8be2d3').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

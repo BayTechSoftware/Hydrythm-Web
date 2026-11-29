@@ -3,7 +3,7 @@ title: Mises à jour et récupération
 description: Comment Cora Max se met à jour tout seul, la plage d’installation, le canal de mise à jour, la version, le PIN de récupération, et que faire s’il ne démarre pas.
 section: Cora Max
 reviewed: 2026-11-03
-order: 15
+order: 16
 group: Settings and account
 ---
 

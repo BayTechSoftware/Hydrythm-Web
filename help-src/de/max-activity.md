@@ -2,8 +2,8 @@
 title: Aktivität auf Cora Max
 description: Prüf auf Cora Max, ob ein Befehl deine Ausrüstung wirklich erreicht hat, wer oder was ihn ausgelöst hat und warum einer abgelehnt wurde.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückfö
 
 **Wer es ausgelöst hat.** Zum Beispiel **Auf diesem Cora getippt**, **Sprache auf diesem Cora**, **Cora-App**, **Sprache in der Cora-App**, **Automationsregel** oder **Aus der Cloud gesendet**.
 
+
 **Welchen Weg es genommen hat.** **LAN** heißt, es lief über dein eigenes Netzwerk. **ÜBER CLOUD** heißt, es lief über Cora Cloud. Hast du mehr als ein Cora Max, steht im Eintrag auch, welches es ausgeführt hat.
 
 ## Die vier Ergebnisse
@@ -35,6 +36,8 @@ Die Legende oben auf dem Bildschirm wiederholt sie.
 | **Keine Änderung** | Es war schon in dem Zustand, den du wolltest |
 
 Unter einem Eintrag **Abgelehnt** oder **Unbestätigt** sagt eine Zeile, warum, und was du prüfen solltest, bevor du es noch einmal versuchst. Zum Beispiel: *Kein Gerät hat rechtzeitig geantwortet, es KÖNNTE also trotzdem ausgeführt worden sein. Prüf die Ausrüstung, bevor du es wiederholst.*
+
+Ein zeitgesteuertes Nachfüllen einer ReefATO+ erscheint als **Zeitgesteuertes Nachfüllen**. Konnte Cora Max nicht bestätigen, dass ein DŌS-Kopf nach einer manuellen Dosierung gestoppt hat, steht das im Eintrag, mit dem Hinweis, Apex Fusion zu öffnen und den Kopf wieder auf Auto zu setzen.
 
 ## Wenn etwas nicht passiert ist
 

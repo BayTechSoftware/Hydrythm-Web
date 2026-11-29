@@ -2,8 +2,8 @@
 title: Reef Buddy ve raporlar
 description: Cora Max'te sabah Reef Buddy özeti, içgörülere geri bildirim verme, prob bakımını kaydetme, ICP sonuçları, sağlık raporları ve geçmiş grafikleri.
 section: Cora Max
-reviewed: 2026-10-24
-order: 12
+reviewed: 2026-11-29
+order: 13
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -23,6 +23,8 @@ Saati ve sesli okuma anahtarını **Ayarlar → Cora Max Ayarları → REEF BUDD
 ![Cora Max'te Reef Buddy ekranı: bugünün günlük sağlık puanı, içgörüler ve Son ICP'nizden beri](img/max-intelligence.webp "Bugünün puanı ve özeti, içgörüler ve son ICP'nizden beri değişenler.")
 
 Reef Buddy sayfası telefonunuzdakiyle aynıdır: bir başlık ve özet, **Bugün bir bakışta**, sonra her bulgu (içgörüler, değişen ölçümler ve günlük gözlem) Cora'nın ne gördüğünü, sayıları ve küçük bir grafiği içeren bir kart olarak gelir. Liste solda, seçilen kart sağdadır. Puanların ne anlama geldiği [Reef Buddy](/help/mobile-reef-buddy) sayfasında anlatılır.
+
+24 saatten uzun süredir sessiz olan bir prob, güncel bir değer olarak anlatılmaz. Cora bunu son ölçüm ve ne kadar önce olduğu olarak yazar, örneğin *son ölçüm 30 saat önce*.
 
 Bir test kaydettikten ya da bir ICP sonucu ekledikten sonra ekranda **Bu özetten sonra yeni ölçümler var.** yazısı ve bir **Özeti güncelle** düğmesi görünür. Özeti yeni sayılarla yeniden hazırlamak için ona dokunun. Günde bir kez çalışır. Sonrasında ekranda *Özeti günde bir kez güncelleyebilirsiniz. Sonraki güncelleme: yarın.* yazar.
 

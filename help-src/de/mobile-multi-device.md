@@ -2,7 +2,7 @@
 title: Mehr als ein Cora-Gerät
 description: Mit mehr als einem Cora-Gerät festlegen, welches auf deine Stimme antwortet und welches jedes Becken abfragt, und sehen, was unterwegs funktioniert.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -67,6 +67,8 @@ Das bedeutet:
 
 - **Messwerte und Historie** siehst du immer, egal wo du bist. Sie liegen ja schon in Cora Cloud.
 - **Ausrüstung steuern** kannst du auch unterwegs, also eine Steckdose schalten, eine Fütterung starten, einen Kopf dosieren oder eine Pumpe pausieren. Dafür muss ein Cora Max am Becken online sein und die Ausrüstung erreichen. Ist keins online, kommt der Befehl nicht an.
+- Jede Geräte-Zeile im Tab **Geräte** sagt, ob du das Gerät von unterwegs steuern kannst: **Fernsteuerung: bereit** oder **Fernsteuerung: nicht verfügbar** mit dem Grund, etwa dass gerade kein Cora-Gerät an diesem Becken es ausführt oder dass das Cora-Gerät, das es ausführt, sich länger nicht gemeldet hat.
+- **Befüllen** eines DŌS-Kopfes sowie sein **Pausieren** und **Fortsetzen** funktionieren auch außerhalb des Netzwerks deines Apex. Sie laufen über das Cora Max des Beckens. Die Karte sagt *„Cora Max hat zuletzt um {time} geantwortet.“* Liegt das schon länger zurück, steht dabei, dass eine jetzt gesendete Änderung warten oder abgebrochen werden könnte.
 - **Die eigenen Einstellungen eines Geräts** (nicht seine Messwerte) brauchen manchmal ein Handy im *selben* Netzwerk wie das Gerät. Ein Cora Max am Becken reicht dann nicht. Wo das so ist, steht es auf der Seite.
 
 Zwei Meldungen zeigen dir, dass ein Befehl nicht einfach geklappt hat:

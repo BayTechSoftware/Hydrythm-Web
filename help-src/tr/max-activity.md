@@ -2,8 +2,8 @@
 title: Cora Max'te etkinlik
 description: Bir komutun ekipmanınıza gerçekten ulaşıp ulaşmadığını, onu kimin ya da neyin istediğini ve neden reddedildiğini Cora Max'te kontrol edin.
 section: Cora Max
-reviewed: 2026-10-18
-order: 11
+reviewed: 2026-11-29
+order: 12
 group: Records
 twin: mobile-activity
 ---
@@ -21,6 +21,7 @@ Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile sa
 
 **İsteği ne verdi.** Örneğin **Bu Cora'da dokunuldu**, **Bu Cora'da sesle**, **Cora uygulaması**, **Cora uygulamasında sesle**, **Otomasyon kuralı** ya da **Buluttan gönderildi**.
 
+
 **Komut hangi yoldan gitti.** **LAN**, komutun kendi ağınız üzerinden gittiği anlamına gelir. **BULUT ÜZERİNDEN**, Cora Cloud üzerinden gittiği anlamına gelir. Birden fazla Cora Max'iniz varsa kayıt, komutu hangisinin uyguladığını da söyler.
 
 ## Dört sonuç
@@ -35,6 +36,8 @@ Ekranın üstündeki açıklama bunları tekrarlar.
 | **Değişiklik yok** | Ekipman zaten istediğiniz durumdaydı |
 
 **Reddedildi** ya da **Onaylanmadı** kaydının altındaki satır nedenini ve tekrar denemeden önce neyi kontrol etmeniz gerektiğini söyler. Örneğin: *Hiçbir cihaz zamanında yanıt vermedi, yani komut yine de çalışmış OLABİLİR. Tekrarlamadan önce ekipmanı kontrol edin.*
+
+Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadıysa kayıt bunu söyler ve Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı ister.
 
 ## Bir şey olmadığında
 

@@ -2,7 +2,7 @@
 title: Anmelden und Konto wiederherstellen
 description: Du kommst nicht rein? Ein vergessenes Passwort zurücksetzen, deine E-Mail-Adresse bestätigen oder korrigieren, deinen Namen ändern und dich von Cora Mobile abmelden.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -24,6 +24,8 @@ Fang mit dem Punkt an, der zu dem passt, was du siehst.
 ## So kannst du dich anmelden {#ways-to-sign-in}
 
 Du kannst dich mit **E-Mail-Adresse und Passwort** anmelden oder mit **Weiter mit Apple** oder **Weiter mit Google**. Nimm jedes Mal denselben Weg.
+
+**Weiter mit Apple** gibt es auf dem iPhone und auf Android. Auf Android öffnet es die Apple-Anmeldung in einem Browser-Tab, und das Schließen des Tabs bricht einfach ab. Löschst du dein Konto auf Android, wird auch die Apple-Anmeldung widerrufen.
 
 Nutzt du **Weiter mit Apple**, wähl **E-Mail-Adresse teilen**, wenn Apple fragt, damit Labor- und ICP-Ergebnisse dein Cora-Konto erreichen. Hast du dich schon fürs Verbergen entschieden, füg deine echte Adresse unter [Labor- und ICP-E-Mails](/help/mobile-account#lab-and-icp-emails) hinzu.
 

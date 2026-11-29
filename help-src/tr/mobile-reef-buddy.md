@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Günlük Reef Buddy özetiniz, neleri kapsadığı, ne zaman geldiği, puanların nasıl okunduğu ve bir özetin neden gelmeyebileceği.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max'in Ayarlar'ında da bir **Reef Buddy** bölümü vardır. Oradaki **Öz
 
 :::note Düşen bir Veri puanı genellikle eski ölçümler demektir
 Bir haftadır hiçbir şey test etmediyseniz Veri puanı düşer ve Kararlılık puanı daha az güvenilir olur. İkisini de yükseltmek için birkaç ölçüm kaydedin.
+
+24 saatten uzun süredir sessiz olan bir prob, güncel bir değer olarak anlatılmaz. Cora bunu son ölçüm ve ne kadar önce olduğu olarak yazar, örneğin *son ölçüm 30 saat önce*. Elle girdiğiniz bir test, test tarihini korur.
 :::
 
 ## Hangi akvaryumlar özet alır {#availability}

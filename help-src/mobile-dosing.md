@@ -2,7 +2,7 @@
 title: Dosing products and the dose calculator
 description: Check the strength of your alkalinity, calcium and magnesium products, add your own, and use the dose calculator to work out how much to add.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 28
 group: Records
 ---
@@ -70,3 +70,5 @@ When demand changes, take a closer look before drawing a conclusion. Rising alka
 If you have a connected doser, such as a Neptune DŌS or a Red Sea ReefDose, its heads show up with their own readings, including what each head has left and what it's been dosing. How to run and refill them is in [Controlling your equipment](/help/mobile-device-control), and their low-container and missed-dose alerts are in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
 An automation can also dose from a DŌS head, capped at 10 mL per head per day unless you set a daily limit for that head in its settings. See [Automations and scenes](/help/mobile-automation#actions).
+
+A ReefDose head has its own **Maximum daily dose**, 300 mL a day to start with. It limits what automations, the Assistant and voice may dose, and you can change it in the head's settings. See [ReefDose](/help/mobile-device-control#reefdose).

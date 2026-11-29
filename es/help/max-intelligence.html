@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -181,6 +182,7 @@
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: La pantalla de Reef Buddy en Cora Max, con la puntuación de salud diaria de hoy, los análisis y Desde tu último ICP"><img src="/help/img/max-intelligence.webp" alt="La pantalla de Reef Buddy en Cora Max, con la puntuación de salud diaria de hoy, los análisis y Desde tu último ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La puntuación y el resumen de hoy, los análisis y lo que cambió desde tu último ICP.</figcaption></figure>
 <p>La página de Reef Buddy es la misma que en tu teléfono: un titular y un resumen, <strong>Hoy de un vistazo</strong>, y luego cada hallazgo (análisis, lecturas que se movieron y la observación diaria) como una tarjeta con lo que Cora vio, los números y un pequeño gráfico. La lista está a la izquierda y la tarjeta elegida a la derecha. Qué significan las puntuaciones se explica en <a href="/es/help/mobile-reef-buddy">Reef Buddy</a>.</p>
+<p>Una sonda que lleva más de 24 horas en silencio no se presenta como un valor actual. Cora lo redacta como la última lectura y hace cuánto fue, por ejemplo <em>última lectura hace 30 horas</em>.</p>
 <p>Después de registrar una prueba o añadir un resultado de ICP, la pantalla muestra <strong>Hay lecturas nuevas desde este resumen</strong> y un botón <strong>Actualizar el resumen</strong>. Tócalo para rehacer el resumen con los números nuevos. Funciona una vez al día. Después la pantalla dice <em>Puedes actualizar el resumen una vez al día. Próxima actualización: mañana.</em></p>
 <h3 id="actuar-ante-un-analisis">Actuar ante un análisis</h3>
 <p>Toca una tarjeta de la lista para abrirla a la derecha.</p>
@@ -207,7 +209,7 @@
 <p>En un acuario nuevo que está en ciclado, puedes anotar lecturas aquí. <strong>Registrar una prueba</strong> en la pantalla de ciclado registra amoniaco, nitrito y nitrato sin tener que tomar el teléfono.</p>
 <p>Un itinerario de <strong>problema</strong> es solo de consulta en la pantalla de pared. Empezarlo, completar un paso, anotar un resultado y resolverlo o descartarlo se hace en tu teléfono. Más información en <a href="/es/help/mobile-journeys">Itinerarios guiados</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-activity"><span>Anterior</span><b>Actividad en Cora Max</b></a><a class="pn-n" href="/es/help/max-voice"><span>Siguiente</span><b>Hablar con Cora</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-24.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -598,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

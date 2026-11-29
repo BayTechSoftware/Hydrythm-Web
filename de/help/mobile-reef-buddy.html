@@ -148,6 +148,7 @@
 <summary>Warnungen und Automatisierung</summary><ul>
 <li><a href="/de/help/max-alerts">Warnungen auf Cora Max</a></li>
 <li><a href="/de/help/max-automation">Szenen auf Cora Max</a></li>
+<li><a href="/de/help/max-rules">Automationen auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
@@ -203,7 +204,8 @@
 <h2 id="die-bewertungen-lesen">Die Bewertungen lesen</h2>
 <p><strong>Stabilität</strong> zeigt, wie gleichmäßig deine Messwerte in den letzten 30 Tagen waren. Sie misst nur die Gleichmäßigkeit. Ob die Messwerte im Bereich liegen, prüft sie nicht, ein Becken, das gleichmäßig auf dem falschen Niveau gehalten wird, kann also trotzdem gut abschneiden. Um zu sehen, wie du im Vergleich zu deinen Zielbereichen dastehst, erstelle einen <a href="/de/help/mobile-icp-health#health-reports">Gesundheitsbericht</a>. Betrachte die Stabilität als Trend, den du über die Zeit beobachtest. Vergleich sie mit deinen eigenen früheren Bewertungen und nicht mit dem Becken von jemand anderem.</p>
 <p><strong>Daten</strong> zeigt, wie viele aktuelle Informationen Cora zur Verfügung hatte. Der Wert sinkt, wenn Messwerte alt werden.</p>
-<aside class="cal cal-note"><p class="cal-t">Ein sinkender Daten-Wert heißt meist alte Messwerte</p><p>Hast du eine Woche lang nichts getestet, sinkt der Daten-Wert, und die Stabilität wird weniger verlässlich. Trag ein paar Messwerte ein, um beide wieder anzuheben.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">Ein sinkender Daten-Wert heißt meist alte Messwerte</p><p>Hast du eine Woche lang nichts getestet, sinkt der Daten-Wert, und die Stabilität wird weniger verlässlich. Trag ein paar Messwerte ein, um beide wieder anzuheben.</p>
+<p>Eine Sonde, die länger als 24 Stunden still ist, wird nicht als aktueller Wert genannt. Cora formuliert es als letzten Messwert und wie lange er her ist, etwa <em>letzter Messwert vor 30 Stunden</em>. Ein von dir erfasster Test behält sein Testdatum.</p></aside>
 <h2 id="availability">Welche Becken ein Briefing bekommen</h2>
 <p>Reef Buddy gehört zu den bezahlten Abos. Es ist auch in der 30-tägigen Testphase enthalten, die beginnt, wenn du dein Konto anlegst.</p>
 <p>Jedes Abo deckt eine feste Zahl von Becken ab: 1 in der Testphase und bei Essential, 5 bei Advanced und 20 bei Expert. Briefings gehen an die ersten Becken in der Reihenfolge unter <strong>Einstellungen → Becken neu anordnen</strong>. Um ein Becken aufzunehmen, das leer ausgeht, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.</p>
@@ -217,7 +219,7 @@
 <p>Bei einem Messwert, der sich bewegt hat, blendet nur <strong>Nicht nützlich</strong> die Karte aus (14 Tage). <strong>Schon gewusst</strong> wird nur vermerkt, und <strong>Stimmt nicht überein</strong> blendet nichts aus: Es bietet an, die falschen Messwerte auszuschließen, damit Cora sie nicht mehr zählt. Das Ausblenden gilt nur eine Weile. Besteht das Problem danach noch, kommt der Befund zurück.</p>
 <aside class="cal cal-note"><p class="cal-t">Ernste Befunde werden nie ausgeblendet</p><p>Warnungen und kritische Befunde erscheinen weiter, egal was du vorher geantwortet hast.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-activity"><span>Zurück</span><b>Aktivität und Zeitleiste</b></a><a class="pn-n" href="/de/help/mobile-assistant"><span>Weiter</span><b>Cora fragen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.329 und Cora Mobile 1.4.30. Zuletzt geprüft am 2026-10-24.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.346 und Cora Mobile 1.4.43. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -608,7 +610,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=756e00351a').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=293fbc6d9a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

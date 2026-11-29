@@ -2,12 +2,12 @@
 title: Podłączanie sprzętu
 description: Jak podłączyć do Cory urządzenie Neptune Apex, Red Sea ReefBeat, Jecod albo AquaWiz, używać go bez Cora Max i naprawić przerwane połączenie.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 12
 group: Equipment
 ---
 
-Ta strona pokazuje, jak podłączyć do Cory sprzęt każdej marki i czego potrzebuje każde połączenie. Wszystkie zaczynają się tak samo: **Urządzenia → Dodaj urządzenie**, a potem wybór marki.
+Ta strona pokazuje, jak podłączyć do Cory sprzęt każdej marki i czego potrzebuje każde połączenie. Wszystkie zaczynają się tak samo: **Urządzenia → Dodaj urządzenie**, a potem wybór **Produkty Cora** lub **Inne marki** i na końcu marki.
 
 ![Lista marek w Dodaj urządzenie](img/mobile-add-device-brands.webp "Lista marek.")
 

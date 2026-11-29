@@ -2,7 +2,7 @@
 title: Socios conectados
 description: Permite que una empresa de mantenimiento vea un acuario con un código de un solo uso, elige qué ve y si registra servicios en tu diario, y desconéctala cuando quieras.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Un registro no marca como hecha ninguna tarea de [Mantenimiento](/help/mobile-ma
 
 En el [diario](/help/mobile-journal), una entrada de una empresa lleva un pequeño icono de edificio y **De** seguido del nombre de la empresa. Si la empresa no tiene nombre registrado, dice «De una empresa de servicio conectada». Una entrada de un servicio que no se hizo lleva una etiqueta **Omitido**.
 
-Toca una para abrir **Entrada del diario**. Muestra el título, de quién es, «Realizado el» con la fecha, «Equipo» con el elemento y sus detalles, y **Notas**. El texto son las palabras de la empresa, mostradas tal cual y nunca traducidas. No puedes editarlo: la pantalla dice «Escrita por la empresa, por lo que no se puede editar. Para quitarla, desliza la entrada en tu diario.» Elimínala como cualquier entrada. Si eliminas una, la empresa no puede recuperarla volviéndola a enviar. La empresa también puede retirar una entrada que registró por error.
+Toca una para abrir **Entrada del diario**. Muestra el título, de quién es, «Realizado el» con la fecha, «Equipo» con el elemento y sus detalles, y **Notas**. El texto son las palabras de la empresa, mostradas tal cual y nunca traducidas. No puedes editarlo: la pantalla dice «Escrita por la empresa. Puedes eliminarla, pero no editarla. Para eliminarla, desliza la entrada en tu diario.» Elimínala como cualquier entrada. Si eliminas una, la empresa no puede recuperarla volviéndola a enviar. La empresa también puede retirar una entrada que registró por error.
 
 ## Dejar que una empresa añada pruebas de agua {#add-tests}
 

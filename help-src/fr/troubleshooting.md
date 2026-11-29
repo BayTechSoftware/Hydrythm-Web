@@ -2,7 +2,7 @@
 title: Résolution de problèmes
 description: Réparez une mesure périmée, un appareil hors ligne, une commande qui n’est pas passée, un Cora Max qui ne s’associe pas ou une alerte qui ne disparaît pas.
 section: Help
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 1
 ---
 
@@ -178,6 +178,16 @@ Sur votre téléphone, **Nourrir** n’apparaît que sur un aquarium équipé d�
 - *« Aucun Cora de cet aquarium ne peut joindre l’Apex, et vous n’êtes pas sur son réseau. »* Rejoignez le Wi-Fi de l’Apex, ou associez un Cora Max à l’aquarium.
 - *« L’Apex n’a pas répondu, mais il se peut qu’il soit déjà en train de nourrir. »* Vérifiez le contrôleur avant de réessayer.
 
+### « [Tête] : dose peut-être encore » {#head-may-still-be-dosing}
+
+Cora n’a pas pu confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel : elle dose peut-être encore.
+
+1. Ouvrez Apex Fusion maintenant et remettez la tête sur Auto.
+2. Cora continue d’essayer de l’arrêter. Sur Cora Max, **Essayer de l’arrêter maintenant** réessaie tout de suite.
+3. Quand la tête n’est plus sur Manual On dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** sur la bannière de la page de la tête, sur le téléphone ou sur Cora Max, et confirmez. Sur le téléphone, l’effacement passe par le Cora Max de l’aquarium : la bannière disparaît dès qu’il l’a fait. Si la demande ne peut pas être envoyée, la bannière reste. Réessayez.
+
+Quand Cora réussit à arrêter la tête, vous recevez *« [Tête] : arrêt confirmé »*.
+
 
 ## Cora Max {#cora-max}
 
@@ -204,6 +214,7 @@ Cora Mobile trouve un nouveau Cora Max en Bluetooth, puis lui donne votre Wi-Fi.
 - **Aucun aquarium trouvé** : créez d’abord un aquarium dans Cora Mobile, puis associez.
 - *« Votre téléphone n’a pas pu joindre le Cora Max sur votre Wi-Fi. »* Mettez votre téléphone et Cora Max sur le même réseau Wi-Fi. Sur iPhone, vérifiez aussi que Cora a l’accès au réseau local (**Paramètres → Accès aux appareils**). Puis touchez **Réessayer**.
 - *« Le Cora Max n’a pas accepté cette session d’association. »* Réessayer n’aidera pas. Fermez l’écran et recommencez depuis **Appareils → Ajouter un appareil → Cora**.
+- *« La configuration a duré plus de 6 minutes et a été arrêtée, la connexion Bluetooth a été coupée. Gardez l’appareil à proximité et réessayez. »* Restez près de Cora Max et touchez **Réessayer**.
 
 Pour tout autre message, touchez **Réessayer**. Toute la configuration est dans [Configurer Cora Max](/help/max-setup).
 
@@ -228,6 +239,15 @@ Vous voyez ce message en touchant **Continuer** pendant l’ajout ou la modifica
 3. Saisissez-les de nouveau et touchez **Continuer**.
 
 **Enregistrer quand même** garde ce que vous avez saisi sans que le test soit réussi. N’y recourez que si vous êtes sûr de l’identifiant. Si vous changez plus tard l’identifiant sur l’Apex, saisissez le nouveau comme décrit dans [Cora Max affiche "Mot de passe Apex"](#cora-max-shows-apex-password).
+
+### « Un autre Apex répond ici » {#another-unit-answers-here}
+
+Cora Max affiche cette carte dans **Paramètres → Paramètres Cora Max** quand un Apex différent répond à l’adresse que Cora a enregistrée pour l’aquarium. Son numéro de série n’est pas celui que Cora connaît. Cora ne lui envoie rien et continue de chercher le vôtre.
+
+- Si vous avez remplacé ou réinitialisé votre Apex, touchez **C’est mon nouvel Apex**, puis **L’utiliser**. Cora utilise le nouvel Apex dès la prochaine lecture.
+- Si ce n’est pas le vôtre, par exemple le contrôleur d’un voisin sur une adresse proche, touchez **Continuer à chercher** et vérifiez l’adresse de l’Apex sous **Connexion** sur votre téléphone.
+
+Ne choisissez le nouveau que si vous avez vraiment remplacé ou réinitialisé votre Apex. Sinon, le contrôleur d’un autre aquarium pourrait être commandé par erreur.
 
 ### Cora Max affiche "Enregistrement cloud refusé" {#cora-max-shows-cloud-save-refused}
 
@@ -259,6 +279,7 @@ Une carte portant ce titre recouvre l’écran : *Cora Max ne peut plus joindre 
 1. Touchez **Redémarrer maintenant**. Cora Max redémarre.
 2. Si ce n’est pas le bon moment, touchez **Plus tard**. La carte disparaît pendant 30 minutes et revient tant que le problème dure.
 3. Si rien ne redémarre quand vous touchez **Redémarrer maintenant**, redémarrez Cora Max en coupant puis en rétablissant son alimentation.
+
 
 ### Renommer un Cora Max sur le téléphone ne change pas ce qu’il affiche {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
@@ -296,11 +317,12 @@ Seules les versions récentes de Cora Max peuvent modifier des scènes à l’é
 
 ### Une alerte ne disparaît pas {#an-alert-is-not-clearing}
 
-Une alerte disparaît quand la mesure revient dans la plage. Si elle ne disparaît pas, il y a trois raisons probables.
+Une alerte disparaît quand la mesure est revenue dans la plage avec une petite marge. Si elle ne disparaît pas, il y a quatre raisons probables.
 
 - La mesure est vraiment hors plage. Regardez l’historique du widget.
 - La plage ne convient pas à votre aquarium. Voir [Alertes et seuils](/help/mobile-alerts).
 - La source est faussée. Une sonde qui a besoin d’être étalonnée signale un chiffre qui est réellement hors plage. Réparez la sonde et ne touchez pas à la plage.
+- La mesure est juste sur la limite. L’alerte ne disparaît que quand la mesure est revenue à l’intérieur avec une petite marge, par exemple 0,05 pour le pH ou 0,2 °C pour la température : une valeur qui reste au bord la garde ouverte.
 
 ### Une alerte continue de prévenir alors que je l’ai prise en compte {#an-alert-wont-stop-notifying-even-after-ive-acknowledged-it}
 

@@ -2,7 +2,7 @@
 title: Reading your dashboard
 description: How to read Cora's dashboard, from widgets, reading age and sources to what the colours mean and the cards that come and go.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Every dashboard starts with:
 
 - The tank name, with a small glyph next to it. Tap the name to rename the tank. That's all it does.
 - **Feed**, only on a tank with a Neptune Apex. It opens **Feed mode** with your Apex's **Feed A** to **Feed D** cycles. Your Apex decides what pauses and when it comes back, as you set it up there. While a cycle runs, the button shows which one, for example **Feed A**. Tap it and choose **Cancel feed** to end it early. Away from home, a Cora Max on the tank sends the command for you.
+- **Running now**, a small tag that shows while something is running, such as a feed mode, a scene or a dose. Tap it for a card with one row per running thing and its clock, and a **Stop** button where Cora can stop that kind of thing. Afterwards the row says **Stopped**, or **Not confirmed** if the device didn't confirm. A feed started outside Cora shows no tag.
 - The newspaper icon, which opens the latest **Reef Buddy** briefing.
 - The share icon, which makes a snapshot of the tank. See [Sharing your tank](/help/mobile-sharing).
 - The ruler, which opens **Units** for this tank. See [Your tank profile](/help/mobile-tank-profile#units).

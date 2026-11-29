@@ -3,7 +3,7 @@ title: Diario, popolazione e manutenzione
 description: Registra un test, aggiungi una voce di diario, annota un pasto e spunta la manutenzione su Cora Max, e scopri cosa fai ancora dal telefono.
 section: Cora Max
 reviewed: 2026-10-18
-order: 10
+order: 11
 group: Records
 twin: mobile-journal
 ---

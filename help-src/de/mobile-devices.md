@@ -1,21 +1,88 @@
 ---
 title: Geräte hinzufügen, bearbeiten und entfernen
-description: Ausrüstung zu Cora hinzufügen, einem Becken zuweisen, umbenennen, prüfen, ob sie in Ordnung ist, und entfernen, alles im Tab Geräte.
+description: Jedes Gerät nach seiner Aufgabe sehen, nach Becken, Marke oder Problemen filtern, den Zustand prüfen, Ausrüstung hinzufügen, zuweisen, umbenennen und entfernen.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 11
 group: Equipment
 twin: max-devices
 ---
 
-Im Tab **Geräte** fügst du jedes Stück Ausrüstung hinzu, weist es zu, benennst es um, prüfst es und entfernst es. Die Geräte sind nach Marke gruppiert, und du kannst jede Gruppe zuklappen.
+Im Tab **Geräte** fügst du jedes Stück Ausrüstung hinzu, weist es zu, benennst es um, prüfst es und entfernst es. Er ist nach der Aufgabe eines Geräts in Bereiche gegliedert, und jeder Bereich ist zunächst zugeklappt.
 
-![Der Tab Geräte](img/mobile-devices.webp "Ausrüstung ist nach Marke gruppiert. Jede Gruppe lässt sich zuklappen.")
+![Der Tab Geräte](img/mobile-devices.webp "Die Gesundheitszeile, die Filter Becken, Marke und Anzeigen, dann eine zugeklappte Karte für jede Geräteart.")
+
+## Die Geräteseite {#the-devices-page}
+
+### Die Gesundheitszeile {#devices-health-line}
+
+Unter dem Titel fasst eine Zeile deine Ausrüstung zusammen: **18 Geräte · Alles in Ordnung** in Grün oder **18 Geräte · 2 brauchen Aufmerksamkeit** in Orange. Sie wird rot, wenn Wasser oder eine Störung im Spiel ist. Tippe auf den Teil mit der Aufmerksamkeit, dann springt **Anzeigen** auf **Braucht Aufmerksamkeit**. Die Zeile zählt nur Geräte, und Geräte, die schon länger inaktiv sind, zählen nicht mit. Sie bleibt ausgeblendet, solange die Liste lädt und wenn du keine Geräte hast.
+
+### Filter {#devices-filters}
+
+Drei Auswahlfelder sitzen unter der Gesundheitszeile. Bei großer Schrift rutschen sie in eine zweite Zeile.
+
+- **Becken**: **Alle** oder ein Becken. Es erscheint nur, wenn du mehr als ein Becken hast.
+- **Marke**: **Alle Marken** oder eine Marke. Alles, was Cora baut, zählt als eine Marke, **Cora**, und steht im Menü zuerst, danach die übrigen Marken von A bis Z. Es erscheint nur, wenn du mehr als eine Marke hast.
+- **Anzeigen**: **Alle** oder **Braucht Aufmerksamkeit**.
+
+Das Handy merkt sich deine Auswahl, solange Cora Mobile offen ist.
+
+### Bereiche {#devices-sections}
+
+Ein Bereich erscheint nur, wenn du ein Gerät dieser Art hast. Die Reihenfolge ist immer diese:
+
+| Bereich | Was dazugehört |
+|---|---|
+| **Hubs & Controller** | Cora Max und Neptune Apex |
+| **Strom & Steckdosen** | Schaltbare Steckdosen |
+| **Sensoren** | Sonden und Sensoren, die einen Messwert melden, etwa Temperatur, pH, Salinität oder TDS |
+| **Pumpen & Strömung** | Wellenpumpen und Rücklaufpumpen, etwa Jecod und ReefRun |
+| **Dosierung** | ReefDose, DŌS und Jecod-Futterautomaten |
+| **Nachfüllung (ATO)** | ReefATO+ |
+| **Tester** | AquaWiz und Trident |
+
+Jeder Bereich ist eine Karte mit Symbol, Name, Anzahl, einem Statushinweis rechts und einem Pfeil. Tippe auf die Karte, um sie zu öffnen. Eine zugeklappte Karte zeigt eine Vorschauzeile mit Gerätenamen, die ersten drei und dann **+5** für den Rest, zum Beispiel *Rücklaufpumpe, Abschäumer, Heizer +5*.
+
+Ein Bereich mit erkanntem Wasser oder einer Störung öffnet sich von selbst und bleibt offen, bis du ihn schließt. Bei **Braucht Aufmerksamkeit** sind alle Bereiche mit einem Problem offen.
+
+Der Statushinweis sagt grün **Alles OK**, wenn mindestens ein Gerät nachweislich funktioniert. Sonst listet er die Probleme auf, das schwerste zuerst, bis zu zwei und dann **+2**: **Wasser erkannt** oder **2 Lecks**, **1 Störung**, **3 offline**, **1 Akku schwach**. Daneben steht gedämpft **1 inaktiv**.
+
+Innerhalb eines Bereichs kommt zuerst ein Gerät mit Wasser oder einer Störung, dann Geräte, die Aufmerksamkeit brauchen, dann der Rest von A bis Z. Ein Gerät, das länger als eine Woche offline ist, steht ganz hinten und ist abgedunkelt.
+
+### Eine Gerätezeile {#device-rows}
+
+Eine Zeile zeigt das Symbol des Geräts mit einem kleinen Statuspunkt in der Ecke, den Namen (bis zu zwei Zeilen), eine Zeile in einfachen Worten, bei Bedarf ein Becken-Abzeichen und einen Pfeil. Tippe darauf, um die Seite des Geräts zu öffnen.
+
+Die Zeile sagt, was das Gerät misst oder tut, zum Beispiel *Temperatur 25,1 °C*, *Trocken*, *Wasser erkannt*, *Akku 15 %* oder *Online*. Messwerte stehen in einfachen Worten: **Lufttemp.**, **Temperatur**, **Luftfeuchte**, **CO₂**, **TDS**, **pH**, **ORP**, **Salinität**, **Lecksensor**. Zeilen zeigen keine Modellcodes und keine Seriennummern. Ein Gerät, das still geworden ist, sagt **Zuletzt gesehen vor 3 Std.**, nach einer Woche **Offline seit 21. Jul.**.
+
+
+Der Bereich **Hubs & Controller** listet das Cora Max des Beckens immer als **Dieses Cora Max** auf. Eine Neptune-Apex-Zeile erscheint nur, wenn du wirklich einen hast.
+
+### Zu welchem Becken ein Gerät gehört {#devices-tank-badge}
+
+Bei **Alle** Becken wird jedes physische Gerät nur einmal aufgeführt, auch wenn es mehrere Becken versorgt. Sein Abzeichen nennt sie: **RS**, dann **RS · WB100**, dann **RS +2** ab drei. Zwei gleiche Geräte werden im ganzen Haushalt durchnummeriert, etwa Cora Max 1 und Cora Max 2.
+
+Ein Gerät ohne Becken zeigt **Kein Becken**. Es bleibt bei jedem Beckenfilter in der Liste, damit du es findest und zuweisen kannst.
+
+### Inaktive Geräte {#devices-inactive}
+
+Ein Gerät, das länger als 7 Tage offline ist, gilt als inaktiv. Es ist abgedunkelt, steht in seinem Bereich ganz hinten, sagt **Offline seit 21. Jul.** und zählt nicht als Gerät, das Aufmerksamkeit braucht. Der Bereich zeigt stattdessen gedämpft **1 inaktiv**. Ein Lecksensor, der Wasser oder eine Störung gemeldet hat, zählt weiter.
+
+### Was Aufmerksamkeit braucht {#devices-needs-attention}
+
+Ein Gerät braucht Aufmerksamkeit, wenn es ein Leck oder eine Störung meldet, wenn es offline ist oder wenn sein Akku schwach ist. Ein Gerät, das Cora nicht prüfen kann, gilt nie als in Ordnung und nie als Problem.
+
+
+### Ein Gerät von unterwegs steuern {#remote-control}
+
+Auf der Seite eines Geräts steht, ob du es von unterwegs über das Cora Max des Beckens steuern kannst: **Fernsteuerung: bereit** oder **Fernsteuerung: nicht verfügbar** mit einem Grund. Die Gründe sind *kein Cora-Gerät an diesem Becken führt es gerade aus* und *das Cora-Gerät, das es ausführt, hat sich länger nicht gemeldet*. Mehr dazu unter [Mehr als ein Cora-Gerät](/help/mobile-multi-device).
+
 
 ## Ausrüstung hinzufügen {#adding-equipment}
 
 1. Tippe im Tab **Geräte** auf **Gerät hinzufügen**.
-2. Wähl die Marke: **Cora**, **Neptune Apex**, **Red Sea**, **Jecod** oder **AquaWiz**.
+2. Wähl **Cora-Produkte** für Cora-eigene Geräte oder **Andere Marken** für den Rest: **Neptune Apex**, **Red Sea**, **Jecod** oder **AquaWiz**.
 3. Folge den Schritten der Marke. Je nach Marke ist das ein Netzwerkscan, eine IP-Adresse, eine Anmeldung oder ein Geräteschlüssel. [Deine Ausrüstung verbinden](/help/mobile-connections) hat die Schritte für jede Marke.
 4. Wähl das Becken, zu dem es gehört.
 
@@ -49,7 +116,7 @@ Cora prüft das primäre Cora Max des Beckens oder, wenn keins gewählt ist, das
 Tippe auf ein beliebiges Gerät in der Liste, um seine Seite zu öffnen. Zuerst kommen seine Steuerungen, dann Bereiche, die bei jeder Marke gleich funktionieren.
 
 - **Status** zeigt den Zustand, **Modell** und **Firmware** und, wenn das Gerät nicht normal arbeitet, wann Cora zuletzt von ihm gehört hat (**Zuletzt gesehen**). Seriennummer und andere Kennungen (Geräte-ID, Hardware-ID, MAC-Adresse) bleiben verborgen, bis du auf **Details anzeigen** tippst. Mit **Details ausblenden** schließt du sie wieder.
-- **Becken** zeigt, welchem Becken (oder welchen Becken) es zugewiesen ist. Tippe auf **Ändern**, um es neu zuzuweisen.
+- **Becken** zeigt, welchem Becken (oder welchen Becken) es zugewiesen ist, oder **Kein Becken zugewiesen**. Tippe auf **Ändern**, um es neu zuzuweisen.
 - **Verbindung** ist, wo du seine IP-Adresse, Anmeldung oder seinen Geräteschlüssel bearbeitest.
 - **Gerät entfernen**, ganz unten.
 
@@ -71,14 +138,14 @@ Der neue Name gilt nur in Cora. Den Namen in der eigenen App des Herstellers än
 
 ## Prüfen, ob ein Gerät in Ordnung ist {#health}
 
-Jedes Gerät ist eine Zeile im Tab Geräte, mit Symbol, Name, Modell und Becken. Der Punkt in der Zeile zeigt seinen Zustand.
+Fang oben im Tab Geräte an. Die Gesundheitszeile sagt **Alles in Ordnung** oder wie viele Geräte Aufmerksamkeit brauchen, und der Hinweis jedes Bereichs zeigt, wo du nachsehen musst. Jede Zeile hat auf ihrem Symbol einen kleinen Statuspunkt:
 
 | Punkt | Was er bedeutet |
 |---|---|
 | Grau | Cora weiß es noch nicht |
-| Grün | Läuft normal |
-| Orange | Eine Warnung oder ein Fehler |
-| Rot | Offline |
+| Grün | Meldet sich normal |
+| Orange | Braucht Aufmerksamkeit, etwa ein schwacher Akku |
+| Rot | Offline oder ein Alarm wie Wasser oder eine Störung |
 
 Für mehr öffne das Gerät. Sein Bereich **Status** zeigt, wann Cora zuletzt von ihm gehört hat. Du willst eine aktuelle Zeit und keine Warnung.
 

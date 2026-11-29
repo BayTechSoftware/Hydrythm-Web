@@ -2,7 +2,7 @@
 title: La pantalla de inicio de Cora Max
 description: Qué significan la barra superior, la etiqueta de estado, las alertas, el menú del acuario y el panel en Cora Max, y cómo cambiar de acuario.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Cada widget con un parámetro medido muestra su **antigüedad** y su **fuente**,
 ### Cuando la pantalla está atenuada {#when-the-screen-is-dimmed}
 
 Cuando pasa el tiempo de **Atenuar después de** sin que nadie la toque, la pantalla se atenúa. Tu primer toque solo la despierta, así que no puede pulsar un control por accidente. Vuelve a tocar para usar la pantalla.
+
+### En curso {#running-now}
+
+Mientras algo está en marcha, aparece una etiqueta **En curso** en la barra superior. Puede ser un modo alimentación, una escena, una dosis, la descarga de una actualización o una calibración. Tócala para ver una tarjeta con una fila por cada cosa en curso y su reloj. Donde Cora Max puede detener ese tipo de cosa, la fila tiene **Detener**, y **Abrir página** va a la página del dispositivo. Tras **Detener**, la fila dice **Detenido**, o **Sin confirmar** si el dispositivo no lo confirmó. Si hay más en marcha de lo que cabe, la tarjeta termina con **2 más en marcha** (o los que sean). Una alimentación iniciada fuera de Cora no muestra la etiqueta.
+
+### Animaciones {#animations}
+
+Cuánto se mueve la pantalla es un ajuste. Abre **Ajustes → Ajustes de Cora Max** y, en **PANTALLA**, elige para **Animaciones** **Auto**, **Completas**, **Reducidas** o **Desactivadas**. Un Cora Max sin configurar empieza en **Desactivadas**, que alivia su procesador. **Reducidas** solo muestra fundidos cortos. **Auto** empieza según lo medido y solo baja a **Desactivadas** si la pantalla va justa. Si el ajuste de Android **Quitar animaciones** está activado, nada se mueve elijas lo que elijas aquí. La elección es solo de este Cora Max.
 
 ## El menú del acuario {#the-tank-menu}
 

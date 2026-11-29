@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Registros</summary><ul>
@@ -241,6 +242,10 @@
 <h3 id="feed-does-not-start">La alimentación no empieza desde el teléfono</h3>
 <p>En tu teléfono, <strong>Alimentar</strong> solo aparece en un acuario con un Neptune Apex, y empieza uno de los ciclos de alimentación programados en el Apex.</p>
 <ul><li><em>"Ningún Cora de este acuario puede contactar al Apex, y no estás en su red."</em> Conéctate al Wi-Fi del Apex, o empareja un Cora Max con el acuario.</li><li><em>"El Apex no respondió, pero puede que ya esté alimentando."</em> Revisa el controlador antes de volver a intentarlo.</li></ul>
+<h3 id="head-may-still-be-dosing">"[Cabezal]: puede que siga dosificando"</h3>
+<p>Cora no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, así que puede que siga dosificando.</p>
+<ol><li>Abre Apex Fusion ahora y pon el cabezal otra vez en Auto.</li><li>Cora sigue intentando detenerlo. En Cora Max, <strong>Intentar detenerlo ahora</strong> lo vuelve a intentar enseguida.</li><li>Cuando el cabezal ya no esté en Manual On en Apex Fusion, toca <strong>Ya revisé el cabezal en Fusion</strong> en el banner de la página del cabezal, en el móvil o en Cora Max, y confirma. En el móvil el borrado pasa por el Cora Max del acuario, así que el banner desaparece cuando Cora Max lo ha hecho. Si la solicitud no se puede enviar, el banner se queda. Inténtalo de nuevo.</li></ol>
+<p>Cuando Cora consigue detener el cabezal, recibes <em>"[Cabezal]: parada confirmada"</em>.</p>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Mi Cora Max está sin conexión</h3>
 <p>En tu teléfono, su fila de la pestaña <strong>Dispositivos</strong> tiene un punto rojo. Mientras está sin conexión, los equipos que lee dejan de actualizarse, puedes recibir alertas de "dejó de informar" de esos equipos, y las órdenes enviadas desde fuera pueden volver como <em>"No se envió nada"</em>.</p>
@@ -248,7 +253,7 @@
 <aside class="cal cal-tip"><p class="cal-t">Entérate la próxima vez</p><p>En Cora Mobile, abre <strong>Ajustes → Automatizaciones</strong> y crea una regla con el disparador <strong>Cuando un dispositivo se desconecta</strong>, elige tu Cora Max y añade la acción <strong>Notificarme</strong>. Más información en <a href="/es/help/mobile-automation">Automatizaciones y escenas</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">No se puede emparejar un Cora Max</h3>
 <p>Cora Mobile encuentra un Cora Max nuevo por Bluetooth, y después le da tu Wi-Fi. Antes de empezar, ten al menos un acuario en Cora Mobile, el Bluetooth activado y tu teléfono cerca de la pantalla. Si el emparejamiento se detiene a medias, Cora Mobile te dice por qué, con <strong>Cancelar</strong> y <strong>Reintentar</strong> debajo.</p>
-<ul><li><em>"El Bluetooth está desactivado. Actívalo y vuelve a tocar Buscar."</em> Activa el Bluetooth y vuelve a buscar.</li><li><em>"El permiso de Bluetooth está desactivado para Cora. Actívalo en Ajustes y vuelve a tocar Buscar."</em> Permite el Bluetooth para Cora en los ajustes de tu teléfono. <strong>Ajustes → Acceso a dispositivos</strong> en Cora Mobile te lleva ahí.</li><li><em>"No se encontraron dispositivos de configuración Cora cercanos por Bluetooth."</em> Ponte al lado de Cora Max, comprueba que muestra su pantalla de configuración y vuelve a buscar.</li><li><strong>No se encontraron acuarios</strong>: crea primero un acuario en Cora Mobile y después empareja.</li><li><em>"Tu teléfono no pudo comunicarse con el Cora Max en tu red Wi-Fi."</em> Pon tu teléfono y Cora Max en la misma red Wi-Fi. En iPhone, comprueba también que Cora tiene acceso a la Red local (<strong>Ajustes → Acceso a dispositivos</strong>). Después toca <strong>Reintentar</strong>.</li><li><em>"El Cora Max no aceptó esta sesión de emparejamiento."</em> Reintentar no servirá. Cierra la pantalla y empieza de nuevo desde <strong>Dispositivos → Agregar dispositivo → Cora</strong>.</li></ul>
+<ul><li><em>"El Bluetooth está desactivado. Actívalo y vuelve a tocar Buscar."</em> Activa el Bluetooth y vuelve a buscar.</li><li><em>"El permiso de Bluetooth está desactivado para Cora. Actívalo en Ajustes y vuelve a tocar Buscar."</em> Permite el Bluetooth para Cora en los ajustes de tu teléfono. <strong>Ajustes → Acceso a dispositivos</strong> en Cora Mobile te lleva ahí.</li><li><em>"No se encontraron dispositivos de configuración Cora cercanos por Bluetooth."</em> Ponte al lado de Cora Max, comprueba que muestra su pantalla de configuración y vuelve a buscar.</li><li><strong>No se encontraron acuarios</strong>: crea primero un acuario en Cora Mobile y después empareja.</li><li><em>"Tu teléfono no pudo comunicarse con el Cora Max en tu red Wi-Fi."</em> Pon tu teléfono y Cora Max en la misma red Wi-Fi. En iPhone, comprueba también que Cora tiene acceso a la Red local (<strong>Ajustes → Acceso a dispositivos</strong>). Después toca <strong>Reintentar</strong>.</li><li><em>"El Cora Max no aceptó esta sesión de emparejamiento."</em> Reintentar no servirá. Cierra la pantalla y empieza de nuevo desde <strong>Dispositivos → Agregar dispositivo → Cora</strong>.</li><li><em>"La configuración tardó más de 6 minutos, así que se detuvo y se cortó la conexión Bluetooth. Mantén el dispositivo cerca e inténtalo de nuevo."</em> Quédate cerca de Cora Max y toca <strong>Reintentar</strong>.</li></ul>
 <p>Con cualquier otro mensaje, toca <strong>Reintentar</strong>. Toda la configuración está en <a href="/es/help/max-setup">Configurar Cora Max</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max muestra datos antiguos</h3>
 <p>Mira la etiqueta de estado de la barra superior. <strong>En línea</strong> y <strong>Nube</strong> están bien los dos. Si tienes más de un Cora Max, el que no está recogiendo los datos muestra <strong>Nube</strong>, y sus lecturas están igual de al día. <strong>Desactualizado</strong> o <strong>Sin conexión</strong> significa que Cora Max ha perdido su fuente y muestra los últimos datos que recibió.</p>
@@ -259,6 +264,10 @@
 <p>Ves este mensaje cuando tocas <strong>Continuar</strong> al agregar o editar un Neptune Apex. Cora probó el inicio de sesión que escribiste (si escribiste una contraseña), después el inicio de sesión de fábrica del Apex y por último ninguno, y el Apex los rechazó todos.</p>
 <ol><li>Toca <strong>Cancelar</strong>.</li><li>Comprueba el nombre de usuario y la contraseña configurados en el Apex, en <strong>Network Setup</strong>, <strong>Login</strong>. Si tu Apex no tiene inicio de sesión, deja ambos campos vacíos.</li><li>Vuelve a escribirlos y toca <strong>Continuar</strong>.</li></ol>
 <p><strong>Guardar de todos modos</strong> conserva lo que escribiste sin que la prueba haya pasado. Úsalo solo si sabes que el inicio de sesión es correcto. Si más adelante cambias el inicio de sesión en el Apex, introduce el nuevo como se explica en <a href="#cora-max-shows-apex-password">Cora Max muestra "Contraseña de Apex"</a>.</p>
+<h3 id="another-unit-answers-here">"Aquí responde otro Apex"</h3>
+<p>Cora Max muestra esta tarjeta en <strong>Ajustes → Ajustes de Cora Max</strong> cuando un Apex distinto responde en la dirección que Cora tiene guardada para el acuario. Su número de serie no es el que Cora conoce. Cora no le envía nada y sigue buscando el tuyo.</p>
+<ul><li>Si cambiaste o restableciste tu Apex, toca <strong>Este es mi nuevo Apex</strong> y después <strong>Usarlo</strong>. Cora usará el nuevo Apex desde la próxima lectura.</li><li>Si no es el tuyo, por ejemplo el controlador de un vecino con una dirección parecida, toca <strong>Seguir buscando</strong> y comprueba la dirección del Apex en <strong>Conexión</strong> en el móvil.</li></ul>
+<p>Elige el nuevo solo si de verdad cambiaste o restableciste tu Apex. Si no, podría controlarse por error el controlador de otro acuario.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max muestra "Guardado en la nube rechazado"</h3>
 <p>Cora Cloud se niega a guardar algunos datos de esta pantalla. No pasa nada con tu acuario ni con Cora Max, y no hay que cambiar nada en la pantalla. La solución es una actualización de Cora Cloud.</p>
 <ol><li>Abre <strong>Ajustes → Ajustes de Cora Max</strong> y baja hasta <strong>ESTADO</strong>. La línea <strong>Guardado en la nube</strong> dice qué datos se están rechazando, por ejemplo las lecturas o las tomas de un dispositivo.</li><li><a href="/support.html">Contacta con soporte</a> y dinos lo que dice esa línea.</li></ol>
@@ -288,8 +297,8 @@
 <ol><li>Actualiza Cora Max (<a href="/es/help/max-updates">Actualizaciones y recuperación</a>), o</li><li>Sigue editando esa escena en tu teléfono. Se ejecuta en Cora Max igualmente.</li></ol>
 <h2 id="alerts-and-notifications">Alertas, notificaciones y el resumen diario</h2>
 <h3 id="an-alert-is-not-clearing">Una alerta no desaparece</h3>
-<p>Una alerta desaparece cuando la lectura vuelve al rango. Si no desaparece, hay tres motivos probables.</p>
-<ul><li>La lectura está realmente fuera de rango. Mira el historial del widget.</li><li>El rango no encaja con tu acuario. Consulta <a href="/es/help/mobile-alerts">Alertas y umbrales</a>.</li><li>La fuente está mal. Una sonda que necesita calibración informa de un número que de verdad está fuera de rango. Arregla la sonda y deja el rango como está.</li></ul>
+<p>Una alerta desaparece cuando la lectura vuelve al rango con un pequeño margen. Si no desaparece, hay cuatro motivos probables.</p>
+<ul><li>La lectura está realmente fuera de rango. Mira el historial del widget.</li><li>El rango no encaja con tu acuario. Consulta <a href="/es/help/mobile-alerts">Alertas y umbrales</a>.</li><li>La fuente está mal. Una sonda que necesita calibración informa de un número que de verdad está fuera de rango. Arregla la sonda y deja el rango como está.</li><li>La lectura está justo en el límite. La alerta solo desaparece cuando la lectura vuelve dentro con un pequeño margen, por ejemplo 0,05 en pH o 0,2 °C en temperatura, así que un valor que ronda el borde la mantiene abierta.</li></ul>
 <h3 id="an-alert-wont-stop-notifying-even-after-ive-acknowledged-it">Una alerta no deja de avisar después de atenderla</h3>
 <p><strong>Posponer</strong> y <strong>Descartar</strong> en Cora Max solo silencian ese Cora Max. Tu teléfono sigue recibiendo notificaciones mientras la lectura esté fuera de rango.</p>
 <ol><li>Para enterarte con menos frecuencia, abre la regla de la alerta en Cora Mobile y fija un <strong>Tiempo de espera entre alertas</strong> más largo (hasta 1 semana).</li><li>Si el rango no encaja con tu acuario, cambia el propio rango.</li></ol>
@@ -332,7 +341,7 @@
 <h2 id="still-stuck">¿Sigues atascado?</h2>
 <p>Escribe a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, o infórmanos desde Cora Mobile como se explica en <a href="/es/help/mobile-support">Informar de un problema</a>. Dinos qué acuario, qué dispositivo, qué pantalla y qué esperabas ver.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-n" href="/es/help/how-do-i"><span>Siguiente</span><b>¿Cómo hago...?</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-24.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -723,7 +732,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

@@ -2,15 +2,15 @@
 title: Ustawienia Cora Max
 description: Wszystkie ustawienia Cora Max, od nazwy, jasności i nocnego przygaszania po blokadę rodzicielską, język, Wi-Fi, ponowne parowanie i ustawienia fabryczne.
 section: Cora Max
-reviewed: 2026-11-03
-order: 14
+reviewed: 2026-11-29
+order: 15
 group: Settings and account
 twin: mobile-settings
 ---
 
 Ustawienia otworzysz **kołem zębatym** po prawej stronie górnego paska.
 
-![Ustawienia na Cora Max, z grupą CORA i jednym wierszem na każde akwarium](img/max-settings.webp "Grupa CORA (Automatyzacje, Urządzenia, Cora Assistant), a pod nią jeden wiersz na każde akwarium.")
+![Ustawienia na Cora Max, z grupą CORA i jednym wierszem na każde akwarium](img/max-settings.webp "Grupa CORA na górze, a pod nią jeden wiersz na każde akwarium.")
 
 Ustawienia mają trzy grupy. **CORA** zawiera to, co dotyczy wszystkich urządzeń Cora w Twoim domu. **AKWARIA** ma jeden wiersz na każde akwarium. Ostatni wiersz, **Ustawienia Cora Max**, to wszystko, co dotyczy tylko tego ekranu.
 
@@ -24,8 +24,9 @@ Te ustawienia dotyczą każdego urządzenia Cora na Twoim koncie.
 
 | Wiersz | Co otwiera |
 |---|---|
-| **Automatyzacje** | Wszystkie sceny ze wszystkich akwariów, z filtrem według akwarium. Więcej w [Scenach na Cora Max](/help/max-automation) |
-| **Urządzenia** | Sprzęt, którym steruje Cora, we wszystkich akwariach. Dotknij ołówka, żeby zmienić nazwę urządzenia. Więcej w [Urządzeniach i ich stanie](/help/max-devices) |
+| **Sceny** | Wszystkie sceny ze wszystkich akwariów, z filtrem według akwarium. Więcej w [Scenach na Cora Max](/help/max-automation) |
+| **Automatyzacje** | Wszystkie automatyzacje ze wszystkich akwariów: wyzwalacze, warunki i kroki, które działają same, z przełącznikiem przy każdej i **Historią uruchomień**. Więcej w [Automatyzacjach na Cora Max](/help/max-rules) |
+| **Urządzenia** | Sprzęt połączony z Corą, we wszystkich akwariach. Dotknij ołówka, żeby zmienić nazwę urządzenia. Więcej w [Urządzeniach i ich stanie](/help/max-devices) |
 | **Cora Assistant** | Które urządzenie odpowiada, gdy ktoś powie „Hey Cora”. Więcej w [Rozmowie z Corą](/help/max-voice) |
 
 ## AKWARIA
@@ -51,7 +52,7 @@ Pod kartą są te sekcje.
 
 | Sekcja | Co obejmuje |
 |---|---|
-| **EKRAN** | **Jasność**. **Przygaszaj po** i **Poziom przygaszenia**: po jakim czasie bez dotyku ekran się przyciemnia i jak bardzo. **Przygaszanie nocne**, z **Od**, **Do** i **Jasność nocna**. **Pokaż zegar** na górnym pasku. **Włącz ekran przy alarmie** |
+| **EKRAN** | **Jasność**. **Przygaszaj po** i **Poziom przygaszenia**: po jakim czasie bez dotyku ekran się przyciemnia i jak bardzo. **Przygaszanie nocne**, z **Od**, **Do** i **Jasność nocna**. **Pokaż zegar** na górnym pasku. **Animacje**. **Włącz ekran przy alarmie** |
 | **DŹWIĘK I GŁOS** | **Głośnik** (**Wewnętrzny**, **3.5 mm** albo **BT**), **Dźwięk alertu** i jego głośność, **Alerty głosowe**, **Dźwięki dotyku** (kliknięcie przy dotknięciu ekranu) oraz **Słowo aktywujące**, każde włączane i wyłączane. Więcej w [Rozmowie z Corą](/help/max-voice#sound-and-wake-word-settings) |
 | **REEF BUDDY** | **Podsumowanie Reef Buddy** odczytuje poranne podsumowanie na głos. **Godzina podsumowania** to godzina, o której przychodzi, taka sama na każdym urządzeniu |
 | **BLOKADA RODZICIELSKA** | Włączanie i wyłączanie **Blokady rodzicielskiej** oraz **Blokuj po**. Zobacz [Blokada rodzicielska](#child-lock) niżej |
@@ -87,6 +88,10 @@ Gdy zmienisz **Język**, zmienia się on na każdym telefonie i każdym Cora Max
 ![Historia powiadomień na Cora Max z alarmami i powrotami do normy](img/max-notifications.webp "Alarmy i powroty do normy, od najnowszych, każdy z nazwą akwarium.")
 
 Zapisywane są zarówno alarmy, jak i powroty do normy. Gdy parametr wyjdzie poza zakres i wróci, zobaczysz obie połowy.
+
+## Animacje {#display}
+
+W sekcji **EKRAN** **Animacje** ustawiają, ile rzeczy na Cora Max się porusza: **Auto**, **Pełne**, **Ograniczone** albo **Wyłączone**. Domyślnie jest **Wyłączone**, dopóki nie wybierzesz czegoś innego, więc ekran na ścianie startuje bez ruchu. **Ograniczone** pokazuje tylko krótkie przejścia. **Pełne** porusza wszystko. **Auto** zaczyna od poziomu, który Cora Max potrafi obsłużyć, i może się tylko obniżać, do **Wyłączone**, jeśli ekran sobie nie radzi. Gdy działa **Auto**, notatka pod wierszem mówi, którego poziomu używa w tej chwili. Jeśli włączone jest systemowe ustawienie Androida *Usuń animacje*, nic się nie rusza niezależnie od Twojego wyboru, i notatka o tym mówi. Tak jak reszta Ustawień Cora Max, dotyczy tylko tego ekranu.
 
 ## Blokada rodzicielska {#child-lock}
 

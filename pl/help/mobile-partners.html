@@ -148,6 +148,7 @@
 <summary>Alerty i automatyzacja</summary><ul>
 <li><a href="/pl/help/max-alerts">Alerty na Cora Max</a></li>
 <li><a href="/pl/help/max-automation">Sceny na Cora Max</a></li>
+<li><a href="/pl/help/max-rules">Automatyzacje na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
@@ -201,7 +202,7 @@
 <p>Zapis nie odhacza żadnego zadania w <a href="/pl/help/mobile-maintenance">Konserwacji</a>. To wpis w dzienniku i nic więcej. Cora może go uwzględnić tak jak inne rzeczy, które zapisujesz w dzienniku.</p>
 <h3 id="how-entries-look">Jak wyglądają te wpisy</h3>
 <p>W <a href="/pl/help/mobile-journal">dzienniku</a> wpis od firmy ma małą ikonę budynku i <strong>Od firmy</strong> z jej nazwą. Jeśli firma nie ma zapisanej nazwy, widać „Od połączonej firmy serwisowej”. Wpis o usłudze, której nie wykonano, ma znaczek <strong>Pominięto</strong>.</p>
-<p>Dotknij wpisu, żeby otworzyć <strong>Wpis w dzienniku</strong>. Pokazuje tytuł, od kogo pochodzi, „Wykonano” z datą, „Sprzęt” z nazwą i szczegółami oraz <strong>Notatki</strong>. Tekst to własne słowa firmy, pokazane dokładnie tak, jak je napisano, i nigdy nie tłumaczone. Nie możesz go edytować: ekran mówi „Wpis napisała firma, więc nie można go edytować. Aby go usunąć, przesuń go w dzienniku.” Usuń go jak każdy inny wpis. Jeśli usuniesz wpis, firma nie przywróci go, wysyłając go ponownie. Firma może też wycofać wpis, który zapisała przez pomyłkę.</p>
+<p>Dotknij wpisu, żeby otworzyć <strong>Wpis w dzienniku</strong>. Pokazuje tytuł, od kogo pochodzi, „Wykonano” z datą, „Sprzęt” z nazwą i szczegółami oraz <strong>Notatki</strong>. Tekst to własne słowa firmy, pokazane dokładnie tak, jak je napisano, i nigdy nie tłumaczone. Nie możesz go edytować: ekran mówi „Wpis napisała firma. Możesz go usunąć, ale nie edytować. Aby go usunąć, przesuń go w dzienniku.” Usuń go jak każdy inny wpis. Jeśli usuniesz wpis, firma nie przywróci go, wysyłając go ponownie. Firma może też wycofać wpis, który zapisała przez pomyłkę.</p>
 <h2 id="add-tests">Pozwolenie firmie na dodawanie testów wody</h2>
 <p>Aby pozwolić firmie dodawać testy wody, które robi w Twoim akwarium:</p>
 <ol><li>Otwórz <strong>Ustawienia</strong>, dotknij swojego akwarium, potem <strong>Połączeni partnerzy</strong>.</li><li>Na karcie firmy włącz <strong>Pozwól tej firmie dodawać testy wody</strong> (z nazwą firmy, gdy Cora Mobile ją zna).</li><li>Przeczytaj, co to oznacza, i dotknij <strong>Pozwól</strong>.</li></ol>
@@ -214,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Gdy coś wygląda nie tak</h2>
 <ul><li><strong>Wstrzymano: nie wchodzi w skład Twojego planu.</strong> Twój plan nie obejmuje już połączonych partnerów. Firma zostaje na liście, ale nie może odczytać akwarium. Dotknij znaczka z napisem <strong>Zobacz plany</strong>, żeby otworzyć plany. Przejście na Cora Essential lub wyższy zdejmuje wstrzymanie.</li><li><strong>Nie udało się utworzyć kodu ani wczytać połączonych firm.</strong> Sprawdź połączenie i spróbuj ponownie. <strong>Spróbuj ponownie</strong> jest na liście.</li><li><strong>Firma mówi, że kod nie działa.</strong> Mógł wygasnąć albo zostać już użyty. Utwórz nowy przyciskiem <strong>Utwórz nowy kod</strong>.</li><li><strong>Firmy nie ma na liście po połączeniu.</strong> Pociągnij w dół, żeby odświeżyć.</li><li><strong>Nie możesz znaleźć Połączeni partnerzy.</strong> Jest na stronie ustawień akwarium, więc najpierw otwórz akwarium. Usunięte akwarium go nie pokazuje.</li></ul>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-support"><span>Poprzedni</span><b>Zgłaszanie problemu</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.329 i Cora Mobile 1.4.30. Ostatnio sprawdzono 2026-11-03.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.346 i Cora Mobile 1.4.43. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=ef6593c979').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=e8947bee01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

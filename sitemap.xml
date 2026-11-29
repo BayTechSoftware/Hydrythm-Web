@@ -32,37 +32,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://coraiq.tech/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -74,25 +80,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -110,7 +116,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -122,7 +128,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -134,43 +140,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -182,7 +188,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -200,25 +206,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -254,13 +260,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -272,13 +278,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -314,7 +320,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -332,7 +338,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -362,7 +368,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -386,43 +392,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -434,25 +440,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -469,8 +475,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/de/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/de/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -482,7 +494,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -494,43 +506,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -542,7 +554,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -560,25 +572,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -614,19 +626,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -638,13 +650,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -710,7 +722,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/de/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -734,43 +746,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -782,25 +794,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -817,8 +829,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/fr/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/fr/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -830,7 +848,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -842,43 +860,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -890,7 +908,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -908,25 +926,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -962,19 +980,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -986,13 +1004,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1058,7 +1076,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/fr/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1082,43 +1100,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1130,25 +1148,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1165,8 +1183,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/tr/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/tr/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1178,7 +1202,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1190,43 +1214,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1238,7 +1262,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1256,25 +1280,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1310,19 +1334,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1334,13 +1358,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1406,7 +1430,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/tr/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1430,43 +1454,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1478,25 +1502,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1513,8 +1537,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/it/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/it/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1526,7 +1556,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1538,43 +1568,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1586,7 +1616,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1604,25 +1634,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1658,19 +1688,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1682,13 +1712,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1754,7 +1784,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/it/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1778,43 +1808,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1826,25 +1856,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1861,8 +1891,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/es/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/es/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1874,7 +1910,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1886,43 +1922,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1934,7 +1970,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1952,25 +1988,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2006,19 +2042,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2030,13 +2066,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2102,7 +2138,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/es/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2126,43 +2162,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/faq</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/glossary</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/how-do-i</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-alerts</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-automation</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2174,25 +2210,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-dashboard-editing</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-device-control</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-devices</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-intelligence</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2209,8 +2245,14 @@
     <priority>0.5</priority>
   </url>
   <url>
+    <loc>https://coraiq.tech/pl/help/max-rules</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://coraiq.tech/pl/help/max-settings</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2222,7 +2264,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-tour</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2234,43 +2276,43 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/max-voice</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-account</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-activity</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-alerts</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-assistant</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-automation</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-connections</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2282,7 +2324,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-dashboard</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2300,25 +2342,25 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-device-control</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-devices</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-dosing</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-icp-health</loc>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2354,19 +2396,19 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-multi-device</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-notifications</loc>
-    <lastmod>2026-10-13</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-partners</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2378,13 +2420,13 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-probes</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/mobile-reef-buddy</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -2450,7 +2492,7 @@
   </url>
   <url>
     <loc>https://coraiq.tech/pl/help/troubleshooting</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -2,7 +2,7 @@
 title: Association des paramètres et sondes
 description: Voyez les mesures de chaque appareil dans une seule liste, choisissez le paramètre affiché et l’appareil qui l’alimente, et notez l’étalonnage et le nettoyage des sondes.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 15
 group: Equipment
 ---
@@ -43,6 +43,7 @@ L’alarme d’un capteur de fuite dépend de son propre nom, donc sa ligne indi
 Un appareil qui attend une mise à jour de son firmware indique *Les changements ici s’appliquent après la mise à jour du firmware de cet appareil.* Votre choix est enregistré et s’applique dès que la mise à jour est installée.
 :::
 
+
 ## Choisir sous quel paramètre s’affiche une mesure {#shows-as}
 
 Pour changer sous quel paramètre s’affiche une mesure :
@@ -82,6 +83,8 @@ Utilisez **Nouveau paramètre…** quand une mesure ne doit pas être mélangée
 ![La fenêtre Nouveau paramètre](img/mobile-probes-new-parameter.webp "Nouveau paramètre : la mesure obtient un paramètre à elle, avec l’unité de l’appareil.")
 
 La mesure alimente maintenant le nouveau paramètre. Le nom garde l’orthographe que vous avez saisie. Si vous saisissez le nom d’un paramètre que vous avez déjà, la mesure le rejoint et son nom n’est pas modifié. Aucune plage d’alerte n’est copiée depuis un autre paramètre.
+
+Le nouveau paramètre apparaît tout de suite quand vous ajoutez un widget au tableau de bord, vous pouvez donc le choisir sans attendre.
 
 ## Tests et résultats de laboratoire {#tests-and-lab-results}
 

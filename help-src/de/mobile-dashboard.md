@@ -2,7 +2,7 @@
 title: Dein Dashboard lesen
 description: So liest du das Dashboard von Cora, von Widgets, Alter der Messwerte und Quellen bis zu dem, was die Farben bedeuten, und den Karten, die kommen und gehen.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Jedes Dashboard beginnt mit:
 
 - Dem Beckennamen, mit einem kleinen Zeichen daneben. Tippe auf den Namen, um das Becken umzubenennen. Mehr tut er nicht.
 - **Füttern**, nur bei einem Becken mit Neptune Apex. Es öffnet **Fütterungsmodus** mit den Zyklen **Feed A** bis **Feed D** deines Apex. Dein Apex entscheidet, was pausiert und wann es zurückkommt, so wie du es dort eingerichtet hast. Während ein Zyklus läuft, zeigt die Taste, welcher es ist, zum Beispiel **Feed A**. Tippe darauf und wähl **Fütterung abbrechen**, um ihn vorzeitig zu beenden. Unterwegs schickt ein Cora Max am Becken den Befehl für dich.
+- **Läuft gerade**, ein kleines Etikett, das erscheint, solange etwas läuft, etwa ein Futtermodus, eine Szene oder eine Dosierung. Tippe darauf für eine Karte mit einer Zeile pro laufender Sache und ihrer Uhr, und mit einem Knopf **Stopp**, wo Cora diese Art von Sache stoppen kann. Danach steht in der Zeile **Gestoppt** oder **Nicht bestätigt**, wenn das Gerät es nicht bestätigt hat. Ein Futtermodus, der außerhalb von Cora gestartet wurde, zeigt kein Etikett.
 - Dem Zeitungssymbol, das das neueste **Reef Buddy**-Briefing öffnet.
 - Dem Teilen-Symbol, das einen Schnappschuss des Beckens macht. Siehe [Dein Becken teilen](/help/mobile-sharing).
 - Dem Lineal, das **Einheiten** für dieses Becken öffnet. Siehe [Dein Beckenprofil](/help/mobile-tank-profile#units).

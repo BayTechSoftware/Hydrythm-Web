@@ -2,7 +2,7 @@
 title: Leggere la dashboard
 description: Come leggere la dashboard di Cora, dai widget, dall'età delle letture e dalle fonti al significato dei colori e alle schede che vanno e vengono.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 6
 group: Your dashboard
 ---
@@ -17,6 +17,7 @@ Ogni dashboard comincia con:
 
 - Il nome della vasca, con un piccolo simbolo accanto. Tocca il nome per rinominare la vasca. Fa solo questo.
 - **Alimenta**, solo su una vasca con un Neptune Apex. Apre la **Modalità alimentazione** con i cicli da **Alimentazione A** ad **Alimentazione D** del tuo Apex. È il tuo Apex a decidere cosa si mette in pausa e quando riparte, come l'hai impostato lì. Mentre un ciclo è in corso, il pulsante mostra quale, per esempio **Alimentazione A**. Toccalo e scegli **Annulla alimentazione** per terminarlo prima. Lontano da casa, un Cora Max nella vasca invia il comando per te.
+- **In corso**, una piccola etichetta che compare mentre qualcosa è in funzione, come una modalità pasto, una scena o un dosaggio. Toccala per una scheda con una riga per ogni cosa in corso e il suo timer, e un pulsante **Ferma** dove Cora può fermare quel tipo di cosa. Dopo la riga dice **Fermato**, oppure **Non confermato** se il dispositivo non lo ha confermato. Un pasto avviato fuori da Cora non mostra l'etichetta.
 - L'icona del giornale, che apre l'ultimo briefing di **Reef Buddy**.
 - L'icona di condivisione, che crea un'istantanea della vasca. Vedi [Condividere la tua vasca](/help/mobile-sharing).
 - Il righello, che apre **Unità** per questa vasca. Vedi [Il profilo della vasca](/help/mobile-tank-profile#units).

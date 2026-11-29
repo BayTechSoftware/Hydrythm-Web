@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Il tuo briefing quotidiano di Reef Buddy, cosa contiene, quando arriva, come leggere i punteggi e perché un briefing potrebbe non arrivare.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Anche Cora Max ha una sezione **Reef Buddy** nelle sue Impostazioni. Il suo **Or
 
 :::note Un punteggio Dati in calo di solito vuol dire letture vecchie
 Se non fai nessun test per una settimana, il punteggio Dati scende e il punteggio Stabilità diventa meno affidabile. Registra qualche lettura per farli risalire entrambi.
+
+Una sonda muta da più di 24 ore non viene presentata come valore attuale. Cora la scrive come l'ultima lettura e da quanto tempo risale, per esempio *ultima lettura 30 ore fa*. Un test registrato a mano mantiene la sua data.
 :::
 
 ## Quali vasche ricevono un briefing {#availability}

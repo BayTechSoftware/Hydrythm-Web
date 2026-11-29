@@ -2,7 +2,7 @@
 title: Activity and timeline
 description: See every change sent to your equipment, who or what asked for it and whether it worked, and read the tank's timeline around a date.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-11-29
 order: 31
 group: Records
 twin: max-activity
@@ -12,6 +12,8 @@ Activity lists every attempt to change something on your equipment: outlet switc
 
 
 Go to **Settings → Activity**. If you have more than one tank, pick it with the tank chips at the top.
+
+A ReefATO+ timed top-off shows as **Timed top-off**. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.
 
 ![Activity in Cora Mobile](img/mobile-activity.webp "The outcome key at the top, then each action with its outcome, cause and route.")
 

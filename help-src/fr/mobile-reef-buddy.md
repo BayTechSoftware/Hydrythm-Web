@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Votre briefing quotidien Reef Buddy, ce qu’il couvre, quand il arrive, comment lire les scores, et pourquoi un briefing peut ne pas arriver.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-11-29
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -79,6 +79,8 @@ Cora Max a aussi une section **Reef Buddy** dans ses réglages. Son **Heure du b
 
 :::note Un score Données qui baisse veut en général dire des mesures anciennes
 Si vous n’avez rien testé depuis une semaine, le score Données baisse et le score Stabilité devient moins fiable. Notez quelques mesures pour faire remonter les deux.
+
+Une sonde muette depuis plus de 24 heures n’est pas présentée comme une valeur actuelle. Cora l’énonce comme la dernière mesure et son ancienneté, par exemple *dernière mesure il y a 30 heures*. Un test saisi à la main garde sa date de test.
 :::
 
 ## Quels aquariums reçoivent un briefing {#availability}

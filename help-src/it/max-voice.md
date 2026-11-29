@@ -2,8 +2,8 @@
 title: Parlare con Cora
 description: Usa la voce e "Hey Cora" su Cora Max, cosa può e non può fare a voce, la condivisione dei dati con l'IA e la tua quota mensile, e cosa fare quando Cora non risponde.
 section: Cora Max
-reviewed: 2026-10-18
-order: 13
+reviewed: 2026-11-29
+order: 14
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -62,11 +62,14 @@ Non serve ripeterti per le domande successive. Dopo una domanda sulla vasca prin
 - Scrivere nel diario: *"Annota che ho fatto un cambio d'acqua di venti litri."* *"Annota che ho dato mysis in più."* *"Annota che ho saltato il pasto del mattino."*
 - Comandare l'attrezzatura Red Sea: dosare da una testa ReefDose, cambiarne la dose giornaliera, avviare un rabbocco ReefATO+, far avanzare un ReefMat o impostare la velocità di una pompa ReefRun.
 - Comandare le pompe Jecod.
+- Spegnere una presa Apex, una pompa Jecod o una pompa Red Sea per un tempo stabilito: *"Spegni la pompa di risalita per 20 minuti."* Si riaccende da sola dopo 1-120 minuti.
+- Far rabboccare un ReefATO+ per 1-60 secondi: *"Rabbocca per 20 secondi."* Cora Max ferma la pompa quando il tempo è scaduto.
 - Avviare un'automazione o una scena per nome, come Cora Assistant sul telefono: *"Avvia la scena cambio acqua."*
 
 ## Cosa Cora non può fare a voce su Cora Max
 
 - Dosare da una testa Neptune DŌS. Usa la pagina del dispositivo su Cora Max.
+- Attivare o disattivare un'automazione o una scena, leggere subito un AquaWiz o dire che un contenitore DŌS è stato riempito. Chiedilo a Cora Assistant sul telefono.
 - Cambiare le impostazioni di Cora Max, aggiungere dispositivi o modificare la dashboard.
 
 Cora Assistant sul telefono può fare alcune di queste cose. Di più in [Fare domande a Cora](/help/mobile-assistant#what-cora-can-change).
@@ -75,6 +78,7 @@ Cora Assistant sul telefono può fare alcune di queste cose. Di più in [Fare do
 ## Aprire la schermata da una risposta {#help-answers}
 
 Quando chiedi come si fa una cosa, Cora risponde dalla Guida. Se la risposta riguarda una schermata di Cora Max, la scheda vocale mostra il suo titolo e **Apri questa schermata**. Toccalo per andarci. Compare solo se c'è una schermata da aprire. Cora Max non ha un browser, quindi non c'è un link alla pagina web.
+
 
 ## Conferme
 

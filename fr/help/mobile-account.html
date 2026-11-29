@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -179,6 +180,7 @@
 <ul><li><em>Vous avez oublié votre mot de passe.</em> Voir <a href="/fr/help/mobile-account#forgotten-password">Mot de passe oublié</a>.</li><li><em>Cora indique que l’adresse a déjà un compte avec un autre mode de connexion.</em> Vous vous êtes inscrit autrement la première fois. Connectez-vous comme la première fois : avec votre e-mail et votre mot de passe, avec Google ou avec Apple.</li><li><em>Vous êtes connecté, mais vos aquariums ont disparu.</em> Vous êtes probablement dans un deuxième compte, vide. Cela arrive quand l’autre mode de connexion utilise une autre adresse, comme <strong>Masquer mon adresse e-mail</strong> d’Apple ou un autre compte Google. Vos aquariums n’ont pas disparu. Déconnectez-vous et connectez-vous comme la première fois.</li><li><em>Cora indique qu’il y a eu trop de tentatives de connexion.</em> Attendez quelques minutes, ou touchez <strong>Mot de passe oublié ?</strong> pour réinitialiser votre mot de passe et vous connecter tout de suite.</li><li><em>Cora indique que le compte a été désactivé.</em> Le message donne une adresse à laquelle écrire. Écrivez-y depuis l’adresse avec laquelle vous vous êtes inscrit pour faire rétablir le compte.</li><li><em>La connexion ne démarre pas du tout.</em> Cochez d’abord <strong>J’accepte : Conditions générales et Politique de confidentialité</strong>. Tous les modes de connexion l’exigent.</li></ul>
 <h2 id="ways-to-sign-in">Modes de connexion</h2>
 <p>Vous pouvez vous connecter avec une <strong>adresse e-mail et un mot de passe</strong>, ou avec <strong>Continuer avec Apple</strong> ou <strong>Continuer avec Google</strong>. Utilisez toujours le même mode.</p>
+<p><strong>Continuer avec Apple</strong> existe sur iPhone et sur Android. Sur Android, il ouvre la connexion Apple dans un onglet du navigateur, et fermer l’onglet annule simplement. Supprimer votre compte sur Android révoque aussi la connexion Apple.</p>
 <p>Si vous utilisez <strong>Continuer avec Apple</strong>, choisissez <strong>Partager mon adresse e-mail</strong> quand Apple vous le demande, pour que les résultats de laboratoire et ICP puissent arriver sur votre compte Cora. Si vous avez déjà choisi de la masquer, ajoutez votre vraie adresse sous <a href="/fr/help/mobile-account#lab-and-icp-emails">E-mails labo et ICP</a>.</p>
 <h2 id="forgotten-password">Mot de passe oublié</h2>
 <p>Sur l’écran de connexion, touchez <strong>Mot de passe oublié ?</strong>, saisissez votre adresse e-mail et touchez <strong>Envoyer le lien</strong>. Ouvrez le lien sur le même appareil et choisissez un nouveau mot de passe.</p>
@@ -204,7 +206,7 @@
 <h2 id="signing-out">Se déconnecter</h2>
 <p><strong>Paramètres → Votre compte → Se déconnecter</strong> déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. <a href="/fr/help/mobile-data-export">Vos données</a> explique la différence entre se déconnecter et supprimer votre compte.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-tanks"><span>Précédent</span><b>Gérer vos aquariums</b></a><a class="pn-n" href="/fr/help/mobile-dashboard"><span>Suivant</span><b>Lire votre tableau de bord</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -595,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

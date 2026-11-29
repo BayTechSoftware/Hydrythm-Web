@@ -2,7 +2,7 @@
 title: Produits de dosage et calculateur de dose
 description: Vérifiez la concentration de vos produits d’alcalinité, de calcium et de magnésium, ajoutez les vôtres et utilisez le calculateur de dose pour savoir combien ajouter.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 28
 group: Records
 ---
@@ -70,3 +70,5 @@ Quand la consommation change, regardez de plus près avant de conclure. Une haus
 Si vous avez un doseur connecté, comme un Neptune DŌS ou un Red Sea ReefDose, ses têtes apparaissent avec leurs propres mesures, dont ce qui reste dans chaque tête et ce qu’elle a dosé. La façon de les faire fonctionner et de les remplir est dans [Contrôler votre équipement](/help/mobile-device-control), et leurs alertes de réservoir bas et de dose manquée sont dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
 Une automatisation peut aussi doser depuis une tête DŌS, avec un plafond de 10 mL par tête et par jour, sauf si vous réglez une limite quotidienne propre à cette tête dans ses paramètres. Voir [Automatisations et scènes](/help/mobile-automation#actions).
+
+Une tête ReefDose a sa propre **Dose quotidienne maximale**, de 300 mL par jour au départ. Elle limite ce que les automatisations, l’assistant et la voix peuvent doser, et vous la modifiez dans les réglages de la tête. Voir [ReefDose](/help/mobile-device-control#reefdose).

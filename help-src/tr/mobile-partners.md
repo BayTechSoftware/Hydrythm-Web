@@ -2,7 +2,7 @@
 title: Bağlı iş ortakları
 description: Bir bakım şirketinin tek kullanımlık kodla bir akvaryumu görmesine izin verin, neleri göreceğini ve servis kaydı ekleyip ekleyemeyeceğini seçin, bağlantıyı kesin.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Bir kayıt, [Bakım](/help/mobile-maintenance) sayfasındaki hiçbir görevi tam
 
 [Günlükte](/help/mobile-journal) bir şirketin girişinde küçük bir bina simgesi ve şirketin adıyla **tarafından** ifadesi bulunur. Şirketin kayıtlı adı yoksa "Bağlı bir servis şirketinden" yazar. Yapılmayan bir servisin girişinde **Atlandı** etiketi olur.
 
-**Günlük girişi**ni açmak için birine dokunun. Başlığı, kimden geldiğini, tarihle birlikte "Yapıldığı tarih", ekipman ve ayrıntıları ile "Ekipman" ve **Notlar**'ı gösterir. Metin şirketin kendi sözleridir; olduğu gibi gösterilir ve hiçbir zaman çevrilmez. Düzenleyemezsiniz: ekran "Şirket tarafından yazıldığı için düzenlenemez. Kaldırmak için günlükte kaydırarak silin." der. Diğer girişler gibi silin. Birini silerseniz şirket onu yeniden göndererek geri getiremez. Şirket, yanlışlıkla kaydettiği bir girişi geri de çekebilir.
+**Günlük girişi**ni açmak için birine dokunun. Başlığı, kimden geldiğini, tarihle birlikte "Yapıldığı tarih", ekipman ve ayrıntıları ile "Ekipman" ve **Notlar**'ı gösterir. Metin şirketin kendi sözleridir; olduğu gibi gösterilir ve hiçbir zaman çevrilmez. Düzenleyemezsiniz: ekran "Şirket tarafından yazıldı. Silebilirsiniz ama düzenleyemezsiniz. Silmek için günlükte kaydırın." der. Diğer girişler gibi silin. Birini silerseniz şirket onu yeniden göndererek geri getiremez. Şirket, yanlışlıkla kaydettiği bir girişi geri de çekebilir.
 
 ## Bir şirketin su testi eklemesine izin vermek {#add-tests}
 

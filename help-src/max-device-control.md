@@ -2,7 +2,7 @@
 title: Controlling equipment from Cora Max
 description: Device pages on Cora Max for Neptune Apex, Trident and DŌS, Red Sea ReefBeat, Jecod and AquaWiz, by brand.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -27,9 +27,13 @@ You add equipment on Cora Max (**Add device** in **Settings → Devices**) or on
 | **DŌS**, including the DŌS QD | Each head's dosing, schedule, runway and container volume (with pause, fill, dose now and a one-time twenty-second measure) |
 | **Red Sea ReefBeat** | Whatever the unit has: dosing heads, reservoir, roller days, pump mode |
 | **Jecod** | Pump mode and intensity, and its schedule |
-| **AquaWiz** | No page of its own. It's listed in **Devices**, and its readings go on the dashboard |
+| **AquaWiz** | Its readings and pump, **Read now**, and the switch **Also read its pH** |
 
 Most device pages have a pencil to rename the device. The new name shows on your phone too. More in [Devices and device health](/help/max-devices).
+
+## Running now {#running-now}
+
+While something is running, a **Running now** pill sits in the header: a feed mode, a timed scene, a dose, an update download or a calibration. Tap it to open a card with a row for each running job and its clock. A row has a **Stop** button where Cora has a way to stop that kind of job, and a button that opens the device's page. After you tap **Stop**, it turns to **Stopped**, or to **Not confirmed** in amber if the device didn't confirm. A feed you started outside Cora doesn't show.
 
 ## Neptune Apex {#neptune-apex}
 
@@ -38,6 +42,10 @@ The Apex page lists your probes and outlets, with your feed cycles at the top. E
 You can also reach outlets from the **Outlets & Feed** drawer at the bottom of the dashboard. It lists the outlets turned on for this dashboard (or all of them, if you haven't picked any).
 
 A large Apex with several modules shows all of its outlets and probes. DŌS heads never show up in the outlet list, so you can't switch one on there and leave it running. Dose from the head's own page.
+
+An outlet's sheet also has **Off for 30 min**. It switches the outlet off now, and Cora turns it back on when the time is up. Pick 1, 5, 10, 15, 20, 30, 45, 60, 90 or 120 minutes with **Shorter** and **Longer**. Cora says *Off. Cora turns it back on in 30 min.* If it couldn't set the timer or no Cora Max is online to switch the outlet back on, it says so, and you switch it on yourself. The button isn't offered when the outlet is already off, and any later command to the outlet cancels the timer.
+
+If a different Neptune Apex answers at your tank's address, with another serial number, Cora Max shows a card that says **Another Neptune Apex answers here**. If you replaced or reset your Apex, tap **This is my new Neptune Apex**, then **Use it** in the **Use this Neptune Apex?** window: *Cora will use the new Neptune Apex from the next read.* Otherwise tap **Keep looking**.
 
 ### Trident {#trident}
 
@@ -50,6 +58,10 @@ You have to measure a DŌS head once before Cora will dose with it by hand. **Me
 After a manual dose, a head you'd set to Off in Apex Fusion stays Off. Any other head goes back to Auto.
 
 A DŌS has no level sensor and keeps dosing from an empty container. Set a refill alert with **Alert settings** on the DŌS page. More in [Doser alerts](/help/mobile-device-control#doser-alerts).
+
+### If a head may still be dosing {#dos-held-head}
+
+After a manual dose, Cora Max stops the head and checks that it stopped. If it can't confirm that, a red banner says so: *Cora could not confirm that Iodine stopped after a manual dose, so it may still be dosing. Open Apex Fusion now and set the head back to Auto. Cora keeps trying to stop it.* You also get one critical notification, *Iodine: may still be dosing*, and your phone shows the same banner. Open Apex Fusion and set the head back to Auto. When it's no longer at Manual On, use the banner's button to clear the warning and confirm **Clear the warning for Iodine?** Cora then stops trying, and nothing is sent to the Apex.
 
 ### What a head is used for {#what-a-head-is-used-for}
 
@@ -66,6 +78,16 @@ You can link a water-change pair (new saltwater in, old water out) as a **Paired
 Each Red Sea unit has a page that fits what it does: ReefDose heads and containers, the ReefATO+ reservoir, ReefMat roll days and ReefRun pump speeds. Supply alerts for ReefDose heads, the ReefATO+ reservoir and the ReefMat roll are set with **Alert settings** on the unit's page.
 
 If a Red Sea unit stops itself, its page tells you what's wrong and puts the fix right next to it. That's **Resume**, **Clear emergency**, **Sensor cleaned**, **I already loaded a new roll**, or **Reset** for a dosing head.
+
+### Maximum daily dose {#reefdose-max-daily}
+
+Each head has a **Maximum daily dose**, 300 mL a day to start with. It limits what automations, the Assistant, voice and the daily dose you set may dose in a day. Tap the **Maximum daily dose** tile, enter mL per day (more than 0, up to 10,000) and save, or tap **Use the default**. Past the limit Cora says *40 mL is above this head's maximum daily dose of 30 mL. Raise the maximum daily dose in this head's settings first.* A Neptune DŌS keeps its own **Daily limit for automations and the Assistant**, 10 mL to start with.
+
+### Timed top-off {#reefato-timed}
+
+Next to **Start top-off** and **Stop top-off** there's a timed top-off. Slide to 1 to 60 seconds (10 to start with) and tap **Top off for 10 seconds**. Cora asks **Start a timed top-off?**: *RO/DI water runs into the tank for 10 seconds, then Cora Max stops the pump.* Then it says *Topping off for 10 seconds. Cora Max stops the pump when the time is up.* A timed top-off always runs through the tank's Cora Max over the internet, so one has to be online. If none is, Cora says *A timed top-off runs over the internet, and Cora could not reach it. Nothing was started.* While one runs, another says *A timed top-off is already running on this ReefATO+. Nothing new was started.* Activity shows **Timed top-off**.
+
+The page also lists every reading the unit reports, and each one can be used in a rule. The raw leak read is named **ATO leak sensor raw read**, and it isn't treated as a leak sensor.
 
 
 
@@ -88,9 +110,13 @@ You can write Jecod pump schedules at the wall as well as on your phone. The edi
 
 **Copy schedule to…** gives this day to other pumps on any tank this Cora Max serves, each listed as *Tank · Pump*. Tick the pumps and tap **Review**. Nothing is sent yet. **Review copies** lists each pump with its state, **Not saved**, **Saved to pump** or **Failed** with the reason, and how many changes it gets. **Open editor** opens that pump's own editor on the copied day, and only its own save sends it, to that pump alone. If a save fails, the draft is kept so you can try again. If you leave while some pumps are not saved, Cora asks *Discard unsaved copies?* first.
 
+### Run opposite to another pump {#jecod-anti-sync}
+
+In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Save to pump**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
+
 ## AquaWiz {#aquawiz}
 
-An AquaWiz KH Controller has no page of its own on Cora Max. It's listed in **Devices**, where you can rename it, and its readings show on the dashboard like any other source. Add it here with **Add device → AquaWiz** or on your phone, and manage it on your phone. See [Connecting your equipment](/help/mobile-connections).
+An AquaWiz KH Controller has its own page on Cora Max. Open it from its row in **Devices**. **Read now** asks the controller for a fresh reading, at most once every 15 minutes per controller. Cora says *Updated*, or *Updated recently, next refresh available at 14:20*, or *Could not reach AquaWiz. Try again shortly.* The switch **Also read its pH** adds the controller's pH probe alongside your other pH sources. You can rename it from its row in **Devices**. Add it with **Add device → AquaWiz** or on your phone. See [Connecting your equipment](/help/mobile-connections). A rule or scene can read it too, with the step **Read the AquaWiz now**.
 
 ### Hourly reading from Cora Max {#aquawiz-hourly}
 

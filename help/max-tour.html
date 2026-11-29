@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -189,6 +190,10 @@
 <p>Every widget with a measured parameter shows its <strong>age</strong> and <strong>source</strong>, just like on your phone. A number with <code>2d</code> next to it is two days old. Device and control tiles show their own state instead.</p>
 <h3 id="when-the-screen-is-dimmed">When the screen is dimmed</h3>
 <p>After the <strong>Dim after</strong> time with no touch, the screen dims. Your first tap only wakes it, so it can't press a control by accident. Tap again to use the screen.</p>
+<h3 id="running-now">Running now</h3>
+<p>While something is running, a <strong>Running now</strong> tag shows in the top bar. That can be a feed mode, a scene, a dose, an update download or a calibration. Tap it for a card with one row per running thing and its clock. Where Cora Max can stop that kind of thing, the row has <strong>Stop</strong>, and <strong>Open page</strong> goes to the device's page. After you tap <strong>Stop</strong>, the row says <strong>Stopped</strong>, or <strong>Not confirmed</strong> if the device didn't confirm. If more is running than fits, the card ends with <strong>2 more running</strong> (or however many). A feed started outside Cora shows no tag.</p>
+<h3 id="animations">Animations</h3>
+<p>How much the screen moves is a setting. Open <strong>Settings → Cora Max Settings</strong>, and under <strong>DISPLAY</strong> pick <strong>Auto</strong>, <strong>Full</strong>, <strong>Reduced</strong> or <strong>Off</strong> for <strong>Animations</strong>. A Cora Max that hasn't been set starts on <strong>Off</strong>, which saves its processor. <strong>Reduced</strong> shows only short fades. <strong>Auto</strong> starts as measured and only ever steps down to <strong>Off</strong> if the screen struggles. If Android's own <strong>Remove animations</strong> setting is on, nothing moves whatever you choose here. The choice belongs to this Cora Max only.</p>
 <h2 id="the-tank-menu">The tank menu</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: The tank menu open over the dashboard, listing Log parameters, Journal, Reef Buddy and the other screens for the tank"><img src="/help/img/max-menu.webp" alt="The tank menu open over the dashboard, listing Log parameters, Journal, Reef Buddy and the other screens for the tank" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>The tank menu, opened from the tank name in the top bar.</figcaption></figure>
 <p>Tap the tank name to open the menu for the tank on screen.</p>
@@ -203,7 +208,7 @@
 <h2 id="if-something-looks-out-of-place">If something looks out of place</h2>
 <p>If readings look stale, or the status tag is amber or red, start with <a href="/help/troubleshooting">Troubleshooting</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-setup"><span>Previous</span><b>Setting up Cora Max</b></a><a class="pn-n" href="/help/max-reef-room"><span>Next</span><b>The Reef Room</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-13.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -594,7 +599,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

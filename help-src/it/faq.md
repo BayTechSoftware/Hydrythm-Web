@@ -2,7 +2,7 @@
 title: Domande frequenti
 description: Risposte brevi su cosa ti serve, Cora Max, usare Cora fuori casa, attrezzatura, avvisi, Reef Buddy, lingue, piani e i tuoi dati.
 section: Help
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 4
 ---
 
@@ -137,6 +137,10 @@ Cora non lo sta valutando: il suo avviso è spento, non ha un intervallo, oppure
 ### Posso fermare le notifiche di notte? {#can-i-stop-notifications-at-night}
 
 Cora Mobile non ha ore di silenzio sue. Usa la modalità Full immersion o Non disturbare del telefono, e fai passare Cora se vuoi comunque gli avvisi urgenti. Su Cora Max, **Attenuazione notturna** abbassa la luminosità dello schermo di notte, e puoi spegnere **Suono degli avvisi** in **AUDIO E VOCE** in **Impostazioni → Impostazioni Cora Max**. Di più in [Notifiche](/help/mobile-notifications#quiet-at-night).
+
+### Perché non ho ricevuto un avviso per una sola lettura strana? {#why-no-alert-for-one-reading}
+
+Un dispositivo che invia dati di continuo, come un controller o una sonda, deve leggere fuori dal tuo intervallo due volte di fila prima che scatti un nuovo avviso, quindi una lettura isolata viene ignorata. Un test registrato a mano, un risultato ICP o una lettura AquaWiz contano subito. Un avviso si chiude quando la lettura è tornata nell'intervallo con un piccolo margine. Di più in [Avvisi e soglie](/help/mobile-alerts#what-triggers-an-alert).
 
 ### Come silenzio un avviso per un po' senza spegnerlo? {#how-do-i-silence-an-alert}
 

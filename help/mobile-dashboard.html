@@ -148,6 +148,7 @@
 <summary>Alerts and automation</summary><ul>
 <li><a href="/help/max-alerts">Alerts on Cora Max</a></li>
 <li><a href="/help/max-automation">Scenes on Cora Max</a></li>
+<li><a href="/help/max-rules">Automations on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Records</summary><ul>
@@ -177,7 +178,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: A Cora Mobile dashboard"><img src="/help/img/mobile-dashboard.webp" alt="A Cora Mobile dashboard" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The tank header and the Reef Buddy card, then gauges, values, graphs and device tiles.</figcaption></figure>
 <h2 id="the-tank-header">The tank header</h2>
 <p>Every dashboard starts with:</p>
-<ul><li>The tank name, with a small glyph next to it. Tap the name to rename the tank. That's all it does.</li><li><strong>Feed</strong>, only on a tank with a Neptune™ Apex. It opens <strong>Feed mode</strong> with your Apex's <strong>Feed A</strong> to <strong>Feed D</strong> cycles. Your Apex decides what pauses and when it comes back, as you set it up there. While a cycle runs, the button shows which one, for example <strong>Feed A</strong>. Tap it and choose <strong>Cancel feed</strong> to end it early. Away from home, a Cora Max on the tank sends the command for you.</li><li>The newspaper icon, which opens the latest <strong>Reef Buddy</strong> briefing.</li><li>The share icon, which makes a snapshot of the tank. See <a href="/help/mobile-sharing">Sharing your tank</a>.</li><li>The ruler, which opens <strong>Units</strong> for this tank. See <a href="/help/mobile-tank-profile#units">Your tank profile</a>.</li><li>The pencil on the right, which opens <a href="/help/mobile-tank-profile">the tank profile</a>.</li></ul>
+<ul><li>The tank name, with a small glyph next to it. Tap the name to rename the tank. That's all it does.</li><li><strong>Feed</strong>, only on a tank with a Neptune™ Apex. It opens <strong>Feed mode</strong> with your Apex's <strong>Feed A</strong> to <strong>Feed D</strong> cycles. Your Apex decides what pauses and when it comes back, as you set it up there. While a cycle runs, the button shows which one, for example <strong>Feed A</strong>. Tap it and choose <strong>Cancel feed</strong> to end it early. Away from home, a Cora Max on the tank sends the command for you.</li><li><strong>Running now</strong>, a small tag that shows while something is running, such as a feed mode, a scene or a dose. Tap it for a card with one row per running thing and its clock, and a <strong>Stop</strong> button where Cora can stop that kind of thing. Afterwards the row says <strong>Stopped</strong>, or <strong>Not confirmed</strong> if the device didn't confirm. A feed started outside Cora shows no tag.</li><li>The newspaper icon, which opens the latest <strong>Reef Buddy</strong> briefing.</li><li>The share icon, which makes a snapshot of the tank. See <a href="/help/mobile-sharing">Sharing your tank</a>.</li><li>The ruler, which opens <strong>Units</strong> for this tank. See <a href="/help/mobile-tank-profile#units">Your tank profile</a>.</li><li>The pencil on the right, which opens <a href="/help/mobile-tank-profile">the tank profile</a>.</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Three controls that look alike</p><p>The tank name renames the tank. The pencil on the right opens the tank <strong>profile</strong>. To edit the dashboard itself, tap <strong>Edit dashboard</strong> just under the widgets.</p></aside>
 <p>If you have more than one tank, swipe sideways to move between them. See <a href="/help/mobile-tanks">Managing your tanks</a>.</p>
 <h2 id="the-reef-buddy-card">The Reef Buddy card</h2>
@@ -213,7 +214,7 @@
 <p>An old reading doesn't disappear just because it's older than the chart window. It stays on the widget with its age, so a stale value looks stale and doesn't look missing.</p>
 <p>For anything else, see <a href="/help/troubleshooting#a-widget-shows-no-value">Troubleshooting</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-account"><span>Previous</span><b>Signing in and account recovery</b></a><a class="pn-n" href="/help/mobile-metric-detail"><span>Next</span><b>Looking into a parameter</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.329 and Cora Mobile 1.4.30. Last checked 2026-10-18.</p>
+      <p class="stamp">Written for Cora Max 0.28.346 and Cora Mobile 1.4.43. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -604,7 +605,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=511e43518c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -2,7 +2,7 @@
 title: La schermata principale di Cora Max
 description: Cosa vogliono dire su Cora Max la barra in alto, l'etichetta di stato, gli avvisi, il menu della vasca e la dashboard, e come cambiare vasca.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -66,6 +66,14 @@ Ogni widget con un parametro misurato mostra la sua **età** e la sua **fonte**,
 ### Quando lo schermo è attenuato {#when-the-screen-is-dimmed}
 
 Dopo il tempo di **Attenua dopo** senza tocchi, lo schermo si attenua. Il primo tocco lo risveglia soltanto, così non può premere un comando per sbaglio. Tocca di nuovo per usare lo schermo.
+
+### In corso {#running-now}
+
+Mentre qualcosa è in funzione, nella barra in alto compare l'etichetta **In corso**. Può essere una modalità pasto, una scena, un dosaggio, il download di un aggiornamento o una calibrazione. Toccala per una scheda con una riga per ogni cosa in corso e il suo timer. Dove Cora Max può fermare quel tipo di cosa, la riga ha **Ferma**, e **Apri pagina** porta alla pagina del dispositivo. Dopo **Ferma**, la riga dice **Fermato**, oppure **Non confermato** se il dispositivo non lo ha confermato. Se è in corso più di quanto sta nello spazio, la scheda finisce con **Altre 2 in corso** (o quante sono). Un pasto avviato fuori da Cora non mostra l'etichetta.
+
+### Animazioni {#animations}
+
+Quanto si muove lo schermo è un'impostazione. Apri **Impostazioni → Impostazioni Cora Max** e sotto **SCHERMO** scegli per **Animazioni** **Auto**, **Complete**, **Ridotte** o **Disattivate**. Un Cora Max che non è stato impostato parte su **Disattivate**, che alleggerisce il suo processore. **Ridotte** mostra solo brevi dissolvenze. **Auto** parte come misurato e scende a **Disattivate** solo se lo schermo fatica. Se l'impostazione Android **Rimuovi animazioni** è attiva, nulla si muove qualunque cosa scelga qui. La scelta vale solo per questo Cora Max.
 
 ## Il menu della vasca {#the-tank-menu}
 

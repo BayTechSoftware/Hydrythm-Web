@@ -148,6 +148,7 @@
 <summary>Alertas y automatización</summary><ul>
 <li><a href="/es/help/max-alerts">Alertas en Cora Max</a></li>
 <li><a href="/es/help/max-automation">Escenas en Cora Max</a></li>
+<li><a href="/es/help/max-rules">Automatizaciones en Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Registros</summary><ul>
@@ -184,6 +185,7 @@
 <p>La leyenda de la parte superior de la pantalla los repite.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Resultado</th><th>Significa</th></tr></thead><tbody><tr><td data-th="Resultado"><strong>Confirmado</strong></td><td data-th="Significa">El equipo respondió que lo hizo</td></tr><tr><td data-th="Resultado"><strong>Sin confirmar</strong></td><td data-th="Significa">Se envió, pero no llegó respuesta. No sabemos si funcionó</td></tr><tr><td data-th="Resultado"><strong>Rechazado</strong></td><td data-th="Significa">No se ejecutó. Lo bloqueó una regla de seguridad, un bloqueo o el propio equipo</td></tr><tr><td data-th="Resultado"><strong>Sin cambios</strong></td><td data-th="Significa">Ya estaba como lo pediste</td></tr></tbody></table></div>
 <p>Debajo de una entrada <strong>Rechazado</strong> o <strong>Sin confirmar</strong>, una línea explica por qué y qué revisar antes de volver a intentarlo. Por ejemplo: <em>Ningún dispositivo respondió a tiempo, así que PUEDE que se haya ejecutado. Comprueba el equipo antes de repetirlo.</em></p>
+<p>Un relleno temporizado de un ReefATO+ aparece como <strong>Relleno temporizado</strong>. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, la entrada lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.</p>
 <h2 id="cuando-algo-no-ha-pasado">Cuando algo no ha pasado</h2>
 <p>En una pantalla táctil, una orden que se envió pero nunca se confirmó se ve igual que una que funcionó. Esta pantalla te muestra la diferencia.</p>
 <ol><li>Busca la entrada de lo que pediste.</li><li>Si es <strong>Rechazado</strong>, lee el motivo que aparece debajo. No se ejecutó nada.</li><li>Si es <strong>Sin confirmar</strong>, revisa el propio equipo antes de volver a intentarlo, para no hacerlo dos veces.</li></ol>
@@ -191,7 +193,7 @@
 <h2 id="con-el-diario-al-lado">Con el diario al lado</h2>
 <p>Actividad muestra lo que hizo el sistema. El <a href="/es/help/max-records#journal">diario</a> muestra lo que hiciste tú a mano. Entre los dos se explican la mayoría de las sorpresas.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-records"><span>Anterior</span><b>Diario, fauna y mantenimiento</b></a><a class="pn-n" href="/es/help/max-intelligence"><span>Siguiente</span><b>Reef Buddy e informes</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.329 y Cora Mobile 1.4.30. Última revisión el 2026-10-18.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.346 y Cora Mobile 1.4.43. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -582,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=19b1e94fa4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

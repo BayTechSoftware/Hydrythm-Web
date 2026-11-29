@@ -2,7 +2,7 @@
 title: Partner collegati
 description: Consenti a un'azienda di manutenzione di leggere una vasca con un codice monouso, scegli se vede l'analisi di Cora o registra interventi nel diario, e scollegala quando vuoi.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-11-29
 order: 41
 group: Settings and account
 ---
@@ -78,7 +78,7 @@ Una registrazione non spunta nessuna attività della [Manutenzione](/help/mobile
 
 Nel [diario](/help/mobile-journal), una voce di un'azienda ha una piccola icona di edificio e **Da** seguito dal nome dell'azienda. Se l'azienda non ha un nome registrato, c'è scritto "Da un'azienda di servizi collegata". Una voce per un intervento non eseguito ha un'etichetta **Saltato**.
 
-Toccane una per aprire **Voce del diario**. Mostra il titolo, da chi viene, "Eseguito il" con la data, "Attrezzatura" con l'elemento e i dettagli, e **Note**. Il testo è quello dell'azienda, mostrato esattamente com'è e mai tradotto. Non puoi modificarlo: la schermata dice "Scritta dall'azienda, quindi non modificabile. Per rimuoverla, scorrila via nel diario." Eliminala come qualsiasi voce. Se ne elimini una, l'azienda non può riportarla indietro inviandola di nuovo. L'azienda può anche ritirare una voce che ha registrato per errore.
+Toccane una per aprire **Voce del diario**. Mostra il titolo, da chi viene, "Eseguito il" con la data, "Attrezzatura" con l'elemento e i dettagli, e **Note**. Il testo è quello dell'azienda, mostrato esattamente com'è e mai tradotto. Non puoi modificarlo: la schermata dice "Scritta dall’azienda. Puoi eliminarla, ma non modificarla. Per eliminarla, scorrila via nel diario." Eliminala come qualsiasi voce. Se ne elimini una, l'azienda non può riportarla indietro inviandola di nuovo. L'azienda può anche ritirare una voce che ha registrato per errore.
 
 ## Lasciare che un'azienda aggiunga test dell’acqua {#add-tests}
 

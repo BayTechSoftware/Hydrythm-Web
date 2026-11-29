@@ -2,7 +2,7 @@
 title: Inicio de sesión y recuperación de la cuenta
 description: ¿No puedes iniciar sesión? Restablece una contraseña olvidada, verifica o corrige tu dirección de correo, cambia tu nombre y cierra sesión en Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 5
 group: Getting started
 ---
@@ -23,6 +23,8 @@ Empieza por el caso que coincide con lo que ves.
 ## Formas de iniciar sesión {#ways-to-sign-in}
 
 Puedes iniciar sesión con **correo electrónico y contraseña**, o con **Continuar con Apple** o **Continuar con Google**. Usa siempre el mismo método.
+
+**Continuar con Apple** está en iPhone y en Android. En Android abre el inicio de sesión de Apple en una pestaña del navegador, y cerrar la pestaña simplemente cancela. Eliminar tu cuenta en Android también revoca el inicio de sesión con Apple.
 
 Si usas **Continuar con Apple**, elige **Compartir mi correo electrónico** cuando Apple te lo pregunte, para que los resultados de laboratorio e ICP puedan llegar a tu cuenta de Cora. Si ya elegiste ocultarlo, añade tu dirección real en [Correos de laboratorio e ICP](/help/mobile-account#lab-and-icp-emails).
 

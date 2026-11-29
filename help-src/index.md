@@ -2,7 +2,7 @@
 title: Cora Help
 description: Set up and use Cora Mobile and Cora Max: add your tank, connect your equipment, set alerts, read Reef Buddy and ICP results, pair Cora Max and fix problems.
 section: -
-reviewed: 2026-10-13
+reviewed: 2026-11-29
 order: 0
 ---
 
@@ -77,7 +77,7 @@ Every reading shows its source and age. If two sources disagree, such as a probe
 | Getting started | [Setting up Cora Max](/help/max-setup) · [The Cora Max home screen](/help/max-tour) · [The Reef Room](/help/max-reef-room) |
 | Your dashboard | [Editing the Cora Max dashboard](/help/max-dashboard-editing) |
 | Equipment | [Outlets and controls](/help/max-controls) · [Controlling equipment from Cora Max](/help/max-device-control) · [Devices and device health](/help/max-devices) |
-| Alerts and automation | [Alerts on Cora Max](/help/max-alerts) · [Scenes on Cora Max](/help/max-automation) |
+| Alerts and automation | [Alerts on Cora Max](/help/max-alerts) · [Scenes on Cora Max](/help/max-automation) · [Automations on Cora Max](/help/max-rules) |
 | Records | [Journal, livestock and maintenance](/help/max-records) · [Activity on Cora Max](/help/max-activity) |
 | Intelligence | [Reef Buddy and reports](/help/max-intelligence) · [Talking to Cora](/help/max-voice) |
 | Settings and account | [Cora Max settings](/help/max-settings) · [Updates and recovery](/help/max-updates) |

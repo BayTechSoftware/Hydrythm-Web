@@ -148,6 +148,7 @@
 <summary>Alertes et automatisation</summary><ul>
 <li><a href="/fr/help/max-alerts">Alertes sur Cora Max</a></li>
 <li><a href="/fr/help/max-automation">Scènes sur Cora Max</a></li>
+<li><a href="/fr/help/max-rules">Automatisations sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Journaux</summary><ul>
@@ -177,7 +178,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Un tableau de bord Cora Mobile"><img src="/help/img/mobile-dashboard.webp" alt="Un tableau de bord Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>L’en-tête de l’aquarium et la carte Reef Buddy, puis des jauges, des valeurs, des graphiques et des tuiles d’appareils.</figcaption></figure>
 <h2 id="the-tank-header">L’en-tête de l’aquarium</h2>
 <p>Chaque tableau de bord commence par :</p>
-<ul><li>Le nom de l’aquarium, avec un petit symbole à côté. Touchez le nom pour renommer l’aquarium. C’est tout ce qu’il fait.</li><li><strong>Nourrir</strong>, uniquement sur un aquarium équipé d’un Neptune™ Apex. Il ouvre le <strong>Mode nourrissage</strong> avec les cycles <strong>Nourrissage A</strong> à <strong>Nourrissage D</strong> de votre Apex. Votre Apex décide de ce qui se met en pause et du moment où cela repart, selon votre configuration sur l’Apex. Pendant qu’un cycle tourne, le bouton indique lequel, par exemple <strong>Nourrissage A</strong>. Touchez-le et choisissez <strong>Annuler le nourrissage</strong> pour l’arrêter avant la fin. Loin de chez vous, un Cora Max de l’aquarium envoie la commande pour vous.</li><li>L’icône de journal, qui ouvre le dernier briefing <strong>Reef Buddy</strong>.</li><li>L’icône de partage, qui crée un instantané de l’aquarium. Voir <a href="/fr/help/mobile-sharing">Partager votre aquarium</a>.</li><li>La règle, qui ouvre les <strong>Unités</strong> de cet aquarium. Voir <a href="/fr/help/mobile-tank-profile#units">Le profil de votre aquarium</a>.</li><li>Le crayon à droite, qui ouvre <a href="/fr/help/mobile-tank-profile">le profil de l’aquarium</a>.</li></ul>
+<ul><li>Le nom de l’aquarium, avec un petit symbole à côté. Touchez le nom pour renommer l’aquarium. C’est tout ce qu’il fait.</li><li><strong>Nourrir</strong>, uniquement sur un aquarium équipé d’un Neptune™ Apex. Il ouvre le <strong>Mode nourrissage</strong> avec les cycles <strong>Nourrissage A</strong> à <strong>Nourrissage D</strong> de votre Apex. Votre Apex décide de ce qui se met en pause et du moment où cela repart, selon votre configuration sur l’Apex. Pendant qu’un cycle tourne, le bouton indique lequel, par exemple <strong>Nourrissage A</strong>. Touchez-le et choisissez <strong>Annuler le nourrissage</strong> pour l’arrêter avant la fin. Loin de chez vous, un Cora Max de l’aquarium envoie la commande pour vous.</li><li><strong>En cours</strong>, une petite pastille qui s’affiche tant que quelque chose tourne, comme un mode nourrissage, une scène ou un dosage. Touchez-la pour une carte avec une ligne par élément en cours et son chrono, et un bouton <strong>Arrêter</strong> quand Cora peut arrêter ce type d’élément. Ensuite la ligne indique <strong>Arrêté</strong>, ou <strong>Non confirmé</strong> si l’appareil ne l’a pas confirmé. Un nourrissage lancé en dehors de Cora n’affiche pas de pastille.</li><li>L’icône de journal, qui ouvre le dernier briefing <strong>Reef Buddy</strong>.</li><li>L’icône de partage, qui crée un instantané de l’aquarium. Voir <a href="/fr/help/mobile-sharing">Partager votre aquarium</a>.</li><li>La règle, qui ouvre les <strong>Unités</strong> de cet aquarium. Voir <a href="/fr/help/mobile-tank-profile#units">Le profil de votre aquarium</a>.</li><li>Le crayon à droite, qui ouvre <a href="/fr/help/mobile-tank-profile">le profil de l’aquarium</a>.</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Trois commandes qui se ressemblent</p><p>Le nom de l’aquarium sert à le renommer. Le crayon à droite ouvre le <strong>profil</strong> de l’aquarium. Pour modifier le tableau de bord lui-même, touchez <strong>Modifier le tableau de bord</strong> juste sous les widgets.</p></aside>
 <p>Si vous avez plusieurs aquariums, balayez vers la gauche ou la droite pour passer de l’un à l’autre. Voir <a href="/fr/help/mobile-tanks">Gérer vos aquariums</a>.</p>
 <h2 id="the-reef-buddy-card">La carte Reef Buddy</h2>
@@ -213,7 +214,7 @@
 <p>Une ancienne mesure ne disparaît pas simplement parce qu’elle est plus ancienne que la période du graphique. Elle reste sur le widget avec son âge : une valeur périmée a donc l’air périmée, pas manquante.</p>
 <p>Pour tout le reste, voir <a href="/fr/help/troubleshooting#a-widget-shows-no-value">Résolution de problèmes</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-account"><span>Précédent</span><b>Connexion et récupération de compte</b></a><a class="pn-n" href="/fr/help/mobile-metric-detail"><span>Suivant</span><b>Examiner un paramètre</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.329 et Cora Mobile 1.4.30. Vérifié pour la dernière fois le 2026-10-18.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.346 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -604,7 +605,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d99c2b3a82').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';
