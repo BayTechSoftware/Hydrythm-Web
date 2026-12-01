@@ -86,8 +86,6 @@ La pagina di un dispositivo dice se puoi comandarlo da lontano, tramite il Cora 
 3. Segui i passaggi della marca. A seconda della marca si tratta di una ricerca in rete, un indirizzo IP, un accesso o una chiave dispositivo. [Collegare la tua attrezzatura](/help/mobile-connections) ha i passaggi per ogni marca.
 4. Scegli la vasca a cui appartiene.
 
-![L'elenco delle marche in Aggiungi dispositivo](img/mobile-add-device-brands.webp "Scegli la marca del dispositivo che stai aggiungendo.")
-
 
 
 :::note Senza un Cora Max, alcune attrezzature sono solo locali

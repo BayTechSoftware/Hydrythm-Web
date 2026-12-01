@@ -86,8 +86,6 @@ La página de un dispositivo dice si puedes controlarlo a distancia, a través d
 3. Sigue los pasos de la marca. Según la marca, es un escaneo de red, una dirección IP, un inicio de sesión o una clave de dispositivo. [Conectar tus equipos](/help/mobile-connections) tiene los pasos de cada marca.
 4. Elige el acuario al que pertenece.
 
-![La lista de marcas de Agregar dispositivo](img/mobile-add-device-brands.webp "Elige la marca del equipo que vas a agregar.")
-
 
 
 :::note Sin un Cora Max, algunos equipos son solo locales

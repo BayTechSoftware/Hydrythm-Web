@@ -86,8 +86,6 @@ La page d’un appareil indique si vous pouvez le commander à distance, par le 
 3. Suivez les étapes de la marque. Selon la marque, c’est une recherche sur le réseau, une adresse IP, une connexion à un compte ou une clé d’appareil. [Connecter votre équipement](/help/mobile-connections) donne les étapes pour chaque marque.
 4. Choisissez l’aquarium auquel il appartient.
 
-![La liste des marques dans Ajouter un appareil](img/mobile-add-device-brands.webp "Choisissez la marque de l’appareil que vous ajoutez.")
-
 
 
 :::note Sans Cora Max, certains équipements sont uniquement locaux

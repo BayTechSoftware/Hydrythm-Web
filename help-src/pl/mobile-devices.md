@@ -86,8 +86,6 @@ Strona urządzenia mówi, czy możesz nim sterować z daleka przez Cora Max akwa
 3. Wykonaj kroki dla danej marki. W zależności od marki to skanowanie sieci, adres IP, logowanie albo klucz urządzenia. [Podłączanie sprzętu](/help/mobile-connections) opisuje kroki dla każdej marki.
 4. Wybierz akwarium, do którego należy.
 
-![Lista marek w Dodaj urządzenie](img/mobile-add-device-brands.webp "Wybierz markę dodawanego urządzenia.")
-
 
 
 :::note Bez Cora Max część sprzętu działa tylko lokalnie

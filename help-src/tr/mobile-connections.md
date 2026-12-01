@@ -9,8 +9,6 @@ group: Equipment
 
 Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağlantının neye ihtiyaç duyduğunu gösterir. Hepsi aynı şekilde başlar: **Cihazlar → Cihaz Ekle**, ardından **Cora ürünleri** ya da **Diğer markalar**'ı ve sonra markayı seçin.
 
-![Cihaz Ekle'deki marka listesi](img/mobile-add-device-brands.webp "Marka listesi.")
-
 
 | Marka | Ne açılır | Cora Max olmadan |
 |---|---|---|

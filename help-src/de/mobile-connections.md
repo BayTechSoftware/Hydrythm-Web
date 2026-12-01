@@ -9,8 +9,6 @@ group: Equipment
 
 Diese Seite zeigt, wie du jede Marke mit Cora verbindest und was jede Verbindung braucht. Alle fangen gleich an: **Geräte → Gerät hinzufügen**, dann wählst du **Cora-Produkte** oder **Andere Marken** und danach die Marke.
 
-![Die Markenliste unter Gerät hinzufügen](img/mobile-add-device-brands.webp "Die Markenliste.")
-
 
 | Marke | Öffnet | Ohne Cora Max |
 |---|---|---|

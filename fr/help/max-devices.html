@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-device-list">La liste des appareils</a></li><li><a href="#primary-cora-max">Cora Max principal : quel appareil parle à votre équipement</a></li><li><a href="#if-a-tanks-readings-stop">Si les mesures d’un aquarium s’arrêtent</a></li><li><a href="#managing-a-cora-max-from-your-phone">Gérer un Cora Max depuis votre téléphone</a></li></ul></nav>
 <p><strong>Paramètres → Appareils</strong> sur Cora Max liste l’équipement qu’il voit et l’état de chaque appareil. L’icône des appareils dans la barre du haut ouvre la même liste, filtrée sur l’aquarium affiché.</p>
 <h2 id="the-device-list">La liste des appareils</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : La liste des appareils sur Cora Max, découpée en sections"><img src="/help/img/max-devices.webp" alt="La liste des appareils sur Cora Max, découpée en sections" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La ligne de santé, les filtres Bac, Marque et Afficher, puis une carte repliée pour chaque type d’appareil.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : La liste des appareils sur Cora Max, découpée en sections"><img src="/help/img/max-devices.webp" alt="La liste des appareils sur Cora Max, découpée en sections" width="1280" height="512" loading="lazy" decoding="async"></button><figcaption>La ligne de santé, les filtres Bac, Marque et Afficher, puis une carte repliée pour chaque type d’appareil.</figcaption></figure>
 <p>Cora Max voit le même équipement que votre téléphone, car tous deux lisent le même compte. La liste est découpée en sections selon ce que fait l’appareil, et chaque section démarre repliée.</p>
 <h3 id="devices-health-line">La ligne de santé</h3>
 <p>Sous le titre, une ligne résume votre équipement : <strong>18 appareils · Tout fonctionne</strong> en vert, ou <strong>18 appareils · 2 à vérifier</strong> en orange. Elle devient rouge quand de l’eau ou une panne est en jeu. Touchez la partie qui parle de vérification et <strong>Afficher</strong> passe sur <strong>À vérifier</strong>. La ligne ne compte que les appareils, et ceux qui sont inactifs depuis un moment n’y figurent pas. Elle reste masquée pendant le chargement et quand vous n’avez aucun appareil.</p>
@@ -227,7 +227,7 @@
 <p>Sous <strong>Aquariums</strong>, chaque aquarium affiché par ce Cora Max a une carte avec <strong>Disposition du tableau de bord</strong>, <strong>Modifier l’aquarium</strong> et son appareil d’interrogation. <strong>Ajouter un aquarium</strong> et l’icône de retrait changent les aquariums qu’il affiche, et ces changements s’appliquent à tout le compte. Vous ne pouvez les faire que sur votre téléphone. Les étapes sont dans <a href="/fr/help/max-setup#changing-which-tanks-it-shows">Configurer Cora Max</a>. Le Cora Max principal d’un aquarium peut se changer depuis votre téléphone comme depuis Cora Max.</p>
 <p>Sous <strong>Réinitialisation</strong>, <strong>Réinitialiser l’écran</strong> renvoie l’écran à son écran d’association. Il reste sur votre Wi-Fi, vous pouvez donc l’associer à nouveau en Bluetooth, et les données de vos aquariums sont conservées. <strong>Retirer l’appareil</strong> le retire de votre compte. Les mesures de vos aquariums sont conservées, et vous pourrez l’associer à nouveau plus tard.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-device-control"><span>Précédent</span><b>Contrôler l’équipement depuis Cora Max</b></a><a class="pn-n" href="/fr/help/max-alerts"><span>Suivant</span><b>Alertes sur Cora Max</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.347 et Cora Mobile 1.4.43. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.358 et Cora Mobile 1.4.46. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -618,7 +618,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=4b171b702f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

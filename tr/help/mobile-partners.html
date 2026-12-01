@@ -215,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Bir şey yolunda görünmüyorsa</h2>
 <ul><li><strong>Duraklatıldı: planınıza dahil değil.</strong> Planınız artık bağlı iş ortaklarını içermiyor. Şirket listede kalır ama akvaryumu okuyamaz. Planları açmak için <strong>Planları gör</strong> yazan etikete dokunun. Cora Essential ya da üstüne geçmek duraklatmayı kaldırır.</li><li><strong>Kod oluşturulamadı ya da bağlı şirketler yüklenemedi.</strong> Bağlantınızı kontrol edin ve tekrar deneyin. <strong>Tekrar dene</strong> listededir.</li><li><strong>Şirket kodun çalışmadığını söylüyor.</strong> Süresi dolmuş ya da zaten kullanılmış olabilir. <strong>Yeni kod al</strong> ile yeni bir kod oluşturun.</li><li><strong>Şirket bağlandıktan sonra listede yok.</strong> Yenilemek için aşağı çekin.</li><li><strong>Bağlı iş ortakları'nı bulamıyorsunuz.</strong> Akvaryumun ayarlar sayfasındadır, bu yüzden önce akvaryumu açın. Kaldırılmış bir akvaryumda görünmez.</li></ul>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-support"><span>Önceki</span><b>Sorun bildirme</b></a></nav>
-      <p class="stamp">Cora Max 0.28.347 ve Cora Mobile 1.4.43 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <p class="stamp">Cora Max 0.28.358 ve Cora Mobile 1.4.46 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=a05df7c0be').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';
