@@ -9,6 +9,8 @@ group: Equipment
 
 Ta strona pokazuje, jak podłączyć do Cory sprzęt każdej marki i czego potrzebuje każde połączenie. Wszystkie zaczynają się tak samo: **Urządzenia → Dodaj urządzenie**, a potem wybór **Produkty Cora** lub **Inne marki** i na końcu marki.
 
+![Lista marek w Dodaj urządzenie](img/mobile-add-device-brands.webp "Lista marek.")
+
 
 | Marka | Co otwiera | Bez Cora Max |
 |---|---|---|

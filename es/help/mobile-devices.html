@@ -205,6 +205,7 @@
 <p>La página de un dispositivo dice si puedes controlarlo a distancia, a través del Cora Max del acuario: <strong>Control remoto: listo</strong>, o <strong>Control remoto: no disponible</strong> con un motivo. Los motivos son <em>ningún dispositivo Cora de este acuario lo está ejecutando ahora</em> y <em>el dispositivo Cora que lo ejecuta lleva un rato sin conectarse</em>. Más detalles en <a href="/es/help/mobile-multi-device">Más de un dispositivo Cora</a>.</p>
 <h2 id="adding-equipment">Añadir equipos</h2>
 <ol><li>En la pestaña <strong>Dispositivos</strong>, toca <strong>Agregar dispositivo</strong>.</li><li>Elige <strong>Productos Cora</strong> para los dispositivos de Cora, u <strong>Otras marcas</strong> para el resto: <strong>Neptune Apex</strong>, <strong>Red Sea™</strong>, <strong>Jecod</strong> o <strong>AquaWiz</strong>.</li><li>Sigue los pasos de la marca. Según la marca, es un escaneo de red, una dirección IP, un inicio de sesión o una clave de dispositivo. <a href="/es/help/mobile-connections">Conectar tus equipos</a> tiene los pasos de cada marca.</li><li>Elige el acuario al que pertenece.</li></ol>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La lista de marcas de Agregar dispositivo"><img src="/help/img/mobile-add-device-brands.webp" alt="La lista de marcas de Agregar dispositivo" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Elige la marca del equipo que vas a agregar.</figcaption></figure>
 <aside class="cal cal-note"><p class="cal-t">Sin un Cora Max, algunos equipos son solo locales</p><p>A los equipos Neptune Apex, Red Sea y Jecod se llega por tu red doméstica o por Bluetooth. Sin un Cora Max, la pantalla de añadir dice <em>Sin Cora Max, esta integración solo funciona localmente en la app Mobile.</em> Tu teléfono solo los lee y los controla mientras está en la misma red (o al alcance del Bluetooth). Fuera de casa ves las últimas lecturas que guardó tu teléfono y no puedes controlarlos. Un Cora Max en el acuario los lee a todas horas y transmite tus órdenes. Más información en <a href="/es/help/mobile-connections#local-only">Conectar tus equipos</a>.</p></aside>
 <p>Cuando añades un equipo de tu red, tu teléfono tiene que estar en la misma red que el equipo.</p>
 <h3 id="bluetooth-capacity">Capacidad de Bluetooth</h3>
@@ -236,7 +237,7 @@
 <p>Pierdes la conexión en directo. Si el dispositivo se conectaba con una cuenta del fabricante, también pierdes el inicio de sesión guardado, así que tendrás que iniciar sesión otra vez si lo vuelves a añadir.</p>
 <aside class="cal cal-tip"><p class="cal-t">Silencia un dispositivo ruidoso sin quitarlo</p><p>Si un dispositivo funciona bien pero avisa demasiado, cambia sus umbrales o sus ajustes de notificación en <a href="/es/help/mobile-alerts">Alertas y umbrales</a>. Mantienes la conexión y los datos, y se acaba el ruido.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-sharing"><span>Anterior</span><b>Compartir tu acuario</b></a><a class="pn-n" href="/es/help/mobile-connections"><span>Siguiente</span><b>Conectar tus equipos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.358 y Cora Mobile 1.4.46. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.359 y Cora Mobile 1.4.46. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -627,7 +628,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=554a6278f4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

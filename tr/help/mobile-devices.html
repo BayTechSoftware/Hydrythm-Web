@@ -205,6 +205,7 @@
 <p>Bir cihazın sayfası, onu akvaryumun Cora Max'i üzerinden uzaktan kontrol edip edemeyeceğinizi söyler: <strong>Uzaktan kontrol: hazır</strong> ya da bir nedenle birlikte <strong>Uzaktan kontrol: kullanılamıyor</strong>. Nedenler şunlardır: <em>bu akvaryumdaki hiçbir Cora cihazı şu an bunu çalıştırmıyor</em> ve <em>bunu çalıştıran Cora cihazı bir süredir bağlanmadı</em>. Ayrıntılar için <a href="/tr/help/mobile-multi-device">Birden fazla Cora cihazı</a> sayfasına bakın.</p>
 <h2 id="adding-equipment">Ekipman ekleme</h2>
 <ol><li><strong>Cihazlar</strong> sekmesinde <strong>Cihaz Ekle</strong>'ye dokunun.</li><li>Cora'nın kendi cihazları için <strong>Cora ürünleri</strong>'ni, geri kalanı için <strong>Diğer markalar</strong>'ı seçin: <strong>Neptune Apex</strong>, <strong>Red Sea™</strong>, <strong>Jecod</strong> ya da <strong>AquaWiz</strong>.</li><li>Markanın adımlarını izleyin. Markaya göre bu bir ağ taraması, bir IP adresi, bir giriş ya da bir cihaz anahtarıdır. Her markanın adımları <a href="/tr/help/mobile-connections">Ekipmanınızı bağlama</a> sayfasında.</li><li>Ait olduğu akvaryumu seçin.</li></ol>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cihaz Ekle&#x27;deki marka listesi"><img src="/help/img/mobile-add-device-brands.webp" alt="Cihaz Ekle&#x27;deki marka listesi" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Eklediğiniz cihazın markasını seçin.</figcaption></figure>
 <aside class="cal cal-note"><p class="cal-t">Cora Max olmadan bazı ekipmanlar yalnızca yereldir</p><p>Neptune Apex, Red Sea ve Jecod ekipmanına ev ağınız ya da Bluetooth üzerinden ulaşılır. Cora Max yoksa ekleme ekranında <em>Bu entegrasyon, Cora Max olmadan yalnızca Mobile uygulamasında yerel olarak çalışır.</em> yazar. Telefonunuz onu yalnızca aynı ağdayken (ya da Bluetooth menzilindeyken) okur ve kontrol eder. Evden uzaktayken telefonunuzun kaydettiği son ölçümleri görürsünüz ve onu kontrol edemezsiniz. Akvaryumdaki bir Cora Max onu gece gündüz okur ve komutlarınızı iletir. Ayrıntılar <a href="/tr/help/mobile-connections#local-only">Ekipmanınızı bağlama</a> sayfasında.</p></aside>
 <p>Ağınızdan ekipman eklerken telefonunuzun ekipmanla aynı ağda olması gerekir.</p>
 <h3 id="bluetooth-capacity">Bluetooth kapasitesi</h3>
@@ -236,7 +237,7 @@
 <p>Canlı bağlantıyı kaybedersiniz. Cihaz bir üretici hesabı üzerinden bağlandıysa kayıtlı giriş bilgisini de kaybedersiniz, bu yüzden onu yeniden eklerseniz tekrar giriş yapmanız gerekir.</p>
 <aside class="cal cal-tip"><p class="cal-t">Gürültülü bir cihazı kaldırmadan susturun</p><p>Bir cihaz iyi çalışıyor ama çok sık uyarı veriyorsa <a href="/tr/help/mobile-alerts">Uyarılar ve eşikler</a> içinde eşiklerini ya da bildirim ayarlarını değiştirin. Bağlantıyı ve veriyi korursunuz, gürültü de durur.</p></aside>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-sharing"><span>Önceki</span><b>Akvaryumunuzu paylaşın</b></a><a class="pn-n" href="/tr/help/mobile-connections"><span>Sonraki</span><b>Ekipmanınızı bağlama</b></a></nav>
-      <p class="stamp">Cora Max 0.28.358 ve Cora Mobile 1.4.46 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <p class="stamp">Cora Max 0.28.359 ve Cora Mobile 1.4.46 için yazılmıştır. Son kontrol: 2026-11-29.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -627,7 +628,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=a05df7c0be').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=3a969760c0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

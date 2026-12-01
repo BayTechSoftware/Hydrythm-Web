@@ -86,6 +86,8 @@ Auf der Seite eines Geräts steht, ob du es von unterwegs über das Cora Max des
 3. Folge den Schritten der Marke. Je nach Marke ist das ein Netzwerkscan, eine IP-Adresse, eine Anmeldung oder ein Geräteschlüssel. [Deine Ausrüstung verbinden](/help/mobile-connections) hat die Schritte für jede Marke.
 4. Wähl das Becken, zu dem es gehört.
 
+![Die Markenliste unter Gerät hinzufügen](img/mobile-add-device-brands.webp "Wähle die Marke des Geräts, das du hinzufügst.")
+
 
 
 :::note Ohne Cora Max ist manche Ausrüstung nur lokal

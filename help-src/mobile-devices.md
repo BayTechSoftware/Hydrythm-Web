@@ -85,6 +85,8 @@ A device's page says whether you can control it from away, through the tank's Co
 3. Follow the brand's steps. Depending on the brand that's a network scan, an IP address, a sign-in or a device key. [Connecting your equipment](/help/mobile-connections) has the steps for each brand.
 4. Choose the tank it belongs to.
 
+![The Add Device brand list](img/mobile-add-device-brands.webp "Pick the brand of the equipment you are adding.")
+
 
 
 :::note Without a Cora Max, some equipment is local only

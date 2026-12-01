@@ -9,6 +9,8 @@ group: Equipment
 
 This page shows how to connect each brand of equipment to Cora and what each connection needs. They all start the same way: **Devices → Add Device**, then pick **Cora products** or **Other brands**, and then the brand.
 
+![The Add Device brand list](img/mobile-add-device-brands.webp "The brand list.")
+
 
 | Brand | Opens | Without a Cora Max |
 |---|---|---|

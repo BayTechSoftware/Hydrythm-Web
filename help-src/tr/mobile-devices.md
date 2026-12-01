@@ -86,6 +86,8 @@ Bir cihazın sayfası, onu akvaryumun Cora Max'i üzerinden uzaktan kontrol edip
 3. Markanın adımlarını izleyin. Markaya göre bu bir ağ taraması, bir IP adresi, bir giriş ya da bir cihaz anahtarıdır. Her markanın adımları [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 4. Ait olduğu akvaryumu seçin.
 
+![Cihaz Ekle'deki marka listesi](img/mobile-add-device-brands.webp "Eklediğiniz cihazın markasını seçin.")
+
 
 
 :::note Cora Max olmadan bazı ekipmanlar yalnızca yereldir

@@ -215,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Si algo no va bien</h2>
 <ul><li><strong>En pausa: no incluido en tu plan.</strong> Tu plan ya no incluye socios conectados. La empresa sigue en la lista pero no puede leer el acuario. Toca la etiqueta, que dice <strong>Ver planes</strong>, para abrir los planes. Pasar a Cora Essential o superior levanta la pausa.</li><li><strong>No se pudo crear un código o cargar las empresas conectadas.</strong> Comprueba tu conexión e inténtalo de nuevo. <strong>Reintentar</strong> está en la lista.</li><li><strong>La empresa dice que el código no funciona.</strong> Puede haber caducado o ya estar usado. Crea uno nuevo con <strong>Obtener un código nuevo</strong>.</li><li><strong>La empresa no aparece en la lista tras conectarse.</strong> Desliza hacia abajo para actualizar.</li><li><strong>No encuentras Socios conectados.</strong> Está en la página de ajustes del acuario, así que abre primero el acuario. Un acuario quitado no lo muestra.</li></ul>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-support"><span>Anterior</span><b>Informar de un problema</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.358 y Cora Mobile 1.4.46. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.359 y Cora Mobile 1.4.46. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=554a6278f4').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=be11f7c88c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';
