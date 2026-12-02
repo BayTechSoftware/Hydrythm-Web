@@ -19,6 +19,8 @@ Un relleno temporizado de un ReefATO+ aparece como **Relleno temporizado**. Si C
 
 ## Todo, Casa y acuarios {#scopes}
 
+Para ver qué hizo una escena o una automatización, abre **Ajustes → Actividad** y toca **Casa** (o **Todo**).
+
 - **Una etiqueta de acuario** lista lo que pasó en ese acuario.
 - **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena**.
 - **Todo** muestra todos los acuarios y Casa juntos, lo más reciente primero. La leyenda de cada fila empieza con el nombre del acuario, o **Casa**.

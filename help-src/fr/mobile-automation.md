@@ -92,6 +92,8 @@ Vous pouvez aussi conditionner une seule action. Touchez **Seulement si…** sur
 
 ## Ce qu’une règle peut faire {#actions}
 
+**Comment lancer Cora Assistant depuis une automatisation ?** Ajoutez l’action **Lancer Cora Assistant** à la règle ou à la scène : elle démarre une session vocale sur votre Cora Max.
+
 Une action qui nécessite un équipement n’apparaît que sur un aquarium qui a cet équipement.
 
 | Action | Ce qu’elle fait |

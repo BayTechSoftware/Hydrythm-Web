@@ -26,6 +26,8 @@ Una pausa per l'alimentazione toglie la pompa dalla sua programmazione per un po
 
 ## L'editor della programmazione
 
+Per programmare una pompa Jecod (Jebao), apri la sua pagina, scegli **Programmazione** e tocca **Modifica**.
+
 Ogni schermata della programmazione ha le stesse tre parti.
 
 In alto c'è il grafico della giornata. Mostra tutta la giornata da 0 a 24 ore, e ogni fascia è un blocco alto quanto la sua intensità. È il modo più veloce per controllare che una programmazione faccia quello che pensi.

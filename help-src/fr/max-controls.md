@@ -27,6 +27,8 @@ Remettez la prise sur **Auto** quand vous avez fini, car rien d’autre ne le fe
 
 ## Depuis le tableau de bord {#switching-from-the-dashboard}
 
+Pour allumer une prise depuis le tableau de bord de Cora Max, touchez sa tuile et choisissez **On** (ou **Off**, ou **Auto**).
+
 Les tuiles de prises affichent les trois états, avec l’état actuel mis en avant. Touchez celui que vous voulez.
 
 Certaines prises ont un **cadenas**. Il veut dire que la prise vous demande de confirmer avant de changer, pour qu’un appui par erreur ne puisse pas couper un équipement essentiel. Quand vous la touchez, une fenêtre affiche la prise, son état actuel, le forçage que vous allez appliquer et ce qu’il peut faire à l’aquarium. Il n’y a pas de verrou à désactiver ailleurs.

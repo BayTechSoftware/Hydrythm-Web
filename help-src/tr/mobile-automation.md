@@ -92,6 +92,8 @@ Tek bir eylemi de bir koşula bağlayabilirsiniz. O adımda **Yalnızca şu duru
 
 ## Bir kural neler yapabilir {#actions}
 
+**Cora Assistant'ı bir otomasyondan nasıl başlatırım?** Kurala ya da sahneye **Cora Assistant'ı başlat** eylemini ekleyin: Cora Max'inizde bir sesli oturum başlatır.
+
 Ekipman gerektiren bir eylem yalnızca o ekipmanı olan bir akvaryumda görünür.
 
 | Eylem | Ne yapar |

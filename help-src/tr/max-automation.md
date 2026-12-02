@@ -22,6 +22,8 @@ Düzenlemek için bir sahneye, yeni bir sahne oluşturmak için **Yeni Sahne**'y
 
 ## Sahne oluşturma {#building-a-scene}
 
+**Cora Assistant'ı bir otomasyondan nasıl başlatırım?** Sahneye ya da otomasyona **Cora Assistant'ı başlat** adımını ekleyin: Cora Max'inizde bir sesli oturum başlatır.
+
 ![Cora Max'te boş bir Yeni Sahne formu](img/max-scene-builder.webp "Yeni bir sahne: ad, Kalıcı ya da Süreli, Çalıştırmadan önce sor, ardından Adım Ekle.")
 
 1. Bir **Sahne adı** yazın.

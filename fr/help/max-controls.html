@@ -182,6 +182,7 @@
 <p><strong>Off</strong> et <strong>On</strong> sont des forçages manuels. Ils agissent tout de suite et <strong>restent en place jusqu’à ce que vous les changiez</strong>. Ils n’expirent pas, et rien ne les annule à votre place.</p>
 <aside class="cal cal-warning"><p class="cal-t">Un forçage manuel n’expire pas</p><p>Remettez la prise sur <strong>Auto</strong> quand vous avez fini, car rien d’autre ne le fera. Un forçage n’est pas un verrou pour autant. Vous, votre voix ou une automatisation pouvez encore le changer plus tard.</p></aside>
 <h2 id="switching-from-the-dashboard">Depuis le tableau de bord</h2>
+<p>Pour allumer une prise depuis le tableau de bord de Cora Max, touchez sa tuile et choisissez <strong>On</strong> (ou <strong>Off</strong>, ou <strong>Auto</strong>).</p>
 <p>Les tuiles de prises affichent les trois états, avec l’état actuel mis en avant. Touchez celui que vous voulez.</p>
 <p>Certaines prises ont un <strong>cadenas</strong>. Il veut dire que la prise vous demande de confirmer avant de changer, pour qu’un appui par erreur ne puisse pas couper un équipement essentiel. Quand vous la touchez, une fenêtre affiche la prise, son état actuel, le forçage que vous allez appliquer et ce qu’il peut faire à l’aquarium. Il n’y a pas de verrou à désactiver ailleurs.</p>
 <p>Par défaut, le cadenas est sur les chauffages, les groupes froids, les pompes de remontée, l’osmolateur (ATO), les nourrisseurs et toute prise que Cora ne sait pas classer. L’éclairage, les écumeurs, les pompes de brassage, les pompes doseuses, les réacteurs, les UV et les ventilateurs changent d’un seul appui.</p>
@@ -204,7 +205,7 @@
 <p>Chaque demande est enregistrée, avec ce qui l’a demandée et comment elle s’est passée, qu’elle vienne de Cora Mobile, d’un Cora Max, de la voix, de l’Assistant ou d’une automatisation. Sur Cora Max, touchez le nom de l’aquarium dans la barre du haut et choisissez <strong>Activité</strong>. Sur votre téléphone, c’est dans <strong>Paramètres → Activité</strong>. Plus de détails dans <a href="/fr/help/max-activity">Activité sur Cora Max</a>.</p>
 <p>Quand quelque chose a changé sans que vous sachiez pourquoi, regardez là en premier.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-dashboard-editing"><span>Précédent</span><b>Modifier le tableau de bord Cora Max</b></a><a class="pn-n" href="/fr/help/max-device-control"><span>Suivant</span><b>Contrôler l’équipement depuis Cora Max</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.369 et Cora Mobile 1.4.51. Vérifié pour la dernière fois le 2026-10-13.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -595,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=0cda138d5c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

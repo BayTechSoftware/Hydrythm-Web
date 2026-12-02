@@ -31,6 +31,8 @@ Gördüğünüzle eşleşen durumdan başlayın.
 
 ## Şifrenizi unuttuysanız {#forgotten-password}
 
+**Şifremi unuttum. Ne yapmalıyım?** Şifrenizi kendiniz sıfırlayabilirsiniz.
+
 Giriş ekranında **Şifrenizi mi unuttunuz?**'a dokunun, e-posta adresinizi girin ve **Bağlantı Gönder**'e dokunun. Bağlantıyı aynı cihazda açın ve yeni bir şifre belirleyin.
 
 :::note Mesaj her iki durumda da aynıdır

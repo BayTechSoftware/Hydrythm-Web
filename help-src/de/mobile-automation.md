@@ -92,6 +92,8 @@ Du kannst auch eine einzelne Aktion absichern. Tippe bei diesem Schritt auf **Nu
 
 ## Was eine Regel tun kann {#actions}
 
+**Wie starte ich Cora Assistant aus einer Automation?** Füge der Regel oder Szene die Aktion **Cora Assistant starten** hinzu: Sie startet eine Sprachsitzung auf deinem Cora Max.
+
 Eine Aktion, die Ausrüstung braucht, erscheint nur bei einem Becken, das diese Ausrüstung hat.
 
 | Aktion | Was sie tut |

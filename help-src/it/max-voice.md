@@ -42,6 +42,8 @@ Solo il **Dispositivo di risposta** ascolta "Hey Cora". Gli altri schermi Cora M
 
 ## Cosa puoi chiedere
 
+Che cosa puoi chiedere a Cora a voce su Cora Max? Di' "Hey Cora" e chiedi della tua vasca, oppure di' a Cora cosa fare con la tua attrezzatura (vedi sotto).
+
 Domande sulla vasca:
 
 - *"Com'è la mia alcalinità?"*

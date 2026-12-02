@@ -31,6 +31,8 @@ If you use **Continue with Apple**, choose **Share My Email** when Apple asks, s
 
 ## Forgotten password {#forgotten-password}
 
+**I forgot my password. What should I do?** You can reset it yourself.
+
 On the sign-in screen, tap **Forgot password?**, enter your email address and tap **Send Link**. Open the link on the same device and set a new password.
 
 :::note The message is the same either way

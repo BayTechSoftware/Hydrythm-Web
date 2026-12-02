@@ -42,6 +42,8 @@ Solo el **Dispositivo que responde** escucha "Hey Cora". Tus otras pantallas Cor
 
 ## Qué puedes preguntar
 
+¿Qué puedes preguntarle a Cora por voz en Cora Max? Di "Hey Cora" y pregunta por tu acuario, o dile a Cora qué hacer con tu equipo (mira abajo).
+
 Preguntas sobre el acuario:
 
 - *"¿Cuál es mi alcalinidad?"*

@@ -19,6 +19,8 @@ Ein zeitgesteuertes Nachfüllen einer ReefATO+ erscheint als **Zeitgesteuertes N
 
 ## Alle, Zuhause und Becken {#scopes}
 
+Um zu sehen, was eine Szene oder eine Automation getan hat, öffne **Einstellungen → Aktivität** und tippe auf **Zuhause** (oder **Alle**).
+
 - **Ein Becken-Chip** listet auf, was an diesem Becken passiert ist.
 - **Zuhause** listet Aktionen, die zu keinem Becken gehören. Eine Szene oder Automation, die kein Becken oder mehr als eines betrifft, legt ihre Zeile **Szene** hier ab.
 - **Alle** zeigt jedes Becken und Zuhause zusammen, das Neueste zuerst. Die Beschriftung jeder Zeile beginnt mit dem Namen des Beckens oder **Zuhause**.

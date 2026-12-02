@@ -92,6 +92,8 @@ También puedes condicionar una sola acción. Toca **Solo si…** en ese paso y 
 
 ## Qué puede hacer una regla {#actions}
 
+**¿Cómo inicio Cora Assistant desde una automatización?** Añade a la regla o a la escena la acción **Iniciar Cora Assistant**: inicia una sesión de voz en tu Cora Max.
+
 Una acción que necesita un equipo solo aparece en un acuario que tiene ese equipo.
 
 | Acción | Qué hace |

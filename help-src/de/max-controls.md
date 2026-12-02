@@ -27,6 +27,8 @@ Stell sie zurück auf **Auto**, wenn du fertig bist, denn sonst tut es niemand. 
 
 ## Auf dem Dashboard schalten {#switching-from-the-dashboard}
 
+Um eine Steckdose am Dashboard des Cora Max einzuschalten, tippe auf ihre Kachel und wähle **Ein** (oder **Aus** oder **Auto**).
+
 Steckdosen-Kacheln zeigen die drei Zustände und heben den aktuellen hervor. Tippe auf den, den du willst.
 
 Manche Steckdosen haben ein **Vorhängeschloss**. Es bedeutet, dass die Steckdose dich vor einer Änderung um Bestätigung bittet, damit ein versehentliches Tippen nichts Wichtiges schaltet. Wenn du darauf tippst, zeigt ein Dialog die Steckdose, ihren aktuellen Zustand, die Übersteuerung, die du gleich setzt, und was das mit dem Becken machen kann. Es gibt keine Sperre, die du anderswo ausschalten müsstest.

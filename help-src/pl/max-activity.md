@@ -19,6 +19,8 @@ Otworzysz go z **menu akwarium** (dotknij nazwy akwarium na górnym pasku) albo 
 Każdy wiersz pokazuje sprzęt i to, o co poproszono, na przykład *Pompa powrotna: Wyłączono*, oraz godzinę. Mówi też dwie inne rzeczy.
 
 
+Aby zobaczyć, co zrobiła scena lub automatyzacja, dotknij **Dom** (albo **Wszystko**).
+
 **Akwarium, Dom lub Wszystko.** Na górze są trzy chipy: nazwa Twojego akwarium, **Dom** i **Wszystko**. **Dom** wymienia działania, które nie należą do żadnego akwarium. Scena lub automatyzacja, która nie dotyczy żadnego akwarium albo dotyczy więcej niż jednego, zapisuje tu swój wiersz **Scena** (*Uruchomiono scenę*). **Wszystko** pokazuje razem akwarium i Dom, od najnowszych.
 
 **Co o to poprosiło.** Na przykład **Dotknięcie na tym Cora**, **Głos na tym Cora**, **Aplikacja Cora**, **Głos w aplikacji Cora**, **Reguła automatyzacji** albo **Wysłano z chmury**.

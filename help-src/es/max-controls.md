@@ -27,6 +27,8 @@ Vuelve a ponerla en **Auto** cuando termines, porque nada más lo hará. Eso sí
 
 ## Cambiar desde el panel {#switching-from-the-dashboard}
 
+Para encender una toma desde el panel de Cora Max, toca su tarjeta y elige **Encendido** (o **Apagado**, o **Auto**).
+
 Las tarjetas de tomas muestran los tres estados, con el actual resaltado. Toca el que quieras.
 
 Algunas tomas tienen un **candado**. Significa que la toma te pide que confirmes antes de cambiar, para que un toque accidental no apague algo crítico. Cuando la tocas, un cuadro de diálogo muestra la toma, su estado actual, el cambio que vas a hacer y lo que eso puede provocar en el acuario. No hay ningún bloqueo que desactivar en otro sitio.

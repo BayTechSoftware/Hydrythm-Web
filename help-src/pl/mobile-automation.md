@@ -92,6 +92,8 @@ Możesz też uzależnić pojedynczą akcję. Dotknij **Tylko jeśli…** przy ty
 
 ## Co może zrobić reguła {#actions}
 
+**Jak uruchomić Cora Assistant z automatyzacji?** Dodaj do reguły lub sceny akcję **Uruchom Cora Assistant**: uruchamia ona sesję głosową na Twoim Cora Max.
+
 Akcja, która wymaga sprzętu, pojawia się tylko przy akwarium, które ma ten sprzęt.
 
 | Akcja | Co robi |

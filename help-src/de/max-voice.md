@@ -42,6 +42,8 @@ Nur das **Antwortgerät** hört auf "Hey Cora". Deine anderen Cora Max-Bildschir
 
 ## Was du fragen kannst
 
+Was kannst du Cora auf dem Cora Max per Sprache fragen? Sag "Hey Cora" und frag nach deinem Becken, oder sag Cora, was sie mit deiner Ausrüstung tun soll (siehe unten).
+
 Fragen zum Becken:
 
 - *"Wie ist meine Alkalinität?"*

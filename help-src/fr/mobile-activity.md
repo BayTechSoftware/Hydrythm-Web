@@ -19,6 +19,8 @@ Un remplissage minuté d’un ReefATO+ apparaît comme **Remplissage minuté**. 
 
 ## Tout, Maison et aquariums {#scopes}
 
+Pour voir ce qu’une scène ou une automatisation a fait, ouvrez **Paramètres → Activité** et touchez **Maison** (ou **Tout**).
+
 - **Une puce d’aquarium** liste ce qui s’est passé sur cet aquarium.
 - **Maison** liste les actions qui n’appartiennent à aucun aquarium. Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne **Scène**.
 - **Tout** affiche tous les aquariums et Maison ensemble, du plus récent au plus ancien. La légende de chaque ligne commence par le nom de l’aquarium, ou **Maison**.

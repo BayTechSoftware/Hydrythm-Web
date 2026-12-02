@@ -31,6 +31,8 @@ Nutzt du **Weiter mit Apple**, wähl **E-Mail-Adresse teilen**, wenn Apple fragt
 
 ## Passwort vergessen {#forgotten-password}
 
+**Ich habe mein Passwort vergessen. Was soll ich tun?** Du kannst es selbst zurücksetzen.
+
 Tippe auf dem Anmeldebildschirm auf **Passwort vergessen?**, gib deine E-Mail-Adresse ein und tippe auf **Link senden**. Öffne den Link auf demselben Gerät und leg ein neues Passwort fest.
 
 :::note Die Meldung ist immer gleich

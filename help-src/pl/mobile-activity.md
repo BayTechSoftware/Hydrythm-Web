@@ -19,6 +19,8 @@ Czasowa dolewka ReefATO+ widnieje jako **Dolewka czasowa**. Jeśli Cora Max nie 
 
 ## Wszystko, Dom i akwaria {#scopes}
 
+Aby zobaczyć, co zrobiła scena lub automatyzacja, otwórz **Ustawienia → Aktywność** i dotknij **Dom** (albo **Wszystko**).
+
 - **Chip akwarium** wymienia, co działo się w tym akwarium.
 - **Dom** wymienia działania, które nie należą do żadnego akwarium. Scena lub automatyzacja, która nie dotyczy żadnego akwarium albo dotyczy więcej niż jednego, zapisuje tu swój wiersz **Scena**.
 - **Wszystko** pokazuje razem wszystkie akwaria i Dom, od najnowszych. Podpis każdego wiersza zaczyna się od nazwy akwarium albo od **Dom**.

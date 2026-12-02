@@ -22,6 +22,8 @@ Touchez une scène pour la modifier, ou touchez **Nouvelle scène** pour en cré
 
 ## Créer une scène {#building-a-scene}
 
+**Comment lancer Cora Assistant depuis une automatisation ?** Ajoutez l’étape **Lancer Cora Assistant** à la scène ou à l’automatisation : elle démarre une session vocale sur votre Cora Max.
+
 ![Un formulaire Nouvelle scène vide sur Cora Max](img/max-scene-builder.webp "Une nouvelle scène : un nom, Permanente ou Minutée, Demander avant d’exécuter, puis Ajouter une étape.")
 
 1. Tapez un **Nom de la scène**.

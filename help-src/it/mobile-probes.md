@@ -19,6 +19,8 @@ La schermata è un unico elenco di dispositivi, con un campo di ricerca (**Cerca
 
 ![Mappatura parametri in Cora Mobile, con un dispositivo aperto](img/mobile-probe-mapping.webp "Un unico elenco di dispositivi. Apri un dispositivo per vedere le sue letture e con quale parametro appare ognuna.")
 
+Per dire a Cora quale sonda corrisponde a quale parametro della vasca, trova la lettura della sonda in questo elenco e toccala per cambiare il parametro indicato in **Mostrata come**.
+
 Sotto il campo di ricerca, Cora spiega la schermata in una riga: le letture di ogni dispositivo e il parametro della vasca con cui vengono mostrate. Tocca una lettura per cambiarla.
 
 - **Ogni dispositivo compare con il nome che gli hai dato.** Un dispositivo senza nome compare con la sua marca, e due dispositivi senza nome della stessa marca vengono numerati ("AquaWiz 1", "AquaWiz 2"). I numeri di serie e gli ID dei dispositivi non sono mai usati come nomi; stanno dietro **Mostra dettagli** nella pagina del dispositivo. Vedi [La pagina di un dispositivo](/help/mobile-devices#a-devices-page).

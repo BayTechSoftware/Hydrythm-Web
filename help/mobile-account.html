@@ -183,6 +183,7 @@
 <p><strong>Continue with Apple</strong> is on iPhone and on Android. On Android it opens Apple's sign-in in a browser tab, and closing the tab just cancels. Deleting your account on Android also revokes the Apple sign-in.</p>
 <p>If you use <strong>Continue with Apple</strong>, choose <strong>Share My Email</strong> when Apple asks, so lab and ICP results can reach your Cora account. If you already chose to hide it, add your real address under <a href="/help/mobile-account#lab-and-icp-emails">Lab and ICP emails</a>.</p>
 <h2 id="forgotten-password">Forgotten password</h2>
+<p><strong>I forgot my password. What should I do?</strong> You can reset it yourself.</p>
 <p>On the sign-in screen, tap <strong>Forgot password?</strong>, enter your email address and tap <strong>Send Link</strong>. Open the link on the same device and set a new password.</p>
 <aside class="cal cal-note"><p class="cal-t">The message is the same either way</p><p>You'll see <em>"if that address has a Cora account, a reset link is on its way"</em>, whether or not the address is registered. This stops anyone using the screen to find out who has an account. If no email arrives, you probably signed up with a different address.</p></aside>
 <p>If nothing arrives within a few minutes, check your spam folder. Then try the other ways to sign in. An account created with <strong>Continue with Apple</strong> or <strong>Continue with Google</strong> has no Cora password to reset.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Signing out</h2>
 <p><strong>Settings → your account → Sign Out</strong> signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. <a href="/help/mobile-data-export">Your data</a> explains how signing out differs from deleting your account.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-tanks"><span>Previous</span><b>Managing your tanks</b></a><a class="pn-n" href="/help/mobile-dashboard"><span>Next</span><b>Reading your dashboard</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.367 and Cora Mobile 1.4.50. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.369 and Cora Mobile 1.4.51. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=b57420c630').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

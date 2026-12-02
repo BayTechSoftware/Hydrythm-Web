@@ -26,6 +26,8 @@ A feeding pause takes the pump off its schedule for a while, and on your phone t
 
 ## The schedule editor
 
+To schedule a Jecod (Jebao) pump, open its page, pick **Schedule** and tap **Edit**.
+
 Every schedule screen has the same three parts.
 
 At the top is the day graph. It shows the whole day from 0 to 24 hours, and each period is a block whose height is its intensity. It's the quickest way to check that a program does what you think.

@@ -26,6 +26,8 @@ Besleme duraklatması pompayı bir süreliğine zamanlamasından çıkarır ve t
 
 ## Zamanlama düzenleyici
 
+Bir Jecod (Jebao) pompasını zamanlamak için sayfasını açın, **Zamanlama**'yı seçin ve **Düzenle**'ye dokunun.
+
 Her zamanlama ekranında aynı üç bölüm vardır.
 
 En üstte gün grafiği durur. Günün tamamını 0'dan 24 saate kadar gösterir ve her periyot, yüksekliği yoğunluğu olan bir bloktur. Bir programın düşündüğünüz şeyi yapıp yapmadığını kontrol etmenin en hızlı yolu budur.

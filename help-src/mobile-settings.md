@@ -68,6 +68,8 @@ Open a tank and its settings page has three parts.
 
 ## Language {#language}
 
+**How do I change the language of the app?** Open **Settings → Language** and pick one.
+
 **There's one language for the whole account.** Devices don't each have their own. If you change it on your phone, it changes on every Cora Max in the household too, and the other way round. New reports, alerts and Reef Buddy briefings use the new language from then on. Older ones stay in the language they were written in. They aren't translated again.
 
 If everything suddenly shows up in a language you didn't expect, someone changed it. They may have done it here, from another device on the account, or in the **Language** setting on a Cora Max. It's the same setting everywhere.

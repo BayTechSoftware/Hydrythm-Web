@@ -27,6 +27,8 @@ Gdy skończysz, ustaw gniazdo z powrotem na **AUTO**, bo nic innego tego nie zro
 
 ## Przełączanie z panelu {#switching-from-the-dashboard}
 
+Aby włączyć gniazdo z panelu Cora Max, dotknij jego kafelka i wybierz **WŁ.** (albo **WYŁ.** lub **AUTO**).
+
 Kafelki gniazd pokazują trzy stany, a bieżący jest podświetlony. Dotknij tego, który chcesz.
 
 Niektóre gniazda mają **kłódkę**. Oznacza ona, że gniazdo prosi o potwierdzenie przed zmianą, więc przypadkowe dotknięcie nie przełączy niczego ważnego. Po dotknięciu okno pokazuje gniazdo, jego bieżący stan, nadpisanie, które zamierzasz ustawić, i to, co może ono zrobić z akwarium. Nie ma żadnej blokady do wyłączania gdzie indziej.

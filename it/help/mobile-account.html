@@ -183,6 +183,7 @@
 <p><strong>Continua con Apple</strong> c'è su iPhone e su Android. Su Android apre l'accesso di Apple in una scheda del browser, e chiudere la scheda annulla e basta. Eliminare l'account su Android revoca anche l'accesso con Apple.</p>
 <p>Se usi <strong>Continua con Apple</strong>, scegli <strong>Condividi la mia email</strong> quando Apple te lo chiede, così i risultati di laboratorio e ICP possono arrivare al tuo account Cora. Se hai già scelto di nasconderla, aggiungi il tuo indirizzo reale in <a href="/it/help/mobile-account#lab-and-icp-emails">Email di laboratorio e ICP</a>.</p>
 <h2 id="forgotten-password">Password dimenticata</h2>
+<p><strong>Ho dimenticato la password. Cosa devo fare?</strong> Puoi reimpostarla da te.</p>
 <p>Nella schermata di accesso tocca <strong>Password dimenticata?</strong>, inserisci il tuo indirizzo email e tocca <strong>Invia link</strong>. Apri il link sullo stesso dispositivo e imposta una nuova password.</p>
 <aside class="cal cal-note"><p class="cal-t">Il messaggio è sempre lo stesso</p><p>Vedrai <em>"se quell'indirizzo ha un account Cora, un link di ripristino è in arrivo"</em>, che l'indirizzo sia registrato o no. Così nessuno può usare la schermata per scoprire chi ha un account. Se non arriva nessuna email, probabilmente ti sei registrato con un indirizzo diverso.</p></aside>
 <p>Se dopo qualche minuto non arriva nulla, guarda nella posta indesiderata. Poi prova gli altri metodi di accesso. Un account creato con <strong>Continua con Apple</strong> o <strong>Continua con Google</strong> non ha una password Cora da reimpostare.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Uscire</h2>
 <p><strong>Impostazioni → Il tuo account → Esci</strong> scollega questo dispositivo. Non viene eliminato nulla, e quando accedi di nuovo vasche, letture e dispositivi sono tutti lì. <a href="/it/help/mobile-data-export">I tuoi dati</a> spiega la differenza tra uscire ed eliminare l'account.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-tanks"><span>Precedente</span><b>Gestire le tue vasche</b></a><a class="pn-n" href="/it/help/mobile-dashboard"><span>Successivo</span><b>Leggere la dashboard</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.367 e Cora Mobile 1.4.50. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.369 e Cora Mobile 1.4.51. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=9d3c71967c').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=edba576023').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

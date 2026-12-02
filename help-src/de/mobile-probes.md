@@ -19,6 +19,8 @@ Der Bildschirm ist eine einzige Liste von Geräten, darüber ein Suchfeld (**Par
 
 ![Parameterzuordnung in Cora Mobile, mit einem geöffneten Gerät](img/mobile-probe-mapping.webp "Eine Liste aller Geräte. Öffne ein Gerät, um seine Messwerte zu sehen und als was jeder angezeigt wird.")
 
+Um Cora zu sagen, welche Sonde welcher Parameter des Beckens ist, such den Messwert der Sonde in dieser Liste und tippe darauf, um den Parameter unter **Angezeigt als** zu ändern.
+
 Unter dem Suchfeld erklärt Cora den Bildschirm in einer Zeile: die Messwerte jedes Geräts und als welcher Beckenparameter sie angezeigt werden. Tippe auf einen Messwert, um ihn zu ändern.
 
 - **Jedes Gerät steht unter dem Namen, den du ihm gegeben hast.** Ein Gerät ohne Namen steht unter seiner Marke, und zwei unbenannte Geräte derselben Marke werden nummeriert („AquaWiz 1“, „AquaWiz 2“). Seriennummern und Geräte-IDs dienen nie als Namen; sie stehen hinter **Details anzeigen** auf der Seite des Geräts. Siehe [Die Seite eines Geräts](/help/mobile-devices#a-devices-page).

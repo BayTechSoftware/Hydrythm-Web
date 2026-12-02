@@ -92,6 +92,8 @@ Puoi anche condizionare una singola azione. Tocca **Solo se…** su quel passo e
 
 ## Cosa può fare una regola {#actions}
 
+**Come avvio Cora Assistant da un’automazione?** Aggiungi alla regola o alla scena l’azione **Avvia Cora Assistant**: avvia una sessione vocale sul tuo Cora Max.
+
 Un'azione che richiede un'attrezzatura compare solo su una vasca che ha quell'attrezzatura.
 
 | Azione | Cosa fa |

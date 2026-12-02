@@ -19,6 +19,8 @@ Aprilo dal **menu della vasca** (tocca il nome della vasca nella barra in alto),
 Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio *Risalita: Spenta*, e l'orario. Ti dice anche altre due cose.
 
 
+Per vedere cosa ha fatto una scena o un’automazione, tocca **Casa** (o **Tutto**).
+
 **Vasca, Casa o Tutto.** In alto ci sono tre etichette: il nome della tua vasca, **Casa** e **Tutto**. **Casa** elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga **Scena** (*Scena eseguita*). **Tutto** mostra insieme la vasca e Casa, dal più recente.
 
 **Cosa l'ha chiesto.** Per esempio **Toccato su questo Cora**, **Voce su questo Cora**, **App Cora**, **Voce nell'app Cora**, **Regola di automazione** o **Inviato dal cloud**.

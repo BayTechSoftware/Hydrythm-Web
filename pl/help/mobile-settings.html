@@ -194,6 +194,7 @@
 <h2 id="ustawienia-aplikacji">Ustawienia aplikacji</h2>
 <ul><li><strong>Powiadomienia</strong> decydują, co trafia na telefon. Więcej w <a href="/pl/help/mobile-notifications">Powiadomieniach</a>.</li><li><strong>Godzina podsumowania</strong> to godzina, o której przychodzi codzienne podsumowanie Reef Buddy, w Twojej strefie czasowej. To jedno ustawienie dla konta, wspólne z Cora Max. Więcej w <a href="/pl/help/mobile-reef-buddy#when-it-arrives">Reef Buddy</a>.</li><li><strong>Język</strong> to język konta. Zobacz niżej.</li><li><strong>Wygląd</strong> ma przełącznik <strong>Tryb ciemny</strong>. Gdy jest włączony, Cora Mobile używa ciemnego motywu Deep Reef. Gdy jest wyłączony, używa jasnego motywu Luminous Azure.</li><li><strong>Dostęp do urządzeń</strong> jest opisany niżej.</li><li><strong>Pomoc i wsparcie</strong> to miejsce, w którym skontaktujesz się z pomocą, zgłosisz błąd i znajdziesz stronę Cora oraz FAQ. Zobacz niżej.</li><li><strong>O aplikacji</strong> jest opisane niżej.</li></ul>
 <h2 id="language">Język</h2>
+<p><strong>Jak zmienić język aplikacji?</strong> Otwórz <strong>Ustawienia → Język</strong> i wybierz jeden.</p>
 <p><strong>Całe konto ma jeden język.</strong> Urządzenia nie mają własnych. Jeśli zmienisz go w telefonie, zmieni się też na każdym Cora Max w domu, i odwrotnie. Nowe raporty, alerty i podsumowania Reef Buddy są od tej chwili w nowym języku. Starsze zostają w języku, w którym je napisano. Nie są tłumaczone ponownie.</p>
 <p>Jeśli nagle wszystko pokazuje się w języku, którego się nie spodziewasz, ktoś go zmienił. Mógł to zrobić tutaj, z innego urządzenia na koncie albo w ustawieniu <strong>Język</strong> na Cora Max. To wszędzie to samo ustawienie.</p>
 <h2 id="device-access">Dostęp do urządzeń</h2>
@@ -214,7 +215,7 @@
 <p>Pokazuje wersję, której używasz, i kilka dodatkowych wierszy.</p>
 <ul><li><strong>Powtórz wskazówki</strong> odtwarza ponownie wprowadzenie do panelu przy pierwszym uruchomieniu, opisane w <a href="/pl/help/mobile-tour#the-first-run-tour">Wprowadzeniu przy pierwszym uruchomieniu</a>. Przydaje się po aktualizacji albo gdy z Cora Mobile zaczyna korzystać ktoś nowy.</li><li><strong>Polityka prywatności</strong> i <strong>Warunki korzystania</strong> prowadzą do stron prawnych.</li><li><strong>Licencje</strong> wymienia oprogramowanie open source, na którym zbudowano Cora Mobile.</li></ul>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-journeys"><span>Poprzedni</span><b>Ścieżki z przewodnikiem</b></a><a class="pn-n" href="/pl/help/mobile-multi-device"><span>Następny</span><b>Więcej niż jedno urządzenie Cora</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.367 i Cora Mobile 1.4.50. Ostatnio sprawdzono 2026-11-03.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.369 i Cora Mobile 1.4.51. Ostatnio sprawdzono 2026-11-03.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=7510d58376').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

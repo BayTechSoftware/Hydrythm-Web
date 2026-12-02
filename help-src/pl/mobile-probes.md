@@ -19,6 +19,8 @@ Ekran to jedna lista urządzeń z polem wyszukiwania (**Szukaj parametrów**) na
 
 ![Mapowanie parametrów w Cora Mobile, z otwartym jednym urządzeniem](img/mobile-probe-mapping.webp "Jedna lista urządzeń. Otwórz urządzenie, aby zobaczyć jego odczyty i jako co pokazuje się każdy z nich.")
 
+Aby wskazać, która sonda jest którym parametrem akwarium, znajdź odczyt sondy na tej liście i dotknij go, aby zmienić parametr w polu **Pokazywany jako**.
+
 Pod polem wyszukiwania Cora opisuje ekran jednym zdaniem: odczyty każdego urządzenia i parametr akwarium, jako który są pokazywane. Dotknij odczytu, aby go zmienić.
 
 - **Każde urządzenie jest pod nazwą, którą mu nadano.** Urządzenie bez nazwy jest pod swoją marką, a dwa nienazwane urządzenia tej samej marki są numerowane („AquaWiz 1”, „AquaWiz 2”). Numery seryjne i identyfikatory urządzeń nigdy nie służą za nazwy; są za przyciskiem **Pokaż szczegóły** na stronie urządzenia. Zobacz [Strona urządzenia](/help/mobile-devices#a-devices-page).

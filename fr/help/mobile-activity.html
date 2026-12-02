@@ -179,6 +179,7 @@
 <p>Un remplissage minuté d’un ReefATO+ apparaît comme <strong>Remplissage minuté</strong>. Si Cora Max n’a pas pu confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, le détail de la ligne le dit et vous demande d’ouvrir Apex Fusion et de remettre la tête sur Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Activité dans Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Activité dans Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La légende des résultats en haut, puis chaque action avec son résultat, sa cause et son trajet.</figcaption></figure>
 <h2 id="scopes">Tout, Maison et aquariums</h2>
+<p>Pour voir ce qu’une scène ou une automatisation a fait, ouvrez <strong>Paramètres → Activité</strong> et touchez <strong>Maison</strong> (ou <strong>Tout</strong>).</p>
 <ul><li><strong>Une puce d’aquarium</strong> liste ce qui s’est passé sur cet aquarium.</li><li><strong>Maison</strong> liste les actions qui n’appartiennent à aucun aquarium. Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne <strong>Scène</strong>.</li><li><strong>Tout</strong> affiche tous les aquariums et Maison ensemble, du plus récent au plus ancien. La légende de chaque ligne commence par le nom de l’aquarium, ou <strong>Maison</strong>.</li></ul>
 <p>Sans aucun aquarium, Maison est la seule liste et les puces ne sont pas affichées.</p>
 <h2 id="outcomes">Ce que signifient les résultats</h2>
@@ -199,7 +200,7 @@
 <p>Utilisez Activité quand vous voulez savoir <em>« qu’a fait cet équipement ? »</em>. Utilisez la chronologie quand vous voulez savoir <em>« que se passait-il autour de cette date ? »</em>.</p>
 <aside class="cal cal-note"><p class="cal-t">Utilisez la chronologie avec le journal</p><p>La chronologie rassemble ce que Cora a enregistré. Le journal contient ce que vous avez fait et pourquoi. Lisez-les côte à côte pour voir les causes et les effets autour d’une date.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-livestock"><span>Précédent</span><b>Population</b></a><a class="pn-n" href="/fr/help/mobile-reef-buddy"><span>Suivant</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-12-02.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.369 et Cora Mobile 1.4.51. Vérifié pour la dernière fois le 2026-12-02.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -590,7 +591,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=0cda138d5c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

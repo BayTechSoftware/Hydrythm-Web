@@ -68,6 +68,8 @@ Bir akvaryumu açın, ayarlar sayfası üç bölümden oluşur.
 
 ## Dil {#language}
 
+**Uygulamanın dilini nasıl değiştiririm?** **Ayarlar → Dil**'i açın ve birini seçin.
+
 **Tüm hesap için tek bir dil vardır.** Cihazların her birinin kendi dili yoktur. Telefonunuzda değiştirirseniz evdeki her Cora Max'te de değişir, tersi de geçerlidir. Yeni raporlar, uyarılar ve Reef Buddy özetleri o andan itibaren yeni dili kullanır. Eskiler yazıldıkları dilde kalır. Yeniden çevrilmezler.
 
 Her şey birden beklemediğiniz bir dilde görünüyorsa biri onu değiştirmiştir. Burada, hesaptaki başka bir cihazdan ya da bir Cora Max'teki **Dil** ayarından yapmış olabilir. Her yerde aynı ayardır.

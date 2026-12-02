@@ -183,6 +183,7 @@
 <p><strong>Continuar con Apple</strong> está en iPhone y en Android. En Android abre el inicio de sesión de Apple en una pestaña del navegador, y cerrar la pestaña simplemente cancela. Eliminar tu cuenta en Android también revoca el inicio de sesión con Apple.</p>
 <p>Si usas <strong>Continuar con Apple</strong>, elige <strong>Compartir mi correo electrónico</strong> cuando Apple te lo pregunte, para que los resultados de laboratorio e ICP puedan llegar a tu cuenta de Cora. Si ya elegiste ocultarlo, añade tu dirección real en <a href="/es/help/mobile-account#lab-and-icp-emails">Correos de laboratorio e ICP</a>.</p>
 <h2 id="forgotten-password">Contraseña olvidada</h2>
+<p><strong>He olvidado mi contraseña. ¿Qué hago?</strong> Puedes restablecerla por tu cuenta.</p>
 <p>En la pantalla de inicio de sesión, toca <strong>¿Olvidaste tu contraseña?</strong>, escribe tu correo y toca <strong>Enviar enlace</strong>. Abre el enlace en el mismo dispositivo y elige una contraseña nueva.</p>
 <aside class="cal cal-note"><p class="cal-t">El mensaje es el mismo en los dos casos</p><p>Verás <em>"si esa dirección tiene una cuenta de Cora, un enlace de restablecimiento está en camino"</em>, esté registrada la dirección o no. Así nadie puede usar esta pantalla para averiguar quién tiene cuenta. Si no te llega ningún correo, lo más probable es que te registraras con otra dirección.</p></aside>
 <p>Si en unos minutos no ha llegado nada, revisa la carpeta de spam. Después prueba las otras formas de iniciar sesión. Una cuenta creada con <strong>Continuar con Apple</strong> o <strong>Continuar con Google</strong> no tiene contraseña de Cora que restablecer.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Cerrar sesión</h2>
 <p><strong>Ajustes → tu cuenta → Cerrar sesión</strong> cierra la sesión en este dispositivo. No se borra nada, y cuando vuelvas a iniciar sesión tendrás ahí tus acuarios, lecturas y dispositivos. En <a href="/es/help/mobile-data-export">Tus datos</a> se explica la diferencia entre cerrar sesión y eliminar tu cuenta.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-tanks"><span>Anterior</span><b>Gestionar tus acuarios</b></a><a class="pn-n" href="/es/help/mobile-dashboard"><span>Siguiente</span><b>Leer tu panel</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.367 y Cora Mobile 1.4.50. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.369 y Cora Mobile 1.4.51. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=2c44dd3170').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

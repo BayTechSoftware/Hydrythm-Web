@@ -179,6 +179,7 @@
 <p>Un relleno temporizado de un ReefATO+ aparece como <strong>Relleno temporizado</strong>. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, el detalle de la fila lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Actividad en Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Actividad en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.</figcaption></figure>
 <h2 id="scopes">Todo, Casa y acuarios</h2>
+<p>Para ver qué hizo una escena o una automatización, abre <strong>Ajustes → Actividad</strong> y toca <strong>Casa</strong> (o <strong>Todo</strong>).</p>
 <ul><li><strong>Una etiqueta de acuario</strong> lista lo que pasó en ese acuario.</li><li><strong>Casa</strong> lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila <strong>Escena</strong>.</li><li><strong>Todo</strong> muestra todos los acuarios y Casa juntos, lo más reciente primero. La leyenda de cada fila empieza con el nombre del acuario, o <strong>Casa</strong>.</li></ul>
 <p>Sin ningún acuario, Casa es la única lista y las etiquetas no se muestran.</p>
 <h2 id="outcomes">Qué significan los resultados</h2>
@@ -199,7 +200,7 @@
 <p>Usa Actividad cuando quieras saber <em>"¿qué hizo algo?"</em>. Usa la línea de tiempo cuando quieras saber <em>"¿qué estaba pasando por estas fechas?"</em>.</p>
 <aside class="cal cal-note"><p class="cal-t">Usa la línea de tiempo con el diario</p><p>La línea de tiempo reúne lo que registró Cora. El diario guarda lo que hiciste tú y por qué. Léelos juntos para ver qué causó qué alrededor de una fecha.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-livestock"><span>Anterior</span><b>Fauna</b></a><a class="pn-n" href="/es/help/mobile-reef-buddy"><span>Siguiente</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.367 y Cora Mobile 1.4.50. Última revisión el 2026-12-02.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.369 y Cora Mobile 1.4.51. Última revisión el 2026-12-02.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -590,7 +591,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=2c44dd3170').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

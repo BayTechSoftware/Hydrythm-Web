@@ -22,6 +22,8 @@ Tocca una scena per modificarla, oppure tocca **Nuova scena** per crearne una. S
 
 ## Creare una scena {#building-a-scene}
 
+**Come avvio Cora Assistant da un’automazione?** Aggiungi alla scena o all’automazione il passaggio **Avvia Cora Assistant**: avvia una sessione vocale sul tuo Cora Max.
+
 ![Un modulo Nuova scena vuoto su Cora Max](img/max-scene-builder.webp "Una nuova scena: un nome, Permanente o A tempo, Chiedi prima di eseguire, poi Aggiungi passo.")
 
 1. Scrivi un **Nome scena**.

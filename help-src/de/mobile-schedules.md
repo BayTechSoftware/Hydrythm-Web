@@ -26,6 +26,8 @@ Eine Futterpause nimmt die Pumpe eine Weile aus ihrem Zeitplan, und auf dem Hand
 
 ## Der Zeitplan-Editor
 
+Um eine Jecod-Pumpe (Jebao) zu planen, öffne ihre Seite, wähle **Zeitplan** und tippe auf **Ändern**.
+
 Jeder Zeitplan-Bildschirm hat dieselben drei Teile.
 
 Oben ist der Tagesgraph. Er zeigt den ganzen Tag von 0 bis 24 Uhr, und jeder Zeitraum ist ein Block, dessen Höhe seine Intensität ist. So prüfst du am schnellsten, ob ein Programm das tut, was du denkst.

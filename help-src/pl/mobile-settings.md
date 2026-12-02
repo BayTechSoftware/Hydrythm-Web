@@ -68,6 +68,8 @@ W **Mapowaniu parametrów** wybierasz, które urządzenie dostarcza każdy odczy
 
 ## Język {#language}
 
+**Jak zmienić język aplikacji?** Otwórz **Ustawienia → Język** i wybierz jeden.
+
 **Całe konto ma jeden język.** Urządzenia nie mają własnych. Jeśli zmienisz go w telefonie, zmieni się też na każdym Cora Max w domu, i odwrotnie. Nowe raporty, alerty i podsumowania Reef Buddy są od tej chwili w nowym języku. Starsze zostają w języku, w którym je napisano. Nie są tłumaczone ponownie.
 
 Jeśli nagle wszystko pokazuje się w języku, którego się nie spodziewasz, ktoś go zmienił. Mógł to zrobić tutaj, z innego urządzenia na koncie albo w ustawieniu **Język** na Cora Max. To wszędzie to samo ustawienie.

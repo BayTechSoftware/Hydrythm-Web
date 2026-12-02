@@ -183,6 +183,7 @@
 <p><strong>Weiter mit Apple</strong> gibt es auf dem iPhone und auf Android. Auf Android öffnet es die Apple-Anmeldung in einem Browser-Tab, und das Schließen des Tabs bricht einfach ab. Löschst du dein Konto auf Android, wird auch die Apple-Anmeldung widerrufen.</p>
 <p>Nutzt du <strong>Weiter mit Apple</strong>, wähl <strong>E-Mail-Adresse teilen</strong>, wenn Apple fragt, damit Labor- und ICP-Ergebnisse dein Cora-Konto erreichen. Hast du dich schon fürs Verbergen entschieden, füg deine echte Adresse unter <a href="/de/help/mobile-account#lab-and-icp-emails">Labor- und ICP-E-Mails</a> hinzu.</p>
 <h2 id="forgotten-password">Passwort vergessen</h2>
+<p><strong>Ich habe mein Passwort vergessen. Was soll ich tun?</strong> Du kannst es selbst zurücksetzen.</p>
 <p>Tippe auf dem Anmeldebildschirm auf <strong>Passwort vergessen?</strong>, gib deine E-Mail-Adresse ein und tippe auf <strong>Link senden</strong>. Öffne den Link auf demselben Gerät und leg ein neues Passwort fest.</p>
 <aside class="cal cal-note"><p class="cal-t">Die Meldung ist immer gleich</p><p>Du siehst <em>"falls diese Adresse ein Cora-Konto hat, ist ein Reset-Link auf dem Weg"</em>, egal ob die Adresse registriert ist oder nicht. So kann niemand über diesen Bildschirm herausfinden, wer ein Konto hat. Kommt keine E-Mail an, hast du dich wahrscheinlich mit einer anderen Adresse registriert.</p></aside>
 <p>Kommt nach ein paar Minuten nichts an, schau in deinen Spam-Ordner. Probier dann die anderen Anmeldewege. Ein Konto, das mit <strong>Weiter mit Apple</strong> oder <strong>Weiter mit Google</strong> angelegt wurde, hat kein Cora-Passwort, das man zurücksetzen könnte.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Abmelden</h2>
 <p><strong>Einstellungen → dein Konto → Abmelden</strong> meldet dieses Gerät ab. Es wird nichts gelöscht, und wenn du dich wieder anmeldest, sind deine Becken, Messwerte und Geräte alle da. <a href="/de/help/mobile-data-export">Deine Daten</a> erklärt, wie sich Abmelden vom Löschen deines Kontos unterscheidet.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-tanks"><span>Zurück</span><b>Deine Becken verwalten</b></a><a class="pn-n" href="/de/help/mobile-dashboard"><span>Weiter</span><b>Dein Dashboard lesen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.367 und Cora Mobile 1.4.50. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.369 und Cora Mobile 1.4.51. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=1df9aab3c7').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=aeaacddcbd').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

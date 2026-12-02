@@ -19,6 +19,8 @@ A ReefATO+ timed top-off shows as **Timed top-off**. If Cora Max couldn't confir
 
 ## All, Home and tanks {#scopes}
 
+To see what a scene or an automation did, open **Settings → Activity** and tap **Home** (or **All**).
+
 - **A tank chip** lists what happened on that tank.
 - **Home** lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its **Scene** row here.
 - **All** shows every tank and Home together, newest first. Each row's caption starts with the tank's name, or **Home**.

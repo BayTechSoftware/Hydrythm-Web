@@ -19,6 +19,8 @@ Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemenin ve son
 Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile saat yazar. Ayrıca iki bilgi daha verir.
 
 
+Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ev**'e (ya da **Tümü**'ne) dokunun.
+
 **Akvaryum, Ev veya Tümü.** Üstte üç çip durur: akvaryumunuzun adı, **Ev** ve **Tümü**. **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını (*Sahne çalıştırıldı*) buraya yazar. **Tümü**, akvaryumu ve Ev'i birlikte, en yeni önce gösterir.
 
 **İsteği ne verdi.** Örneğin **Bu Cora'da dokunuldu**, **Bu Cora'da sesle**, **Cora uygulaması**, **Cora uygulamasında sesle**, **Otomasyon kuralı** ya da **Buluttan gönderildi**.

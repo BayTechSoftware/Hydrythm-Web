@@ -180,6 +180,7 @@
 <p>Ekran to jedna lista urządzeń z polem wyszukiwania (<strong>Szukaj parametrów</strong>) nad nią. Wyszukiwanie obejmuje nazwy parametrów, nazwy odczytów, urządzenia i marki. To samo pole wyszukiwania jest w każdym wyborze parametru.</p>
 <h2 id="mapping">Jedna lista urządzeń</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Mapowanie parametrów w Cora Mobile, z otwartym jednym urządzeniem"><img src="/help/img/mobile-probe-mapping.webp" alt="Mapowanie parametrów w Cora Mobile, z otwartym jednym urządzeniem" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Jedna lista urządzeń. Otwórz urządzenie, aby zobaczyć jego odczyty i jako co pokazuje się każdy z nich.</figcaption></figure>
+<p>Aby wskazać, która sonda jest którym parametrem akwarium, znajdź odczyt sondy na tej liście i dotknij go, aby zmienić parametr w polu <strong>Pokazywany jako</strong>.</p>
 <p>Pod polem wyszukiwania Cora opisuje ekran jednym zdaniem: odczyty każdego urządzenia i parametr akwarium, jako który są pokazywane. Dotknij odczytu, aby go zmienić.</p>
 <ul><li><strong>Każde urządzenie jest pod nazwą, którą mu nadano.</strong> Urządzenie bez nazwy jest pod swoją marką, a dwa nienazwane urządzenia tej samej marki są numerowane („AquaWiz™ 1”, „AquaWiz 2”). Numery seryjne i identyfikatory urządzeń nigdy nie służą za nazwy; są za przyciskiem <strong>Pokaż szczegóły</strong> na stronie urządzenia. Zobacz <a href="/pl/help/mobile-devices#a-devices-page">Strona urządzenia</a>.</li><li><strong>Każdy odczyt jest pod urządzeniem, które naprawdę go zgłasza.</strong> Każdy wiersz pokazuje nazwę odczytu u urządzenia, jego ostatnią wartość i <strong>Pokazywany jako</strong>, czyli parametr akwarium, który zasila. Ukryty przez Ciebie odczyt ma napis <strong>Niepokazywany</strong>.</li><li><strong>Akwarium ma jeden Neptune Apex</strong>, choćby czytało go wiele urządzeń Cora. Jego sondy tworzą jedną listę w jednej sekcji <strong>Apex</strong> (albo pod nazwą, którą mu nadano). Moduł rozszerzeń Apex, taki jak DŌS albo Trident, jest wymieniony pod własną nazwą. Jego odczytów nie da się przekierować; dotknięcie jednego pozwala zamiast tego zmienić nazwę parametru.</li><li><strong>Urządzenie współdzielone z innymi akwariami jest na liście każdego akwarium, z którym jest połączone.</strong> Jego sekcja mówi <em>Także w akwariach:</em> i podaje nazwy pozostałych akwariów, a dalej <em>Zmiany tutaj dotyczą tylko tego akwarium.</em></li><li><strong>Urządzenie z dwoma odczytami lub mniej jest od razu otwarte</strong>; dłuższe zaczyna zamknięte i pokazuje liczbę odczytów, chyba że któryś z jego odczytów dzieli parametr z innym urządzeniem. Dotknij nazwy urządzenia, aby je otworzyć lub zamknąć. Podczas wyszukiwania wszystkie trafienia są otwarte.</li></ul>
 <p>Cora sama rozpoznaje standardowe nazwy odczytów, więc większość wierszy pokazuje już właściwy parametr. Popraw tylko te kilka, których nie umiała przypisać.</p>
@@ -220,7 +221,7 @@
 <p>Widok parametru pokazuje wtedy, ile czasu minęło od kalibracji tej sondy. Konserwacja sond dobrze sprawdza się też jako powtarzalne <a href="/pl/help/mobile-maintenance">zadanie konserwacyjne</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Daty kalibracji wyjaśniają rozbieżności</p><p>Gdy sonda i test kropelkowy podają różne wartości, sprawdź, kiedy ostatnio kalibrowano sondę. Zwykle to jest odpowiedź.</p></aside>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-schedules"><span>Poprzedni</span><b>Harmonogramy sprzętu</b></a><a class="pn-n" href="/pl/help/mobile-consumables"><span>Następny</span><b>Materiały eksploatacyjne i alerty uzupełnienia</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.367 i Cora Mobile 1.4.50. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.369 i Cora Mobile 1.4.51. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -611,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=7510d58376').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

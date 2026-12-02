@@ -19,6 +19,8 @@ Un rabbocco a tempo di un ReefATO+ compare come **Rabbocco a tempo**. Se Cora Ma
 
 ## Tutto, Casa e vasche {#scopes}
 
+Per vedere cosa ha fatto una scena o un’automazione, apri **Impostazioni → Attività** e tocca **Casa** (o **Tutto**).
+
 - **Un’etichetta di vasca** elenca cosa è successo su quella vasca.
 - **Casa** elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga **Scena**.
 - **Tutto** mostra insieme ogni vasca e Casa, dal più recente. La didascalia di ogni riga comincia con il nome della vasca, oppure **Casa**.

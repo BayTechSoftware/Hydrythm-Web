@@ -180,6 +180,7 @@
 <p>La schermata è un unico elenco di dispositivi, con un campo di ricerca (<strong>Cerca parametri</strong>) sopra. La ricerca guarda nei nomi dei parametri, nei nomi delle letture, nei dispositivi e nelle marche. Lo stesso campo di ricerca c'è in ogni selettore di parametri.</p>
 <h2 id="mapping">Un unico elenco di dispositivi</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: Mappatura parametri in Cora Mobile, con un dispositivo aperto"><img src="/help/img/mobile-probe-mapping.webp" alt="Mappatura parametri in Cora Mobile, con un dispositivo aperto" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Un unico elenco di dispositivi. Apri un dispositivo per vedere le sue letture e con quale parametro appare ognuna.</figcaption></figure>
+<p>Per dire a Cora quale sonda corrisponde a quale parametro della vasca, trova la lettura della sonda in questo elenco e toccala per cambiare il parametro indicato in <strong>Mostrata come</strong>.</p>
 <p>Sotto il campo di ricerca, Cora spiega la schermata in una riga: le letture di ogni dispositivo e il parametro della vasca con cui vengono mostrate. Tocca una lettura per cambiarla.</p>
 <ul><li><strong>Ogni dispositivo compare con il nome che gli hai dato.</strong> Un dispositivo senza nome compare con la sua marca, e due dispositivi senza nome della stessa marca vengono numerati ("AquaWiz™ 1", "AquaWiz 2"). I numeri di serie e gli ID dei dispositivi non sono mai usati come nomi; stanno dietro <strong>Mostra dettagli</strong> nella pagina del dispositivo. Vedi <a href="/it/help/mobile-devices#a-devices-page">La pagina di un dispositivo</a>.</li><li><strong>Ogni lettura è elencata sotto il dispositivo che la riporta davvero.</strong> Ogni riga mostra il nome che il dispositivo dà alla lettura, il suo ultimo valore e <strong>Mostrata come</strong>, il parametro della vasca che alimenta. Una lettura che hai nascosto dice <strong>Non mostrata</strong>.</li><li><strong>Una vasca ha un solo Neptune Apex</strong>, per quanti dispositivi Cora lo leggano. Le sue sonde sono un unico elenco sotto un'unica sezione <strong>Apex</strong> (o sotto il nome che gli hai dato). Un modulo di espansione Apex, come un DŌS o un Trident, è elencato con il proprio nome. Le sue letture non si possono reindirizzare; toccarne una ti permette invece di rinominare il parametro.</li><li><strong>Un dispositivo condiviso con altre vasche compare nell'elenco di ogni vasca a cui è collegato.</strong> La sua sezione dice <em>Anche su</em> e i nomi delle altre vasche, seguiti da <em>Le modifiche qui valgono solo per questa vasca.</em></li><li><strong>Un dispositivo con due letture o meno si apre da solo</strong>; uno più lungo parte chiuso e mostra il numero delle sue letture, a meno che una delle sue letture condivida un parametro con un altro dispositivo. Tocca il nome di un dispositivo per aprirlo o chiuderlo. Mentre cerchi, tutti i risultati sono aperti.</li></ul>
 <p>Cora riconosce da sola i nomi standard delle letture, quindi la maggior parte delle righe mostra già il parametro giusto. Correggi solo le poche che non è riuscita a collocare.</p>
@@ -220,7 +221,7 @@
 <p>La pagina del parametro mostra poi quanto tempo fa è stata calibrata quella sonda. La cura delle sonde funziona bene anche come <a href="/it/help/mobile-maintenance">attività di manutenzione</a> ricorrente.</p>
 <aside class="cal cal-note"><p class="cal-t">Le date di calibrazione spiegano le differenze</p><p>Quando una sonda e un test non concordano, controlla quando hai calibrato la sonda l'ultima volta. Di solito la risposta è lì.</p></aside>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-schedules"><span>Precedente</span><b>Programmare l&#x27;attrezzatura</b></a><a class="pn-n" href="/it/help/mobile-consumables"><span>Successivo</span><b>Materiali di consumo e avvisi di rifornimento</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.367 e Cora Mobile 1.4.50. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.369 e Cora Mobile 1.4.51. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -611,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=9d3c71967c').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=edba576023').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

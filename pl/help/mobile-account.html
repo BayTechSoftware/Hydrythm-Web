@@ -183,6 +183,7 @@
 <p><strong>Kontynuuj z Apple</strong> jest na iPhonie i na Androidzie. Na Androidzie otwiera logowanie Apple w karcie przeglądarki, a zamknięcie karty po prostu anuluje. Usunięcie konta na Androidzie unieważnia też logowanie przez Apple.</p>
 <p>Jeśli używasz <strong>Kontynuuj z Apple</strong>, wybierz <strong>Udostępnij mój adres e-mail</strong>, gdy Apple o to zapyta, żeby wyniki z laboratorium i ICP mogły trafić na Twoje konto Cora. Jeśli adres został już ukryty, dodaj prawdziwy adres w <a href="/pl/help/mobile-account#lab-and-icp-emails">E-mailach laboratorium i ICP</a>.</p>
 <h2 id="forgotten-password">Zapomniane hasło</h2>
+<p><strong>Nie pamiętam hasła. Co mam zrobić?</strong> Możesz je zresetować samodzielnie.</p>
 <p>Na ekranie logowania dotknij <strong>Nie pamiętasz hasła?</strong>, wpisz adres e-mail i dotknij <strong>Wyślij link</strong>. Otwórz link na tym samym urządzeniu i ustaw nowe hasło.</p>
 <aside class="cal cal-note"><p class="cal-t">Komunikat jest zawsze taki sam</p><p>Zobaczysz <em>„jeśli ten adres ma konto Cora, link do resetu jest już w drodze”</em>, niezależnie od tego, czy adres jest zarejestrowany. Dzięki temu nikt nie użyje tego ekranu, żeby sprawdzić, kto ma konto. Jeśli e-mail nie przychodzi, prawdopodobnie rejestracja była na inny adres.</p></aside>
 <p>Jeśli po kilku minutach nic nie przyjdzie, zajrzyj do spamu. Potem spróbuj innych sposobów logowania. Konto założone przez <strong>Kontynuuj z Apple</strong> albo <strong>Kontynuuj z Google</strong> nie ma hasła Cora do zresetowania.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Wylogowanie</h2>
 <p><strong>Ustawienia → Twoje konto → Wyloguj się</strong> wylogowuje to urządzenie. Nic nie zostaje usunięte, a po ponownym zalogowaniu Twoje akwaria, odczyty i urządzenia będą na miejscu. <a href="/pl/help/mobile-data-export">Twoje dane</a> wyjaśniają, czym wylogowanie różni się od usunięcia konta.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-tanks"><span>Poprzedni</span><b>Zarządzanie akwariami</b></a><a class="pn-n" href="/pl/help/mobile-dashboard"><span>Następny</span><b>Jak czytać panel</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.367 i Cora Mobile 1.4.50. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.369 i Cora Mobile 1.4.51. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=7510d58376').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

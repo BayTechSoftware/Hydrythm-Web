@@ -27,6 +27,8 @@ Set it back to **Auto** when you're done, because nothing else will. An override
 
 ## Switching from the dashboard {#switching-from-the-dashboard}
 
+To switch an outlet on from the Cora Max dashboard, tap its tile and pick **On** (or **Off**, or **Auto**).
+
 Outlet tiles show the three states, with the current one highlighted. Tap the one you want.
 
 Some outlets have a **padlock**. It means the outlet asks you to confirm before it changes, so a stray tap can't switch something critical. When you tap it, a dialog shows the outlet, its current state, the override you're about to set and what that can do to the tank. There's no lock to turn off somewhere else.

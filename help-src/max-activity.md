@@ -19,6 +19,8 @@ Open it from the **tank menu** (tap the tank name in the top bar), or go to **Se
 Each row shows the equipment and what was asked, for example *Return: Turned off*, and the time. It also tells you two more things.
 
 
+To see what a scene or an automation did, tap **Home** (or **All**).
+
 **Tank, Home or All.** Three chips sit at the top: your tank's name, **Home** and **All**. **Home** lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its **Scene** row (*Ran the scene*) here. **All** shows the tank and Home together, newest first.
 
 **What asked for it.** For example **Tapped on this Cora**, **Voice on this Cora**, **Cora app**, **Voice in the Cora app**, **Automation rule** or **Sent from the cloud**.

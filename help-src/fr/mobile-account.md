@@ -31,6 +31,8 @@ Si vous utilisez **Continuer avec Apple**, choisissez **Partager mon adresse e-m
 
 ## Mot de passe oublié {#forgotten-password}
 
+**J’ai oublié mon mot de passe. Que faire ?** Vous pouvez le réinitialiser vous-même.
+
 Sur l’écran de connexion, touchez **Mot de passe oublié ?**, saisissez votre adresse e-mail et touchez **Envoyer le lien**. Ouvrez le lien sur le même appareil et choisissez un nouveau mot de passe.
 
 :::note Le message est le même dans tous les cas

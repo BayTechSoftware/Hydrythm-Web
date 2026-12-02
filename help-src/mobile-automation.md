@@ -92,6 +92,8 @@ You can also gate a single action. Tap **Only if…** on that step and give it i
 
 ## What a rule can do {#actions}
 
+**How do I start Cora Assistant from an automation?** Add the action **Start Cora Assistant** to the rule or scene: it starts a voice session on your Cora Max.
+
 An action that needs equipment only shows up on a tank that has that equipment.
 
 | Action | What it does |

@@ -19,6 +19,8 @@ Actividad es el registro de cada intento de cambiar algo en tu equipo y de lo qu
 Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, y la hora. También te dice dos cosas más.
 
 
+Para ver qué hizo una escena o una automatización, toca **Casa** (o **Todo**).
+
 **Acuario, Casa o Todo.** Arriba hay tres etiquetas: el nombre de tu acuario, **Casa** y **Todo**. **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena** (*Escena ejecutada*). **Todo** muestra el acuario y Casa juntos, lo más reciente primero.
 
 **Quién lo pidió.** Por ejemplo **Tocado en este Cora**, **Voz en este Cora**, **App de Cora**, **Voz en la app de Cora**, **Regla de automatización** o **Enviado desde la nube**.

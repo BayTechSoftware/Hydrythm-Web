@@ -19,6 +19,8 @@ L’écran est une seule liste d’appareils, avec un champ de recherche (**Rech
 
 ![Association des paramètres dans Cora Mobile, avec un appareil ouvert](img/mobile-probe-mapping.webp "Une seule liste d’appareils. Ouvrez un appareil pour voir ses mesures et sous quel paramètre chacune s’affiche.")
 
+Pour dire à Cora quelle sonde correspond à quel paramètre de l’aquarium, trouvez la mesure de la sonde dans cette liste et touchez-la pour changer le paramètre indiqué sous **S’affiche comme**.
+
 Sous le champ de recherche, Cora résume l’écran en une ligne : les mesures de chaque appareil et le paramètre de l’aquarium sous lequel elles s’affichent. Touchez une mesure pour la modifier.
 
 - **Chaque appareil apparaît sous le nom que vous lui avez donné.** Un appareil sans nom apparaît sous sa marque, et deux appareils de même marque sans nom sont numérotés (« AquaWiz 1 », « AquaWiz 2 »). Les numéros de série et identifiants d’appareil ne servent jamais de noms ; ils se trouvent derrière **Afficher les détails** sur la page de l’appareil. Voir [La page d’un appareil](/help/mobile-devices#a-devices-page).

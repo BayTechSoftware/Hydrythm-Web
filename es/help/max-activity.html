@@ -179,6 +179,7 @@
 <figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: El registro de actividad en Cora Max"><img src="/help/img/max-activity.webp" alt="El registro de actividad en Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La leyenda de arriba explica cada resultado.</figcaption></figure>
 <h2 id="what-each-entry-tells-you">Qué indica cada entrada</h2>
 <p>Cada fila muestra el equipo y lo que se pidió, por ejemplo <em>Retorno: Apagado</em>, y la hora. También te dice dos cosas más.</p>
+<p>Para ver qué hizo una escena o una automatización, toca <strong>Casa</strong> (o <strong>Todo</strong>).</p>
 <p><strong>Acuario, Casa o Todo.</strong> Arriba hay tres etiquetas: el nombre de tu acuario, <strong>Casa</strong> y <strong>Todo</strong>. <strong>Casa</strong> lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila <strong>Escena</strong> (<em>Escena ejecutada</em>). <strong>Todo</strong> muestra el acuario y Casa juntos, lo más reciente primero.</p>
 <p><strong>Quién lo pidió.</strong> Por ejemplo <strong>Tocado en este Cora</strong>, <strong>Voz en este Cora</strong>, <strong>App de Cora</strong>, <strong>Voz en la app de Cora</strong>, <strong>Regla de automatización</strong> o <strong>Enviado desde la nube</strong>.</p>
 <p><strong>Por dónde fue.</strong> <strong>LAN</strong> significa que fue por tu propia red. <strong>VÍA LA NUBE</strong> significa que pasó por Cora Cloud. Si tienes más de un Cora Max, la entrada también dice cuál la ejecutó.</p>
@@ -194,7 +195,7 @@
 <h2 id="con-el-diario-al-lado">Con el diario al lado</h2>
 <p>Actividad muestra lo que hizo el sistema. El <a href="/es/help/max-records#journal">diario</a> muestra lo que hiciste tú a mano. Entre los dos se explican la mayoría de las sorpresas.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-records"><span>Anterior</span><b>Diario, fauna y mantenimiento</b></a><a class="pn-n" href="/es/help/max-intelligence"><span>Siguiente</span><b>Reef Buddy e informes</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.367 y Cora Mobile 1.4.50. Última revisión el 2026-12-02.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.369 y Cora Mobile 1.4.51. Última revisión el 2026-12-02.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -585,7 +586,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=2c44dd3170').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

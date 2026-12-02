@@ -19,6 +19,8 @@ Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, m
 
 ## Tümü, Ev ve akvaryumlar {#scopes}
 
+Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ayarlar → Etkinlik**'i açın ve **Ev**'e (ya da **Tümü**'ne) dokunun.
+
 - **Bir akvaryum çipi**, o akvaryumda olanları listeler.
 - **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını buraya yazar.
 - **Tümü**, her akvaryumu ve Ev'i birlikte, en yeni önce gösterir. Her satırın başlığı akvaryumun adıyla ya da **Ev** ile başlar.

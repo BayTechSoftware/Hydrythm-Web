@@ -22,6 +22,8 @@ Tap a scene to edit it, or tap **New Scene** to build one. If you have more than
 
 ## Building a scene {#building-a-scene}
 
+**How do I start Cora Assistant from an automation?** Add the step **Start Cora Assistant** to the scene or automation: it starts a voice session on your Cora Max.
+
 ![An empty New Scene form on Cora Max](img/max-scene-builder.webp "A new scene: a name, Permanent or Timed, Ask before running, then Add Step.")
 
 1. Type a **Scene name**.

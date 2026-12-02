@@ -42,6 +42,8 @@ Onu herhangi bir Cora Max'te **Ayarlar → Cora Assistant** içinde ya da Cora M
 
 ## Neler sorabilirsiniz
 
+Cora Max'te Cora'ya sesle neler sorabilirsiniz? "Hey Cora" deyin ve akvaryumunuz hakkında sorun ya da Cora'ya ekipmanınızla ne yapacağını söyleyin (aşağıya bakın).
+
 Akvaryumla ilgili sorular:
 
 - *"Alkalinitem kaç?"*

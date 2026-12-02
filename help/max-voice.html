@@ -190,6 +190,7 @@
 <p>Change it in <strong>Settings → Cora Assistant</strong> on any Cora Max, or in Cora Mobile. It applies to your whole household.</p>
 <p>Only the <strong>Answering device</strong> listens for "Hey Cora". Your other Cora Max screens don't listen while it's online. If it goes offline, or hasn't been seen for more than 15 minutes, another Cora Max starts listening in its place, and stops again once it's back. The switch takes about a minute, so if nobody answers "Hey Cora" right after one, say it again or tap the <strong>Cora Assistant</strong> icon.</p>
 <h2 id="what-you-can-ask">What you can ask</h2>
+<p>What can you ask Cora by voice on Cora Max? Say "Hey Cora" and ask about your tank, or tell Cora what to do with your equipment (see below).</p>
 <p>Questions about the tank:</p>
 <ul><li><em>"What's my alkalinity?"</em></li><li><em>"Has the temperature been stable today?"</em></li><li><em>"When did I last change water?"</em></li><li><em>"Why is pH lower than usual?"</em></li><li><em>"Compare the last six months of my magnesium with my latest ICP."</em></li></ul>
 <p>You don't need to repeat yourself for follow-ups. After a question about the display tank, <em>"and the frag tank?"</em> works.</p>
@@ -222,7 +223,7 @@
 <div class="tw"><table class="stack"><thead><tr><th>Message</th><th>What to do</th></tr></thead><tbody><tr><td data-th="Message"><strong>Voice needs your OK</strong></td><td data-th="What to do">Turn on AI data sharing in Cora Mobile (<strong>Settings → Cora Assistant</strong>), then try again</td></tr><tr><td data-th="Message"><strong>Free voice limit reached</strong></td><td data-th="What to do">This month's allowance is used up. Upgrade your plan in Cora Mobile, or wait for next month</td></tr><tr><td data-th="Message"><strong>Too many requests</strong></td><td data-th="What to do">Wait a moment, then try again</td></tr><tr><td data-th="Message"><strong>Connection issue</strong></td><td data-th="What to do">Check this Cora Max's Wi-Fi, then tap the <strong>Cora Assistant</strong> icon again</td></tr></tbody></table></div>
 <p>If that doesn't help, have a look at <a href="/help/troubleshooting">Troubleshooting</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-intelligence"><span>Previous</span><b>Reef Buddy and reports</b></a><a class="pn-n" href="/help/max-settings"><span>Next</span><b>Cora Max settings</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.367 and Cora Mobile 1.4.50. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.369 and Cora Mobile 1.4.51. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -613,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=b57420c630').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

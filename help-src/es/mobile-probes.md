@@ -19,6 +19,8 @@ La pantalla es una sola lista de dispositivos, con un campo de búsqueda (**Busc
 
 ![Asignación de parámetros en Cora Mobile, con un dispositivo abierto](img/mobile-probe-mapping.webp "Una sola lista de dispositivos. Abre un dispositivo para ver sus lecturas y como qué se muestra cada una.")
 
+Para decirle a Cora qué sonda es cada parámetro del acuario, busca la lectura de la sonda en esta lista y tócala para cambiar el parámetro indicado en **Se muestra como**.
+
 Bajo el campo de búsqueda, Cora explica la pantalla en una línea: las lecturas de cada dispositivo y el parámetro del acuario como el que se muestran. Toca una lectura para cambiarla.
 
 - **Cada dispositivo aparece con el nombre que le diste.** Un dispositivo sin nombre aparece con su marca, y dos dispositivos sin nombre de la misma marca se numeran ("AquaWiz 1", "AquaWiz 2"). Los números de serie y los ID de dispositivo nunca se usan como nombres; están tras **Mostrar detalles** en la página del dispositivo. Consulta [La página de un dispositivo](/help/mobile-devices#a-devices-page).

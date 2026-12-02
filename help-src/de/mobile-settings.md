@@ -68,6 +68,8 @@ Unter **Parameterzuordnung** wählst du, welches Gerät welchen Messwert liefert
 
 ## Sprache {#language}
 
+**Wie ändere ich die Sprache der App?** Öffne **Einstellungen → Sprache** und wähle eine.
+
 **Es gibt eine Sprache für das ganze Konto.** Die Geräte haben keine eigene. Änderst du sie auf deinem Handy, ändert sie sich auch auf jedem Cora Max im Haushalt, und umgekehrt. Neue Berichte, Warnungen und Reef Buddy-Briefings nutzen ab dann die neue Sprache. Ältere bleiben in der Sprache, in der sie geschrieben wurden. Sie werden nicht neu übersetzt.
 
 Erscheint plötzlich alles in einer Sprache, mit der du nicht gerechnet hast, hat jemand sie geändert. Vielleicht hier, auf einem anderen Gerät im Konto oder in der Einstellung **Sprache** auf einem Cora Max. Es ist überall dieselbe Einstellung.

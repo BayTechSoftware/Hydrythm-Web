@@ -26,6 +26,8 @@ Una pausa de alimentación saca la bomba de su horario durante un rato, y en tu 
 
 ## El editor de horarios
 
+Para programar una bomba Jecod (Jebao), abre su página, elige **Horario** y toca **Editar**.
+
 Todas las pantallas de horario tienen las mismas tres partes.
 
 El **gráfico del día** muestra el día entero, de 0 a 24 horas. Cada periodo es un bloque y su altura es la intensidad. Es la forma más rápida de comprobar que el programa hace lo que crees.

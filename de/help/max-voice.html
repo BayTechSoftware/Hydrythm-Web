@@ -190,6 +190,7 @@
 <p>Du änderst es unter <strong>Einstellungen → Cora Assistant</strong> auf jedem Cora Max oder in Cora Mobile. Es gilt für deinen ganzen Haushalt.</p>
 <p>Nur das <strong>Antwortgerät</strong> hört auf "Hey Cora". Deine anderen Cora Max-Bildschirme hören nicht zu, solange es online ist. Geht es offline oder wurde es länger als 15 Minuten nicht gesehen, fängt ein anderes Cora Max an seiner Stelle an zuzuhören und hört wieder auf, sobald es zurück ist. Der Wechsel dauert etwa eine Minute. Antwortet direkt nach einem Wechsel niemand auf "Hey Cora", sag es noch einmal oder tippe auf das Symbol <strong>Cora Assistant</strong>.</p>
 <h2 id="was-du-fragen-kannst">Was du fragen kannst</h2>
+<p>Was kannst du Cora auf dem Cora Max per Sprache fragen? Sag "Hey Cora" und frag nach deinem Becken, oder sag Cora, was sie mit deiner Ausrüstung tun soll (siehe unten).</p>
 <p>Fragen zum Becken:</p>
 <ul><li><em>"Wie ist meine Alkalinität?"</em></li><li><em>"War die Temperatur heute stabil?"</em></li><li><em>"Wann habe ich zuletzt Wasser gewechselt?"</em></li><li><em>"Warum ist der pH niedriger als sonst?"</em></li><li><em>"Vergleiche mein Magnesium der letzten sechs Monate mit meinem neuesten ICP."</em></li></ul>
 <p>Bei Nachfragen musst du dich nicht wiederholen. Nach einer Frage zum Hauptbecken funktioniert <em>"und das Ablegerbecken?"</em>.</p>
@@ -222,7 +223,7 @@
 <div class="tw"><table class="stack"><thead><tr><th>Meldung</th><th>Was du tust</th></tr></thead><tbody><tr><td data-th="Meldung"><strong>Sprachsteuerung braucht deine Zustimmung</strong></td><td data-th="Was du tust">Schalte das Teilen von Daten mit der KI in Cora Mobile ein (<strong>Einstellungen → Cora Assistant</strong>) und versuch es noch einmal</td></tr><tr><td data-th="Meldung"><strong>Kostenloses Sprachlimit erreicht</strong></td><td data-th="Was du tust">Das Kontingent für diesen Monat ist aufgebraucht. Upgrade dein Abo in Cora Mobile oder warte auf den nächsten Monat</td></tr><tr><td data-th="Meldung"><strong>Zu viele Anfragen</strong></td><td data-th="Was du tust">Warte einen Moment und versuch es dann noch einmal</td></tr><tr><td data-th="Meldung"><strong>Verbindungsproblem</strong></td><td data-th="Was du tust">Prüf das WLAN dieses Cora Max und tippe dann noch einmal auf das Symbol <strong>Cora Assistant</strong></td></tr></tbody></table></div>
 <p>Hilft das nicht, schau in die <a href="/de/help/troubleshooting">Problembehebung</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-intelligence"><span>Zurück</span><b>Reef Buddy und Berichte</b></a><a class="pn-n" href="/de/help/max-settings"><span>Weiter</span><b>Cora Max-Einstellungen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.367 und Cora Mobile 1.4.50. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.369 und Cora Mobile 1.4.51. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -613,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=1df9aab3c7').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=aeaacddcbd').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

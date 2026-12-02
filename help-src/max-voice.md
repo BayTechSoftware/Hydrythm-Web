@@ -42,6 +42,8 @@ Only the **Answering device** listens for "Hey Cora". Your other Cora Max screen
 
 ## What you can ask
 
+What can you ask Cora by voice on Cora Max? Say "Hey Cora" and ask about your tank, or tell Cora what to do with your equipment (see below).
+
 Questions about the tank:
 
 - *"What's my alkalinity?"*

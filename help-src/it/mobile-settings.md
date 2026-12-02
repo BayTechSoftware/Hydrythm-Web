@@ -68,6 +68,8 @@ Apri una vasca e la sua pagina delle impostazioni ha tre parti.
 
 ## Lingua {#language}
 
+**Come cambio la lingua dell’app?** Apri **Impostazioni → Lingua** e scegline una.
+
 **C'è una sola lingua per tutto l'account.** I dispositivi non ne hanno una ciascuno. Se la cambi sul telefono, cambia anche su ogni Cora Max di casa, e viceversa. I nuovi report, avvisi e briefing di Reef Buddy usano la nuova lingua da quel momento. Quelli più vecchi restano nella lingua in cui sono stati scritti. Non vengono tradotti di nuovo.
 
 Se all'improvviso tutto compare in una lingua che non ti aspettavi, qualcuno l'ha cambiata. Potrebbe averlo fatto qui, da un altro dispositivo dell'account, o nell'impostazione **Lingua** di un Cora Max. È la stessa impostazione ovunque.

@@ -22,6 +22,8 @@ Toca una escena para editarla, o toca **Nueva escena** para crear una. Si tienes
 
 ## Crear una escena {#building-a-scene}
 
+**¿Cómo inicio Cora Assistant desde una automatización?** Añade a la escena o a la automatización el paso **Iniciar Cora Assistant**: inicia una sesión de voz en tu Cora Max.
+
 ![Un formulario Nueva escena vacío en Cora Max](img/max-scene-builder.webp "Una escena nueva: un nombre, Permanente o Temporizada, Preguntar antes de ejecutar y después Añadir paso.")
 
 1. Escribe un **Nombre de la escena**.

@@ -179,6 +179,7 @@
 <p>A ReefATO+ timed top-off shows as <strong>Timed top-off</strong>. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Activity in Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Activity in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The outcome key at the top, then each action with its outcome, cause and route.</figcaption></figure>
 <h2 id="scopes">All, Home and tanks</h2>
+<p>To see what a scene or an automation did, open <strong>Settings → Activity</strong> and tap <strong>Home</strong> (or <strong>All</strong>).</p>
 <ul><li><strong>A tank chip</strong> lists what happened on that tank.</li><li><strong>Home</strong> lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its <strong>Scene</strong> row here.</li><li><strong>All</strong> shows every tank and Home together, newest first. Each row's caption starts with the tank's name, or <strong>Home</strong>.</li></ul>
 <p>With no tank at all, Home is the only list and the chips are not shown.</p>
 <h2 id="outcomes">What the outcomes mean</h2>
@@ -199,7 +200,7 @@
 <p>Use Activity when you want to know <em>"what did something do?"</em> Use the timeline when you want to know <em>"what was happening around this date?"</em></p>
 <aside class="cal cal-note"><p class="cal-t">Use the timeline with the journal</p><p>The timeline gathers what Cora recorded. The journal holds what you did and why. Read them side by side to see cause and effect around a date.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-livestock"><span>Previous</span><b>Livestock</b></a><a class="pn-n" href="/help/mobile-reef-buddy"><span>Next</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.367 and Cora Mobile 1.4.50. Last checked 2026-12-02.</p>
+      <p class="stamp">Written for Cora Max 0.28.369 and Cora Mobile 1.4.51. Last checked 2026-12-02.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -590,7 +591,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=b57420c630').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -194,6 +194,7 @@
 <h2 id="ajustes-de-la-aplicacion">Ajustes de la aplicación</h2>
 <ul><li><strong>Notificaciones</strong> decide qué llega a tu teléfono. Más información en <a href="/es/help/mobile-notifications">Notificaciones</a>.</li><li><strong>Hora del resumen</strong> es la hora a la que llega tu resumen diario de Reef Buddy, en tu propia zona horaria. Es un único ajuste para la cuenta, compartido con Cora Max. Más información en <a href="/es/help/mobile-reef-buddy#when-it-arrives">Reef Buddy</a>.</li><li><strong>Idioma</strong> es el idioma de la cuenta. Lo explicamos más abajo.</li><li><strong>Apariencia</strong> tiene un interruptor <strong>Modo oscuro</strong>. Activado, Cora Mobile usa el tema oscuro Deep Reef. Desactivado, usa el tema claro Luminous Azure.</li><li><strong>Acceso a dispositivos</strong> se explica más abajo.</li><li><strong>Ayuda y soporte</strong> es donde contactas con el soporte, informas de un error y encuentras el sitio web y las preguntas frecuentes de Cora. Lo explicamos más abajo.</li><li><strong>Acerca de</strong> se explica más abajo.</li></ul>
 <h2 id="language">Idioma</h2>
+<p><strong>¿Cómo cambio el idioma de la app?</strong> Abre <strong>Ajustes → Idioma</strong> y elige uno.</p>
 <p><strong>Hay un solo idioma para toda la cuenta.</strong> Los dispositivos no tienen cada uno el suyo. Si lo cambias en tu teléfono, cambia también en todos los Cora Max del hogar, y al revés. Desde ese momento, los informes, las alertas y los resúmenes de Reef Buddy nuevos usan el idioma nuevo. Los anteriores se quedan en el idioma en que se escribieron. No se vuelven a traducir.</p>
 <p>Si de pronto todo aparece en un idioma que no esperabas, alguien lo ha cambiado. Puede haberlo hecho aquí, desde otro dispositivo de la cuenta o en el ajuste <strong>Idioma</strong> de un Cora Max. Es el mismo ajuste en todas partes.</p>
 <h2 id="device-access">Acceso a dispositivos</h2>
@@ -214,7 +215,7 @@
 <p>Aquí ves la versión que usas, y unas cuantas filas más.</p>
 <ul><li><strong>Repetir consejos</strong> vuelve a reproducir el recorrido inicial del panel, el que se describe en <a href="/es/help/mobile-tour#the-first-run-tour">El recorrido inicial</a>. Viene bien después de una actualización, o cuando alguien nuevo empieza a usar Cora Mobile.</li><li><strong>Política de privacidad</strong> y <strong>Términos y condiciones</strong> enlazan a las páginas legales.</li><li><strong>Licencias</strong> lista el software de código abierto con el que está hecho Cora Mobile.</li></ul>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-journeys"><span>Anterior</span><b>Itinerarios guiados</b></a><a class="pn-n" href="/es/help/mobile-multi-device"><span>Siguiente</span><b>Más de un dispositivo Cora</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.367 y Cora Mobile 1.4.50. Última revisión el 2026-11-03.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.369 y Cora Mobile 1.4.51. Última revisión el 2026-11-03.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -605,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=2c44dd3170').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

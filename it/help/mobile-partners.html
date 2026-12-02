@@ -215,7 +215,7 @@
 <h2 id="if-something-looks-wrong">Se qualcosa non va</h2>
 <ul><li><strong>In pausa: non incluso nel tuo piano.</strong> Il tuo piano non include più i partner collegati. L'azienda resta nell'elenco ma non può leggere la vasca. Tocca l'etichetta, che dice <strong>Vedi i piani</strong>, per aprire i piani. Passare a Cora Essential o superiore toglie la pausa.</li><li><strong>Impossibile creare un codice o caricare le aziende collegate.</strong> Controlla la connessione e riprova. <strong>Riprova</strong> è nell'elenco.</li><li><strong>L'azienda dice che il codice non funziona.</strong> Potrebbe essere scaduto o già usato. Creane uno nuovo con <strong>Ottieni un nuovo codice</strong>.</li><li><strong>L'azienda non è nell'elenco dopo il collegamento.</strong> Tira giù per aggiornare.</li><li><strong>Non trovi Partner collegati.</strong> È nella pagina delle impostazioni della vasca, quindi apri prima la vasca. Una vasca rimossa non lo mostra.</li></ul>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-support"><span>Precedente</span><b>Segnalare un problema</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.367 e Cora Mobile 1.4.50. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.369 e Cora Mobile 1.4.51. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=9d3c71967c').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=edba576023').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

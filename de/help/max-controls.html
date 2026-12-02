@@ -182,6 +182,7 @@
 <p><strong>Aus</strong> und <strong>Ein</strong> sind manuelle Übersteuerungen. Sie wirken sofort und <strong>bleiben, bis du sie zurückstellst</strong>. Sie laufen nicht ab, und nichts stellt sie für dich zurück.</p>
 <aside class="cal cal-warning"><p class="cal-t">Eine manuelle Übersteuerung läuft nicht ab</p><p>Stell sie zurück auf <strong>Auto</strong>, wenn du fertig bist, denn sonst tut es niemand. Eine Übersteuerung ist aber keine Sperre. Du, deine Stimme oder eine Automation können sie später trotzdem ändern.</p></aside>
 <h2 id="switching-from-the-dashboard">Auf dem Dashboard schalten</h2>
+<p>Um eine Steckdose am Dashboard des Cora Max einzuschalten, tippe auf ihre Kachel und wähle <strong>Ein</strong> (oder <strong>Aus</strong> oder <strong>Auto</strong>).</p>
 <p>Steckdosen-Kacheln zeigen die drei Zustände und heben den aktuellen hervor. Tippe auf den, den du willst.</p>
 <p>Manche Steckdosen haben ein <strong>Vorhängeschloss</strong>. Es bedeutet, dass die Steckdose dich vor einer Änderung um Bestätigung bittet, damit ein versehentliches Tippen nichts Wichtiges schaltet. Wenn du darauf tippst, zeigt ein Dialog die Steckdose, ihren aktuellen Zustand, die Übersteuerung, die du gleich setzt, und was das mit dem Becken machen kann. Es gibt keine Sperre, die du anderswo ausschalten müsstest.</p>
 <p>Standardmäßig haben Heizer, Kühler, Rückförderpumpen, Nachfüllanlage (ATO), Futterautomaten und jede Steckdose, die Cora nicht einordnen kann, das Vorhängeschloss. Leuchten, Abschäumer, Strömungspumpen, Dosierpumpen, Reaktoren, UV und Lüfter schalten mit einem Tippen.</p>
@@ -204,7 +205,7 @@
 <p>Jede Anfrage wird protokolliert, mit dem, was sie ausgelöst hat, und wie sie ausgegangen ist, egal ob sie aus Cora Mobile, von einem Cora Max, per Sprache, vom Assistenten oder von einer Automation kam. Auf Cora Max tippst du in der oberen Leiste auf den Beckennamen und wählst <strong>Aktivität</strong>. Auf dem Handy findest du es unter <strong>Einstellungen → Aktivität</strong>. Mehr dazu unter <a href="/de/help/max-activity">Aktivität auf Cora Max</a>.</p>
 <p>Hat sich etwas geändert und du weißt nicht, warum, schau zuerst dort nach.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-dashboard-editing"><span>Zurück</span><b>Das Cora Max-Dashboard bearbeiten</b></a><a class="pn-n" href="/de/help/max-device-control"><span>Weiter</span><b>Ausrüstung mit Cora Max steuern</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.367 und Cora Mobile 1.4.50. Zuletzt geprüft am 2026-10-13.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.369 und Cora Mobile 1.4.51. Zuletzt geprüft am 2026-10-13.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -595,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=1df9aab3c7').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=aeaacddcbd').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

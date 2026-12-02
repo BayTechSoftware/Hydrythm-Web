@@ -19,6 +19,8 @@ Ekran tek bir cihaz listesidir ve üstünde bir arama alanı (**Parametre ara**)
 
 ![Cora Mobile'da Parametre Eşlemesi, bir cihaz açık](img/mobile-probe-mapping.webp "Tek bir cihaz listesi. Ölçümlerini ve her birinin ne olarak gösterildiğini görmek için bir cihazı açın.")
 
+Cora'ya hangi probun akvaryumun hangi parametresi olduğunu söylemek için probun ölçümünü bu listede bulun ve **Gösterim** altındaki parametreyi değiştirmek için ona dokunun.
+
 Arama alanının altında Cora ekranı tek satırda anlatır: her cihazın ölçümleri ve hangi akvaryum parametresi olarak gösterildikleri. Değiştirmek için bir ölçüme dokunun.
 
 - **Her cihaz, ona verdiğiniz adla görünür.** Adı olmayan bir cihaz markasının altında görünür, aynı markadan adsız iki cihaz numaralanır ("AquaWiz 1", "AquaWiz 2"). Seri numaraları ve cihaz kimlikleri hiçbir zaman ad olarak kullanılmaz; cihazın kendi sayfasında **Ayrıntıları göster** düğmesinin arkasındadır. Bkz. [Bir cihazın sayfası](/help/mobile-devices#a-devices-page).

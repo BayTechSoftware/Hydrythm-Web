@@ -68,6 +68,8 @@ Al abrir un acuario, su página de ajustes tiene tres partes.
 
 ## Idioma {#language}
 
+**¿Cómo cambio el idioma de la app?** Abre **Ajustes → Idioma** y elige uno.
+
 **Hay un solo idioma para toda la cuenta.** Los dispositivos no tienen cada uno el suyo. Si lo cambias en tu teléfono, cambia también en todos los Cora Max del hogar, y al revés. Desde ese momento, los informes, las alertas y los resúmenes de Reef Buddy nuevos usan el idioma nuevo. Los anteriores se quedan en el idioma en que se escribieron. No se vuelven a traducir.
 
 Si de pronto todo aparece en un idioma que no esperabas, alguien lo ha cambiado. Puede haberlo hecho aquí, desde otro dispositivo de la cuenta o en el ajuste **Idioma** de un Cora Max. Es el mismo ajuste en todas partes.

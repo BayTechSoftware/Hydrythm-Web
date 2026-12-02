@@ -183,6 +183,7 @@
 <p><strong>Continuer avec Apple</strong> existe sur iPhone et sur Android. Sur Android, il ouvre la connexion Apple dans un onglet du navigateur, et fermer l’onglet annule simplement. Supprimer votre compte sur Android révoque aussi la connexion Apple.</p>
 <p>Si vous utilisez <strong>Continuer avec Apple</strong>, choisissez <strong>Partager mon adresse e-mail</strong> quand Apple vous le demande, pour que les résultats de laboratoire et ICP puissent arriver sur votre compte Cora. Si vous avez déjà choisi de la masquer, ajoutez votre vraie adresse sous <a href="/fr/help/mobile-account#lab-and-icp-emails">E-mails labo et ICP</a>.</p>
 <h2 id="forgotten-password">Mot de passe oublié</h2>
+<p><strong>J’ai oublié mon mot de passe. Que faire ?</strong> Vous pouvez le réinitialiser vous-même.</p>
 <p>Sur l’écran de connexion, touchez <strong>Mot de passe oublié ?</strong>, saisissez votre adresse e-mail et touchez <strong>Envoyer le lien</strong>. Ouvrez le lien sur le même appareil et choisissez un nouveau mot de passe.</p>
 <aside class="cal cal-note"><p class="cal-t">Le message est le même dans tous les cas</p><p>Vous verrez <em>« si cette adresse correspond à un compte Cora, un lien de réinitialisation est en route »</em>, que l’adresse soit inscrite ou non. Cela empêche quiconque d’utiliser l’écran pour savoir qui a un compte. Si aucun e-mail n’arrive, vous vous êtes probablement inscrit avec une autre adresse.</p></aside>
 <p>Si rien n’arrive en quelques minutes, vérifiez votre dossier de courrier indésirable. Essayez ensuite les autres modes de connexion. Un compte créé avec <strong>Continuer avec Apple</strong> ou <strong>Continuer avec Google</strong> n’a pas de mot de passe Cora à réinitialiser.</p>
@@ -206,7 +207,7 @@
 <h2 id="signing-out">Se déconnecter</h2>
 <p><strong>Paramètres → Votre compte → Se déconnecter</strong> déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. <a href="/fr/help/mobile-data-export">Vos données</a> explique la différence entre se déconnecter et supprimer votre compte.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-tanks"><span>Précédent</span><b>Gérer vos aquariums</b></a><a class="pn-n" href="/fr/help/mobile-dashboard"><span>Suivant</span><b>Lire votre tableau de bord</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.369 et Cora Mobile 1.4.51. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -597,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=0cda138d5c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

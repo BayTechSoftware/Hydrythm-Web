@@ -19,6 +19,8 @@ Du öffnest sie über das **Beckenmenü** (tippe in der oberen Leiste auf den Be
 Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückförderpumpe: Ausgeschaltet*, und die Uhrzeit. Außerdem sagt sie dir zwei weitere Dinge.
 
 
+Um zu sehen, was eine Szene oder eine Automation getan hat, tippe auf **Zuhause** (oder **Alle**).
+
 **Becken, Zuhause oder Alle.** Oben sitzen drei Chips: der Name deines Beckens, **Zuhause** und **Alle**. **Zuhause** listet Aktionen, die zu keinem Becken gehören. Eine Szene oder Automation, die kein Becken oder mehr als eines betrifft, legt ihre Zeile **Szene** (*Szene ausgeführt*) hier ab. **Alle** zeigt das Becken und Zuhause zusammen, das Neueste zuerst.
 
 **Wer es ausgelöst hat.** Zum Beispiel **Auf diesem Cora getippt**, **Sprache auf diesem Cora**, **Cora-App**, **Sprache in der Cora-App**, **Automationsregel** oder **Aus der Cloud gesendet**.

@@ -180,6 +180,7 @@
 <p>Der Bildschirm ist eine einzige Liste von Geräten, darüber ein Suchfeld (<strong>Parameter suchen</strong>). Die Suche durchsucht Namen von Parametern, Namen von Messwerten, Geräte und Marken. Dasselbe Suchfeld gibt es in jeder Parameterauswahl.</p>
 <h2 id="mapping">Eine Liste aller Geräte</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Parameterzuordnung in Cora Mobile, mit einem geöffneten Gerät"><img src="/help/img/mobile-probe-mapping.webp" alt="Parameterzuordnung in Cora Mobile, mit einem geöffneten Gerät" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Eine Liste aller Geräte. Öffne ein Gerät, um seine Messwerte zu sehen und als was jeder angezeigt wird.</figcaption></figure>
+<p>Um Cora zu sagen, welche Sonde welcher Parameter des Beckens ist, such den Messwert der Sonde in dieser Liste und tippe darauf, um den Parameter unter <strong>Angezeigt als</strong> zu ändern.</p>
 <p>Unter dem Suchfeld erklärt Cora den Bildschirm in einer Zeile: die Messwerte jedes Geräts und als welcher Beckenparameter sie angezeigt werden. Tippe auf einen Messwert, um ihn zu ändern.</p>
 <ul><li><strong>Jedes Gerät steht unter dem Namen, den du ihm gegeben hast.</strong> Ein Gerät ohne Namen steht unter seiner Marke, und zwei unbenannte Geräte derselben Marke werden nummeriert („AquaWiz™ 1“, „AquaWiz 2“). Seriennummern und Geräte-IDs dienen nie als Namen; sie stehen hinter <strong>Details anzeigen</strong> auf der Seite des Geräts. Siehe <a href="/de/help/mobile-devices#a-devices-page">Die Seite eines Geräts</a>.</li><li><strong>Jeder Messwert steht unter dem Gerät, das ihn wirklich meldet.</strong> Jede Zeile zeigt den eigenen Namen des Geräts für den Messwert, seinen letzten Wert und <strong>Angezeigt als</strong>, den Beckenparameter, den er speist. Ein Messwert, den du ausgeblendet hast, zeigt <strong>Nicht angezeigt</strong>.</li><li><strong>Ein Becken hat ein Neptune Apex</strong>, egal wie viele Cora-Geräte es auslesen. Seine Sonden stehen in einer Liste unter einem Abschnitt <strong>Apex</strong> (oder unter dem Namen, den du ihm gegeben hast). Ein Apex-Erweiterungsmodul wie DŌS oder Trident steht unter seinem eigenen Namen. Seine Messwerte lassen sich nicht umlenken; ein Tipp darauf benennt stattdessen den Parameter um.</li><li><strong>Ein Gerät, das mit anderen Becken geteilt wird, steht in der Liste jedes Beckens, mit dem es verbunden ist.</strong> Sein Abschnitt sagt <em>Auch in</em> und die Namen der anderen Becken, danach <em>Änderungen hier gelten nur für dieses Becken.</em></li><li><strong>Ein Gerät mit höchstens zwei Messwerten ist von Anfang an offen</strong>; ein längeres ist zunächst zugeklappt und zeigt die Anzahl seiner Messwerte, es sei denn, einer seiner Messwerte teilt sich einen Parameter mit einem anderen Gerät. Tippe auf den Namen eines Geräts, um es zu öffnen oder zu schließen. Während du suchst, sind alle Treffer offen.</li></ul>
 <p>Cora erkennt Standardnamen von Messwerten selbst, daher zeigen die meisten Zeilen schon den richtigen Parameter. Korrigiere nur die wenigen, die es nicht einordnen konnte.</p>
@@ -220,7 +221,7 @@
 <p>Die Wasserwert-Ansicht zeigt dann, wie lange es her ist, dass diese Sonde kalibriert wurde. Sondenpflege eignet sich auch gut als wiederkehrende <a href="/de/help/mobile-maintenance">Wartungsaufgabe</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Kalibrierdaten erklären Abweichungen</p><p>Widersprechen sich eine Sonde und ein Testkit, prüf, wann du die Sonde zuletzt kalibriert hast. Das ist meist die Antwort.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-schedules"><span>Zurück</span><b>Ausrüstung planen</b></a><a class="pn-n" href="/de/help/mobile-consumables"><span>Weiter</span><b>Verbrauchsmaterial und Nachfüllwarnungen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.367 und Cora Mobile 1.4.50. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.369 und Cora Mobile 1.4.51. Zuletzt geprüft am 2026-11-29.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -611,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=1df9aab3c7').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=aeaacddcbd').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

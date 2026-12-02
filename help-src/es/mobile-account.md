@@ -30,6 +30,8 @@ Si usas **Continuar con Apple**, elige **Compartir mi correo electrónico** cuan
 
 ## Contraseña olvidada {#forgotten-password}
 
+**He olvidado mi contraseña. ¿Qué hago?** Puedes restablecerla por tu cuenta.
+
 En la pantalla de inicio de sesión, toca **¿Olvidaste tu contraseña?**, escribe tu correo y toca **Enviar enlace**. Abre el enlace en el mismo dispositivo y elige una contraseña nueva.
 
 :::note El mensaje es el mismo en los dos casos

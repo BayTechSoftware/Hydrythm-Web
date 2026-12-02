@@ -182,6 +182,7 @@
 <p><strong>Off</strong> and <strong>On</strong> are manual overrides. They take effect right away and <strong>stay until you change them back</strong>. They don't expire, and nothing resets them for you.</p>
 <aside class="cal cal-warning"><p class="cal-t">A manual override doesn't expire</p><p>Set it back to <strong>Auto</strong> when you're done, because nothing else will. An override isn't a lock, though. You, your voice or an automation can still change it later.</p></aside>
 <h2 id="switching-from-the-dashboard">Switching from the dashboard</h2>
+<p>To switch an outlet on from the Cora Max dashboard, tap its tile and pick <strong>On</strong> (or <strong>Off</strong>, or <strong>Auto</strong>).</p>
 <p>Outlet tiles show the three states, with the current one highlighted. Tap the one you want.</p>
 <p>Some outlets have a <strong>padlock</strong>. It means the outlet asks you to confirm before it changes, so a stray tap can't switch something critical. When you tap it, a dialog shows the outlet, its current state, the override you're about to set and what that can do to the tank. There's no lock to turn off somewhere else.</p>
 <p>By default the padlock is on heaters, chillers, return pumps, top-off (ATO), feeders and any outlet Cora can't classify. Lights, skimmers, wavemakers, dosing pumps, reactors, UV and fans switch on one tap.</p>
@@ -204,7 +205,7 @@
 <p>Every request is logged, with what asked for it and how it went, whether it came from Cora Mobile, a Cora Max, voice, the Assistant or an automation. On Cora Max, tap the tank name in the top bar and choose <strong>Activity</strong>. On your phone, it's under <strong>Settings → Activity</strong>. More in <a href="/help/max-activity">Activity on Cora Max</a>.</p>
 <p>When something changed and you don't know why, look there first.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-dashboard-editing"><span>Previous</span><b>Editing the Cora Max dashboard</b></a><a class="pn-n" href="/help/max-device-control"><span>Next</span><b>Controlling equipment from Cora Max</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.367 and Cora Mobile 1.4.50. Last checked 2026-10-13.</p>
+      <p class="stamp">Written for Cora Max 0.28.369 and Cora Mobile 1.4.51. Last checked 2026-10-13.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -595,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=b57420c630').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

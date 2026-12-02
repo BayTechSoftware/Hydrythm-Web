@@ -19,6 +19,8 @@ Ouvrez-la depuis le **menu de l’aquarium** (touchez le nom de l’aquarium dan
 Chaque ligne indique l’équipement et ce qui a été demandé, par exemple *Retour : Éteint*, ainsi que l’heure. Elle vous dit aussi deux autres choses.
 
 
+Pour voir ce qu’une scène ou une automatisation a fait, touchez **Maison** (ou **Tout**).
+
 **Aquarium, Maison ou Tout.** Trois puces se trouvent en haut : le nom de votre aquarium, **Maison** et **Tout**. **Maison** liste les actions qui n’appartiennent à aucun aquarium . Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne **Scène** (*Scène lancée*). **Tout** affiche l’aquarium et Maison ensemble, du plus récent au plus ancien.
 
 **Qui l’a demandé.** Par exemple **Touché sur ce Cora**, **Voix sur ce Cora**, **Application Cora**, **Voix dans l’application Cora**, **Règle d’automatisation** ou **Envoyé depuis le cloud**.

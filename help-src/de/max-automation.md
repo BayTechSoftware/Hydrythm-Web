@@ -22,6 +22,8 @@ Tippe auf eine Szene, um sie zu bearbeiten, oder auf **Neue Szene**, um eine anz
 
 ## Eine Szene anlegen {#building-a-scene}
 
+**Wie starte ich Cora Assistant aus einer Automation?** Füge der Szene oder Automation den Schritt **Cora Assistant starten** hinzu: Er startet eine Sprachsitzung auf deinem Cora Max.
+
 ![Ein leeres Formular Neue Szene auf Cora Max](img/max-scene-builder.webp "Eine neue Szene: ein Name, Dauerhaft oder Zeitgesteuert, Vor der Ausführung fragen, dann Schritt hinzufügen.")
 
 1. Gib einen **Szenenname** ein.

@@ -42,6 +42,8 @@ Frazy „Hey Cora” nasłuchuje tylko **Urządzenie odpowiadające**. Pozostał
 
 ## O co możesz pytać
 
+Co możesz powiedzieć lub zapytać głosem w Cora Max? Powiedz „Hey Cora” i zapytaj o akwarium albo powiedz, co Cora ma zrobić ze sprzętem (zobacz niżej).
+
 Pytania o akwarium:
 
 - *„Jaka jest moja alkaliczność?”*

@@ -26,6 +26,8 @@ Une pause nourrissage sort la pompe de son programme pendant un moment, et sur v
 
 ## L’éditeur de programme
 
+Pour programmer une pompe Jecod (Jebao), ouvrez sa page, choisissez **Programme** et touchez **Modifier**.
+
 Chaque écran de programme a les trois mêmes parties.
 
 En haut se trouve le graphique de la journée. Il montre toute la journée de 0 à 24 heures, et chaque période y forme un bloc dont la hauteur correspond à l’intensité. C’est le moyen le plus rapide de vérifier qu’un programme fait bien ce que vous pensez.

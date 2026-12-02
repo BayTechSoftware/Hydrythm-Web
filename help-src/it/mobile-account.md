@@ -31,6 +31,8 @@ Se usi **Continua con Apple**, scegli **Condividi la mia email** quando Apple te
 
 ## Password dimenticata {#forgotten-password}
 
+**Ho dimenticato la password. Cosa devo fare?** Puoi reimpostarla da te.
+
 Nella schermata di accesso tocca **Password dimenticata?**, inserisci il tuo indirizzo email e tocca **Invia link**. Apri il link sullo stesso dispositivo e imposta una nuova password.
 
 :::note Il messaggio è sempre lo stesso

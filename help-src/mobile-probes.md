@@ -19,6 +19,8 @@ The screen is one list of devices, with a search field (**Search parameters**) a
 
 ![Parameter Mapping in Cora Mobile, with one device opened](img/mobile-probe-mapping.webp "One list of devices. Open a device to see its readings and what each one shows as.")
 
+To tell Cora which probe is which tank parameter, find the probe's reading in this list and tap it to change the parameter it **Shows as**.
+
 Under the search field, Cora explains the screen in one line: each device's readings, and the tank parameter they show as. Tap a reading to change it.
 
 - **Every device appears under the name you gave it.** A device you never named appears under its brand, and two unnamed devices of one brand are numbered ("AquaWiz 1", "AquaWiz 2"). Serial numbers and device IDs are never used as names; they sit behind **Show details** on the device's own page. See [A device's page](/help/mobile-devices#a-devices-page).

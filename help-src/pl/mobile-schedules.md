@@ -26,6 +26,8 @@ Przerwa na karmienie na chwilę zdejmuje pompę z harmonogramu, a w telefonie ha
 
 ## Edytor harmonogramu
 
+Aby ustawić harmonogram pompy Jecod (Jebao), otwórz jej stronę, wybierz **Harmonogram** i dotknij **Edytuj**.
+
 Każdy ekran harmonogramu ma te same trzy części.
 
 Na górze jest wykres dnia. Pokazuje cały dzień od 0 do 24 godzin, a każdy okres to blok, którego wysokość oznacza intensywność. Tak najszybciej sprawdzisz, czy program robi to, czego się spodziewasz.

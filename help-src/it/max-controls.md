@@ -27,6 +27,8 @@ Rimettila su **Auto** quando hai finito, perché nient'altro lo farà. Un comand
 
 ## Comandare dalla dashboard {#switching-from-the-dashboard}
 
+Per accendere una presa dalla dashboard di Cora Max, tocca il suo riquadro e scegli **On** (oppure **Off** o **Auto**).
+
 I riquadri delle prese mostrano i tre stati, con quello attuale evidenziato. Tocca quello che vuoi.
 
 Alcune prese hanno un **lucchetto**. Vuol dire che la presa ti chiede di confermare prima di cambiare, così un tocco sbagliato non può accendere o spegnere qualcosa di critico. Quando la tocchi, una finestra mostra la presa, il suo stato attuale, il comando che stai per impostare e cosa può fare alla vasca. Non c'è un blocco da disattivare da qualche altra parte.

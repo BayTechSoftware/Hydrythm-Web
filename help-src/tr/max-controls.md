@@ -27,6 +27,8 @@ Her priz üç durumdan birindedir.
 
 ## Panodan açıp kapatma {#switching-from-the-dashboard}
 
+Cora Max panosundan bir prizi açmak için kutucuğuna dokunun ve **Açık**'ı (ya da **Kapalı** veya **Otomatik**) seçin.
+
 Priz kutucukları üç durumu gösterir, geçerli olan vurgulanır. İstediğinize dokunun.
 
 Bazı prizlerde bir **asma kilit** vardır. Bu, prizin değişmeden önce onay istediği anlamına gelir. Böylece yanlışlıkla yapılan bir dokunuş önemli bir şeyi açıp kapatamaz. Dokunduğunuzda bir pencere prizi, şu anki durumunu, ayarlamak üzere olduğunuz manuel ayarı ve bunun akvaryuma ne yapabileceğini gösterir. Başka bir yerden kapatılacak bir kilit yoktur.

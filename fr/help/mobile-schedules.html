@@ -183,6 +183,7 @@
 <p>Cora envoie votre choix directement à la pompe quand votre téléphone est sur son réseau. Sinon, il passe par le Cora Max de l’aquarium. Une pompe Bluetooth doit être à portée. Tant qu’elle ne l’est pas, votre choix ne change que ce que vous voyez à l’écran.</p>
 <p>Une pause nourrissage sort la pompe de son programme pendant un moment, et sur votre téléphone le programme ne reprend que tant que la page de la pompe reste ouverte. Voir <a href="/fr/help/mobile-device-control#jecod-feeding">Pause nourrissage</a>.</p>
 <h2 id="lediteur-de-programme">L’éditeur de programme</h2>
+<p>Pour programmer une pompe Jecod (Jebao™), ouvrez sa page, choisissez <strong>Programme</strong> et touchez <strong>Modifier</strong>.</p>
 <p>Chaque écran de programme a les trois mêmes parties.</p>
 <p>En haut se trouve le graphique de la journée. Il montre toute la journée de 0 à 24 heures, et chaque période y forme un bloc dont la hauteur correspond à l’intensité. C’est le moyen le plus rapide de vérifier qu’un programme fait bien ce que vous pensez.</p>
 <p>Sous le graphique se trouve la liste des périodes. Chacune indique ses horaires, son mode et son intensité, par exemple <em>Aléatoire, 00:00–03:00, Fréq 50 %, 40 %</em>. C’est ici que vous ajoutez, modifiez et retirez des périodes.</p>
@@ -205,7 +206,7 @@
 <h2 id="verifier-que-cest-passe">Vérifier que c’est passé</h2>
 <p>Après l’enregistrement, la page de l’appareil affiche le programme que la pompe exécute. S’il ne correspond pas à ce que vous avez enregistré, le changement n’est pas passé. Vérifiez que l’appareil est joignable et réessayez.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-device-control"><span>Précédent</span><b>Contrôler votre équipement</b></a><a class="pn-n" href="/fr/help/mobile-probes"><span>Suivant</span><b>Association des paramètres et sondes</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.369 et Cora Mobile 1.4.51. Vérifié pour la dernière fois le 2026-11-03.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -596,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=0cda138d5c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

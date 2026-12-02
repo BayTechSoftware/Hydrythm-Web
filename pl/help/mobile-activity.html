@@ -179,6 +179,7 @@
 <p>Czasowa dolewka ReefATO+ widnieje jako <strong>Dolewka czasowa</strong>. Jeśli Cora Max nie mogła potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, szczegóły wiersza to mówią i proszą o otwarcie Apex Fusion i przestawienie głowicy na Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Aktywność w Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Aktywność w Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Legenda wyników na górze, a pod nią każda akcja z wynikiem, przyczyną i trasą.</figcaption></figure>
 <h2 id="scopes">Wszystko, Dom i akwaria</h2>
+<p>Aby zobaczyć, co zrobiła scena lub automatyzacja, otwórz <strong>Ustawienia → Aktywność</strong> i dotknij <strong>Dom</strong> (albo <strong>Wszystko</strong>).</p>
 <ul><li><strong>Chip akwarium</strong> wymienia, co działo się w tym akwarium.</li><li><strong>Dom</strong> wymienia działania, które nie należą do żadnego akwarium. Scena lub automatyzacja, która nie dotyczy żadnego akwarium albo dotyczy więcej niż jednego, zapisuje tu swój wiersz <strong>Scena</strong>.</li><li><strong>Wszystko</strong> pokazuje razem wszystkie akwaria i Dom, od najnowszych. Podpis każdego wiersza zaczyna się od nazwy akwarium albo od <strong>Dom</strong>.</li></ul>
 <p>Gdy nie masz żadnego akwarium, Dom jest jedyną listą i chipy się nie pokazują.</p>
 <h2 id="outcomes">Co oznaczają wyniki</h2>
@@ -199,7 +200,7 @@
 <p>Do Aktywności zaglądaj, gdy chcesz wiedzieć <em>„co coś zrobiło?”</em>. Do osi czasu, gdy chcesz wiedzieć <em>„co się działo w okolicach tej daty?”</em>.</p>
 <aside class="cal cal-note"><p class="cal-t">Czytaj oś czasu razem z dziennikiem</p><p>Oś czasu zbiera to, co zapisała Cora. W dzienniku jest to, co robisz i dlaczego. Czytane obok siebie pokazują przyczynę i skutek w okolicach danej daty.</p></aside>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-livestock"><span>Poprzedni</span><b>Obsada</b></a><a class="pn-n" href="/pl/help/mobile-reef-buddy"><span>Następny</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.367 i Cora Mobile 1.4.50. Ostatnio sprawdzono 2026-12-02.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.369 i Cora Mobile 1.4.51. Ostatnio sprawdzono 2026-12-02.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -590,7 +591,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=7510d58376').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

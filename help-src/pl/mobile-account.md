@@ -31,6 +31,8 @@ Jeśli używasz **Kontynuuj z Apple**, wybierz **Udostępnij mój adres e-mail**
 
 ## Zapomniane hasło {#forgotten-password}
 
+**Nie pamiętam hasła. Co mam zrobić?** Możesz je zresetować samodzielnie.
+
 Na ekranie logowania dotknij **Nie pamiętasz hasła?**, wpisz adres e-mail i dotknij **Wyślij link**. Otwórz link na tym samym urządzeniu i ustaw nowe hasło.
 
 :::note Komunikat jest zawsze taki sam
