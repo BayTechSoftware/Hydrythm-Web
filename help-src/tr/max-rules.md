@@ -2,7 +2,7 @@
 title: Cora Max'te otomasyonlar
 description: Cora Max'te Ayarlar, Otomasyonlar altında otomasyon oluşturun, açın, düzenleyin ve silin: tetikleyiciler, koşullar, Eğer ve Her zaman dalları, adımlar, Çalışma geçmişi.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

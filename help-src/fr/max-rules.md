@@ -2,7 +2,7 @@
 title: Automatisations sur Cora Max
 description: Créez, activez, modifiez et supprimez des automatisations sur Cora Max : déclencheurs, conditions, branches Si et À tout moment, étapes, heures et historique.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

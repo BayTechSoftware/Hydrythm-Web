@@ -2,7 +2,7 @@
 title: Automatizaciones y escenas
 description: Haz que Cora actúe sola ante una lectura, una alerta, una alimentación, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Elige el acuario y después **Tarea existente** (una tarea que ya existe pasa a 
 :::note La espera es corta
 **Esperar antes del siguiente paso** hace una pausa de hasta 60 segundos, y una rama puede esperar 60 segundos en total. Después de la pausa, el siguiente paso ve lecturas nuevas. Para una pausa más larga, como una bomba de retorno apagada 30 minutos durante un cambio de agua, usa una escena con **Ejecutar durante** (más abajo).
 :::
+
 
 ## Escenas {#scenes}
 

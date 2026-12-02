@@ -2,7 +2,7 @@
 title: Attività e cronologia
 description: Guarda ogni modifica inviata alla tua attrezzatura, chi o cosa l'ha chiesta e se ha funzionato, e leggi la cronologia della vasca intorno a una data.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Attività elenca ogni tentativo di cambiare qualcosa sulla tua attrezzatura: accensione e spegnimento delle prese, cicli di alimentazione, dosaggi e tutto quello che ha fatto una scena o un'automazione. Ogni riga mostra cosa l'ha chiesto e cosa è successo dopo, comprese le richieste che non hanno funzionato.
 
 
-Vai in **Impostazioni → Attività**. Se hai più di una vasca, sceglila con le etichette delle vasche in alto.
+Vai in **Impostazioni → Attività**. Scegli cosa mostrare con le etichette in alto: **Tutto**, **Casa** o una delle tue vasche (vedi [Tutto, Casa e vasche](#scopes)).
 
 Un rabbocco a tempo di un ReefATO+ compare come **Rabbocco a tempo**. Se Cora Max non è riuscito a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, il dettaglio della riga lo dice e ti chiede di aprire Apex Fusion e rimettere la testa su Auto.
 
 ![Attività in Cora Mobile](img/mobile-activity.webp "La legenda degli esiti in alto, poi ogni azione con il suo esito, l'origine e il percorso.")
+
+## Tutto, Casa e vasche {#scopes}
+
+- **Un’etichetta di vasca** elenca cosa è successo su quella vasca.
+- **Casa** elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga **Scena**.
+- **Tutto** mostra insieme ogni vasca e Casa, dal più recente. La didascalia di ogni riga comincia con il nome della vasca, oppure **Casa**.
+
+Se non hai nessuna vasca, Casa è l’unico elenco e le etichette non vengono mostrate.
+
 
 ## Cosa significano gli esiti {#outcomes}
 
@@ -43,7 +52,7 @@ Ogni riga indica la sua origine:
 | **Toccato su un Cora** | Qualcuno ha usato lo schermo di un Cora Max. La riga dice quale |
 | **Voce su un Cora Max** | Qualcuno ha parlato a un Cora Max |
 | **Cora Assistant** | Hai chiesto a Cora Assistant di farlo in una chat |
-| **Regola di automazione** | L'ha fatto un'[automazione o una scena](/help/mobile-automation) |
+| **Regola di automazione** | L'ha fatto un'[automazione o una scena](/help/mobile-automation). L’esecuzione di una scena o di un’automazione compare come una sola riga **Scena**, *Scena eseguita*, con il suo nome |
 | **Inviato da Cora Cloud** | È arrivato dal tuo account passando per Cora Cloud |
 | **Fonte sconosciuta** | Registrato prima che Cora potesse capire da dove arrivava |
 

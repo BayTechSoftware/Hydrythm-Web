@@ -2,7 +2,7 @@
 title: Aktywność i oś czasu
 description: Zobacz każdą zmianę wysłaną do sprzętu, kto albo co o nią poprosiło i czy zadziałała, oraz przeczytaj oś czasu akwarium wokół danej daty.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Aktywność to lista każdej próby zmiany czegoś w Twoim sprzęcie: przełączeń gniazd, cykli karmienia, dawek i wszystkiego, co zrobiła scena albo automatyzacja. Każdy wiersz pokazuje, co o to poprosiło i co działo się dalej, także przy żądaniach, które nie zadziałały.
 
 
-Przejdź do **Ustawienia → Aktywność**. Jeśli masz więcej niż jedno akwarium, wybierz je chipami akwariów na górze.
+Przejdź do **Ustawienia → Aktywność**. Wybierz, co pokazać, chipami na górze: **Wszystko**, **Dom** albo jedno z Twoich akwariów (zobacz [Wszystko, Dom i akwaria](#scopes)).
 
 Czasowa dolewka ReefATO+ widnieje jako **Dolewka czasowa**. Jeśli Cora Max nie mogła potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, szczegóły wiersza to mówią i proszą o otwarcie Apex Fusion i przestawienie głowicy na Auto.
 
 ![Aktywność w Cora Mobile](img/mobile-activity.webp "Legenda wyników na górze, a pod nią każda akcja z wynikiem, przyczyną i trasą.")
+
+## Wszystko, Dom i akwaria {#scopes}
+
+- **Chip akwarium** wymienia, co działo się w tym akwarium.
+- **Dom** wymienia działania, które nie należą do żadnego akwarium. Scena lub automatyzacja, która nie dotyczy żadnego akwarium albo dotyczy więcej niż jednego, zapisuje tu swój wiersz **Scena**.
+- **Wszystko** pokazuje razem wszystkie akwaria i Dom, od najnowszych. Podpis każdego wiersza zaczyna się od nazwy akwarium albo od **Dom**.
+
+Gdy nie masz żadnego akwarium, Dom jest jedyną listą i chipy się nie pokazują.
+
 
 ## Co oznaczają wyniki {#outcomes}
 
@@ -43,7 +52,7 @@ Każdy wiersz podaje przyczynę:
 | **Dotknięcie na Cora** | Ktoś użył ekranu Cora Max. Wiersz podaje którego |
 | **Głos na Cora Max** | Ktoś mówił do Cora Max |
 | **Cora Assistant** | Prośba do Cora Assistant w czacie |
-| **Reguła automatyzacji** | Zrobiła to [automatyzacja albo scena](/help/mobile-automation) |
+| **Reguła automatyzacji** | Zrobiła to [automatyzacja albo scena](/help/mobile-automation). Uruchomienie sceny lub automatyzacji pokazuje się jako jeden wiersz **Scena**, *Uruchomiono scenę*, z jej nazwą |
 | **Wysłane z Cora Cloud** | Przyszło z Twojego konta przez Cora Cloud |
 | **Nieznane źródło** | Zapisano, zanim Cora potrafiła ustalić, skąd przyszło |
 

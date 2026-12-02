@@ -2,7 +2,7 @@
 title: Escenas en Cora Max
 description: Crea, ejecuta, edita y elimina escenas en Cora Max, desde Ajustes, Escenas o una tarjeta de escena en el panel, con todos los tipos de paso que puede tener una escena.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 9
 group: Alerts and automation
 twin: mobile-automation

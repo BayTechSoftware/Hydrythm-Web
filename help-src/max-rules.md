@@ -2,7 +2,7 @@
 title: Automations on Cora Max
 description: Build, switch on, edit and delete automations on Cora Max under Settings, Automations: triggers, conditions, If and Anytime branches, steps, hours and the Run history.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

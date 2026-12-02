@@ -2,7 +2,7 @@
 title: Automatizaciones en Cora Max
 description: Crea, activa, edita y elimina automatizaciones en Cora Max: disparadores, condiciones, ramas Si y Siempre, pasos, horas y el historial de ejecuciones.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

@@ -173,12 +173,13 @@
       <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/fr/help/">Aide</a></li><li><a href="/fr/help/max-setup" lang="en">Cora Max</a></li><li><a href="/fr/help/max-records">Journaux</a></li></ol></nav>
       <h1>Activité sur Cora Max</h1>
       <p class="twin">Dans Cora Mobile : <a href="/fr/help/mobile-activity">Activité et chronologie</a></p>
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#ce-que-dit-chaque-ligne">Ce que dit chaque ligne</a></li><li><a href="#les-quatre-resultats">Les quatre résultats</a></li><li><a href="#quand-quelque-chose-na-pas-eu-lieu">Quand quelque chose n’a pas eu lieu</a></li><li><a href="#a-lire-avec-le-journal">À lire avec le journal</a></li></ul></nav>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#what-each-entry-tells-you">Ce que dit chaque ligne</a></li><li><a href="#les-quatre-resultats">Les quatre résultats</a></li><li><a href="#quand-quelque-chose-na-pas-eu-lieu">Quand quelque chose n’a pas eu lieu</a></li><li><a href="#a-lire-avec-le-journal">À lire avec le journal</a></li></ul></nav>
 <p>L’activité est le journal de chaque tentative de changer quelque chose sur votre équipement, et de ce qu’elle est devenue. C’est le même journal que celui de votre téléphone. Regardez ici en premier quand quelque chose que vous avez demandé ne semble pas avoir eu lieu.</p>
 <p>Ouvrez-la depuis le <strong>menu de l’aquarium</strong> (touchez le nom de l’aquarium dans la barre du haut), ou allez dans <strong>Paramètres → [votre aquarium] → Activité</strong>.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Le journal d’activité sur Cora Max"><img src="/help/img/max-activity.webp" alt="Le journal d’activité sur Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La légende en haut explique chaque résultat.</figcaption></figure>
-<h2 id="ce-que-dit-chaque-ligne">Ce que dit chaque ligne</h2>
+<h2 id="what-each-entry-tells-you">Ce que dit chaque ligne</h2>
 <p>Chaque ligne indique l’équipement et ce qui a été demandé, par exemple <em>Retour : Éteint</em>, ainsi que l’heure. Elle vous dit aussi deux autres choses.</p>
+<p><strong>Aquarium, Maison ou Tout.</strong> Trois puces se trouvent en haut : le nom de votre aquarium, <strong>Maison</strong> et <strong>Tout</strong>. <strong>Maison</strong> liste les actions qui n’appartiennent à aucun aquarium . Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne <strong>Scène</strong> (<em>Scène lancée</em>). <strong>Tout</strong> affiche l’aquarium et Maison ensemble, du plus récent au plus ancien.</p>
 <p><strong>Qui l’a demandé.</strong> Par exemple <strong>Touché sur ce Cora</strong>, <strong>Voix sur ce Cora</strong>, <strong>Application Cora</strong>, <strong>Voix dans l’application Cora</strong>, <strong>Règle d’automatisation</strong> ou <strong>Envoyé depuis le cloud</strong>.</p>
 <p><strong>Le chemin suivi.</strong> <strong>LAN</strong> veut dire que la commande est passée par votre propre réseau. <strong>VIA LE CLOUD</strong> veut dire qu’elle est passée par Cora Cloud. Si vous avez plus d’un Cora Max, la ligne indique aussi lequel l’a exécutée.</p>
 <h2 id="les-quatre-resultats">Les quatre résultats</h2>
@@ -193,7 +194,7 @@
 <h2 id="a-lire-avec-le-journal">À lire avec le journal</h2>
 <p>L’activité montre ce que le système a fait. Le <a href="/fr/help/max-records#journal">journal</a> montre ce que vous avez fait à la main. À eux deux, ils expliquent la plupart des surprises.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-records"><span>Précédent</span><b>Journal, population et entretien</b></a><a class="pn-n" href="/fr/help/max-intelligence"><span>Suivant</span><b>Reef Buddy et rapports</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.359 et Cora Mobile 1.4.46. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-12-02.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -584,7 +585,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

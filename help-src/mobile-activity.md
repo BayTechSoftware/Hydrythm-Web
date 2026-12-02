@@ -2,7 +2,7 @@
 title: Activity and timeline
 description: See every change sent to your equipment, who or what asked for it and whether it worked, and read the tank's timeline around a date.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Activity lists every attempt to change something on your equipment: outlet switches, feed cycles, doses, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work.
 
 
-Go to **Settings → Activity**. If you have more than one tank, pick it with the tank chips at the top.
+Go to **Settings → Activity**. Pick what to show with the chips at the top: **All**, **Home** or one of your tanks (see [All, Home and tanks](#scopes)).
 
 A ReefATO+ timed top-off shows as **Timed top-off**. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.
 
 ![Activity in Cora Mobile](img/mobile-activity.webp "The outcome key at the top, then each action with its outcome, cause and route.")
+
+## All, Home and tanks {#scopes}
+
+- **A tank chip** lists what happened on that tank.
+- **Home** lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its **Scene** row here.
+- **All** shows every tank and Home together, newest first. Each row's caption starts with the tank's name, or **Home**.
+
+With no tank at all, Home is the only list and the chips are not shown.
+
 
 ## What the outcomes mean {#outcomes}
 
@@ -43,7 +52,7 @@ Each row names its cause:
 | **Tapped on a Cora** | Someone used a Cora Max screen. The row says which one |
 | **Voice on a Cora Max** | Someone spoke to a Cora Max |
 | **Cora Assistant** | You asked Cora Assistant to do it in a chat |
-| **Automation rule** | An [automation or scene](/help/mobile-automation) did it |
+| **Automation rule** | An [automation or scene](/help/mobile-automation) did it. A scene or automation run shows as one **Scene** row, *Ran the scene*, with its name |
 | **Sent from Cora Cloud** | It came from your account through Cora Cloud |
 | **Unknown source** | Recorded before Cora could tell where it came from |
 

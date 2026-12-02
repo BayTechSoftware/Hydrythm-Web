@@ -2,7 +2,7 @@
 title: Actividad en Cora Max
 description: Comprueba en Cora Max si una orden llegó de verdad a tu equipo, quién o qué la pidió y por qué se rechazó.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Actividad es el registro de cada intento de cambiar algo en tu equipo y de lo qu
 
 ![El registro de actividad en Cora Max](img/max-activity.webp "La leyenda de arriba explica cada resultado.")
 
-## Qué indica cada entrada
+## Qué indica cada entrada {#what-each-entry-tells-you}
 
 Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, y la hora. También te dice dos cosas más.
 
+
+**Acuario, Casa o Todo.** Arriba hay tres etiquetas: el nombre de tu acuario, **Casa** y **Todo**. **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena** (*Escena ejecutada*). **Todo** muestra el acuario y Casa juntos, lo más reciente primero.
 
 **Quién lo pidió.** Por ejemplo **Tocado en este Cora**, **Voz en este Cora**, **App de Cora**, **Voz en la app de Cora**, **Regla de automatización** o **Enviado desde la nube**.
 

@@ -173,12 +173,13 @@
       <nav class="crumbs" aria-label="Percorso di navigazione"><ol><li><a href="/it/help/">Aiuto</a></li><li><a href="/it/help/max-setup" lang="en">Cora Max</a></li><li><a href="/it/help/max-records">Registri</a></li></ol></nav>
       <h1>Attività su Cora Max</h1>
       <p class="twin">In Cora Mobile: <a href="/it/help/mobile-activity">Attività e cronologia</a></p>
-      <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#cosa-ti-dice-ogni-voce">Cosa ti dice ogni voce</a></li><li><a href="#i-quattro-esiti">I quattro esiti</a></li><li><a href="#quando-qualcosa-non-e-successo">Quando qualcosa non è successo</a></li><li><a href="#leggerla-insieme-al-diario">Leggerla insieme al diario</a></li></ul></nav>
+      <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#what-each-entry-tells-you">Cosa ti dice ogni voce</a></li><li><a href="#i-quattro-esiti">I quattro esiti</a></li><li><a href="#quando-qualcosa-non-e-successo">Quando qualcosa non è successo</a></li><li><a href="#leggerla-insieme-al-diario">Leggerla insieme al diario</a></li></ul></nav>
 <p>Attività è il registro di ogni tentativo di cambiare qualcosa sulla tua attrezzatura, e di cosa ne è stato. È lo stesso registro che mostra il telefono. Guarda qui per prima cosa quando qualcosa che hai chiesto sembra non essere successo.</p>
 <p>Aprilo dal <strong>menu della vasca</strong> (tocca il nome della vasca nella barra in alto), oppure vai in <strong>Impostazioni → [la tua vasca] → Attività</strong>.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Il registro dell&#x27;attività su Cora Max"><img src="/help/img/max-activity.webp" alt="Il registro dell&#x27;attività su Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La legenda in alto spiega ogni esito.</figcaption></figure>
-<h2 id="cosa-ti-dice-ogni-voce">Cosa ti dice ogni voce</h2>
+<h2 id="what-each-entry-tells-you">Cosa ti dice ogni voce</h2>
 <p>Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio <em>Risalita: Spenta</em>, e l'orario. Ti dice anche altre due cose.</p>
+<p><strong>Vasca, Casa o Tutto.</strong> In alto ci sono tre etichette: il nome della tua vasca, <strong>Casa</strong> e <strong>Tutto</strong>. <strong>Casa</strong> elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga <strong>Scena</strong> (<em>Scena eseguita</em>). <strong>Tutto</strong> mostra insieme la vasca e Casa, dal più recente.</p>
 <p><strong>Cosa l'ha chiesto.</strong> Per esempio <strong>Toccato su questo Cora</strong>, <strong>Voce su questo Cora</strong>, <strong>App Cora</strong>, <strong>Voce nell'app Cora</strong>, <strong>Regola di automazione</strong> o <strong>Inviato dal cloud</strong>.</p>
 <p><strong>Che strada ha fatto.</strong> <strong>LAN</strong> vuol dire che è passato sulla tua rete. <strong>TRAMITE CLOUD</strong> vuol dire che è passato da Cora Cloud. Se hai più di un Cora Max, la voce dice anche quale l'ha eseguito.</p>
 <h2 id="i-quattro-esiti">I quattro esiti</h2>
@@ -193,7 +194,7 @@
 <h2 id="leggerla-insieme-al-diario">Leggerla insieme al diario</h2>
 <p>Attività mostra cosa ha fatto il sistema. Il <a href="/it/help/max-records#journal">diario</a> mostra cosa hai fatto tu a mano. Insieme spiegano la maggior parte delle sorprese.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-records"><span>Precedente</span><b>Diario, popolazione e manutenzione</b></a><a class="pn-n" href="/it/help/max-intelligence"><span>Successivo</span><b>Reef Buddy e report</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.359 e Cora Mobile 1.4.46. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.367 e Cora Mobile 1.4.50. Ultimo controllo il 2026-12-02.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -584,7 +585,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=9d3c71967c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

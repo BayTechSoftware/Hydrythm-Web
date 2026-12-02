@@ -2,7 +2,7 @@
 title: Automatyzacje na Cora Max
 description: Twórz, włączaj, edytuj i usuwaj automatyzacje na Cora Max w Ustawienia, Automatyzacje: wyzwalacze, warunki, gałęzie, kroki, godziny i Historia uruchomień.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

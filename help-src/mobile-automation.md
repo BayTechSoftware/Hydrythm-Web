@@ -2,7 +2,7 @@
 title: Automations and scenes
 description: Make Cora act on its own when a reading, an alert, a feed, a time or a device goes offline, and group actions into scenes you run with one tap.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Pick the tank, then **Existing task** (an existing task becomes due now) or **Ne
 :::note Wait is short
 **Wait before the next step** pauses for up to 60 seconds, and a branch can wait 60 seconds in total. After the pause, the next step sees fresh readings. For a longer hold, like a return pump off for 30 minutes during a water change, use a scene with **Run for** (below).
 :::
+
 
 ## Scenes {#scenes}
 

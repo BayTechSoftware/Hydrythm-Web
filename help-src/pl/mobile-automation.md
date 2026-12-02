@@ -2,7 +2,7 @@
 title: Automatyzacje i sceny
 description: Spraw, żeby Cora działała sama po zmianie odczytu, alercie, karmieniu, o ustalonej godzinie albo gdy urządzenie przejdzie offline, i łącz akcje w sceny.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Wybierz akwarium, a potem **Istniejące zadanie** (istniejące zadanie dostaje t
 :::note Czekanie jest krótkie
 **Poczekaj przed następnym krokiem** robi przerwę do 60 sekund, a gałąź może czekać łącznie 60 sekund. Po przerwie następny krok widzi świeże odczyty. Do dłuższego wstrzymania, na przykład pompy powrotnej wyłączonej na 30 minut podczas podmiany wody, użyj sceny z **Działaj przez** (niżej).
 :::
+
 
 ## Sceny {#scenes}
 

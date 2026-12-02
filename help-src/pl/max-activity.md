@@ -2,7 +2,7 @@
 title: Aktywność na Cora Max
 description: Sprawdź na Cora Max, czy polecenie naprawdę dotarło do sprzętu, kto albo co o nie poprosiło i dlaczego zostało odrzucone.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Otworzysz go z **menu akwarium** (dotknij nazwy akwarium na górnym pasku) albo 
 
 ![Rejestr aktywności na Cora Max](img/max-activity.webp "Legenda na górze wyjaśnia każdy wynik.")
 
-## Co mówi każdy wpis
+## Co mówi każdy wpis {#what-each-entry-tells-you}
 
 Każdy wiersz pokazuje sprzęt i to, o co poproszono, na przykład *Pompa powrotna: Wyłączono*, oraz godzinę. Mówi też dwie inne rzeczy.
 
+
+**Akwarium, Dom lub Wszystko.** Na górze są trzy chipy: nazwa Twojego akwarium, **Dom** i **Wszystko**. **Dom** wymienia działania, które nie należą do żadnego akwarium. Scena lub automatyzacja, która nie dotyczy żadnego akwarium albo dotyczy więcej niż jednego, zapisuje tu swój wiersz **Scena** (*Uruchomiono scenę*). **Wszystko** pokazuje razem akwarium i Dom, od najnowszych.
 
 **Co o to poprosiło.** Na przykład **Dotknięcie na tym Cora**, **Głos na tym Cora**, **Aplikacja Cora**, **Głos w aplikacji Cora**, **Reguła automatyzacji** albo **Wysłano z chmury**.
 

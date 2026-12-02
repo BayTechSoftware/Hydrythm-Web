@@ -225,7 +225,7 @@
 <h2 id="scenes-and-child-lock">Automatisations, scènes et verrouillage enfant</h2>
 <ul><li>Une automatisation peut lancer une scène avec l’étape <strong>Lancer une scène</strong>, et activer ou désactiver une autre automatisation ou scène avec <strong>Activer ou désactiver une automatisation ou une scène</strong>. Une scène peut aussi contenir ces deux étapes. Cora ne lance pas une scène qui s’appelle elle-même.</li><li>Tant que le <a href="/fr/help/max-settings#child-lock">verrouillage enfant</a> a verrouillé l’écran, chaque toucher est ignoré, donc vous ne pouvez pas ouvrir, modifier ni activer une automatisation depuis cet écran, comme pour toutes les autres commandes. Déverrouillez-le d’abord. Les automatisations continuent de s’exécuter pendant que l’écran est verrouillé.</li></ul>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-automation"><span>Précédent</span><b>Scènes sur Cora Max</b></a><a class="pn-n" href="/fr/help/max-records"><span>Suivant</span><b>Journal, population et entretien</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.359 et Cora Mobile 1.4.46. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.367 et Cora Mobile 1.4.50. Vérifié pour la dernière fois le 2026-12-02.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -616,7 +616,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=974719965f').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fc2ff40a83').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

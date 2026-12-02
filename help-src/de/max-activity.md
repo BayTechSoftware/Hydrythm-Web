@@ -2,7 +2,7 @@
 title: Aktivität auf Cora Max
 description: Prüf auf Cora Max, ob ein Befehl deine Ausrüstung wirklich erreicht hat, wer oder was ihn ausgelöst hat und warum einer abgelehnt wurde.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Du öffnest sie über das **Beckenmenü** (tippe in der oberen Leiste auf den Be
 
 ![Das Aktivitätsprotokoll auf Cora Max](img/max-activity.webp "Die Legende oben erklärt jedes Ergebnis.")
 
-## Was dir jeder Eintrag sagt
+## Was dir jeder Eintrag sagt {#what-each-entry-tells-you}
 
 Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückförderpumpe: Ausgeschaltet*, und die Uhrzeit. Außerdem sagt sie dir zwei weitere Dinge.
 
+
+**Becken, Zuhause oder Alle.** Oben sitzen drei Chips: der Name deines Beckens, **Zuhause** und **Alle**. **Zuhause** listet Aktionen, die zu keinem Becken gehören. Eine Szene oder Automation, die kein Becken oder mehr als eines betrifft, legt ihre Zeile **Szene** (*Szene ausgeführt*) hier ab. **Alle** zeigt das Becken und Zuhause zusammen, das Neueste zuerst.
 
 **Wer es ausgelöst hat.** Zum Beispiel **Auf diesem Cora getippt**, **Sprache auf diesem Cora**, **Cora-App**, **Sprache in der Cora-App**, **Automationsregel** oder **Aus der Cloud gesendet**.
 

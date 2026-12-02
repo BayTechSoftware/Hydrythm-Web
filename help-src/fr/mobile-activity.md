@@ -2,7 +2,7 @@
 title: Activité et chronologie
 description: Voyez chaque changement envoyé à votre équipement, qui ou quoi l’a demandé et s’il a marché, et lisez la chronologie de l’aquarium autour d’une date.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Activité liste chaque tentative de changer quelque chose sur votre équipement : prises allumées ou éteintes, cycles de nourrissage, dosages, et tout ce qu’une scène ou une automatisation a fait. Chaque ligne indique ce qui l’a demandé et ce qui s’est passé ensuite, y compris pour les demandes qui n’ont pas marché.
 
 
-Allez dans **Paramètres → Activité**. Si vous avez plusieurs aquariums, choisissez-le avec les puces d’aquarium en haut.
+Allez dans **Paramètres → Activité**. Choisissez ce qu’il faut afficher avec les puces en haut : **Tout**, **Maison** ou l’un de vos aquariums (voir [Tout, Maison et aquariums](#scopes)).
 
 Un remplissage minuté d’un ReefATO+ apparaît comme **Remplissage minuté**. Si Cora Max n’a pas pu confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, le détail de la ligne le dit et vous demande d’ouvrir Apex Fusion et de remettre la tête sur Auto.
 
 ![Activité dans Cora Mobile](img/mobile-activity.webp "La légende des résultats en haut, puis chaque action avec son résultat, sa cause et son trajet.")
+
+## Tout, Maison et aquariums {#scopes}
+
+- **Une puce d’aquarium** liste ce qui s’est passé sur cet aquarium.
+- **Maison** liste les actions qui n’appartiennent à aucun aquarium. Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne **Scène**.
+- **Tout** affiche tous les aquariums et Maison ensemble, du plus récent au plus ancien. La légende de chaque ligne commence par le nom de l’aquarium, ou **Maison**.
+
+Sans aucun aquarium, Maison est la seule liste et les puces ne sont pas affichées.
+
 
 ## Ce que signifient les résultats {#outcomes}
 
@@ -43,7 +52,7 @@ Chaque ligne indique sa cause :
 | **Appui sur un Cora** | Quelqu’un a utilisé un écran Cora Max. La ligne indique lequel |
 | **Voix sur un Cora Max** | Quelqu’un a parlé à un Cora Max |
 | **Cora Assistant** | Vous avez demandé à Cora Assistant de le faire dans une conversation |
-| **Règle d’automatisation** | Une [automatisation ou une scène](/help/mobile-automation) l’a fait |
+| **Règle d’automatisation** | Une [automatisation ou une scène](/help/mobile-automation) l’a fait. Une exécution de scène ou d’automatisation s’affiche comme une seule ligne **Scène**, *Scène lancée*, avec son nom |
 | **Envoyé depuis Cora Cloud** | La demande est venue de votre compte par Cora Cloud |
 | **Source inconnue** | Enregistré avant que Cora sache d’où venaient les demandes |
 

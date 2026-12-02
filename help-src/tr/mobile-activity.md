@@ -2,7 +2,7 @@
 title: Etkinlik ve zaman çizelgesi
 description: Ekipmanınıza gönderilen her değişikliği, onu kimin ya da neyin istediğini ve çalışıp çalışmadığını görün, bir tarihin çevresinde akvaryumun zaman çizelgesini okuyun.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemeyi listeler: priz açıp kapatma, besleme döngüleri, dozajlar ve bir sahnenin ya da otomasyonun yaptığı her şey. Her satır, isteği neyin verdiğini ve ardından ne olduğunu gösterir. Çalışmayan istekler de buna dahildir.
 
 
-**Ayarlar → Etkinlik** yoluna gidin. Birden fazla akvaryumunuz varsa üstteki akvaryum çipleriyle seçin.
+**Ayarlar → Etkinlik** yoluna gidin. Neyin gösterileceğini üstteki çiplerle seçin: **Tümü**, **Ev** veya akvaryumlarınızdan biri ([Tümü, Ev ve akvaryumlar](#scopes) bölümüne bakın).
 
 Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadıysa satırın ayrıntısı bunu söyler ve Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı ister.
 
 ![Cora Mobile'da etkinlik](img/mobile-activity.webp "Üstte sonuç açıklaması, altında her işlem sonucu, nedeni ve yoluyla.")
+
+## Tümü, Ev ve akvaryumlar {#scopes}
+
+- **Bir akvaryum çipi**, o akvaryumda olanları listeler.
+- **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını buraya yazar.
+- **Tümü**, her akvaryumu ve Ev'i birlikte, en yeni önce gösterir. Her satırın başlığı akvaryumun adıyla ya da **Ev** ile başlar.
+
+Hiç akvaryumunuz yoksa tek liste Ev'dir ve çipler gösterilmez.
+
 
 ## Sonuçların anlamı {#outcomes}
 
@@ -43,7 +52,7 @@ Her satır nedenini söyler:
 | **Bir Cora'ya dokunuldu** | Biri bir Cora Max ekranını kullandı. Satırda hangisi olduğu yazar |
 | **Bir Cora Max'te ses** | Biri bir Cora Max'e sesle komut verdi |
 | **Cora Assistant** | Bir sohbette Cora Assistant'tan bunu yapmasını istediniz |
-| **Otomasyon kuralı** | Bir [otomasyon ya da sahne](/help/mobile-automation) yaptı |
+| **Otomasyon kuralı** | Bir [otomasyon ya da sahne](/help/mobile-automation) yaptı. Bir sahne veya otomasyon çalışması, adıyla tek bir **Sahne** satırı olarak görünür, *Sahne çalıştırıldı* |
 | **Cora Cloud'dan gönderildi** | Hesabınızdan Cora Cloud üzerinden geldi |
 | **Bilinmeyen kaynak** | Cora nereden geldiğini ayırt edebilmeden önce kaydedildi |
 

@@ -2,7 +2,7 @@
 title: Actividad y línea de tiempo
 description: Ve cada cambio enviado a tus equipos, quién o qué lo pidió y si funcionó, y lee la línea de tiempo del acuario alrededor de una fecha.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Actividad muestra cada intento de cambiar algo en tus equipos: encender o apagar tomas, ciclos de alimentación, dosis y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron.
 
 
-Ve a **Ajustes → Actividad**. Si tienes más de un acuario, elígelo con las etiquetas de acuario de arriba.
+Ve a **Ajustes → Actividad**. Elige qué mostrar con las etiquetas de arriba: **Todo**, **Casa** o uno de tus acuarios (mira [Todo, Casa y acuarios](#scopes)).
 
 Un relleno temporizado de un ReefATO+ aparece como **Relleno temporizado**. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, el detalle de la fila lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.
 
 ![Actividad en Cora Mobile](img/mobile-activity.webp "La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.")
+
+## Todo, Casa y acuarios {#scopes}
+
+- **Una etiqueta de acuario** lista lo que pasó en ese acuario.
+- **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena**.
+- **Todo** muestra todos los acuarios y Casa juntos, lo más reciente primero. La leyenda de cada fila empieza con el nombre del acuario, o **Casa**.
+
+Sin ningún acuario, Casa es la única lista y las etiquetas no se muestran.
+
 
 ## Qué significan los resultados {#outcomes}
 
@@ -43,7 +52,7 @@ Cada fila indica su origen:
 | **Toque en un Cora** | Alguien usó la pantalla de un Cora Max. La fila indica cuál |
 | **Voz en un Cora Max** | Alguien le habló a un Cora Max |
 | **Cora Assistant** | Le pediste a Cora Assistant que lo hiciera en un chat |
-| **Regla de automatización** | Lo hizo una [automatización o escena](/help/mobile-automation) |
+| **Regla de automatización** | Lo hizo una [automatización o escena](/help/mobile-automation). Una ejecución de escena o de automatización aparece como una sola fila **Escena**, *Escena ejecutada*, con su nombre |
 | **Enviado desde Cora Cloud** | Llegó desde tu cuenta a través de Cora Cloud |
 | **Origen desconocido** | Se registró antes de que Cora pudiera saber de dónde venía |
 

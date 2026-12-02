@@ -2,7 +2,7 @@
 title: Scènes sur Cora Max
 description: Créez, lancez, modifiez et supprimez des scènes sur Cora Max, depuis Paramètres, Scènes ou une tuile de scène du tableau de bord, avec tous les types d’étapes.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 9
 group: Alerts and automation
 twin: mobile-automation

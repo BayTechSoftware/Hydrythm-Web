@@ -2,7 +2,7 @@
 title: Automazioni e scene
 description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, inizia un'alimentazione, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Scegli la vasca, poi **Attività esistente** (un'attività esistente diventa sub
 :::note L'attesa è breve
 **Attendi prima del passo successivo** fa una pausa fino a 60 secondi, e un ramo può aspettare 60 secondi in totale. Dopo la pausa, il passo successivo vede letture fresche. Per una pausa più lunga, come una pompa di risalita spenta per 30 minuti durante un cambio d'acqua, usa una scena con **Esegui per** (sotto).
 :::
+
 
 ## Scene {#scenes}
 

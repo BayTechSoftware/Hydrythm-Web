@@ -2,7 +2,7 @@
 title: Activity on Cora Max
 description: Check on Cora Max whether a command really reached your equipment, who or what asked for it, and why one was refused.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Open it from the **tank menu** (tap the tank name in the top bar), or go to **Se
 
 ![The activity log on Cora Max](img/max-activity.webp "The legend at the top explains each outcome.")
 
-## What each entry tells you
+## What each entry tells you {#what-each-entry-tells-you}
 
 Each row shows the equipment and what was asked, for example *Return: Turned off*, and the time. It also tells you two more things.
 
+
+**Tank, Home or All.** Three chips sit at the top: your tank's name, **Home** and **All**. **Home** lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its **Scene** row (*Ran the scene*) here. **All** shows the tank and Home together, newest first.
 
 **What asked for it.** For example **Tapped on this Cora**, **Voice on this Cora**, **Cora app**, **Voice in the Cora app**, **Automation rule** or **Sent from the cloud**.
 

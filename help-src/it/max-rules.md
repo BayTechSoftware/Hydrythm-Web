@@ -2,7 +2,7 @@
 title: Automazioni su Cora Max
 description: Crea, attiva, modifica ed elimina automazioni su Cora Max in Impostazioni, Automazioni: attivatori, condizioni, rami Se e Sempre, passaggi, orari e Cronologia esecuzioni.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 10
 group: Alerts and automation
 twin: mobile-automation

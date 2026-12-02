@@ -2,7 +2,7 @@
 title: Automatisations et scènes
 description: Faites agir Cora tout seul selon une mesure, une alerte, un nourrissage, une heure ou un appareil qui se déconnecte, et regroupez des actions en scènes lancées d’un appui.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Choisissez l’aquarium, puis **Tâche existante** (une tâche existante devient
 :::note Attendre est court
 **Attendre avant l’étape suivante** fait une pause de 60 secondes au plus, et une branche peut attendre 60 secondes au total. Après la pause, l’étape suivante voit des mesures fraîches. Pour un arrêt plus long, comme une pompe de remontée coupée 30 minutes pendant un changement d’eau, utilisez une scène avec **Durée** (voir plus bas).
 :::
+
 
 ## Scènes {#scenes}
 

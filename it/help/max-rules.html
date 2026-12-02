@@ -225,7 +225,7 @@
 <h2 id="scenes-and-child-lock">Automazioni, scene e blocco bambini</h2>
 <ul><li>Un'automazione può avviare una scena con il passaggio <strong>Avvia una scena</strong>, e accendere o spegnere un'altra automazione o scena con <strong>Attiva o disattiva un'automazione o una scena</strong>. Anche una scena può contenere questi due passaggi. Cora non esegue una scena che richiama se stessa.</li><li>Mentre il <a href="/it/help/max-settings#child-lock">Blocco bambini</a> tiene bloccato lo schermo, ogni tocco viene ignorato, quindi non puoi aprire, modificare o accendere un'automazione da lì, come per ogni altro comando. Sblocca prima. Le automazioni continuano a funzionare mentre lo schermo è bloccato.</li></ul>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-automation"><span>Precedente</span><b>Scene su Cora Max</b></a><a class="pn-n" href="/it/help/max-records"><span>Successivo</span><b>Diario, popolazione e manutenzione</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.359 e Cora Mobile 1.4.46. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.367 e Cora Mobile 1.4.50. Ultimo controllo il 2026-12-02.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -616,7 +616,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=e8a3d7ad78').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=9d3c71967c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

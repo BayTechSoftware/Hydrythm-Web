@@ -2,7 +2,7 @@
 title: Szenen auf Cora Max
 description: Szenen auf Cora Max anlegen, starten, bearbeiten und löschen, über Einstellungen, Szenen oder eine Szenen-Kachel, mit allen Schrittarten.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 9
 group: Alerts and automation
 twin: mobile-automation

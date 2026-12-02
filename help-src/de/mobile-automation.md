@@ -2,7 +2,7 @@
 title: Automationen und Szenen
 description: Cora von selbst handeln lassen, wenn ein Messwert, eine Warnung, eine Fütterung, eine Uhrzeit oder ein Gerät offline geht, und Aktionen zu Ein-Tipp-Szenen bündeln.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Wähl das Becken, dann **Bestehende Aufgabe** (eine bestehende Aufgabe wird sofo
 :::note Warten ist kurz
 **Vor dem nächsten Schritt warten** pausiert bis zu 60 Sekunden, und eine Verzweigung kann insgesamt 60 Sekunden warten. Nach der Pause sieht der nächste Schritt frische Messwerte. Für eine längere Pause, etwa eine Rückförderpumpe, die während eines Wasserwechsels 30 Minuten aus ist, nimm eine Szene mit **Ausführen für** (siehe unten).
 :::
+
 
 ## Szenen {#scenes}
 

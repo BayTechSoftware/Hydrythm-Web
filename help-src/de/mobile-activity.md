@@ -2,7 +2,7 @@
 title: Aktivität und Zeitleiste
 description: Jede Änderung sehen, die an deine Ausrüstung geschickt wurde, wer oder was sie ausgelöst hat und ob sie geklappt hat, und die Zeitleiste des Beckens rund um ein Datum lesen.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 31
 group: Records
 twin: max-activity
@@ -11,11 +11,20 @@ twin: max-activity
 Die Aktivität listet jeden Versuch auf, etwas an deiner Ausrüstung zu ändern: Steckdosen schalten, Fütterungszyklen, Dosierungen und alles, was eine Szene oder Automation getan hat. Jede Zeile zeigt, was es ausgelöst hat und was danach passiert ist, auch bei den Anfragen, die nicht geklappt haben.
 
 
-Geh zu **Einstellungen → Aktivität**. Hast du mehr als ein Becken, wähl es mit den Becken-Chips oben.
+Geh zu **Einstellungen → Aktivität**. Wähl mit den Chips oben, was angezeigt wird: **Alle**, **Zuhause** oder eines deiner Becken (siehe [Alle, Zuhause und Becken](#scopes)).
 
 Ein zeitgesteuertes Nachfüllen einer ReefATO+ erscheint als **Zeitgesteuertes Nachfüllen**. Konnte Cora Max nicht bestätigen, dass ein DŌS-Kopf nach einer manuellen Dosierung gestoppt hat, steht das im Detail der Zeile, mit dem Hinweis, Apex Fusion zu öffnen und den Kopf wieder auf Auto zu setzen.
 
 ![Die Aktivität in Cora Mobile](img/mobile-activity.webp "Oben die Legende der Ergebnisse, dann jede Aktion mit Ergebnis, Auslöser und Weg.")
+
+## Alle, Zuhause und Becken {#scopes}
+
+- **Ein Becken-Chip** listet auf, was an diesem Becken passiert ist.
+- **Zuhause** listet Aktionen, die zu keinem Becken gehören. Eine Szene oder Automation, die kein Becken oder mehr als eines betrifft, legt ihre Zeile **Szene** hier ab.
+- **Alle** zeigt jedes Becken und Zuhause zusammen, das Neueste zuerst. Die Beschriftung jeder Zeile beginnt mit dem Namen des Beckens oder **Zuhause**.
+
+Ganz ohne Becken ist Zuhause die einzige Liste, und die Chips werden nicht angezeigt.
+
 
 ## Was die Ergebnisse bedeuten {#outcomes}
 
@@ -43,7 +52,7 @@ Jede Zeile nennt ihren Auslöser:
 | **Auf einem Cora getippt** | Jemand hat einen Cora Max-Bildschirm benutzt. Die Zeile sagt, welchen |
 | **Sprache an einem Cora Max** | Jemand hat mit einem Cora Max gesprochen |
 | **Cora Assistant** | Du hast Cora Assistant in einem Chat darum gebeten |
-| **Automationsregel** | Eine [Automation oder Szene](/help/mobile-automation) hat es getan |
+| **Automationsregel** | Eine [Automation oder Szene](/help/mobile-automation) hat es getan. Der Lauf einer Szene oder Automation erscheint als eine Zeile **Szene**, *Szene ausgeführt*, mit ihrem Namen |
 | **Von Cora Cloud gesendet** | Es kam von deinem Konto über Cora Cloud |
 | **Unbekannte Quelle** | Aufgezeichnet, bevor Cora sagen konnte, woher es kam |
 

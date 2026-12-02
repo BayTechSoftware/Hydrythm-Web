@@ -2,7 +2,7 @@
 title: Cora Max'te etkinlik
 description: Bir komutun ekipmanınıza gerçekten ulaşıp ulaşmadığını, onu kimin ya da neyin istediğini ve neden reddedildiğini Cora Max'te kontrol edin.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemenin ve son
 
 ![Cora Max'te etkinlik günlüğü](img/max-activity.webp "Üstteki açıklama her sonucun anlamını anlatır.")
 
-## Her kayıt size ne söyler
+## Her kayıt size ne söyler {#what-each-entry-tells-you}
 
 Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile saat yazar. Ayrıca iki bilgi daha verir.
 
+
+**Akvaryum, Ev veya Tümü.** Üstte üç çip durur: akvaryumunuzun adı, **Ev** ve **Tümü**. **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını (*Sahne çalıştırıldı*) buraya yazar. **Tümü**, akvaryumu ve Ev'i birlikte, en yeni önce gösterir.
 
 **İsteği ne verdi.** Örneğin **Bu Cora'da dokunuldu**, **Bu Cora'da sesle**, **Cora uygulaması**, **Cora uygulamasında sesle**, **Otomasyon kuralı** ya da **Buluttan gönderildi**.
 

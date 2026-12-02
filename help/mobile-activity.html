@@ -173,11 +173,14 @@
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/help/">Help</a></li><li><a href="/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/help/mobile-journal">Records</a></li></ol></nav>
       <h1>Activity and timeline</h1>
       <p class="twin">On Cora Max: <a href="/help/max-activity">Activity on Cora Max</a></p>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#outcomes">What the outcomes mean</a></li><li><a href="#causes">What caused it</a></li><li><a href="#route">How it travelled</a></li><li><a href="#tank-timeline">The tank timeline</a></li></ul></nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#scopes">All, Home and tanks</a></li><li><a href="#outcomes">What the outcomes mean</a></li><li><a href="#causes">What caused it</a></li><li><a href="#route">How it travelled</a></li><li><a href="#tank-timeline">The tank timeline</a></li></ul></nav>
 <p>Activity lists every attempt to change something on your equipment: outlet switches, feed cycles, doses, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work.</p>
-<p>Go to <strong>Settings → Activity</strong>. If you have more than one tank, pick it with the tank chips at the top.</p>
+<p>Go to <strong>Settings → Activity</strong>. Pick what to show with the chips at the top: <strong>All</strong>, <strong>Home</strong> or one of your tanks (see <a href="#scopes">All, Home and tanks</a>).</p>
 <p>A ReefATO+ timed top-off shows as <strong>Timed top-off</strong>. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Activity in Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Activity in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The outcome key at the top, then each action with its outcome, cause and route.</figcaption></figure>
+<h2 id="scopes">All, Home and tanks</h2>
+<ul><li><strong>A tank chip</strong> lists what happened on that tank.</li><li><strong>Home</strong> lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its <strong>Scene</strong> row here.</li><li><strong>All</strong> shows every tank and Home together, newest first. Each row's caption starts with the tank's name, or <strong>Home</strong>.</li></ul>
+<p>With no tank at all, Home is the only list and the chips are not shown.</p>
 <h2 id="outcomes">What the outcomes mean</h2>
 <p>Each row carries an outcome. The same key is at the top of the screen under <strong>WHAT THE OUTCOMES MEAN</strong>.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Outcome</th><th>Means</th></tr></thead><tbody><tr><td data-th="Outcome"><strong>Confirmed</strong></td><td data-th="Means">The device said it did it</td></tr><tr><td data-th="Outcome"><strong>Unconfirmed</strong></td><td data-th="Means">It was sent, but nothing reported back. It may or may not have reached the device</td></tr><tr><td data-th="Outcome"><strong>Refused</strong></td><td data-th="Means">It was turned down and didn't run. Read the row to see why</td></tr><tr><td data-th="Outcome"><strong>No change</strong></td><td data-th="Means">The equipment was already in that state, so nothing was sent</td></tr></tbody></table></div>
@@ -185,7 +188,7 @@
 <p>A command that quietly did nothing is exactly what you want to find here, so failed and unchanged requests are kept along with the ones that worked.</p>
 <h2 id="causes">What caused it</h2>
 <p>Each row names its cause:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Cause</th><th>Means</th></tr></thead><tbody><tr><td data-th="Cause"><strong>This app</strong></td><td data-th="Means">You tapped it in Cora Mobile</td></tr><tr><td data-th="Cause"><strong>Voice in this app</strong></td><td data-th="Means">You asked by voice, on this phone</td></tr><tr><td data-th="Cause"><strong>Tapped on a Cora</strong></td><td data-th="Means">Someone used a Cora Max screen. The row says which one</td></tr><tr><td data-th="Cause"><strong>Voice on a Cora Max</strong></td><td data-th="Means">Someone spoke to a Cora Max</td></tr><tr><td data-th="Cause"><strong>Cora Assistant</strong></td><td data-th="Means">You asked Cora Assistant to do it in a chat</td></tr><tr><td data-th="Cause"><strong>Automation rule</strong></td><td data-th="Means">An <a href="/help/mobile-automation">automation or scene</a> did it</td></tr><tr><td data-th="Cause"><strong>Sent from Cora Cloud</strong></td><td data-th="Means">It came from your account through Cora Cloud</td></tr><tr><td data-th="Cause"><strong>Unknown source</strong></td><td data-th="Means">Recorded before Cora could tell where it came from</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Cause</th><th>Means</th></tr></thead><tbody><tr><td data-th="Cause"><strong>This app</strong></td><td data-th="Means">You tapped it in Cora Mobile</td></tr><tr><td data-th="Cause"><strong>Voice in this app</strong></td><td data-th="Means">You asked by voice, on this phone</td></tr><tr><td data-th="Cause"><strong>Tapped on a Cora</strong></td><td data-th="Means">Someone used a Cora Max screen. The row says which one</td></tr><tr><td data-th="Cause"><strong>Voice on a Cora Max</strong></td><td data-th="Means">Someone spoke to a Cora Max</td></tr><tr><td data-th="Cause"><strong>Cora Assistant</strong></td><td data-th="Means">You asked Cora Assistant to do it in a chat</td></tr><tr><td data-th="Cause"><strong>Automation rule</strong></td><td data-th="Means">An <a href="/help/mobile-automation">automation or scene</a> did it. A scene or automation run shows as one <strong>Scene</strong> row, <em>Ran the scene</em>, with its name</td></tr><tr><td data-th="Cause"><strong>Sent from Cora Cloud</strong></td><td data-th="Means">It came from your account through Cora Cloud</td></tr><tr><td data-th="Cause"><strong>Unknown source</strong></td><td data-th="Means">Recorded before Cora could tell where it came from</td></tr></tbody></table></div>
 <h2 id="route">How it travelled</h2>
 <p>Each row also has a route chip. When something goes wrong, how the request reached your equipment often explains why.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Chip</th><th>Means</th></tr></thead><tbody><tr><td data-th="Chip"><strong>LAN</strong></td><td data-th="Means">Sent over your own network, straight to the equipment</td></tr><tr><td data-th="Chip"><strong>VIA CLOUD</strong></td><td data-th="Means">Sent through your account, for equipment Cora can't reach directly</td></tr><tr><td data-th="Chip"><strong>ROUTE ?</strong></td><td data-th="Means">Recorded before routes were tracked, so the route is unknown</td></tr></tbody></table></div>
@@ -196,7 +199,7 @@
 <p>Use Activity when you want to know <em>"what did something do?"</em> Use the timeline when you want to know <em>"what was happening around this date?"</em></p>
 <aside class="cal cal-note"><p class="cal-t">Use the timeline with the journal</p><p>The timeline gathers what Cora recorded. The journal holds what you did and why. Read them side by side to see cause and effect around a date.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-livestock"><span>Previous</span><b>Livestock</b></a><a class="pn-n" href="/help/mobile-reef-buddy"><span>Next</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.359 and Cora Mobile 1.4.46. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.367 and Cora Mobile 1.4.50. Last checked 2026-12-02.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -587,7 +590,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=9cfb1fad0b').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=b57420c630').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

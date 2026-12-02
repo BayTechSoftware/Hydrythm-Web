@@ -2,7 +2,7 @@
 title: Otomasyonlar ve sahneler
 description: Cora'nın bir ölçüm, uyarı, besleme, saat ya da çevrimdışı kalan cihaz karşısında kendi başına harekete geçmesini sağlayın ve eylemleri tek dokunuşluk sahnelerde toplayın.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -130,6 +130,7 @@ Akvaryumu seçin, sonra **Mevcut görev** (var olan bir görevin zamanı şimdiy
 :::note Bekleme kısadır
 **Sonraki adımdan önce bekle** en fazla 60 saniye duraklar ve bir dal toplamda 60 saniye bekleyebilir. Duraklamadan sonra bir sonraki adım taze ölçümleri görür. Su değişimi sırasında ana pompanın 30 dakika kapalı kalması gibi daha uzun bir bekleme için **Süre** ayarlı bir sahne kullanın (aşağıda).
 :::
+
 
 ## Sahneler {#scenes}
 

@@ -2,7 +2,7 @@
 title: Attività su Cora Max
 description: Controlla su Cora Max se un comando è davvero arrivato alla tua attrezzatura, chi o cosa l'ha chiesto e perché uno è stato rifiutato.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-02
 order: 12
 group: Records
 twin: mobile-activity
@@ -14,10 +14,12 @@ Aprilo dal **menu della vasca** (tocca il nome della vasca nella barra in alto),
 
 ![Il registro dell'attività su Cora Max](img/max-activity.webp "La legenda in alto spiega ogni esito.")
 
-## Cosa ti dice ogni voce
+## Cosa ti dice ogni voce {#what-each-entry-tells-you}
 
 Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio *Risalita: Spenta*, e l'orario. Ti dice anche altre due cose.
 
+
+**Vasca, Casa o Tutto.** In alto ci sono tre etichette: il nome della tua vasca, **Casa** e **Tutto**. **Casa** elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga **Scena** (*Scena eseguita*). **Tutto** mostra insieme la vasca e Casa, dal più recente.
 
 **Cosa l'ha chiesto.** Per esempio **Toccato su questo Cora**, **Voce su questo Cora**, **App Cora**, **Voce nell'app Cora**, **Regola di automazione** o **Inviato dal cloud**.
 
