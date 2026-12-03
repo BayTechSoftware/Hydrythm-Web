@@ -56,6 +56,7 @@ Les gestes sont rappelés en haut de l’éditeur : **Touchez une tuile pour mo
 Les types de tuiles sont Valeur, Jauge, Graphique, État, Prise, Scène, ReefBeat, Module Apex et Jecod. **Éclairage**, **Pompe de brassage** et **Pompe** listent tous les éclairages, pompes de brassage et pompes de l’aquarium, quelle que soit la marque, et chacun n’apparaît que si l’aquarium en a un. Vous trouverez les tuiles dans la [Référence des widgets](/help/mobile-widgets). La tuile **Scène** n’existe que sur Cora Max. Elle lance une [scène](/help/max-automation) d’un seul appui.
 
 
+
 ## Prises et nourrissage {#outlets-feed}
 
 **Prises et nourrissage**, dans l’éditeur, choisit quelles prises et quels cycles de nourrissage apparaissent dans **Commandes**, le tiroir que vous faites glisser vers le haut depuis le bas du tableau de bord. Cela n’ajoute pas de tuiles. Si vous n’en choisissez aucun, Commandes les liste tous. Pour mettre une prise sur la grille elle-même, ajoutez une tuile **Prise**. Plus de détails dans [Prises et commandes](/help/max-controls).

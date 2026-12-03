@@ -56,6 +56,7 @@ Hareketler düzenleyicinin üstünde listelenir: **düzenlemek için bir kutucu�
 Kutucuk türleri şunlardır: Değer, Gösterge, Grafik, Durum, Priz, Sahne, ReefBeat, Apex modülü ve Jecod. **Işık**, **Dalga pompası** ve **Pompa**, markası ne olursa olsun akvaryumdaki tüm ışıkları, dalga pompalarını ve pompaları listeler; her biri yalnızca akvaryumda böyle bir cihaz varsa görünür. Kutucukları [Widget rehberi](/help/mobile-widgets) sayfasında bulursunuz. **Sahne** kutucuğu yalnızca Cora Max'te vardır. Tek dokunuşla bir [sahne](/help/max-automation) çalıştırır.
 
 
+
 ## Prizler ve Besleme {#outlets-feed}
 
 Düzenleyicideki **Prizler ve Besleme**, panonun altından yukarı kaydırdığınız çekmece olan **Kontroller**'de hangi prizlerin ve besleme döngülerinin görüneceğini seçer. Kutucuk eklemez. Hiçbirini seçmezseniz Kontroller hepsini listeler. Bir prizi ızgaranın kendisine koymak için bir **Priz** kutucuğu ekleyin. Ayrıntılar [Prizler ve kontroller](/help/max-controls) sayfasında.

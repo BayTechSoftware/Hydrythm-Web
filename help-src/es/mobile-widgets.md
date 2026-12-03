@@ -99,3 +99,4 @@ Qué dispositivos pueden tener tarjeta depende de lo que hayas conectado. Consul
 La tarjeta de una dosificadora (un DŌS de Apex o una ReefDose) muestra una fila por cabezal. El nombre de un cabezal nunca se reduce por debajo de un tamaño legible. En una tarjeta alta, la fila ocupa dos líneas, con el nombre en la primera y lo que queda en la segunda, por ejemplo *40d* y *2,8 L*. En una tarjeta baja se quita la línea de detalle y el nombre se mantiene legible.
 
 Elige qué va primero con **Mostrar lo restante como**: **Días** o **Mililitros (mL)**. Un cabezal ReefDose sin nombre propio se muestra como el nombre del dispositivo seguido de "head" y su número. La tarjeta de una dosificadora Jecod es de solo lectura y muestra el plan diario, porque Jecod no informa de cuánto queda en la botella.
+

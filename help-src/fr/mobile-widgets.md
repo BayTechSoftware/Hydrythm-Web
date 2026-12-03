@@ -99,3 +99,4 @@ Les appareils qui peuvent avoir une tuile dépendent de ce que vous avez connect
 Une tuile de doseur (un DŌS Apex ou un ReefDose) affiche une ligne par tête. Un nom de tête n’est jamais réduit en dessous d’une taille lisible. Sur une tuile haute, la ligne prend deux lignes, avec le nom sur la première et ce qui reste sur la seconde, par exemple *40 j* et *2,8 L*. Sur une tuile basse, la ligne de détail disparaît et le nom reste lisible.
 
 Choisissez ce qui vient en premier avec **Afficher le reste en** : **Jours** ou **Millilitres (mL)**. Une tête ReefDose sans nom propre est affichée avec le nom de l’appareil suivi de « tête » et de son numéro. Une tuile de doseur Jecod est en lecture seule et affiche le plan quotidien, car Jecod n’indique pas combien il reste dans le flacon.
+

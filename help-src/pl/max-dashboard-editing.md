@@ -56,6 +56,7 @@ Gesty są wymienione u góry edytora: **dotknij kafelka, aby edytować**, **przy
 Typy kafelków to Wartość, Wskaźnik, Wykres, Stan, Gniazdo, Scena, ReefBeat, Moduł Apex i Jecod. **Oświetlenie**, **Pompa cyrkulacyjna** i **Pompa** wymieniają wszystkie lampy, pompy cyrkulacyjne i pompy w akwarium, niezależnie od marki, a każdy wiersz pojawia się tylko wtedy, gdy akwarium ma takie urządzenie. Znajdziesz je w [Rodzajach widżetów](/help/mobile-widgets). Kafelek **Scena** istnieje tylko na Cora Max. Uruchamia [scenę](/help/max-automation) jednym dotknięciem.
 
 
+
 ## Gniazda i karmienie {#outlets-feed}
 
 **Gniazda i karmienie** w edytorze wybiera, które gniazda i cykle karmienia pojawią się w **Sterowaniu**, szufladzie wysuwanej z dołu panelu. Nie dodaje kafelków. Jeśli nic nie wybierzesz, Sterowanie wymienia wszystkie. Żeby umieścić gniazdo na samej siatce, dodaj kafelek **Gniazdo**. Więcej w [Gniazdach i sterowaniu](/help/max-controls).

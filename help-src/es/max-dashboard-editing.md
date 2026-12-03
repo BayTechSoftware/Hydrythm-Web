@@ -56,6 +56,7 @@ Los gestos aparecen arriba en el editor: **toca una tarjeta para editar**, **man
 Los tipos de tarjeta son Valor, Medidor, Gráfico, Estado, Toma, Escena, ReefBeat, Módulo del Apex y Jecod. **Luz**, **Bomba de circulación** y **Bomba** enumeran todas las luces, bombas de circulación y bombas del acuario, sea cual sea la marca, y cada una aparece solo cuando el acuario tiene una. Las encontrarás en la [Referencia de widgets](/help/mobile-widgets). La tarjeta **Escena** solo existe en Cora Max. Ejecuta una [escena](/help/max-automation) con un toque.
 
 
+
 ## Tomas y alimentación {#outlets-feed}
 
 **Tomas y alimentación** en el editor elige qué tomas y ciclos de alimentación aparecen en **Controles**, el cajón que abres deslizando hacia arriba desde la parte de abajo del panel. No añade tarjetas. Si no eliges ninguno, Controles los lista todos. Para poner una toma en la propia cuadrícula, añade una tarjeta **Toma**. Más información en [Tomas y controles](/help/max-controls).

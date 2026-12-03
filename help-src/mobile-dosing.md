@@ -72,3 +72,4 @@ If you have a connected doser, such as a Neptune DŌS or a Red Sea ReefDose, its
 An automation can also dose from a DŌS head, capped at 10 mL per head per day unless you set a daily limit for that head in its settings. See [Automations and scenes](/help/mobile-automation#actions).
 
 A ReefDose head has its own **Maximum daily dose**, 300 mL a day to start with. It limits what automations, the Assistant and voice may dose, and you can change it in the head's settings. See [ReefDose](/help/mobile-device-control#reefdose).
+

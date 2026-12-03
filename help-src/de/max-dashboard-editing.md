@@ -56,6 +56,7 @@ Die Gesten stehen oben im Editor: **Tippen zum Bearbeiten**, **Lange drücken zu
 Die Kacheltypen sind Wert, Anzeige, Diagramm, Status, Steckdose, Szene, ReefBeat, Apex-Modul und Jecod. **Licht**, **Strömungspumpe** und **Pumpe** listen alle Leuchten, Strömungspumpen und Pumpen des Beckens auf, egal von welcher Marke, und jede erscheint nur, wenn das Becken so ein Gerät hat. Du findest die Kacheln in der [Widget-Referenz](/help/mobile-widgets). Die Kachel **Szene** gibt es nur auf Cora Max. Sie startet eine [Szene](/help/max-automation) mit einem Tippen.
 
 
+
 ## Steckdosen & Füttern {#outlets-feed}
 
 **Steckdosen & Füttern** im Editor wählt, welche Steckdosen und Fütterungszyklen in **Steuerung** erscheinen, der Schublade, die du unten auf dem Dashboard nach oben wischst. Kacheln fügt es nicht hinzu. Wählst du keine aus, listet Steuerung alle auf. Um eine Steckdose auf das Raster selbst zu legen, füg eine Kachel **Steckdose** hinzu. Mehr dazu unter [Steckdosen und Steuerung](/help/max-controls).

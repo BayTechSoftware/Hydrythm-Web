@@ -56,6 +56,7 @@ I gesti sono elencati in alto nell'editor: **tocca un riquadro per modificarlo**
 I tipi di riquadro sono Valore, Indicatore, Grafico, Stato, Presa, Scena, ReefBeat, Modulo Apex e Jecod. **Luce**, **Pompa di movimento** e **Pompa** elencano tutte le luci, le pompe di movimento e le pompe della vasca, di qualsiasi marca, e ciascuna compare solo quando la vasca ne ha una. Li trovi nella [Guida ai widget](/help/mobile-widgets). Il riquadro **Scena** esiste solo su Cora Max. Avvia una [scena](/help/max-automation) con un tocco.
 
 
+
 ## Prese e alimentazione {#outlets-feed}
 
 **Prese e alimentazione** nell'editor sceglie quali prese e quali cicli di alimentazione compaiono in **Controlli**, il pannello che apri scorrendo verso l'alto dal fondo della dashboard. Non aggiunge riquadri. Se non ne scegli nessuno, Controlli li elenca tutti. Per mettere una presa sulla griglia stessa, aggiungi un riquadro **Presa**. Di più in [Prese e comandi](/help/max-controls).

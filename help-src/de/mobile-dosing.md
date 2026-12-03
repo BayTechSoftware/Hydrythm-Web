@@ -72,3 +72,4 @@ Hast du eine verbundene Dosierpumpe, etwa einen Neptune DŌS oder einen Red Sea 
 Eine Automation kann auch aus einem DŌS-Kopf dosieren, begrenzt auf 10 ml pro Kopf und Tag, solange du für diesen Kopf in seinen Einstellungen kein eigenes Tageslimit festlegst. Siehe [Automationen und Szenen](/help/mobile-automation#actions).
 
 Ein ReefDose-Kopf hat eine eigene **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent und Sprache dosieren dürfen, und du änderst sie in den Einstellungen des Kopfes. Siehe [ReefDose](/help/mobile-device-control#reefdose).
+

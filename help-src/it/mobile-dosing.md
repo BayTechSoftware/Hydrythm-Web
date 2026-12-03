@@ -72,3 +72,4 @@ Se hai una pompa dosometrica collegata, come un Neptune DŌS o un Red Sea ReefDo
 Anche un'automazione può dosare da una testa DŌS, con un limite di 10 mL per testa al giorno, a meno che tu non imposti un limite giornaliero per quella testa nelle sue impostazioni. Vedi [Automazioni e scene](/help/mobile-automation#actions).
 
 Una testa ReefDose ha una propria **Dose giornaliera massima**, all'inizio 300 mL al giorno. Limita quanto possono dosare le automazioni, l'Assistente e la voce, e la cambi nelle impostazioni della testa. Vedi [ReefDose](/help/mobile-device-control#reefdose).
+

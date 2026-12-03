@@ -72,3 +72,4 @@ Si tienes una dosificadora conectada, como una Neptune DŌS o una Red Sea ReefDo
 Una automatización también puede dosificar con un cabezal DŌS, con un máximo de 10 mL por cabezal al día, salvo que fijes un límite diario propio para ese cabezal en sus ajustes. Consulta [Automatizaciones y escenas](/help/mobile-automation#actions).
 
 Un cabezal ReefDose tiene su propia **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar las automatizaciones, el Asistente y la voz, y la cambias en los ajustes del cabezal. Consulta [ReefDose](/help/mobile-device-control#reefdose).
+

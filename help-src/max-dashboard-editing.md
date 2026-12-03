@@ -56,6 +56,7 @@ The gestures are listed along the top of the editor: **tap a tile to edit**, **l
 The tile types are Value, Gauge, Graph, Status, Outlet, Scene, ReefBeat, Apex module and Jecod. **Light**, **Wavemaker** and **Pump** list every light, wavemaker or pump on the tank, whatever the brand, and each appears only when the tank has one. You'll find the tiles in the [Widget reference](/help/mobile-widgets). The **Scene** tile only exists on Cora Max. It runs a [scene](/help/max-automation) with one tap.
 
 
+
 ## Outlets & Feed {#outlets-feed}
 
 **Outlets & Feed** in the editor chooses which outlets and feed cycles appear in **Controls**, the drawer you swipe up from the bottom of the dashboard. It doesn't add tiles. If you pick none, Controls lists all of them. To put an outlet on the grid itself, add an **Outlet** tile. More in [Outlets and controls](/help/max-controls).

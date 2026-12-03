@@ -72,3 +72,4 @@ Jeśli masz podłączony dozownik, na przykład Neptune DŌS albo Red Sea ReefDo
 Automatyzacja też może dozować z głowicy DŌS, z limitem 10 mL na głowicę dziennie, chyba że ustawisz dla niej własny limit dzienny w jej ustawieniach. Zobacz [Automatyzacje i sceny](/help/mobile-automation#actions).
 
 Głowica ReefDose ma własną **Maksymalną dawkę dzienną**, na początku 300 mL na dobę. Ogranicza ona, ile mogą dozować automatyzacje, Asystent i głos, a zmieniasz ją w ustawieniach głowicy. Zobacz [ReefDose](/help/mobile-device-control#reefdose).
+

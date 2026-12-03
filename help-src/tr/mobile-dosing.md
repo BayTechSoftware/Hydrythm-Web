@@ -72,3 +72,4 @@ Neptune DŌS ya da Red Sea ReefDose gibi bağlı bir dozaj pompanız varsa kafal
 Bir otomasyon da bir DŌS kafasından dozaj yapabilir. Bu, kafanın ayarlarında kafa için kendi günlük sınırınızı belirlemediğiniz sürece kafa başına günde 10 mL ile sınırlıdır. [Otomasyonlar ve sahneler](/help/mobile-automation#actions) sayfasına bakın.
 
 Bir ReefDose kafasının başlangıçta günde 300 mL olan kendi **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın ve sesin en çok ne kadar dozlayabileceğini sınırlar ve kafanın ayarlarından değiştirirsiniz. Bkz. [ReefDose](/help/mobile-device-control#reefdose).
+
