@@ -19,7 +19,7 @@ Parti dal caso che corrisponde a quello che vedi.
 - *Sei dentro, ma le tue vasche non ci sono.* Probabilmente sei in un secondo account vuoto. Succede quando l'altro metodo di accesso usa un indirizzo diverso, come **Nascondi la mia email** di Apple o un altro account Google. Le tue vasche non sono sparite. Esci e accedi come hai fatto la prima volta.
 - *Cora dice che ci sono stati troppi tentativi di accesso.* Aspetta qualche minuto, oppure tocca **Password dimenticata?** per reimpostare la password e accedere subito.
 - *Cora dice che l'account è stato disattivato.* Il messaggio indica un indirizzo a cui scrivere. Scrivi da quello con cui ti sei registrato per far ripristinare l'account.
-- *L'accesso non parte proprio.* Spunta prima **Accetto: Termini e Condizioni e Informativa sulla Privacy**. Serve per ogni metodo di accesso.
+- *Dopo l'accesso, Cora ti chiede di accettare i Termini e l'Informativa sulla Privacy.* Succede al primo accesso con Apple o Google e ogni volta che cambiano i Termini o l'Informativa sulla Privacy. Spunta **Accetto: Termini e Condizioni e Informativa sulla Privacy**, poi tocca **Continua**. Se preferisci non accettare, tocca **Esci**.
 
 ## Metodi di accesso {#ways-to-sign-in}
 

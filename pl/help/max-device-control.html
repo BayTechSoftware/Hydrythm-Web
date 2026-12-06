@@ -195,6 +195,7 @@
 <p>Głowicę DŌS trzeba raz zmierzyć, zanim Cora zacznie nią dozować ręcznie. <strong>Zmierz, aby dozować</strong> uruchamia głowicę na dwadzieścia sekund do naczynia pomiarowego, a Ty wpisujesz, ile wypłynęło. Cora przechowuje jeden pomiar na głowicę i używa najnowszego, niezależnie od tego, który Cora Max go wykonał. Strona głowicy pokazuje, gdzie i kiedy ją zmierzono.</p>
 <p>Po ręcznej dawce głowica ustawiona w Apex Fusion na Off zostaje na Off. Każda inna wraca do Auto.</p>
 <p>DŌS nie ma czujnika poziomu i dozuje dalej z pustego pojemnika. Ustaw alert uzupełnienia przyciskiem <strong>Ustawienia alertów</strong> na stronie DŌS. Więcej w <a href="/pl/help/mobile-device-control#doser-alerts">Alertach dozownika</a>.</p>
+<p>Przycisk <strong>Zużycie</strong> u góry strony DŌS otwiera <strong>Użyj dozownika do śledzenia zużycia</strong>, jeden przełącznik dla całego DŌS, oraz produkt <strong>Liczy się jako</strong> każdej głowicy, tak jak na telefonie. Zobacz <a href="/pl/help/mobile-dosing#consumption">Zużycie</a>.</p>
 <h3 id="dos-held-head">Gdy głowica może nadal dozować</h3>
 <p>Po ręcznym dozowaniu Cora Max zatrzymuje głowicę i sprawdza, czy się zatrzymała. Jeśli nie może tego potwierdzić, mówi o tym czerwony baner: <em>Cora nie mogła potwierdzić, że Jod zatrzymała się po ręcznym dozowaniu, więc może nadal dozować. Otwórz teraz Apex Fusion i ustaw głowicę z powrotem na Auto. Cora wciąż próbuje ją zatrzymać.</em> Dostajesz też jedno krytyczne powiadomienie, <em>Jod: może nadal dozować</em>, a telefon pokazuje ten sam baner. Otwórz Apex Fusion i ustaw głowicę z powrotem na Auto. Gdy nie jest już na Manual On, usuń ostrzeżenie przyciskiem na banerze i potwierdź <strong>Usunąć ostrzeżenie dla Jod?</strong> Cora przestaje wtedy próbować, a do Apexa nic nie jest wysyłane.</p>
 <h3 id="what-a-head-is-used-for">Do czego służy głowica</h3>
@@ -203,6 +204,7 @@
 <p>Parę głowic do podmiany wody (nowa słona woda wchodzi, stara wychodzi) możesz połączyć jako <strong>Sparowana głowica</strong> i ustawić wartość <strong>Ostrzeżenie o równowadze powyżej</strong>. Jeśli dzienne sumy obu głowic rozjadą się bardziej niż o tę wartość, Cora Cię ostrzeże. Para bez równowagi zwykle oznacza, że jedna strona nie pompuje tak, jak powinna.</p>
 <h2 id="red-sea">Red Sea ReefBeat</h2>
 <p>Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi: głowice i pojemniki ReefDose, zbiornik ReefATO+, dni rolki ReefMat i prędkości pomp ReefRun. Alerty zasobów dla głowic ReefDose, zbiornika ReefATO+ i rolki ReefMat ustawiasz przyciskiem <strong>Ustawienia alertów</strong> na stronie urządzenia.</p>
+<p>Na stronie ReefDose możesz tu też ustawić <strong>Użyj dozownika do śledzenia zużycia</strong> i produkt <strong>Liczy się jako</strong> każdej głowicy, tak jak na telefonie. Cora Max wyświetla produkty wbudowane; własny produkt utworzony na telefonie pojawia się jako <strong>Własny produkt</strong>. Zobacz <a href="/pl/help/mobile-dosing#consumption">Zużycie</a>.</p>
 <p>Jeśli urządzenie Red Sea samo się zatrzyma, jego strona mówi, co jest nie tak, i daje rozwiązanie tuż obok. To <strong>Wznów</strong>, <strong>Usuń stan awaryjny</strong>, <strong>Czujnik wyczyszczony</strong>, <strong>Nowa rolka już załadowana</strong> albo <strong>Resetuj</strong> dla głowicy dozującej.</p>
 <h3 id="reefdose-max-daily">Maksymalna dawka dzienna</h3>
 <p>Każda głowica ma <strong>Maksymalną dawkę dzienną</strong>, na początku 300 mL na dobę. Ogranicza ona, ile mogą w ciągu doby dozować automatyzacje, Asystent, głos i ustawiona przez Ciebie dawka dzienna. Stuknij kafelek <strong>Maksymalna dawka dzienna</strong>, wpisz mL na dobę (więcej niż 0, do 10 000) i zapisz albo stuknij <strong>Użyj domyślnej</strong>. Powyżej limitu Cora mówi <em>40 mL przekracza maksymalną dawkę dzienną 30 mL tej głowicy. Najpierw podnieś maksymalną dawkę dzienną w ustawieniach tej głowicy.</em> Neptune DŌS zachowuje własny <strong>Dzienny limit dla automatyzacji i Asystenta</strong>, na początku 10 mL.</p>
@@ -240,7 +242,7 @@
 <h2 id="what-was-changed-and-by-what">Co zostało zmienione i przez co</h2>
 <p>Każda akcja jest zapisywana razem z tym, co ją spowodowało. Więcej w <a href="/pl/help/max-activity">Aktywności na Cora Max</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-controls"><span>Poprzedni</span><b>Gniazda i sterowanie</b></a><a class="pn-n" href="/pl/help/max-devices"><span>Następny</span><b>Urządzenia i ich stan</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.380 i Cora Mobile 1.4.52. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-12-06.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -631,7 +633,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

@@ -189,7 +189,7 @@
 <p>Your tank's <strong>salt mix</strong> isn't a dosing product. You set it on the tank's profile, and Cora has a catalog of common reef salts with their published figures, with sources, to choose from. See <a href="/help/mobile-tank-profile">Your tank profile</a>.</p>
 <h2 id="the-dose-calculator">The dose calculator</h2>
 <p>The calculator works out how much product it takes to bring a parameter up to its target. It's there for alkalinity, calcium, magnesium, nitrate and phosphate.</p>
-<ol><li>On the dashboard, tap the parameter's widget to open it.</li><li>Tap the calculator icon at the top. A dot on it means the reading is below target.</li><li>Check the numbers Cora filled in:</li><li>Current is your latest reading. Update it if you've just tested.</li><li>Target is the middle of your alert range for that parameter, or the typical reef range if you haven't set one.</li><li><strong>Net water volume (L)</strong> is 90% of your tank's volume, to allow for rock and sand. Change it if you know the real figure.</li><li>Pick the <strong>Product</strong>. Your own products from the tank profile come first, then brand presets. You can also enter a <strong>Custom strength</strong>.</li></ol>
+<ol><li>On the dashboard, tap the parameter's widget to open it.</li><li>Tap the calculator icon at the top. A dot on it means the reading is below target.</li><li>Check the numbers Cora filled in:</li><li>Current is your latest reading when it's less than a day old, with its age under the field. An older reading is not filled in: test and enter today's value.</li><li>Target is the middle of your alert range for that parameter, or the typical reef range if you haven't set one.</li><li><strong>Net water volume (L)</strong> is 90% of your tank's volume, to allow for rock and sand. Change it if you know the real figure.</li><li>Pick the <strong>Product</strong>. Your own products from the tank profile come first, then brand presets. You can also enter a <strong>Custom strength</strong>.</li></ol>
 <p>Cora shows the total needed to reach the target.</p>
 <aside class="cal cal-warning"><p class="cal-t">Spread a big correction out</p><p>The calculator gives the total, not a daily dose. If the total is a bigger jump than is safe in a day, it says so, and you split it over several days. <strong>Ask Cora</strong> opens Cora Assistant with your numbers, if you want help planning how much per day.</p></aside>
 <p>When you've dosed, tap <strong>Log the dose you gave</strong>. It adds an entry to your <a href="/help/mobile-journal">journal</a>.</p>
@@ -197,13 +197,14 @@
 <p>The volume matters here. If it's 20% out, the doses are 20% out too.</p>
 <h2 id="consumption">Consumption</h2>
 <p>Once Cora can see both your doses and your readings, it can work out what your tank is using and tell you when that changes.</p>
+<p>Your doser can count too. On the page of a ReefDose, turn on <strong>Use doser for consumption</strong> and set <strong>Counts as</strong> for each head: tap <strong>Select product…</strong> and pick the product that head holds. Reef Buddy then uses the daily volume the doser is programmed to dose instead of your dosing-schedule estimate, and so do the ICP dosing advice and the Assistant. A stopped head is left out; a head paused until midnight still counts. The <a href="/help/mobile-dosing#the-dose-calculator">dosing calculator</a> also opens on the product of a head that doses the metric, even with the switch off.</p>
 <p>When demand changes, take a closer look before drawing a conclusion. Rising alkalinity demand often means growth, but a sudden move in either direction can also come from a missed dose, a testing error, precipitation, a water change or an equipment change. Check what else changed around that date.</p>
 <h2 id="dosing-equipment">Dosing equipment</h2>
 <p>If you have a connected doser, such as a Neptune™ DŌS or a Red Sea™ ReefDose, its heads show up with their own readings, including what each head has left and what it's been dosing. How to run and refill them is in <a href="/help/mobile-device-control">Controlling your equipment</a>, and their low-container and missed-dose alerts are in <a href="/help/mobile-device-control#doser-alerts">Doser alerts</a>.</p>
 <p>An automation can also dose from a DŌS head, capped at 10 mL per head per day unless you set a daily limit for that head in its settings. See <a href="/help/mobile-automation#actions">Automations and scenes</a>.</p>
 <p>A ReefDose head has its own <strong>Maximum daily dose</strong>, 300 mL a day to start with. It limits what automations, the Assistant and voice may dose, and you can change it in the head's settings. See <a href="/help/mobile-device-control#reefdose">ReefDose</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-journal"><span>Previous</span><b>The journal</b></a><a class="pn-n" href="/help/mobile-maintenance"><span>Next</span><b>Maintenance</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.380 and Cora Mobile 1.4.52. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-12-06.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -594,7 +595,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

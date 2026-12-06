@@ -204,6 +204,7 @@
 <aside class="cal cal-note"><p class="cal-t">Edita los horarios en Apex Fusion</p><p>Cora muestra el horario y sigue lo que se ha dosificado, pero no cambia el horario. El horario, el ritmo de dosificación y el número de dosis se editan en la app Apex Fusion. Pausar, llenar y dosificar a mano funcionan aquí.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Mide un cabezal antes de dosificar a mano</p><p>Cora no dosifica a mano con un cabezal hasta que el cabezal se haya medido. <strong>Medir para dosificar</strong> y <strong>Volver a medir</strong> están en el Cora Max que dosifica para el acuario. Cora hace funcionar el cabezal veinte segundos, tú mides lo que salió y Cora calcula el ritmo real del cabezal. Una medición vale para todos los Cora Max y Cora Mobile. Mide cada cabezal una vez, y otra vez después de cambiarle el tubo.</p></aside>
 <aside class="cal cal-warning"><p class="cal-t">Un DŌS sigue dosificando con el recipiente vacío</p><p>La unidad no tiene sensor de nivel y no se para sola. Fija una alerta de reposición para cada cabezal en <strong>Alertas</strong> en la página del DŌS, para que Cora te avise antes de que el recipiente se vacíe. Consulta <a href="#doser-alerts">Alertas de dosificadoras</a>.</p></aside>
+<p>La tarjeta <strong>Consumo</strong> de la página de un DŌS funciona como la de un ReefDose: <strong>Usar la dosificadora para el consumo</strong> es un solo interruptor para todo el DŌS, y cada cabezal tiene su propio producto en <strong>Cuenta como</strong>. Reef Buddy cuenta el volumen diario programado para el cabezal, no lo que ya ha dosificado hoy. No se cuenta un cabezal con el horario apagado ni uno que uses para la reposición, los cambios de agua o la comida. Consulta <a href="/es/help/mobile-dosing#consumption">Consumo</a>.</p>
 <h3 id="dos-held-head">Si un cabezal podría seguir dosificando</h3>
 <p>Tras una dosis manual, Cora Max detiene el cabezal y comprueba que se haya detenido. Si no puede confirmarlo, un aviso rojo lo dice: <em>Cora no pudo confirmar que Yodo se detuviera tras una dosis manual, así que puede que siga dosificando. Abre Apex Fusion ahora y vuelve a poner el cabezal en Auto. Cora sigue intentando detenerlo.</em> También recibes una sola notificación crítica, <em>Yodo: puede que siga dosificando</em>. Abre Apex Fusion y vuelve a poner el cabezal en Auto. Cuando ya no esté en Manual On, borra el aviso con el botón del aviso y confirma <strong>¿Borrar el aviso de Yodo?</strong> Cora deja entonces de intentarlo, y no se envía nada al Apex. En el teléfono la petición pasa por el Cora Max del acuario: <em>Se pidió a Cora Max que borre el aviso. Desaparece aquí en cuanto Cora Max lo haya hecho.</em></p>
 <p>Fuera de la red del Apex, <strong>Rellenar</strong> y <strong>Pausar</strong> o <strong>Reanudar</strong> también pasan por el Cora Max del acuario, y Cora relee el resultado. Al lado ves <em>Cora Max respondió por última vez a las 14:05.</em> Si es antiguo, añade <em>Puede que no responda ahora, así que un cambio enviado ahora podría esperar o cancelarse.</em></p>
@@ -265,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Qué pasa después de cambiar algo</h2>
 <p>Cada cambio queda registrado en <a href="/es/help/mobile-activity">Actividad</a>, con la superficie desde la que se hizo. Si un dispositivo no acepta un cambio, también queda registrado ahí.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-connections"><span>Anterior</span><b>Conectar tus equipos</b></a><a class="pn-n" href="/es/help/mobile-schedules"><span>Siguiente</span><b>Programar equipos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.380 y Cora Mobile 1.4.52. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-12-06.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -656,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

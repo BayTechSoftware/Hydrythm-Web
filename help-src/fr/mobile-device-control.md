@@ -2,7 +2,7 @@
 title: Contrôler votre équipement
 description: Ouvrez la page d’un appareil pour voir son état en direct et commander prises, pompes, têtes de dosage et testeurs, marque par marque.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora ne dose pas à la main avec une tête tant qu’elle n’a pas été mesur�
 :::warning Un DŌS continue de doser quand son réservoir est vide
 L’appareil n’a pas de capteur de niveau et ne s’arrête pas tout seul. Réglez une alerte de réapprovisionnement pour chaque tête sous **Alertes** sur la page du DŌS, pour que Cora vous prévienne avant que le réservoir soit à sec. Voir [Alertes des doseurs](#doser-alerts).
 :::
+
+La carte **Consommation** de la page d'un DŌS fonctionne comme celle d'un ReefDose : **Utiliser ce doseur pour le suivi de consommation** est un seul interrupteur pour tout le DŌS, et chaque tête a son propre produit **Compte comme**. Reef Buddy compte le volume quotidien programmé pour la tête, et non ce qu'elle a déjà dosé aujourd'hui. Une tête dont le programme est désactivé, ou que vous utilisez pour l'osmolation, les changements d'eau ou la nourriture, n'est pas comptée. Voir [Consommation](/help/mobile-dosing#consumption).
 
 ### Quand une tête dose peut-être encore {#dos-held-head}
 
@@ -209,6 +211,7 @@ Une pompe Bluetooth doit être à portée de votre téléphone pour lancer un no
 ### Faire tourner en opposition à une autre pompe {#jecod-anti-sync}
 
 Dans l’éditeur de programme, **Anti-sync depuis** charge la journée d’une autre pompe Jecod du même aquarium dans l’éditeur de cette pompe, avec chaque vitesse inversée : 30 % là-bas devient 70 % ici. Les périodes d’arrêt et de nourrissage restent telles quelles. Choisissez l’autre pompe dans **En opposition avec quelle pompe ?** Rien n’est envoyé à cette pompe avant que vous touchiez **Enregistrer sur la pompe**. Si aucune autre pompe Jecod de l’aquarium n’a de programme, Cora dit *Aucune autre pompe Jecod de ce bac n’a de programme à inverser.*
+
 
 ## AquaWiz {#aquawiz}
 

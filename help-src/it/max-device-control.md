@@ -2,7 +2,7 @@
 title: Controllare l'attrezzatura da Cora Max
 description: Le pagine dispositivo su Cora Max per Neptune Apex, Trident e DŌS, Red Sea ReefBeat, Jecod e AquaWiz, marca per marca.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Dopo una dose manuale, una testa che avevi impostato su Off in Apex Fusion resta
 
 Un DŌS non ha un sensore di livello e continua a dosare da un contenitore vuoto. Imposta un avviso di rifornimento con **Impostazioni avvisi** nella pagina del DŌS. Di più in [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
 
+Il pulsante **Consumo** in alto nella pagina del DŌS apre **Usa la pompa dosometrica per il consumo**, un solo interruttore per tutto il DŌS, e il prodotto **Conta come** di ogni testina, come sul telefono. Vedi [Consumo](/help/mobile-dosing#consumption).
+
 ### Se una testa potrebbe ancora dosare {#dos-held-head}
 
 Dopo un dosaggio manuale, Cora Max ferma la testa e controlla che si sia fermata. Se non riesce a confermarlo, un banner rosso lo dice: *Cora non è riuscito a confermare che Iodio si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare. Apri subito Apex Fusion e rimetti la testa su Auto. Cora continua a provare a fermarla.* Ricevi anche una sola notifica critica, *Iodio: potrebbe ancora dosare*, e il tuo telefono mostra lo stesso banner. Apri Apex Fusion e rimetti la testa su Auto. Quando non è più su Manual On, cancella l'avviso con il pulsante del banner e conferma **Cancellare l'avviso per Iodio?** Cora smette allora di provare, e all'Apex non viene inviato nulla.
@@ -76,6 +78,8 @@ Puoi collegare una coppia per il cambio d'acqua (nuova acqua salata in entrata, 
 ## Red Sea ReefBeat {#red-sea}
 
 Ogni unità Red Sea ha una pagina adatta a quello che fa: teste e contenitori del ReefDose, il serbatoio del ReefATO+, i giorni del rotolo del ReefMat e le velocità delle pompe ReefRun. Gli avvisi sulle scorte per le teste ReefDose, il serbatoio del ReefATO+ e il rotolo del ReefMat si impostano con **Impostazioni avvisi** nella pagina dell'unità.
+
+Nella pagina di un ReefDose puoi impostare anche qui **Usa la pompa dosometrica per il consumo** e il prodotto **Conta come** di ogni testina, come sul telefono. Cora Max elenca i prodotti integrati; un prodotto personalizzato creato sul telefono compare come **Prodotto personalizzato**. Vedi [Consumo](/help/mobile-dosing#consumption).
 
 Se un'unità Red Sea si ferma da sola, la sua pagina ti dice cosa non va e mette la soluzione proprio accanto. È **Riprendi**, **Elimina emergenza**, **Sensore pulito**, **Ho già caricato un nuovo rotolo**, oppure **Ripristina** per una testa di dosaggio.
 
@@ -113,6 +117,7 @@ Puoi scrivere le programmazioni giornaliere delle pompe Jecod sullo schermo a pa
 ### Far andare in opposizione a un'altra pompa {#jecod-anti-sync}
 
 Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Salva sulla pompa**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
+
 
 ## AquaWiz {#aquawiz}
 

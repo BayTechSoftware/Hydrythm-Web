@@ -18,7 +18,7 @@ Empieza por el caso que coincide con lo que ves.
 - *Has entrado, pero faltan tus acuarios.* Seguramente estás en una segunda cuenta vacía. Pasa cuando el otro método de inicio de sesión usa una dirección distinta, como **Ocultar mi correo electrónico** de Apple u otra cuenta de Google. Tus acuarios no han desaparecido. Cierra sesión e inicia sesión como lo hiciste la primera vez.
 - *Cora dice que ha habido demasiados intentos de inicio de sesión.* Espera unos minutos, o toca **¿Olvidaste tu contraseña?** para restablecer la contraseña y entrar enseguida.
 - *Cora dice que la cuenta está deshabilitada.* El mensaje indica una dirección a la que escribir. Escribe desde la dirección con la que te registraste para que restablezcan la cuenta.
-- *El inicio de sesión no avanza.* Marca primero **Acepto: Términos y condiciones y Política de privacidad**. Todas las formas de iniciar sesión lo necesitan.
+- *Después de iniciar sesión, Cora te pide aceptar los Términos y la Política de privacidad.* Ocurre la primera vez que inicias sesión con Apple o Google y cada vez que cambian los Términos o la Política de privacidad. Marca **Acepto: Términos y condiciones y Política de privacidad** y toca **Continuar**. Si prefieres no aceptar, toca **Cerrar sesión**.
 
 ## Formas de iniciar sesión {#ways-to-sign-in}
 

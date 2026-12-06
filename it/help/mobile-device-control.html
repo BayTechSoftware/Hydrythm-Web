@@ -204,6 +204,7 @@
 <aside class="cal cal-note"><p class="cal-t">Modifica le programmazioni in Apex Fusion</p><p>Cora mostra la programmazione e tiene traccia di quanto è stato dosato, ma non cambia la programmazione. Programmazione, velocità di dosaggio e numero di dosi si modificano nell'app Apex Fusion. Sospendere, riempire e dosare a mano funzionano qui.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Misura una testa prima di dosare a mano</p><p>Cora non dosa a mano da una testa finché la testa non è stata misurata. <strong>Misura per dosare</strong> e <strong>Rimisura</strong> sono sul Cora Max che dosa per la vasca. Cora fa funzionare la testa per venti secondi, tu misuri quanto è uscito e Cora calcola la velocità reale della testa. Una misura vale per ogni Cora Max e per Cora Mobile. Misura ogni testa una volta, e di nuovo dopo aver cambiato il tubo.</p></aside>
 <aside class="cal cal-warning"><p class="cal-t">Un DŌS continua a dosare quando il contenitore è vuoto</p><p>L'unità non ha un sensore di livello e non si ferma da sola. Imposta un avviso di rifornimento per ogni testa in <strong>Avvisi</strong> nella pagina del DŌS, così Cora ti avvisa prima che il contenitore resti a secco. Vedi <a href="#doser-alerts">Avvisi della pompa dosometrica</a>.</p></aside>
+<p>La sezione <strong>Consumo</strong> nella pagina di un DŌS funziona come quella di un ReefDose: <strong>Usa la pompa dosometrica per il consumo</strong> è un solo interruttore per tutto il DŌS, e ogni testina ha il proprio prodotto <strong>Conta come</strong>. Reef Buddy conta il volume giornaliero programmato per la testina, non quanto ha già dosato oggi. Una testina con la programmazione spenta, o che usi per il rabbocco, i cambi d'acqua o il cibo, non viene contata. Vedi <a href="/it/help/mobile-dosing#consumption">Consumo</a>.</p>
 <h3 id="dos-held-head">Se una testa potrebbe ancora dosare</h3>
 <p>Dopo un dosaggio manuale, Cora Max ferma la testa e controlla che si sia fermata. Se non riesce a confermarlo, un banner rosso lo dice: <em>Cora non è riuscito a confermare che Iodio si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare. Apri subito Apex Fusion e rimetti la testa su Auto. Cora continua a provare a fermarla.</em> Ricevi anche una sola notifica critica, <em>Iodio: potrebbe ancora dosare</em>. Apri Apex Fusion e rimetti la testa su Auto. Quando non è più su Manual On, cancella l'avviso con il pulsante del banner e conferma <strong>Cancellare l'avviso per Iodio?</strong> Cora smette allora di provare, e all'Apex non viene inviato nulla. Sul telefono la richiesta passa dal Cora Max della vasca: <em>Hai chiesto a Cora Max di cancellare l'avviso. Qui scompare quando Cora Max lo ha fatto.</em></p>
 <p>Fuori dalla rete dell'Apex, anche <strong>Riempi</strong> e <strong>Pausa</strong> o <strong>Riprendi</strong> passano dal Cora Max della vasca, e Cora rilegge il risultato. Accanto vedi <em>Cora Max ha risposto l'ultima volta alle 14:05.</em> Se è vecchio, aggiunge <em>Potrebbe non rispondere in questo momento, quindi una modifica inviata ora potrebbe restare in attesa o essere annullata.</em></p>
@@ -265,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Cosa succede dopo che hai cambiato qualcosa</h2>
 <p>Ogni modifica viene registrata in <a href="/it/help/mobile-activity">Attività</a>, con la superficie da cui è arrivata. Se un dispositivo non accetta una modifica, anche questo viene registrato lì.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-connections"><span>Precedente</span><b>Collegare la tua attrezzatura</b></a><a class="pn-n" href="/it/help/mobile-schedules"><span>Successivo</span><b>Programmare l&#x27;attrezzatura</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.380 e Cora Mobile 1.4.52. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-12-06.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -656,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=edba576023').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

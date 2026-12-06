@@ -2,7 +2,7 @@
 title: Ekipmanınızı kontrol etme
 description: Canlı durumunu görmek ve prizleri, pompaları, dozaj kafalarını ve test cihazlarını marka marka değiştirmek için bir cihazın sayfasını açın.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora, kafa ölçülene kadar elle dozaj yapmaz. **Dozajlamak için ölç** ve **
 :::warning Bir DŌS kabı boşken de dozaj yapmaya devam eder
 Ünitenin seviye sensörü yoktur ve kendi kendine durmaz. Cora'nın kap boşalmadan önce sizi uyarması için DŌS sayfasında **Uyarılar** altında her kafa için bir dolum uyarısı kurun. [Dozaj pompası uyarıları](#doser-alerts) bölümüne bakın.
 :::
+
+Bir DŌS sayfasındaki **Tüketim** kartı ReefDose'unkiyle aynı çalışır: **Tüketim için dozaj pompasını kullan** tüm DŌS için tek bir anahtardır ve her kafanın kendi **Şu olarak sayılır** ürünü vardır. Reef Buddy, kafanın bugün şimdiye kadar dozladığını değil, kafa için programlanan günlük hacmi sayar. Zamanlaması kapalı olan ya da su tamamlama, su değişimi veya yem için kullandığınız bir kafa sayılmaz. Bkz. [Tüketim](/help/mobile-dosing#consumption).
 
 ### Bir kafa hâlâ dozluyor olabilirse {#dos-held-head}
 
@@ -209,6 +211,7 @@ Bir besleme başlatmak için Bluetooth bir pompanın telefonunuzun menzilinde, b
 ### Başka bir pompanın tersine çalıştırma {#jecod-anti-sync}
 
 Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Pompaya kaydet**'e dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
+
 
 ## AquaWiz {#aquawiz}
 

@@ -177,7 +177,7 @@
 <p>Your account keeps your tanks, readings and devices together. This page helps you get into it and keep it in order. Creating an account for the first time is covered in <a href="/help/mobile-setup#create-your-account">Setting up Cora Mobile</a>.</p>
 <h2 id="cant-sign-in">Can't sign in?</h2>
 <p>Start with the one that matches what you see.</p>
-<ul><li><em>You forgot your password.</em> See <a href="/help/mobile-account#forgotten-password">Forgotten password</a>.</li><li><em>Cora says the address already has an account with a different sign-in method.</em> You first signed up another way. Sign in the way you did the first time: with your email and password, with Google, or with Apple.</li><li><em>You're in, but your tanks are missing.</em> You're probably in a second, empty account. That happens when the other sign-in method uses a different address, such as Apple's <strong>Hide My Email</strong> or another Google account. Your tanks aren't gone. Sign out and sign in the way you did the first time.</li><li><em>Cora says there were too many sign-in attempts.</em> Wait a few minutes, or tap <strong>Forgot password?</strong> to reset your password and sign in right away.</li><li><em>Cora says the account has been disabled.</em> The message names an address to write to. Email it from the address you signed up with to have the account restored.</li><li><em>The sign-in won't go ahead at all.</em> Tick <strong>I agree to: Terms and Conditions and Privacy Policy</strong> first. Every way of signing in needs it.</li></ul>
+<ul><li><em>You forgot your password.</em> See <a href="/help/mobile-account#forgotten-password">Forgotten password</a>.</li><li><em>Cora says the address already has an account with a different sign-in method.</em> You first signed up another way. Sign in the way you did the first time: with your email and password, with Google, or with Apple.</li><li><em>You're in, but your tanks are missing.</em> You're probably in a second, empty account. That happens when the other sign-in method uses a different address, such as Apple's <strong>Hide My Email</strong> or another Google account. Your tanks aren't gone. Sign out and sign in the way you did the first time.</li><li><em>Cora says there were too many sign-in attempts.</em> Wait a few minutes, or tap <strong>Forgot password?</strong> to reset your password and sign in right away.</li><li><em>Cora says the account has been disabled.</em> The message names an address to write to. Email it from the address you signed up with to have the account restored.</li><li><em>After you sign in, Cora asks you to accept the Terms and Privacy Policy.</em> This happens the first time you sign in with Apple or Google, and again whenever the Terms or the Privacy Policy change. Tick <strong>I agree to: Terms and Conditions and Privacy Policy</strong>, then tap <strong>Continue</strong>. If you would rather not, tap <strong>Sign out</strong>.</li></ul>
 <h2 id="ways-to-sign-in">Ways to sign in</h2>
 <p>You can sign in with an <strong>email address and password</strong>, or with <strong>Continue with Apple</strong> or <strong>Continue with Google</strong>. Use the same method every time.</p>
 <p><strong>Continue with Apple</strong> is on iPhone and on Android. On Android it opens Apple's sign-in in a browser tab, and closing the tab just cancels. Deleting your account on Android also revokes the Apple sign-in.</p>
@@ -207,7 +207,7 @@
 <h2 id="signing-out">Signing out</h2>
 <p><strong>Settings → your account → Sign Out</strong> signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. <a href="/help/mobile-data-export">Your data</a> explains how signing out differs from deleting your account.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-tanks"><span>Previous</span><b>Managing your tanks</b></a><a class="pn-n" href="/help/mobile-dashboard"><span>Next</span><b>Reading your dashboard</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.380 and Cora Mobile 1.4.52. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

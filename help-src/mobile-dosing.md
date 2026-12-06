@@ -2,7 +2,7 @@
 title: Dosing products and the dose calculator
 description: Check the strength of your alkalinity, calcium and magnesium products, add your own, and use the dose calculator to work out how much to add.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ The calculator works out how much product it takes to bring a parameter up to it
 1. On the dashboard, tap the parameter's widget to open it.
 2. Tap the calculator icon at the top. A dot on it means the reading is below target.
 3. Check the numbers Cora filled in:
-   - Current is your latest reading. Update it if you've just tested.
+   - Current is your latest reading when it's less than a day old, with its age under the field. An older reading is not filled in: test and enter today's value.
    - Target is the middle of your alert range for that parameter, or the typical reef range if you haven't set one.
    - **Net water volume (L)** is 90% of your tank's volume, to allow for rock and sand. Change it if you know the real figure.
 4. Pick the **Product**. Your own products from the tank profile come first, then brand presets. You can also enter a **Custom strength**.
@@ -62,6 +62,9 @@ The volume matters here. If it's 20% out, the doses are 20% out too.
 ## Consumption {#consumption}
 
 Once Cora can see both your doses and your readings, it can work out what your tank is using and tell you when that changes.
+
+Your doser can count too. On the page of a ReefDose, turn on **Use doser for consumption** and set **Counts as** for each head: tap **Select product…** and pick the product that head holds. Reef Buddy then uses the daily volume the doser is programmed to dose instead of your dosing-schedule estimate, and so do the ICP dosing advice and the Assistant. A stopped head is left out; a head paused until midnight still counts. The [dosing calculator](/help/mobile-dosing#the-dose-calculator) also opens on the product of a head that doses the metric, even with the switch off.
+
 
 When demand changes, take a closer look before drawing a conclusion. Rising alkalinity demand often means growth, but a sudden move in either direction can also come from a missed dose, a testing error, precipitation, a water change or an equipment change. Check what else changed around that date.
 

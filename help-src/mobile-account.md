@@ -19,7 +19,7 @@ Start with the one that matches what you see.
 - *You're in, but your tanks are missing.* You're probably in a second, empty account. That happens when the other sign-in method uses a different address, such as Apple's **Hide My Email** or another Google account. Your tanks aren't gone. Sign out and sign in the way you did the first time.
 - *Cora says there were too many sign-in attempts.* Wait a few minutes, or tap **Forgot password?** to reset your password and sign in right away.
 - *Cora says the account has been disabled.* The message names an address to write to. Email it from the address you signed up with to have the account restored.
-- *The sign-in won't go ahead at all.* Tick **I agree to: Terms and Conditions and Privacy Policy** first. Every way of signing in needs it.
+- *After you sign in, Cora asks you to accept the Terms and Privacy Policy.* This happens the first time you sign in with Apple or Google, and again whenever the Terms or the Privacy Policy change. Tick **I agree to: Terms and Conditions and Privacy Policy**, then tap **Continue**. If you would rather not, tap **Sign out**.
 
 ## Ways to sign in {#ways-to-sign-in}
 

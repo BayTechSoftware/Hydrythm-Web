@@ -2,7 +2,7 @@
 title: Deine Ausrüstung steuern
 description: Die Seite eines Geräts öffnen, um seinen Live-Zustand zu sehen und Steckdosen, Pumpen, Dosierköpfe und Tester zu schalten, Marke für Marke.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora dosiert mit einem Kopf erst von Hand, wenn er gemessen wurde. **Zum Dosiere
 :::warning Ein DŌS dosiert weiter, wenn sein Behälter leer ist
 Das Gerät hat keinen Füllstandssensor und hört nicht von selbst auf. Leg für jeden Kopf unter **Warnungen** auf der DŌS-Seite eine Nachfüllwarnung fest, damit Cora dich warnt, bevor der Behälter leer läuft. Siehe [Dosierpumpen-Warnungen](#doser-alerts).
 :::
+
+Die Karte **Verbrauch** auf der Seite eines DŌS funktioniert wie die eines ReefDose: **Dosierpumpe für Verbrauch verwenden** ist ein einziger Schalter für den ganzen DŌS, und jeder Kopf hat sein eigenes Produkt unter **Zählt als**. Reef Buddy zählt die Tagesmenge, die für den Kopf programmiert ist, nicht das, was er heute bisher dosiert hat. Ein Kopf mit ausgeschaltetem Zeitplan oder einer, den du für Nachfüllen, Wasserwechsel oder Futter nutzt, zählt nicht mit. Siehe [Verbrauch](/help/mobile-dosing#consumption).
 
 ### Wenn ein Kopf vielleicht noch dosiert {#dos-held-head}
 
@@ -209,6 +211,7 @@ Eine Bluetooth-Pumpe muss in Reichweite deines Handys sein, um eine Fütterung z
 ### Gegenläufig zu einer anderen Pumpe laufen {#jecod-anti-sync}
 
 Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Auf Pumpe speichern** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
+
 
 ## AquaWiz {#aquawiz}
 

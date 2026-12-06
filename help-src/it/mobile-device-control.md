@@ -2,7 +2,7 @@
 title: Controllare la tua attrezzatura
 description: Apri la pagina di un dispositivo per vederne lo stato in tempo reale e comandare prese, pompe, teste di dosaggio e tester, marca per marca.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora non dosa a mano da una testa finché la testa non è stata misurata. **Misu
 :::warning Un DŌS continua a dosare quando il contenitore è vuoto
 L'unità non ha un sensore di livello e non si ferma da sola. Imposta un avviso di rifornimento per ogni testa in **Avvisi** nella pagina del DŌS, così Cora ti avvisa prima che il contenitore resti a secco. Vedi [Avvisi della pompa dosometrica](#doser-alerts).
 :::
+
+La sezione **Consumo** nella pagina di un DŌS funziona come quella di un ReefDose: **Usa la pompa dosometrica per il consumo** è un solo interruttore per tutto il DŌS, e ogni testina ha il proprio prodotto **Conta come**. Reef Buddy conta il volume giornaliero programmato per la testina, non quanto ha già dosato oggi. Una testina con la programmazione spenta, o che usi per il rabbocco, i cambi d'acqua o il cibo, non viene contata. Vedi [Consumo](/help/mobile-dosing#consumption).
 
 ### Se una testa potrebbe ancora dosare {#dos-held-head}
 
@@ -209,6 +211,7 @@ Una pompa Bluetooth deve essere a portata del telefono per avviare un'alimentazi
 ### Far andare in opposizione a un'altra pompa {#jecod-anti-sync}
 
 Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Salva sulla pompa**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
+
 
 ## AquaWiz {#aquawiz}
 

@@ -19,7 +19,7 @@ Gördüğünüzle eşleşen durumdan başlayın.
 - *Girdiniz ama akvaryumlarınız yok.* Büyük olasılıkla ikinci, boş bir hesaptasınız. Bu, diğer giriş yöntemi Apple'ın **E-postamı Gizle** özelliği ya da başka bir Google hesabı gibi farklı bir adres kullandığında olur. Akvaryumlarınız kaybolmadı. Çıkış yapın ve ilk seferdeki gibi giriş yapın.
 - *Cora çok fazla giriş denemesi yapıldığını söylüyor.* Birkaç dakika bekleyin ya da şifrenizi sıfırlayıp hemen giriş yapmak için **Şifrenizi mi unuttunuz?**'a dokunun.
 - *Cora hesabın devre dışı bırakıldığını söylüyor.* Mesajda yazmanız gereken bir adres yer alır. Hesabın geri açılması için kaydolduğunuz adresten o adrese e-posta gönderin.
-- *Giriş hiç ilerlemiyor.* Önce **Kabul ediyorum: Şartlar ve Koşullar ve Gizlilik Politikası** kutusunu işaretleyin. Her giriş yöntemi bunu gerektirir.
+- *Giriş yaptıktan sonra Cora, Şartlar ve Gizlilik Politikası'nı kabul etmenizi istiyor.* Bu, Apple veya Google ile ilk girişinizde ve Şartlar ya da Gizlilik Politikası her değiştiğinde olur. **Kabul ediyorum: Şartlar ve Koşullar ve Gizlilik Politikası** kutusunu işaretleyin, sonra **Devam**'a dokunun. Kabul etmek istemezseniz **Çıkış yap**'a dokunun.
 
 ## Giriş yöntemleri {#ways-to-sign-in}
 

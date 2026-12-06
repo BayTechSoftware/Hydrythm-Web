@@ -2,7 +2,7 @@
 title: Produkty dozujące i kalkulator dawek
 description: Sprawdź stężenie swoich produktów do alkaliczności, wapnia i magnezu, dodaj własne i użyj kalkulatora dawek, żeby policzyć, ile dodać.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ Kalkulator liczy, ile produktu trzeba, żeby podnieść parametr do wartości do
 1. Na panelu dotknij widżetu parametru, żeby go otworzyć.
 2. Dotknij ikony kalkulatora na górze. Kropka na niej oznacza, że odczyt jest poniżej wartości docelowej.
 3. Sprawdź liczby, które wpisała Cora:
-   - Bieżąca to Twój ostatni odczyt. Zaktualizuj ją, jeśli właśnie robisz test.
+   - Bieżąca to Twój ostatni odczyt, jeśli ma mniej niż dobę; jego wiek widać pod polem. Starszy odczyt nie jest wpisywany: zrób test i wpisz dzisiejszą wartość.
    - Docelowa to środek zakresu alertu dla tego parametru albo typowy zakres rafowy, jeśli go nie ustawiono.
    - **Objętość netto wody (l)** to 90% objętości akwarium, z poprawką na skały i piasek. Zmień ją, jeśli znasz prawdziwą wartość.
 4. Wybierz **Produkt**. Najpierw są Twoje produkty z profilu akwarium, potem gotowe ustawienia marek. Możesz też wpisać **Własne stężenie**.
@@ -62,6 +62,9 @@ Objętość ma tu znaczenie. Jeśli różni się o 20%, dawki też będą o 20% 
 ## Zużycie {#consumption}
 
 Gdy Cora widzi i dawki, i odczyty, potrafi policzyć, co zużywa Twoje akwarium, i dać znać, gdy to się zmienia.
+
+Twój dozownik też może liczyć. Na stronie ReefDose włącz **Użyj dozownika do śledzenia zużycia** i ustaw **Liczy się jako** dla każdej głowicy: dotknij **Wybierz produkt…** i wybierz produkt, który zawiera ta głowica. Reef Buddy używa wtedy dziennej objętości, jaką dozownik ma zaprogramowaną do podania, zamiast szacunku z Twojego harmonogramu dozowania, tak samo jak porada dozowania ICP i Assistant. Zatrzymana głowica jest pomijana; głowica wstrzymana do północy nadal się liczy. [Kalkulator dawek](/help/mobile-dosing#the-dose-calculator) otwiera się też na produkcie głowicy, która dozuje dany parametr, nawet przy wyłączonym przełączniku.
+
 
 Gdy zmienia się zapotrzebowanie, przyjrzyj się temu, zanim wyciągniesz wniosek. Rosnące zapotrzebowanie na alkaliczność często oznacza wzrost, ale nagła zmiana w którąkolwiek stronę może też wynikać z pominiętej dawki, błędu testu, wytrącania, podmiany wody albo zmiany sprzętu. Sprawdź, co jeszcze zmieniło się w okolicach tej daty.
 

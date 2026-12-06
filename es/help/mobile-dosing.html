@@ -189,7 +189,7 @@
 <p>La <strong>sal</strong> de tu acuario no es un producto de dosificación. Se indica en el perfil del acuario, y Cora tiene un catálogo de sales de arrecife habituales con sus valores publicados, con fuentes, para que elijas. Consulta <a href="/es/help/mobile-tank-profile">El perfil de tu acuario</a>.</p>
 <h2 id="the-dose-calculator">La calculadora de dosis</h2>
 <p>La calculadora calcula cuánto producto hace falta para llevar un parámetro hasta su objetivo. Está disponible para alcalinidad, calcio, magnesio, nitrato y fosfato.</p>
-<ol><li>En el panel, toca el widget del parámetro para abrirlo.</li><li>Toca el icono de la calculadora arriba. Si tiene un punto, la lectura está por debajo del objetivo.</li><li>Revisa los números que ha rellenado Cora:</li><li>El valor actual es tu última lectura. Cámbialo si acabas de medir.</li><li>El objetivo es el centro de tu rango de alerta para ese parámetro, o el rango típico de arrecife si no has puesto uno.</li><li><strong>Volumen neto de agua (L)</strong> es el 90% del volumen de tu acuario, para descontar la roca y la arena. Cámbialo si sabes la cifra real.</li><li>Elige el <strong>Producto</strong>. Primero salen tus propios productos del perfil del acuario y después los de las marcas. También puedes poner una <strong>Concentración personalizada</strong>.</li></ol>
+<ol><li>En el panel, toca el widget del parámetro para abrirlo.</li><li>Toca el icono de la calculadora arriba. Si tiene un punto, la lectura está por debajo del objetivo.</li><li>Revisa los números que ha rellenado Cora:</li><li>El valor actual es tu última lectura si tiene menos de un día, con su antigüedad debajo del campo. Una lectura más antigua no se rellena: mide e introduce el valor de hoy.</li><li>El objetivo es el centro de tu rango de alerta para ese parámetro, o el rango típico de arrecife si no has puesto uno.</li><li><strong>Volumen neto de agua (L)</strong> es el 90% del volumen de tu acuario, para descontar la roca y la arena. Cámbialo si sabes la cifra real.</li><li>Elige el <strong>Producto</strong>. Primero salen tus propios productos del perfil del acuario y después los de las marcas. También puedes poner una <strong>Concentración personalizada</strong>.</li></ol>
 <p>Cora muestra el total necesario para llegar al objetivo.</p>
 <aside class="cal cal-warning"><p class="cal-t">Reparte una corrección grande</p><p>La calculadora da el total, no una dosis diaria. Si el total supone un salto mayor de lo que es seguro en un día, te lo dice, y lo repartes en varios días. <strong>Preguntarle a Cora</strong> abre Cora Assistant con tus números, si quieres ayuda para planificar cuánto dar al día.</p></aside>
 <p>Cuando hayas dosificado, toca <strong>Registrar la dosis que aplicaste</strong>. Añade una entrada a tu <a href="/es/help/mobile-journal">diario</a>.</p>
@@ -197,13 +197,14 @@
 <p>Aquí importa el volumen. Si se desvía un 20%, las dosis también se desvían un 20%.</p>
 <h2 id="consumption">Consumo</h2>
 <p>Cuando Cora ve tus dosis y tus lecturas, puede calcular cuánto consume tu acuario y avisarte cuando eso cambia.</p>
+<p>Tu dosificadora también puede contar. En la página de un ReefDose, activa <strong>Usar la dosificadora para el consumo</strong> y fija <strong>Cuenta como</strong> para cada cabezal: toca <strong>Seleccionar producto…</strong> y elige el producto que contiene ese cabezal. Reef Buddy usa entonces el volumen diario que la dosificadora está programada para dosificar en lugar de la estimación de tu horario de dosificación, y lo mismo hacen el consejo de dosificación ICP y el Assistant. Un cabezal detenido se deja fuera; un cabezal en pausa hasta medianoche sigue contando. La <a href="/es/help/mobile-dosing#the-dose-calculator">calculadora de dosis</a> también se abre con el producto de un cabezal que dosifica el parámetro, aunque el interruptor esté apagado.</p>
 <p>Si cambia el consumo, míralo con calma antes de sacar conclusiones. Un mayor consumo de alcalinidad suele significar crecimiento, pero una variación brusca, en cualquier dirección, también puede deberse a una dosis omitida, un error al medir, precipitación, un cambio de agua o un cambio en el equipo. Comprueba qué más cambió por esas fechas.</p>
 <h2 id="dosing-equipment">Equipos de dosificación</h2>
 <p>Si tienes una dosificadora conectada, como una Neptune™ DŌS o una Red Sea™ ReefDose, sus cabezales aparecen con sus propias lecturas, incluido lo que le queda a cada cabezal y lo que ha dosificado. Cómo manejarlos y rellenarlos se explica en <a href="/es/help/mobile-device-control">Controlar tus equipos</a>, y sus alertas de recipiente bajo y de dosis omitida en <a href="/es/help/mobile-device-control#doser-alerts">Alertas de dosificadoras</a>.</p>
 <p>Una automatización también puede dosificar con un cabezal DŌS, con un máximo de 10 mL por cabezal al día, salvo que fijes un límite diario propio para ese cabezal en sus ajustes. Consulta <a href="/es/help/mobile-automation#actions">Automatizaciones y escenas</a>.</p>
 <p>Un cabezal ReefDose tiene su propia <strong>Dosis diaria máxima</strong>, de 300 mL al día para empezar. Limita lo que pueden dosificar las automatizaciones, el Asistente y la voz, y la cambias en los ajustes del cabezal. Consulta <a href="/es/help/mobile-device-control#reefdose">ReefDose</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-journal"><span>Anterior</span><b>El diario</b></a><a class="pn-n" href="/es/help/mobile-maintenance"><span>Siguiente</span><b>Mantenimiento</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.380 y Cora Mobile 1.4.52. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-12-06.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -594,7 +595,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

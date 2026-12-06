@@ -2,7 +2,7 @@
 title: Productos de dosificación y la calculadora de dosis
 description: Comprueba la concentración de tus productos de alcalinidad, calcio y magnesio, añade los tuyos y usa la calculadora de dosis para saber cuánto añadir.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ La calculadora calcula cuánto producto hace falta para llevar un parámetro has
 1. En el panel, toca el widget del parámetro para abrirlo.
 2. Toca el icono de la calculadora arriba. Si tiene un punto, la lectura está por debajo del objetivo.
 3. Revisa los números que ha rellenado Cora:
-   - El valor actual es tu última lectura. Cámbialo si acabas de medir.
+   - El valor actual es tu última lectura si tiene menos de un día, con su antigüedad debajo del campo. Una lectura más antigua no se rellena: mide e introduce el valor de hoy.
    - El objetivo es el centro de tu rango de alerta para ese parámetro, o el rango típico de arrecife si no has puesto uno.
    - **Volumen neto de agua (L)** es el 90% del volumen de tu acuario, para descontar la roca y la arena. Cámbialo si sabes la cifra real.
 4. Elige el **Producto**. Primero salen tus propios productos del perfil del acuario y después los de las marcas. También puedes poner una **Concentración personalizada**.
@@ -62,6 +62,9 @@ Aquí importa el volumen. Si se desvía un 20%, las dosis también se desvían u
 ## Consumo {#consumption}
 
 Cuando Cora ve tus dosis y tus lecturas, puede calcular cuánto consume tu acuario y avisarte cuando eso cambia.
+
+Tu dosificadora también puede contar. En la página de un ReefDose, activa **Usar la dosificadora para el consumo** y fija **Cuenta como** para cada cabezal: toca **Seleccionar producto…** y elige el producto que contiene ese cabezal. Reef Buddy usa entonces el volumen diario que la dosificadora está programada para dosificar en lugar de la estimación de tu horario de dosificación, y lo mismo hacen el consejo de dosificación ICP y el Assistant. Un cabezal detenido se deja fuera; un cabezal en pausa hasta medianoche sigue contando. La [calculadora de dosis](/help/mobile-dosing#the-dose-calculator) también se abre con el producto de un cabezal que dosifica el parámetro, aunque el interruptor esté apagado.
+
 
 Si cambia el consumo, míralo con calma antes de sacar conclusiones. Un mayor consumo de alcalinidad suele significar crecimiento, pero una variación brusca, en cualquier dirección, también puede deberse a una dosis omitida, un error al medir, precipitación, un cambio de agua o un cambio en el equipo. Comprueba qué más cambió por esas fechas.
 

@@ -2,7 +2,7 @@
 title: Dozaj ürünleri ve dozaj hesaplayıcı
 description: Alkalinite, kalsiyum ve magnezyum ürünlerinizin yoğunluğunu kontrol edin, kendi ürünlerinizi ekleyin ve ne kadar ekleyeceğinizi dozaj hesaplayıcısıyla bulun.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ Hesaplayıcı, bir parametreyi hedefine çıkarmak için ne kadar ürün gerekti
 1. Panoda parametrenin widget'ına dokunarak açın.
 2. Üstteki hesap makinesi simgesine dokunun. Üzerindeki nokta, ölçümün hedefin altında olduğunu gösterir.
 3. Cora'nın doldurduğu sayıları kontrol edin:
-   - Güncel değer en son ölçümünüzdür. Yeni test ettiyseniz güncelleyin.
+   - Güncel değer, bir günden yeniyse en son ölçümünüzdür; ne kadar eski olduğu alanın altında görünür. Daha eski bir ölçüm doldurulmaz: test edin ve bugünkü değeri girin.
    - Hedef, o parametre için uyarı aralığınızın ortasıdır. Bir aralık ayarlamadıysanız tipik resif aralığıdır.
    - **Net su hacmi (L)**, kaya ve kum payı bırakmak için akvaryum hacminizin %90'ıdır. Gerçek değeri biliyorsanız değiştirin.
 4. **Ürün**'ü seçin. Akvaryum profilindeki kendi ürünleriniz önce, ardından marka hazır ayarları gelir. Bir **Özel yoğunluk** da girebilirsiniz.
@@ -62,6 +62,9 @@ Burada hacim önemlidir. Hacim %20 yanlışsa dozlar da %20 yanlış olur.
 ## Tüketim {#consumption}
 
 Cora hem dozlarınızı hem ölçümlerinizi görebildiğinde akvaryumunuzun ne kadar tükettiğini hesaplayabilir ve bu değiştiğinde size söyler.
+
+Dozaj pompanız da sayabilir. Bir ReefDose sayfasında **Tüketim için dozaj pompasını kullan**'ı açın ve her kafa için **Şu olarak sayılır**'ı ayarlayın: **Ürün seçin…**'e dokunun ve o kafanın içerdiği ürünü seçin. Reef Buddy bunun üzerine dozaj zamanlamanıza dayalı tahmin yerine dozaj pompasının dozlamak üzere programlandığı günlük hacmi kullanır; ICP dozaj önerisi ve Assistant da öyle. Durdurulmuş bir kafa dışarıda bırakılır; gece yarısına kadar duraklatılmış bir kafa yine sayılır. [Dozaj hesaplayıcı](/help/mobile-dosing#the-dose-calculator) da ölçümü dozlayan bir kafanın ürünüyle açılır, anahtar kapalı olsa bile.
+
 
 Tüketim değiştiğinde bir sonuca varmadan önce daha yakından bakın. Alkalinite tüketiminin artması çoğu zaman büyüme demektir, ama iki yöndeki ani bir değişim kaçırılan bir dozdan, test hatasından, çökelmeden, su değişiminden ya da ekipman değişikliğinden de kaynaklanabilir. O tarihin çevresinde başka neyin değiştiğine bakın.
 

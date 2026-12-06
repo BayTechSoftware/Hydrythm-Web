@@ -177,7 +177,7 @@
 <p>Il tuo account tiene insieme vasche, letture e dispositivi. Questa pagina ti aiuta a entrarci e a tenerlo in ordine. La creazione dell'account la prima volta è spiegata in <a href="/it/help/mobile-setup#create-your-account">Configurare Cora Mobile</a>.</p>
 <h2 id="cant-sign-in">Non riesci ad accedere?</h2>
 <p>Parti dal caso che corrisponde a quello che vedi.</p>
-<ul><li><em>Hai dimenticato la password.</em> Vedi <a href="/it/help/mobile-account#forgotten-password">Password dimenticata</a>.</li><li><em>Cora dice che l'indirizzo ha già un account con un metodo di accesso diverso.</em> La prima volta ti sei registrato in un altro modo. Accedi come hai fatto la prima volta: con email e password, con Google o con Apple.</li><li><em>Sei dentro, ma le tue vasche non ci sono.</em> Probabilmente sei in un secondo account vuoto. Succede quando l'altro metodo di accesso usa un indirizzo diverso, come <strong>Nascondi la mia email</strong> di Apple o un altro account Google. Le tue vasche non sono sparite. Esci e accedi come hai fatto la prima volta.</li><li><em>Cora dice che ci sono stati troppi tentativi di accesso.</em> Aspetta qualche minuto, oppure tocca <strong>Password dimenticata?</strong> per reimpostare la password e accedere subito.</li><li><em>Cora dice che l'account è stato disattivato.</em> Il messaggio indica un indirizzo a cui scrivere. Scrivi da quello con cui ti sei registrato per far ripristinare l'account.</li><li><em>L'accesso non parte proprio.</em> Spunta prima <strong>Accetto: Termini e Condizioni e Informativa sulla Privacy</strong>. Serve per ogni metodo di accesso.</li></ul>
+<ul><li><em>Hai dimenticato la password.</em> Vedi <a href="/it/help/mobile-account#forgotten-password">Password dimenticata</a>.</li><li><em>Cora dice che l'indirizzo ha già un account con un metodo di accesso diverso.</em> La prima volta ti sei registrato in un altro modo. Accedi come hai fatto la prima volta: con email e password, con Google o con Apple.</li><li><em>Sei dentro, ma le tue vasche non ci sono.</em> Probabilmente sei in un secondo account vuoto. Succede quando l'altro metodo di accesso usa un indirizzo diverso, come <strong>Nascondi la mia email</strong> di Apple o un altro account Google. Le tue vasche non sono sparite. Esci e accedi come hai fatto la prima volta.</li><li><em>Cora dice che ci sono stati troppi tentativi di accesso.</em> Aspetta qualche minuto, oppure tocca <strong>Password dimenticata?</strong> per reimpostare la password e accedere subito.</li><li><em>Cora dice che l'account è stato disattivato.</em> Il messaggio indica un indirizzo a cui scrivere. Scrivi da quello con cui ti sei registrato per far ripristinare l'account.</li><li><em>Dopo l'accesso, Cora ti chiede di accettare i Termini e l'Informativa sulla Privacy.</em> Succede al primo accesso con Apple o Google e ogni volta che cambiano i Termini o l'Informativa sulla Privacy. Spunta <strong>Accetto: Termini e Condizioni e Informativa sulla Privacy</strong>, poi tocca <strong>Continua</strong>. Se preferisci non accettare, tocca <strong>Esci</strong>.</li></ul>
 <h2 id="ways-to-sign-in">Metodi di accesso</h2>
 <p>Puoi accedere con <strong>indirizzo email e password</strong>, oppure con <strong>Continua con Apple</strong> o <strong>Continua con Google</strong>. Usa ogni volta lo stesso metodo.</p>
 <p><strong>Continua con Apple</strong> c'è su iPhone e su Android. Su Android apre l'accesso di Apple in una scheda del browser, e chiudere la scheda annulla e basta. Eliminare l'account su Android revoca anche l'accesso con Apple.</p>
@@ -207,7 +207,7 @@
 <h2 id="signing-out">Uscire</h2>
 <p><strong>Impostazioni → Il tuo account → Esci</strong> scollega questo dispositivo. Non viene eliminato nulla, e quando accedi di nuovo vasche, letture e dispositivi sono tutti lì. <a href="/it/help/mobile-data-export">I tuoi dati</a> spiega la differenza tra uscire ed eliminare l'account.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-tanks"><span>Precedente</span><b>Gestire le tue vasche</b></a><a class="pn-n" href="/it/help/mobile-dashboard"><span>Successivo</span><b>Leggere la dashboard</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.380 e Cora Mobile 1.4.52. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=edba576023').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

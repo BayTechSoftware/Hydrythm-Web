@@ -19,7 +19,7 @@ Commencez par le cas qui correspond à ce que vous voyez.
 - *Vous êtes connecté, mais vos aquariums ont disparu.* Vous êtes probablement dans un deuxième compte, vide. Cela arrive quand l’autre mode de connexion utilise une autre adresse, comme **Masquer mon adresse e-mail** d’Apple ou un autre compte Google. Vos aquariums n’ont pas disparu. Déconnectez-vous et connectez-vous comme la première fois.
 - *Cora indique qu’il y a eu trop de tentatives de connexion.* Attendez quelques minutes, ou touchez **Mot de passe oublié ?** pour réinitialiser votre mot de passe et vous connecter tout de suite.
 - *Cora indique que le compte a été désactivé.* Le message donne une adresse à laquelle écrire. Écrivez-y depuis l’adresse avec laquelle vous vous êtes inscrit pour faire rétablir le compte.
-- *La connexion ne démarre pas du tout.* Cochez d’abord **J’accepte : Conditions générales et Politique de confidentialité**. Tous les modes de connexion l’exigent.
+- *Après la connexion, Cora vous demande d’accepter les Conditions et la politique de confidentialité.* Cela arrive la première fois que vous vous connectez avec Apple ou Google, puis à chaque changement des Conditions ou de la Politique de confidentialité. Cochez **J’accepte : Conditions générales et Politique de confidentialité**, puis touchez **Continuer**. Si vous ne souhaitez pas accepter, touchez **Se déconnecter**.
 
 ## Modes de connexion {#ways-to-sign-in}
 

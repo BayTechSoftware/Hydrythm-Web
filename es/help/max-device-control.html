@@ -195,6 +195,7 @@
 <p>Tienes que medir un cabezal DŌS una vez antes de que Cora dosifique con él a mano. <strong>Medir para dosificar</strong> hace funcionar el cabezal veinte segundos dentro de un recipiente medidor, y tú introduces cuánto salió. Cora guarda una medición por cabezal y usa la más reciente, la haya tomado el Cora Max que sea. La página del cabezal muestra dónde y cuándo se midió.</p>
 <p>Después de una dosis manual, un cabezal que tenías en Off en Apex Fusion se queda en Off. Cualquier otro cabezal vuelve a Auto.</p>
 <p>Un DŌS no tiene sensor de nivel y sigue dosificando con el recipiente vacío. Fija una alerta de reposición con <strong>Configuración de alertas</strong> en la página del DŌS. Más información en <a href="/es/help/mobile-device-control#doser-alerts">Alertas de dosificadoras</a>.</p>
+<p>El botón <strong>Consumo</strong> de la parte superior de la página del DŌS abre <strong>Usar la dosificadora para el consumo</strong>, un solo interruptor para todo el DŌS, y el producto <strong>Cuenta como</strong> de cada cabezal, igual que en tu teléfono. Consulta <a href="/es/help/mobile-dosing#consumption">Consumo</a>.</p>
 <h3 id="dos-held-head">Si un cabezal podría seguir dosificando</h3>
 <p>Tras una dosis manual, Cora Max detiene el cabezal y comprueba que se haya detenido. Si no puede confirmarlo, un aviso rojo lo dice: <em>Cora no pudo confirmar que Yodo se detuviera tras una dosis manual, así que puede que siga dosificando. Abre Apex Fusion ahora y vuelve a poner el cabezal en Auto. Cora sigue intentando detenerlo.</em> También recibes una sola notificación crítica, <em>Yodo: puede que siga dosificando</em>, y tu teléfono muestra el mismo aviso. Abre Apex Fusion y vuelve a poner el cabezal en Auto. Cuando ya no esté en Manual On, borra el aviso con el botón del aviso y confirma <strong>¿Borrar el aviso de Yodo?</strong> Cora deja entonces de intentarlo, y no se envía nada al Apex.</p>
 <h3 id="what-a-head-is-used-for">Para qué se usa un cabezal</h3>
@@ -203,6 +204,7 @@
 <p>Puedes vincular una pareja de cambio de agua (entrada de agua salada nueva, salida de agua vieja) como <strong>Cabezal emparejado</strong> y fijar una cantidad en <strong>Aviso de balance por encima de</strong>. Si los totales del día de los dos cabezales se separan más que eso, Cora te avisa. Una pareja desequilibrada suele significar que uno de los lados no bombea como debería.</p>
 <h2 id="red-sea">Red Sea ReefBeat</h2>
 <p>Cada unidad Red Sea tiene una página adaptada a lo que hace: los cabezales y recipientes de ReefDose, el depósito de ReefATO+, los días de rollo de ReefMat y las velocidades de las bombas ReefRun. Las alertas de suministro de los cabezales ReefDose, el depósito de ReefATO+ y el rollo de ReefMat se fijan con <strong>Configuración de alertas</strong> en la página de la unidad.</p>
+<p>En la página de un ReefDose también puedes fijar aquí <strong>Usar la dosificadora para el consumo</strong> y el producto <strong>Cuenta como</strong> de cada cabezal, igual que en tu teléfono. Cora Max lista los productos integrados; un producto personalizado creado en tu teléfono aparece como <strong>Producto personalizado</strong>. Consulta <a href="/es/help/mobile-dosing#consumption">Consumo</a>.</p>
 <p>Si una unidad Red Sea se detiene sola, su página te dice qué pasa y pone la solución justo al lado. Es <strong>Reanudar</strong>, <strong>Borrar emergencia</strong>, <strong>Sensor limpiado</strong>, <strong>Ya cargué un rollo nuevo</strong> o <strong>Restablecer</strong> para un cabezal de dosificación.</p>
 <h3 id="reefdose-max-daily">Dosis diaria máxima</h3>
 <p>Cada cabezal tiene una <strong>Dosis diaria máxima</strong>, de 300 mL al día para empezar. Limita lo que pueden dosificar en un día las automatizaciones, el Asistente, la voz y la dosis diaria que fijes. Toca la casilla <strong>Dosis diaria máxima</strong>, escribe los mL por día (más de 0, hasta 10.000) y guarda, o toca <strong>Usar el valor predeterminado</strong>. Por encima del límite Cora dice <em>40 mL supera la dosis diaria máxima de 30 mL de este cabezal. Sube primero la dosis diaria máxima en los ajustes de este cabezal.</em> Un Neptune DŌS conserva su propio <strong>Límite diario para automatizaciones y el asistente</strong>, de 10 mL para empezar.</p>
@@ -240,7 +242,7 @@
 <h2 id="what-was-changed-and-by-what">Qué se cambió, y qué lo cambió</h2>
 <p>Cada acción queda registrada junto con lo que la provocó. Más información en <a href="/es/help/max-activity">Actividad en Cora Max</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-controls"><span>Anterior</span><b>Tomas y controles</b></a><a class="pn-n" href="/es/help/max-devices"><span>Siguiente</span><b>Dispositivos y estado de los dispositivos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.380 y Cora Mobile 1.4.52. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-12-06.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -631,7 +633,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=195dfc1445').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

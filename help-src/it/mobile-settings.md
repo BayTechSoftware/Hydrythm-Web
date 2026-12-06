@@ -81,7 +81,7 @@ Se all'improvviso tutto compare in una lingua che non ti aspettavi, qualcuno l'h
 - Su iPhone sono Rete locale e Bluetooth. Senza l'accesso alla Rete locale, una ricerca di attrezzatura sul tuo Wi-Fi non trova niente, e non vedi nessun errore. L'iPhone lo chiede una volta sola, quindi è così che lo riattivi.
 - Su Android sono Bluetooth e posizione.
 
-## Cora Assistant
+## Cora Assistant {#cora-assistant}
 
 Lo apri dalla riga **Cora Assistant** sotto **Cora**, più in alto.
 

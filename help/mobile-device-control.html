@@ -204,6 +204,7 @@
 <aside class="cal cal-note"><p class="cal-t">Edit schedules in Apex Fusion</p><p>Cora shows the schedule and tracks what's been dosed, but it doesn't change the schedule. You edit the schedule, dose rate and number of doses in the Apex Fusion app. Pausing, filling and dosing by hand all work here.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Measure a head before you dose by hand</p><p>Cora won't dose a head by hand until the head has been measured. <strong>Measure to dose</strong> and <strong>Re-measure</strong> are on the Cora Max that doses for the tank. Cora runs the head for twenty seconds, you measure what came out, and Cora works out the head's real rate. One measurement works for every Cora Max and Cora Mobile. Measure each head once, and again after you change its tubing.</p></aside>
 <aside class="cal cal-warning"><p class="cal-t">A DŌS keeps dosing when its container is empty</p><p>The unit has no level sensor and won't stop on its own. Set a refill alert for each head under <strong>Alerts</strong> on the DŌS page, so Cora warns you before the container runs dry. See <a href="#doser-alerts">Doser alerts</a>.</p></aside>
+<p>The <strong>Consumption</strong> card on a DŌS page works like a ReefDose's: <strong>Use doser for consumption</strong> is one switch for the whole DŌS, and each head has its own <strong>Counts as</strong> product. Reef Buddy counts the daily plan the head is programmed to dose, not what it has dosed so far today. A head whose schedule is off, or that you use for top-off, water changes or food, is left out. See <a href="/help/mobile-dosing#consumption">Consumption</a>.</p>
 <h3 id="dos-held-head">If a head may still be dosing</h3>
 <p>After a manual dose, Cora Max stops the head and checks that it stopped. If it can't confirm that, a red banner says so: <em>Cora could not confirm that Iodine stopped after a manual dose, so it may still be dosing. Open Apex Fusion now and set the head back to Auto. Cora keeps trying to stop it.</em> You also get one critical notification, <em>Iodine: may still be dosing</em>. Open Apex Fusion and set the head back to Auto. When it's no longer at Manual On, use the banner's button to clear the warning and confirm <strong>Clear the warning for Iodine?</strong> Cora then stops trying, and nothing is sent to the Apex. On the phone the request goes through the tank's Cora Max: <em>Asked Cora Max to clear the warning. It goes away here once Cora Max has done it.</em></p>
 <p>Away from the Apex's network, <strong>Fill</strong> and <strong>Pause</strong> or <strong>Resume</strong> also go through the tank's Cora Max, and Cora reads the result back. Beside them you see <em>Cora Max last answered 14:05.</em> When that is old, it adds <em>It may not answer right now, so a change sent now could wait or be cancelled.</em></p>
@@ -265,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">What happens after you change something</h2>
 <p>Every change is recorded in <a href="/help/mobile-activity">Activity</a>, with the surface it came from. If a device doesn't accept a change, that's recorded there too.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-connections"><span>Previous</span><b>Connecting your equipment</b></a><a class="pn-n" href="/help/mobile-schedules"><span>Next</span><b>Scheduling equipment</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.380 and Cora Mobile 1.4.52. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-12-06.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -656,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=1c21b6cd22').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

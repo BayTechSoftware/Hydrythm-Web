@@ -19,7 +19,7 @@ Fang mit dem Punkt an, der zu dem passt, was du siehst.
 - *Du bist drin, aber deine Becken fehlen.* Wahrscheinlich bist du in einem zweiten, leeren Konto. Das passiert, wenn die andere Anmeldemethode eine andere Adresse nutzt, etwa Apples **E-Mail-Adresse verbergen** oder ein anderes Google-Konto. Deine Becken sind nicht weg. Melde dich ab und so an wie beim ersten Mal.
 - *Cora sagt, es gab zu viele Anmeldeversuche.* Warte ein paar Minuten oder tippe auf **Passwort vergessen?**, um dein Passwort zurückzusetzen und dich gleich anzumelden.
 - *Cora sagt, das Konto wurde deaktiviert.* Die Meldung nennt eine Adresse, an die du schreiben kannst. Schreib von der Adresse, mit der du dich registriert hast, damit das Konto wiederhergestellt wird.
-- *Die Anmeldung geht gar nicht weiter.* Setz zuerst das Häkchen bei **Ich stimme zu: Allgemeine Geschäftsbedingungen und Datenschutzrichtlinie**. Jeder Anmeldeweg braucht das.
+- *Nach der Anmeldung bittet dich Cora, die Geschäftsbedingungen und den Datenschutz zu akzeptieren.* Das passiert bei der ersten Anmeldung mit Apple oder Google und jedes Mal, wenn sich die Geschäftsbedingungen oder die Datenschutzrichtlinie ändern. Setz das Häkchen bei **Ich stimme zu: Allgemeine Geschäftsbedingungen und Datenschutzrichtlinie** und tippe auf **Weiter**. Wenn du nicht zustimmen möchtest, tippe auf **Abmelden**.
 
 ## So kannst du dich anmelden {#ways-to-sign-in}
 

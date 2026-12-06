@@ -204,6 +204,7 @@
 <aside class="cal cal-note"><p class="cal-t">Harmonogramy edytuj w Apex Fusion</p><p>Cora pokazuje harmonogram i śledzi, co zostało zdozowane, ale nie zmienia harmonogramu. Harmonogram, szybkość dozowania i liczbę dawek edytujesz w aplikacji Apex Fusion. Wstrzymywanie, napełnianie i dozowanie ręczne działają tutaj.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Zmierz głowicę, zanim zaczniesz dozować ręcznie</p><p>Cora nie zadozuje ręcznie z głowicy, dopóki nie zostanie zmierzona. <strong>Zmierz, aby dozować</strong> i <strong>Zmierz ponownie</strong> są na Cora Max, który dozuje dla tego akwarium. Cora uruchamia głowicę na dwadzieścia sekund, Ty mierzysz, ile wypłynęło, a Cora wylicza prawdziwe tempo głowicy. Jeden pomiar działa dla każdego Cora Max i Cora Mobile. Zmierz każdą głowicę raz i ponownie po wymianie wężyka.</p></aside>
 <aside class="cal cal-warning"><p class="cal-t">DŌS dozuje dalej, gdy pojemnik jest pusty</p><p>Urządzenie nie ma czujnika poziomu i samo się nie zatrzyma. Ustaw alert uzupełnienia dla każdej głowicy w <strong>Alerty</strong> na stronie DŌS, żeby Cora ostrzegła Cię, zanim pojemnik wyschnie. Zobacz <a href="#doser-alerts">Alerty dozownika</a>.</p></aside>
+<p>Sekcja <strong>Zużycie</strong> na stronie DŌS działa jak w ReefDose: <strong>Użyj dozownika do śledzenia zużycia</strong> to jeden przełącznik dla całego DŌS, a każda głowica ma własny produkt w <strong>Liczy się jako</strong>. Reef Buddy liczy dzienną objętość zaprogramowaną dla głowicy, a nie to, co podała dziś do tej pory. Głowica z wyłączonym harmonogramem albo używana do dolewki, podmian wody lub karmienia nie jest liczona. Zobacz <a href="/pl/help/mobile-dosing#consumption">Zużycie</a>.</p>
 <h3 id="dos-held-head">Gdy głowica może nadal dozować</h3>
 <p>Po ręcznym dozowaniu Cora Max zatrzymuje głowicę i sprawdza, czy się zatrzymała. Jeśli nie może tego potwierdzić, mówi o tym czerwony baner: <em>Cora nie mogła potwierdzić, że Jod zatrzymała się po ręcznym dozowaniu, więc może nadal dozować. Otwórz teraz Apex Fusion i ustaw głowicę z powrotem na Auto. Cora wciąż próbuje ją zatrzymać.</em> Dostajesz też jedno krytyczne powiadomienie, <em>Jod: może nadal dozować</em>. Otwórz Apex Fusion i ustaw głowicę z powrotem na Auto. Gdy nie jest już na Manual On, usuń ostrzeżenie przyciskiem na banerze i potwierdź <strong>Usunąć ostrzeżenie dla Jod?</strong> Cora przestaje wtedy próbować, a do Apexa nic nie jest wysyłane. W telefonie prośba idzie przez Cora Max akwarium: <em>Poproszono Cora Max o usunięcie ostrzeżenia. Zniknie tutaj, gdy Cora Max to zrobi.</em></p>
 <p>Poza siecią Apexa <strong>Napełnij</strong> oraz <strong>Wstrzymaj</strong> lub <strong>Wznów</strong> też idą przez Cora Max akwarium, a Cora odczytuje wynik z powrotem. Obok widać <em>Cora Max ostatnio odpowiedział o 14:05.</em> Gdy to dawno, dochodzi <em>Może teraz nie odpowiadać, więc zmiana wysłana teraz może poczekać lub zostać anulowana.</em></p>
@@ -265,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Co się dzieje po zmianie</h2>
 <p>Każda zmiana jest zapisywana w <a href="/pl/help/mobile-activity">Aktywności</a>, razem z miejscem, z którego przyszła. Jeśli urządzenie nie przyjmie zmiany, to też jest tam zapisane.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-connections"><span>Poprzedni</span><b>Podłączanie sprzętu</b></a><a class="pn-n" href="/pl/help/mobile-schedules"><span>Następny</span><b>Harmonogramy sprzętu</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.380 i Cora Mobile 1.4.52. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-12-06.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -656,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=bd035b63ca').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

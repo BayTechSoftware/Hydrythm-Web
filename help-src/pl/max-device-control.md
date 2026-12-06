@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem z Cora Max
 description: Strony urządzeń na Cora Max dla Neptune Apex, Trident i DŌS, Red Sea ReefBeat, Jecod i AquaWiz, według marki.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Po ręcznej dawce głowica ustawiona w Apex Fusion na Off zostaje na Off. Każda
 
 DŌS nie ma czujnika poziomu i dozuje dalej z pustego pojemnika. Ustaw alert uzupełnienia przyciskiem **Ustawienia alertów** na stronie DŌS. Więcej w [Alertach dozownika](/help/mobile-device-control#doser-alerts).
 
+Przycisk **Zużycie** u góry strony DŌS otwiera **Użyj dozownika do śledzenia zużycia**, jeden przełącznik dla całego DŌS, oraz produkt **Liczy się jako** każdej głowicy, tak jak na telefonie. Zobacz [Zużycie](/help/mobile-dosing#consumption).
+
 ### Gdy głowica może nadal dozować {#dos-held-head}
 
 Po ręcznym dozowaniu Cora Max zatrzymuje głowicę i sprawdza, czy się zatrzymała. Jeśli nie może tego potwierdzić, mówi o tym czerwony baner: *Cora nie mogła potwierdzić, że Jod zatrzymała się po ręcznym dozowaniu, więc może nadal dozować. Otwórz teraz Apex Fusion i ustaw głowicę z powrotem na Auto. Cora wciąż próbuje ją zatrzymać.* Dostajesz też jedno krytyczne powiadomienie, *Jod: może nadal dozować*, a telefon pokazuje ten sam baner. Otwórz Apex Fusion i ustaw głowicę z powrotem na Auto. Gdy nie jest już na Manual On, usuń ostrzeżenie przyciskiem na banerze i potwierdź **Usunąć ostrzeżenie dla Jod?** Cora przestaje wtedy próbować, a do Apexa nic nie jest wysyłane.
@@ -76,6 +78,8 @@ Parę głowic do podmiany wody (nowa słona woda wchodzi, stara wychodzi) możes
 ## Red Sea ReefBeat {#red-sea}
 
 Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi: głowice i pojemniki ReefDose, zbiornik ReefATO+, dni rolki ReefMat i prędkości pomp ReefRun. Alerty zasobów dla głowic ReefDose, zbiornika ReefATO+ i rolki ReefMat ustawiasz przyciskiem **Ustawienia alertów** na stronie urządzenia.
+
+Na stronie ReefDose możesz tu też ustawić **Użyj dozownika do śledzenia zużycia** i produkt **Liczy się jako** każdej głowicy, tak jak na telefonie. Cora Max wyświetla produkty wbudowane; własny produkt utworzony na telefonie pojawia się jako **Własny produkt**. Zobacz [Zużycie](/help/mobile-dosing#consumption).
 
 Jeśli urządzenie Red Sea samo się zatrzyma, jego strona mówi, co jest nie tak, i daje rozwiązanie tuż obok. To **Wznów**, **Usuń stan awaryjny**, **Czujnik wyczyszczony**, **Nowa rolka już załadowana** albo **Resetuj** dla głowicy dozującej.
 
@@ -113,6 +117,7 @@ Programy dnia pomp Jecod możesz pisać przy ścianie tak samo jak w telefonie. 
 ### Praca w przeciwfazie do innej pompy {#jecod-anti-sync}
 
 W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zapisz w pompie**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
+
 
 ## AquaWiz {#aquawiz}
 

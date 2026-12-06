@@ -2,7 +2,7 @@
 title: Controlling equipment from Cora Max
 description: Device pages on Cora Max for Neptune Apex, Trident and DŌS, Red Sea ReefBeat, Jecod and AquaWiz, by brand.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ After a manual dose, a head you'd set to Off in Apex Fusion stays Off. Any other
 
 A DŌS has no level sensor and keeps dosing from an empty container. Set a refill alert with **Alert settings** on the DŌS page. More in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
+The **Consumption** button at the top of the DŌS page opens **Use doser for consumption**, one switch for the whole DŌS, and each head's **Counts as** product, the same as on your phone. See [Consumption](/help/mobile-dosing#consumption).
+
 ### If a head may still be dosing {#dos-held-head}
 
 After a manual dose, Cora Max stops the head and checks that it stopped. If it can't confirm that, a red banner says so: *Cora could not confirm that Iodine stopped after a manual dose, so it may still be dosing. Open Apex Fusion now and set the head back to Auto. Cora keeps trying to stop it.* You also get one critical notification, *Iodine: may still be dosing*, and your phone shows the same banner. Open Apex Fusion and set the head back to Auto. When it's no longer at Manual On, use the banner's button to clear the warning and confirm **Clear the warning for Iodine?** Cora then stops trying, and nothing is sent to the Apex.
@@ -76,6 +78,8 @@ You can link a water-change pair (new saltwater in, old water out) as a **Paired
 ## Red Sea ReefBeat {#red-sea}
 
 Each Red Sea unit has a page that fits what it does: ReefDose heads and containers, the ReefATO+ reservoir, ReefMat roll days and ReefRun pump speeds. Supply alerts for ReefDose heads, the ReefATO+ reservoir and the ReefMat roll are set with **Alert settings** on the unit's page.
+
+On a ReefDose page, **Use doser for consumption** and each head's **Counts as** product can be set here too, the same as on your phone. Cora Max lists the built-in products; a custom product made on your phone shows as **Custom product**. See [Consumption](/help/mobile-dosing#consumption).
 
 If a Red Sea unit stops itself, its page tells you what's wrong and puts the fix right next to it. That's **Resume**, **Clear emergency**, **Sensor cleaned**, **I already loaded a new roll**, or **Reset** for a dosing head.
 
@@ -113,6 +117,7 @@ You can write Jecod pump schedules at the wall as well as on your phone. The edi
 ### Run opposite to another pump {#jecod-anti-sync}
 
 In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Save to pump**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
+
 
 ## AquaWiz {#aquawiz}
 

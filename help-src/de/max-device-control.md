@@ -2,7 +2,7 @@
 title: Ausrüstung mit Cora Max steuern
 description: Geräteseiten auf Cora Max für Neptune Apex, Trident und DŌS, Red Sea ReefBeat, Jecod und AquaWiz, nach Marke sortiert.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Nach einer manuellen Dosierung bleibt ein Kopf, den du in Apex Fusion auf Aus ge
 
 Ein DŌS hat keinen Füllstandssensor und dosiert auch aus einem leeren Behälter weiter. Leg mit **Warnungseinstellungen** auf der DŌS-Seite eine Nachfüllwarnung fest. Mehr dazu unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
+Die Schaltfläche **Verbrauch** oben auf der Seite des DŌS öffnet **Dosierpumpe für Verbrauch verwenden**, einen einzigen Schalter für den ganzen DŌS, und das Produkt unter **Zählt als** jedes Kopfes, genauso wie auf deinem Handy. Siehe [Verbrauch](/help/mobile-dosing#consumption).
+
 ### Wenn ein Kopf vielleicht noch dosiert {#dos-held-head}
 
 Nach einer manuellen Dosierung stoppt Cora Max den Kopf und prüft, ob er gestoppt hat. Kann es das nicht bestätigen, sagt das ein roter Hinweis: *Cora konnte nicht bestätigen, dass Iod nach einer manuellen Dosierung gestoppt hat, der Kopf dosiert also vielleicht noch. Öffne jetzt Apex Fusion und setze den Kopf wieder auf Auto. Cora versucht weiter, ihn zu stoppen.* Dazu bekommst du einmal eine kritische Benachrichtigung, *Iod: dosiert vielleicht noch*, und dein Handy zeigt denselben Hinweis. Öffne Apex Fusion und setze den Kopf wieder auf Auto. Steht er nicht mehr auf Manual On, lösche die Warnung mit der Schaltfläche des Hinweises und bestätige **Warnung für Iod löschen?** Cora versucht dann nicht mehr, ihn zu stoppen, und es wird nichts an den Apex gesendet.
@@ -76,6 +78,8 @@ Zwei Köpfe für den Wasserwechsel (neues Salzwasser rein, altes Wasser raus) ka
 ## Red Sea ReefBeat {#red-sea}
 
 Jedes Red Sea-Gerät hat eine Seite, die zu dem passt, was es tut: ReefDose-Köpfe und Behälter, den Nachfüllbehälter des ReefATO+, die Rollentage des ReefMat und die Pumpengeschwindigkeiten des ReefRun. Vorratswarnungen für ReefDose-Köpfe, den ReefATO+-Nachfüllbehälter und die ReefMat-Rolle legst du mit **Warnungseinstellungen** auf der Seite des Geräts fest.
+
+Auf der Seite eines ReefDose kannst du **Dosierpumpe für Verbrauch verwenden** und das Produkt unter **Zählt als** jedes Kopfes auch hier einstellen, genauso wie auf deinem Handy. Cora Max listet die eingebauten Produkte; ein auf deinem Handy angelegtes eigenes Produkt erscheint als **Eigenes Produkt**. Siehe [Verbrauch](/help/mobile-dosing#consumption).
 
 Stoppt sich ein Red Sea-Gerät selbst, sagt dir seine Seite, was los ist, und setzt die Lösung gleich daneben. Das ist **Fortsetzen**, **Notstopp aufheben**, **Sensor gereinigt**, **Ich habe bereits eine neue Rolle eingelegt** oder **Zurücksetzen** bei einem Dosierkopf.
 
@@ -113,6 +117,7 @@ Zeitpläne für Jecod-Pumpen kannst du an der Wand genauso schreiben wie auf dem
 ### Gegenläufig zu einer anderen Pumpe laufen {#jecod-anti-sync}
 
 Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Auf Pumpe speichern** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
+
 
 ## AquaWiz {#aquawiz}
 

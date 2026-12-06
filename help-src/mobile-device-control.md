@@ -2,7 +2,7 @@
 title: Controlling your equipment
 description: Open a device's page to see its live state and switch outlets, pumps, dosing heads and testers, brand by brand.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora won't dose a head by hand until the head has been measured. **Measure to do
 :::warning A DŌS keeps dosing when its container is empty
 The unit has no level sensor and won't stop on its own. Set a refill alert for each head under **Alerts** on the DŌS page, so Cora warns you before the container runs dry. See [Doser alerts](#doser-alerts).
 :::
+
+The **Consumption** card on a DŌS page works like a ReefDose's: **Use doser for consumption** is one switch for the whole DŌS, and each head has its own **Counts as** product. Reef Buddy counts the daily plan the head is programmed to dose, not what it has dosed so far today. A head whose schedule is off, or that you use for top-off, water changes or food, is left out. See [Consumption](/help/mobile-dosing#consumption).
 
 ### If a head may still be dosing {#dos-held-head}
 
@@ -209,6 +211,7 @@ A Bluetooth pump has to be in range of your phone to start a feed, and a network
 ### Run opposite to another pump {#jecod-anti-sync}
 
 In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Save to pump**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
+
 
 ## AquaWiz {#aquawiz}
 

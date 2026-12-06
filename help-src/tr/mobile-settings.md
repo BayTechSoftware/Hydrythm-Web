@@ -81,7 +81,7 @@ Her şey birden beklemediğiniz bir dilde görünüyorsa biri onu değiştirmiş
 - iPhone'da bunlar Yerel Ağ ve Bluetooth'tur. Yerel Ağ erişimi olmadan Wi-Fi'nizdeki ekipman araması hiçbir şey bulmaz ve bir hata da görmezsiniz. iPhone yalnızca bir kez sorar, bu yüzden yeniden açmanın yolu budur.
 - Android'de bunlar Bluetooth ve konumdur.
 
-## Cora Assistant
+## Cora Assistant {#cora-assistant}
 
 Bunu yukarıda **Cora** altındaki **Cora Assistant** satırından açarsınız.
 

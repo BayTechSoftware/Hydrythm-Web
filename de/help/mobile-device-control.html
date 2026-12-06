@@ -204,6 +204,7 @@
 <aside class="cal cal-note"><p class="cal-t">Zeitpläne bearbeitest du in Apex Fusion</p><p>Cora zeigt den Zeitplan und verfolgt, was dosiert wurde, ändert den Zeitplan aber nicht. Zeitplan, Dosierrate und Zahl der Dosierungen bearbeitest du in der Apex Fusion-App. Pausieren, Befüllen und Dosieren von Hand funktionieren hier.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Miss einen Kopf, bevor du von Hand dosierst</p><p>Cora dosiert mit einem Kopf erst von Hand, wenn er gemessen wurde. <strong>Zum Dosieren messen</strong> und <strong>Erneut messen</strong> gibt es auf dem Cora Max, das für das Becken dosiert. Cora lässt den Kopf zwanzig Sekunden laufen, du misst, was herausgekommen ist, und Cora berechnet die echte Rate des Kopfes. Eine Messung gilt für jedes Cora Max und Cora Mobile. Miss jeden Kopf einmal, und noch einmal, nachdem du seinen Schlauch gewechselt hast.</p></aside>
 <aside class="cal cal-warning"><p class="cal-t">Ein DŌS dosiert weiter, wenn sein Behälter leer ist</p><p>Das Gerät hat keinen Füllstandssensor und hört nicht von selbst auf. Leg für jeden Kopf unter <strong>Warnungen</strong> auf der DŌS-Seite eine Nachfüllwarnung fest, damit Cora dich warnt, bevor der Behälter leer läuft. Siehe <a href="#doser-alerts">Dosierpumpen-Warnungen</a>.</p></aside>
+<p>Die Karte <strong>Verbrauch</strong> auf der Seite eines DŌS funktioniert wie die eines ReefDose: <strong>Dosierpumpe für Verbrauch verwenden</strong> ist ein einziger Schalter für den ganzen DŌS, und jeder Kopf hat sein eigenes Produkt unter <strong>Zählt als</strong>. Reef Buddy zählt die Tagesmenge, die für den Kopf programmiert ist, nicht das, was er heute bisher dosiert hat. Ein Kopf mit ausgeschaltetem Zeitplan oder einer, den du für Nachfüllen, Wasserwechsel oder Futter nutzt, zählt nicht mit. Siehe <a href="/de/help/mobile-dosing#consumption">Verbrauch</a>.</p>
 <h3 id="dos-held-head">Wenn ein Kopf vielleicht noch dosiert</h3>
 <p>Nach einer manuellen Dosierung stoppt Cora Max den Kopf und prüft, ob er gestoppt hat. Kann es das nicht bestätigen, sagt das ein roter Hinweis: <em>Cora konnte nicht bestätigen, dass Iod nach einer manuellen Dosierung gestoppt hat, der Kopf dosiert also vielleicht noch. Öffne jetzt Apex Fusion und setze den Kopf wieder auf Auto. Cora versucht weiter, ihn zu stoppen.</em> Dazu bekommst du einmal eine kritische Benachrichtigung, <em>Iod: dosiert vielleicht noch</em>. Öffne Apex Fusion und setze den Kopf wieder auf Auto. Steht er nicht mehr auf Manual On, lösche die Warnung mit der Schaltfläche des Hinweises und bestätige <strong>Warnung für Iod löschen?</strong> Cora versucht dann nicht mehr, ihn zu stoppen, und es wird nichts an den Apex gesendet. Auf dem Handy geht die Anfrage über das Cora Max des Beckens: <em>Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.</em></p>
 <p>Außerhalb des Netzwerks des Apex laufen <strong>Füllen</strong> und <strong>Pausieren</strong> oder <strong>Fortsetzen</strong> ebenfalls über das Cora Max des Beckens, und Cora liest das Ergebnis zurück. Daneben steht <em>Cora Max hat zuletzt um 14:05 geantwortet.</em> Ist das lange her, kommt dazu <em>Es antwortet vielleicht gerade nicht, deshalb könnte eine jetzt gesendete Änderung warten oder abgebrochen werden.</em></p>
@@ -265,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Was passiert, nachdem du etwas geändert hast</h2>
 <p>Jede Änderung wird unter <a href="/de/help/mobile-activity">Aktivität</a> festgehalten, mit der Oberfläche, von der sie kam. Nimmt ein Gerät eine Änderung nicht an, wird auch das dort festgehalten.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-connections"><span>Zurück</span><b>Deine Ausrüstung verbinden</b></a><a class="pn-n" href="/de/help/mobile-schedules"><span>Weiter</span><b>Ausrüstung planen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.380 und Cora Mobile 1.4.52. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-12-06.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -656,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=aeaacddcbd').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem
 description: Otwórz stronę urządzenia, żeby zobaczyć jego stan na żywo i przełączać gniazda, pompy, głowice dozujące i testery, marka po marce.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora nie zadozuje ręcznie z głowicy, dopóki nie zostanie zmierzona. **Zmierz,
 :::warning DŌS dozuje dalej, gdy pojemnik jest pusty
 Urządzenie nie ma czujnika poziomu i samo się nie zatrzyma. Ustaw alert uzupełnienia dla każdej głowicy w **Alerty** na stronie DŌS, żeby Cora ostrzegła Cię, zanim pojemnik wyschnie. Zobacz [Alerty dozownika](#doser-alerts).
 :::
+
+Sekcja **Zużycie** na stronie DŌS działa jak w ReefDose: **Użyj dozownika do śledzenia zużycia** to jeden przełącznik dla całego DŌS, a każda głowica ma własny produkt w **Liczy się jako**. Reef Buddy liczy dzienną objętość zaprogramowaną dla głowicy, a nie to, co podała dziś do tej pory. Głowica z wyłączonym harmonogramem albo używana do dolewki, podmian wody lub karmienia nie jest liczona. Zobacz [Zużycie](/help/mobile-dosing#consumption).
 
 ### Gdy głowica może nadal dozować {#dos-held-head}
 
@@ -209,6 +211,7 @@ Pompa Bluetooth musi być w zasięgu telefonu, żeby uruchomić karmienie, a pom
 ### Praca w przeciwfazie do innej pompy {#jecod-anti-sync}
 
 W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zapisz w pompie**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
+
 
 ## AquaWiz {#aquawiz}
 

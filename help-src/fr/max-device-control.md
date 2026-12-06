@@ -2,7 +2,7 @@
 title: Contrôler l’équipement depuis Cora Max
 description: Les pages d’appareils sur Cora Max pour Neptune Apex, Trident et DŌS, Red Sea ReefBeat, Jecod et AquaWiz, marque par marque.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Après une dose manuelle, une tête que vous aviez mise sur Off dans Apex Fusion
 
 Un DŌS n’a pas de capteur de niveau et continue de doser depuis un réservoir vide. Réglez une alerte de réapprovisionnement avec **Paramètres d’alerte** sur la page du DŌS. Plus de détails dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
+Le bouton **Consommation** en haut de la page du DŌS ouvre **Utiliser ce doseur pour le suivi de consommation**, un seul interrupteur pour tout le DŌS, et le produit **Compte comme** de chaque tête, comme sur votre téléphone. Voir [Consommation](/help/mobile-dosing#consumption).
+
 ### Quand une tête dose peut-être encore {#dos-held-head}
 
 Après un dosage manuel, Cora Max arrête la tête et vérifie qu’elle s’est arrêtée. S’il ne peut pas le confirmer, une bannière rouge le dit : *Cora n’a pas pu confirmer l’arrêt de Iode après un dosage manuel : la tête dose peut-être encore. Ouvrez Apex Fusion maintenant et remettez la tête sur Auto. Cora continue d’essayer de l’arrêter.* Vous recevez aussi une seule notification critique, *Iode : dose peut-être encore*, et votre téléphone affiche la même bannière. Ouvrez Apex Fusion et remettez la tête sur Auto. Quand elle n’est plus sur Manual On, effacez l’avertissement avec le bouton de la bannière et confirmez **Effacer l’avertissement pour Iode ?** Cora cesse alors d’essayer, et rien n’est envoyé à l’Apex.
@@ -76,6 +78,8 @@ Vous pouvez associer une paire de changement d’eau (entrée d’eau salée neu
 ## Red Sea ReefBeat {#red-sea}
 
 Chaque appareil Red Sea a une page adaptée à ce qu’il fait : têtes et réservoirs ReefDose, réservoir ReefATO+, jours de rouleau ReefMat et vitesses de pompe ReefRun. Les alertes de consommables des têtes ReefDose, du réservoir ReefATO+ et du rouleau ReefMat se règlent avec **Paramètres d’alerte** sur la page de l’appareil.
+
+Sur la page d'un ReefDose, vous pouvez aussi régler ici **Utiliser ce doseur pour le suivi de consommation** et le produit **Compte comme** de chaque tête, comme sur votre téléphone. Cora Max liste les produits intégrés ; un produit personnalisé créé sur votre téléphone s'affiche comme **Produit personnalisé**. Voir [Consommation](/help/mobile-dosing#consumption).
 
 Si un appareil Red Sea s’arrête de lui-même, sa page vous dit ce qui ne va pas et place la solution juste à côté. C’est **Reprendre**, **Effacer l’urgence**, **Capteur nettoyé**, **J’ai déjà chargé un nouveau rouleau**, ou **Réinitialiser** pour une tête de dosage.
 
@@ -113,6 +117,7 @@ Vous pouvez écrire les programmes journaliers des pompes Jecod au mur comme sur
 ### Faire tourner en opposition à une autre pompe {#jecod-anti-sync}
 
 Dans l’éditeur de programme, **Anti-sync depuis** charge la journée d’une autre pompe Jecod du même aquarium dans l’éditeur de cette pompe, avec chaque vitesse inversée : 30 % là-bas devient 70 % ici. Les périodes d’arrêt et de nourrissage restent telles quelles. Choisissez l’autre pompe dans **En opposition avec quelle pompe ?** Rien n’est envoyé à cette pompe avant que vous touchiez **Enregistrer sur la pompe**. Si aucune autre pompe Jecod de l’aquarium n’a de programme, Cora dit *Aucune autre pompe Jecod de ce bac n’a de programme à inverser.*
+
 
 ## AquaWiz {#aquawiz}
 

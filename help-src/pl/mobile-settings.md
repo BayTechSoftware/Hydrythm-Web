@@ -81,7 +81,7 @@ Jeśli nagle wszystko pokazuje się w języku, którego się nie spodziewasz, kt
 - Na iPhonie to Sieć lokalna i Bluetooth. Bez dostępu do sieci lokalnej wyszukiwanie sprzętu w Twojej sieci Wi-Fi nic nie znajdzie i nie zobaczysz błędu. iPhone pyta tylko raz, więc tędy włączysz to ponownie.
 - Na Androidzie to Bluetooth i lokalizacja.
 
-## Cora Assistant
+## Cora Assistant {#cora-assistant}
 
 Otwierasz to wierszem **Cora Assistant** w grupie **Cora** wyżej.
 

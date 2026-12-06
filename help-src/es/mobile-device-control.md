@@ -2,7 +2,7 @@
 title: Controlar tus equipos
 description: Abre la página de un dispositivo para ver su estado en directo y manejar tomas, bombas, cabezales de dosificación y analizadores, marca a marca.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 13
 group: Equipment
 twin: max-device-control
@@ -86,6 +86,8 @@ Cora no dosifica a mano con un cabezal hasta que el cabezal se haya medido. **Me
 :::warning Un DŌS sigue dosificando con el recipiente vacío
 La unidad no tiene sensor de nivel y no se para sola. Fija una alerta de reposición para cada cabezal en **Alertas** en la página del DŌS, para que Cora te avise antes de que el recipiente se vacíe. Consulta [Alertas de dosificadoras](#doser-alerts).
 :::
+
+La tarjeta **Consumo** de la página de un DŌS funciona como la de un ReefDose: **Usar la dosificadora para el consumo** es un solo interruptor para todo el DŌS, y cada cabezal tiene su propio producto en **Cuenta como**. Reef Buddy cuenta el volumen diario programado para el cabezal, no lo que ya ha dosificado hoy. No se cuenta un cabezal con el horario apagado ni uno que uses para la reposición, los cambios de agua o la comida. Consulta [Consumo](/help/mobile-dosing#consumption).
 
 ### Si un cabezal podría seguir dosificando {#dos-held-head}
 
@@ -209,6 +211,7 @@ Una bomba Bluetooth tiene que estar al alcance de tu teléfono para empezar una 
 ### Funcionar en oposición a otra bomba {#jecod-anti-sync}
 
 En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Guardar en la bomba**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
+
 
 ## AquaWiz {#aquawiz}
 

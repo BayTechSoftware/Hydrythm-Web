@@ -2,7 +2,7 @@
 title: Produits de dosage et calculateur de dose
 description: Vérifiez la concentration de vos produits d’alcalinité, de calcium et de magnésium, ajoutez les vôtres et utilisez le calculateur de dose pour savoir combien ajouter.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ Le calculateur calcule la quantité de produit nécessaire pour amener un param�
 1. Sur le tableau de bord, touchez le widget du paramètre pour l’ouvrir.
 2. Touchez l’icône de calculatrice en haut. Un point dessus veut dire que la mesure est sous la cible.
 3. Vérifiez les chiffres que Cora a remplis :
-   - Actuel est votre dernière mesure. Mettez-la à jour si vous venez de tester.
+   - Actuel est votre dernière mesure si elle a moins d’un jour, avec son âge sous le champ. Une mesure plus ancienne n’est pas remplie : testez et saisissez la valeur du jour.
    - Cible est le milieu de votre plage d’alerte pour ce paramètre, ou la plage récifale habituelle si vous n’en avez pas réglé.
    - **Volume d’eau net (L)** vaut 90 % du volume de votre aquarium, pour tenir compte des pierres et du sable. Changez-le si vous connaissez le vrai chiffre.
 4. Choisissez le **Produit**. Vos propres produits du profil de l’aquarium viennent en premier, puis les préréglages des marques. Vous pouvez aussi saisir une **Concentration personnalisée**.
@@ -62,6 +62,9 @@ Le volume compte ici. S’il est faux de 20 %, les doses sont fausses de 20 % au
 ## Consommation {#consumption}
 
 Quand Cora voit à la fois vos doses et vos mesures, il peut calculer ce que votre aquarium consomme et vous prévenir quand cela change.
+
+Votre doseur peut aussi compter. Sur la page d'un ReefDose, activez **Utiliser ce doseur pour le suivi de consommation** et réglez **Compte comme** pour chaque tête : touchez **Sélectionner un produit…** et choisissez le produit que contient cette tête. Reef Buddy utilise alors le volume quotidien que le doseur est programmé pour doser, au lieu de votre estimation d'après le programme de dosage, tout comme les conseils de dosage ICP et l'Assistant. Une tête arrêtée est écartée ; une tête en pause jusqu'à minuit compte toujours. Le [calculateur de dose](/help/mobile-dosing#the-dose-calculator) s'ouvre aussi sur le produit d'une tête qui dose le paramètre, même avec l'interrupteur désactivé.
+
 
 Quand la consommation change, regardez de plus près avant de conclure. Une hausse de la consommation d’alcalinité vient souvent de la croissance, mais un mouvement brusque dans un sens ou dans l’autre peut aussi venir d’une dose manquée, d’une erreur de test, d’une précipitation, d’un changement d’eau ou d’une modification de l’équipement. Regardez ce qui a changé d’autre autour de cette date.
 

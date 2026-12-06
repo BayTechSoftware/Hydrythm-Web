@@ -81,7 +81,7 @@ Erscheint plötzlich alles in einer Sprache, mit der du nicht gerechnet hast, ha
 - Auf dem iPhone sind das Lokales Netzwerk und Bluetooth. Ohne Zugriff auf das lokale Netzwerk findet eine Suche nach Ausrüstung in deinem WLAN nichts, und du siehst keinen Fehler. Das iPhone fragt nur einmal, so schaltest du es also wieder ein.
 - Auf Android sind das Bluetooth und Standort.
 
-## Cora Assistant
+## Cora Assistant {#cora-assistant}
 
 Du öffnest das über die Zeile **Cora Assistant** unter **Cora** weiter oben.
 

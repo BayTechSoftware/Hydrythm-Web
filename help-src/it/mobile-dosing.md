@@ -2,7 +2,7 @@
 title: Prodotti di dosaggio e calcolatore di dosaggio
 description: Controlla la concentrazione dei tuoi prodotti per alcalinità, calcio e magnesio, aggiungi i tuoi e usa il calcolatore di dosaggio per sapere quanto aggiungere.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ Il calcolatore calcola quanto prodotto serve per portare un parametro al suo val
 1. Sulla dashboard, tocca il widget del parametro per aprirlo.
 2. Tocca l'icona del calcolatore in alto. Un puntino sull'icona significa che la lettura è sotto l'obiettivo.
 3. Controlla i numeri che Cora ha inserito:
-   - Il valore attuale è la tua lettura più recente. Aggiornalo se hai appena fatto un test.
+   - Il valore attuale è la tua lettura più recente se ha meno di un giorno, con la sua età sotto il campo. Una lettura più vecchia non viene inserita: fai il test e inserisci il valore di oggi.
    - L'obiettivo è il centro del tuo intervallo di avviso per quel parametro, oppure l'intervallo tipico da reef se non ne hai impostato uno.
    - **Volume d'acqua netto (L)** è il 90% del volume della vasca, per tenere conto di rocce e sabbia. Cambialo se conosci il valore reale.
 4. Scegli il **Prodotto**. Prima vengono i tuoi prodotti dal profilo della vasca, poi i preset delle marche. Puoi anche inserire una **Concentrazione personalizzata**.
@@ -62,6 +62,9 @@ Qui conta il volume. Se è sbagliato del 20%, anche le dosi sono sbagliate del 2
 ## Consumi {#consumption}
 
 Quando Cora vede sia i tuoi dosaggi sia le tue letture, può calcolare quanto consuma la vasca e dirti quando il consumo cambia.
+
+Anche la tua pompa dosometrica può contare. Nella pagina di un ReefDose, attiva **Usa la pompa dosometrica per il consumo** e imposta **Conta come** per ogni testina: tocca **Seleziona prodotto…** e scegli il prodotto che contiene quella testina. Reef Buddy usa allora il volume giornaliero che la pompa è programmata per dosare, al posto della stima dal tuo programma di dosaggio, e lo stesso fanno il consiglio di dosaggio ICP e l'Assistant. Una testina ferma viene esclusa; una testina in pausa fino a mezzanotte conta ancora. Anche il [calcolatore di dosaggio](/help/mobile-dosing#the-dose-calculator) si apre sul prodotto di una testina che dosa il parametro, anche con l'interruttore spento.
+
 
 Quando il consumo cambia, guarda meglio prima di trarre conclusioni. Un maggiore consumo di alcalinità spesso significa crescita, ma uno spostamento improvviso in un senso o nell'altro può venire anche da una dose saltata, un errore nel test, una precipitazione, un cambio d'acqua o una modifica all'attrezzatura. Controlla cos'altro è cambiato intorno a quella data.
 

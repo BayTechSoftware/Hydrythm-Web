@@ -2,7 +2,7 @@
 title: Cora Max'ten ekipman kontrolü
 description: Cora Max'te Neptune Apex, Trident ve DŌS, Red Sea ReefBeat, Jecod ve AquaWiz için cihaz sayfaları, markaya göre.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Elle bir dozdan sonra, Apex Fusion'da Kapalı'ya ayarladığınız bir kafa Kapa
 
 Bir DŌS'un seviye sensörü yoktur ve boş bir kaptan dozaj yapmaya devam eder. DŌS sayfasındaki **Uyarı ayarları** ile bir dolum uyarısı kurun. Ayrıntılar [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümünde.
 
+DŌS sayfasının üstündeki **Tüketim** düğmesi, tüm DŌS için tek bir anahtar olan **Tüketim için dozaj pompasını kullan** ayarını ve her kafanın **Şu olarak sayılır** ürününü telefonunuzdaki gibi açar. Bkz. [Tüketim](/help/mobile-dosing#consumption).
+
 ### Bir kafa hâlâ dozluyor olabilirse {#dos-held-head}
 
 Elle yapılan bir dozlamadan sonra Cora Max kafayı durdurur ve durduğunu kontrol eder. Bunu doğrulayamazsa kırmızı bir uyarı bunu söyler: *Cora, İyot kafasının manuel dozlamadan sonra durduğunu doğrulayamadı; hâlâ dozluyor olabilir. Apex Fusion'ı hemen açın ve kafayı yeniden Auto konumuna alın. Cora onu durdurmayı denemeye devam ediyor.* Ayrıca bir kez kritik bir bildirim gelir, *İyot: hâlâ dozluyor olabilir*, telefonunuz da aynı uyarıyı gösterir. Apex Fusion'ı açın ve kafayı yeniden Auto konumuna alın. Artık Manual On konumunda değilse, uyarıdaki düğmeyle uyarıyı temizleyin ve **İyot için uyarı silinsin mi?** sorusunu onaylayın. Cora o zaman denemeyi bırakır ve Apex'e hiçbir şey gönderilmez.
@@ -76,6 +78,8 @@ Bir su değişimi çiftini (yeni tuzlu su girişi, eski su çıkışı) **Eşle�
 ## Red Sea ReefBeat {#red-sea}
 
 Her Red Sea ünitesinin yaptığı işe uyan bir sayfası vardır: ReefDose kafaları ve kapları, ReefATO+ deposu, ReefMat rulo günleri ve ReefRun pompa hızları. ReefDose kafaları, ReefATO+ deposu ve ReefMat rulosu için sarf malzemesi uyarıları ünitenin sayfasındaki **Uyarı ayarları** ile kurulur.
+
+Bir ReefDose sayfasında **Tüketim için dozaj pompasını kullan** ve her kafanın **Şu olarak sayılır** ürünü telefonunuzdaki gibi burada da ayarlanabilir. Cora Max yerleşik ürünleri listeler; telefonunuzda oluşturulan özel bir ürün **Özel ürün** olarak görünür. Bkz. [Tüketim](/help/mobile-dosing#consumption).
 
 Bir Red Sea ünitesi kendini durdurursa sayfası neyin yanlış olduğunu söyler ve çözümü hemen yanına koyar. Bu **Sürdür**, **Acil durumu temizle**, **Sensör temizlendi**, **Zaten yeni bir rulo yükledim** ya da bir dozaj kafası için **Sıfırla**'dır.
 
@@ -113,6 +117,7 @@ Jecod pompası günlük zamanlamalarını telefonunuzda olduğu gibi duvardaki e
 ### Başka bir pompanın tersine çalıştırma {#jecod-anti-sync}
 
 Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Pompaya kaydet**'e dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
+
 
 ## AquaWiz {#aquawiz}
 

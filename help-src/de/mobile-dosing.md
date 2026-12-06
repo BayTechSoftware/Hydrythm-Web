@@ -2,7 +2,7 @@
 title: Dosierprodukte und Dosierrechner
 description: Die Stärke deiner Alkalinitäts-, Calcium- und Magnesiumprodukte prüfen, eigene hinzufügen und mit dem Dosierrechner ausrechnen, wie viel du zugeben musst.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 28
 group: Records
 ---
@@ -42,7 +42,7 @@ Der Rechner berechnet, wie viel Produkt nötig ist, um einen Wasserwert auf sein
 1. Tippe auf dem Dashboard auf das Widget des Wasserwerts, um ihn zu öffnen.
 2. Tippe oben auf das Rechnersymbol. Ein Punkt daran heißt, dass der Messwert unter dem Ziel liegt.
 3. Prüf die Zahlen, die Cora eingetragen hat:
-   - Der aktuelle Wert ist dein neuester Messwert. Aktualisiere ihn, wenn du gerade getestet hast.
+   - Der aktuelle Wert ist dein neuester Messwert, wenn er jünger als ein Tag ist; sein Alter steht unter dem Feld. Ein älterer Messwert wird nicht eingetragen: Teste und trag den heutigen Wert ein.
    - Das Ziel ist die Mitte deines Warnbereichs für diesen Wasserwert oder der übliche Riffbereich, wenn du keinen festgelegt hast.
    - **Nettowasservolumen (l)** sind 90 % deines Beckenvolumens, um Gestein und Sand zu berücksichtigen. Ändere es, wenn du die echte Zahl kennst.
 4. Wähl das **Produkt**. Deine eigenen Produkte aus dem Beckenprofil kommen zuerst, dann Vorgaben der Marken. Du kannst auch eine **Eigene Stärke** eingeben.
@@ -62,6 +62,9 @@ Das Volumen ist hier wichtig. Liegt es um 20 % daneben, liegen auch die Dosierun
 ## Verbrauch {#consumption}
 
 Sobald Cora sowohl deine Dosierungen als auch deine Messwerte sieht, kann es ausrechnen, was dein Becken verbraucht, und dir sagen, wenn sich das ändert.
+
+Deine Dosierpumpe kann auch mitzählen. Schalte auf der Seite eines ReefDose **Dosierpumpe für Verbrauch verwenden** ein und lege für jeden Kopf **Zählt als** fest: Tippe auf **Produkt auswählen …** und wähle das Produkt, das dieser Kopf enthält. Reef Buddy nutzt dann die Tagesmenge, die die Dosierpumpe zu dosieren programmiert ist, statt deiner Schätzung aus dem Dosierplan, ebenso die ICP-Dosierempfehlung und der Assistent. Ein gestoppter Kopf wird nicht berücksichtigt; ein bis Mitternacht pausierter Kopf zählt weiterhin. Der [Dosierrechner](/help/mobile-dosing#the-dose-calculator) öffnet sich außerdem auf dem Produkt eines Kopfes, der den Messwert dosiert, auch bei ausgeschaltetem Schalter.
+
 
 Ändert sich der Bedarf, schau genauer hin, bevor du Schlüsse ziehst. Steigender Alkalinitätsbedarf heißt oft Wachstum, aber eine plötzliche Änderung in die eine oder andere Richtung kann auch von einer verpassten Dosierung, einem Testfehler, einer Ausfällung, einem Wasserwechsel oder einer Änderung an der Technik kommen. Prüf, was sich um dieses Datum herum noch geändert hat.
 

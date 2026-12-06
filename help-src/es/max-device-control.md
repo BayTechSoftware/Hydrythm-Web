@@ -2,7 +2,7 @@
 title: Controlar equipos desde Cora Max
 description: Las páginas de dispositivo en Cora Max para Neptune Apex, Trident y DŌS, Red Sea ReefBeat, Jecod y AquaWiz, marca a marca.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-06
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -59,6 +59,8 @@ Después de una dosis manual, un cabezal que tenías en Off en Apex Fusion se qu
 
 Un DŌS no tiene sensor de nivel y sigue dosificando con el recipiente vacío. Fija una alerta de reposición con **Configuración de alertas** en la página del DŌS. Más información en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
 
+El botón **Consumo** de la parte superior de la página del DŌS abre **Usar la dosificadora para el consumo**, un solo interruptor para todo el DŌS, y el producto **Cuenta como** de cada cabezal, igual que en tu teléfono. Consulta [Consumo](/help/mobile-dosing#consumption).
+
 ### Si un cabezal podría seguir dosificando {#dos-held-head}
 
 Tras una dosis manual, Cora Max detiene el cabezal y comprueba que se haya detenido. Si no puede confirmarlo, un aviso rojo lo dice: *Cora no pudo confirmar que Yodo se detuviera tras una dosis manual, así que puede que siga dosificando. Abre Apex Fusion ahora y vuelve a poner el cabezal en Auto. Cora sigue intentando detenerlo.* También recibes una sola notificación crítica, *Yodo: puede que siga dosificando*, y tu teléfono muestra el mismo aviso. Abre Apex Fusion y vuelve a poner el cabezal en Auto. Cuando ya no esté en Manual On, borra el aviso con el botón del aviso y confirma **¿Borrar el aviso de Yodo?** Cora deja entonces de intentarlo, y no se envía nada al Apex.
@@ -76,6 +78,8 @@ Puedes vincular una pareja de cambio de agua (entrada de agua salada nueva, sali
 ## Red Sea ReefBeat {#red-sea}
 
 Cada unidad Red Sea tiene una página adaptada a lo que hace: los cabezales y recipientes de ReefDose, el depósito de ReefATO+, los días de rollo de ReefMat y las velocidades de las bombas ReefRun. Las alertas de suministro de los cabezales ReefDose, el depósito de ReefATO+ y el rollo de ReefMat se fijan con **Configuración de alertas** en la página de la unidad.
+
+En la página de un ReefDose también puedes fijar aquí **Usar la dosificadora para el consumo** y el producto **Cuenta como** de cada cabezal, igual que en tu teléfono. Cora Max lista los productos integrados; un producto personalizado creado en tu teléfono aparece como **Producto personalizado**. Consulta [Consumo](/help/mobile-dosing#consumption).
 
 Si una unidad Red Sea se detiene sola, su página te dice qué pasa y pone la solución justo al lado. Es **Reanudar**, **Borrar emergencia**, **Sensor limpiado**, **Ya cargué un rollo nuevo** o **Restablecer** para un cabezal de dosificación.
 
@@ -113,6 +117,7 @@ Puedes crear horarios diarios de bombas Jecod en la pantalla de pared igual que 
 ### Funcionar en oposición a otra bomba {#jecod-anti-sync}
 
 En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Guardar en la bomba**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
+
 
 ## AquaWiz {#aquawiz}
 

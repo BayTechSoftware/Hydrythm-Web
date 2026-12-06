@@ -81,7 +81,7 @@ If everything suddenly shows up in a language you didn't expect, someone changed
 - On iPhone, it's Local Network and Bluetooth. Without Local Network access, a search for equipment on your Wi-Fi finds nothing, and you won't see an error. iPhone only asks once, so this is how you turn it back on.
 - On Android, it's Bluetooth and location.
 
-## Cora Assistant
+## Cora Assistant {#cora-assistant}
 
 You open this from the **Cora Assistant** row under **Cora**, further up.
 
