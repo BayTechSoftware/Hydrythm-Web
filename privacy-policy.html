@@ -59,7 +59,7 @@
     <div class="wrap">
       <span class="eyebrow">Legal</span>
       <h1>Privacy Policy</h1>
-      <p class="date">Effective date: November 1, 2026</p>
+      <p class="date">Effective date: December 14, 2026</p>
     </div>
   </section>
 
@@ -134,6 +134,7 @@
       <p>When you create journal entries:</p>
       <ul>
         <li>Entry text, date, tags, and associated parameters are stored in Cora Cloud</li>
+        <li>Photos you attach to an entry are stored in Cora Cloud under your user account</li>
         <li>Journal data may be processed by the Cora Assistant when generating AI-powered correlations and health reports</li>
       </ul>
 
@@ -185,6 +186,7 @@
         <li>Neptune Apex credentials and IP address</li>
         <li>Passwords of the cameras you added (Section 1.19)</li>
         <li>Device connection history and cached data</li>
+        <li>Cora Library cards and photos you have opened (Section 1.21)</li>
         <li>App configuration and preferences</li>
       </ul>
       <p>This local data is not transmitted to our servers unless explicitly stated otherwise in this policy.</p>
@@ -215,6 +217,27 @@
         <li>Removing a camera deletes its stored password, its last picture and its viewing record</li>
       </ul>
 
+      <h3>1.20 Fish Identification (Advanced and Expert plans, Beta)</h3>
+      <p>Fish identification suggests which fish in the Cora Library a photo may show. It is available on the Advanced and Expert plans and is in Beta. When you use it:</p>
+      <ul>
+        <li>You take a photo or choose one from your phone. The app makes a smaller copy (about 1024 pixels on the longest side) and removes the photo&rsquo;s location and other metadata before sending it</li>
+        <li>The smaller copy is sent over a secure connection to Cora Cloud, which passes it to our AI processing provider, OpenAI, to compare it with the fish in the Cora Library. Nothing is sent until you have accepted the AI data-sharing disclosure described in Section 4</li>
+        <li>Cora does not store or log the photo. It exists in Cora Cloud only while your request is answered. The app deletes its own working copy as soon as the result arrives. A photo you chose from your phone stays in your photo library; Cora does not change or delete it</li>
+        <li>OpenAI processes the photo only to produce the result and does not use it to train its models. Under its terms for business customers it may keep the data for a limited time (up to 30 days) to detect abuse, and then deletes it</li>
+        <li>To apply the daily limit of your plan and to know our costs, Cora Cloud records that you used fish identification, when, and how much processing it took. This record contains no photo and no result, and is deleted after 180 days or when you delete your account</li>
+        <li>Results are possible matches, never a certain answer. Every result is a Cora Library card</li>
+        <li>Please photograph only the fish. If a photo shows people or anything personal, it is sent like any other photo</li>
+      </ul>
+      <p>Fish identification uses your phone&rsquo;s camera or photo library. It is separate from the cameras you add to Cora (Section 1.19): pictures from those cameras are not used for fish identification.</p>
+
+      <h3>1.21 Cora Library</h3>
+      <p>The Cora Library is free. Its species cards and photos are downloaded from Cora Cloud while you are signed in, and the app keeps a copy on your phone so cards open quickly and offline. Opening the Library sends nothing about you beyond what any signed-in request to Cora Cloud carries.</p>
+      <ul>
+        <li>Some Library photos are by other photographers and are used under their licences (public domain, CC0, CC BY or CC BY-SA). Each card shows the photographer&rsquo;s credit and licence</li>
+        <li>Cards list their sources with links to outside websites. A link opens the outside website, which receives the information any browser sends (such as your IP address) and handles it under its own privacy policy. Cora does not control outside websites</li>
+        <li>The cached cards and photos stay on your phone until you clear the app&rsquo;s data or uninstall the app</li>
+      </ul>
+
       <h2>2. How We Use Your Information</h2>
       <p>We use your information to:</p>
       <ul>
@@ -222,6 +245,8 @@
         <li>Authenticate your identity and secure your account</li>
         <li>Store and display your tank data, parameters, livestock, and journal entries</li>
         <li>Generate AI-powered analysis, health reports, and assistant responses through the Cora Assistant</li>
+        <li>Suggest which Cora Library fish a photo you send may show, if you use fish identification</li>
+        <li>Show you Cora Library cards and photos</li>
         <li>Deliver push notifications for maintenance reminders and parameter alerts</li>
         <li>Manage your subscription and the features your plan includes</li>
         <li>Communicate with your Cora devices and Neptune Apex controller</li>
@@ -232,7 +257,7 @@
 
       <h2>3. Service Providers</h2>
       <p>Cora Cloud and the Cora Assistant are operated on secure, industry-leading third-party cloud infrastructure and AI processing providers. These providers act as our sub-processors under data-processing agreements and are bound by confidentiality and security obligations that provide the same or equal protection for your data as described in this policy. They process data only as necessary to deliver Cora features on our behalf.</p>
-      <p><strong>AI processing provider: OpenAI.</strong> The Cora Assistant is powered by <strong>OpenAI</strong>. When you use the assistant (text chat, voice conversation, health reports or ICP analysis), your question or voice message, together with the tank parameters and readings, livestock list, journal entries and connected-device information needed to answer it, is transmitted to OpenAI, which generates the reply and returns it to us. OpenAI processes this data solely to produce your response. Its handling of data submitted through its API is described in the <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a> and the <a href="https://openai.com/enterprise-privacy/">OpenAI enterprise privacy commitments</a>. No data is sent to OpenAI until you have accepted the in-app data-sharing disclosure described in Section 4; if you decline, the assistant is not used and nothing is transmitted.</p>
+      <p><strong>AI processing provider: OpenAI.</strong> The Cora Assistant is powered by <strong>OpenAI</strong>. When you use the assistant (text chat, voice conversation, health reports or ICP analysis), your question or voice message, together with the tank parameters and readings, livestock list, journal entries and connected-device information needed to answer it, is transmitted to OpenAI, which generates the reply and returns it to us. When you use fish identification, the photo you send is transmitted to OpenAI, without your tank data (Section 1.20). OpenAI processes this data solely to produce your response. Its handling of data submitted through its API is described in the <a href="https://openai.com/policies/privacy-policy/">OpenAI Privacy Policy</a> and the <a href="https://openai.com/enterprise-privacy/">OpenAI enterprise privacy commitments</a>. No data is sent to OpenAI until you have accepted the in-app data-sharing disclosure described in Section 4; if you decline, the assistant and fish identification are not used and nothing is transmitted.</p>
       <p><strong>Email provider.</strong> Results emailed to icp@in.coraiq.tech are received by our email provider, which passes the attached reports to Cora Cloud. We keep the attached PDFs and a minimal technical record of each message, not its text, subject or addresses.</p>
       <p><strong>Subscription management provider.</strong> Receives your account identifier and the store&rsquo;s purchase records for your subscription, and processes them only to tell Cora Cloud which plan is active (Section 1.18).</p>
       <p><strong>Where your data is processed.</strong> Cora Cloud, our AI processing provider, our email provider and our subscription management provider process data in the United States. When personal data is transferred from the European Economic Area, the United Kingdom or Switzerland, we rely on the safeguards the law provides, such as the European Commission&rsquo;s Standard Contractual Clauses or an adequacy decision, including the EU-U.S. Data Privacy Framework where the recipient is certified.</p>
@@ -243,8 +268,8 @@
       </ul>
 
       <h2>4. Data Consent</h2>
-      <p>We ask for your permission before any of your data is sent for AI processing. The first time you use the Cora Assistant, the app presents an in-app disclosure that states what data will be sent and who it is sent to, and requires you to tap &ldquo;Agree &amp; Continue&rdquo; before anything is transmitted. If you decline, nothing is sent.</p>
-      <p>You can turn consent off at any time from the data consent toggle in Settings. While consent is on, the Cora Assistant may use your saved tank history, parameter data, livestock, journal entries and connected-device information to provide personalized guidance. While it is off, no assistant request is sent and none of your data is transmitted for AI processing.</p>
+      <p>We ask for your permission before any of your data is sent for AI processing. The first time you use the Cora Assistant or fish identification, the app presents an in-app disclosure that states what data will be sent and who it is sent to, and requires you to tap &ldquo;Agree &amp; Continue&rdquo; before anything is transmitted. If you decline, nothing is sent.</p>
+      <p>You can turn consent off at any time from the data consent toggle in Settings. While consent is on, the Cora Assistant may use your saved tank history, parameter data, livestock, journal entries and connected-device information to provide personalized guidance, and fish identification sends the photos you choose to identify. While it is off, no assistant request or fish photo is sent and none of your data is transmitted for AI processing.</p>
 
       <h2>5. Data Sharing</h2>
       <p>We do not sell, rent, or trade your personal information. Your data may be shared with third parties only in the following circumstances:</p>
@@ -265,6 +290,7 @@
         <li>Crash reports are deleted after 90 days</li>
         <li>Camera pictures are not kept: one picture per camera is overwritten while you watch and deleted when you stop watching (Section 1.19). A stored camera password is kept until you remove the camera, the tank or your account</li>
         <li>Skimmer Watch keeps the latest cup picture, 24 hours of fill readings and one empty-cup picture per camera until you remove the camera, the tank or your account (Section 1.19)</li>
+        <li>Fish identification photos are not kept by Cora (Section 1.20). The record that you used fish identification, which contains no photo, is deleted after 180 days or with your account</li>
         <li>Our record of your subscription status is deleted with your account. We keep only your account identifier and the subscription identifiers linked to it, for 120 days, so that we can delete your customer record at our subscription management provider. That customer record is kept for 120 days after your account is deleted, so that a refund or payment dispute made through the store can still be processed, and is then deleted. The purchase records held by the App Store and Google Play are kept under their own rules for billing, refunds and tax</li>
         <li>Local data remains on your device until you uninstall the app or clear app data</li>
         <li>Notification tokens are retained as long as your account is active</li>
@@ -306,6 +332,8 @@
         <li><strong>Local network access:</strong> To discover and communicate with Cora devices and Apex controllers on your Wi-Fi network</li>
         <li><strong>Bluetooth:</strong> To discover and provision new Cora devices during setup</li>
         <li><strong>Microphone:</strong> To capture voice audio for the Cora Assistant voice conversation feature</li>
+        <li><strong>Camera:</strong> To take photos for your tank journal and for fish identification</li>
+        <li><strong>Photos:</strong> To choose a photo for your tank journal or for fish identification. Cora reads only the photo you pick</li>
         <li><strong>Notifications:</strong> To deliver device alerts, parameter alerts, and maintenance reminders</li>
         <li><strong>Location (Android only):</strong> Required by Android for Bluetooth scanning; Cora does not track or store your location</li>
       </ul>
