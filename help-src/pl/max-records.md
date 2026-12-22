@@ -2,7 +2,7 @@
 title: Dziennik, obsada i konserwacja
 description: Zapisz test, dodaj wpis w dzienniku, zapisz karmienie i odhacz konserwację na Cora Max, a także co nadal robisz na telefonie.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max pokazuje te same zapisy co telefon, ale nie wszystkie możesz tu zmieni
 | **Konserwacja** | Oznaczanie zadania jako **Gotowe** albo odkładanie go przyciskiem **Odłóż**. Zadania tworzysz i edytujesz na telefonie |
 | **Obsada** | Tylko do odczytu. Dodajesz i edytujesz ją na telefonie |
 
-Wszystkie są w **menu akwarium** (dotknij nazwy akwarium na górnym pasku) i w **Ustawienia → [Twoje akwarium]**. Wszystko, co tu dodasz, od razu pojawi się na telefonie, i odwrotnie.
+Wszystkie są w **menu akwarium** (dotknij nazwy akwarium na górnym pasku) i na stronie akwarium w **Ustawienia → [Twoje akwarium]**. Wszystko, co tu dodasz, od razu pojawi się na telefonie, i odwrotnie.
 
 ## Zapisywanie odczytów {#logging-readings}
 

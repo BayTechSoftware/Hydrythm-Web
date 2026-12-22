@@ -2,7 +2,7 @@
 title: Benachrichtigungen
 description: Wähle, welche Benachrichtigungen dein Handy erreichen, halte die Nächte ruhig, lies unter der Glocke nach, was du verpasst hast, und behebe Zustellprobleme.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 24
 group: Alerts and automation
 ---
@@ -51,7 +51,7 @@ Cora Mobile hat keine Einstellung für Ruhezeiten. Eine Wasserwert-Warnung wird 
 - Verlängere die Abklingzeit einer Regel. Weckt dich eine Warnung immer wieder wegen eines Problems, das du schon kennst, erhöhe ihre **Abklingzeit zwischen Warnungen**. Siehe [Abklingzeiten](/help/mobile-alerts#cooldowns).
 - Wähl, wann Erinnerungen kommen. Jede Wartungsaufgabe hat eine Uhrzeit unter **Erinnere mich um**, und Reef Buddy nutzt deine **Briefing-Zeit** (8:00, außer du änderst sie).
 
-Auf Cora Max dimmt **Nachtdimmung** den Bildschirm über Nacht, und im Bereich Ton & Sprache kannst du **Warnton** und **Gesprochene Warnungen** ausschalten. Diese beiden bleiben aus, bis du sie wieder einschaltest. Siehe [Cora Max-Einstellungen](/help/max-settings).
+Auf Cora Max dimmt **Nachtdimmung** den Bildschirm über Nacht, und im Tab **Ton und Sprache** kannst du **Warnton** und **Gesprochene Warnungen** ausschalten. Diese beiden bleiben aus, bis du sie wieder einschaltest. Siehe [Cora Max-Einstellungen](/help/max-settings).
 
 :::warning Schalte nicht stumm, was du hören willst
 Ein Heizer, der um 3 Uhr morgens nicht mehr abschaltet, ist genau die Warnung, die du willst. Schaltest du dein Handy nachts stumm, lass Cora im Fokus oder bei Nicht stören durch, damit dich eine solche Warnung trotzdem erreicht.

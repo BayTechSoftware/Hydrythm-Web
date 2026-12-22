@@ -1,8 +1,8 @@
 ---
 title: Cora Max ana ekranı
-description: Cora Max'te üst çubuğun, durum etiketinin, uyarı etiketlerinin, akvaryum menüsünün ve panonun ne anlama geldiği; akvaryumlar arasında geçiş ve Prizler ve Besleme'yi açma.
+description: Cora Max'te üst çubuğun, durum etiketinin, uyarı etiketlerinin, akvaryum menüsünün ve panonun ne anlama geldiği; akvaryumlar arasında geçiş ve Besleme ve prizler'i açma.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -21,7 +21,7 @@ Soldan sağa:
 1. **Izgara simgesi**, bu ekranın gösterdiği tüm akvaryumların genel görünümü olan [Reef Room](/help/max-reef-room)'u açar.
 2. Küçük bir okla birlikte **akvaryum adı**. Baktığınız akvaryumun tüm ekranlarını içeren **akvaryum menüsünü** açmak için dokunun. Tam liste aşağıda.
 3. **Uyarı etiketleri** şu anda dikkat gerektiren şeyleri gösterir: aralık dışındaki ölçümler, cihaz arızaları, kaçırılan dozlar ya da azalan sarf malzemeleri. O uyarıyı yeniden ekranın ortasına getirmek için bir etikete dokunun. Sığandan fazlası varsa **+2** (ya da kaç tane varsa) görürsünüz. Tüm etkin alarmları görmek için ona dokunun.
-4. **Saat**. Onu **Ayarlar → Cora Max Ayarları** içindeki **Saati göster** ile gizleyebilirsiniz.
+4. **Saat**. Onu **Ayarlar → Bu ekran → Ekran** içindeki **Saati göster** ile gizleyebilirsiniz.
 5. **Durum etiketi**, bu ekranın şu anda ne yaptığını gösterir. Yeşil her şeyin yolunda, mavi meşgul, turuncu bakılması gereken bir şey, kırmızı bir arıza olduğu anlamına gelir. Tüm durumlar aşağıda listelenir.
 6. **Pil ve Wi-Fi**.
 7. **Cihazlar simgesi**, bu akvaryuma göre süzülmüş **Cihazlar**'ı açar. Cihazı olmayan bir akvaryumda görünmez.
@@ -42,10 +42,11 @@ Cora Assistant simgesine dokunmak canlı bir sesli oturum başlatır. Ayarları 
 | **Apex yoklanıyor**, **Ses etkin** | Şu anda bir işle meşgul (mavi) |
 | **Yoklama kapalı** | Bu akvaryum için toplama kapalı. Cora Mobile'da yeniden açabilirsiniz |
 | **Güncelleniyor** | Bir güncelleme yüklenirken toplama duraklatıldı |
+| **Bağlanıyor** | Cora Max yeni açıldı ve henüz Cora Cloud'a ulaşmadı (turuncu). Bunu en fazla 90 saniye gösterir, hâlâ bağlantı yoksa **Çevrimdışı** yazar |
 | **Eski** | Ölçümler gelmeyi bıraktı. Ekran aldığı son ölçümleri gösterir |
 | **Apex tekrar deneme 12 s** | Apex'iniz yanıt vermedi. Geri sayım bitince Cora Max yeniden dener |
 | **Bulut eşitleme başarısız** | Apex'iniz yanıt verdi ama ölçümleri Cora Cloud'a kaydedilemedi, bu yüzden pano geride kalıyor. Cora Max denemeye devam eder |
-| **Bulut kaydı reddedildi** | Cora Cloud bu ekranın bazı verilerini kaydetmeyi reddediyor. Akvaryumunuzda ya da Cora Max'te bir sorun yok ve bu ekranda değiştirilmesi gereken bir şey yok. Çözüm bir Cora Cloud güncellemesidir. **Ayarlar → Cora Max Ayarları**'nı açın ve **Durum** bölümüne kaydırın, orada **Bulut kaydı** satırı hangi verilerin etkilendiğini söyler. Sonra [destekle iletişime geçin](/support.html) |
+| **Bulut kaydı reddedildi** | Cora Cloud bu ekranın bazı verilerini kaydetmeyi reddediyor. Akvaryumunuzda ya da Cora Max'te bir sorun yok ve bu ekranda değiştirilmesi gereken bir şey yok. Çözüm bir Cora Cloud güncellemesidir. **Ayarlar → Bu ekran → Durum**'u açın, orada **Bulut kaydı** satırı hangi verilerin etkilendiğini söyler. Sonra [destekle iletişime geçin](/support.html) |
 | **Çevrimdışı** | Bağlantı yok. Ekran aldığı son veriyi gösterir |
 | **Çevrimdışı, 30 s içinde tekrar denenecek** | Ağınız çalışıyor ama Cora Cloud'a yaklaşık 15 saniyedir ulaşılamıyor. Cora Max kendiliğinden yeniden bağlanır ve geri sayım bir sonraki denemenin ne zaman olacağını gösterir |
 | **Ana Cora çevrimdışı** | Bu ekran bu akvaryum için ikinci bir Cora Max ve **Birincil Cora Max** (bu akvaryumun ekipmanını okumak için sabitlenen) çevrimdışı oldu. Bu ekran, birincil geri gelene ya da siz başka bir Birincil Cora Max seçene kadar elindeki son veriyi göstermeye devam eder. Ayrıntılar [Birden fazla Cora cihazı](/help/mobile-multi-device) sayfasında |
@@ -73,45 +74,45 @@ Bir şey çalışırken üst çubukta **Şu an çalışıyor** etiketi görünü
 
 ### Animasyonlar {#animations}
 
-Ekranın ne kadar hareket edeceği bir ayardır. **Ayarlar → Cora Max Ayarları**'nı açın ve **EKRAN** altında **Animasyonlar** için **Otomatik**, **Tam**, **Azaltılmış** ya da **Kapalı**'yı seçin. Ayarlanmamış bir Cora Max **Kapalı** ile başlar, bu işlemcisini rahatlatır. **Azaltılmış** yalnızca kısa geçişler gösterir. **Otomatik** ölçüldüğü gibi başlar ve yalnızca ekran zorlanırsa **Kapalı**'ya düşer. Android'in kendi **Animasyonları kaldır** ayarı açıksa burada ne seçerseniz seçin hiçbir şey hareket etmez. Seçim yalnızca bu Cora Max için geçerlidir.
+Ekranın ne kadar hareket edeceği bir ayardır. **Ayarlar → Bu ekran → Ekran**'ı açın ve **Animasyonlar** için **Otomatik**, **Tam**, **Azaltılmış** ya da **Kapalı**'yı seçin. Ayarlanmamış bir Cora Max **Kapalı** ile başlar, bu işlemcisini rahatlatır. **Azaltılmış** yalnızca kısa geçişler gösterir. **Otomatik** ölçüldüğü gibi başlar ve yalnızca ekran zorlanırsa **Kapalı**'ya düşer. Android'in kendi **Animasyonları kaldır** ayarı açıksa burada ne seçerseniz seçin hiçbir şey hareket etmez. Seçim yalnızca bu Cora Max için geçerlidir.
 
 ## Akvaryum menüsü {#the-tank-menu}
 
 ![Pano üzerinde açık akvaryum menüsü: Parametreleri kaydet, Günlük, Reef Buddy ve akvaryumun diğer ekranları](img/max-menu.webp "Üst çubuktaki akvaryum adından açılan akvaryum menüsü.")
 
-Ekrandaki akvaryumun menüsünü açmak için akvaryum adına dokunun.
+Ekrandaki akvaryumun menüsünü açmak için akvaryum adına dokunun. Menüde dört grup vardır: **Bakım**, **Kayıtlar**, **Raporlar** ve **Akvaryum ayarları**.
 
 | Öğe | Ne açılır |
 |---|---|
 | **Parametreleri kaydet** | Test kiti ölçümlerini ekran klavyesiyle girin |
+| **Bakım** | [Görev listesi](/help/max-records) |
+| **Canlılar** | Bu akvaryumun envanteri, bu ekranda yalnızca görüntüleme |
 | **Günlük** | Bu akvaryumun [günlüğü](/help/max-records) |
+| **Parametre geçmişi** | Verisi olan herhangi bir parametreyi seçin ve [grafiğini](/help/max-intelligence) açın |
+| **Etkinlik günlüğü** | [Her priz, besleme ve doz](/help/max-activity) ve ne olduğu |
 | **Reef Buddy** | En son [özet](/help/max-intelligence) |
 | **Sağlık Raporları** | Sağlık değerlendirmeleri |
-| **Bakım** | [Görev listesi](/help/max-records) |
 | **ICP Raporları** | Yüklenen [laboratuvar sonuçları](/help/max-intelligence) |
-| **Parametre geçmişi** | Verisi olan herhangi bir parametreyi seçin ve [grafiğini](/help/max-intelligence) açın |
-| **Uyarı eşikleri** | Bu akvaryumdaki her metrik için [sağlıklı aralık](/help/max-alerts) |
-| **Canlılar** | Bu akvaryumun envanteri, bu ekranda yalnızca görüntüleme |
-| **Etkinlik** | [Her priz, besleme ve doz](/help/max-activity) ve ne olduğu |
-| **Pano düzeni** | [Bu ekrandaki widget'ları düzenleyin](/help/max-dashboard-editing) |
 | **Birimler** | Bu akvaryumun ölçümleri için görüntüleme birimleri |
+| **Uyarı eşikleri** | Bu akvaryumdaki her metrik için [sağlıklı aralık](/help/max-alerts) |
+| **Pano düzeni** | [Bu ekrandaki widget'ları düzenleyin](/help/max-dashboard-editing) |
 | **Akvaryum ayarları** | Bu akvaryumun tam ayarlar ekranı |
 
 ## Akvaryumlar arasında geçiş {#switching-tanks}
 
 [Reef Room](/help/max-reef-room)'a gitmek için üst çubuğun en solundaki **ızgara simgesine** dokunun, sonra istediğiniz akvaryumu açın. Panoda yana da kaydırabilirsiniz. Her akvaryumun kendi pano düzeni vardır, bu yüzden geçiş yaptıkça tüm ekran değişir.
 
-## Prizler ve Besleme çekmecesi {#the-outlets-feed-drawer}
+## Besleme ve prizler paneli {#the-outlets-feed-drawer}
 
-Neptune Apex'i olan bir akvaryumda panonun altında küçük bir **Prizler ve Besleme** etiketi durur. **Kontroller**'i açmak için ona dokunun ya da panonun herhangi bir yerinde yukarı kaydırın.
+Panoda herhangi bir yerde yukarı kaydırın ya da alttaki küçük etikete dokunun. **Besleme ve prizler** açılır (Neptune Apex'i olmayan bir akvaryumda adı **Besleme**'dir).
 
-- **BESLEME**, Apex besleme döngülerinizden birini **A**, **B**, **C** ya da **D** ile başlatır. **İptal** onu erken bitirir.
+- **BESLEME** altında **Beslemeyi başlat** ve **Beslemeyi bitir** olarak bağlanmış sahneleriniz bulunur. Apex varsa **APEX BESLEME**, **A**, **B**, **C** ya da **D** ile bir besleme döngüsü başlatır ve **İptal** onu erken bitirir.
 - **PRİZLER**'in her biri Otomatik, Kapalı ve Açık arasında değiştirilebilir.
 
-Çekmece bu pano için seçtiğiniz prizleri ve besleme döngülerini, hiç seçmediyseniz hepsini listeler. Ayrıntılar [Prizler ve kontroller](/help/max-controls) sayfasında.
+Panel bu pano için seçtiğiniz prizleri ve Apex besleme döngülerini, hiç seçmediyseniz hepsini listeler. Ayrıntılar [Prizler ve kontroller](/help/max-controls) sayfasında.
 
-:::warning Bu çekmece gerçek ekipmanı kontrol eder
-Dokunduğunuz anda bir komut gider, ama göndermek yapıldığı anlamına gelmez. Sonuç Onaylandı, Onaylanmadı, Reddedildi ya da Değişiklik yok olarak döner ve hangisi olduğunu [Etkinlik](/help/max-activity) içinde görebilirsiniz. Besleme modu, yem verirken akışı durdurmanın güvenli yoludur, çünkü her şeyi kendisi eski haline getirir. Elle yapılan Kapalı, siz geri değiştirene kadar kapalı kalır.
+:::warning Bu panel gerçek ekipmanı kontrol eder
+Dokunduğunuz anda bir komut gider, ama göndermek yapıldığı anlamına gelmez. Sonuç Onaylandı, Onaylanmadı, Reddedildi ya da Değişiklik yok olarak döner ve hangisi olduğunu [Etkinlik günlüğü](/help/max-activity) içinde görebilirsiniz. Besleme modu, yem verirken akışı durdurmanın güvenli yoludur, çünkü her şeyi kendisi eski haline getirir. Elle yapılan Kapalı, siz geri değiştirene kadar kapalı kalır.
 :::
 
 ## Bir şey yerinde görünmüyorsa {#if-something-looks-out-of-place}

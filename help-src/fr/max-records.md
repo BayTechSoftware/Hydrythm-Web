@@ -2,7 +2,7 @@
 title: Journal, population et entretien
 description: Notez un test, ajoutez une entrée de journal, enregistrez un repas et cochez l’entretien sur Cora Max, et ce que vous faites encore sur votre téléphone.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max affiche les mêmes suivis que votre téléphone, mais vous ne pouvez pa
 | **Entretien** | Marquer une tâche **Terminé** ou la **Reporter**. Vous créez et modifiez les tâches sur votre téléphone |
 | **Population** | Lecture seule. Ajouts et modifications sur votre téléphone |
 
-Tout se trouve dans le **menu de l’aquarium** (touchez le nom de l’aquarium dans la barre du haut) et sous **Paramètres → [votre aquarium]**. Ce que vous ajoutez ici apparaît aussitôt sur votre téléphone, et inversement.
+Tout se trouve dans le **menu de l’aquarium** (touchez le nom de l’aquarium dans la barre du haut) et sur la page de l’aquarium, sous **Paramètres → [votre aquarium]**. Ce que vous ajoutez ici apparaît aussitôt sur votre téléphone, et inversement.
 
 ## Saisir des mesures {#logging-readings}
 

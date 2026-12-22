@@ -2,20 +2,20 @@
 title: Produits de dosage et calculateur de dose
 description: Vérifiez la concentration de vos produits d’alcalinité, de calcium et de magnésium, ajoutez les vôtres et utilisez le calculateur de dose pour savoir combien ajouter.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora ne peut faire les calculs de dosage que s’il connaît la concentration de vos produits. Cette page explique la liste des produits et le calculateur de dose qui s’en sert.
 
-Allez dans **Paramètres → Produits de dosage**.
+Allez dans l’onglet **Savoir**, puis dans **Bibliothèque des suppléments**.
 
-![Produits de dosage](img/mobile-dosing.webp "Les produits portent la concentration que Cora utilise pour les calculs de dose et de consommation.")
+![Bibliothèque des suppléments](img/mobile-dosing.webp "Les produits portent la concentration que Cora utilise pour les calculs de dose et de consommation.")
 
 ## La bibliothèque de produits {#the-product-library}
 
-L’écran **Produits de dosage** liste déjà des produits courants, regroupés sous **Alcalinité (dKH)**, **Calcium (ppm)** et **Magnésium (ppm)**. Trouvez le vôtre et touchez-le pour vérifier sa concentration.
+La **Bibliothèque des suppléments** liste déjà des produits courants, regroupés sous **Alcalinité (dKH)**, **Calcium (ppm)** et **Magnésium (ppm)**. Trouvez le vôtre et touchez-le pour vérifier sa concentration.
 
 Chaque concentration indique de combien 1 ml (ou 1 g d’un produit sec) fait monter le paramètre dans un volume d’eau donné. C’est ce chiffre qui transforme « 5 ml » en « +0,2 dKH dans votre aquarium ». Passez de **pour 100 L** à **pour 100 gal** en haut de l’écran.
 
@@ -30,6 +30,8 @@ La concentration figure presque toujours sur l’étiquette, par exemple « 1 m
 :::warning Utilisez la concentration donnée par le fabricant
 Si la concentration est fausse, toutes les doses que Cora calcule pour ce produit sont fausses dans la même proportion. Si vous ne trouvez pas le chiffre, n’ajoutez pas le produit. Ne le devinez pas.
 :::
+
+Pour demander à Cora d’ajouter un produit pour tout le monde, touchez **Un produit manque ? Proposez-le** à la fin de la liste. Remplissez la **Marque** et, s’il s’agit d’un seul produit, le **Produit**, puis touchez **Envoyer**. Nous vérifions d’abord la page du fabricant, il n’apparaît donc pas tout de suite.
 
 Les produits de nitrates et de phosphates viennent de la liste de Cora dans le calculateur. Vous ne pouvez pas les ajouter ici.
 

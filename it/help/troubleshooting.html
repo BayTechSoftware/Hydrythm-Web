@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -182,7 +182,7 @@
 <ol><li>Guarda l'età sui widget vicini. Se sono tutti vecchi anche loro, è la connessione, non il parametro.</li><li>Apri la scheda <strong>Dispositivi</strong>. Se un dispositivo non si raggiunge, la sua riga ha un pallino rosso o lo dice.</li><li>Controlla su quale vasca è il dispositivo. Un dispositivo che invia dati alla vasca sbagliata sembra proprio uno che non ne invia. Apri il dispositivo e controlla la sua vasca.</li><li>Controlla che qualcosa lo misuri. Niente riporta i fosfati a meno che tu non abbia un'attrezzatura che li misura o li registri a mano.</li></ol>
 <h3 id="a-widget-is-grey">Un widget è grigio</h3>
 <p>Grigio vuol dire che Cora non sta valutando quella lettura. Ci sono tre motivi tipici.</p>
-<ol><li>Il suo avviso è spento. Riattivalo nella scheda <strong>Regole</strong> del Centro avvisi.</li><li>Non ha un intervallo con cui valutarla. Tieni premuto il widget e imposta un intervallo.</li><li>La lettura è troppo vecchia. Controlla l'età sul widget, poi registra una nuova lettura o controlla il dispositivo.</li></ol>
+<ol><li>Il suo avviso è spento. Riattivalo nella scheda <strong>Regole</strong> di <strong>Soglie di avviso</strong>.</li><li>Non ha un intervallo con cui valutarla. Tieni premuto il widget e imposta un intervallo.</li><li>La lettura è troppo vecchia. Controlla l'età sul widget, poi registra una nuova lettura o controlla il dispositivo.</li></ol>
 <p>Cosa significa ogni colore è spiegato in <a href="/it/help/mobile-dashboard#colours">Leggere la dashboard</a>.</p>
 <h3 id="a-reading-is-stale">Una lettura è vecchia</h3>
 <p>L'età sul widget è giusta. Non è arrivato niente di nuovo.</p>
@@ -198,9 +198,9 @@
 <p>È normale. Indicatori, riquadri e storico vengono ridisegnati nell'unità che hai scelto. I valori sottostanti non sono cambiati.</p>
 <h3 id="my-dashboard-looks-wrong-after-editing">La dashboard sembra sbagliata dopo una modifica</h3>
 <p>Letture, storico e diario sono salvati separatamente dal layout, quindi non hai perso niente.</p>
-<ul><li><strong>Sul telefono</strong>, l'editor non ha un annulla né design salvati. Apri <strong>Modifica dashboard</strong> e rimetti a posto i widget. Di più in <a href="/it/help/mobile-dashboard-editing">Modificare la dashboard</a>.</li><li><strong>Su Cora Max</strong>, carica un design salvato: apri <strong>Layout dashboard</strong>, tocca <strong>Le mie dashboard</strong> e scegline uno. Se non ne hai salvato uno, ricostruisci il layout e tocca <strong>Salva questo progetto</strong>, così la prossima volta basta un tocco. Di più in <a href="/it/help/max-dashboard-editing#saving-layouts">Modificare la dashboard di Cora Max</a>.</li></ul>
+<ul><li><strong>Sul telefono</strong>, tocca <strong>Annulla</strong> subito dopo aver rimosso un riquadro. L'editor del telefono non ha design salvati, quindi dopo apri <strong>Modifica dashboard</strong> e rimetti a posto i widget. Di più in <a href="/it/help/mobile-dashboard-editing">Modificare la dashboard</a>.</li><li><strong>Su Cora Max</strong>, carica un design salvato: apri <strong>Layout dashboard</strong>, tocca <strong>Le mie dashboard</strong> e scegline uno. Se non ne hai salvato uno, ricostruisci il layout e tocca <strong>Salva questo progetto</strong>, così la prossima volta basta un tocco. Di più in <a href="/it/help/max-dashboard-editing#saving-layouts">Modificare la dashboard di Cora Max</a>.</li></ul>
 <h3 id="establishing-why-something-changed">Capire perché qualcosa è cambiato</h3>
-<p><strong>Impostazioni → Attività</strong> elenca ogni accensione o spegnimento di una presa, alimentazione e dose, e cosa l'ha chiesto: Cora Mobile, un Cora Max, la voce, l'Assistente, un'automazione o il tuo account. Di più in <a href="/it/help/mobile-activity">Attività e cronologia</a>.</p>
+<p>Il riquadro <strong>Registro attività</strong> nelle <strong>Impostazioni</strong> elenca ogni accensione o spegnimento di una presa, alimentazione e dose, e cosa l'ha chiesto: Cora Mobile, un Cora Max, la voce, l'Assistente, un'automazione o il tuo account. Di più in <a href="/it/help/mobile-activity">Registro attività e cronologia</a>.</p>
 <h2 id="device-not-reporting">Un dispositivo ha smesso di inviare dati o non si raggiunge</h2>
 <h3 id="device-stopped-reporting">"[Dispositivo]: ha smesso di inviare dati"</h3>
 <p>Cora invia questo messaggio quando un dispositivo tace. Non vuol dire che il dispositivo sia rotto, solo che Cora non lo sente da un po'. Quanto aspetta Cora per ogni marca è spiegato in <a href="/it/help/mobile-alerts#stopped-reporting">Avvisi e soglie</a>.</p>
@@ -211,7 +211,7 @@
 <h3 id="a-device-cannot-be-reached">Un dispositivo non si raggiunge</h3>
 <p>Di solito è la rete.</p>
 <ol><li>L'attrezzatura è accesa e funziona nella sua app?</li><li>È sulla stessa rete su cui l'hai aggiunta?</li><li>È cambiato qualcosa con il router (hardware nuovo, nuovo nome della rete, isolamento della rete ospiti)?</li></ol>
-<p>L'attrezzatura sulla rete locale deve essere raggiungibile su quella rete. L'attrezzatura che si collega tramite un account del produttore no, ma quell'account deve comunque essere valido. Se l'indirizzo del dispositivo è cambiato, aprilo nella scheda <strong>Dispositivi</strong> e tocca <strong>Modifica connessione</strong> in <strong>Connessione</strong>.</p>
+<p>L'attrezzatura sulla rete locale deve essere raggiungibile su quella rete. L'attrezzatura che si collega tramite un account del produttore no, ma quell'account deve comunque essere valido. Cora Max ritrova da solo la maggior parte dei dispositivi locali: quando uno non risponde due volte di seguito al suo indirizzo salvato, Cora Max lo cerca sulla tua rete e salva il nuovo indirizzo. Se l'indirizzo del dispositivo è cambiato e non viene ancora trovato, aprilo nella scheda <strong>Dispositivi</strong> , tocca <strong>Impostazioni</strong> nel suo menu a tre puntini, poi <strong>Modifica connessione</strong> in <strong>Connessione</strong>.</p>
 <h3 id="a-device-says-the-sign-in-was-refused">Un dispositivo dice che l'accesso è stato rifiutato</h3>
 <p>Il produttore ha respinto l'accesso salvato. Quasi sempre succede perché hai cambiato la password presso di loro. Apri la riga del dispositivo e accedi di nuovo. AquaWiz™ è l'eccezione: Cora non ne conserva la password, quindi cambiare la password AquaWiz non cambia nulla.</p>
 <h3 id="red-sea-readings-have-stopped-updating">"I valori Red Sea non si aggiornano più"</h3>
@@ -238,46 +238,51 @@
 <ol><li>Apri l'app dell'Apex e controlla che sia online.</li><li>Controlla la connessione di rete del telefono o del Cora Max che stai usando. Per cambiare una testa DŌS dal telefono, il telefono deve essere sulla stessa rete dell'Apex.</li><li>Tocca <strong>Riprova</strong>.</li></ol>
 <h3 id="this-could-not-be-sent-no-device-on-this-tank-can-send-it">"… non è stato inviato: questo Cora Max non ha i dati Apex"</h3>
 <p>Cora Max mostra questo messaggio quando non ha modo di raggiungere il tuo Apex e nessun altro dispositivo della vasca può inviare il comando al posto suo. Il messaggio dice di aggiungere i dati Apex nelle Impostazioni, ma ora si impostano sul telefono.</p>
-<ol><li>Sul telefono, apri <strong>Dispositivi</strong>, poi il tuo Apex, e controlla indirizzo e accesso in <strong>Connessione</strong>. Correggili con <strong>Modifica connessione</strong>.</li><li>Oppure rendi un Cora Max funzionante il <strong>Cora Max principale</strong> di questa vasca: <strong>Impostazioni</strong>, apri la vasca, poi <strong>Cora Max principale</strong>.</li></ol>
+<ol><li>Sul telefono, apri <strong>Dispositivi</strong>, poi il tuo Apex, tocca <strong>Impostazioni</strong> nel suo menu a tre puntini e controlla indirizzo e accesso in <strong>Connessione</strong>. Correggili con <strong>Modifica connessione</strong>.</li><li>Oppure rendi un Cora Max funzionante il <strong>Cora Max principale</strong> di questa vasca: <strong>Impostazioni</strong>, apri la vasca, poi <strong>Cora Max principale</strong>.</li></ol>
 <h3 id="feed-does-not-start">L'alimentazione non parte dal telefono</h3>
-<p>Sul telefono, <strong>Alimenta</strong> compare solo su una vasca con un Neptune Apex, e avvia uno dei cicli di alimentazione programmati sull'Apex.</p>
+<p>Sul telefono, <strong>Alimenta</strong> apre il menu Alimenta su ogni vasca. I cicli di alimentazione da <strong>A</strong> a <strong>D</strong> compaiono solo su una vasca con un Neptune Apex, e sono programmati sull'Apex.</p>
 <ul><li><em>"Nessun Cora su questa vasca può raggiungere l'Apex, e non sei sulla sua rete."</em> Collegati al Wi-Fi dell'Apex, oppure associa un Cora Max alla vasca.</li><li><em>"L'Apex non ha risposto, ma potrebbe già essere in fase di alimentazione."</em> Controlla il controller prima di riprovare.</li></ul>
 <h3 id="head-may-still-be-dosing">"[Testa]: potrebbe stare ancora dosando"</h3>
 <p>Cora non è riuscita a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, quindi potrebbe ancora dosare.</p>
 <ol><li>Apri subito Apex Fusion e rimetti la testa su Auto.</li><li>Cora continua a provare a fermarla. Su Cora Max, <strong>Prova a fermarla ora</strong> riprova subito.</li><li>Quando la testa non è più su Manual On in Apex Fusion, tocca <strong>Ho controllato la testa in Fusion</strong> nel banner della pagina della testa, sul telefono o su Cora Max, e conferma. Sul telefono la cancellazione passa dal Cora Max della vasca, quindi il banner scompare quando Cora Max l'ha fatto. Se la richiesta non può essere inviata, il banner resta. Riprova.</li></ol>
 <p>Quando Cora riesce a fermare la testa, ricevi <em>"[Testa]: arresto confermato"</em>.</p>
+<h3 id="could-not-check-a-tank">Una scena o un'automazione dice "Impossibile controllare" una vasca</h3>
+<p>Mentre crei una scena o un'automazione, Cora legge i dispositivi di tutte le vasche. Se una vasca non si può leggere, dice <em>Impossibile controllare &lt;vasca&gt;.</em> ed elenca le altre.</p>
+<ol><li>Tocca <strong>Riprova</strong>.</li><li>Se non funziona ancora, controlla la connessione internet e riapri l'editor.</li></ol>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">Il mio Cora Max è offline</h3>
 <p>Sul telefono, la sua riga nella scheda <strong>Dispositivi</strong> ha un pallino rosso. Mentre è offline, l'attrezzatura che legge smette di aggiornarsi, potresti ricevere avvisi "ha smesso di inviare dati" per quell'attrezzatura, e i comandi inviati da lontano possono tornare come <em>"Nulla è stato inviato"</em>.</p>
-<ol><li>Controlla che Cora Max sia alimentato e che lo schermo sia acceso.</li><li>Su Cora Max, controlla <strong>Impostazioni → Impostazioni Cora Max → Wi-Fi</strong>, e che il router funzioni.</li><li>Se sulla vasca c'è un altro Cora Max, imposta <strong>Cora Max principale</strong> su <strong>Qualsiasi attivo (automatico)</strong> così può prendere il suo posto. Vedi <a href="/it/help/mobile-multi-device#primary-cora-max">Più di un dispositivo Cora</a>.</li><li>Se non si avvia correttamente, vedi <a href="/it/help/max-updates">Aggiornamenti e ripristino</a>.</li></ol>
+<ol><li>Controlla che Cora Max sia alimentato e che lo schermo sia acceso.</li><li>Su Cora Max, controlla <strong>Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi</strong>, e che il router funzioni.</li><li>Se sulla vasca c'è un altro Cora Max, imposta <strong>Cora Max principale</strong> su <strong>Qualsiasi attivo (automatico)</strong> così può prendere il suo posto. Vedi <a href="/it/help/mobile-multi-device#primary-cora-max">Più di un dispositivo Cora</a>.</li><li>Se non si avvia correttamente, vedi <a href="/it/help/max-updates">Aggiornamenti e ripristino</a>.</li></ol>
 <aside class="cal cal-tip"><p class="cal-t">Fatti avvisare la prossima volta</p><p>In Cora Mobile, apri <strong>Impostazioni → Automazioni</strong> e crea una regola con il trigger <strong>Quando un dispositivo va offline</strong>, scegli il tuo Cora Max e aggiungi l'azione <strong>Avvisami</strong>. Di più in <a href="/it/help/mobile-automation">Automazioni e scene</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">L'associazione di un Cora Max non riesce</h3>
 <p>Cora Mobile trova un Cora Max nuovo via Bluetooth, poi gli passa il tuo Wi-Fi. Prima di cominciare, abbi almeno una vasca in Cora Mobile, il Bluetooth acceso e il telefono vicino allo schermo. Se l'associazione si ferma a metà, Cora Mobile ti dice perché, con <strong>Annulla</strong> e <strong>Riprova</strong> sotto.</p>
 <ul><li><em>"Il Bluetooth è disattivato. Attivalo, poi tocca di nuovo Scansiona."</em> Attiva il Bluetooth e cerca di nuovo.</li><li><em>"L'autorizzazione Bluetooth per Cora è disattivata. Attivala nelle Impostazioni, poi tocca di nuovo Scansiona."</em> Consenti il Bluetooth per Cora nelle impostazioni del telefono. <strong>Impostazioni → Accesso dispositivi</strong> in Cora Mobile ti porta lì.</li><li><em>"Nessun dispositivo di configurazione Cora trovato nelle vicinanze via Bluetooth."</em> Mettiti accanto a Cora Max, controlla che mostri la sua schermata di configurazione e cerca di nuovo.</li><li><strong>Nessuna vasca trovata</strong>: crea prima una vasca in Cora Mobile, poi associa.</li><li><em>"Il telefono non è riuscito a raggiungere il Cora Max sulla rete Wi-Fi."</em> Metti il telefono e Cora Max sulla stessa rete Wi-Fi. Su iPhone, controlla anche che Cora abbia l'accesso alla Rete locale (<strong>Impostazioni → Accesso dispositivi</strong>). Poi tocca <strong>Riprova</strong>.</li><li><em>"Il Cora Max non ha accettato questa sessione di associazione."</em> Riprovare non serve. Chiudi la schermata e ricomincia da <strong>Dispositivi → Aggiungi dispositivo → Cora</strong>.</li><li><em>"La configurazione ha richiesto più di 6 minuti, quindi è stata interrotta e la connessione Bluetooth è stata chiusa. Tieni il dispositivo vicino e riprova."</em> Resta vicino a Cora Max e tocca <strong>Riprova</strong>.</li></ul>
 <p>Per qualsiasi altro messaggio, tocca <strong>Riprova</strong>. Tutta la configurazione è in <a href="/it/help/max-setup">Configurare Cora Max</a>.</p>
+<h3 id="cora-max-connecting">Cora Max dice "Connessione…"</h3>
+<p>Subito dopo l'avvio, l'etichetta di stato può mostrare <strong>Connessione…</strong> per un massimo di 90 secondi. Aspetta. Se diventa <strong>Offline</strong>, segui <a href="#my-cora-max-is-offline">Il mio Cora Max è offline</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max mostra dati vecchi</h3>
 <p>Guarda l'etichetta di stato nella barra in alto. <strong>Online</strong> e <strong>Cloud</strong> vanno entrambi bene. Se hai più di un Cora Max, quello che non sta raccogliendo i dati mostra <strong>Cloud</strong>, e le sue letture sono aggiornate allo stesso modo. <strong>Non aggiornato</strong> o <strong>Offline</strong> vuol dire che Cora Max ha perso la sua fonte e mostra gli ultimi dati ricevuti.</p>
-<ul><li>Controlla il Wi-Fi in <strong>Impostazioni → Impostazioni Cora Max → Wi-Fi</strong>.</li><li>Controlla che la rete stessa funzioni.</li><li>Se l'etichetta dice <strong>Online</strong> o <strong>Cloud</strong> e i dati sono comunque vecchi, il problema è prima di Cora Max. Controlla la stessa vasca sul telefono.</li></ul>
+<ul><li>Controlla il Wi-Fi in <strong>Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi</strong>.</li><li>Controlla che la rete stessa funzioni.</li><li>Se l'etichetta dice <strong>Online</strong> o <strong>Cloud</strong> e i dati sono comunque vecchi, il problema è prima di Cora Max. Controlla la stessa vasca sul telefono.</li></ul>
 <h3 id="cora-max-shows-apex-password">Cora Max mostra "Password Apex"</h3>
-<p>Il tuo Apex ha rifiutato l'accesso salvato da Cora, di solito perché la password dell'Apex è stata cambiata. Sul telefono, apri <strong>Dispositivi</strong>, poi il tuo Apex, e tocca <strong>Modifica connessione</strong> in <strong>Connessione</strong> per inserire quella nuova.</p>
+<p>Il tuo Apex ha rifiutato l'accesso salvato da Cora, di solito perché la password dell'Apex è stata cambiata. Sul telefono, apri <strong>Dispositivi</strong>, poi il tuo Apex, tocca <strong>Impostazioni</strong> nel suo menu a tre puntini e poi <strong>Modifica connessione</strong> in <strong>Connessione</strong> per inserire quella nuova.</p>
 <h3 id="the-apex-refused-this-login">"L’Apex ha rifiutato queste credenziali"</h3>
 <p>Vedi questo messaggio quando tocchi <strong>Continua</strong> mentre aggiungi o modifichi un Neptune Apex. Cora ha provato l'accesso che hai scritto (se hai scritto una password), poi quello di fabbrica dell'Apex e infine nessun accesso, e l'Apex li ha rifiutati tutti.</p>
 <ol><li>Tocca <strong>Annulla</strong>.</li><li>Controlla nome utente e password impostati sull'Apex, in <strong>Network Setup</strong>, <strong>Login</strong>. Se il tuo Apex non ha un accesso, lascia vuoti entrambi i campi.</li><li>Scrivili di nuovo e tocca <strong>Continua</strong>.</li></ol>
 <p><strong>Salva comunque</strong> conserva ciò che hai scritto senza che la prova sia riuscita. Usalo solo se sei sicuro che l'accesso sia giusto. Se più avanti cambi l'accesso sull'Apex, inserisci quello nuovo come descritto in <a href="#cora-max-shows-apex-password">Cora Max mostra "Password Apex"</a>.</p>
 <h3 id="another-unit-answers-here">"Qui risponde un altro Apex"</h3>
-<p>Cora Max mostra questa scheda in <strong>Impostazioni → Impostazioni Cora Max</strong> quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.</p>
-<ul><li>Se hai sostituito o reimpostato il tuo Apex, tocca <strong>Questo è il mio nuovo Apex</strong>, poi <strong>Usalo</strong>. Cora usa il nuovo Apex dalla prossima lettura.</li><li>Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca <strong>Continua a cercare</strong> e controlla l'indirizzo dell'Apex in <strong>Connessione</strong> sul telefono.</li></ul>
+<p>Cora Max mostra questa scheda in <strong>Impostazioni → Questo schermo → Stato</strong> quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.</p>
+<ul><li>Se hai sostituito o reimpostato il tuo Apex, tocca <strong>Questo è il mio nuovo Apex</strong>, poi <strong>Usalo</strong>. Cora usa il nuovo Apex dalla prossima lettura.</li><li>Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca <strong>Continua a cercare</strong> e controlla l'indirizzo dell'Apex sul telefono, sotto <strong>Connessione</strong> nelle <strong>Impostazioni</strong> del suo menu a tre puntini.</li></ul>
 <p>Scegli il nuovo solo se hai davvero sostituito o reimpostato il tuo Apex. Altrimenti si potrebbe controllare per errore il controller di un'altra vasca.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max mostra "Salvataggio cloud rifiutato"</h3>
 <p>Cora Cloud rifiuta di salvare alcuni dati di questo schermo. Non c'è niente che non va nella tua vasca o in Cora Max, e non c'è niente da cambiare sullo schermo. La soluzione è un aggiornamento di Cora Cloud.</p>
-<ol><li>Apri <strong>Impostazioni → Impostazioni Cora Max</strong> e scorri fino a <strong>STATO</strong>. La riga <strong>Salvataggio cloud</strong> dice quali dati vengono rifiutati, per esempio le letture o le prese di un dispositivo.</li><li><a href="/support.html">Contatta l'assistenza</a> e dicci cosa dice quella riga.</li></ol>
+<ol><li>Apri <strong>Impostazioni → Questo schermo → Stato</strong>. La riga <strong>Salvataggio cloud</strong> dice quali dati vengono rifiutati, per esempio le letture o le prese di un dispositivo.</li><li><a href="/support.html">Contatta l'assistenza</a> e dicci cosa dice quella riga.</li></ol>
 <p>Nel frattempo le tue letture continuano a comparire su Cora Max. Semplicemente non vengono salvate nel tuo account finché non arriva la correzione.</p>
 <h3 id="a-secondary-cora-max-shows-main-cora-offline">Un secondo Cora Max mostra "Cora principale offline"</h3>
 <p>Il Cora Max principale di questa vasca è andato offline. Questo schermo mostra gli ultimi dati ricevuti, quindi non sono in tempo reale.</p>
 <ol><li>Controlla l'alimentazione e il Wi-Fi del Cora Max principale.</li><li>Aspetta che si ricolleghi, oppure cambia il <strong>Cora Max principale</strong> con un dispositivo online.</li></ol>
 <h3 id="cora-max-wont-reconnect-right-away-after-a-wi-fi-outage">Cora Max non si ricollega subito dopo un'interruzione del Wi-Fi</h3>
 <p>Dopo aver perso la connessione, Cora Max aspetta un po' di più prima di ogni nuovo tentativo, così non intasa la tua rete. L'attesa cresce fino a circa un minuto.</p>
-<ol><li>Dagli circa un minuto dopo che la rete è tornata.</li><li>Se ancora non si è ricollegato, controlla <strong>Impostazioni → Impostazioni Cora Max → Wi-Fi</strong>.</li></ol>
+<ol><li>Dagli circa un minuto dopo che la rete è tornata.</li><li>Se ancora non si è ricollegato, controlla <strong>Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi</strong>.</li></ol>
 <h3 id="bluetooth-stopped-working">Cora Max dice "Il Bluetooth ha smesso di funzionare"</h3>
 <p>Una scheda con questo titolo copre lo schermo: <em>Cora Max non riesce a raggiungere i tuoi dispositivi Bluetooth (luci, pompe, sensori). Riavviare Cora Max risolve il problema.</em> Compare quando il Bluetooth di Cora Max si è fermato e solo un riavvio lo riporta.</p>
 <ol><li>Tocca <strong>Riavvia ora</strong>. Cora Max si riavvia.</li><li>Se non è il momento, tocca <strong>Più tardi</strong>. La scheda sparisce per 30 minuti e torna finché il problema dura.</li><li>Se non si riavvia nulla quando tocchi <strong>Riavvia ora</strong>, riavvia Cora Max spegnendo e riaccendendo l'alimentazione.</li></ol>
@@ -286,7 +291,7 @@
 <ol><li>Controlla quale nome stai guardando: quello nell'elenco dei dispositivi del telefono, o quello sulla schermata di associazione di Cora Max.</li><li>Per cambiare l'etichetta dell'account, rinominalo dall'elenco dei dispositivi del telefono.</li></ol>
 <h3 id="i-cant-find-where-to-turn-off-the-wake-word-on-cora-max">Non trovo dove spegnere la parola di attivazione</h3>
 <p>I comandi della parola di attivazione stanno con le impostazioni del suono, non con quelle di Cora Assistant.</p>
-<ol><li>Su Cora Max, vai in <strong>Impostazioni → Impostazioni Cora Max</strong>, e trova <strong>Parola di attivazione</strong> in <strong>AUDIO E VOCE</strong>.</li><li>Spegnila. Puoi comunque toccare l'icona di <strong>Cora Assistant</strong> per cominciare a parlare.</li></ol>
+<ol><li>Su Cora Max, vai in <strong>Impostazioni → Questo schermo → Audio e voce</strong> e trova <strong>Parola di attivazione</strong>.</li><li>Spegnila. Puoi comunque toccare l'icona di <strong>Cora Assistant</strong> per cominciare a parlare.</li></ol>
 <p>Di più in <a href="/it/help/max-voice">Parlare con Cora</a>.</p>
 <h3 id="child-lock-wont-let-anyone-into-settings">Il blocco bambini non lascia entrare nessuno nelle Impostazioni</h3>
 <p>È proprio quello che fa il blocco bambini. Dopo un certo tempo senza tocchi, impedisce a chiunque di comandare l'attrezzatura da questo schermo, al tocco o a voce. Le letture continuano ad aggiornarsi, e puoi comunque fare domande a Cora. Per sbloccare:</p>
@@ -306,11 +311,11 @@
 <ol><li>In <strong>Impostazioni → Notifiche</strong>, controlla che la categoria possa inviare notifiche.</li><li>Controlla il permesso delle notifiche del telefono per Cora.</li><li>Il briefing giornaliero resta in silenzio nei giorni in cui non è cambiato niente. Se si è fermato del tutto, vedi la voce successiva.</li></ol>
 <p>Di più in <a href="/it/help/mobile-notifications">Notifiche</a>.</p>
 <h3 id="my-daily-briefing-stopped">Il mio briefing giornaliero si è fermato</h3>
-<ul><li>La tua prova è finita. Reef Buddy fa parte dei piani a pagamento. Dopo la prova di 30 giorni, un account gratuito smette di ricevere il briefing giornaliero. Vedi <a href="/it/help/mobile-plans">Piani e abbonamenti</a>.</li><li>La vasca non è coperta dal tuo piano. Ogni piano copre un certo numero di vasche, contate nell'ordine di <strong>Impostazioni → Riordina vasche</strong>. Sposta una vasca più in alto per includerla.</li><li>Oggi non è cambiato niente. In una giornata tranquilla il briefing resta in silenzio.</li></ul>
+<ul><li>La tua prova è finita. Reef Buddy fa parte dei piani a pagamento. Dopo la prova di 30 giorni, un account gratuito smette di ricevere il briefing giornaliero. Vedi <a href="/it/help/mobile-plans">Piani e abbonamenti</a>.</li><li>La vasca non è coperta dal tuo piano. Ogni piano copre un certo numero di vasche, contate nell'ordine di <strong>Impostazioni → Gestisci vasche → Riordina vasche</strong>. Sposta una vasca più in alto per includerla.</li><li>Oggi non è cambiato niente. In una giornata tranquilla il briefing resta in silenzio.</li></ul>
 <p>Di più in <a href="/it/help/mobile-reef-buddy">Reef Buddy</a>.</p>
 <h3 id="alerts-from-a-removed-tank">Continuano ad arrivare avvisi da una vasca che ho rimosso</h3>
 <p>Una vasca rimossa viene conservata per il suo storico, ma non invia avvisi né promemoria e le sue automazioni si fermano. Se ne ricevi ancora uno:</p>
-<ol><li>Apri <strong>Impostazioni → Vasche rimosse</strong>. Se la vasca non è nell'elenco, non è stata rimossa.</li><li>Aggiorna Cora Mobile e il tuo Cora Max all'ultima versione.</li><li>Gli avvisi continuano? Scrivi all'assistenza con il testo dell'avviso e l'ora in cui l'hai ricevuto. Vedi <a href="/it/help/mobile-support">Segnalare un problema</a>.</li></ol>
+<ol><li>Apri <strong>Impostazioni → Gestisci vasche → Vasche rimosse</strong>. Se la vasca non è nell'elenco, non è stata rimossa.</li><li>Aggiorna Cora Mobile e il tuo Cora Max all'ultima versione.</li><li>Gli avvisi continuano? Scrivi all'assistenza con il testo dell'avviso e l'ora in cui l'hai ricevuto. Vedi <a href="/it/help/mobile-support">Segnalare un problema</a>.</li></ol>
 <p>Di più in <a href="/it/help/mobile-tanks">Gestire le tue vasche</a>.</p>
 <h2 id="cora-assistant-and-voice">Cora Assistant e voce</h2>
 <h3 id="cora-assistant-answers-about-the-wrong-tank">Cora Assistant risponde sulla vasca sbagliata</h3>
@@ -319,6 +324,9 @@
 <p><strong>Consenti al Cora Assistant di usare i dati salvati della vasca</strong> è spento, quindi non ha niente da cui partire per rispondere. Tocca <strong>Accetta e continua</strong> nella schermata del consenso, oppure accendi l'interruttore in <strong>Impostazioni → Cora Assistant</strong>.</p>
 <h3 id="voice-needs-your-ok">Cora Max dice "La voce ha bisogno del tuo consenso"</h3>
 <p>La voce su Cora Max usa la stessa scelta di condivisione dei dati di Cora Assistant sul telefono. In Cora Mobile, apri <strong>Impostazioni → Cora Assistant</strong> e attiva <strong>Consenti al Cora Assistant di usare i dati salvati della vasca</strong>, poi riprova. Di più in <a href="/it/help/max-voice">Parlare con Cora</a>.</p>
+<h3 id="not-listening-for-hey-cora">"Non ascolta Hey Cora"</h3>
+<p>Il tuo dispositivo di risposta è online ma non ascolta da più di 15 minuti.</p>
+<ol><li>Riavvia quel Cora Max.</li><li>Oppure scegli un altro <strong>Dispositivo di risposta</strong> in <strong>Impostazioni → Cora Assistant</strong>.</li><li>Quando si riprende, ricevi <em>di nuovo in ascolto</em>.</li></ol>
 <h2 id="lab-results-and-health-reports">Risultati di laboratorio e report di salute</h2>
 <h3 id="a-lab-or-emailed-icp-result-never-showed-up">Un risultato di laboratorio o un ICP inviato per email non è mai arrivato</h3>
 <p>Un risultato si aggiunge solo quando ha una vasca, a volte Cora deve anche riconoscere il mittente, e Cora ha bisogno del tuo consenso per leggerlo.</p>
@@ -341,7 +349,7 @@
 <h2 id="still-stuck">Ancora bloccato</h2>
 <p>Scrivi a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, oppure segnalalo da Cora Mobile come descritto in <a href="/it/help/mobile-support">Segnalare un problema</a>. Dicci quale vasca, quale dispositivo, quale schermata e cosa ti aspettavi di vedere.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-n" href="/it/help/how-do-i"><span>Successivo</span><b>Come faccio a...?</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -732,7 +740,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

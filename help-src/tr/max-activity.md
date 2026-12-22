@@ -1,32 +1,38 @@
 ---
-title: Cora Max'te etkinlik
+title: Cora Max'te etkinlik günlüğü
 description: Bir komutun ekipmanınıza gerçekten ulaşıp ulaşmadığını, onu kimin ya da neyin istediğini ve neden reddedildiğini Cora Max'te kontrol edin.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 12
 group: Records
 twin: mobile-activity
 ---
 
-Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemenin ve sonucunun kaydıdır. Telefonunuzun gösterdiği kayıtla aynıdır. İstediğiniz bir şey olmamış gibi görünüyorsa ilk buraya bakın.
+Etkinlik günlüğü, ekipmanınızda bir şeyi değiştirme denemelerinin ve her birinin sonucunun kaydıdır: priz açıp kapatma, dozajlar, pompa ve ışık ayarları, zamanlamalar ve dozaj planları gibi. Telefonunuzun gösterdiği kayıtla aynıdır. İstediğiniz bir şey olmamış gibi görünüyorsa ilk buraya bakın.
 
-**Akvaryum menüsünden** (üst çubukta akvaryum adına dokunun) ya da **Ayarlar → [akvaryumunuz] → Etkinlik** yolundan açın.
+**Akvaryum menüsünden** (üst çubukta akvaryum adına dokunun) ya da **Ayarlar → [akvaryumunuz] → Etkinlik günlüğü** yolundan açın.
 
 ![Cora Max'te etkinlik günlüğü](img/max-activity.webp "Üstteki açıklama her sonucun anlamını anlatır.")
 
 ## Her kayıt size ne söyler {#what-each-entry-tells-you}
 
-Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile saat yazar. Ayrıca iki bilgi daha verir.
+Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile saat yazar. Bir değer, kafa ya da port varsa satır onu da gösterir. Ayrıca iki bilgi daha verir.
 
 
 Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ev**'e (ya da **Tümü**'ne) dokunun.
 
 **Akvaryum, Ev veya Tümü.** Üstte üç çip durur: akvaryumunuzun adı, **Ev** ve **Tümü**. **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını (*Sahne çalıştırıldı*) buraya yazar. **Tümü**, akvaryumu ve Ev'i birlikte, en yeni önce gösterir.
 
-**İsteği ne verdi.** Örneğin **Bu Cora'da dokunuldu**, **Bu Cora'da sesle**, **Cora uygulaması**, **Cora uygulamasında sesle**, **Otomasyon kuralı** ya da **Buluttan gönderildi**.
+**İsteği ne verdi.** Örneğin **Bu Cora'da dokunuldu**, **Bu Cora'da sesle**, **Cora uygulaması**, **Cora uygulamasında sesle**, **Otomasyon kuralı**, **Cora Cloud'dan gönderildi** ya da **Cihazda değiştirildi**.
 
 
 **Komut hangi yoldan gitti.** **LAN**, komutun kendi ağınız üzerinden gittiği anlamına gelir. **BULUT ÜZERİNDEN**, Cora Cloud üzerinden gittiği anlamına gelir. Birden fazla Cora Max'iniz varsa kayıt, komutu hangisinin uyguladığını da söyler.
+
+## Cora dışında yapılan değişiklikler {#outside-changes}
+
+Cihazın üzerinde ya da üreticinin uygulamasında açılıp kapatılan bir Neptune Apex prizi veya Red Sea ReefRun pompası **Cihazda değiştirildi** olarak görünür. Bir Apex prizi elle Açık ya da Kapalı yapıldığında sayılır. Apex programının Otomatik modda yaptıkları günlüğe yazılmaz.
+
+Yalnızca açma ve kapama kaydedilir, hızlar ve modlar kaydedilmez. Cora değişikliği bir sonraki okumasında fark eder, bu yüzden satırdaki saat birkaç dakika geç olabilir. Jecod pompaları da kaydedilir. Daha seyrek okunurlar, siz değiştirmedikçe 30 dakikada bir, bu yüzden satırları o kadar geç gelebilir. Cora cihazı okumazken yapılan bir açma kapama kaydedilmez, örneğin bu Cora Max kapalıyken. Cora kimin açıp kapattığını bilemediğinde satırı yazmaz.
 
 ## Dört sonuç
 
@@ -55,4 +61,4 @@ Hâlâ anlam veremiyorsanız [Bir şeyin neden değiştiğini bulma](/help/troub
 
 ## Günlükle birlikte okuyun
 
-Etkinlik, sistemin yaptıklarını gösterir. [Günlük](/help/max-records#journal) ise sizin elle yaptıklarınızı. İkisi birlikte çoğu sürprizi açıklar.
+Etkinlik günlüğü, sistemin yaptıklarını gösterir. [Günlük](/help/max-records#journal) ise sizin elle yaptıklarınızı. İkisi birlikte çoğu sürprizi açıklar.

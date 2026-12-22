@@ -2,7 +2,7 @@
 title: Cora Max'te otomasyonlar
 description: Cora Max'te Ayarlar, Otomasyonlar altında otomasyon oluşturun, açın, düzenleyin ve silin: tetikleyiciler, koşullar, Eğer ve Her zaman dalları, adımlar, Çalışma geçmişi.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Bir otomasyon bir pompayı açıp kapatıyorsa, kimse ekrana bakmıyor olsa bile
 
 ## Nerede bulunur {#where-to-find-them}
 
-**Ayarlar**'ı açın ve **CORA** grubunda **Otomasyonlar**'a dokunun. Altındaki satır, **Sahneler**, sahnelerin ayrı listesidir.
+**Ayarlar**'ı açın ve **Otomasyonlar** kutucuğuna dokunun. Yanındaki **Sahneler** kutucuğu sahnelerin ayrı listesidir.
 
 Liste, hesabınızdaki her akvaryumun her otomasyonunu gösterir. Birden fazla akvaryumunuz varsa her akvaryum için bir filtre çipi ve ayrıca **Tüm akvaryumlar** bulunur.
 
@@ -31,11 +31,11 @@ Her satırda şunlar görünür:
 
 Düzenlemek için bir satıra dokunun. Henüz hiçbiri yoksa liste *Henüz otomasyon yok. Bir otomasyon, tetikleyicilerinden biri gerçekleştiğinde adımlarını kendiliğinden çalıştırır.* der.
 
-Bir tane oluşturmak için **Yeni otomasyon**'a dokunun. Birden fazla akvaryumunuz varsa ve hiçbir akvaryum filtresi seçili değilse Cora Max önce **Adımlar hangi akvaryum için?** diye sorar. Adımların ekipmanını değiştireceği akvaryumu seçin.
+Bir tane oluşturmak için **Yeni otomasyon**'a dokunun. Birden fazla akvaryumunuz varsa ve hiçbir akvaryum filtresi seçili değilse Cora Max önce **Adımlar hangi akvaryum için?** diye sorar. Bir cihaz adımı yine o cihazın kendi akvaryumunu izler, yani bu Cora Max'teki her akvaryumun cihazlarını kullanabilirsiniz.
 
 ## Otomasyon oluşturma {#building}
 
-Düzenleyicinin başlığı **Yeni Otomasyon**, var olan biri için **Otomasyonu Düzenle**'dir. Yukarıdan aşağıya şunlar vardır:
+Düzenleyicinin başlığı **Yeni otomasyon**, var olan biri için **Otomasyonu Düzenle**'dir. Yukarıdan aşağıya şunlar vardır:
 
 1. **Ad.** Ad alanına (**Bu otomasyona bir ad verin**) dokunun ve bir ad yazın. Zorunludur.
 2. **Açık.** Bir anahtar. Otomasyonu çalıştırmadan saklamak için kapatın.
@@ -55,7 +55,10 @@ Altta **Kaydet**'e dokunun. Cora Max **Otomasyon kaydedildi.** der ve listeye d�
 | **Bir uyarı tetiklendiğinde** | Bir uyarı **Tetiklendi**, **Temizlendi** ya da ikisinde de, **Ne zaman** içinde ayarlanır. Hangi uyarı olduğunu **Uyarı** içinde seçin, sonraki tablo gösteriyor |
 | **Günün belirli bir saatinde** | Seçtiğiniz **Günler**'de (hiçbiri seçilmezse her gün) günün bir **Saat**'inde. Kendi saat diliminizde çalışır |
 | **Bir Cora cihazı çevrimdışı veya çevrimiçi olduğunda** | Bir Cora cihazı (**Cihaz** içinde seçin) **Çevrimdışı** olduğunda, yeniden **Çevrimiçi** olduğunda ya da her iki durumda, **Ne zaman** içinde ayarlanır |
+| **Bir priz açıldığında veya kapandığında** | Kim açıp kapatırsa kapatsın, bir priz durum değiştirir. **Priz**'i (bu Cora Max'teki tüm akvaryumlardan) ve **Değişiklik**'i seçin: **Açılır**, **Kapanır** ya da **Açılır veya kapanır** |
 | **Bir besleme başladığında** | Akvaryumda bir besleme başladığında. **Besleme kaynağı**'nı seçin: **Herhangi bir besleme**, **Neptune Apex besleme döngüsü**, **Jecod pompa beslemesi** ya da **Cora'nın başlattığı bir besleme** (Cora Mobile'dan, bir otomasyondan ya da Cora Assistant'tan). Her beslemede bir pompayı ya da skimmer'ı kapatmak için kullanın |
+
+**Bir priz açıldığında veya kapandığında**, Cora prizin değiştiğini gördüğünde çalışır, bu yüzden açma kapamayı biraz geriden izleyebilir. Açma kapama olmadan otomatik ile elle arasında geçen bir priz sayılmaz. İzlediği prizi kendisi açıp kapatan bir otomasyon, yeniden çalışabilmek için en az 2 dakika bekler. Seçilecek bir şey yoksa *İzlenecek priz henüz yok.* yazar.
 
 :::tip Bir Cora cihazı düştüğünde haberiniz olsun
 **Bir Cora cihazı çevrimdışı veya çevrimiçi olduğunda** ve **Bana bildirim gönder** adımını içeren bir otomasyon, ekipmanınızı okuyan Cora Max'in elektriği ya da Wi-Fi'si kesildiğinde size haber verir. Başka bir markanın ekipmanı için (Neptune Apex, Red Sea ve benzeri) **Bir uyarı tetiklendiğinde** ve ardından **Bir cihaz veri göndermeyi bırakır** seçeneğini kullanın.
@@ -87,7 +90,7 @@ Seçebileceğiniz cihaz sorunları:
 
 ## Koşullar {#conditions}
 
-Koşullar, bir bloğun adımlarının çalışıp çalışmayacağına karar verir. **Eğer** (ya da **Değilse ve**) altında **Koşul ekle**'ye dokunun, bir **Tür** seçin ve doldurun.
+Koşullar, bir bloğun adımlarının çalışıp çalışmayacağına karar verir. **Eğer** (ya da **Değilse ve**) altında **Koşul ekle**'ye dokunun, bir **Tür** seçin ve doldurun. Bir cihaz ya da priz için cihazın kendisini, bu Cora Max'teki tüm akvaryumlardan, her akvaryumun adı altında listelenenlerden seçersiniz. Bir akvaryum okunamazsa Cora Max *<akvaryum> kontrol edilemedi.* der ve **Tekrar dene**'yi gösterir.
 
 | Koşul | Neyi kontrol eder |
 |---|---|
@@ -117,7 +120,7 @@ Bir otomasyonun yalnızca bir bloğu olduğunda **Eğer**, bir **Her zaman** çi
 
 ## Adımlar {#steps}
 
-**Sonra** altında, otomasyonun ne yapacağını seçmek için **Adım Ekle**'ye dokunun. Bir adım tek bir şey yapar ve adımlar sırayla çalışır. Adımlar bir sahnedekilerle aynıdır ve yalnızca bu akvaryumda bulunan ekipman türleri sunulur. Hepsi [Cora Max'te sahneler](/help/max-automation#building-a-scene) sayfasında listelenir.
+**Sonra** altında, otomasyonun ne yapacağını seçmek için **Adım Ekle**'ye dokunun. Bir adım tek bir şey yapar ve adımlar sırayla çalışır. Adımlar bir sahnedekilerle aynıdır ve yalnızca bu Cora Max'teki akvaryumlarınızda bulunan ekipman türleri sunulur. Hepsi [Cora Max'te sahneler](/help/max-automation#building-a-scene) sayfasında listelenir.
 
 Her adımda:
 
@@ -148,7 +151,7 @@ Ne yaptığını görmek için bir otomasyonu açın ve üst çubuktaki saat sim
 
 Durdurulmuş bir çalışma **Çalışmadı: Cora durdurdu** gösterir. Henüz çalışma yoksa **Henüz çalışma yok.** yazar. Yüklenemezse **Çalışma geçmişi yüklenemedi.** ve **Tekrar dene** görürsünüz.
 
-Başarısız olan ya da bekleyecek olan bir adım beklemede kalmaz. Hemen süresi dolar, çalıştırma başarısız olarak kaydedilir ve otomasyonun adını, adımı ve nedenini söyleyen bir bildirim alırsınız. Örneğin cihazı çevrimdışıysa, onu yürütecek bir Cora Max yoksa, cihaz reddederse ya da yanıt vermezse veya bir ısıtıcı ya da soğutucu az önce açılıp kapatıldıysa adım başarısız olur. Bir otomasyonun yaptığı her eylem, nedeni olarak **Otomasyon kuralı** ile [Etkinlik](/help/max-activity) içinde kaydedilir.
+Başarısız olan ya da bekleyecek olan bir adım beklemede kalmaz. Hemen süresi dolar, çalıştırma başarısız olarak kaydedilir ve otomasyonun adını, adımı ve nedenini söyleyen bir bildirim alırsınız. Örneğin cihazı çevrimdışıysa, onu yürütecek bir Cora Max yoksa, cihaz reddederse ya da yanıt vermezse veya bir ısıtıcı ya da soğutucu az önce açılıp kapatıldıysa adım başarısız olur. Bir otomasyonun yaptığı her eylem, nedeni olarak **Otomasyon kuralı** ile [Etkinlik günlüğü](/help/max-activity) içinde kaydedilir.
 
 ## Bir otomasyonu kapatma ya da silme {#turning-off-or-deleting}
 

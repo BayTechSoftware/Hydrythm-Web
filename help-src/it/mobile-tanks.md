@@ -2,7 +2,7 @@
 title: Gestire le tue vasche
 description: Aggiungi un'altra vasca, passa da una vasca all'altra, cambia il loro ordine e quali vasche ricevono Reef Buddy, e rimuovi o ripristina una vasca.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -39,19 +39,19 @@ Su Cora Max, la Reef Room mostra tutte le vasche una accanto all'altra. Vedi [La
 
 ## Cambiare l'ordine {#changing-the-order}
 
-Vai in **Impostazioni** e tocca **Riordina vasche**, poi trascina le vasche nell'ordine che vuoi. Puoi anche trascinare una vasca dalla sua maniglia nell'elenco della schermata Impostazioni. **Riordina vasche** funziona solo quando hai almeno due vasche.
+Vai in **Impostazioni**, tocca **Gestisci vasche**, poi **Riordina vasche**, e trascina le vasche nell'ordine che vuoi. **Riordina vasche** funziona solo quando hai almeno due vasche.
 
 L'ordine è quello in cui le scorri sulla dashboard.
 
 ### L'ordine decide quali vasche ricevono Reef Buddy {#reef-buddy-and-tank-order}
 
-Il tuo piano copre un certo numero di vasche per il riepilogo (briefing) giornaliero di Reef Buddy. Cora lo dà alle prime nell'ordine di **Riordina vasche**. Con Essential, e durante la prova di 30 giorni, è solo la prima vasca. Advanced copre 5 vasche e Expert ne copre 20. Di più in [Piani e abbonamenti](/help/mobile-plans).
+Il tuo piano copre un certo numero di vasche per il riepilogo (briefing) giornaliero di Reef Buddy. Cora lo dà alle prime nell'ordine di **Impostazioni → Gestisci vasche → Riordina vasche**. Con Essential, e durante la prova di 30 giorni, è solo la prima vasca. Advanced copre 5 vasche e Expert ne copre 20. Di più in [Piani e abbonamenti](/help/mobile-plans).
 
 Se una vasca non riceve il riepilogo, spostala in cima all'elenco. Le vasche rimosse non contano. Una vasca che stai ancora facendo maturare (modalità Nuova vasca) è sempre coperta e non occupa un posto.
 
 ## Rimuovere una vasca {#removing-a-tank}
 
-1. Apri il profilo della vasca: tocca la matita nell'intestazione della vasca, oppure vai in **Impostazioni**, tocca la vasca e scegli **Modifica vasca**.
+1. Apri il profilo della vasca: tocca il nome della vasca sulla dashboard e scegli **Modifica vasca**, oppure vai in **Impostazioni**, tocca la vasca e scegli **Modifica vasca**.
 2. Scorri fino in fondo e tocca **Rimuovi vasca**.
 3. Cora chiede **Rimuovere questa vasca?** Tocca **Rimuovi**.
 
@@ -69,6 +69,6 @@ Quando rimuovi una vasca, una copia anonimizzata dello storico dei parametri va 
 
 ## Ripristinare una vasca rimossa {#restoring-a-removed-tank}
 
-Vai in **Impostazioni** e tocca **Vasche rimosse**. La riga compare solo quando hai una vasca rimossa. Tocca **Ripristina** accanto alla vasca. Letture, diario e dispositivi tornano esattamente come erano.
+Vai in **Impostazioni**, tocca **Gestisci vasche**, poi **Vasche rimosse**. La riga **Vasche rimosse** compare solo quando hai una vasca rimossa. Tocca **Ripristina** accanto alla vasca. Letture, diario e dispositivi tornano esattamente come erano.
 
 Cora Mobile non ha un modo per eliminare definitivamente una singola vasca. L'unico modo per eliminare i dati di una vasca è eliminare il tuo account. Vedi [I tuoi dati](/help/mobile-data-export).

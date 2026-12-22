@@ -2,7 +2,7 @@
 title: Sorun bildirme
 description: Cora Mobile içinden hata bildirin ya da geri bildirim gönderin, rapora nelerin eklendiğini görün, çökme raporlarını açın ya da desteğe e-posta yazın.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Başka birinin akvaryumuna paylaşılan bir bağlantıdan bakıyorsanız ekran g
 
 ## Otomatik çökme raporları
 
-**Yardım ve Destek** içinde, bildirim satırının altındaki **Çökme raporları gönder**, bir şeyin bozulduğunu fark edip yazmanıza gerek kalmadan aynı işi yapar. Cora Mobile durursa ya da bir ekran yüklenmezse teknik ayrıntıları gönderir. Akvaryum verisi, fotoğraf ya da hesap bilgisi eklenmez. Ayrıntılar [Cora Mobile ayarları](/help/mobile-settings#getting-help) sayfasında.
+Ayarlar'da **Gizlilik ve veriler** altındaki **Çökme raporları gönder**, bir şeyin bozulduğunu fark edip yazmanıza gerek kalmadan aynı işi yapar. Cora Mobile durursa ya da bir ekran yüklenmezse teknik ayrıntıları gönderir. Akvaryum verisi, fotoğraf ya da hesap bilgisi eklenmez. Ayrıntılar [Cora Mobile ayarları](/help/mobile-settings#your-data-and-privacy) sayfasında.
 
 ## Desteğe e-posta gönderme
 

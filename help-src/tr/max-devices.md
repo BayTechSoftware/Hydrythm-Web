@@ -2,7 +2,7 @@
 title: Cihazlar ve cihaz sağlığı
 description: Cihazlar sayfasını sağlık satırı ve filtrelerden bölümlere ve satırlara kadar okuyun, bir cihazı yeniden adlandırın, ekipman ekleyin ve sessiz kalan akvaryumu düzeltin.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Liste **Bazı cihazlar hâlâ yükleniyor: bu liste eksik olabilir.** diyorsa bi
 
 ### Bir cihazın adını değiştirme {#renaming-a-device}
 
-Cihazın satırına dokunun, sayfasında **Yeniden adlandır**'a dokunun ve yeni adı yazın. Cihazın kendi sayfasında adın yanında aynı işi yapan bir kalem bulunur. Cihazın kendi adına dönmek için adı boş bırakın. Ad telefonunuzla paylaşılır, orada da değişir.
+Cihazın satırına dokunun, sayfasında **Yeniden adlandır**'a dokunun ve yeni adı yazın. Cihazın kendi sayfasında üç nokta menüsündeki **Yeniden adlandır** aynı işi yapar. Cihazın kendi adına dönmek için adı boş bırakın. Ad telefonunuzla paylaşılır, orada da değişir.
 
 ### Cihaz ekleme ve kaldırma {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Aynı ekrandaki başka bir akvaryum güncellenmeye devam ederken bir akvaryumun 
 
 1. **Ayarlar → [o akvaryum] → Birincil Cora Max**'i açın. Bir cihazın atandığını ve çevrimiçi olduğunu kontrol edin.
 2. Bu akvaryumun başka bir Cora Max'i üst çubuğunda **Ana Cora çevrimdışı** gösteriyorsa birincil cihaz bağlantısını kaybetmiştir. Durum etiketinin ne anlama geldiği [Cora Max ana ekranı](/help/max-tour#what-the-status-pill-means) sayfasında anlatılır.
-3. **Ayarlar → Cora Max Ayarları → AĞ VE GÜNCELLEMELER → Cihaz yoklaması**, bu Cora Max'in cihazlarınızı ne sıklıkla okuduğunu gösterir. Burada yalnızca görüntüleyebilirsiniz. Cora Mobile'dan ayarlanır.
-4. **Ayarlar → Cora Max Ayarları** içindeki **Durum** bölümüne bakın. Hiçbir şeyi değiştirmeden her akvaryumun yoklama durumunu, son yoklama zamanını ve son bulut yazımını gösterir.
+3. **Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Cihaz yoklaması**, bu Cora Max'in cihazlarınızı ne sıklıkla okuduğunu gösterir. Burada yalnızca görüntüleyebilirsiniz. Cora Mobile'dan ayarlanır.
+4. **Ayarlar → Bu ekran → Durum** bölümüne bakın. Hiçbir şeyi değiştirmeden her akvaryumun yoklama durumunu, son yoklama zamanını ve son bulut yazımını gösterir.
 
 Bu işe yaramazsa [Sorun giderme](/help/troubleshooting) sayfasına göz atın.
 
@@ -136,4 +136,4 @@ Bu ayarlar, tıpkı duvardaki ekranda değiştirmişsiniz gibi, **yalnızca o ek
 
 **Akvaryumlar** altında, bu Cora Max'in gösterdiği her akvaryumun **Pano düzeni**, **Akvaryumu düzenle** ve yoklayan cihazını içeren bir kartı vardır. **Akvaryum Ekle** ve kaldırma simgesi hangi akvaryumları göstereceğini değiştirir ve bu değişiklikler tüm hesapta geçerlidir. Bunları yalnızca telefonunuzda yapabilirsiniz. Adımlar [Cora Max'i kurma](/help/max-setup#changing-which-tanks-it-shows) sayfasında. Bir akvaryumun Birincil Cora Max'inin hangi cihaz olacağı hem telefonunuzdan hem Cora Max'ten değiştirilebilir.
 
-**Sıfırla** altında **Ekranı sıfırla**, ekranı eşleştirme ekranına geri gönderir. Wi-Fi'nizde kalır, böylece onu Bluetooth üzerinden yeniden eşleştirebilirsiniz, akvaryum verileriniz de korunur. **Cihazı kaldır** onu hesabınızdan çıkarır. Akvaryum ölçümleriniz korunur ve onu daha sonra yeniden eşleştirebilirsiniz.
+**Sıfırla** altında **Ekranı sıfırla**, ekranı eşleştirme ekranına geri gönderir. Wi-Fi'nizde kalır, böylece onu Bluetooth üzerinden yeniden eşleştirebilirsiniz, akvaryum verileriniz de korunur. Sayfanın üç nokta menüsündeki **Cihazı kaldır** onu hesabınızdan çıkarır. Akvaryum ölçümleriniz korunur ve onu daha sonra yeniden eşleştirebilirsiniz.

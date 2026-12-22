@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Widget reference | Cora Help</title>
-  <meta name="description" content="Every widget type on the Cora Mobile dashboard, from value, gauge, graph, status and outlet to the device tiles, and when to use each one.">
+  <meta name="description" content="Every widget on the Cora Mobile dashboard, from number styles, gauges and graphs to combined, dosing, outlet and device tiles.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/help/mobile-widgets">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-widgets">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-widgets">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Widget reference | Cora Help">
-  <meta property="og:description" content="Every widget type on the Cora Mobile dashboard, from value, gauge, graph, status and outlet to the device tiles, and when to use each one.">
+  <meta property="og:description" content="Every widget on the Cora Mobile dashboard, from number styles, gauges and graphs to combined, dosing, outlet and device tiles.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/help/mobile-widgets">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -173,26 +173,27 @@
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/help/">Help</a></li><li><a href="/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/help/mobile-dashboard">Your dashboard</a></li></ol></nav>
       <h1>Widget reference</h1>
       
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-widget-types">The widget types</a></li><li><a href="#sizing">Sizing</a></li><li><a href="#what-a-parameter-widget-shows">What a parameter widget shows</a></li><li><a href="#value">Value</a></li><li><a href="#gauge">Gauge</a></li><li><a href="#graph">Graph</a></li><li><a href="#status">Status</a></li><li><a href="#outlet">Outlet</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Doser tiles</a></li></ul></nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-widget-types">The widget types</a></li><li><a href="#sizing">Sizing</a></li><li><a href="#what-a-parameter-widget-shows">What a parameter widget shows</a></li><li><a href="#value">Number tiles</a></li><li><a href="#gauge">Gauge</a></li><li><a href="#graph">Graph</a></li><li><a href="#status">Status</a></li><li><a href="#combined">Combined</a></li><li><a href="#dosing-tile">Dosing</a></li><li><a href="#outlet">Outlet</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Doser tiles</a></li></ul></nav>
 <p>A widget is one tile on your dashboard, and it shows one thing. This page goes through each type and what you can set on it.</p>
 <p>You add and arrange widgets in <a href="/help/mobile-dashboard-editing">the dashboard editor</a>. Tap a widget there to open its settings: <strong>Type</strong> and <strong>Parameter</strong> for a metric, the outlet or device for the others, then <strong>Width</strong> and <strong>Height</strong>, and <strong>Time range</strong> for a graph.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: A widget&#x27;s settings sheet in Cora Mobile"><img src="/help/img/mobile-widget-config.webp" alt="A widget&#x27;s settings sheet in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The lower half of a widget's settings: the parameter, width, height and time range, then Remove and Done.</figcaption></figure>
 <h2 id="the-widget-types">The widget types</h2>
-<div class="tw"><table class="stack"><thead><tr><th>Type</th><th>Shows</th></tr></thead><tbody><tr><td data-th="Type"><strong>Value</strong></td><td data-th="Shows">The current reading, its unit, age and source</td></tr><tr><td data-th="Type"><strong>Gauge</strong></td><td data-th="Shows">An arc with your range banded onto it and a knob at the value</td></tr><tr><td data-th="Type"><strong>Graph</strong></td><td data-th="Shows">A trend over a time range you choose</td></tr><tr><td data-th="Type"><strong>Status</strong></td><td data-th="Shows">The reading as plain text with a coloured dot</td></tr><tr><td data-th="Type"><strong>Outlet</strong></td><td data-th="Shows">A three-way control: Auto, Off, On</td></tr><tr><td data-th="Type"><strong>ReefBeat</strong></td><td data-th="Shows">One Red Sea™ unit, with its own summary</td></tr><tr><td data-th="Type"><strong>Apex module</strong></td><td data-th="Shows">One fitted Apex module, such as a Trident or DŌS</td></tr><tr><td data-th="Type"><strong>Jecod™</strong></td><td data-th="Shows">One Jecod pump, with its mode and intensity</td></tr></tbody></table></div>
-<p>Everything after Outlet is a <strong>device</strong> tile. Each one belongs to a piece of equipment instead of a parameter, and shows whatever that unit reports. Cora Max also has a <strong>Scene</strong> tile, which you add on Cora Max. See <a href="/help/max-dashboard-editing">Editing the Cora Max dashboard</a>.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Type</th><th>Shows</th></tr></thead><tbody><tr><td data-th="Type"><strong>Essential</strong>, <strong>Range</strong>, <strong>Trend</strong>, <strong>Change</strong>, <strong>Detailed</strong></td><td data-th="Shows">One reading as a number, in five styles</td></tr><tr><td data-th="Type"><strong>Gauge</strong></td><td data-th="Shows">The reading on a scale</td></tr><tr><td data-th="Type"><strong>Graph</strong></td><td data-th="Shows">A trend over a time range you choose</td></tr><tr><td data-th="Type"><strong>Status</strong></td><td data-th="Shows">The reading as plain text</td></tr><tr><td data-th="Type"><strong>Combined</strong></td><td data-th="Shows">Several readings in one tile</td></tr><tr><td data-th="Type"><strong>Dosing</strong></td><td data-th="Shows">Your dosing heads in one tile</td></tr><tr><td data-th="Type"><strong>Outlet</strong></td><td data-th="Shows">A three-way control: Auto, Off, On</td></tr><tr><td data-th="Type"><strong>ReefBeat</strong></td><td data-th="Shows">One Red Sea™ unit, with its own summary</td></tr><tr><td data-th="Type"><strong>Apex module</strong></td><td data-th="Shows">One fitted Apex module, such as a Trident or DŌS</td></tr><tr><td data-th="Type"><strong>Jecod™</strong></td><td data-th="Shows">One Jecod pump, with its mode and intensity</td></tr></tbody></table></div>
+<p>The tiles listed after <strong>Outlet</strong> are <strong>device</strong> tiles. Each one belongs to a piece of equipment instead of a parameter, and shows whatever that unit reports. Cora Max also has a <strong>Scene</strong> tile, which you add on Cora Max. See <a href="/help/max-dashboard-editing">Editing the Cora Max dashboard</a>.</p>
 <h2 id="sizing">Sizing</h2>
-<p><strong>Width</strong> and <strong>Height</strong> can each be <strong>1×</strong> or <strong>2×</strong>, so a widget is one or two cells wide and one or two cells tall. A graph is never one cell wide. On a three-column dashboard, a two-wide gauge takes up two thirds of the row. That's usually a good shape for your most important parameter.</p>
+<p><strong>Width</strong> and <strong>Height</strong> can each be <strong>1×</strong> or <strong>2×</strong>, so a widget is one or two cells wide and one or two cells tall. <strong>Combined</strong> and <strong>Dosing</strong> tiles can be as wide as the dashboard. Graph and combined tiles are at least two cells wide.</p>
 <h2 id="what-a-parameter-widget-shows">What a parameter widget shows</h2>
-<p>Value, Gauge, Graph and Status widgets all show a measured parameter, and they always show three things. Outlet and device tiles show their own state, since there's no single reading behind them.</p>
-<ul><li><strong>The value</strong>, in large type</li><li><strong>The age</strong> (<code>now</code>, <code>1h</code>, <code>2d</code>), which is how long ago the source last confirmed the value. For a probe, that's when its device last checked in, so a steady reading stays fresh. For a test-kit or ICP result, it's when you took the test. More in <a href="/help/mobile-dashboard#how-to-read-a-parameter-widget">Reading your dashboard</a>.</li><li><strong>The source</strong>, a small badge that says where the number came from</li></ul>
+<p>A parameter tile shows the parameter's name and the latest value. A reading in range carries no warning. One that needs a look turns the tile amber or red and says why, such as <strong>Near limit</strong> or <strong>Above target</strong>. See <a href="/help/mobile-dashboard#colours">Colours</a>.</p>
+<p>Once a reading is more than 15 minutes old, the tile also shows its age, such as <code>1h</code> or <code>2d</code>. More in <a href="/help/mobile-dashboard#how-to-read-a-parameter-widget">Reading your dashboard</a>.</p>
 <p>A parameter widget has no range or source setting of its own. The range comes from the tank's alert thresholds (long-press the widget on the dashboard), and the source from <a href="/help/mobile-probes">Parameter Mapping</a>. Tap the widget on the dashboard to see its full history, every source that reports it and your alert band.</p>
-<h2 id="value">Value</h2>
-<p>This is the plain number. It shows the current reading, its unit, how old it is and where it came from.</p>
-<p>Use it for parameters you check by the number more than by the trend, like calcium, magnesium or nitrate.</p>
+<h2 id="value">Number tiles</h2>
+<p>A number tile shows the reading in large type. Pick a style:</p>
+<div class="tw"><table class="stack"><thead><tr><th>Style</th><th>Adds to the number</th></tr></thead><tbody><tr><td data-th="Style"><strong>Essential</strong></td><td data-th="Adds to the number">Nothing. Just the value and any warning</td></tr><tr><td data-th="Style"><strong>Range</strong></td><td data-th="Adds to the number">A bar showing where the value sits against your target</td></tr><tr><td data-th="Style"><strong>Trend</strong></td><td data-th="Adds to the number">How far it moved and a small graph</td></tr><tr><td data-th="Style"><strong>Change</strong></td><td data-th="Adds to the number">The change in large type, and the value it moved from</td></tr><tr><td data-th="Style"><strong>Detailed</strong></td><td data-th="Adds to the number">A bigger graph with the lowest, highest, average and target</td></tr></tbody></table></div>
+<p>Test-kit and lab results are compared with the test before. Probes and automatic testers are compared with 24 hours ago.</p>
+<p>A small tile shows less. <strong>Detailed</strong> needs a tile two cells wide and two tall, and shows as <strong>Trend</strong> where there isn't room. <strong>Range</strong> also shows as <strong>Trend</strong> when there's no range. On a narrow tile, such as a 4-column dashboard, you may only see the name, value and unit.</p>
 <h2 id="gauge">Gauge</h2>
-<p>A gauge is an arc with your alert range marked on it, and a knob at the current value. The knob's colour tells you where you are: inside the range, drifting or out.</p>
+<p>A gauge shows where the value sits on a scale. A large tile draws an arc with the value in the middle. A small tile shows the value with a slim bar under it. Red marks show at the end of the scale when the value is near or past that limit. With no range there's no marker.</p>
 <p>Use it for the parameters you actively manage, like alkalinity, pH, salinity or temperature.</p>
-<aside class="cal cal-note"><p class="cal-t">Make gauges at least two columns wide</p><p>At one column the arc is too small to read quickly. If you're short on space, use a <strong>Value</strong> widget.</p></aside>
 <h2 id="graph">Graph</h2>
 <p>A graph is a sparkline over a time range you choose: 1h, 6h, 24h, 7d, 30d or 1y. It marks the high and low and labels the current value.</p>
 <p>For a parameter you test (with a Trident or a test kit), the line joins up your real tests. If there's only one test in the window, the line comes in from the test before it, and there's no high or low. If there's no test in the window, or nothing earlier to join a single test to, the tile shows <strong>Collecting…</strong> in place of a line.</p>
@@ -200,9 +201,18 @@
 <p>A graph is always <strong>at least two cells wide</strong>. A sparkline squeezed into one cell tells you nothing, so the editor won't let you make one.</p>
 <aside class="cal cal-note"><p class="cal-t">Pick the range that fits the parameter</p><p>pH swings on a daily cycle, so 24 hours shows you the pattern. Alkalinity moves over days, so 7 or 30 days tells you much more.</p></aside>
 <h2 id="status">Status</h2>
-<p>This shows the reading as plain text, with a coloured dot for in range, drifting or out. Use it for a parameter that has no useful gauge range.</p>
+<p>This shows the reading as plain text. When it needs a look it says <strong>Near limit</strong> or <strong>Out of range</strong>. Use it for a parameter that has no useful gauge range.</p>
+<h2 id="combined">Combined</h2>
+<p>One tile for several readings. Tap a reading to open its history.</p>
+<ul><li><strong>Chemistry</strong>: alkalinity, calcium and magnesium.</li><li><strong>Nutrients</strong>: nitrate and phosphate.</li><li><strong>Temperature</strong>: the last 24 hours, with a row under the graph showing when your heater, chiller or fan was on. Check under <strong>Heating and cooling</strong> in the tile's settings that each outlet is named correctly.</li><li><strong>pH and room CO₂</strong>: both on one graph. It's offered when the tank measures room CO₂.</li></ul>
+<h2 id="dosing-tile">Dosing</h2>
+<p>One tile for the dosing heads on the tank, from your Apex DŌS, ReefDose or Jecod dosers.</p>
+<ul><li>A solid bar is what the pump reports it has delivered.</li><li>A black mark shows where the schedule should be by now.</li><li>A dashed empty bar means the doser doesn't report deliveries. A planned dose is never shown as delivered.</li></ul>
+<p>Blue is on schedule, amber is running low, and red means a missed dose, an empty container or a fault. The tile writes the reason. It also shows the next dose and what's left where the doser reports them.</p>
+<p>The tile only shows what the doser reports. It can't tell whether liquid actually reached the tank, so check your containers and test your water as usual.</p>
+<p>In the tile's settings you can put the heads in order and hide some.</p>
 <h2 id="outlet">Outlet</h2>
-<p>This is a three-way switch for an Apex outlet: <strong>Auto</strong>, <strong>Off</strong> and <strong>On</strong>. You pick which outlet it controls.</p>
+<p>This is a three-way switch for an outlet, such as an Apex outlet: <strong>Auto</strong>, <strong>Off</strong> and <strong>On</strong>. You pick which outlet it controls.</p>
 <ul><li><strong>Auto</strong> gives the outlet back to whatever normally runs it. That might be a schedule, a rule or the controller it belongs to.</li><li><strong>Off</strong> and <strong>On</strong> are manual overrides. They stay until you change them back.</li></ul>
 <aside class="cal cal-warning"><p class="cal-t">Manual overrides don't wear off</p><p>Off means off until you set it back to Auto. If you switch a return pump off to work in the tank, put it back to Auto when you're done. Cora won't do it for you.</p></aside>
 <h2 id="reefbeat">ReefBeat</h2>
@@ -212,7 +222,7 @@
 <p>A tile for a doser (an Apex DŌS or a ReefDose) shows one row per head. A head name is never shrunk below a readable size. On a tall tile the row takes two lines, with the name on the first and what's left on the second, for example <em>40d</em> and <em>2.8 L</em>. On a short tile the detail line is dropped and the name stays readable.</p>
 <p>Set what comes first with <strong>Show remaining as</strong>: <strong>Days</strong> or <strong>Milliliters (mL)</strong>. A ReefDose head with no name of its own is shown as the device name followed by "head" and its number. A Jecod doser tile is read only and shows the daily plan, because Jecod doesn't report how much is left in the bottle.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-dashboard-editing"><span>Previous</span><b>Editing your dashboard</b></a><a class="pn-n" href="/help/mobile-sharing"><span>Next</span><b>Sharing your tank</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-18.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -603,7 +613,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

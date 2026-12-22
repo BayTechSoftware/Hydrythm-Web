@@ -2,7 +2,7 @@
 title: Parameter Mapping and probes
 description: See every device's readings in one list, choose which parameter each reading shows as and which device drives it, and record probe calibration and cleaning.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Use **Parameter Mapping** to tell Cora which parameter each reading shows as and
 
 ![Tank settings in Cora Mobile, with Parameter Mapping and Connected partners](img/mobile-tank-settings.webp "Settings, then your tank: Parameter Mapping is the second row.")
 
-It sits between **Edit tank** and **Alert thresholds**. The pencil at the top of the dashboard opens **Edit tank**, which doesn't have it. You can also reach it from the Neptune Apex device page.
+It sits between **Edit tank** and **Alert thresholds**. **Edit tank**, in the tank menu on the dashboard, doesn't have it. You can also reach it from the Neptune Apex device page.
 
 The screen is one list of devices, with a search field (**Search parameters**) above it. Search looks at parameter names, reading names, devices and brands. The same search field is in every parameter picker.
 

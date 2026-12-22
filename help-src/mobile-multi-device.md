@@ -2,7 +2,7 @@
 title: More than one Cora device
 description: With more than one Cora device, choose which one answers your voice and which one polls each tank, and see what works away from home.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ If either message keeps coming up, check that a Cora Max at the tank is online. 
 
 ## Where each device's state is shown
 
-Cora Max shows each tank's polling status under **Settings → Cora Max Settings → Status**. There's more in [Devices and device health](/help/max-devices).
+Cora Max shows each tank's polling status under **Settings → This screen → Status**. There's more in [Devices and device health](/help/max-devices).

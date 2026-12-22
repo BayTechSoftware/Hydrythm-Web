@@ -75,6 +75,8 @@ Elige la tarea que quieres hacer. Cada enlace abre los pasos para hacerla. Si al
 - [Borrar un aviso "puede que siga dosificando"](/help/troubleshooting#head-may-still-be-dosing)
 - [Apagar una bomba durante unos minutos](/help/mobile-assistant#what-cora-can-change)
 - [Crear una automatización](/help/mobile-automation)
+- [Ejecutar algo cuando una toma se enciende o se apaga](/help/mobile-automation#triggers)
+- [Ver qué se conmutó fuera de Cora](/help/mobile-activity#outside-changes)
 - [Recibir un aviso cuando mi Cora Max se desconecta](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Registros

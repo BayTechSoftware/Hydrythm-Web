@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Il tuo briefing quotidiano di Reef Buddy, cosa contiene, quando arriva, come leggere i punteggi e perché un briefing potrebbe non arrivare.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy è un breve sguardo quotidiano alla tua vasca. Arriva ogni mattina, ti dice cosa è cambiato e ti segnala quello che richiede attenzione prima che te ne accorga da solo.
 
-Lo vedi come scheda in cima alla dashboard, e come notifica quando c'è qualcosa su cui vale la pena agire.
+Lo vedi come riga sotto **Oggi** sulla dashboard, e come notifica quando c'è qualcosa su cui vale la pena agire.
 
 ![Un briefing di Reef Buddy](img/mobile-reefbuddy.webp "I punteggi Stabilità e Dati, un riassunto, poi le osservazioni che ci stanno dietro.")
 
@@ -32,13 +32,13 @@ Poi viene **Oggi in breve** e sotto ogni riscontro come una scheda: un'osservazi
 
 Cora filtra le osservazioni prima che arrivino a te. Un'osservazione deve reggere su più letture. Una sola non basta. Deve anche dirti qualcosa che un singolo grafico non mostrerebbe già.
 
-Tocca la scheda sulla dashboard, o la notifica giornaliera, per aprire la pagina Reef Buddy di quella vasca.
+Tocca la riga sulla dashboard, o la notifica giornaliera, per aprire la pagina Reef Buddy di quella vasca.
 
 ## Riaprire il briefing {#dismissing-the-card}
 
-Tocca **×** per togliere la scheda di oggi dalla dashboard. Quella di domani arriva comunque.
+Tocca **×** per togliere dalla dashboard la riga di oggi. Quella di domani arriva comunque.
 
-Per aprire il briefing di oggi dopo aver tolto la scheda, tocca il pulsante del giornale in alto sulla dashboard. Un briefing più vecchio si apre dalla sua notifica.
+Per aprire il briefing di oggi dopo aver tolto la riga, tocca **Reef Buddy** sotto **Altro per questa vasca → Registri**. Un briefing più vecchio si apre dalla sua notifica.
 
 ## Aggiornare il briefing con un nuovo test {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ I briefing usano anche altro oltre ai valori dei parametri. Possono usare le pro
 
 ## Quando arriva {#when-it-arrives}
 
-Una volta al giorno per ogni vasca, all'ora che scegli. La imposti in **Impostazioni → Orario del riepilogo**, accanto a **Notifiche**. Il briefing arriva entro circa 15 minuti da quell'ora, nel tuo fuso orario. Se non scegli mai, arriva alle 8:00.
+Una volta al giorno per ogni vasca, all'ora che scegli. La imposti in **Impostazioni → Orario del riepilogo**, subito sotto **Notifiche**. Il briefing arriva entro circa 15 minuti da quell'ora, nel tuo fuso orario. Se non scegli mai, arriva alle 8:00.
 
 Scegli un'ora successiva al tuo solito test del mattino, così il risultato di oggi è nel briefing.
 
@@ -68,7 +68,7 @@ Ogni vasca coperta dal tuo piano riceve il suo briefing, e ognuno parla solo di 
 :::
 
 :::note Cora Max ha la sua impostazione per Reef Buddy
-Anche Cora Max ha una sezione **Reef Buddy** nelle sue Impostazioni. Il suo **Orario del riepilogo** è la stessa impostazione del telefono: cambialo su uno dei due e lo seguono entrambi. L'interruttore del briefing a schermo appartiene solo a quel Cora Max. Spegnerlo lì non impedisce al briefing di arrivare sul telefono.
+Anche Cora Max ha queste impostazioni. Il suo **Orario del riepilogo**, in **Impostazioni → Avvisi e briefing**, è la stessa impostazione del telefono: cambialo su uno dei due e lo seguono entrambi. L'interruttore del briefing a schermo, in **Impostazioni → Questo schermo → Audio e voce**, appartiene solo a quel Cora Max. Spegnerlo lì non impedisce al briefing di arrivare sul telefono.
 :::
 
 ## Leggere i punteggi
@@ -87,15 +87,15 @@ Una sonda muta da più di 24 ore non viene presentata come valore attuale. Cora 
 
 Reef Buddy fa parte dei piani a pagamento. È compreso anche nella prova di 30 giorni che parte quando crei il tuo account.
 
-Ogni piano copre un certo numero di vasche: 1 nella prova e con Essential, 5 con Advanced e 20 con Expert. I briefing vanno alle prime vasche nell'ordine impostato in **Impostazioni → Riordina vasche**. Per includere una vasca che resta fuori, spostala più in alto nell'elenco. Le vasche rimosse non occupano un posto. Una vasca che stai ancora facendo maturare (modalità Nuova vasca) è sempre coperta e non occupa un posto.
+Ogni piano copre un certo numero di vasche: 1 nella prova e con Essential, 5 con Advanced e 20 con Expert. I briefing vanno alle prime vasche nell'ordine impostato in **Impostazioni → Gestisci vasche → Riordina vasche**. Per includere una vasca che resta fuori, spostala più in alto nell'elenco. Le vasche rimosse non occupano un posto. Una vasca che stai ancora facendo maturare (modalità Nuova vasca) è sempre coperta e non occupa un posto.
 
 Dopo la prova, un account gratuito vede una scheda Reef Buddy bloccata con **Vedi i piani** al posto del briefing, e non riceve la notifica del briefing. Di più in [Piani e abbonamenti](/help/mobile-plans).
 
 ## Se il briefing non è arrivato
 
-- **Niente richiedeva la tua attenzione.** In una buona giornata Reef Buddy resta in silenzio. La scheda è comunque sulla dashboard.
+- **Niente richiedeva la tua attenzione.** In una buona giornata Reef Buddy resta in silenzio. La riga è comunque sulla dashboard.
 - **La tua prova è finita.** Un account gratuito riceve la scheda bloccata e nessuna notifica.
-- **La vasca è oltre il limite del tuo piano.** Spostala più in alto in **Impostazioni → Riordina vasche**.
+- **La vasca è oltre il limite del tuo piano.** Spostala più in alto in **Impostazioni → Gestisci vasche → Riordina vasche**.
 - **Le notifiche sono spente.** Controlla [Notifiche](/help/mobile-notifications).
 
 Se hai spento **Consenti al Cora Assistant di usare i dati salvati della vasca**, il briefing arriva comunque, ma il suo riassunto è un testo fisso semplice e l'osservazione scritta dall'IA viene omessa. Vedi [Fare domande a Cora](/help/mobile-assistant#consent).

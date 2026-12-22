@@ -2,7 +2,7 @@
 title: Podłączanie sprzętu
 description: Jak podłączyć do Cory urządzenie Neptune Apex, Red Sea ReefBeat, Jecod albo AquaWiz, używać go bez Cora Max i naprawić przerwane połączenie.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 12
 group: Equipment
 ---
@@ -58,6 +58,7 @@ Urządzenie Red Sea obsługuje jedno akwarium. Wybranie innego przenosi je tam.
 
 Każde urządzenie dostaje własną stronę, a jego odczyty stają się źródłami. ReefDose zgłasza swoje głowice i pojemniki, ReefATO+ swój zbiornik i dolewki, ReefMat liczbę pozostałych dni, a ReefRun stan pomp. Co pozwala robić każda strona, opisuje [Sterowanie sprzętem](/help/mobile-device-control#red-sea).
 
+
 ## Jecod / Jebao {#jecod}
 
 Cora łączy się z pompami Jecod i może je odczytywać i nimi sterować. Dodaj pompę z **Urządzenia → Dodaj urządzenie → Jecod**. Pompa Jecod łączy się z Corą na jeden z dwóch sposobów i od tego zależy, co możesz z nią robić.
@@ -92,7 +93,7 @@ Logujesz się tylko raz, żeby Cora znalazła Twoje kontrolery. Potem Cora zacho
 
 Dostajesz alkaliczność jako źródło, a także pH, jeśli Twoje urządzenie je zgłasza i **Odczytuj też jego pH** jest włączone. Pierwszy odczyt przychodzi zaraz po połączeniu, razem z historią z ostatnich 6 godzin. Potem usługa Cora od AquaWiz wysyła odczyt co 12 godzin, taki jest limit AquaWiz, więc odczyt stamtąd może mieć nawet pół doby. Cora Max przy akwarium może też sam czytać kontroler co godzinę, gdy może go osiągnąć. Otwórz stronę urządzenia, żeby zobaczyć, kiedy zmierzono każdy odczyt i skąd pochodzi, i dotknij **Odczytaj teraz**, żeby dostać świeży (najwyżej raz na 15 minut). Co pokazuje karta AquaWiz i jej alerty, opisuje [Sterowanie sprzętem](/help/mobile-device-control#aquawiz).
 
-Aby przenieść kontroler do innego akwarium, otwórz jego stronę w **Urządzenia** i dotknij **Zmień** w sekcji **Akwaria**. Nie musisz ponownie logować się do AquaWiz.
+Aby przenieść kontroler do innego akwarium, otwórz jego stronę w **Urządzenia** i dotknij **Ustawienia** w menu z trzema kropkami, a potem **Zmień** w sekcji **Akwaria**. Nie musisz ponownie logować się do AquaWiz.
 
 :::note Cora zachowuje tylko Twoją nazwę użytkownika
 Cora używa Twojego hasła tylko raz, podczas łączenia, i go nie przechowuje. Zmiana hasła AquaWiz nie rozłącza Cora. Odłączenie zatrzymuje odczyt kontrolera, a Cora zapomina Twoją nazwę użytkownika; nie wylogowuje Cię z aplikacji AquaWiz. Dotychczasowe odczyty zostają.
@@ -117,7 +118,7 @@ Cora zachowuje pełną godzinową historię Twojego kontrolera. Po połączeniu 
 
 ## Ręczne zapisywanie {#logging-by-hand}
 
-Niektóre parametry pochodzą z testu kropelkowego, a nie ze sprzętu. Żeby wpisać wynik, przewiń na dół panelu i dotknij **Zapisz parametry**.
+Niektóre parametry pochodzą z testu kropelkowego, a nie ze sprzętu. Żeby wpisać wynik, dotknij **Zapisz test** pod nazwą akwarium na panelu.
 
 Odczyty zapisane ręcznie liczą się tak samo jak inne. Pokazują się na widżetach z własnym źródłem i wiekiem i trafiają do Reef Buddy. Cora porównuje też z nimi Twoje sondy, gdy mówi, że dwa źródła się nie zgadzają.
 

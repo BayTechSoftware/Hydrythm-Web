@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#creating-one">Creating one</a></li><li><a href="#what-it-contains">What it contains</a></li><li><a href="#choosing-what-appears">Choosing what appears</a></li><li><a href="#shape">Shape</a></li><li><a href="#sending-it">Sending it</a></li></ul></nav>
 <p>Cora can make a <strong>tank snapshot</strong>: one picture of your tank's current parameters, laid out for social media or a message to a friend.</p>
 <h2 id="creating-one">Creating one</h2>
-<p>Tap the share icon in the tank header on the dashboard. You can also tap the camera icon at the top of a Health Report. <strong>Tank Snapshot</strong> opens with a preview of the card, and nothing is sent until you choose where it goes.</p>
+<p>Tap <strong>Share snapshot</strong> under <strong>More for this tank → Tank</strong> on the dashboard. You can also tap the camera icon at the top of a Health Report. <strong>Tank Snapshot</strong> opens with a preview of the card, and nothing is sent until you choose where it goes.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The tank snapshot sheet"><img src="/help/img/mobile-sharing.webp" alt="The tank snapshot sheet" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Choose which metrics appear, and the shape of the card.</figcaption></figure>
 <h2 id="what-it-contains">What it contains</h2>
 <p>The card shows your tank's name, age, type and livestock count, plus its health score when there's a recent one. Below that are the metrics you picked, each with its current value and recent trend.</p>
@@ -190,7 +190,7 @@
 <p><strong>Share</strong> opens your phone's usual share sheet, so you can send the card anywhere your phone can send a picture. Nothing leaves your account until you pick where it goes.</p>
 <aside class="cal cal-note"><p class="cal-t">A snapshot doesn't give access</p><p>A snapshot is only a picture. It doesn't let anyone into your account, your history or your equipment. If someone's looking after the tank while you're away, use <a href="/help/mobile-vacation">Going away</a>. It makes a read-only page for them. If a maintenance company looks after your tank, <a href="/help/mobile-partners">Connected partners</a> lets it read the tank with a code you give it.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-widgets"><span>Previous</span><b>Widget reference</b></a><a class="pn-n" href="/help/mobile-devices"><span>Next</span><b>Adding, editing and removing devices</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-03.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -581,7 +581,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

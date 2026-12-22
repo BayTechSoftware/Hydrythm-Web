@@ -2,7 +2,7 @@
 title: Uyarılar ve eşikler
 description: Her ölçüm için sağlıklı aralığı ayarlayın, bir uyarının sizi ne sıklıkla bilgilendirebileceğini seçin ve bir cihazın neden "bildirim yapmıyor" olduğunu öğrenin.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Bir ölçüm onun için belirlediğiniz aralığın dışına çıktığında bir uyarı alırsınız. Bu sayfa bu aralıkları ayarlamayı, bir uyarı tetiklendiğinde ne olduğunu ve Cora'nın bir cihazın bildirmeyi bıraktığını söylemeden önce ne kadar beklediğini anlatır.
 
-**Uyarı Merkezi**'ni açmak için panonun altındaki düğme satırında **Uyarılar**'a dokunun. Aynı ekran Ayarlar → akvaryumunuz → **Uyarı eşikleri** yolunda da var.
+**Uyarı eşikleri** sayfasını açmak için panoda **Bu akvaryum için daha fazlası → Kayıtlar** altında **Uyarı eşikleri**'ne dokunun. Uyarı aralıkları Ayarlar → akvaryumunuz → **Uyarı eşikleri** yolunda da var.
 
-![Cora Mobile'da Uyarı Merkezi'nin Etkin sekmesi](img/mobile-alerts.webp "Etkin uyarılar, her biri önem düzeyi, onu neyin tetiklediği ve ne zaman tetiklendiğiyle, ayrıca Kuralı görüntüle ve Bu uyarıyı açıkla.")
+![Cora Mobile'da Uyarı eşikleri sayfasının Etkin sekmesi](img/mobile-alerts.webp "Etkin uyarılar, her biri önem düzeyi, onu neyin tetiklediği ve ne zaman tetiklendiğiyle, ayrıca Kuralı görüntüle ve Bu uyarıyı açıkla.")
 
-## Uyarı Merkezi {#alert-center}
+## Uyarı eşikleri sayfası {#alert-center}
 
 İki sekmesi vardır. **Etkin**, şu anda açık olan uyarıları bir sayı rozetiyle listeler. **Kurallar**, onları oluşturan kuralları tutar.
 
@@ -92,10 +92,14 @@ Bir AquaWiz KH Controller, her AquaWiz için ve Cora Max olmadan da, şu durumla
 - dozaj pompası arıza bildirdiğinde;
 - pH probu bozulduğunda ya da ömrünün sonuna yaklaştığında.
 
-Alkalinite takviyesi azaldığında uyarı, kontrolörde belirlediğiniz uyarı seviyesini kullanır. Bunu yine Uyarı Merkezi'nden değiştirebilirsiniz. Su kutusu seviyesi bir saatten uzun süre düşük ya da yüksek kalırsa da uyarı gelir, ancak bunun için Cora Max'in saatlik okuması gerekir (bkz. [Cora Max'ten ekipman kontrolü](/help/max-device-control#aquawiz-hourly)): AquaWiz'in 12 saatlik bulut okuması bunu taşımaz.
+Alkalinite takviyesi azaldığında uyarı, kontrolörde belirlediğiniz uyarı seviyesini kullanır. Bunu yine **Uyarı eşikleri** sayfasından değiştirebilirsiniz. Su kutusu seviyesi bir saatten uzun süre düşük ya da yüksek kalırsa da uyarı gelir, ancak bunun için Cora Max'in saatlik okuması gerekir (bkz. [Cora Max'ten ekipman kontrolü](/help/max-device-control#aquawiz-hourly)): AquaWiz'in 12 saatlik bulut okuması bunu taşımaz.
 
 Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazsa bir kez kritik bildirim alırsınız, *"[Kafa]: hâlâ dozluyor olabilir"*. O kafanın sayfasındaki kırmızı bir şerit, telefonda ve Cora Max'te, Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı söyler ve Cora onu durdurmayı denemeye devam eder. Kafayı Apex Fusion'da kontrol ettikten sonra şeritteki **Kafayı Fusion'da kontrol ettim** düğmesine dokunup onaylayın. Telefonda istek akvaryumun Cora Max'i üzerinden gider ve telefon *"Cora Max'ten uyarıyı temizlemesi istendi. Cora Max bunu yapınca burada kaybolur."* der.
 
+
+## Yanıtlayan cihazınız dinlemeyi bırakırsa {#not-listening}
+
+Evinizdeki bir Cora Max, **Yanıtlayan cihaz**, "Hey Cora" için dinler. Çevrimiçi olduğu hâlde 15 dakikadan uzun süredir dinlemiyorsa *"[Ad]: "Hey Cora" dinlenmiyor"* bildirimini alırsınız. O Cora Max'i yeniden başlatın ya da **Ayarlar → Cora Assistant** içinden başka birini seçin. Yeniden dinlemeye başladığında *"[Ad]: yeniden dinliyor"* gelir. **Uyandırma sözcüğü** anahtarı kapalıysa bu uyarıyı almazsınız. **Ayarlar → Bildirimler** içinde **Ekipman Arızaları** altındadır. Çevrimdışı bir Cora Max'in kendi uyarısı vardır.
 
 ## Bir cihaz bildirmeyi bıraktı {#stopped-reporting}
 

@@ -1,106 +1,115 @@
 ---
 title: Dein Dashboard lesen
-description: So liest du das Dashboard von Cora, von Widgets, Alter der Messwerte und Quellen bis zu dem, was die Farben bedeuten, und den Karten, die kommen und gehen.
+description: So liest du das Dashboard von Cora: von den Schnellaktionen und den Karten für heute bis zu Messwertalter, Farben und allem rund um das Becken.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 6
 group: Your dashboard
 ---
 
-Das Dashboard ist ein Raster aus **Widgets** für ein Becken. Jedes Widget zeigt eine Sache. Was darauf kommt, entscheidest du, wie unter [Dein Dashboard bearbeiten](/help/mobile-dashboard-editing) beschrieben.
+Das Dashboard zeigt ein Becken. Oben stehen der Beckenname und vier Tasten, darunter deine Bereiche: die Karten für heute, deine **Widgets** und alles Weitere zum Becken. Jedes Widget ist eine Kachel. Was darauf kommt, entscheidest du, wie unter [Dein Dashboard bearbeiten](/help/mobile-dashboard-editing) beschrieben.
 
 ![Ein Dashboard in Cora Mobile](img/mobile-dashboard.webp "Die Beckenkopfzeile und die Reef Buddy-Karte, dann Anzeigen, Werte, Diagramme und Gerätekacheln.")
 
 ## Die Beckenkopfzeile {#the-tank-header}
 
-Jedes Dashboard beginnt mit:
+Oben steht der Beckenname. Tippe darauf, um das Beckenmenü zu öffnen:
 
-- Dem Beckennamen, mit einem kleinen Zeichen daneben. Tippe auf den Namen, um das Becken umzubenennen. Mehr tut er nicht.
-- **Füttern**, nur bei einem Becken mit Neptune Apex. Es öffnet **Fütterungsmodus** mit den Zyklen **Feed A** bis **Feed D** deines Apex. Dein Apex entscheidet, was pausiert und wann es zurückkommt, so wie du es dort eingerichtet hast. Während ein Zyklus läuft, zeigt die Taste, welcher es ist, zum Beispiel **Feed A**. Tippe darauf und wähl **Fütterung abbrechen**, um ihn vorzeitig zu beenden. Unterwegs schickt ein Cora Max am Becken den Befehl für dich.
-- **Läuft gerade**, ein kleines Etikett, das erscheint, solange etwas läuft, etwa ein Futtermodus, eine Szene oder eine Dosierung. Tippe darauf für eine Karte mit einer Zeile pro laufender Sache und ihrer Uhr, und mit einem Knopf **Stopp**, wo Cora diese Art von Sache stoppen kann. Danach steht in der Zeile **Gestoppt** oder **Nicht bestätigt**, wenn das Gerät es nicht bestätigt hat. Ein Futtermodus, der außerhalb von Cora gestartet wurde, zeigt kein Etikett.
-- Dem Zeitungssymbol, das das neueste **Reef Buddy**-Briefing öffnet.
-- Dem Teilen-Symbol, das einen Schnappschuss des Beckens macht. Siehe [Dein Becken teilen](/help/mobile-sharing).
-- Dem Lineal, das **Einheiten** für dieses Becken öffnet. Siehe [Dein Beckenprofil](/help/mobile-tank-profile#units).
-- Dem Stift rechts, der [das Beckenprofil](/help/mobile-tank-profile) öffnet.
+- Deine Becken unter **Becken wechseln**.
+- **Umbenennen**, um den Namen des Beckens zu ändern.
+- **Becken bearbeiten**, das [das Beckenprofil](/help/mobile-tank-profile) öffnet.
 
-:::note Drei Bedienelemente, die sich ähneln
-Der Beckenname benennt das Becken um. Der Stift rechts öffnet das **Profil** des Beckens. Um das Dashboard selbst zu bearbeiten, tippe auf **Dashboard bearbeiten** direkt unter den Widgets.
-:::
+Hast du mehr als ein Becken, kannst du auch zur Seite wischen, um zwischen ihnen zu wechseln. Siehe [Deine Becken verwalten](/help/mobile-tanks).
 
-Hast du mehr als ein Becken, wisch zur Seite, um zwischen ihnen zu wechseln. Siehe [Deine Becken verwalten](/help/mobile-tanks).
+Unter dem Namen sitzen vier Tasten:
+
+- **Test eintragen**, um Testkit-Messwerte von Hand einzugeben.
+- **Füttern** öffnet das Füttern-Menü, bei jedem Becken. Es zeigt deine Szenen, die als **Fütterung starten** und **Fütterung beenden** verknüpft sind, dann bei einem Becken mit Neptune Apex die Fütterungszyklen **A** bis **D** deines Apex, dann das **Fütterungsprotokoll**. Ist keine Szene verknüpft, legst du mit **Szene erstellen** eine an. **Bearbeiten** öffnet eine verknüpfte Szene, und eine laufende zeitgesteuerte Szene zeigt ihre Restzeit und **Stopp**. Bei den Apex-Zyklen entscheidet dein Apex, was pausiert und wann es zurückkommt, so wie du es dort eingerichtet hast. Während ein Zyklus läuft, zeigt die Taste, welcher es ist, zum Beispiel **Feed A**. Tippe darauf und wähl **Fütterung abbrechen**, um ihn vorzeitig zu beenden. Unterwegs schickt ein Cora Max am Becken den Apex-Befehl für dich. Das **Fütterungsprotokoll** hält eine Fütterung fest, die von deiner Routine abweicht. Siehe [Das Tagebuch](/help/mobile-journal) und [Alles zum Füttern pausieren](/help/mobile-automation#pause-for-feeding).
+- **Wartung**, für die Aufgaben des Beckens.
+- **Cora fragen**, das den [Assistant](/help/mobile-assistant) öffnet.
+
+Läuft ein Futtermodus, eine Szene oder eine Dosierung, erscheint über den Tasten ein Banner mit dem Namen und einer Taste **Stopp**. Tippe auf das Banner, um **Läuft gerade** zu sehen, mit einer Zeile pro laufender Sache und ihrer Uhr. **Stopp** gibt es dort, wo Cora diese Art von Sache stoppen kann. Danach steht in der Zeile **Gestoppt** oder **Nicht bestätigt**, wenn das Gerät es nicht bestätigt hat. Ein Futtermodus, der außerhalb von Cora gestartet wurde, zeigt kein Banner.
+
+## Heute {#today}
+
+**Heute** enthält bis zu drei Karten. Die Überschrift erscheint nur, wenn es eine Karte gibt.
+
+- **Warnungen.** Sie sagt, wie viele Warnungen aktiv sind, und nennt sie. Tippe darauf, um **Warnschwellen** zu öffnen. Ist nichts aktiv, steht dort **Keine Warnungen**.
+- **Heute fällig.** Die älteste Wartungsaufgabe, die fällig oder überfällig ist, mit der Anzahl der weiteren. Tippe auf **Fertig**, um sie zu erledigen. Das kannst du gleich danach rückgängig machen.
+- **Reef Buddy.** Das heutige Briefing, unten beschrieben.
+
+Tippe auf **×**, um eine Karte wegzuräumen. Die Karten für Warnungen und **Heute fällig** kommen nach Mitternacht zurück, oder früher, wenn eine neue Warnung oder Aufgabe auftaucht. Eine Karte wegzuräumen löscht die Warnung nicht und erledigt die Aufgabe nicht. Du kannst den ganzen Bereich **Heute** unter **Dashboard bearbeiten** ausblenden.
 
 ## Die Reef Buddy-Karte {#the-reef-buddy-card}
 
-Über den Widgets fasst eine Karte das neueste Briefing zusammen. Sie zeigt die Schlagzeile, eine Bewertung von 100, sobald Cora genug Daten hat, das Datum und wie viele Insights und abdriftende Messwerte es gibt. Tippe darauf, um das ganze Briefing zu öffnen, oder schließ sie mit **×**. Mit dem nächsten Briefing erscheint eine neue Karte. Mehr dazu unter [Reef Buddy](/help/mobile-reef-buddy).
+Diese Zeile unter **Heute** zeigt die Schlagzeile des neuesten Briefings. Sie sagt auch, ob es Messwerte zu prüfen gibt, und nennt das Datum, wenn das Briefing nicht von heute ist. Tippe darauf, um das ganze Briefing zu öffnen, oder schließ sie mit **×** für diesen Tag. Öffnen kannst du es weiterhin über **Reef Buddy** unter **Mehr für dieses Becken**. Mehr dazu unter [Reef Buddy](/help/mobile-reef-buddy).
 
 ## Ein Wasserwert-Widget lesen {#how-to-read-a-parameter-widget}
 
-Ein Widget für einen **gemessenen Wasserwert** zeigt immer dieselben drei Dinge an denselben Stellen. Geräte- und Steuerungskacheln, etwa eine Steckdose, eine Dosiereinheit oder eine Pumpe, zeigen stattdessen ihren eigenen Zustand, weil hinter ihnen kein einzelner Messwert steht.
+Ein Widget für einen **gemessenen Wasserwert** zeigt den Messwert unter dem Namen des Wasserwerts. Geräte- und Steuerungskacheln, etwa eine Steckdose, eine Dosiereinheit oder eine Pumpe, zeigen stattdessen ihren eigenen Zustand.
 
-Der Wert ist der Messwert selbst, groß in der Mitte.
+Das Alter, etwa `1h` oder `2d`, erscheint, sobald ein Messwert älter als 15 Minuten ist. Es ist, wie lange es her ist, dass die Quelle diesen Wert zuletzt bestätigt hat, nicht wann der Bildschirm zuletzt aktualisiert hat. Bei einer Sonde ist das, wann ihr Gerät sich zuletzt gemeldet hat, ein gleichbleibender Messwert einer funktionierenden Sonde bleibt also frisch, auch wenn sich die Zahl nicht ändert. Bei einem Testkit- oder ICP-Ergebnis ist es, wann du den Test gemacht hast. Ein Alter, das bei einer Sonde immer weiter wächst, heißt, dass ihr Gerät sich nicht mehr meldet.
 
-Das Alter steht darunter oder daneben, als `now`, `1h` oder `2d`. Es ist, wie lange es her ist, dass die Quelle diesen Wert zuletzt bestätigt hat, nicht wann der Bildschirm zuletzt aktualisiert hat. Bei einer Sonde ist das, wann ihr Gerät sich zuletzt gemeldet hat, ein gleichbleibender Messwert einer funktionierenden Sonde bleibt also frisch, auch wenn sich die Zahl nicht ändert. Bei einem Testkit- oder ICP-Ergebnis ist es, wann du den Test gemacht hast. Ein Alter, das bei einer Sonde immer weiter wächst, heißt, dass ihr Gerät sich nicht mehr meldet.
+Bei Kacheln **Anzeige**, **Diagramm** und **Status** steht neben dem Alter ein kleines Quellenzeichen. Tippe auf ein beliebiges Wasserwert-Widget, um zu sehen, woher die Zahl kommt: von einer Sonde, einem Controller, einem Laborergebnis oder von dir mit einem Testkit.
 
-Das Quellenabzeichen ist die kleine Markierung neben dem Alter. Es zeigt, woher die Zahl kommt: von einer Sonde, einem Controller, einem Laborergebnis oder von dir mit einem Testkit. Tippe auf das Widget, um die Quelle ausgeschrieben zu sehen, mit ihrem jüngsten Verlauf.
+Unter der Überschrift **Wasserwerte** sagt eine Zeile, wann die Messwerte zuletzt aktualisiert wurden. Endet sie auf **über Cora + Cora Cloud**, tippe darauf, um zu sehen, wie sie auf dein Handy gekommen sind.
 
 :::note Warum das Alter wichtig ist
-Ein perfekter Alkalinitäts-Messwert von vor vier Tagen ist nicht deine Alkalinität heute. Jeder Wert zeigt sein Alter, damit du den Unterschied schnell siehst.
+Ein perfekter Alkalinitäts-Messwert von vor vier Tagen ist nicht deine Alkalinität heute. Schau auf das Alter, bevor du nach einer Zahl handelst.
 :::
 
 ## Farben {#colours}
 
-Cora nutzt wenig Farbe, und jede Farbe bedeutet immer dasselbe:
+Eine Kachel, deren Messwert im Bereich liegt, zeigt keine Warnung. Braucht etwas deinen Blick, wechselt die ganze Kachel die Farbe, zeigt ein kleines Warnzeichen und sagt, wo Platz ist, warum.
 
-| Farbe | Bedeutung |
+| Was du siehst | Bedeutung |
 |---|---|
-| Grün | Sicher innerhalb des Bereichs für diesen Wasserwert |
-| Bernstein | Nah am Rand. **Meist noch innerhalb des Bereichs**, im letzten Zehntel davon |
-| Rot | Über den Rand hinaus, und es lohnt sich zu handeln |
-| Grau | Keine Bewertung. Es gibt keinen aktuellen Messwert oder keinen brauchbaren Bereich zum Bewerten |
+| Eine schlichte Kachel | Im Bereich für diesen Wasserwert, oder es gibt keinen Bereich zum Bewerten |
+| Bernsteinfarbene Kachel: **Nahe Grenze** | **Noch innerhalb des Bereichs**, im letzten Zehntel davon |
+| Bernsteinfarbene Kachel: **Über dem Ziel** oder **Unter dem Ziel** | Knapp jenseits eines Bereichs, den **Cora vorgibt** |
+| Rote Kachel: **Über dem Ziel**, **Unter dem Ziel** oder **Außerhalb** | Jenseits deines Bereichs oder deutlich jenseits von Coras Bereich, und es lohnt sich zu handeln |
+
+Die genauen Wörter hängen von der Kachel ab. Die Markierung auf einer Anzeige ist außerdem grün, solange der Messwert im Bereich liegt.
 
 :::note Bernstein heißt meist "für jetzt in Ordnung, aber mit Drift"
-Bernstein ist ein Puffer. Ein Messwert innerhalb seines Bereichs, aber in dessen letzten 10 %, wird bernsteinfarben, damit du eine Drift siehst, solange noch Zeit zum Handeln ist.
-
 Es gibt zwei Feinheiten.
 
-**Ein Bereich, den du selbst festlegst, ist eine harte Grenze.** Überschreitest du ihn, wird das Widget sofort rot, ohne bernsteinfarbenen Puffer. Ein Bereich, den **Cora vorgibt**, ist weicher. Wird er überschritten, zeigt das Widget für die ersten 10 % jenseits des Rands Bernstein und danach Rot.
+**Ein Bereich, den du selbst festlegst, ist eine harte Grenze.** Überschreitest du ihn, wird die Kachel sofort rot. Ein Bereich, den **Cora vorgibt**, ist weicher. Wird er überschritten, zeigt sie für die ersten 10 % jenseits des Rands Bernstein und danach Rot.
 
-**Eine einseitige Grenze**, etwa eine Obergrenze für einen Schadstoff oder eine Untergrenze für einen Nährstoff, wird nur an ihrer oberen Kante bewertet. Kupfer bei null ist also grün und wird nicht bernsteinfarben, weil es am unteren Ende der Skala liegt.
+**Eine einseitige Grenze**, etwa eine Obergrenze für einen Schadstoff oder eine Untergrenze für einen Nährstoff, wird nur auf dieser Seite bewertet.
 :::
-
-Ein Widget mit bernsteinfarbenem oder rotem Rahmen braucht Aufmerksamkeit. Das ganze Widget bekommt den Rahmen, damit du es beim Scrollen bemerkst.
 
 Um einen Bereich zu ändern, drück lange auf das Widget. Mehr dazu unter [Warnungen und Schwellenwerte](/help/mobile-alerts).
 
 ## Karten, die kommen und gehen {#cards-that-come-and-go}
 
-Manche Karten erscheinen nur, wenn es etwas zu sagen gibt. Die meisten sitzen zwischen der Kopfzeile und den Widgets.
+Manche Karten erscheinen nur, wenn es etwas zu sagen gibt. Die meisten sitzen unter den vier Tasten, über deinen Bereichen.
 
 | Karte | Wann sie erscheint | Worauf du tippst |
 |---|---|---|
+| **Trage deinen ersten Wassertest ein** | Keine Messwerte und keine verknüpfte Ausrüstung | Die Karte. Siehe [Cora Mobile einrichten](/help/mobile-setup#the-first-test-card) |
 | **Startest du ein neues Becken?** | Bei einem Becken ganz ohne Messwerte. Hast du angefangen, wird daraus **Einfahren fortsetzen** | Die Karte, um das geführte Einfahren zu starten. Siehe [Geführte Journeys](/help/mobile-journeys) |
-| **Beckenwerte** mit *Noch keine Messwerte* | Das Becken hat noch keine Messwerte | **Becken konfigurieren** |
-| *Deine Messwerte waren nicht erreichbar: Zeigt zwischengespeicherte Daten.* | Cora kann die neuesten Messwerte nicht laden, oft ohne Verbindung | **Erneut versuchen** |
 | **Laborergebnis von {lab} wartet auf dich.** | Ein Labor hat ein Ergebnis geschickt, und Cora muss wissen, für welches Becken es ist | **Becken wählen**. Siehe [ICP und Gesundheitsberichte](/help/mobile-icp-health) |
 | Profilhinweis (**Schalte klügere Einblicke frei**) | Das Beckenprofil ist zu weniger als 80 % ausgefüllt | Die Karte, um mit dem Profil weiterzumachen |
 | **Cora Advanced Testphase: noch 9 Tage** | Die letzten Tage deiner Testphase | Die Karte oder **Advanced behalten**. Siehe [Pläne und Abos](/help/mobile-plans) |
-| **Reef Buddy** | Ein Briefing ist fertig | Die Karte |
 | **Wie fütterst du normalerweise?** | Du hast keine Fütterungsroutine festgelegt | **Routine einrichten** |
 | *Die Red Sea-Messwerte werden nicht mehr aktualisiert.* | Nichts fragt die Red Sea-Geräte dieses Beckens ab | Siehe [Warnungen und Schwellenwerte](/help/mobile-alerts) |
-| **Trage deinen ersten Wassertest ein** | Keine Messwerte und keine verknüpfte Ausrüstung, unter den Widgets | Die Karte. Siehe [Cora Mobile einrichten](/help/mobile-setup#the-first-test-card) |
+| *Noch keine Messwerte* (unter **Wasserwerte**) | Das Becken hat noch keine Messwerte | **Becken konfigurieren** |
+| *Deine Messwerte waren nicht erreichbar: Zeigt zwischengespeicherte Daten.* (unter **Wasserwerte**) | Cora kann die neuesten Messwerte nicht laden, oft ohne Verbindung | **Erneut versuchen** |
 
-## Unter den Widgets {#below-the-widgets}
 
-![Der untere Teil des Dashboards in Cora Mobile](img/mobile-dashboard-foot.webp "Dashboard bearbeiten, die Tasten Wasserwerte protokollieren, Werteverlauf und Fütterung und Verknüpfungen zu den vier Aufzeichnungsbereichen.")
+## Mehr für dieses Becken {#below-the-widgets}
 
-Von oben nach unten findest du:
+![Der untere Teil des Dashboards in Cora Mobile](img/mobile-dashboard-foot.webp)
 
-- Eine Zeile, die sagt, wann das Dashboard zuletzt aktualisiert wurde und welche Quellen es genutzt hat, mit **Dashboard bearbeiten** daneben. Das öffnet den [Dashboard-Editor](/help/mobile-dashboard-editing).
-- Die Karte **Trage deinen ersten Wassertest ein**, bei einem Becken ohne Messwerte und ohne verknüpfte Ausrüstung.
-- **Wasserwerte protokollieren**, um Testkit-Messwerte von Hand einzutragen.
-- **Werteverlauf**, um den Verlauf jedes Wasserwerts mit Daten zu öffnen, auch eines ohne Widget. Siehe [Einen Wasserwert genauer ansehen](/help/mobile-metric-detail).
-- **Fütterung**, um eine Fütterung einzutragen, die von deinem Plan abweicht. Siehe [Das Tagebuch](/help/mobile-journal).
-- **Tagebuch · Warnungen · Wartung · Besatz**, Verknüpfungen zu diesen Bereichen für dieses Becken.
+Dieser Bereich führt zu den übrigen Bildschirmen des Beckens, in vier Gruppen:
+
+- **Steuerung**: **Szenen**, **Automationen** und **Aktivitätsprotokoll**.
+- **Pflege**: **Wartung**, **Fütterungsprotokoll** und **Besatz**.
+- **Aufzeichnungen**: **Tagebuch**, **Verlauf**, **Warnschwellen** und **Reef Buddy**. **Verlauf** öffnet den Verlauf jedes Wasserwerts mit Daten, auch eines ohne Widget. Siehe [Einen Wasserwert genauer ansehen](/help/mobile-metric-detail).
+- **Becken**: **Geräte** (die Geräte dieses Beckens), **Becken bearbeiten**, **Einheiten** und **Momentaufnahme teilen**. Siehe [Dein Becken teilen](/help/mobile-sharing).
+
+Du kannst **Mehr für dieses Becken** unter **Dashboard bearbeiten** verschieben, aber nicht ausschalten.
 
 ## Tippen und lange drücken {#tapping-through}
 

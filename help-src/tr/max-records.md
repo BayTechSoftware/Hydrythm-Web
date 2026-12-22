@@ -2,7 +2,7 @@
 title: Günlük, canlılar ve bakım
 description: Cora Max'te test kaydedin, günlüğe kayıt ekleyin, besleme kaydedin ve bakım görevlerini tamamlayın. Hâlâ telefonunuzda yaptıklarınızı da görün.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max telefonunuzla aynı kayıtları gösterir, ama hepsini burada değişti
 | **Bakım** | Bir görevi **Tamamlandı** olarak işaretleyin ya da **Ertele**. Görevleri telefonunuzda oluşturur ve düzenlersiniz |
 | **Canlılar** | Yalnızca görüntüleme. Ekleme ve düzenleme telefonunuzda yapılır |
 
-Hepsi **akvaryum menüsünde** (üst çubukta akvaryum adına dokunun) ve **Ayarlar → [akvaryumunuz]** altında. Burada eklediğiniz her şey hemen telefonunuzda görünür, tersi de geçerli.
+Hepsi **akvaryum menüsünde** (üst çubukta akvaryum adına dokunun) ve **Ayarlar → [akvaryumunuz]** altındaki akvaryum sayfasında. Burada eklediğiniz her şey hemen telefonunuzda görünür, tersi de geçerli.
 
 ## Ölçüm kaydetme {#logging-readings}
 

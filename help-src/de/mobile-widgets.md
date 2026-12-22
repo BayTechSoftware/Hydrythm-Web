@@ -1,8 +1,8 @@
 ---
 title: Widget-Referenz
-description: Jeder Widget-Typ auf dem Dashboard von Cora Mobile, von Wert, Anzeige, Diagramm, Status und Steckdose bis zu den Gerätekacheln, und wann du welchen nimmst.
+description: Jedes Widget auf dem Dashboard von Cora Mobile, von Zahlenstilen, Anzeigen und Diagrammen bis zu kombinierten, Dosier-, Steckdosen- und Gerätekacheln.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ Widgets fügst du im [Dashboard-Editor](/help/mobile-dashboard-editing) hinzu un
 
 | Typ | Zeigt |
 |---|---|
-| **Wert** | Den aktuellen Messwert, seine Einheit, sein Alter und seine Quelle |
-| **Anzeige** | Einen Bogen mit deinem Bereich als Band und einem Knopf beim Wert |
+| **Kompakt**, **Zielbereich**, **Trend**, **Änderung**, **Detailliert** | Einen Messwert als Zahl, in fünf Stilen |
+| **Anzeige** | Den Messwert auf einer Skala |
 | **Diagramm** | Einen Trend über einen Zeitraum, den du wählst |
-| **Status** | Den Messwert als einfachen Text mit einem farbigen Punkt |
+| **Status** | Den Messwert als einfachen Text |
+| **Kombiniert** | Mehrere Messwerte in einer Kachel |
+| **Dosierung** | Deine Dosierköpfe in einer Kachel |
 | **Steckdose** | Eine Steuerung mit drei Stellungen: Auto, Aus, Ein |
 | **ReefBeat** | Ein Red Sea-Gerät, mit seiner eigenen Zusammenfassung |
 | **Apex-Modul** | Ein eingebautes Apex-Modul, etwa ein Trident oder DŌS |
 | **Jecod** | Eine Jecod-Pumpe, mit Modus und Intensität |
 
-Alles nach Steckdose ist eine **Gerätekachel**. Jede gehört zu einem Stück Ausrüstung statt zu einem Wasserwert und zeigt, was dieses Gerät meldet. Cora Max hat außerdem eine Kachel **Szene**, die du auf Cora Max hinzufügst. Siehe [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing).
+Die nach **Steckdose** aufgeführten Kacheln sind **Gerätekacheln**. Jede gehört zu einem Stück Ausrüstung statt zu einem Wasserwert und zeigt, was dieses Gerät meldet. Cora Max hat außerdem eine Kachel **Szene**, die du auf Cora Max hinzufügst. Siehe [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing).
 
 
 ## Größe {#sizing}
 
-**Breite** und **Höhe** können jeweils **1×** oder **2×** sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Ein Diagramm ist nie eine Zelle breit. Auf einem Dashboard mit drei Spalten belegt eine zwei Zellen breite Anzeige zwei Drittel der Zeile. Das ist meist eine gute Form für deinen wichtigsten Wasserwert.
+**Breite** und **Höhe** können jeweils **1×** oder **2×** sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein. Diagramme und kombinierte Kacheln sind mindestens zwei Zellen breit.
 
 ## Was ein Wasserwert-Widget zeigt {#what-a-parameter-widget-shows}
 
-Die Widgets Wert, Anzeige, Diagramm und Status zeigen alle einen gemessenen Wasserwert, und sie zeigen immer drei Dinge. Steckdosen- und Gerätekacheln zeigen ihren eigenen Zustand, weil hinter ihnen kein einzelner Messwert steht.
+Eine Wasserwert-Kachel zeigt den Namen des Wasserwerts und den neuesten Wert. Ein Messwert im Bereich zeigt keine Warnung. Braucht einer deinen Blick, wird die Kachel bernsteinfarben oder rot und sagt warum, etwa **Nahe Grenze** oder **Über dem Ziel**. Siehe [Farben](/help/mobile-dashboard#colours).
 
-- **Den Wert**, in großer Schrift
-- **Das Alter** (`now`, `1h`, `2d`), also wie lange es her ist, dass die Quelle den Wert zuletzt bestätigt hat. Bei einer Sonde ist das, wann ihr Gerät sich zuletzt gemeldet hat, ein gleichbleibender Messwert bleibt also frisch. Bei einem Testkit- oder ICP-Ergebnis ist es, wann du den Test gemacht hast. Mehr dazu unter [Dein Dashboard lesen](/help/mobile-dashboard#how-to-read-a-parameter-widget).
-- **Die Quelle**, ein kleines Abzeichen, das sagt, woher die Zahl kommt
+Sobald ein Messwert älter als 15 Minuten ist, zeigt die Kachel auch sein Alter, etwa `1h` oder `2d`. Mehr dazu unter [Dein Dashboard lesen](/help/mobile-dashboard#how-to-read-a-parameter-widget).
 
 Ein Wasserwert-Widget hat keine eigene Einstellung für Bereich oder Quelle. Der Bereich kommt aus den Warnschwellen des Beckens (drück auf dem Dashboard lange auf das Widget) und die Quelle aus der [Parameterzuordnung](/help/mobile-probes). Tippe auf dem Dashboard auf das Widget, um seinen ganzen Verlauf, jede Quelle, die ihn meldet, und dein Warnband zu sehen.
 
-## Wert {#value}
+## Zahlenkacheln {#value}
 
-Das ist die reine Zahl. Sie zeigt den aktuellen Messwert, seine Einheit, wie alt er ist und woher er kommt.
+Eine Zahlenkachel zeigt den Messwert in großer Schrift. Wähl einen Stil:
 
-Nimm ihn für Wasserwerte, bei denen du eher auf die Zahl schaust als auf den Trend, etwa Calcium, Magnesium oder Nitrat.
+| Stil | Ergänzt zur Zahl |
+|---|---|
+| **Kompakt** | Nichts. Nur den Wert und gegebenenfalls eine Warnung |
+| **Zielbereich** | Einen Balken, der zeigt, wo der Wert im Vergleich zu deinem Ziel liegt |
+| **Trend** | Wie weit er sich bewegt hat, und ein kleines Diagramm |
+| **Änderung** | Die Änderung in großer Schrift und den Wert, von dem aus er sich bewegt hat |
+| **Detailliert** | Ein größeres Diagramm mit Tiefstwert, Höchstwert, Durchschnitt und Ziel |
+
+Testkit- und Laborergebnisse werden mit dem Test davor verglichen. Sonden und automatische Tester werden mit dem Stand vor 24 Stunden verglichen.
+
+Eine kleine Kachel zeigt weniger. **Detailliert** braucht eine Kachel, die zwei Zellen breit und zwei hoch ist, und erscheint als **Trend**, wo kein Platz ist. **Zielbereich** erscheint auch als **Trend**, wenn es keinen Bereich gibt. Auf einer schmalen Kachel, etwa auf einem Dashboard mit 4 Spalten, siehst du vielleicht nur Name, Wert und Einheit.
 
 ## Anzeige {#gauge}
 
-Eine Anzeige ist ein Bogen, auf dem dein Warnbereich markiert ist, mit einem Knopf beim aktuellen Wert. Die Farbe des Knopfs sagt dir, wo du stehst: im Bereich, abdriftend oder außerhalb.
+Eine Anzeige zeigt, wo der Wert auf einer Skala liegt. Eine große Kachel zeichnet einen Bogen mit dem Wert in der Mitte. Eine kleine Kachel zeigt den Wert mit einem schmalen Balken darunter. Rote Markierungen erscheinen am Ende der Skala, wenn der Wert nah an dieser Grenze oder darüber hinaus ist. Ohne Bereich gibt es keine Markierung.
 
 Nimm sie für die Wasserwerte, die du aktiv steuerst, etwa Alkalinität, pH, Salinität oder Temperatur.
-
-:::note Mach Anzeigen mindestens zwei Spalten breit
-In einer Spalte ist der Bogen zu klein, um ihn schnell abzulesen. Fehlt dir Platz, nimm ein Widget **Wert**.
-:::
 
 ## Diagramm {#graph}
 
@@ -75,11 +81,34 @@ pH schwankt im Tagesrhythmus, 24 Stunden zeigen dir also das Muster. Alkalinitä
 
 ## Status {#status}
 
-Das zeigt den Messwert als einfachen Text, mit einem farbigen Punkt für im Bereich, abdriftend oder außerhalb. Nimm es für einen Wasserwert, der keinen sinnvollen Bereich für eine Anzeige hat.
+Das zeigt den Messwert als einfachen Text. Braucht er deinen Blick, steht dort **Nahe Grenze** oder **Außerhalb**. Nimm es für einen Wasserwert, der keinen sinnvollen Bereich für eine Anzeige hat.
+
+## Kombiniert {#combined}
+
+Eine Kachel für mehrere Messwerte. Tippe auf einen Messwert, um seinen Verlauf zu öffnen.
+
+- **Wasserchemie**: Alkalinität, Calcium und Magnesium.
+- **Nährstoffe**: Nitrat und Phosphat.
+- **Temperatur**: die letzten 24 Stunden, mit einer Zeile unter dem Diagramm, die zeigt, wann Heizung, Kühler oder Lüfter an waren. Prüf in den Einstellungen der Kachel unter **Heizung und Kühlung**, ob jede Steckdose richtig benannt ist.
+- **pH und Raum-CO₂**: beide in einem Diagramm. Es wird angeboten, wenn das Becken das Raum-CO₂ misst.
+
+## Dosierung {#dosing-tile}
+
+Eine Kachel für die Dosierköpfe des Beckens, von deinem Apex DŌS, deiner ReefDose oder deinen Jecod-Dosierpumpen.
+
+- Ein voller Balken ist das, was die Pumpe als abgegeben meldet.
+- Eine schwarze Markierung zeigt, wo der Zeitplan inzwischen sein sollte.
+- Ein gestrichelter leerer Balken heißt, dass die Dosierpumpe keine Abgaben meldet. Eine geplante Dosis wird nie als abgegeben gezeigt.
+
+Blau heißt im Plan, Bernstein heißt, es wird knapp, und Rot heißt eine verpasste Dosis, ein leerer Behälter oder ein Fehler. Die Kachel schreibt den Grund dazu. Sie zeigt auch die nächste Dosis und was übrig ist, wo die Dosierpumpe das meldet.
+
+Die Kachel zeigt nur, was die Dosierpumpe meldet. Sie kann nicht feststellen, ob wirklich Flüssigkeit im Becken angekommen ist. Prüf also wie gewohnt deine Behälter und teste dein Wasser.
+
+In den Einstellungen der Kachel kannst du die Köpfe ordnen und einige ausblenden.
 
 ## Steckdose {#outlet}
 
-Das ist ein Schalter mit drei Stellungen für eine Apex-Steckdose: **Auto**, **Aus** und **Ein**. Du wählst, welche Steckdose er steuert.
+Das ist ein Schalter mit drei Stellungen für eine Steckdose, etwa eine Apex-Steckdose: **Auto**, **Aus** und **Ein**. Du wählst, welche Steckdose er steuert.
 
 - **Auto** gibt die Steckdose an das zurück, was sie normalerweise steuert. Das kann ein Zeitplan sein, eine Regel oder der Controller, zu dem sie gehört.
 - **Aus** und **Ein** sind manuelle Übersteuerungen. Sie bleiben, bis du sie zurückstellst.

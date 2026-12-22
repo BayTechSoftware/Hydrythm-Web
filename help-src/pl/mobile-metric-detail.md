@@ -2,14 +2,14 @@
 title: Szczegóły parametru
 description: Dotknij widżetu, żeby zobaczyć pełną historię parametru, porównać źródła i parametry, wykluczyć błędny odczyt i zapisać konserwację sondy.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Widżet pokazuje liczbę. Dotknij go, żeby zobaczyć historię, która za nią stoi.
 
-Są dwa sposoby, żeby tu wejść. Dotknij widżetu na panelu albo dotknij **Historia parametrów** w rzędzie przycisków pod widżetami i wybierz parametr. **Historia parametrów** wymienia każdy parametr, który ma dane, nawet taki bez widżetu na panelu.
+Są dwa sposoby, żeby tu wejść. Dotknij widżetu na panelu albo dotknij **Historia** w **Więcej dla tego akwarium → Zapisy** i wybierz parametr. **Historia** wymienia każdy parametr, który ma dane, nawet taki bez widżetu na panelu.
 
 ## Co tu znajdziesz {#what-you-get}
 
@@ -81,7 +81,7 @@ Dotknij **Zapisz konserwację sondy** (ikona czujnika na górnym pasku) i wybier
 
 ## Ręczne zapisywanie odczytu {#logging-a-reading-by-hand}
 
-Odczyty zapisujesz z panelu, a nie z tego ekranu. Dotknij **Zapisz parametry** pod widżetami i wpisz wynik testu kropelkowego. Lista jest pogrupowana, a grupa **Pierwiastki śladowe** obejmuje jod, żelazo i miedź w µg/L oraz potas w mg/L. Odczyty zapisane ręcznie liczą się tak samo jak inne. Dostają własne źródło i czas, pojawiają się na wykresie i trafiają do Reef Buddy. To też z nimi Cora porównuje Twój sprzęt. Jeśli chcesz, by wynik testu kropelkowego pokazywał się jako własny parametr, osobno od sondy, wybierz go w **Testy i wyniki laboratoryjne** w [Mapowaniu parametrów](/help/mobile-probes#tests-and-lab-results).
+Odczyty zapisujesz z panelu, a nie z tego ekranu. Dotknij **Zapisz test** pod nazwą akwarium i wpisz wynik testu kropelkowego. Lista jest pogrupowana, a grupa **Pierwiastki śladowe** obejmuje jod, żelazo i miedź w µg/L oraz potas w mg/L. Odczyty zapisane ręcznie liczą się tak samo jak inne. Dostają własne źródło i czas, pojawiają się na wykresie i trafiają do Reef Buddy. To też z nimi Cora porównuje Twój sprzęt. Jeśli chcesz, by wynik testu kropelkowego pokazywał się jako własny parametr, osobno od sondy, wybierz go w **Testy i wyniki laboratoryjne** w [Mapowaniu parametrów](/help/mobile-probes#tests-and-lab-results).
 
 :::note Cora sprawdza wpisy, które wyglądają dziwnie
 Jeśli wartość mocno odbiega od tego, gdzie akwarium było dotąd, Cora poprosi o potwierdzenie przed zapisaniem. Tak wyłapie przecinek w złym miejscu albo odczyt wpisany przy złym parametrze. Po potwierdzeniu odczyt zapisuje się normalnie.

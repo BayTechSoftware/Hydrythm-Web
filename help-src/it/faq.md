@@ -2,7 +2,7 @@
 title: Domande frequenti
 description: Risposte brevi su cosa ti serve, Cora Max, usare Cora fuori casa, attrezzatura, avvisi, Reef Buddy, lingue, piani e i tuoi dati.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max e Cora Mobile continuano a mostrare gli ultimi dati che hanno e a lavor
 
 ### Posso spostare Cora Max su una nuova rete Wi-Fi o un nuovo router? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Sì. Su Cora Max, collegati alla nuova rete in **Impostazioni → Impostazioni Cora Max → Wi-Fi**. Le tue vasche, i dispositivi e l'account restano gli stessi. L'attrezzatura sulla vecchia rete diventa irraggiungibile finché non si collega a quella nuova, quindi ricollega ogni dispositivo nel modo in cui l'avevi aggiunto la prima volta. Di più in [Configurare Cora Max](/help/max-setup).
+Sì. Su Cora Max, collegati alla nuova rete in **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti**. Le tue vasche, i dispositivi e l'account restano gli stessi. L'attrezzatura sulla vecchia rete diventa irraggiungibile finché non si collega a quella nuova, quindi ricollega ogni dispositivo nel modo in cui l'avevi aggiunto la prima volta. Di più in [Configurare Cora Max](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ In Cora Mobile, apri **Impostazioni** e tocca **Aggiungi vasca**. Poi sposta lì
 
 ### Ho rimosso una vasca per sbaglio. Posso recuperarla? {#can-i-get-a-removed-tank-back}
 
-Sì. Rimuovere una vasca la nasconde soltanto. Apri **Impostazioni → Vasche rimosse** e tocca **Ripristina**. Letture, diario e dispositivi tornano com'erano. Se una vasca rimossa manda ancora avvisi, vedi [Risoluzione dei problemi](/help/troubleshooting#alerts-from-a-removed-tank).
+Sì. Rimuovere una vasca la nasconde soltanto. Apri **Impostazioni → Gestisci vasche → Vasche rimosse** e tocca **Ripristina**. Letture, diario e dispositivi tornano com'erano. Se una vasca rimossa manda ancora avvisi, vedi [Risoluzione dei problemi](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Attrezzatura
 
@@ -136,7 +136,7 @@ Cora non lo sta valutando: il suo avviso è spento, non ha un intervallo, oppure
 
 ### Posso fermare le notifiche di notte? {#can-i-stop-notifications-at-night}
 
-Cora Mobile non ha ore di silenzio sue. Usa la modalità Full immersion o Non disturbare del telefono, e fai passare Cora se vuoi comunque gli avvisi urgenti. Su Cora Max, **Attenuazione notturna** abbassa la luminosità dello schermo di notte, e puoi spegnere **Suono degli avvisi** in **AUDIO E VOCE** in **Impostazioni → Impostazioni Cora Max**. Di più in [Notifiche](/help/mobile-notifications#quiet-at-night).
+Cora Mobile non ha ore di silenzio sue. Usa la modalità Full immersion o Non disturbare del telefono, e fai passare Cora se vuoi comunque gli avvisi urgenti. Su Cora Max, **Attenuazione notturna** abbassa la luminosità dello schermo di notte, e puoi spegnere **Suono degli avvisi** in **Impostazioni → Questo schermo → Audio e voce**. Di più in [Notifiche](/help/mobile-notifications#quiet-at-night).
 
 ### Perché non ho ricevuto un avviso per una sola lettura strana? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy è il tuo briefing giornaliero, scritto per te senza che tu lo chieda
 
 ### Perché il mio briefing si è fermato, o perché la mia seconda vasca non lo riceve? {#why-did-my-briefing-stop}
 
-Reef Buddy fa parte dei piani a pagamento e della prova di 30 giorni. Ogni piano copre un certo numero di vasche, contate nell'ordine di **Impostazioni → Riordina vasche**. In un giorno in cui non è cambiato niente, il briefing resta in silenzio. Di più in [Risoluzione dei problemi](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy fa parte dei piani a pagamento e della prova di 30 giorni. Ogni piano copre un certo numero di vasche, contate nell'ordine di **Impostazioni → Gestisci vasche → Riordina vasche**. In un giorno in cui non è cambiato niente, il briefing resta in silenzio. Di più in [Risoluzione dei problemi](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### Cosa posso chiedere a Cora, e cosa può fare? {#what-can-i-ask-cora}
 

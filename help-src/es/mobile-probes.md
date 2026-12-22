@@ -2,7 +2,7 @@
 title: Asignación de parámetros y sondas
 description: Ve las lecturas de cada dispositivo en una lista, elige con qué parámetro se muestra cada una y qué dispositivo la alimenta, y registra calibración y limpieza de sondas.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Usa **Asignación de parámetros** para decirle a Cora con qué parámetro se mu
 
 ![Los ajustes del acuario en Cora Mobile, con Asignación de parámetros y Socios conectados](img/mobile-tank-settings.webp "Ajustes y después tu acuario: Asignación de parámetros es la segunda fila.")
 
-Está entre **Editar acuario** y **Umbrales de alerta**. El lápiz de la parte superior del panel abre **Editar acuario**, que no la tiene. También puedes llegar desde las páginas de dispositivo de Neptune Apex.
+Está entre **Editar acuario** y **Umbrales de alerta**. **Editar acuario**, en el menú del acuario del panel, no la tiene. También puedes llegar desde la página de dispositivo de Neptune Apex.
 
 La pantalla es una sola lista de dispositivos, con un campo de búsqueda (**Buscar parámetros**) encima. La búsqueda mira los nombres de parámetros, los nombres de lecturas, los dispositivos y las marcas. El mismo campo de búsqueda está en todos los selectores de parámetros.
 

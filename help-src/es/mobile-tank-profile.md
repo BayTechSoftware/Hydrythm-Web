@@ -2,14 +2,14 @@
 title: El perfil de tu acuario
 description: Rellena o cambia el volumen, el tipo, la fauna, la iluminación, la dosificación y el equipo de tu acuario, que Cora usa para valorar las lecturas y calcular dosis.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 El perfil del acuario describe tu sistema. Cora lo usa para valorar las lecturas, calcular dosis y decidir qué es normal para tu acuario en concreto.
 
-Para abrirlo, toca el **lápiz a la derecha de la cabecera del acuario**, o ve a **Ajustes**, toca el acuario y elige **Editar acuario**. Tocar el nombre del acuario en la cabecera sirve para cambiarle el nombre rápidamente. No abre el perfil.
+Para abrirlo, toca el nombre del acuario en el panel y elige **Editar acuario**, o ve a **Ajustes**, toca el acuario y elige **Editar acuario**. **Cambiar nombre**, en el mismo menú del acuario, solo cambia el nombre.
 
 ## Configuración guiada {#guided-setup}
 
@@ -62,12 +62,12 @@ Cuando añades un calentador, una bomba, una luz o un skimmer en **Control de te
 ![La mitad inferior de un perfil de acuario en Cora Mobile](img/mobile-tank-profile-devices.webp "Fuentes de parámetros y Plagas y tratamiento, y Quitar acuario al final.")
 
 :::note Los dispositivos están en la pestaña Dispositivos
-Tu Apex, tus unidades Red Sea y el resto de dispositivos se añaden, se asignan y se quitan desde la pestaña **Dispositivos**, no desde el perfil. Consulta [Añadir, editar y eliminar dispositivos](/help/mobile-devices). La página del acuario en **Ajustes** muestra una lista de solo lectura, **Dispositivos en este acuario**, si solo quieres comprobar qué está asignado.
+Tu Apex, tus unidades Red Sea y el resto de dispositivos se añaden, se asignan y se quitan desde la pestaña **Dispositivos**, no desde el perfil. Consulta [Añadir, editar y eliminar dispositivos](/help/mobile-devices). La página del acuario en **Ajustes** tiene una fila **Dispositivos**. Muestra cuántos hay asignados y abre la lista, si solo quieres comprobarlo.
 :::
 
 ## Unidades {#units}
 
-Cada acuario tiene sus propias unidades de visualización. Toca el icono de la regla en la cabecera del acuario, o ve a **Ajustes**, toca el acuario y elige **Unidades**. Puedes fijar cómo muestra este acuario la salinidad, la temperatura, la alcalinidad, el volumen, el fosfato y el nitrato. El volumen puede ser en litros, galones de EE. UU. o galones del Reino Unido.
+Cada acuario tiene sus propias unidades de visualización. Toca **Unidades** en **Más para este acuario → Acuario** en el panel, o ve a **Ajustes**, toca el acuario y elige **Unidades**. Puedes fijar cómo muestra este acuario la salinidad, la temperatura, la alcalinidad, el volumen, el fosfato y el nitrato. El volumen puede ser en litros, galones de EE. UU. o galones del Reino Unido.
 
 Las unidades se aplican a este acuario en todos los teléfonos y Cora Max que lo abran. Tus lecturas no cambian, solo cómo se muestran. Los medidores, las tarjetas, el historial, los informes y lo que dice Cora Assistant siguen la elección. En Cora Max, abre el menú del acuario y toca **Unidades**.
 

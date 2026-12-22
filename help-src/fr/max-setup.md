@@ -2,7 +2,7 @@
 title: Configurer Cora Max
 description: Associez un nouveau Cora Max à Cora Mobile en Bluetooth, connectez-le au Wi-Fi, choisissez ses aquariums, et déplacez-le plus tard vers un autre aquarium.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -52,7 +52,7 @@ Tout le reste se passe dans Cora Mobile. Une feuille vous guide en cinq étapes,
 6. **Terminé.** Votre téléphone indique que Cora Max est configuré et affiche un **Code PIN de récupération**. Touchez le bouton qui ouvre le tableau de bord de votre aquarium, ou **Aller aux appareils**. Cora Max affiche **Associé**, puis **Ouverture du tableau de bord…**.
 
 :::warning Notez le code PIN de récupération
-Le **Code PIN de récupération** a six chiffres et c’est le seul moyen d’entrer en récupération sur ce Cora Max. Pour l’utiliser, posez cinq doigts en haut à droite de l’écran pendant dix secondes, puis saisissez le code PIN. La récupération vous permet de refaire le Wi-Fi, d’associer à nouveau, de rechercher une mise à jour ou de faire une réinitialisation d’usine. Vous retrouvez le code PIN sur votre téléphone sous **Appareils → votre Cora Max → Code PIN de récupération**, mais jamais sur Cora Max lui-même.
+Le **Code PIN de récupération** a six chiffres et c’est le seul moyen d’entrer en récupération sur ce Cora Max. Cora Max le demande aussi avant une réinitialisation d’usine ou une nouvelle association. Pour l’utiliser, posez cinq doigts en haut à droite de l’écran pendant dix secondes, puis saisissez le code PIN. La récupération vous permet de refaire le Wi-Fi, d’associer à nouveau, de rechercher une mise à jour ou de faire une réinitialisation d’usine. Vous retrouvez le code PIN sur votre téléphone sous **Appareils → votre Cora Max → Code PIN de récupération**, mais jamais sur Cora Max lui-même.
 :::
 
 ### Si l’association bloque {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ Si ce Cora Max était le Cora Max principal épinglé de l’aquarium retiré, c
 
 ## Mises à jour {#updates}
 
-Cora Max se met à jour tout seul. Une nouvelle version se télécharge en arrière-plan et s’installe la nuit. Votre version est affichée en haut de **Paramètres → Paramètres Cora Max**. Plus de détails dans [Mises à jour et récupération](/help/max-updates).
+Cora Max se met à jour tout seul. Une nouvelle version se télécharge en arrière-plan et s’installe la nuit. Votre version est affichée sous **Paramètres → Cet écran → État**. Plus de détails dans [Mises à jour et récupération](/help/max-updates).
 
 ## Le passer sur un autre réseau Wi-Fi {#moving-it-to-a-different-network}
 
-Allez dans **Paramètres → Paramètres Cora Max → Wi-Fi**, choisissez le nouveau réseau et saisissez le mot de passe. Cora Max reste associé, vous n’avez donc pas à le configurer à nouveau.
+Allez dans **Paramètres → Cet écran → Wi-Fi et mises à jour → Wi-Fi**, choisissez le nouveau réseau et saisissez le mot de passe. Cora Max reste associé, vous n’avez donc pas à le configurer à nouveau.

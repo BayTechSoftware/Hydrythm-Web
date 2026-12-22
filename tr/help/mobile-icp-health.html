@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -198,7 +198,7 @@
 <p>Bir laboratuvar size ilk kez bir sonuç gönderdiğinde Cora, tek bir akvaryumunuz olsa bile onu herhangi bir yere eklemeden önce onaylamanızı ister. Kimin gönderdiğini görürsünüz ve o laboratuvardan bir sonraki sonuç geldiğinde bu kontrolü atlamak için <strong>Bu laboratuvara güven</strong>'i işaretleyebilirsiniz.</p>
 <p>İçeri almak için <strong>Onayla</strong>'ya, hiçbir akvaryuma eklemeden silmek için <strong>Reddet</strong>'e dokunun.</p>
 <h3 id="trusted-labs">Güvenilen laboratuvarlar ve laboratuvarların görebildikleri</h3>
-<p><strong>Ayarlar → Cora Assistant → Güvenilen laboratuvarlar</strong>, güvendiğiniz her laboratuvarı listeler. Liste en az birine güvendiğinizde görünür. <strong>Geri al</strong> bir laboratuvarı çıkarır, böylece bir sonraki sonucu yeniden onayınızı gerektirir.</p>
+<p><strong>Ayarlar → Veri paylaşımı → Güvenilen laboratuvarlar</strong>, güvendiğiniz her laboratuvarı listeler. Liste en az birine güvendiğinizde görünür. <strong>Geri al</strong> bir laboratuvarı çıkarır, böylece bir sonraki sonucu yeniden onayınızı gerektirir.</p>
 <p>Aynı ekrandaki <strong>Cora'nın analizini laboratuvarlarla paylaşın</strong>, bir laboratuvarın size sonuç gönderdikten sonra neyi göreceğini belirler. Açıkken Cora'nın puanlarını ve yazılı analizini görebilir. Kapalıyken yalnızca sonucun teslim edildiğini görür. Siz açana kadar kapalıdır. Aynı anahtar, bir laboratuvarın size gönderdiği raporda da görünür.</p>
 <p>Burada bir şey çalışmıyorsa <a href="/tr/help/troubleshooting">Sorun giderme</a> sayfasına bakın.</p>
 <h2 id="neler-alirsiniz">Neler alırsınız</h2>
@@ -230,9 +230,9 @@
 <p>Planınızın sınırına ek olarak Cora günde en fazla 10 ICP yüklemesi kabul eder. Bu nedenle reddedilen bir yükleme planınızın ICP analizlerinden hiçbirini kullanmaz. Ancak Cora Mobile yalnızca genel bir yükleme hatası gösterir, bu yüzden bir günde çok sayıda yüklemeden sonra yüklemeler başarısız olmaya başlarsa yarın tekrar deneyin.</p>
 <h2 id="raporlarin-durdugu-yer">Raporların durduğu yer</h2>
 <p>Zeka ekranı iki türü ayrı tutar. Laboratuvar sonuçları <strong>ICP RAPORLARI</strong>, oluşturulan incelemeler <strong>SAĞLIK RAPORLARI</strong> altındadır. Her liste en yeniyi en üstte, puanıyla gösterir. Yeniden tamamen açmak için birine dokunun.</p>
-<p>Onlara <strong>Ayarlar</strong>'dan da ulaşabilirsiniz: bir akvaryumu, ardından <strong>ICP Raporları</strong>'nı ya da <strong>Sağlık Raporları</strong>'nı açın.</p>
+<p>İki liste de <strong>Zeka</strong> sekmesindedir. Akvaryumu üstten seçin.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-assistant"><span>Önceki</span><b>Cora&#x27;ya sorun</b></a><a class="pn-n" href="/tr/help/mobile-journeys"><span>Sonraki</span><b>Rehberli yolculuklar</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

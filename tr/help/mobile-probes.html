@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#mapping">Tek bir cihaz listesi</a></li><li><a href="#shows-as">Bir ölçümün neyi göstereceğini seçme</a></li><li><a href="#tests-and-lab-results">Testler ve laboratuvar sonuçları</a></li><li><a href="#multiple-probes">Bir parametre için birden fazla prob</a></li><li><a href="#recording-probe-care">Prob bakımını kaydetme</a></li></ul></nav>
 <p>Her ölçümün hangi parametre olarak görüneceğini ve iki cihaz aynı şeyi bildirdiğinde hangisine güveneceğini Cora'ya söylemek için <strong>Parametre Eşlemesi</strong>'ni kullanın. <strong>Ayarlar</strong>'a gidin, akvaryumu açın ve <strong>Parametre Eşlemesi</strong>'ne dokunun.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla"><img src="/help/img/mobile-tank-settings.webp" alt="Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi ikinci satırdır.</figcaption></figure>
-<p><strong>Akvaryumu düzenle</strong> ile <strong>Uyarı eşikleri</strong> arasında yer alır. Panonun üstündeki kalem <strong>Akvaryumu düzenle</strong>'yi açar ve orada bu seçenek yoktur. Ona Neptune™ Apex cihaz sayfalarından da ulaşabilirsiniz.</p>
+<p><strong>Akvaryumu düzenle</strong> ile <strong>Uyarı eşikleri</strong> arasında yer alır. Panodaki akvaryum menüsünde bulunan <strong>Akvaryumu düzenle</strong> içinde bu seçenek yoktur. Ona Neptune™ Apex cihaz sayfalarından da ulaşabilirsiniz.</p>
 <p>Ekran tek bir cihaz listesidir ve üstünde bir arama alanı (<strong>Parametre ara</strong>) vardır. Arama parametre adlarına, ölçüm adlarına, cihazlara ve markalara bakar. Aynı arama alanı her parametre seçicisinde bulunur.</p>
 <h2 id="mapping">Tek bir cihaz listesi</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Parametre Eşlemesi, bir cihaz açık"><img src="/help/img/mobile-probe-mapping.webp" alt="Cora Mobile&#x27;da Parametre Eşlemesi, bir cihaz açık" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Tek bir cihaz listesi. Ölçümlerini ve her birinin ne olarak gösterildiğini görmek için bir cihazı açın.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>Parametre görünümü bundan sonra o probun ne zaman kalibre edildiğini gösterir. Prob bakımı tekrarlanan bir <a href="/tr/help/mobile-maintenance">bakım görevi</a> olarak da iyi işler.</p>
 <aside class="cal cal-note"><p class="cal-t">Kalibrasyon tarihleri uyuşmazlıkları açıklar</p><p>Bir prob ile bir test kiti farklı sonuç verdiğinde probu en son ne zaman kalibre ettiğinize bakın. Yanıt genellikle budur.</p></aside>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-schedules"><span>Önceki</span><b>Ekipman zamanlamaları</b></a><a class="pn-n" href="/tr/help/mobile-consumables"><span>Sonraki</span><b>Sarf malzemeleri ve dolum uyarıları</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

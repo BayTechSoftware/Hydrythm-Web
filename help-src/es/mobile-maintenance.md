@@ -2,7 +2,7 @@
 title: Mantenimiento
 description: Añade tareas periódicas como limpiar el skimmer o cambiar las mangas filtrantes, recibe un recordatorio cuando toquen y márcalas como hechas o posponlas.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Mantenimiento guarda las tareas que tu acuario necesita con regularidad, con un recordatorio para cada una.
 
-Toca **Mantenimiento** en la fila de botones que hay debajo del panel. También está en Ajustes → tu acuario → **Mantenimiento**.
+Toca **Mantenimiento** en los botones de la parte de arriba del panel. También está en **Más para este acuario**.
 
 ![La lista de mantenimiento](img/mobile-maintenance.webp "El cumplimiento, las tareas atrasadas y, en cada tarea, cuándo se hizo por última vez y cuándo toca la próxima.")
 

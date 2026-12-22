@@ -2,7 +2,7 @@
 title: Deine Ausrüstung verbinden
 description: So verbindest du ein Neptune Apex-, Red Sea ReefBeat-, Jecod- oder AquaWiz-Gerät mit Cora.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 12
 group: Equipment
 ---
@@ -58,6 +58,7 @@ Ein Red Sea-Gerät versorgt ein Becken. Wählst du ein anderes, wandert es dorth
 
 Jedes Gerät bekommt seine eigene Geräteseite, und seine Messwerte werden zu Quellen. ReefDose meldet seine Köpfe und Behälter, ReefATO+ seinen Nachfüllbehälter und seine Befüllungen, ReefMat die Tage, die es noch hat, und ReefRun den Zustand seiner Pumpe. Was jede Seite dich tun lässt, steht unter [Deine Ausrüstung steuern](/help/mobile-device-control#red-sea).
 
+
 ## Jecod / Jebao {#jecod}
 
 Cora verbindet sich mit Jecod-Pumpen und kann sie lesen und steuern. Füg eine über **Geräte → Gerät hinzufügen → Jecod** hinzu. Eine Jecod-Pumpe erreicht Cora auf einem von zwei Wegen, und das entscheidet, was du mit ihr tun kannst.
@@ -92,7 +93,7 @@ Du meldest dich nur einmal an, damit Cora deine Controller findet. Danach behäl
 
 Du bekommst die Alkalinität als Quelle, und auch den pH-Wert, wenn dein Gerät ihn meldet und **Auch pH-Wert lesen** an ist. Dein erster Messwert kommt, sobald du verknüpfst, zusammen mit den letzten 6 Stunden Verlauf. Danach schickt der Cora-Dienst von AquaWiz alle 12 Stunden einen Messwert, das ist das Limit von AquaWiz. Ein Messwert von dort kann also bis zu etwa einen halben Tag alt sein. Ein Cora Max am Becken kann den Controller auch selbst jede Stunde auslesen, wenn er ihn erreicht. Öffne die Seite des Geräts, um zu sehen, wann jeder Messwert gemessen wurde und woher er kam, und tippe auf **Jetzt auslesen** für einen frischen (höchstens alle 15 Minuten). Was die AquaWiz-Karte zeigt und welche Warnungen es gibt, steht unter [Deine Ausrüstung steuern](/help/mobile-device-control#aquawiz).
 
-Um den Controller einem anderen Becken zuzuordnen, öffne seine Seite unter **Geräte** und tippe unter **Becken** auf **Ändern**. Du musst dich dafür nicht erneut bei AquaWiz anmelden.
+Um den Controller einem anderen Becken zuzuordnen, öffne seine Seite unter **Geräte** tippe im Drei-Punkte-Menü auf **Einstellungen** und dann unter **Becken** auf **Ändern**. Du musst dich dafür nicht erneut bei AquaWiz anmelden.
 
 :::note Cora behält nur deinen Benutzernamen
 Cora braucht dein Passwort nur einmal beim Verknüpfen und speichert es nicht. Ein geändertes AquaWiz-Passwort trennt Cora nicht. Das Trennen der Verknüpfung beendet das Lesen des Controllers, und Cora vergisst deinen Benutzernamen; du wirst dadurch nicht in der AquaWiz-App abgemeldet. Deine bisherigen Messwerte bleiben erhalten.
@@ -117,7 +118,7 @@ Cora behält den vollständigen stündlichen Verlauf deines Controllers. Beim Ve
 
 ## Von Hand eintragen {#logging-by-hand}
 
-Manche Wasserwerte kommen von einem Testkit, nicht von Ausrüstung. Um ein Ergebnis einzutragen, scroll ganz nach unten auf dem Dashboard und tippe auf **Wasserwerte protokollieren**.
+Manche Wasserwerte kommen von einem Testkit, nicht von Ausrüstung. Um ein Ergebnis einzutragen, tippe auf dem Dashboard unter dem Beckennamen auf **Test eintragen**.
 
 Von Hand eingetragene Messwerte zählen genauso viel wie alle anderen. Sie erscheinen auf Widgets mit ihrer eigenen Quelle und ihrem eigenen Alter und fließen in Reef Buddy ein. Cora prüft auch deine Sonden gegen sie, wenn es dir sagt, dass sich zwei Quellen widersprechen.
 

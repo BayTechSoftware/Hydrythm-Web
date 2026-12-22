@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Twoje codzienne podsumowanie Reef Buddy: co obejmuje, kiedy przychodzi, jak czytać oceny i dlaczego podsumowanie może nie przyjść.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy to krótkie codzienne spojrzenie na Twoje akwarium. Przychodzi każdego ranka, mówi, co się zmieniło, i wskazuje wszystko, co wymaga uwagi, zanim to zauważysz.
 
-Zobaczysz go jako kartę na górze panelu i jako jedno powiadomienie, gdy jest coś, czym warto się zająć.
+Zobaczysz go jako linijkę w sekcji **Dziś** na panelu i jako jedno powiadomienie, gdy jest coś, czym warto się zająć.
 
 ![Podsumowanie Reef Buddy](img/mobile-reefbuddy.webp "Oceny Stabilność i Dane, podsumowanie, a pod nimi spostrzeżenia, na których się opierają.")
 
@@ -32,13 +32,13 @@ Dalej jest **Dziś w skrócie**, a pod spodem każde ustalenie jako jedna karta:
 
 Cora filtruje spostrzeżenia, zanim do Ciebie trafią. Spostrzeżenie musi się utrzymać przez kilka odczytów. Jeden nie wystarczy. Musi też mówić coś, czego nie pokazałby już sam wykres.
 
-Dotknij karty na pulpicie albo codziennego powiadomienia, aby otworzyć stronę Reef Buddy tego akwarium.
+Dotknij linijki na panelu albo codziennego powiadomienia, aby otworzyć stronę Reef Buddy tego akwarium.
 
 ## Ponowne otwieranie podsumowania {#dismissing-the-card}
 
-Dotknij **×**, żeby usunąć dzisiejszą kartę z panelu. Jutrzejsza i tak przyjdzie.
+Dotknij **×**, żeby usunąć dzisiejszą linijkę z panelu. Jutrzejsza i tak przyjdzie.
 
-Żeby otworzyć dzisiejsze podsumowanie po usunięciu karty, dotknij przycisku z gazetą na górze panelu. Starsze podsumowanie otworzysz z jego powiadomienia.
+Żeby otworzyć dzisiejsze podsumowanie po jego usunięciu, dotknij **Reef Buddy** w **Więcej dla tego akwarium → Zapisy**. Starsze podsumowanie otworzysz z jego powiadomienia.
 
 ## Aktualizacja podsumowania po nowym teście {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Podsumowania korzystają też z czegoś więcej niż odczyty parametrów. Mogą 
 
 ## Kiedy przychodzi {#when-it-arrives}
 
-Raz dziennie dla każdego akwarium, o wybranej godzinie. Ustawisz ją w **Ustawienia → Godzina podsumowania**, obok **Powiadomień**. Podsumowanie przychodzi w ciągu około 15 minut od tej godziny, w Twojej strefie czasowej. Jeśli nigdy jej nie wybierzesz, przychodzi o 8:00.
+Raz dziennie dla każdego akwarium, o wybranej godzinie. Ustawisz ją w **Ustawienia → Godzina podsumowania**, tuż pod **Powiadomieniami**. Podsumowanie przychodzi w ciągu około 15 minut od tej godziny, w Twojej strefie czasowej. Jeśli nigdy jej nie wybierzesz, przychodzi o 8:00.
 
 Wybierz godzinę po swoim zwykłym porannym teście, żeby dzisiejszy wynik trafił do podsumowania.
 
@@ -68,7 +68,7 @@ Każde akwarium objęte Twoim planem dostaje własne podsumowanie i każde dotyc
 :::
 
 :::note Cora Max ma własne ustawienie Reef Buddy
-Cora Max też ma sekcję **Reef Buddy** w swoich Ustawieniach. Jej **Godzina podsumowania** to to samo ustawienie co w telefonie: zmień ją na jednym urządzeniu, a oba za nią pójdą. Przełącznik podsumowania na ekranie należy tylko do tego Cora Max. Wyłączenie go tam nie zatrzymuje podsumowania w telefonie.
+Cora Max też ma te ustawienia. Jej **Godzina podsumowania**, w **Ustawienia → Alerty i podsumowanie**, to to samo ustawienie co w telefonie: zmień ją na jednym urządzeniu, a oba za nią pójdą. Przełącznik podsumowania na ekranie, w **Ustawienia → Ten ekran → Dźwięk i głos**, należy tylko do tego Cora Max. Wyłączenie go tam nie zatrzymuje podsumowania w telefonie.
 :::
 
 ## Jak czytać oceny
@@ -87,15 +87,15 @@ Sonda milcząca dłużej niż 24 godziny nie jest podawana jako bieżąca warto�
 
 Reef Buddy jest częścią płatnych planów. Jest też w 30-dniowym okresie próbnym, który zaczyna się w chwili założenia konta.
 
-Każdy plan obejmuje określoną liczbę akwariów: 1 w okresie próbnym i w Essential, 5 w Advanced i 20 w Expert. Podsumowania trafiają do pierwszych akwariów w kolejności ustawionej w **Ustawienia → Zmień kolejność akwariów**. Żeby objąć akwarium, które zostało pominięte, przesuń je wyżej na liście. Usunięte akwaria nie zajmują miejsca. Akwarium, które wciąż cyklujesz (tryb nowego akwarium), jest zawsze objęte i nie zajmuje miejsca.
+Każdy plan obejmuje określoną liczbę akwariów: 1 w okresie próbnym i w Essential, 5 w Advanced i 20 w Expert. Podsumowania trafiają do pierwszych akwariów w kolejności ustawionej w **Ustawienia → Zarządzaj akwariami → Zmień kolejność akwariów**. Żeby objąć akwarium, które zostało pominięte, przesuń je wyżej na liście. Usunięte akwaria nie zajmują miejsca. Akwarium, które wciąż cyklujesz (tryb nowego akwarium), jest zawsze objęte i nie zajmuje miejsca.
 
 Po okresie próbnym konto darmowe widzi w miejscu podsumowania zablokowaną kartę Reef Buddy z **Zobacz plany** i nie dostaje powiadomienia o podsumowaniu. Więcej w [Planach i subskrypcjach](/help/mobile-plans).
 
 ## Gdy podsumowanie nie przyszło
 
-- **Nic nie wymagało Twojej uwagi.** W dobry dzień Reef Buddy milczy. Karta nadal jest na panelu.
+- **Nic nie wymagało Twojej uwagi.** W dobry dzień Reef Buddy milczy. Linijka nadal jest na panelu.
 - **Okres próbny się skończył.** Konto darmowe dostaje zablokowaną kartę i żadnego powiadomienia.
-- **Akwarium jest poza limitem planu.** Przesuń je wyżej w **Ustawienia → Zmień kolejność akwariów**.
+- **Akwarium jest poza limitem planu.** Przesuń je wyżej w **Ustawienia → Zarządzaj akwariami → Zmień kolejność akwariów**.
 - **Powiadomienia są wyłączone.** Sprawdź [Powiadomienia](/help/mobile-notifications).
 
 Jeśli wyłączono **Pozwól Cora Assistant korzystać z zapisanych danych akwarium**, podsumowanie nadal przychodzi, ale jego treść to zwykły stały tekst, bez obserwacji napisanej przez AI. Zobacz [Pytania do Cory](/help/mobile-assistant#consent).

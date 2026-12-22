@@ -2,7 +2,7 @@
 title: Alerty i progi
 description: Ustaw prawidłowy zakres dla każdego odczytu, wybierz, jak często alert może Cię powiadamiać, i sprawdź, dlaczego urządzenie „przestało raportować”.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Dostajesz alert, gdy odczyt wyjdzie poza zakres, który dla niego ustawiono. Ta strona opisuje ustawianie tych zakresów, to, co dzieje się, gdy alert się pojawi, i jak długo Cora czeka, zanim powie, że urządzenie przestało raportować.
 
-Żeby otworzyć **Centrum alertów**, dotknij **Alerty** w rzędzie przycisków pod panelem. Znajdziesz je też w Ustawieniach → Twoje akwarium → **Progi alertów**.
+Żeby otworzyć stronę **Progi alertów**, dotknij **Progi alertów** na pulpicie, w **Więcej dla tego akwarium → Zapisy**. Zakresy alertów są też w Ustawieniach → Twoje akwarium → **Progi alertów**.
 
-![Zakładka Aktywne w Centrum alertów w Cora Mobile](img/mobile-alerts.webp "Aktywne alerty, każdy z ważnością, przyczyną i czasem, oraz Wyświetl regułę i Wyjaśnij ten alert.")
+![Zakładka Aktywne na stronie Progi alertów w Cora Mobile](img/mobile-alerts.webp "Aktywne alerty, każdy z ważnością, przyczyną i czasem, oraz Wyświetl regułę i Wyjaśnij ten alert.")
 
-## Centrum alertów {#alert-center}
+## Strona Progi alertów {#alert-center}
 
 Ma dwie zakładki. **Aktywne** wymienia alerty, które trwają teraz, z licznikiem na plakietce. **Reguły** zawiera reguły, które je wywołują.
 
@@ -92,10 +92,14 @@ AquaWiz KH Controller wywołuje ten sam rodzaj alertu, dla każdego AquaWiz i be
 - jego pompa dozująca zgłasza usterkę;
 - jego sonda pH uległa awarii lub kończy się jej żywotność.
 
-Gdy kończy się suplement alkaliczności, alert używa poziomu ostrzegawczego ustawionego na kontrolerze. Nadal możesz go zmienić w Centrum alertów. Poziom w pojemniku z wodą, który jest niski lub wysoki dłużej niż godzinę, też wywołuje alert, ale wymaga to odczytu co godzinę z Cora Max (zobacz [Sterowanie sprzętem z Cora Max](/help/max-device-control#aquawiz-hourly)): odczyt z chmury AquaWiz co 12 godzin go nie niesie.
+Gdy kończy się suplement alkaliczności, alert używa poziomu ostrzegawczego ustawionego na kontrolerze. Nadal możesz go zmienić na stronie **Progi alertów**. Poziom w pojemniku z wodą, który jest niski lub wysoki dłużej niż godzinę, też wywołuje alert, ale wymaga to odczytu co godzinę z Cora Max (zobacz [Sterowanie sprzętem z Cora Max](/help/max-device-control#aquawiz-hourly)): odczyt z chmury AquaWiz co 12 godzin go nie niesie.
 
 Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, dostajesz raz krytyczne powiadomienie, *„[Głowica]: może nadal dozować”*. Czerwony baner na stronie tej głowicy, w telefonie i na Cora Max, każe Ci otworzyć Apex Fusion i przestawić głowicę z powrotem na Auto, a Cora próbuje ją dalej zatrzymać. Gdy sprawdzisz głowicę w Apex Fusion, dotknij w banerze **Głowicę sprawdzono w Fusion** i potwierdź. W telefonie prośba idzie przez Cora Max akwarium, a telefon pokazuje *„Poproszono Cora Max o usunięcie ostrzeżenia. Zniknie tutaj, gdy Cora Max to zrobi.”*
 
+
+## Urządzenie odpowiadające przestaje nasłuchiwać {#not-listening}
+
+Jeden Cora Max w Twoim domu, **Urządzenie odpowiadające**, nasłuchuje „Hey Cora”. Jeśli jest online, ale od ponad 15 minut nie nasłuchuje, dostajesz *„[Nazwa]: nie nasłuchuje „Hey Cora””*. Uruchom ten Cora Max ponownie albo wybierz inny w **Ustawienia → Cora Assistant**. Gdy wróci do nasłuchiwania, dostajesz *„[Nazwa]: znów nasłuchuje”*. Nie dostajesz tego alertu, gdy przełącznik **Słowo aktywujące** jest wyłączony. Należy do **Awarie sprzętu** w **Ustawienia → Powiadomienia**. Cora Max offline ma osobny alert.
 
 ## Urządzenie przestało raportować {#stopped-reporting}
 

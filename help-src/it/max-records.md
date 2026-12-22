@@ -2,7 +2,7 @@
 title: Diario, popolazione e manutenzione
 description: Registra un test, aggiungi una voce di diario, annota un pasto e spunta la manutenzione su Cora Max, e scopri cosa fai ancora dal telefono.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max mostra gli stessi registri del telefono, ma qui non puoi modificarli tu
 | **Manutenzione** | Segna un'attività come **Fatto** oppure **Rinvia**. Le attività le crei e le modifichi dal telefono |
 | **Popolazione** | Solo visualizzazione. Aggiungi e modifica dal telefono |
 
-Si trovano tutte nel **menu della vasca** (tocca il nome della vasca nella barra in alto) e in **Impostazioni → [la tua vasca]**. Tutto quello che aggiungi qui compare subito sul telefono, e viceversa.
+Si trovano tutte nel **menu della vasca** (tocca il nome della vasca nella barra in alto) e nella pagina della vasca, in **Impostazioni → [la tua vasca]**. Tutto quello che aggiungi qui compare subito sul telefono, e viceversa.
 
 ## Registrare le letture {#logging-readings}
 

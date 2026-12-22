@@ -2,7 +2,7 @@
 title: Automatyzacje na Cora Max
 description: Twórz, włączaj, edytuj i usuwaj automatyzacje na Cora Max w Ustawienia, Automatyzacje: wyzwalacze, warunki, gałęzie, kroki, godziny i Historia uruchomień.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Jeśli automatyzacja przełącza pompę, pompa przełączy się także wtedy, gd
 
 ## Gdzie je znaleźć {#where-to-find-them}
 
-Otwórz **Ustawienia** i w grupie **CORA** dotknij **Automatyzacje**. Wiersz nad nim, **Sceny**, to osobna lista scen.
+Otwórz **Ustawienia** i dotknij kafelka **Automatyzacje**. Kafelek **Sceny** obok to osobna lista scen.
 
 Lista pokazuje wszystkie automatyzacje wszystkich akwariów na Twoim koncie. Jeśli masz więcej niż jedno akwarium, jest chip filtra dla każdego z nich, a także **Wszystkie akwaria**.
 
@@ -31,7 +31,7 @@ Każdy wiersz pokazuje:
 
 Dotknij wiersza, żeby ją edytować. Gdy jeszcze nic nie ma, lista mówi *Brak automatyzacji. Automatyzacja sama wykonuje swoje kroki, gdy zadziała jeden z jej wyzwalaczy.*
 
-Dotknij **Nowa automatyzacja**, żeby ją utworzyć. Jeśli masz więcej niż jedno akwarium i nie wybrano filtra akwarium, Cora Max najpierw zapyta **Dla którego akwarium są kroki?** Wybierz akwarium, którego sprzęt będą przełączać kroki.
+Dotknij **Nowa automatyzacja**, żeby ją utworzyć. Jeśli masz więcej niż jedno akwarium i nie wybrano filtra akwarium, Cora Max najpierw zapyta **Dla którego akwarium są kroki?** Krok dla urządzenia i tak idzie za akwarium tego urządzenia, więc możesz używać urządzeń ze wszystkich akwariów na tym Cora Max.
 
 ## Tworzenie automatyzacji {#building}
 
@@ -55,7 +55,10 @@ Dotknij **Dodaj wyzwalacz**. Wybierz **Typ**, wypełnij jego pola i dotknij **Do
 | **Gdy pojawi się alert** | Alert zostaje **Zgłoszony**, **Zakończony** albo jedno i drugie, ustawiane w **Gdy jest**. Wybierz, który alert, w **Alert**, jak pokazuje następna tabela |
 | **O określonej godzinie** | **Godzina** dnia, w **Dni**, które wybierzesz (brak wyboru oznacza codziennie). Działa w Twojej strefie czasowej |
 | **Gdy urządzenie Cora przejdzie w tryb offline lub online** | Urządzenie Cora (wybierz je w **Urządzenie**) przechodzi w tryb **Offline**, wraca **Online** albo jedno i drugie, ustawiane w **Gdy przejdzie w** |
+| **Gdy gniazdo się włączy lub wyłączy** | Gniazdo się przełącza, niezależnie od tego, co je przełączyło. Wybierz **Gniazdo** (ze wszystkich akwariów na tym Cora Max) i **Zmiana**: **Włącza się**, **Wyłącza się** albo **Włącza się lub wyłącza** |
 | **Gdy zaczyna się karmienie** | Na akwarium zaczyna się karmienie. Wybierz **Karmienie z**: **Dowolne karmienie**, **Cykl karmienia Neptune Apex**, **Karmienie pompy Jecod** albo **Karmienie uruchomione przez Cora** (z Cora Mobile, automatyzacji albo Cora Assistant). Użyj tego, żeby przy każdym karmieniu wyłączyć pompę albo odpieniacz |
+
+**Gdy gniazdo się włączy lub wyłączy** działa, gdy Cora zobaczy zmianę gniazda, więc może nastąpić chwilę po przełączeniu. Przejście gniazda między trybem automatycznym a ręcznym bez przełączenia się nie liczy. Automatyzacja, która przełącza to samo gniazdo, które obserwuje, czeka co najmniej 2 minuty, zanim może zadziałać ponownie. Gdy nie ma czego wybrać, pojawia się *Brak gniazda do obserwowania.*
 
 :::tip Dowiedz się, gdy urządzenie Cora zniknie
 Automatyzacja z **Gdy urządzenie Cora przejdzie w tryb offline lub online** i krokiem **Wyślij mi powiadomienie** powie Ci, gdy Cora Max, który odczytuje Twój sprzęt, straci zasilanie albo Wi-Fi. Dla sprzętu innej marki (Neptune Apex, Red Sea i tak dalej) wybierz **Gdy pojawi się alert**, a potem **Urządzenie przestaje raportować**.
@@ -87,7 +90,7 @@ Problemy z urządzeniami, które możesz wybrać:
 
 ## Warunki {#conditions}
 
-Warunki decydują, czy kroki bloku się wykonają. Pod **Jeśli** (albo **W przeciwnym razie, jeśli**) dotknij **Dodaj warunek**, wybierz **Typ** i wypełnij go.
+Warunki decydują, czy kroki bloku się wykonają. Pod **Jeśli** (albo **W przeciwnym razie, jeśli**) dotknij **Dodaj warunek**, wybierz **Typ** i wypełnij go. W warunku dla urządzenia lub gniazda wybierasz samo urządzenie, ze wszystkich akwariów na tym Cora Max, wymienione pod nazwą każdego z nich. Jeśli któregoś akwarium nie da się odczytać, Cora Max mówi *Nie udało się sprawdzić: <akwarium>.* i pokazuje **Spróbuj ponownie**.
 
 | Warunek | Sprawdza |
 |---|---|
@@ -117,7 +120,7 @@ Gdy automatyzacja ma tylko jeden blok, **Jeśli** pokazuje chip **Zawsze**. Wybi
 
 ## Kroki {#steps}
 
-Pod **Wtedy** dotknij **Dodaj krok**, żeby wybrać, co robi automatyzacja. Krok robi jedną rzecz, a kroki wykonują się po kolei. Kroki są takie same jak w scenie i oferowane są tylko rodzaje sprzętu, które ma to akwarium. Wszystkie wymienia [Sceny na Cora Max](/help/max-automation#building-a-scene).
+Pod **Wtedy** dotknij **Dodaj krok**, żeby wybrać, co robi automatyzacja. Krok robi jedną rzecz, a kroki wykonują się po kolei. Kroki są takie same jak w scenie i oferowane są tylko rodzaje sprzętu, które mają Twoje akwaria na tym Cora Max. Wszystkie wymienia [Sceny na Cora Max](/help/max-automation#building-a-scene).
 
 Przy każdym kroku:
 
@@ -148,7 +151,7 @@ Otwórz automatyzację i dotknij ikony zegara na górnym pasku (**Historia uruch
 
 Uruchomienie, które wstrzymano, pokazuje **Nie uruchomiono: Cora ją wstrzymała**. Gdy jeszcze nie było uruchomień, widać **Brak uruchomień.** Jeśli nie da się wczytać, zobaczysz **Nie udało się wczytać historii.** i **Spróbuj ponownie**.
 
-Krok, który się nie powiódł albo musiałby czekać, nie zostaje w zawieszeniu. Wygasa od razu, przebieg jest zapisany jako nieudany, a Ty dostajesz powiadomienie z nazwą automatyzacji, krokiem i przyczyną. Krok nie udaje się na przykład wtedy, gdy jego urządzenie jest offline, żaden Cora Max nie może go wykonać, urządzenie go odrzuca albo nie odpowiada, albo grzałka lub chłodziarka została przełączona chwilę temu. Każda akcja wykonana przez automatyzację jest zapisywana w [Aktywności](/help/max-activity) z przyczyną **Reguła automatyzacji**.
+Krok, który się nie powiódł albo musiałby czekać, nie zostaje w zawieszeniu. Wygasa od razu, przebieg jest zapisany jako nieudany, a Ty dostajesz powiadomienie z nazwą automatyzacji, krokiem i przyczyną. Krok nie udaje się na przykład wtedy, gdy jego urządzenie jest offline, żaden Cora Max nie może go wykonać, urządzenie go odrzuca albo nie odpowiada, albo grzałka lub chłodziarka została przełączona chwilę temu. Każda akcja wykonana przez automatyzację jest zapisywana w [Dzienniku aktywności](/help/max-activity) z przyczyną **Reguła automatyzacji**.
 
 ## Wyłączanie automatyzacji i jej usuwanie {#turning-off-or-deleting}
 

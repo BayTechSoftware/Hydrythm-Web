@@ -1,13 +1,13 @@
 ---
 title: Prese e comandi
-description: Accendi e spegni le prese Apex da Cora Max, avvia o annulla la modalità alimentazione, usa il pannello Prese e alimentazione e scopri cosa vogliono dire Auto, Off e On.
+description: Accendi e spegni le prese Apex da Cora Max, avvia o annulla la modalità alimentazione, usa il pannello Alimentazione e prese e scopri cosa vogliono dire Auto, Off e On.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 5
 group: Equipment
 ---
 
-Questa pagina spiega come accendere e spegnere le prese e avviare la modalità alimentazione da Cora Max. Puoi farlo dai riquadri delle prese sulla dashboard, dal pannello **Prese e alimentazione**, oppure a voce.
+Questa pagina spiega come accendere e spegnere le prese e avviare la modalità alimentazione da Cora Max. Puoi farlo dai riquadri delle prese sulla dashboard, dal pannello **Alimentazione e prese**, oppure a voce.
 
 :::warning Questi comandi agiscono sulla tua vasca
 Non c'è annulla. Le prese con un lucchetto ti chiedono prima di confermare. Le altre cambiano appena tocchi. Un comando può tornare **Confermato**, **Non confermato** (inviato, ma non è tornata nessuna risposta), **Rifiutato** o **Nessun cambiamento**. Di più in [Controllare la tua attrezzatura](/help/mobile-device-control).
@@ -35,13 +35,13 @@ Alcune prese hanno un **lucchetto**. Vuol dire che la presa ti chiede di conferm
 
 Di default il lucchetto c'è su riscaldatori, refrigeratori, pompe di risalita, rabbocco (ATO), alimentatori automatici e qualsiasi presa che Cora non sa classificare. Luci, schiumatoi, pompe di movimento, pompe dosometriche, reattori, UV e ventole cambiano con un solo tocco.
 
-## Il pannello Prese e alimentazione {#the-controls-drawer}
+## Il pannello Alimentazione e prese {#the-controls-drawer}
 
-Lo vedi solo su una vasca con un Neptune Apex. Tocca la piccola etichetta **Prese e alimentazione** in fondo alla dashboard, oppure scorri verso l'alto in qualsiasi punto della dashboard. Si apre **Controlli**, con **ALIMENTAZIONE** in alto e **PRESE** sotto.
+Scorri verso l'alto in qualsiasi punto della dashboard, oppure tocca la piccola etichetta in fondo. Funziona su ogni vasca. Con un Neptune Apex si chiama **Alimentazione e prese**: prima c'è **ALIMENTAZIONE** (le tue scene collegate come **Inizio pasto** e **Fine pasto**), poi **ALIMENTAZIONE APEX** e **PRESE**. Senza un Apex si chiama **Alimentazione** e mostra quelle scene.
 
 ![Il pannello Controlli](img/max-controls.webp "I cicli di alimentazione in alto, poi le prese scelte per questa dashboard.")
 
-Mostra le prese e i cicli di alimentazione che hai scelto in **Prese e alimentazione** nell'[editor della dashboard](/help/max-dashboard-editing#outlets-feed), oppure tutti se non ne hai scelti. Anche qui le prese con il lucchetto ti chiedono di confermare. Le prese di altri controller si comandano dalle loro pagine dispositivo, vedi [Controllare l'attrezzatura da Cora Max](/help/max-device-control).
+Mostra le prese e i cicli di alimentazione Apex che hai scelto in **Alimentazione e prese** nell'[editor della dashboard](/help/max-dashboard-editing#outlets-feed), oppure tutti se non ne hai scelti. Dove non è collegata nessuna scena, **Crea scena** ne crea una. **Modifica**, oppure una pressione lunga sul pulsante di una scena, apre la scena. Anche qui le prese con il lucchetto ti chiedono di confermare. Le prese di altri controller si comandano dalle loro pagine dispositivo, vedi [Controllare l'attrezzatura da Cora Max](/help/max-device-control).
 
 Se il tocco su una presa torna con *L'Apex non ha risposto: potrebbe averlo già applicato*, controlla la presa prima di riprovare.
 
@@ -51,7 +51,7 @@ La modalità alimentazione è il modo sicuro di mettere in pausa il movimento me
 
 Usala invece di spegnere le pompe a mano. Rimette a posto l'impianto anche se te ne dimentichi.
 
-I cicli di alimentazione sono Feed A, Feed B, Feed C e Feed D, mostrati come **A**, **B**, **C** e **D** sotto **ALIMENTAZIONE**. Sono i cicli programmati sul tuo Apex, e ognuno può mettere in pausa un gruppo diverso di attrezzatura. Scegli quello adatto a quello che stai facendo. **Annulla alimentazione** termina prima un ciclo in corso e rimette subito tutto com'era.
+I cicli di alimentazione sono Feed A, Feed B, Feed C e Feed D, mostrati come **A**, **B**, **C** e **D** sotto **ALIMENTAZIONE APEX**. Sono i cicli programmati sul tuo Apex, e ognuno può mettere in pausa un gruppo diverso di attrezzatura. Scegli quello adatto a quello che stai facendo. **Annulla alimentazione** termina prima un ciclo in corso e rimette subito tutto com'era.
 
 Avviane uno dal pannello, oppure di' *"avvia la modalità alimentazione"*.
 
@@ -67,6 +67,6 @@ Di più in [Parlare con Cora](/help/max-voice).
 
 ## Vedere cosa è successo {#seeing-what-happened}
 
-Ogni richiesta viene registrata, con cosa l'ha chiesta e com'è andata, che arrivi da Cora Mobile, da un Cora Max, dalla voce, dall'Assistente o da un'automazione. Su Cora Max, tocca il nome della vasca nella barra in alto e scegli **Attività**. Sul telefono è in **Impostazioni → Attività**. Di più in [Attività su Cora Max](/help/max-activity).
+Ogni richiesta viene registrata, con cosa l'ha chiesta e com'è andata, che arrivi da Cora Mobile, da un Cora Max, dalla voce, dall'Assistente o da un'automazione. Su Cora Max, tocca il nome della vasca nella barra in alto e scegli **Registro attività**. Sul telefono tocca il riquadro **Registro attività** nelle **Impostazioni**. Di più in [Registro attività su Cora Max](/help/max-activity).
 
 Quando qualcosa è cambiato e non sai perché, guarda lì per prima cosa.

@@ -2,20 +2,20 @@
 title: Dozaj ürünleri ve dozaj hesaplayıcı
 description: Alkalinite, kalsiyum ve magnezyum ürünlerinizin yoğunluğunu kontrol edin, kendi ürünlerinizi ekleyin ve ne kadar ekleyeceğinizi dozaj hesaplayıcısıyla bulun.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora dozaj hesabını ancak ürünlerinizin ne kadar güçlü olduğunu biliyorsa yapabilir. Bu sayfa ürün listesini ve onu kullanan dozaj hesaplayıcısını anlatır.
 
-**Ayarlar → Dozaj Ürünleri** yoluna gidin.
+**Bilgi** sekmesine, ardından **Takviye Kütüphanesi**'ne gidin.
 
-![Dozaj ürünleri](img/mobile-dosing.webp "Ürünler, Cora'nın dozaj ve tüketim hesaplarında kullandığı yoğunluğu taşır.")
+![Takviye Kütüphanesi](img/mobile-dosing.webp "Ürünler, Cora'nın dozaj ve tüketim hesaplarında kullandığı yoğunluğu taşır.")
 
 ## Ürün kütüphanesi {#the-product-library}
 
-**Dozaj ürünleri** ekranı yaygın ürünleri **Alkalinite (dKH)**, **Kalsiyum (ppm)** ve **Magnezyum (ppm)** başlıkları altında gruplanmış olarak zaten listeler. Kendi ürününüzü bulun ve yoğunluğunu kontrol etmek için dokunun.
+**Takviye Kütüphanesi** yaygın ürünleri **Alkalinite (dKH)**, **Kalsiyum (ppm)** ve **Magnezyum (ppm)** başlıkları altında gruplanmış olarak zaten listeler. Kendi ürününüzü bulun ve yoğunluğunu kontrol etmek için dokunun.
 
 Her yoğunluk, 1 ml'nin (kuru üründe 1 g'ın) belli bir su hacminde parametreyi ne kadar yükselttiğidir. "5 ml"yi "akvaryumunuzda +0,2 dKH"ye çeviren sayı budur. Üstten **100 L başına** ile **100 gal başına** arasında geçiş yapın.
 
@@ -30,6 +30,8 @@ Yoğunluk neredeyse her zaman etikette yazar, "100 litrede 1 ml, alkaliniteyi 0,
 :::warning Üreticinin verdiği yoğunluğu kullanın
 Yoğunluk yanlışsa Cora'nın o ürün için hesapladığı her doz aynı oranda yanlış olur. Değeri bulamıyorsanız ürünü eklemeyin. Tahmin etmeyin.
 :::
+
+Bir ürünün herkes için eklenmesini istemek için listenin sonundaki **Ürün eksik mi? Önerin**'e dokunun. **Marka** alanını, tek bir ürünse **Ürün** alanını da doldurun ve **Gönder**'e dokunun. Önce üreticinin sayfasını kontrol ederiz, bu yüzden hemen görünmez.
 
 Nitrat ve fosfat ürünleri hesaplayıcıda Cora'nın kendi listesinden gelir. Bunları buraya ekleyemezsiniz.
 

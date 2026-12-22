@@ -2,7 +2,7 @@
 title: Alerty na Cora Max
 description: Co zrobić, gdy na Cora Max wyskoczy alert, jak go uśpić albo odrzucić, jak zmienić progi alertów przy ścianie i ustawić dźwięk alertu.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Jeśli Uśpij albo Odrzuć pokaże błąd, spróbuj jeszcze raz. Jeśli błąd s
 Gdy alert jest uśpiony albo odrzucony, ten Cora Max przestaje go wyświetlać, odtwarzać dźwięk i wypowiadać, a alert znika z górnego paska. Telefon nadal dostaje powiadomienia, inne ekrany Cora Max nadal pokazują alert, alert zostaje w **Historii powiadomień**, a ustawienia alertów się nie zmieniają.
 :::
 
+Gdy **Urządzenie odpowiadające** jest online, ale od ponad 15 minut nie nasłuchuje „Hey Cora”, też dostajesz alert. Zobacz [Urządzenie odpowiadające przestaje nasłuchiwać](/help/mobile-alerts#not-listening).
+
 ## Alerty na górnym pasku
 
 Każdy aktywny alert pojawia się też jako mała etykieta na górnym pasku, dość duża, żeby zauważyć ją z drugiego końca pokoju. Jeśli wszystkie się nie mieszczą, zobaczysz **+2** (albo inną liczbę).
@@ -36,7 +38,7 @@ Każdy aktywny alert pojawia się też jako mała etykieta na górnym pasku, do�
 
 ## Skrzynka powiadomień
 
-**Ustawienia → Ustawienia Cora Max → Historia powiadomień** to skrzynka całego Twojego konta. Zawiera każde podsumowanie, alarm i komunikat konta dla Twojego systemu, także te, których nie zgłosił ten ekran, i wszystko, co ominęło telefon. Gdy odczyt wyjdzie poza zakres i wróci, zobaczysz oba zdarzenia.
+**Ustawienia → Alerty i podsumowanie → Historia powiadomień** to skrzynka całego Twojego konta. Zawiera każde podsumowanie, alarm i komunikat konta dla Twojego systemu, także te, których nie zgłosił ten ekran, i wszystko, co ominęło telefon. Gdy odczyt wyjdzie poza zakres i wróci, zobaczysz oba zdarzenia.
 
 ## Edytowanie progów {#editing-thresholds}
 
@@ -54,7 +56,7 @@ Arkusz progu ma ten sam przełącznik na górze, obok **Alert włączony** albo 
 
 ## Alerty urządzeń i zasobów {#doser-alerts}
 
-Sprzęt, w którym coś się kończy, ma na swojej stronie na Cora Max przycisk **Ustawienia alertów**. Dotyczy to Tridenta (odczynniki i odpady), głowic DŌS, Red Sea ReefDose, ReefATO+ i ReefMat. Wybierz poziom, o którym chcesz wiedzieć, a po jego przekroczeniu dostaniesz jedno powiadomienie. W głowicy DŌS **Alerty o pominiętej dawce** informują też, gdy głowica pominie zaplanowane dawki.
+Sprzęt, w którym coś się kończy, ma na swojej stronie na Cora Max pozycję **Alerty** w menu z trzema kropkami w prawym górnym rogu. Dotyczy to Tridenta (odczynniki i odpady), głowic DŌS, Red Sea ReefDose, ReefATO+ i ReefMat. Wybierz poziom, o którym chcesz wiedzieć, a po jego przekroczeniu dostaniesz jedno powiadomienie. W głowicy DŌS **Alerty o pominiętej dawce** informują też, gdy głowica pominie zaplanowane dawki.
 
 Co oznacza każdy alert dozownika, opisują [Alerty dozownika](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po r�
 
 ## Dźwięk alertu, alerty głosowe i wybudzanie ekranu
 
-Te ustawienia dotyczą tylko tego ekranu. Znajdziesz je w **Ustawienia → Ustawienia Cora Max**.
+Te ustawienia dotyczą tylko tego ekranu. Znajdziesz je w **Ustawienia → Ten ekran**.
 
-- **Dźwięk alertu** (w **DŹWIĘK I GŁOS**) odtwarza dźwięk, gdy przychodzi nowy alert. Suwak ustawia głośność.
-- **Alerty głosowe** (w **DŹWIĘK I GŁOS**) sprawiają, że Cora wypowiada alert na głos.
-- **Włącz ekran przy alarmie** (w **EKRAN**) rozjaśnia przyciemniony ekran, gdy przychodzi alert. Alerty krytyczne zawsze go wybudzają.
+- **Dźwięk alertu** (w zakładce **Dźwięk i głos**) odtwarza dźwięk, gdy przychodzi nowy alert. Suwak ustawia głośność.
+- **Alerty głosowe** (w zakładce **Dźwięk i głos**) sprawiają, że Cora wypowiada alert na głos.
+- **Włącz ekran przy alarmie** (w zakładce **Ekran**) rozjaśnia przyciemniony ekran, gdy przychodzi alert. Alerty krytyczne zawsze go wybudzają.
 
 Żeby Cora Max w ogóle nie pokazywał alertów na ekranie, otwórz Cora Mobile, przejdź do **Urządzenia →** Twój Cora Max i wyłącz **Alerty**. Historia powiadomień i powiadomienia w telefonie się nie zmieniają.
 

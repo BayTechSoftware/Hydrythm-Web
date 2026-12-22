@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#setting-it-up">Setting it up</a></li><li><a href="#sharing">Sharing it with your sitter</a></li><li><a href="#while-away">While you are away</a></li><li><a href="#coming-back">Coming back</a></li></ul></nav>
 <p>Vacation mode helps someone else look after your tank while you're away. You pick the dates and the jobs, and Cora makes a web page you send to your sitter.</p>
-<p>Go to Settings → your tank → <strong>Vacation mode</strong>. If you have more than one tank, pick the tank at the top. Each tank has its own plan.</p>
+<p>Go to Settings → your tank → <strong>Vacation mode</strong>, under <strong>Sharing</strong>. If you have more than one tank, pick the tank at the top. Each tank has its own plan.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Vacation mode in Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Vacation mode in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The tank, a reminder that alerts still come to you, the trip dates, then the sitter checklist.</figcaption></figure>
 <h2 id="setting-it-up">Setting it up</h2>
 <ol><li>Under <strong>When are you away?</strong>, tap <strong>Pick your travel dates</strong>.</li><li>Build the <strong>Sitter checklist</strong>. Maintenance tasks that come due while you're gone are offered for you, each with how often it's needed. Tap a suggestion to add it, such as <strong>Feed the tank</strong>, <strong>Check the ATO reservoir</strong>, <strong>Empty the skimmer cup</strong> or <strong>Call me if anything looks wrong</strong>. To add your own job, type it under <strong>Add your own task…</strong> and tap <strong>Add task</strong>.</li><li>Under <strong>Notes &amp; contact</strong>, write <strong>Notes for the sitter</strong> and, under <strong>If anything looks wrong</strong>, how to reach you.</li><li>Tap <strong>Start vacation mode</strong>.</li></ol>
@@ -187,13 +187,13 @@
 <p>On that page the sitter can tick jobs off as they do them. You see each one under <strong>Sitter activity</strong>, with the time. They can't change anything else, control equipment or see the rest of your account.</p>
 <p>The link works until your end date plus 2 days. <strong>New link</strong> makes a fresh link and the old one stops working, which is handy if you sent it to the wrong person.</p>
 <h2 id="while-away">While you are away</h2>
-<p>Everything else keeps working as usual, including readings, alerts, Reef Buddy, dosing and automations. Vacation mode doesn't pause anything. While it's on, the top of Settings says <em>Vacation mode is on</em>. Tap it to review the plan or end it.</p>
+<p>Everything else keeps working as usual, including readings, alerts, Reef Buddy, dosing and automations. Vacation mode doesn't pause anything. While it's on, the tank's row in Settings shows <strong>Vacation on</strong>. Open the tank and tap <strong>Vacation mode</strong> to review the plan or end it.</p>
 <aside class="cal cal-warning"><p class="cal-t">Alerts still come to you</p><p>The sitter's page shows active alerts, but the sitter is never notified. Parameter alerts keep going to your phone. Keep your phone reachable, and put your number in the plan. Check your <a href="/help/mobile-notifications">notification settings</a> before you leave.</p></aside>
 <p>To change the plan while you're away, tap <strong>Edit</strong>, then <strong>Save changes</strong>.</p>
 <h2 id="coming-back">Coming back</h2>
 <p>Tap <strong>End vacation mode</strong> and confirm with <strong>End it</strong>. The sitter link stops working right away. Your checklist stays saved for next time.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-automation"><span>Previous</span><b>Automations and scenes</b></a><a class="pn-n" href="/help/mobile-journal"><span>Next</span><b>The journal</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-13.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -584,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

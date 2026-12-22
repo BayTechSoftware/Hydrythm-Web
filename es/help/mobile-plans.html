@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -191,7 +191,7 @@
 <p>Las sesiones de voz tienen su propio contador, y cada respuesta hablada también gasta de tu cuota de mensajes. Todos los planes de pago incluyen Reef Buddy, la subida y el análisis de ICP de los laboratorios que Cora sabe leer, la comparación con tu propio historial y <strong>Diseñar con IA</strong> para los paneles (hasta 5 diseños correctos al día por acuario; el día se reinicia a medianoche UTC).</p>
 <aside class="cal cal-note"><p class="cal-t">El plan Expert no es la pantalla Cora Max</p><p>El <strong>plan Expert</strong> es una suscripción. <strong>Cora Max</strong> es la pantalla que está junto a tu acuario. No necesitas uno para tener el otro.</p></aside>
 <h3 id="which-tanks-get-ai">Qué acuarios tienen IA</h3>
-<p>Reef Buddy y la vigilancia con IA cubren tantos acuarios como permita tu plan, contados desde arriba en <strong>Ajustes → Reordenar acuarios</strong>. Para incluir un acuario, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.</p>
+<p>Reef Buddy y la vigilancia con IA cubren tantos acuarios como permita tu plan, contados desde arriba en <strong>Ajustes → Gestionar acuarios → Reordenar acuarios</strong>. Para incluir un acuario, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.</p>
 <h2 id="subscribing">Suscribirte o mejorar tu plan</h2>
 <ol><li>Abre <strong>Ajustes</strong> y toca la tarjeta de la cuenta, arriba. Se abre <strong>Cuenta y suscripción</strong>.</li><li>Junto a tu plan, toca <strong>Ver planes</strong> (en Free o en la prueba), <strong>Mejorar plan</strong> (en Essential) o <strong>Mejorar a Expert</strong> (en Advanced).</li><li>Elige <strong>Mensual</strong> o <strong>Anual</strong>. El precio anual muestra cuánto ahorras.</li><li>Elige un plan y toca <strong>Suscribirse</strong>.</li><li>Confirma con App Store o Google Play. Tu nuevo plan se desbloquea en cuanto la tienda lo confirma.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: El selector de planes en Cora Mobile, con Mensual y Anual"><img src="/help/img/mobile-paywall.webp" alt="El selector de planes en Cora Mobile, con Mensual y Anual" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Elige Mensual o Anual, luego un plan y después Suscribirse.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>Si sigue sin aparecer, toca <strong>Restaurar compras</strong>. Si Ajustes dice <em>No se pudo verificar tu plan</em>, revisa tu conexión y toca <strong>Reintentar</strong>. Tu acceso no cambia mientras Cora lo comprueba. Si nada de esto funciona, escribe a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> con la fecha de la compra.</p>
 <p>Tus datos siguen siendo tuyos sea cual sea tu plan. Más información en <a href="/es/help/mobile-data-export">Exportar tus datos y eliminar tu cuenta</a>. Para informar de un problema de facturación desde Cora Mobile, consulta <a href="/es/help/mobile-support">Informar de un problema</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-multi-device"><span>Anterior</span><b>Más de un dispositivo Cora</b></a><a class="pn-n" href="/es/help/mobile-data-export"><span>Siguiente</span><b>Exportar tus datos y eliminar tu cuenta</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-10-18.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

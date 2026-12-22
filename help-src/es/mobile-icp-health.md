@@ -2,7 +2,7 @@
 title: ICP e informes de salud
 description: Sube el PDF de una prueba ICP o haz que tu laboratorio lo envíe, lee la puntuación, sigue cada elemento a lo largo del tiempo y genera un informe de salud de todo tu sistema.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Toca **Aprobar** para incorporarlo, o **Rechazar** para borrarlo sin añadirlo a
 
 ### Laboratorios de confianza y qué pueden ver los laboratorios {#trusted-labs}
 
-**Ajustes → Cora Assistant → Laboratorios de confianza** lista todos los laboratorios en los que has confiado. La lista aparece en cuanto confías en al menos uno. **Revocar** quita un laboratorio, así que su siguiente resultado vuelve a necesitar tu aprobación.
+**Ajustes → Uso compartido de datos → Laboratorios de confianza** lista todos los laboratorios en los que has confiado. La lista aparece en cuanto confías en al menos uno. **Revocar** quita un laboratorio, así que su siguiente resultado vuelve a necesitar tu aprobación.
 
 **Compartir el análisis de Cora con los laboratorios**, en la misma pantalla, decide qué ve un laboratorio después de enviarte un resultado. Activado, puede ver las puntuaciones y el análisis escrito de Cora. Desactivado, solo ve que el resultado se entregó. Está desactivado hasta que lo actives. El mismo interruptor también aparece en un informe que te envió un laboratorio.
 
@@ -136,4 +136,4 @@ Además del límite de tu plan, Cora acepta hasta 10 subidas de ICP al día. Una
 
 La pantalla Inteligencia mantiene separados los dos tipos. Los resultados de laboratorio están en **INFORMES DE ICP** y las revisiones generadas en **INFORMES DE SALUD**. Cada lista muestra primero el más reciente, con su puntuación. Toca uno para volver a abrirlo completo.
 
-También puedes llegar a ellos desde **Ajustes**: abre un acuario y después **Informes ICP** o **Informes de salud**.
+Las dos listas están en la pestaña **Inteligencia**. Elige el acuario arriba.

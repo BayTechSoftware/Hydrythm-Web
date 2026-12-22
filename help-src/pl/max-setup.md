@@ -2,7 +2,7 @@
 title: Konfiguracja Cora Max
 description: Sparuj nowy Cora Max z Cora Mobile przez Bluetooth, połącz go z Wi-Fi, wybierz jego akwaria, a później przenieś go do innego akwarium.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -52,7 +52,7 @@ Wszystko inne dzieje się w Cora Mobile. Arkusz prowadzi Cię przez pięć krok�
 6. **Gotowe.** Telefon mówi, że Cora Max jest skonfigurowany, i pokazuje **PIN odzyskiwania**. Dotknij przycisku, który otwiera panel akwarium, albo **Przejdź do Urządzeń**. Cora Max pokaże **Sparowano**, a potem **Otwieranie panelu…**.
 
 :::warning Zapisz PIN odzyskiwania
-**PIN odzyskiwania** ma sześć cyfr i to jedyny sposób na wejście w odzyskiwanie na tym Cora Max. Żeby go użyć, przytrzymaj pięć palców w prawym górnym rogu ekranu przez dziesięć sekund, a potem wpisz PIN. Odzyskiwanie pozwala ponownie skonfigurować Wi-Fi, sparować urządzenie od nowa, sprawdzić aktualizację albo przywrócić ustawienia fabryczne. PIN znajdziesz ponownie w telefonie w **Urządzenia → Twój Cora Max → PIN odzyskiwania**, ale nigdy na samym Cora Max.
+**PIN odzyskiwania** ma sześć cyfr i to jedyny sposób na wejście w odzyskiwanie na tym Cora Max. Cora Max prosi o niego także przed przywróceniem ustawień fabrycznych i ponownym parowaniem. Żeby go użyć, przytrzymaj pięć palców w prawym górnym rogu ekranu przez dziesięć sekund, a potem wpisz PIN. Odzyskiwanie pozwala ponownie skonfigurować Wi-Fi, sparować urządzenie od nowa, sprawdzić aktualizację albo przywrócić ustawienia fabryczne. PIN znajdziesz ponownie w telefonie w **Urządzenia → Twój Cora Max → PIN odzyskiwania**, ale nigdy na samym Cora Max.
 :::
 
 ### Gdy parowanie utknie {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ Jeśli ten Cora Max był przypiętym Głównym Cora Max usuniętego akwarium, pr
 
 ## Aktualizacje {#updates}
 
-Cora Max sam się aktualizuje. Nowa wersja pobiera się w tle i instaluje w nocy. Twoja wersja jest na górze **Ustawienia → Ustawienia Cora Max**. Więcej w [Aktualizacjach i odzyskiwaniu](/help/max-updates).
+Cora Max sam się aktualizuje. Nowa wersja pobiera się w tle i instaluje w nocy. Twoja wersja jest w **Ustawienia → Ten ekran → Stan**. Więcej w [Aktualizacjach i odzyskiwaniu](/help/max-updates).
 
 ## Przenoszenie do innej sieci Wi-Fi {#moving-it-to-a-different-network}
 
-Przejdź do **Ustawienia → Ustawienia Cora Max → Wi-Fi**, wybierz nową sieć i wpisz hasło. Cora Max pozostaje sparowany, więc nie musisz konfigurować go od nowa.
+Przejdź do **Ustawienia → Ten ekran → Wi-Fi i aktualizacje → Wi-Fi**, wybierz nową sieć i wpisz hasło. Cora Max pozostaje sparowany, więc nie musisz konfigurować go od nowa.

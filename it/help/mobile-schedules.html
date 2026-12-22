@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -202,11 +202,11 @@
 <p>Senza un Cora Max nella vasca, puoi cambiare una pompa solo mentre il telefono è sulla sua rete. Di più in <a href="/it/help/mobile-connections#local-only">Collegare la tua attrezzatura</a>.</p>
 <p>Una pompa Bluetooth si raggiunge solo da un telefono vicino. Mettiti a portata per cambiarne la modalità, modificarne la programmazione o usare una di quelle voci del menu.</p>
 <h2 id="applicare-una-programmazione">Applicare una programmazione</h2>
-<p>Puoi dare a una pompa una programmazione salvata in un solo passaggio, senza ricreare le fasce. Apri la pompa, tocca <strong>Altro</strong> in alto e scegli <strong>Programmazioni salvate…</strong>. L'elenco contiene tutte le programmazioni salvate su questa vasca, compresi quelli creati su un'altra pompa. Scegline uno e tocca <strong>Carica nell’editor</strong>. Controllala nell'editor, poi tocca <strong>Salva sulla pompa</strong>. Sostituisce l'intera giornata della pompa.</p>
+<p>Puoi dare a una pompa una programmazione salvata in un solo passaggio, senza ricreare le fasce. Apri la pompa, tocca ⋮ sulla scheda <strong>Programmazione</strong> e scegli <strong>Programmazioni salvate…</strong>. L'elenco contiene tutte le programmazioni salvate su questa vasca, compresi quelli creati su un'altra pompa. Scegline uno e tocca <strong>Carica nell’editor</strong>. Controllala nell'editor, poi tocca <strong>Salva sulla pompa</strong>. Sostituisce l'intera giornata della pompa.</p>
 <h2 id="controllare-che-sia-arrivato">Controllare che sia arrivato</h2>
 <p>Dopo il salvataggio, la pagina del dispositivo mostra la programmazione che la pompa sta seguendo. Se non corrisponde a quella che hai salvato, la modifica non è arrivata. Controlla che il dispositivo sia raggiungibile e riprova.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-device-control"><span>Precedente</span><b>Controllare la tua attrezzatura</b></a><a class="pn-n" href="/it/help/mobile-probes"><span>Successivo</span><b>Mappatura parametri e sonde</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-11-03.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-11-03.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

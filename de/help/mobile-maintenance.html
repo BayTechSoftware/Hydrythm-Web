@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance" class="cur" aria-current="page">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -175,7 +175,7 @@
       <p class="twin">Auf Cora Max: <a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></p>
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#summary">Die Übersicht</a></li><li><a href="#adding-a-task">Eine Aufgabe hinzufügen</a></li><li><a href="#reminders">Erinnerungen</a></li><li><a href="#marking-done">Eine Aufgabe als erledigt markieren</a></li><li><a href="#done-earlier">Eine Aufgabe nachträglich als erledigt markieren</a></li><li><a href="#editing">Eine Aufgabe bearbeiten</a></li><li><a href="#snoozing">Verschieben</a></li></ul></nav>
 <p>Die Wartung hält die Aufgaben fest, die dein Becken regelmäßig braucht, mit einer Erinnerung für jede.</p>
-<p>Tippe in der Reihe von Tasten unter dem Dashboard auf <strong>Wartung</strong>. Du findest sie auch unter Einstellungen → dein Becken → <strong>Wartung</strong>.</p>
+<p>Tippe in den Tasten oben auf dem Dashboard auf <strong>Wartung</strong>. Du findest sie auch unter <strong>Mehr für dieses Becken</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Die Wartungsliste"><img src="/help/img/mobile-maintenance.webp" alt="Die Wartungsliste" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Erfüllung, Zahl der überfälligen Aufgaben und jede Aufgabe mit ihrer letzten Erledigung und ihrem nächsten Fälligkeitsdatum.</figcaption></figure>
 <h2 id="summary">Die Übersicht</h2>
 <p>Oben siehst du <strong>Wartungserfüllung</strong>, den Anteil der Aufgaben, die gerade im Zeitplan sind, und wie viele Aufgaben überfällig sind.</p>
@@ -212,7 +212,7 @@
 <aside class="cal cal-warning"><p class="cal-t">Markier eine Aufgabe nur als erledigt, wenn du sie erledigt hast</p><p>Die nächste Fälligkeit wird ab dem Zeitpunkt gezählt, zu dem du die Aufgabe erledigt hast. Markierst du eine offene Aufgabe als erledigt, verschiebt sich jede spätere Fälligkeit. Hast du sie früher gemacht, nimm <strong>Früher erledigt…</strong> und wähle die echte Zeit. Hast du sie nicht gemacht, verschieb sie stattdessen.</p></aside>
 <p>Eine Aufgabe zu pausieren geht nicht. Für eine Aufgabe, die in dieser Saison nicht anfällt, verschieb sie um <strong>1 Monat</strong> oder lösche sie und füg sie später wieder hinzu.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-dosing"><span>Zurück</span><b>Dosierprodukte und Dosierrechner</b></a><a class="pn-n" href="/de/help/mobile-livestock"><span>Weiter</span><b>Besatz</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-10-17.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

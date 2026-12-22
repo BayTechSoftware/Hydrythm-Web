@@ -2,7 +2,7 @@
 title: Bakım
 description: Skimmer temizliği ya da filtre çorabı değişimi gibi tekrarlanan işler ekleyin, zamanı geldiğinde hatırlatma alın ve onları tamamlandı olarak işaretleyin ya da erteleyin.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Bakım, akvaryumunuzun düzenli olarak ihtiyaç duyduğu işleri her biri için bir hatırlatmayla birlikte tutar.
 
-Panonun altındaki düğme satırında **Bakım**'a dokunun. Aynı ekran Ayarlar → akvaryumunuz → **Bakım** yolunda da var.
+Panonun üstündeki düğmelerden **Bakım**'a dokunun. **Bu akvaryum için daha fazlası** altında da bulunur.
 
 ![Bakım listesi](img/mobile-maintenance.webp "Uyum oranı, gecikmiş görev sayısı ve her görevin son tamamlanma ve bir sonraki tarihi.")
 

@@ -2,7 +2,7 @@
 title: Actualizaciones y recuperación
 description: Cómo se actualiza solo Cora Max, ventana de instalación y canal de actualización, cómo ver la versión, el PIN de recuperación y qué hacer si Cora Max no arranca.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ No tienes que hacer nada para estar al día.
 
 ## Ver la versión y los ajustes de actualización {#checking-the-version-and-update-settings}
 
-![Red y actualizaciones en Cora Max](img/max-updates.webp "Actualización de firmware, en la sección RED Y ACTUALIZACIONES de Ajustes de Cora Max.")
+![Red y actualizaciones en Cora Max](img/max-updates.webp "Actualización de firmware, en la pestaña Wi-Fi y actualizaciones de Esta pantalla.")
 
-Tu versión está en la tarjeta de arriba de **Ajustes → Ajustes de Cora Max** (*Cora Max · firmware 0.28.x*), y en **AYUDA Y ACERCA DE → Acerca de**.
+Tu versión está en la tarjeta de **Ajustes → Esta pantalla → Estado** (*Cora Max · firmware 0.28.x*), y en **Ajustes → Ayuda y acerca de → Acerca de**.
 
-**Ajustes → Ajustes de Cora Max → Actualización de firmware** (en **RED Y ACTUALIZACIONES**) muestra la versión que tienes y si hay una actualización esperando. Toca **Buscar actualizaciones** para mirar ahora, o **Descargar e instalar** cuando haya una.
+**Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Actualización de firmware** muestra la versión que tienes y si hay una actualización esperando. Toca **Buscar actualizaciones** para mirar ahora, o **Descargar e instalar** cuando haya una.
 
 En **Ajustes de actualización**, en la misma pantalla:
 
 - **Ventana de instalación** fija las horas en que se pueden instalar las actualizaciones, con una hora de **Inicio** y de **Fin**, en la hora local de esta pantalla. La zona horaria se fija en Cora Mobile, en **Dispositivos →** tu Cora Max **→ Zona horaria**.
 
-Para ver si esta pantalla está leyendo tus dispositivos y guardando en Cora Cloud, vuelve a **Ajustes de Cora Max** y baja hasta **ESTADO**. Para cada acuario muestra cuántos dispositivos informan y cuándo llegó la última lectura; un acuario con un Apex muestra además **Sondeo del Apex**, **Último sondeo** y **Última escritura en la nube**, y **Guardado en la nube** aparece cuando se rechaza un guardado.
+Para ver si esta pantalla está leyendo tus dispositivos y guardando en Cora Cloud, ve a **Ajustes → Esta pantalla → Estado**. Para cada acuario muestra cuántos dispositivos informan y cuándo llegó la última lectura; un acuario con un Apex muestra además **Sondeo del Apex**, **Último sondeo** y **Última escritura en la nube**, y **Guardado en la nube** aparece cuando se rechaza un guardado.
 
 Si una actualización se descarga despacio, revisa tu conexión con la **Prueba de velocidad de red** de la misma pantalla. **Iniciar prueba** descarga hasta 16 MB del archivo de actualización desde Cora Cloud, durante 20 segundos como máximo, y muestra la velocidad en MB/s.
 
@@ -58,6 +58,8 @@ La recuperación es un modo de mantenimiento para cuando Cora Max no arranca con
 Viste el PIN cuando emparejaste Cora Max. También lo encontrarás en Cora Mobile, en **Dispositivos →** tu Cora Max **→ PIN de recuperación**. El propio Cora Max nunca lo muestra, así que una visita o un niño que se apoye en la pantalla no puede entrar en la recuperación.
 
 Si escribes mal el PIN tres veces, la recuperación se bloquea 30 segundos, y más tiempo con cada intento fallido posterior. **Demasiados intentos** te dice cuánto esperar. Si Cora Max nunca ha estado en línea desde que lo emparejaste, todavía no tiene PIN y muestra **La recuperación no está disponible**. Conéctalo antes al Wi-Fi.
+
+**Restablecer valores de fábrica** y **Volver a emparejar este dispositivo**, en **Ajustes → Esta pantalla → Restablecer**, piden el mismo PIN, y los intentos fallidos se cuentan juntos.
 
 Desde **Recuperación** puedes:
 

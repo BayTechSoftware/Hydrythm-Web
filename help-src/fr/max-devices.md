@@ -2,7 +2,7 @@
 title: Appareils et état des appareils
 description: Lisez la page Appareils, de la ligne de santé et des filtres aux sections et aux lignes, renommez un appareil, ajoutez de l’équipement et réparez un aquarium muet.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Si la liste indique **Chargement de certains appareils en cours : cette liste pe
 
 ### Renommer un appareil {#renaming-a-device}
 
-Touchez la ligne de l’appareil, puis **Renommer** dans sa fiche, et saisissez le nouveau nom. La page d’un appareil a un crayon à côté du nom qui fait la même chose. Laissez le nom vide pour revenir au nom propre de l’appareil. Le nom est partagé avec votre téléphone, il y change donc aussi.
+Touchez la ligne de l’appareil, puis **Renommer** dans sa fiche, et saisissez le nouveau nom. La page d’un appareil a **Renommer** dans son menu à trois points, qui fait la même chose. Laissez le nom vide pour revenir au nom propre de l’appareil. Le nom est partagé avec votre téléphone, il y change donc aussi.
 
 ### Ajouter et retirer des appareils {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Si les mesures d’un aquarium s’arrêtent alors qu’un autre aquarium du mê
 
 1. Ouvrez **Paramètres → [cet aquarium] → Cora Max principal**. Vérifiez qu’un appareil est attribué et qu’il est en ligne.
 2. Si un autre Cora Max de cet aquarium affiche **Cora principal hors ligne** dans sa barre du haut, le principal a perdu sa connexion. La signification de l’étiquette d’état est expliquée dans [L’écran d’accueil de Cora Max](/help/max-tour#what-the-status-pill-means).
-3. **Paramètres → Paramètres Cora Max → RÉSEAU ET MISES À JOUR → Interrogation des appareils** indique à quelle fréquence ce Cora Max lit vos appareils. Ici, vous pouvez seulement le consulter. Il se règle depuis Cora Mobile.
-4. Vérifiez la section **État** de **Paramètres → Paramètres Cora Max**. Elle affiche l’état de l’interrogation, l’heure de la dernière interrogation et la dernière écriture cloud pour chaque aquarium, sans rien changer.
+3. **Paramètres → Cet écran → Wi-Fi et mises à jour → Interrogation des appareils** indique à quelle fréquence ce Cora Max lit vos appareils. Ici, vous pouvez seulement le consulter. Il se règle depuis Cora Mobile.
+4. Vérifiez **Paramètres → Cet écran → État**. Cet onglet affiche l’état de l’interrogation, l’heure de la dernière interrogation et la dernière écriture cloud pour chaque aquarium, sans rien changer.
 
 Si cela ne suffit pas, consultez [Résolution de problèmes](/help/troubleshooting).
 
@@ -136,4 +136,4 @@ Ces réglages ne concernent que **cet écran-là**, exactement comme si vous les
 
 Sous **Aquariums**, chaque aquarium affiché par ce Cora Max a une carte avec **Disposition du tableau de bord**, **Modifier l’aquarium** et son appareil d’interrogation. **Ajouter un aquarium** et l’icône de retrait changent les aquariums qu’il affiche, et ces changements s’appliquent à tout le compte. Vous ne pouvez les faire que sur votre téléphone. Les étapes sont dans [Configurer Cora Max](/help/max-setup#changing-which-tanks-it-shows). Le Cora Max principal d’un aquarium peut se changer depuis votre téléphone comme depuis Cora Max.
 
-Sous **Réinitialisation**, **Réinitialiser l’écran** renvoie l’écran à son écran d’association. Il reste sur votre Wi-Fi, vous pouvez donc l’associer à nouveau en Bluetooth, et les données de vos aquariums sont conservées. **Retirer l’appareil** le retire de votre compte. Les mesures de vos aquariums sont conservées, et vous pourrez l’associer à nouveau plus tard.
+Sous **Réinitialisation**, **Réinitialiser l’écran** renvoie l’écran à son écran d’association. Il reste sur votre Wi-Fi, vous pouvez donc l’associer à nouveau en Bluetooth, et les données de vos aquariums sont conservées. **Retirer l’appareil**, dans le menu à trois points de la page, le retire de votre compte. Les mesures de vos aquariums sont conservées, et vous pourrez l’associer à nouveau plus tard.

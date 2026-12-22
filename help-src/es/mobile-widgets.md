@@ -1,8 +1,8 @@
 ---
 title: Referencia de widgets
-description: Todos los tipos de widget del panel de Cora Mobile, desde valor, medidor, gráfico, estado y toma hasta las tarjetas de dispositivos, y cuándo usar cada uno.
+description: Todos los widgets del panel de Cora Mobile, desde estilos de número, medidores y gráficos hasta tarjetas combinadas, de dosificación y de dispositivos.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ Los widgets se añaden y se colocan en [el editor del panel](/help/mobile-dashbo
 
 | Tipo | Muestra |
 |---|---|
-| **Valor** | La lectura actual, con su unidad, su antigüedad y su fuente |
-| **Medidor** | Un arco con tu rango marcado en bandas y una marca en el valor |
+| **Esencial**, **Rango**, **Tendencia**, **Cambio**, **Detallado** | Una lectura como número, en cinco estilos |
+| **Medidor** | La lectura sobre una escala |
 | **Gráfico** | La tendencia en el rango de tiempo que elijas |
-| **Estado** | La lectura en texto, con un punto de color |
+| **Estado** | La lectura en texto |
+| **Combinado** | Varias lecturas en una tarjeta |
+| **Dosificación** | Tus cabezales dosificadores en una tarjeta |
 | **Toma** | Un control de tres posiciones: Auto, Apagado, Encendido |
 | **ReefBeat** | Un equipo Red Sea, con su propio resumen |
 | **Módulo del Apex** | Un módulo Apex instalado, como un Trident o un DŌS |
 | **Jecod** | Una bomba Jecod, con su modo y su intensidad |
 
-Todo lo que va después de Toma son tarjetas de **dispositivo**. Cada una pertenece a un equipo en lugar de a un parámetro, y muestra lo que ese equipo informe. Cora Max también tiene una tarjeta de **Escena**, que se añade en Cora Max. Consulta [Editar el panel de Cora Max](/help/max-dashboard-editing).
+Las tarjetas que van después de **Toma** son tarjetas de **dispositivo**. Cada una pertenece a un equipo en lugar de a un parámetro, y muestra lo que ese equipo informe. Cora Max también tiene una tarjeta de **Escena**, que se añade en Cora Max. Consulta [Editar el panel de Cora Max](/help/max-dashboard-editing).
 
 
 ## Tamaño {#sizing}
 
-**Ancho** y **Alto** pueden ser **1×** o **2×**, así que un widget ocupa una o dos celdas de ancho y una o dos de alto. Un gráfico nunca ocupa una sola celda de ancho. En un panel de tres columnas, un medidor de dos de ancho ocupa dos tercios de la fila. Suele ser una buena forma para tu parámetro más importante.
+**Ancho** y **Alto** pueden ser **1×** o **2×**, así que un widget ocupa una o dos celdas de ancho y una o dos de alto. Las tarjetas **Combinado** y **Dosificación** pueden ser tan anchas como el panel. Las tarjetas de gráfico y combinadas ocupan al menos dos celdas de ancho.
 
 ## Qué muestra un widget de parámetro {#what-a-parameter-widget-shows}
 
-Los widgets Valor, Medidor, Gráfico y Estado muestran un parámetro medido, y siempre muestran tres cosas. Las tarjetas de toma y de dispositivo muestran su propio estado, porque no hay una sola lectura detrás.
+Una tarjeta de parámetro muestra el nombre del parámetro y el último valor. Una lectura dentro del rango no lleva ningún aviso. Si necesita atención, la tarjeta se pone ámbar o roja y dice por qué, como **Cerca del límite** o **Por encima del objetivo**. Consulta [Colores](/help/mobile-dashboard#colours).
 
-- **El valor**, en grande
-- **La antigüedad** (`now`, `1h`, `2d`), que es cuánto hace que la fuente confirmó el valor por última vez. En una sonda, es cuándo se comunicó su dispositivo por última vez, así que una lectura estable sigue reciente. En un resultado de kit de pruebas o de ICP, es cuándo hiciste la prueba. Más información en [Leer tu panel](/help/mobile-dashboard#how-to-read-a-parameter-widget).
-- **La fuente**, una pequeña insignia que indica de dónde viene el número
+Cuando una lectura tiene más de 15 minutos, la tarjeta también muestra su antigüedad, como `1h` o `2d`. Más información en [Leer tu panel](/help/mobile-dashboard#how-to-read-a-parameter-widget).
 
 Un widget de parámetro no tiene ajuste propio de rango ni de fuente. El rango sale de los umbrales de alerta del acuario (mantén pulsado el widget en el panel), y la fuente de [Asignación de parámetros](/help/mobile-probes). Toca el widget en el panel para ver todo su historial, cada fuente que lo informa y tu banda de alerta.
 
-## Valor {#value}
+## Tarjetas de número {#value}
 
-Es el número tal cual. Muestra la lectura actual, su unidad, su antigüedad y de dónde viene.
+Una tarjeta de número muestra la lectura en grande. Elige un estilo:
 
-Úsalo para los parámetros que miras por el número más que por la tendencia, como el calcio, el magnesio o el nitrato.
+| Estilo | Añade al número |
+|---|---|
+| **Esencial** | Nada. Solo el valor y el aviso, si lo hay |
+| **Rango** | Una barra que muestra dónde está el valor respecto a tu objetivo |
+| **Tendencia** | Cuánto ha variado y un pequeño gráfico |
+| **Cambio** | La variación en grande y el valor desde el que partió |
+| **Detallado** | Un gráfico más grande con el mínimo, el máximo, la media y el objetivo |
+
+Los resultados de kit de pruebas y de laboratorio se comparan con la prueba anterior. Las sondas y los medidores automáticos se comparan con hace 24 horas.
+
+Una tarjeta pequeña muestra menos. **Detallado** necesita una tarjeta de dos celdas de ancho y dos de alto, y se ve como **Tendencia** donde no hay sitio. **Rango** también se ve como **Tendencia** cuando no hay rango. En una tarjeta estrecha, como en un panel de 4 columnas, puede que solo veas el nombre, el valor y la unidad.
 
 ## Medidor {#gauge}
 
-Un medidor es un arco con tu rango de alerta marcado y una marca en el valor actual. El color de la marca te dice dónde estás: dentro del rango, desviándote o fuera.
+Un medidor muestra dónde está el valor en una escala. Una tarjeta grande dibuja un arco con el valor en el centro. Una pequeña muestra el valor con una barra fina debajo. Las marcas rojas aparecen en el extremo de la escala cuando el valor está cerca de ese límite o lo ha pasado. Sin rango no hay marcador.
 
 Úsalo para los parámetros que controlas de cerca, como la alcalinidad, el pH, la salinidad o la temperatura.
-
-:::note Dale al medidor al menos dos columnas de ancho
-En una sola columna el arco queda demasiado pequeño para leerlo de un vistazo. Si te falta espacio, usa un widget **Valor**.
-:::
 
 ## Gráfico {#graph}
 
@@ -75,11 +81,34 @@ El pH sube y baja en un ciclo diario, así que con 24 horas ves el patrón. La a
 
 ## Estado {#status}
 
-Muestra la lectura en texto, con un punto de color para dentro del rango, desviándose o fuera. Úsalo para un parámetro que no tiene un rango útil para un medidor.
+Muestra la lectura en texto. Cuando necesita atención dice **Cerca del límite** o **Fuera de rango**. Úsalo para un parámetro que no tiene un rango útil para un medidor.
+
+## Combinado {#combined}
+
+Una tarjeta para varias lecturas. Toca una lectura para abrir su historial.
+
+- **Química**: alcalinidad, calcio y magnesio.
+- **Nutrientes**: nitrato y fosfato.
+- **Temperatura**: las últimas 24 horas, con una fila bajo el gráfico que muestra cuándo estuvo encendido tu calentador, enfriador o ventilador. Comprueba en **Calefacción y refrigeración**, en los ajustes de la tarjeta, que cada toma tiene el nombre correcto.
+- **pH y CO₂ ambiental**: los dos en un mismo gráfico. Se ofrece cuando el acuario mide el CO₂ ambiental.
+
+## Dosificación {#dosing-tile}
+
+Una tarjeta para los cabezales dosificadores del acuario, de tus dosificadoras Apex DŌS, ReefDose o Jecod.
+
+- Una barra llena es lo que la bomba informa que ha suministrado.
+- Una marca negra muestra dónde debería estar ya el horario.
+- Una barra vacía y discontinua significa que la dosificadora no informa de las dosis suministradas. Una dosis prevista nunca se muestra como suministrada.
+
+Azul es según el horario, ámbar es que queda poco, y rojo significa una dosis no dada, un depósito vacío o un fallo. La tarjeta escribe el motivo. También muestra la próxima dosis y lo que queda cuando la dosificadora lo informa.
+
+La tarjeta solo muestra lo que informa la dosificadora. No puede saber si el líquido llegó de verdad al acuario, así que revisa los depósitos y analiza el agua como siempre.
+
+En los ajustes de la tarjeta puedes ordenar los cabezales y ocultar algunos.
 
 ## Toma {#outlet}
 
-Es un interruptor de tres posiciones para una toma del Apex: **Auto**, **Apagado** y **Encendido**. Tú eliges qué toma controla.
+Es un interruptor de tres posiciones para una toma, por ejemplo una toma del Apex: **Auto**, **Apagado** y **Encendido**. Tú eliges qué toma controla.
 
 - **Auto** devuelve la toma a lo que la controla normalmente. Puede ser un horario, una regla o el controlador al que pertenece.
 - **Apagado** y **Encendido** son cambios manuales. Se mantienen hasta que los vuelvas a cambiar.

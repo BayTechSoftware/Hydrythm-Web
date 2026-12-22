@@ -2,7 +2,7 @@
 title: Preguntar a Cora
 description: Usa Cora Assistant escribiendo o hablando, qué puede ver, qué puede hacer por ti, el interruptor de uso compartido de datos y la memoria.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ Los botones solo aparecen si hay una pantalla o una página que abrir.
 
 La primera vez que abres el panel, Cora pregunta **¿Activar la orientación de arrecife personalizada?** **Activar** activa el uso compartido de datos. **Ahora no** lo deja desactivado. Si usas la configuración guiada, su última página hace la misma pregunta.
 
-Puedes cambiarlo cuando quieras en **Ajustes → Cora Assistant**, que tiene dos interruptores independientes.
+Hay dos interruptores independientes. El primero está en **Ajustes → Cora Assistant**. El segundo está en **Ajustes → Uso compartido de datos**.
 
 - **Permitir que el Cora Assistant use los datos guardados del acuario** tiene que estar activado para que Cora Assistant te responda. Si está desactivado, Cora vuelve a mostrar su pantalla de consentimiento antes de tu siguiente mensaje o conversación de voz. La pantalla lista lo que usa Cora Assistant, y **A dónde van tus datos** nombra al proveedor de IA que escribe las respuestas. **Aceptar y continuar** vuelve a activar el interruptor y sigue adelante. **Ahora no** no envía nada y conserva lo que escribiste.
 - **Contribuir con datos anonimizados del acuario** se explica en [Exportar tus datos y eliminar tu cuenta](/help/mobile-data-export#contributing-anonymised-data).
@@ -125,7 +125,7 @@ Cora indica la antigüedad de las lecturas que usa. Si tu última lectura de alc
 
 ## Memoria
 
-![Ajustes, Cora Assistant en Cora Mobile](img/mobile-assistant-settings.webp "Los dos interruptores de datos, Memoria de IA, Dispositivo que responde y Compartir el análisis de Cora con los laboratorios.")
+![Ajustes, Cora Assistant en Cora Mobile](img/mobile-assistant-settings.webp "Los ajustes de Cora Assistant.")
 
 Cora recuerda cosas de tu acuario de una conversación a otra. Por ejemplo, que dosificas en dos partes, que tu acuario de esquejes comparte sump o que intentas subir los nutrientes. No tienes que explicarle tu sistema cada vez.
 

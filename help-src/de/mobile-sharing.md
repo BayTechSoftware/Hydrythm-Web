@@ -2,7 +2,7 @@
 title: Dein Becken teilen
 description: Ein Bild der Messwerte deines Beckens mit einer Schnappschuss-Karte in sozialen Medien oder mit einem Freund teilen.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora kann einen **Beckenschnappschuss** machen: ein Bild der aktuellen Wasserwer
 
 ## Einen erstellen {#creating-one}
 
-Tippe auf dem Dashboard in der Beckenkopfzeile auf das Teilen-Symbol. Du kannst auch oben in einem Gesundheitsbericht auf das Kamerasymbol tippen. **Beckenschnappschuss** öffnet sich mit einer Vorschau der Karte, und es wird nichts gesendet, bis du wählst, wohin sie geht.
+Tippe auf dem Dashboard unter **Mehr für dieses Becken → Becken** auf **Momentaufnahme teilen**. Du kannst auch oben in einem Gesundheitsbericht auf das Kamerasymbol tippen. **Beckenschnappschuss** öffnet sich mit einer Vorschau der Karte, und es wird nichts gesendet, bis du wählst, wohin sie geht.
 
 ![Das Fenster Beckenschnappschuss](img/mobile-sharing.webp "Wähl, welche Werte erscheinen, und die Form der Karte.")
 

@@ -71,7 +71,7 @@ Bluetooth bir pompaya yalnızca ona yakın bir telefondan ulaşabilirsiniz. Onu 
 
 ## Program uygulama
 
-Kayıtlı bir zamanlamayı, periyotları yeniden oluşturmadan tek adımda bir pompaya verebilirsiniz. Pompayı açın, üstteki **Daha fazla**'ya dokunun ve **Kayıtlı zamanlamalar…**'ı seçin. Liste, başka bir pompada hazırladıklarınız dahil bu akvaryumda kaydedilmiş tüm zamanlamaları tutar. Birini seçin ve **Düzenleyiciye yükle**'ye dokunun. Düzenleyicide kontrol edin, sonra **Pompaya kaydet**'e dokunun. Zamanlama pompanın bütün gününün yerine geçer.
+Kayıtlı bir zamanlamayı, periyotları yeniden oluşturmadan tek adımda bir pompaya verebilirsiniz. Pompayı açın, **Zamanlama** kartındaki ⋮ simgesine dokunun ve **Kayıtlı zamanlamalar…**'ı seçin. Liste, başka bir pompada hazırladıklarınız dahil bu akvaryumda kaydedilmiş tüm zamanlamaları tutar. Birini seçin ve **Düzenleyiciye yükle**'ye dokunun. Düzenleyicide kontrol edin, sonra **Pompaya kaydet**'e dokunun. Zamanlama pompanın bütün gününün yerine geçer.
 
 ## Uygulandığını kontrol etme
 

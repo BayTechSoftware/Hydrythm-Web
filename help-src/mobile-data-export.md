@@ -2,18 +2,18 @@
 title: Exporting your data and deleting your account
 description: Export your readings, journal and alerts as spreadsheet files, sign out, or delete your Cora account and what that removes.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 Your tank records belong to you. This page shows how to export them, and how to delete your account if you want to.
 
-![Export My Data and Delete Account in Cora Mobile](img/mobile-data.webp "Settings, then your account: Export My Data and Delete Account sit below Sign Out.")
+![Export My Data and Delete Account in Cora Mobile](img/mobile-data.webp "Export My Data and Delete Account.")
 
 ## Exporting {#exporting}
 
-1. Open **Settings** and tap the account card at the top. **Account & Subscription** opens.
+1. Open **Settings** and scroll to **Privacy and data**.
 2. Tap **Export My Data**.
 
 Exporting is **free on every plan**, including the free one.
@@ -52,7 +52,7 @@ An App Store or Google Play subscription belongs to the **store**. Deleting your
 :::
 
 1. If you want to keep anything, [export it](#exporting) first.
-2. Open **Settings**, tap the account card, then **Delete Account**.
+2. Open **Settings**, scroll to **Privacy and data**, then tap **Delete Account**.
 3. Read the confirmation. If you have a store subscription, it has a **Manage subscription** button so you can cancel first.
 4. Tap **Delete**.
 
@@ -62,7 +62,7 @@ If you signed in a while ago, Cora may ask you to prove it's you before it delet
 
 ## Contributing anonymised data {#contributing-anonymised-data}
 
-**Settings → Cora Assistant → Contribute anonymized tank data.**
+**Settings → Data sharing → Contribute anonymized tank data.**
 
 While this is on, your tank's parameter history is kept for reef research **with no link to you**. That happens when you remove a tank, and when you delete your account. Turn it off and that history is deleted with everything else.
 

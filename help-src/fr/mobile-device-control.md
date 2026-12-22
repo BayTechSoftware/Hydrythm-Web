@@ -2,7 +2,7 @@
 title: Contrôler votre équipement
 description: Ouvrez la page d’un appareil pour voir son état en direct et commander prises, pompes, têtes de dosage et testeurs, marque par marque.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 13
 group: Equipment
 twin: max-device-control
@@ -12,7 +12,7 @@ Utilisez la page d’un appareil pour voir son état en direct et changer ce qu�
 
 ![La page d’un ReefATO+ dans Cora Mobile](img/mobile-device-detail.webp "L’état, les mesures du jour et le niveau d’eau, puis les fuites, les remplissages et l’étalonnage de la sonde.")
 
-Toutes les pages d’appareils sont organisées de la même façon. Le nom et les détails sont en haut, puis une rangée de mesures en direct, l’état que l’appareil signale, et ses commandes. La cloche de la barre de titre règle les seuils d’alerte de cet appareil, comme décrit dans [Consommables](/help/mobile-consumables). La façon d’ajouter un appareil au départ est dans [Connecter votre équipement](/help/mobile-connections).
+Toutes les pages d’appareils sont organisées de la même façon. Le nom et les détails sont en haut, puis une rangée de mesures en direct, l’état que l’appareil signale, et ses commandes. Le menu à trois points en haut à droite propose **Renommer**, **Alertes**, **Paramètres** et **Retirer l’appareil**, et n’affiche que ce que l’appareil prend en charge. **Alertes** règle les seuils d’alerte de cet appareil, comme décrit dans [Consommables](/help/mobile-consumables). Son aquarium et sa connexion sont sous **Paramètres**. La façon d’ajouter un appareil au départ est dans [Connecter votre équipement](/help/mobile-connections).
 
 Aller directement à votre équipement : [Neptune Apex](#neptune-apex) · [Trident](#trident) · [DŌS](#dos) · [Red Sea](#red-sea) · [ReefDose](#reefdose) · [ReefRun](#reefrun) · [ReefMat](#reefmat) · [ReefATO+](#reefato) · [Alertes des doseurs](#doser-alerts) · [Jecod](#jecod) · [AquaWiz](#aquawiz)
 
@@ -31,7 +31,7 @@ Une commande ne passe pas toujours. Cora vous dit laquelle de ces quatre choses 
 | **Refusé** | Quelque chose l’a refusée (une règle de sécurité, un verrou ou l’équipement lui-même), ou aucun appareil Cora ne l’a prise à temps. Elle a été annulée et rien ne s’est exécuté |
 | **Aucun changement** | L’équipement était déjà réglé comme vous le demandiez |
 
-Chaque résultat est enregistré dans [Activité](/help/mobile-activity), avec ce qui l’a causé.
+Chaque résultat est enregistré dans le [Journal d’activité](/help/mobile-activity), avec ce qui l’a causé.
 
 Sans Cora Max à l’aquarium, l’équipement Neptune Apex, Red Sea et Jecod ne fonctionne qu’en local : votre téléphone doit être sur le même réseau (ou à portée Bluetooth) pour envoyer une commande. Avec un Cora Max à l’aquarium, Cora Mobile l’envoie par ce Cora Max, même quand vous êtes loin de chez vous.
 
@@ -43,11 +43,11 @@ Tant que quelque chose tourne, une pastille **En cours** apparaît dans l’en-t
 
 ![La page d’un Apex dans Cora Mobile, avec son état, ses modules Trident et DŌS, l’association des paramètres et l’aquarium qu’il dessert](img/mobile-apex.webp "La page de l’Apex : État, Modules, Association des paramètres et Aquariums.")
 
-La page de l’Apex affiche l’état du contrôleur, puis **Modules**, **Association des paramètres** et **Aquariums**.
+La page de l’Apex affiche l’état du contrôleur, puis **Modules** et **Association des paramètres**. Son menu à trois points propose **Renommer**, **Paramètres** et **Retirer l’appareil**.
 
 - **Modules** liste chaque Trident et chaque DŌS installés. Touchez-en un pour ouvrir sa propre page.
 - **Association des paramètres** est l’endroit où vous choisissez ce qu’alimente chaque sonde. Les sondes arrivent dans Cora comme des sources, et vous pouvez les mettre sur un tableau de bord. Voir [Association des paramètres et sondes](/help/mobile-probes).
-- **Aquariums** indique les aquariums que dessert l’Apex. Touchez **Modifier** pour les changer.
+- **Aquariums**, sous **Paramètres** dans le menu, indique les aquariums que dessert l’Apex. Touchez **Modifier** pour les changer.
 - Les **prises** passent de **Auto** à **Off** ou **On** depuis un widget **Prise** sur le tableau de bord. Auto rend le contrôle à votre programmation Apex. Voir [Référence des widgets](/help/mobile-widgets#outlet).
 - **Éteindre N min.** Dans la feuille d’une prise, **Éteindre 30 min** éteint la prise tout de suite, et Cora la rallume quand le temps est écoulé. Choisissez 1, 5, 10, 15, 20, 30, 45, 60, 90 ou 120 minutes avec **Plus court** et **Plus long**. Cora dit *Éteint. Cora le rallume dans 30 min.* Si elle n’a pas pu régler la minuterie, ou si aucun Cora Max en ligne ne peut rallumer la prise, elle le dit, et vous la rallumez vous-même. Le bouton n’est pas proposé quand la prise est déjà éteinte, et toute commande ultérieure à la prise annule la minuterie.
 
@@ -84,7 +84,7 @@ Cora ne dose pas à la main avec une tête tant qu’elle n’a pas été mesur�
 :::
 
 :::warning Un DŌS continue de doser quand son réservoir est vide
-L’appareil n’a pas de capteur de niveau et ne s’arrête pas tout seul. Réglez une alerte de réapprovisionnement pour chaque tête sous **Alertes** sur la page du DŌS, pour que Cora vous prévienne avant que le réservoir soit à sec. Voir [Alertes des doseurs](#doser-alerts).
+L’appareil n’a pas de capteur de niveau et ne s’arrête pas tout seul. Réglez une alerte de réapprovisionnement pour chaque tête sous **Alertes** dans le menu à trois points de la page du DŌS, pour que Cora vous prévienne avant que le réservoir soit à sec. Voir [Alertes des doseurs](#doser-alerts).
 :::
 
 La carte **Consommation** de la page d'un DŌS fonctionne comme celle d'un ReefDose : **Utiliser ce doseur pour le suivi de consommation** est un seul interrupteur pour tout le DŌS, et chaque tête a son propre produit **Compte comme**. Reef Buddy compte le volume quotidien programmé pour la tête, et non ce qu'elle a déjà dosé aujourd'hui. Une tête dont le programme est désactivé, ou que vous utilisez pour l'osmolation, les changements d'eau ou la nourriture, n'est pas comptée. Voir [Consommation](/help/mobile-dosing#consumption).
@@ -101,7 +101,7 @@ Donnez à chaque tête un **type d’usage** pour que Cora sache ce qu’elle fa
 
 Les deux types d’usage de changement d’eau vont par **paires**. Réglez la **Tête associée** d’une tête sur la tête qui déplace l’eau dans l’autre sens, et Cora traite les deux comme une seule paire de changement d’eau.
 
-Un réservoir peut faire jusqu’à 1 000 L, pour tous les types d’usage. L’Apex lui-même ne compte que jusqu’à 150 L, donc au-delà, Cora suit lui-même le réservoir d’après ce que dose la tête. Saisissez le **Volume total** lors de la configuration. Cora remet aussi de temps en temps à zéro le compteur propre de l’Apex, et Activité l’affiche comme *Compteur propre de l’Apex remis à 150 L*.
+Un réservoir peut faire jusqu’à 1 000 L, pour tous les types d’usage. L’Apex lui-même ne compte que jusqu’à 150 L, donc au-delà, Cora suit lui-même le réservoir d’après ce que dose la tête. Saisissez le **Volume total** lors de la configuration. Cora remet aussi de temps en temps à zéro le compteur propre de l’Apex, et le Journal d’activité l’affiche comme *Compteur propre de l’Apex remis à 150 L*.
 
 Chaque tête, sauf les têtes Complément et Nourriture, a aussi une limite de **Dosage manuel maximal**, pour qu’une faute de frappe ne puisse pas transformer une dose manuelle en quelque chose de bien plus gros que prévu. Les têtes Complément et Nourriture gardent à la place un petit plafond fixe. Une fois cette limite réglée, la tête peut aussi avoir une **Limite quotidienne pour les automatisations et l’assistant**, qui remplace la valeur par défaut de 10 mL par jour.
 
@@ -124,7 +124,7 @@ Quand vous êtes loin du réseau de l’appareil, Cora Mobile envoie les command
 
 ![La page d’un ReefDose 4 dans Cora Mobile](img/mobile-reefdose.webp "L’état, les têtes et le total du jour, l’utilisation du doseur pour la consommation, puis chaque tête de dosage.")
 
-Pour chaque tête, vous pouvez régler la **Dose par jour** et le **Restant dans le flacon**, lancer **Doser maintenant**, et **Activer le programme**. Les alertes de réapprovisionnement se règlent par tête avec la cloche, comme décrit dans [Alertes des doseurs](#doser-alerts).
+Pour chaque tête, vous pouvez régler la **Dose par jour** et le **Restant dans le flacon**, lancer **Doser maintenant**, et **Activer le programme**. Les alertes de réapprovisionnement se règlent par tête avec **Alertes** dans le menu à trois points, comme décrit dans [Alertes des doseurs](#doser-alerts).
 
 Chaque tête a une **Dose quotidienne maximale**, de 300 mL par jour au départ. Elle limite ce que les automatisations, l’assistant, la voix et la dose quotidienne que vous réglez peuvent doser en une journée. Touchez la tuile **Dose quotidienne maximale**, saisissez les mL par jour (plus de 0, jusqu’à 10 000) et enregistrez, ou touchez **Utiliser la valeur par défaut**. Au-delà, Cora dit *40 mL dépasse la dose quotidienne maximale de 30 mL de cette tête. Augmentez d’abord la dose quotidienne maximale dans les réglages de cette tête.* Un Neptune DŌS garde sa propre **Limite quotidienne pour les automatisations et l’assistant**, de 10 mL au départ.
 
@@ -143,11 +143,11 @@ La page du ReefMat affiche le rouleau restant, en jours et en mètres. Touchez *
 
 ## ReefATO+ {#reefato}
 
-La page du ReefATO+ affiche le niveau du réservoir et les appoints récents. Réglez une alerte de réservoir avec la cloche. Cora estime combien de jours il reste au réservoir d’après la consommation récente de l’osmolateur, et vous pouvez aussi interroger l’Assistant à ce sujet.
+La page du ReefATO+ affiche le niveau du réservoir et les appoints récents. Réglez une alerte de réservoir avec **Alertes** dans le menu à trois points. Cora estime combien de jours il reste au réservoir d’après la consommation récente de l’osmolateur, et vous pouvez aussi interroger l’Assistant à ce sujet.
 
 ### Appoint minuté {#reefato-timed}
 
-À côté de **Démarrer l’appoint** et **Arrêter l’appoint**, il y a un appoint minuté. Réglez de 1 à 60 secondes (10 au départ) et touchez **Remplir 10 secondes**. Cora demande **Lancer un remplissage minuté ?** : *L’eau osmosée coule dans le bac pendant 10 secondes, puis Cora Max arrête la pompe.* Puis elle dit *Remplissage pendant 10 secondes. Cora Max arrête la pompe à la fin.* Un appoint minuté passe toujours par le Cora Max de l’aquarium et par Internet, il faut donc qu’il y en ait un en ligne. Sinon, Cora dit *Un remplissage minuté passe par Internet, et Cora n’a pas pu le joindre. Rien n’a été lancé.* Pendant qu’un appoint tourne, un deuxième dit *Un remplissage minuté est déjà en cours sur ce ReefATO+. Rien de nouveau n’a été lancé.* L’activité affiche **Remplissage minuté**.
+À côté de **Démarrer l’appoint** et **Arrêter l’appoint**, il y a un appoint minuté. Réglez de 1 à 60 secondes (10 au départ) et touchez **Remplir 10 secondes**. Cora demande **Lancer un remplissage minuté ?** : *L’eau osmosée coule dans le bac pendant 10 secondes, puis Cora Max arrête la pompe.* Puis elle dit *Remplissage pendant 10 secondes. Cora Max arrête la pompe à la fin.* Un appoint minuté passe toujours par le Cora Max de l’aquarium et par Internet, il faut donc qu’il y en ait un en ligne. Sinon, Cora dit *Un remplissage minuté passe par Internet, et Cora n’a pas pu le joindre. Rien n’a été lancé.* Pendant qu’un appoint tourne, un deuxième dit *Un remplissage minuté est déjà en cours sur ce ReefATO+. Rien de nouveau n’a été lancé.* Le Journal d’activité affiche **Remplissage minuté**.
 
 La page liste aussi chaque mesure que l’appareil remonte, et chacune peut servir dans une règle. La lecture brute de fuite s’appelle **Valeur brute du capteur de fuite ATO**, et elle n’est pas traitée comme un détecteur de fuite.
 
@@ -169,9 +169,9 @@ Certaines de ces actions vous demandent d’abord de confirmer. Loin du réseau 
 
 ## Alertes des doseurs {#doser-alerts}
 
-Un DŌS et un ReefDose gardent leurs alertes sur leur propre page. L’onglet **Règles** du [Centre d’alertes](/help/mobile-alerts) a une ligne par doseur qui l’ouvre, et le bouton **Ouvrir le doseur** d’une alerte de doseur vous amène aussi ici.
+Un DŌS et un ReefDose gardent leurs alertes sur leur propre page. L’onglet **Règles** de [Seuils d’alerte](/help/mobile-alerts) a une ligne par doseur qui l’ouvre, et le bouton **Ouvrir le doseur** d’une alerte de doseur vous amène aussi ici.
 
-Sur la page d’un DŌS, touchez la carte **Alertes** (ou la cloche de la barre de titre). La feuille liste chaque tête, et pour chacune vous pouvez régler :
+Sur la page d’un DŌS, touchez **Alertes** dans le menu à trois points. La feuille liste chaque tête, et pour chacune vous pouvez régler :
 
 - *[tête] · jours restants*, par exemple *Iode · jours restants* : vous recevez une alerte en dessous de ce nombre de jours de réserve
 - *[tête] · restant* : vous recevez une alerte en dessous de cette quantité restante dans le réservoir
@@ -180,7 +180,7 @@ Sur la page d’un DŌS, touchez la carte **Alertes** (ou la cloche de la barre 
 
 Chaque seuil a son propre interrupteur, pour que vous puissiez en désactiver un en gardant sa valeur. Touchez **Enregistrer** quand vous avez fini.
 
-Sur la page d’un ReefDose, touchez la cloche de la barre de titre. Chaque tête a son propre seuil en jours restants et son interrupteur.
+Sur la page d’un ReefDose, touchez **Alertes** dans le menu à trois points. Chaque tête a son propre seuil en jours restants et son interrupteur.
 
 Les valeurs par défaut et les autres consommables sont dans [Consommables](/help/mobile-consumables).
 
@@ -229,7 +229,7 @@ Sous les mesures, la carte indique quand la dernière a été prise (par exemple
 
 La carte affiche aussi la pompe et la sonde de pH, et Cora vous alerte quand la pompe signale un défaut ou quand la sonde de pH est en panne ou presque en fin de vie. Cela vaut pour tout AquaWiz, avec ou sans Cora Max. Quand un Cora Max lit l’appareil toutes les heures, la carte affiche aussi le niveau de la boîte à eau, et Cora vous alerte quand il reste bas ou haut plus d’une heure.
 
-Si votre appareil suit son réservoir, Cora vous prévient quand le produit s’épuise, au seuil d’alerte réglé sur le contrôleur. Vous pouvez toujours le changer depuis sa règle dans le [Centre d’alertes](/help/mobile-alerts), et votre changement est conservé.
+Si votre appareil suit son réservoir, Cora vous prévient quand le produit s’épuise, au seuil d’alerte réglé sur le contrôleur. Vous pouvez toujours le changer depuis sa règle dans [Seuils d’alerte](/help/mobile-alerts), et votre changement est conservé.
 
 Une règle ou une scène peut demander une mesure fraîche avec l’étape **Lire l'AquaWiz maintenant**. Elle lit au plus une fois toutes les 15 minutes par AquaWiz, et une règle exécutée plus tôt saute la lecture.
 
@@ -237,4 +237,4 @@ Une règle ou une scène peut demander une mesure fraîche avec l’étape **Lir
 
 ## Ce qui se passe après un changement {#what-happens-after-you-change-something}
 
-Chaque changement est enregistré dans [Activité](/help/mobile-activity), avec l’interface d’où il vient. Si un appareil n’accepte pas un changement, c’est aussi enregistré là.
+Chaque changement est enregistré dans le [Journal d’activité](/help/mobile-activity), avec l’interface d’où il vient. Si un appareil n’accepte pas un changement, c’est aussi enregistré là.

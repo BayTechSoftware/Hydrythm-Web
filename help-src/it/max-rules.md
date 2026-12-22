@@ -2,7 +2,7 @@
 title: Automazioni su Cora Max
 description: Crea, attiva, modifica ed elimina automazioni su Cora Max in Impostazioni, Automazioni: attivatori, condizioni, rami Se e Sempre, passaggi, orari e Cronologia esecuzioni.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Se un'automazione accende o spegne una pompa, la pompa lo fa anche quando nessun
 
 ## Dove trovarle {#where-to-find-them}
 
-Apri **Impostazioni** e, nel gruppo **CORA**, tocca **Automazioni**. La riga sopra, **Scene**, è l'elenco separato delle scene.
+Apri **Impostazioni** e tocca il riquadro **Automazioni**. Il riquadro **Scene**, accanto, è l'elenco separato delle scene.
 
 L'elenco mostra tutte le automazioni di tutte le vasche del tuo account. Se hai più di una vasca, c'è un'etichetta filtro per ognuna, più **Tutte le vasche**.
 
@@ -31,7 +31,7 @@ Ogni riga mostra:
 
 Tocca una riga per modificarla. Se non c'è ancora nulla, l'elenco dice *Ancora nessuna automazione. Un'automazione esegue i suoi passaggi da sola quando scatta uno dei suoi attivatori.*
 
-Tocca **Nuova automazione** per crearne una. Se hai più di una vasca e non è scelto nessun filtro, Cora Max chiede prima **Per quale vasca sono i passaggi?** Scegli la vasca la cui attrezzatura verrà comandata dai passaggi.
+Tocca **Nuova automazione** per crearne una. Se hai più di una vasca e non è scelto nessun filtro, Cora Max chiede prima **Per quale vasca sono i passaggi?** Un passaggio su un dispositivo segue comunque la vasca di quel dispositivo, quindi puoi usare i dispositivi di tutte le vasche su questo Cora Max.
 
 ## Creare un'automazione {#building}
 
@@ -55,7 +55,10 @@ Tocca **Aggiungi attivatore**. Scegli un **Tipo**, compila i suoi campi e tocca 
 | **Quando scatta un avviso** | Un avviso è **Generato**, **Risolto**, o entrambi, in **Quando è**. Scegli quale avviso in **Avviso**, come mostra la tabella seguente |
 | **A un orario** | Un **Orario** del giorno, nei **Giorni** che scegli (nessuno scelto vuol dire ogni giorno). Segue il tuo fuso orario |
 | **Quando un dispositivo Cora va offline o online** | Un dispositivo Cora (scegli in **Dispositivo**) va **Offline**, torna **Online**, o in entrambi i casi, in **Quando va** |
+| **Quando una presa si accende o si spegne** | Una presa si commuta, chiunque l'abbia commutata. Scegli la **Presa** (tra tutte le vasche su questo Cora Max) e il **Cambiamento**: **Si accende**, **Si spegne** o **Si accende o si spegne** |
 | **Quando inizia un'alimentazione** | Inizia un'alimentazione sulla vasca. Scegli **Alimentazione da**: **Qualsiasi alimentazione**, **Ciclo di alimentazione Neptune Apex**, **Alimentazione pompa Jecod** o **Un'alimentazione avviata da Cora** (da Cora Mobile, da un'automazione o da Cora Assistant). Usalo per spegnere una pompa o uno schiumatoio a ogni alimentazione |
+
+**Quando una presa si accende o si spegne** parte quando Cora vede la presa cambiare, quindi può arrivare un po' dopo la commutazione. Una presa che passa da auto a manuale senza commutarsi non conta. Un'automazione che commuta la stessa presa che controlla aspetta almeno 2 minuti prima di poter ripartire. Se non c'è nulla da scegliere, dice *Ancora nessuna presa da controllare.*
 
 :::tip Fatti avvisare quando un dispositivo Cora si scollega
 Un'automazione con **Quando un dispositivo Cora va offline o online** e il passaggio **Inviami una notifica** ti dice quando il Cora Max che legge la tua attrezzatura perde la corrente o il Wi-Fi. Per l'attrezzatura di un altro marchio (Neptune Apex, Red Sea e così via), scegli **Quando scatta un avviso** e poi **Un dispositivo smette di inviare dati**.
@@ -87,7 +90,7 @@ I problemi di un dispositivo che puoi scegliere:
 
 ## Condizioni {#conditions}
 
-Le condizioni decidono se i passaggi di un blocco vengono eseguiti. In **Se** (o **Altrimenti se**), tocca **Aggiungi condizione**, scegli un **Tipo** e compilalo.
+Le condizioni decidono se i passaggi di un blocco vengono eseguiti. In **Se** (o **Altrimenti se**), tocca **Aggiungi condizione**, scegli un **Tipo** e compilalo. Per un dispositivo o una presa scegli il dispositivo stesso, tra tutte le vasche su questo Cora Max, elencato sotto il nome di ciascuna vasca. Se una vasca non si può leggere, Cora Max dice *Impossibile controllare <vasca>.* e mostra **Riprova**.
 
 | Condizione | Controlla |
 |---|---|
@@ -117,7 +120,7 @@ Quando un'automazione ha un solo blocco, **Se** mostra un'etichetta **Sempre**. 
 
 ## Passaggi {#steps}
 
-In **Allora**, tocca **Aggiungi passo** per scegliere cosa fa l'automazione. Un passaggio fa una cosa sola, e vengono eseguiti in ordine. I passaggi sono gli stessi di una scena, e vengono proposti solo i tipi di attrezzatura che ha questa vasca. Sono tutti elencati in [Scene su Cora Max](/help/max-automation#building-a-scene).
+In **Allora**, tocca **Aggiungi passo** per scegliere cosa fa l'automazione. Un passaggio fa una cosa sola, e vengono eseguiti in ordine. I passaggi sono gli stessi di una scena, e vengono proposti solo i tipi di attrezzatura che hanno le tue vasche su questo Cora Max. Sono tutti elencati in [Scene su Cora Max](/help/max-automation#building-a-scene).
 
 Su ogni passaggio:
 
@@ -148,7 +151,7 @@ Apri un'automazione e tocca l'icona dell'orologio nella barra in alto (**Cronolo
 
 Un'esecuzione trattenuta mostra **Non eseguita: Cora l'ha trattenuta**. Se non ci sono ancora esecuzioni, dice **Ancora nessuna esecuzione.** Se non si carica, vedi **Impossibile caricare la cronologia.** e **Riprova**.
 
-Un passaggio che fallisce o che dovrebbe aspettare non resta in sospeso. Scade subito, l'esecuzione viene registrata come non riuscita e ricevi una notifica che indica l'automazione, il passaggio e il motivo. Un passaggio fallisce, per esempio, se il suo dispositivo è offline, se nessun Cora Max può eseguirlo, se il dispositivo lo rifiuta o non risponde, oppure se un riscaldatore o un refrigeratore è stato commutato un attimo fa. Ogni azione eseguita da un'automazione viene registrata in [Attività](/help/max-activity) con **Regola di automazione** come origine.
+Un passaggio che fallisce o che dovrebbe aspettare non resta in sospeso. Scade subito, l'esecuzione viene registrata come non riuscita e ricevi una notifica che indica l'automazione, il passaggio e il motivo. Un passaggio fallisce, per esempio, se il suo dispositivo è offline, se nessun Cora Max può eseguirlo, se il dispositivo lo rifiuta o non risponde, oppure se un riscaldatore o un refrigeratore è stato commutato un attimo fa. Ogni azione eseguita da un'automazione viene registrata nel [Registro attività](/help/max-activity) con **Regola di automazione** come origine.
 
 ## Spegnere o eliminare un'automazione {#turning-off-or-deleting}
 

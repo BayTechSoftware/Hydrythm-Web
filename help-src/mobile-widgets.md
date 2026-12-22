@@ -1,8 +1,8 @@
 ---
 title: Widget reference
-description: Every widget type on the Cora Mobile dashboard, from value, gauge, graph, status and outlet to the device tiles, and when to use each one.
+description: Every widget on the Cora Mobile dashboard, from number styles, gauges and graphs to combined, dosing, outlet and device tiles.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ You add and arrange widgets in [the dashboard editor](/help/mobile-dashboard-edi
 
 | Type | Shows |
 |---|---|
-| **Value** | The current reading, its unit, age and source |
-| **Gauge** | An arc with your range banded onto it and a knob at the value |
+| **Essential**, **Range**, **Trend**, **Change**, **Detailed** | One reading as a number, in five styles |
+| **Gauge** | The reading on a scale |
 | **Graph** | A trend over a time range you choose |
-| **Status** | The reading as plain text with a coloured dot |
+| **Status** | The reading as plain text |
+| **Combined** | Several readings in one tile |
+| **Dosing** | Your dosing heads in one tile |
 | **Outlet** | A three-way control: Auto, Off, On |
 | **ReefBeat** | One Red Sea unit, with its own summary |
 | **Apex module** | One fitted Apex module, such as a Trident or DŌS |
 | **Jecod** | One Jecod pump, with its mode and intensity |
 
-Everything after Outlet is a **device** tile. Each one belongs to a piece of equipment instead of a parameter, and shows whatever that unit reports. Cora Max also has a **Scene** tile, which you add on Cora Max. See [Editing the Cora Max dashboard](/help/max-dashboard-editing).
+The tiles listed after **Outlet** are **device** tiles. Each one belongs to a piece of equipment instead of a parameter, and shows whatever that unit reports. Cora Max also has a **Scene** tile, which you add on Cora Max. See [Editing the Cora Max dashboard](/help/max-dashboard-editing).
 
 
 ## Sizing {#sizing}
 
-**Width** and **Height** can each be **1×** or **2×**, so a widget is one or two cells wide and one or two cells tall. A graph is never one cell wide. On a three-column dashboard, a two-wide gauge takes up two thirds of the row. That's usually a good shape for your most important parameter.
+**Width** and **Height** can each be **1×** or **2×**, so a widget is one or two cells wide and one or two cells tall. **Combined** and **Dosing** tiles can be as wide as the dashboard. Graph and combined tiles are at least two cells wide.
 
 ## What a parameter widget shows {#what-a-parameter-widget-shows}
 
-Value, Gauge, Graph and Status widgets all show a measured parameter, and they always show three things. Outlet and device tiles show their own state, since there's no single reading behind them.
+A parameter tile shows the parameter's name and the latest value. A reading in range carries no warning. One that needs a look turns the tile amber or red and says why, such as **Near limit** or **Above target**. See [Colours](/help/mobile-dashboard#colours).
 
-- **The value**, in large type
-- **The age** (`now`, `1h`, `2d`), which is how long ago the source last confirmed the value. For a probe, that's when its device last checked in, so a steady reading stays fresh. For a test-kit or ICP result, it's when you took the test. More in [Reading your dashboard](/help/mobile-dashboard#how-to-read-a-parameter-widget).
-- **The source**, a small badge that says where the number came from
+Once a reading is more than 15 minutes old, the tile also shows its age, such as `1h` or `2d`. More in [Reading your dashboard](/help/mobile-dashboard#how-to-read-a-parameter-widget).
 
 A parameter widget has no range or source setting of its own. The range comes from the tank's alert thresholds (long-press the widget on the dashboard), and the source from [Parameter Mapping](/help/mobile-probes). Tap the widget on the dashboard to see its full history, every source that reports it and your alert band.
 
-## Value {#value}
+## Number tiles {#value}
 
-This is the plain number. It shows the current reading, its unit, how old it is and where it came from.
+A number tile shows the reading in large type. Pick a style:
 
-Use it for parameters you check by the number more than by the trend, like calcium, magnesium or nitrate.
+| Style | Adds to the number |
+|---|---|
+| **Essential** | Nothing. Just the value and any warning |
+| **Range** | A bar showing where the value sits against your target |
+| **Trend** | How far it moved and a small graph |
+| **Change** | The change in large type, and the value it moved from |
+| **Detailed** | A bigger graph with the lowest, highest, average and target |
+
+Test-kit and lab results are compared with the test before. Probes and automatic testers are compared with 24 hours ago.
+
+A small tile shows less. **Detailed** needs a tile two cells wide and two tall, and shows as **Trend** where there isn't room. **Range** also shows as **Trend** when there's no range. On a narrow tile, such as a 4-column dashboard, you may only see the name, value and unit.
 
 ## Gauge {#gauge}
 
-A gauge is an arc with your alert range marked on it, and a knob at the current value. The knob's colour tells you where you are: inside the range, drifting or out.
+A gauge shows where the value sits on a scale. A large tile draws an arc with the value in the middle. A small tile shows the value with a slim bar under it. Red marks show at the end of the scale when the value is near or past that limit. With no range there's no marker.
 
 Use it for the parameters you actively manage, like alkalinity, pH, salinity or temperature.
-
-:::note Make gauges at least two columns wide
-At one column the arc is too small to read quickly. If you're short on space, use a **Value** widget.
-:::
 
 ## Graph {#graph}
 
@@ -75,11 +81,34 @@ pH swings on a daily cycle, so 24 hours shows you the pattern. Alkalinity moves 
 
 ## Status {#status}
 
-This shows the reading as plain text, with a coloured dot for in range, drifting or out. Use it for a parameter that has no useful gauge range.
+This shows the reading as plain text. When it needs a look it says **Near limit** or **Out of range**. Use it for a parameter that has no useful gauge range.
+
+## Combined {#combined}
+
+One tile for several readings. Tap a reading to open its history.
+
+- **Chemistry**: alkalinity, calcium and magnesium.
+- **Nutrients**: nitrate and phosphate.
+- **Temperature**: the last 24 hours, with a row under the graph showing when your heater, chiller or fan was on. Check under **Heating and cooling** in the tile's settings that each outlet is named correctly.
+- **pH and room CO₂**: both on one graph. It's offered when the tank measures room CO₂.
+
+## Dosing {#dosing-tile}
+
+One tile for the dosing heads on the tank, from your Apex DŌS, ReefDose or Jecod dosers.
+
+- A solid bar is what the pump reports it has delivered.
+- A black mark shows where the schedule should be by now.
+- A dashed empty bar means the doser doesn't report deliveries. A planned dose is never shown as delivered.
+
+Blue is on schedule, amber is running low, and red means a missed dose, an empty container or a fault. The tile writes the reason. It also shows the next dose and what's left where the doser reports them.
+
+The tile only shows what the doser reports. It can't tell whether liquid actually reached the tank, so check your containers and test your water as usual.
+
+In the tile's settings you can put the heads in order and hide some.
 
 ## Outlet {#outlet}
 
-This is a three-way switch for an Apex outlet: **Auto**, **Off** and **On**. You pick which outlet it controls.
+This is a three-way switch for an outlet, such as an Apex outlet: **Auto**, **Off** and **On**. You pick which outlet it controls.
 
 - **Auto** gives the outlet back to whatever normally runs it. That might be a schedule, a rule or the controller it belongs to.
 - **Off** and **On** are manual overrides. They stay until you change them back.

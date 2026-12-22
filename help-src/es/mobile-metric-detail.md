@@ -2,14 +2,14 @@
 title: Ver un parámetro a fondo
 description: Toca un widget para ver todo el historial de un parámetro, comparar fuentes y parámetros, excluir una lectura errónea y registrar el cuidado de una sonda.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Un widget te da un número. Tócalo para ver la historia que hay detrás de ese número.
 
-Hay dos formas de entrar. Toca un widget del panel, o toca **Historial de parámetros** en la fila de botones bajo los widgets y elige un parámetro. **Historial de parámetros** lista todos los parámetros que tienen datos, aunque no tengan widget en el panel.
+Hay dos formas de entrar. Toca un widget del panel, o toca **Historial** en **Más para este acuario → Registros** y elige un parámetro. **Historial** lista todos los parámetros que tienen datos, aunque no tengan widget en el panel.
 
 ## Qué encuentras {#what-you-get}
 
@@ -81,7 +81,7 @@ Toca **Registrar cuidado de sonda** (el icono del sensor en la barra superior) y
 
 ## Registrar una lectura a mano {#logging-a-reading-by-hand}
 
-Las lecturas se registran desde el panel, no desde esta pantalla. Toca **Registrar parámetros** debajo de los widgets e introduce lo que marca tu kit de pruebas. La lista está agrupada, y el grupo **Oligoelementos** incluye yodo, hierro y cobre en µg/L, y potasio en mg/L. Las lecturas a mano cuentan igual que las demás. Tienen su propia fuente y su hora, aparecen en el gráfico y Reef Buddy las usa. También son con lo que Cora compara tus equipos. Si quieres que el resultado de un kit de pruebas se muestre como parámetro propio, aparte del de una sonda, elígelo en **Pruebas y resultados de laboratorio** en [Asignación de parámetros](/help/mobile-probes#tests-and-lab-results).
+Las lecturas se registran desde el panel, no desde esta pantalla. Toca **Registrar test**, debajo del nombre del acuario, e introduce lo que marca tu kit de pruebas. La lista está agrupada, y el grupo **Oligoelementos** incluye yodo, hierro y cobre en µg/L, y potasio en mg/L. Las lecturas a mano cuentan igual que las demás. Tienen su propia fuente y su hora, aparecen en el gráfico y Reef Buddy las usa. También son con lo que Cora compara tus equipos. Si quieres que el resultado de un kit de pruebas se muestre como parámetro propio, aparte del de una sonda, elígelo en **Pruebas y resultados de laboratorio** en [Asignación de parámetros](/help/mobile-probes#tests-and-lab-results).
 
 :::note Cora revisa los valores que parecen raros
 Si un valor está muy lejos de lo que viene marcando el acuario, Cora te pide que lo confirmes antes de guardarlo. Así se detecta una coma decimal fuera de sitio o una lectura puesta en el parámetro equivocado. Cuando la confirmas, la lectura se guarda con normalidad.

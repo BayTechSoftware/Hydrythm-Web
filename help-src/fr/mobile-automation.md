@@ -2,7 +2,7 @@
 title: Automatisations et scènes
 description: Faites agir Cora tout seul selon une mesure, une alerte, un nourrissage, une heure ou un appareil qui se déconnecte, et regroupez des actions en scènes lancées d’un appui.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -10,11 +10,11 @@ twin: max-automation
 
 Une automatisation est une règle que Cora exécute pour vous : *quand ceci arrive, vérifier cela, puis faire ceci.* Une scène regroupe plusieurs actions en une seule chose que vous lancez quand vous le voulez.
 
-Allez dans **Paramètres → Automatisations**.
+Allez dans **Paramètres** et touchez la tuile **Automatisations**. Les scènes ont leur propre page : touchez la tuile **Scènes**. Les deux sont aussi sur le tableau de bord, sous **Plus pour cet aquarium → Contrôle**.
 
-![L’écran Automatisation dans Cora Mobile, avec les onglets Automatisations et Scènes](img/mobile-automation.webp "Automatisations et Scènes sont des onglets distincts. Chaque règle a son propre interrupteur.")
+![L’écran Automatisation dans Cora Mobile](img/mobile-automation.webp "Chaque règle a son propre interrupteur.")
 
-L’écran a deux onglets, **Automatisations** et **Scènes**, avec un bouton **Nouvelle automatisation** ou **Nouvelle scène**. Chaque règle affiche un résumé d’une ligne, un interrupteur d’activation et un menu pour la **Modifier** ou la **Supprimer**. Une règle qui ne s’est pas encore exécutée l’indique.
+**Automatisations** et **Scènes** sont deux pages distinctes, avec un bouton **Nouvelle automatisation** ou **Nouvelle scène**. Chaque règle affiche un résumé d’une ligne, un interrupteur d’activation et un menu pour la **Modifier** ou la **Supprimer**. Une règle qui ne s’est pas encore exécutée l’indique.
 
 :::warning Les règles agissent sur de vrais équipements
 Si une règle commande une pompe, la pompe change d’état même quand vous ne regardez pas. Créez une règle à la fois et vérifiez qu’elle fait ce que vous attendez avant d’ajouter la suivante.
@@ -40,7 +40,10 @@ Ajoutez un ou plusieurs déclencheurs sous **Quand : n’importe quel déclenche
 | **Quand une alerte se déclenche** | Une alerte est **Déclenchée**, **Effacée**, ou l’un ou l’autre. Choisissez laquelle dans **Type d’alerte**, comme le montre la liste suivante |
 | **À une heure de la journée** | Une heure de la journée, dans votre propre fuseau horaire |
 | **Quand un appareil passe hors ligne** | Un appareil Cora (votre Cora Max, par exemple) passe **Hors ligne**, revient **En ligne**, ou l’un ou l’autre |
+| **Quand une prise s’allume ou s’éteint** | Une prise est commutée, quelle que soit la cause. Choisissez la **Prise** (les prises de tous vos aquariums sont listées) et **Quand elle** : **s’allume**, **s’éteint** ou **s’allume ou s’éteint** |
 | **Quand un nourrissage commence** | Un nourrissage démarre sur l’aquarium. Choisissez **Nourrissage de** : **N'importe quel nourrissage**, **Cycle de nourrissage Neptune Apex**, **Nourrissage pompe Jecod** ou **Un nourrissage lancé par Cora** (depuis Cora Mobile, une automatisation ou Cora Assistant). Utilisez-le pour couper une pompe ou un écumeur à chaque nourrissage |
+
+**Quand une prise s’allume ou s’éteint** se déclenche quand Cora voit la prise changer : il peut donc suivre la commutation avec un peu de retard. Une prise qui passe entre auto et manuel sans être commutée ne compte pas. Une règle qui commute la prise même qu’elle surveille attend au moins 2 minutes avant de pouvoir s’exécuter à nouveau. Quand il n’y a rien à choisir, il est indiqué *Aucune prise trouvée sur tes bacs.*
 
 Avec **Quand une alerte se déclenche**, **Type d’alerte** propose :
 
@@ -63,7 +66,11 @@ Une règle avec **Quand un appareil passe hors ligne** et **M’envoyer une noti
 
 ## Conditions {#conditions}
 
-Les conditions décident si les actions s’exécutent. Touchez **Ajouter une condition** et choisissez :
+Les conditions décident si les actions s’exécutent. Touchez **Ajouter une condition** et choisissez un type. Pour un appareil ou une prise, vous choisissez l’appareil lui-même, parmi tous vos aquariums, regroupés sous le nom de chacun. Vous ne choisissez pas d’aquarium d’abord. Les mesures, les alertes et l’heure de la journée demandent toujours l’**Aquarium** quand cela compte.
+
+Si Cora ne peut pas lire les appareils d’un aquarium, il est indiqué *Impossible de vérifier <aquarium>.* avec **Réessayer**. Les appareils des autres aquariums restent listés.
+
+Les types sont :
 
 - **Comparaison de valeur**, une mesure au-dessus, en dessous ou égale à une valeur
 - **Valeur dans / hors d’une plage**
@@ -94,7 +101,7 @@ Vous pouvez aussi conditionner une seule action. Touchez **Seulement si…** sur
 
 **Comment lancer Cora Assistant depuis une automatisation ?** Ajoutez l’action **Lancer Cora Assistant** à la règle ou à la scène : elle démarre une session vocale sur votre Cora Max.
 
-Une action qui nécessite un équipement n’apparaît que sur un aquarium qui a cet équipement.
+Une action qui nécessite un équipement apparaît quand l’un de vos aquariums l’a. Vous choisissez l’appareil, et Cora en déduit l’aquarium. Une même scène ou automatisation peut utiliser des appareils de plusieurs aquariums. S’il y a un seul élément à choisir qui n’est pas un appareil, comme un cycle de nourrissage ou une tâche d’entretien, Cora demande l’**Aquarium** quand plusieurs conviennent.
 
 | Action | Ce qu’elle fait |
 |---|---|
@@ -103,7 +110,7 @@ Une action qui nécessite un équipement n’apparaît que sur un aquarium qui a
 | **Lancer un test Trident** | Lancer un test. Chaque exécution consomme du réactif |
 | **Doser avec une tête DŌS** | Faire une dose mesurée avec une tête DŌS, mettre en pause ou reprendre son programme, ou définir le volume de son réservoir |
 | **Contrôler un équipement Red Sea** | Piloter un appareil ReefBeat. Voir la liste ci-dessous |
-| **Contrôler une pompe de brassage** | Régler le débit, le mode de vague ou l’alimentation d’une pompe Jecod, ou **Mettre en pause pour le nourrissage**. Le Cora Max de l’aquarium remet la pompe en marche à la fin du nourrissage |
+| **Contrôler une pompe Jecod ou de brassage** | Régler le débit, le mode de vague ou l’alimentation d’une pompe Jecod, ou **Mettre en pause pour le nourrissage**. Le Cora Max de l’aquarium remet la pompe en marche à la fin du nourrissage. Une pompe qui ne communique qu’en Bluetooth ne peut pas être utilisée : *Bluetooth uniquement : Cora ne peut pas l’atteindre depuis les automatisations* |
 | **Lire l'AquaWiz maintenant** | Demander une mesure à jour au contrôleur de KH AquaWiz. Au plus une fois toutes les 15 minutes par AquaWiz. Une règle exécutée plus tôt saute la lecture |
 | **Lancer Cora Assistant** | Démarrer une session vocale sur chaque Cora Max de cet aquarium, ou sur un seul. Proposé uniquement sur un aquarium qui a un Cora Max. Le Cora Max ne la démarre que si la demande a moins de 2 minutes |
 | **M’envoyer une notification** | Vous envoyer une notification avec votre propre **Titre** et votre **Message** |
@@ -118,6 +125,7 @@ Une action qui nécessite un équipement n’apparaît que sur un aquarium qui a
 - **ReefRun :** **pompe marche/arrêt**, **définir la vitesse de la pompe** (5 à 100 %), **contrôle par capteur**, **anti-débordement et godet plein**, **réinitialiser la pompe après un défaut**, et **lever l’arrêt d’urgence** (cela redémarre la pompe, et une règle le lève au plus une fois toutes les 30 minutes).
 - **ReefMat :** **avancer le rouleau**, **avance automatique**, **reprendre après un blocage**, **capteur nettoyé**, **avance programmée**. Une règle relance le ReefMat au plus une fois toutes les 30 minutes.
 - **ReefATO+ :** **ATO : démarrer un remplissage manuel**, **arrêter le remplissage**, **remplissage automatique**, **définir le volume du réservoir**, **effacer la panne / reprendre**, et **remplir pendant une durée choisie** (1 à 60 secondes, et Cora Max arrête la pompe à la fin du temps).
+
 
 
 
@@ -136,7 +144,7 @@ Choisissez l’aquarium, puis **Tâche existante** (une tâche existante devient
 
 ## Scènes {#scenes}
 
-Une scène est un groupe d’actions qui porte un nom, comme « Changement d’eau », « Mode photo » ou « Nuit ». Touchez **Nouvelle automatisation** ou **Nouvelle scène** et choisissez **Scène** en haut. Une scène n’a pas de déclencheur. Vous la lancez avec **Lancer maintenant** dans la liste, depuis une règle avec **Lancer une scène**, ou selon un horaire par une règle avec **À une heure de la journée**.
+Une scène est un groupe d’actions qui porte un nom, comme « Changement d’eau », « Mode photo » ou « Nuit ». Ouvrez la page **Scènes** et touchez **Nouvelle scène**. Une scène n’a pas de déclencheur. Vous la lancez avec **Lancer maintenant** dans la liste, depuis une règle avec **Lancer une scène**, ou selon un horaire par une règle avec **À une heure de la journée**.
 
 **Durée** définit combien de temps dure une scène : un nombre de minutes ou d’heures, ou **Jusqu’à ce que je la change**. À la fin du temps, Cora remet les prises de la scène comme elles étaient. Les autres équipements restent tels que la scène les a laissés. Pendant qu’une scène minutée tourne, la liste affiche un compte à rebours et un bouton **Arrêter** qui la termine plus tôt.
 
@@ -145,6 +153,22 @@ Si une scène commande une prise importante, comme un chauffage, un groupe froid
 Une scène peut en appeler une autre, jusqu’à 3 niveaux. Cora ne lance pas une scène qui s’appelle elle-même, car elle pourrait tourner en boucle et continuer d’agir sur l’aquarium.
 
 Après l’exécution d’une scène, vous voyez ce qui s’est passé étape par étape, y compris ce qui a échoué ou ne s’est pas exécuté.
+
+### Tout mettre en pause pour nourrir {#pause-for-feeding}
+
+**Comment tout mettre en pause pendant que je nourris ?** Créez deux scènes et liez-les au nourrissage.
+
+1. Créez une scène pour le début du nourrissage. Réglez **Durée** sur quelques minutes de plus que ce qu’il vous faut d’habitude.
+2. Ajoutez les étapes : mettez vos pompes en mode nourrissage, passez l’écumeur et les autres prises qui ne doivent pas tourner sur **Off**, et lancez un cycle de nourrissage Apex si vous avez un Apex.
+3. Sous **Afficher dans le menu Nourrir**, choisissez **Début du repas**.
+4. Créez une seconde scène qui remet tout en marche, et choisissez **Fin du repas** pour elle.
+5. Touchez **Nourrir** sur le tableau de bord, puis votre scène de début. Touchez votre scène de fin quand vous avez terminé.
+
+Une scène peut démarrer et arrêter une pause ReefRun (pompe arrêtée et relancée) et un cycle de nourrissage Apex. Un nourrissage Jecod se termine tout seul après la durée réglée.
+
+:::warning Rallumez la pompe de remontée et le chauffage
+Si **Début du repas** coupe la pompe de remontée ou le chauffage, **Fin du repas** doit les rallumer. Pour une prise Apex, remettez-la sur **Auto**. Réglez aussi **Durée** sur la scène **Début du repas** : quand elle est écoulée, Cora rétablit d’elle-même les prises. Les autres équipements restent comme la scène les a laissés, **Fin du repas** doit donc quand même les relancer.
+:::
 
 ## Scènes et automatisations créées sur Cora Max {#scenes-on-cora-max}
 
@@ -156,6 +180,6 @@ Chaque règle a un interrupteur d’activation. Désactiver une règle garde ses
 
 ## Voir ce qu’une règle a fait {#seeing-what-a-rule-did}
 
-Chaque action d’une règle est enregistrée avec **Règle d’automatisation** comme cause. Vous la trouverez dans [Activité](/help/mobile-activity). Sur Cora Max, l’**Historique des exécutions** de chaque automatisation liste ses exécutions et combien d’étapes ont réussi, échoué ou ont été ignorées. Voir [Automatisations sur Cora Max](/help/max-rules#run-history).
+Chaque action d’une règle est enregistrée avec **Règle d’automatisation** comme cause. Vous la trouverez dans le [Journal d’activité](/help/mobile-activity). Sur Cora Max, l’**Historique des exécutions** de chaque automatisation liste ses exécutions et combien d’étapes ont réussi, échoué ou ont été ignorées. Voir [Automatisations sur Cora Max](/help/max-rules#run-history).
 
 Une étape qui échoue ou doit attendre ne reste pas en attente. Elle expire aussitôt, l’exécution est enregistrée comme échouée, et vous recevez une notification qui nomme l’automatisation, l’étape et la raison. Une étape échoue par exemple quand son appareil est hors ligne, qu’aucun Cora Max ne peut l’exécuter, que l’appareil la refuse ou ne répond pas, ou qu’un chauffage ou un groupe froid vient d’être commuté. Une étape sur un aquarium retiré ne vous envoie aucune notification.

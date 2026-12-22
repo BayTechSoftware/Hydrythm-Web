@@ -2,18 +2,18 @@
 title: Esportare i tuoi dati ed eliminare l'account
 description: Esporta letture, diario e avvisi come fogli di calcolo, esci dall'account, oppure elimina il tuo account Cora e scopri cosa viene rimosso.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 I dati della tua vasca sono tuoi. Questa pagina spiega come esportarli e come eliminare l'account, se vuoi farlo.
 
-![Esporta i miei dati ed Elimina account in Cora Mobile](img/mobile-data.webp "Impostazioni, poi il tuo account: Esporta i miei dati ed Elimina account si trovano sotto Esci.")
+![Esporta i miei dati ed Elimina account in Cora Mobile](img/mobile-data.webp "Esporta i miei dati ed Elimina account.")
 
 ## Esportare {#exporting}
 
-1. Apri **Impostazioni** e tocca la scheda dell'account in alto. Si apre **Account e abbonamento**.
+1. Apri **Impostazioni** e scorri fino a **Privacy e dati**.
 2. Tocca **Esporta i miei dati**.
 
 L'esportazione è **gratuita con tutti i piani**, compreso quello gratuito.
@@ -52,7 +52,7 @@ Un abbonamento App Store o Google Play appartiene allo **store**. Se elimini l'a
 :::
 
 1. Se vuoi tenere qualcosa, [esportalo](#exporting) prima.
-2. Apri **Impostazioni**, tocca la scheda dell'account, poi **Elimina account**.
+2. Apri **Impostazioni**, scorri fino a **Privacy e dati**, poi tocca **Elimina account**.
 3. Leggi la conferma. Se hai un abbonamento sullo store, c'è un pulsante **Gestisci abbonamento** per annullarlo prima.
 4. Tocca **Elimina**.
 
@@ -62,7 +62,7 @@ Se hai fatto l'accesso parecchio tempo fa, Cora potrebbe chiederti di dimostrare
 
 ## Contribuire con dati anonimi {#contributing-anonymised-data}
 
-**Impostazioni → Cora Assistant → Contribuisci con dati anonimi della vasca.**
+**Impostazioni → Condivisione dei dati → Contribuisci con dati anonimi della vasca.**
 
 Finché questa opzione è attiva, lo storico dei parametri della vasca viene conservato per la ricerca sui reef **senza alcun legame con te**. Succede quando rimuovi una vasca e quando elimini l'account. Se la spegni, quello storico viene eliminato insieme a tutto il resto.
 

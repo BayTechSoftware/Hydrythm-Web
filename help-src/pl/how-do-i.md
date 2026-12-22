@@ -75,6 +75,8 @@ Wybierz zadanie, które chcesz wykonać. Każdy link otwiera kroki. Jeśli coś 
 - [Wyczyścić ostrzeżenie „może nadal dozować”](/help/troubleshooting#head-may-still-be-dosing)
 - [Wyłączyć pompę na kilka minut](/help/mobile-assistant#what-cora-can-change)
 - [Utwórz automatyzację](/help/mobile-automation)
+- [Uruchom coś, gdy gniazdo się włączy lub wyłączy](/help/mobile-automation#triggers)
+- [Sprawdź, co przełączono poza Corą](/help/mobile-activity#outside-changes)
 - [Dostań powiadomienie, gdy Cora Max przejdzie w tryb offline](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Zapisy

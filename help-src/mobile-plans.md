@@ -2,7 +2,7 @@
 title: Plans and subscriptions
 description: What the Free, trial, Essential, Advanced and Expert plans include, how to subscribe or upgrade, where to see your usage, and how to cancel on iPhone or Android.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ The **Expert plan** is a subscription. **Cora Max** is the screen that sits by y
 
 ### Which tanks get AI {#which-tanks-get-ai}
 
-Reef Buddy and AI monitoring cover as many tanks as your plan allows, counted from the top of **Settings → Reorder tanks**. To bring a tank in, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.
+Reef Buddy and AI monitoring cover as many tanks as your plan allows, counted from the top of **Settings → Manage tanks → Reorder tanks**. To bring a tank in, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.
 
 ## Subscribing or upgrading {#subscribing}
 

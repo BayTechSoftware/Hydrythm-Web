@@ -2,7 +2,7 @@
 title: Ekipmanınızı kontrol etme
 description: Canlı durumunu görmek ve prizleri, pompaları, dozaj kafalarını ve test cihazlarını marka marka değiştirmek için bir cihazın sayfasını açın.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 13
 group: Equipment
 twin: max-device-control
@@ -12,7 +12,7 @@ Canlı durumunu görmek ve yaptığı şeyi değiştirmek için bir cihazın ken
 
 ![Cora Mobile'da bir ReefATO+ sayfası](img/mobile-device-detail.webp "Durum, bugünün ölçümleri ve su seviyesi, ardından sızıntı, dolumlar ve prob kalibrasyonu.")
 
-Her cihaz sayfası aynı şekilde düzenlenmiştir. Ad ve ayrıntılar en üstte, ardından bir sıra canlı ölçüm, cihazın bildirdiği her durum ve kontrolleri gelir. Başlık çubuğundaki zil, [Sarf malzemeleri](/help/mobile-consumables) sayfasında anlatıldığı gibi o cihaz için uyarı eşiklerini ayarlar. Bir cihazı ilk başta nasıl ekleyeceğiniz [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
+Her cihaz sayfası aynı şekilde düzenlenmiştir. Ad ve ayrıntılar en üstte, ardından bir sıra canlı ölçüm, cihazın bildirdiği her durum ve kontrolleri gelir. Sağ üstteki üç nokta menüsünde **Yeniden adlandır**, **Uyarılar**, **Ayarlar** ve **Cihazı kaldır** bulunur; yalnızca cihazın desteklediği seçenekler gösterilir. **Uyarılar**, [Sarf malzemeleri](/help/mobile-consumables) sayfasında anlatıldığı gibi o cihazın uyarı eşiklerini ayarlar. Ait olduğu akvaryum ve bağlantısı **Ayarlar** altındadır. Bir cihazı ilk başta nasıl ekleyeceğiniz [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 
 Ekipmanınıza atlayın: [Neptune Apex](#neptune-apex) · [Trident](#trident) · [DŌS](#dos) · [Red Sea](#red-sea) · [ReefDose](#reefdose) · [ReefRun](#reefrun) · [ReefMat](#reefmat) · [ReefATO+](#reefato) · [Dozaj pompası uyarıları](#doser-alerts) · [Jecod](#jecod) · [AquaWiz](#aquawiz)
 
@@ -31,7 +31,7 @@ Bir komut her zaman ulaşmaz. Cora size dört şeyden hangisinin olduğunu söyl
 | **Reddedildi** | Bir şey onu geri çevirdi (bir güvenlik kuralı, bir kilit ya da ekipmanın kendisi) ya da hiçbir Cora cihazı onu zamanında almadı. İptal edildi ve hiçbir şey çalışmadı |
 | **Değişiklik yok** | Ekipman zaten istediğiniz şekilde ayarlıydı |
 
-Her sonuç, ona neyin neden olduğuyla birlikte [Etkinlik](/help/mobile-activity) içine kaydedilir.
+Her sonuç, ona neyin neden olduğuyla birlikte [Etkinlik günlüğü](/help/mobile-activity) içine kaydedilir.
 
 Akvaryumda Cora Max yokken Neptune Apex, Red Sea ve Jecod ekipmanı yalnızca yerel çalışır: bir komut göndermek için telefonunuzun aynı ağda (ya da Bluetooth menzilinde) olması gerekir. Akvaryumda bir Cora Max varken Cora Mobile, siz evden uzaktayken bile komutu o Cora Max üzerinden gönderir.
 
@@ -43,11 +43,11 @@ Bir şey çalışırken panonun üst kısmında **Şu an çalışıyor** rozeti 
 
 ![Cora Mobile'da durumunu, Trident ve DŌS modüllerini, Parametre Eşlemesi'ni ve hizmet ettiği akvaryumu gösteren bir Apex sayfası](img/mobile-apex.webp "Apex sayfası: Durum, Modüller, Parametre Eşlemesi ve Akvaryumlar.")
 
-Apex sayfası kontrolörün durumunu, ardından **Modüller**, **Parametre Eşlemesi** ve **Akvaryumlar**'ı gösterir.
+Apex sayfası kontrolörün durumunu, ardından **Modüller** ve **Parametre Eşlemesi**'ni gösterir. Üç nokta menüsünde **Yeniden adlandır**, **Ayarlar** ve **Cihazı kaldır** bulunur.
 
 - **Modüller**, takılı her Trident ve DŌS'u listeler. Kendi sayfasını açmak için birine dokunun.
 - **Parametre Eşlemesi**, her probun neyi besleyeceğini seçtiğiniz yerdir. Problar Cora'ya kaynak olarak bildirir ve onları bir panoya koyabilirsiniz. [Parametre Eşlemesi ve problar](/help/mobile-probes) sayfasına bakın.
-- **Akvaryumlar**, Apex'in hangi akvaryumlara hizmet ettiğini gösterir. Düzenlemek için **Değiştir**'e dokunun.
+- Menüdeki **Ayarlar** altında bulunan **Akvaryumlar**, Apex'in hangi akvaryumlara hizmet ettiğini gösterir. Düzenlemek için **Değiştir**'e dokunun.
 - **Prizler**, panodaki bir **Priz** widget'ından **Otomatik**, **Kapalı** ve **Açık** arasında geçer. Otomatik, kontrolü Apex programınıza geri verir. [Widget rehberi](/help/mobile-widgets#outlet) sayfasına bakın.
 - **N dk kapalı.** Bir prizin sayfasında **30 dk kapat**, prizi hemen kapatır ve süre dolunca Cora onu yeniden açar. **Daha kısa** ve **Daha uzun** ile 1, 5, 10, 15, 20, 30, 45, 60, 90 ya da 120 dakika seçin. Cora *Kapalı. Cora 30 dk sonra yeniden açacak.* der. Zamanlayıcıyı kuramadıysa ya da prizi yeniden açacak çevrimiçi bir Cora Max yoksa bunu söyler ve prizi kendiniz açarsınız. Priz zaten kapalıysa düğme sunulmaz ve prize sonradan gelen her komut zamanlayıcıyı iptal eder.
 
@@ -84,7 +84,7 @@ Cora, kafa ölçülene kadar elle dozaj yapmaz. **Dozajlamak için ölç** ve **
 :::
 
 :::warning Bir DŌS kabı boşken de dozaj yapmaya devam eder
-Ünitenin seviye sensörü yoktur ve kendi kendine durmaz. Cora'nın kap boşalmadan önce sizi uyarması için DŌS sayfasında **Uyarılar** altında her kafa için bir dolum uyarısı kurun. [Dozaj pompası uyarıları](#doser-alerts) bölümüne bakın.
+Ünitenin seviye sensörü yoktur ve kendi kendine durmaz. Cora'nın kap boşalmadan önce sizi uyarması için DŌS sayfasının üç nokta menüsündeki **Uyarılar** altında her kafa için bir dolum uyarısı kurun. [Dozaj pompası uyarıları](#doser-alerts) bölümüne bakın.
 :::
 
 Bir DŌS sayfasındaki **Tüketim** kartı ReefDose'unkiyle aynı çalışır: **Tüketim için dozaj pompasını kullan** tüm DŌS için tek bir anahtardır ve her kafanın kendi **Şu olarak sayılır** ürünü vardır. Reef Buddy, kafanın bugün şimdiye kadar dozladığını değil, kafa için programlanan günlük hacmi sayar. Zamanlaması kapalı olan ya da su tamamlama, su değişimi veya yem için kullandığınız bir kafa sayılmaz. Bkz. [Tüketim](/help/mobile-dosing#consumption).
@@ -101,7 +101,7 @@ Cora'nın ne yaptığını bilmesi ve ondan doğru söz etmesi için her kafaya 
 
 İki su değişimi kullanım amacı **çiftler** halinde gelir. Bir kafanın **Eşleştirilmiş kafa**'sını suyu diğer yöne taşıyan kafaya ayarlayın, Cora da ikisini tek bir su değişimi çifti olarak ele alır.
 
-Her kullanım amacı için bir kap 1.000 L'ye kadar olabilir. Apex'in kendisi yalnızca 150 L'ye kadar sayar, bu yüzden bunun üstünde Cora kabı kafanın dozladığından kendisi izler. Kurarken **Toplam Hacim**'i girin. Cora ayrıca Apex'in kendi sayacını zaman zaman sıfırlar ve Etkinlik bunu *Apex'in kendi sayacı 150 L'ye sıfırlandı* olarak gösterir.
+Her kullanım amacı için bir kap 1.000 L'ye kadar olabilir. Apex'in kendisi yalnızca 150 L'ye kadar sayar, bu yüzden bunun üstünde Cora kabı kafanın dozladığından kendisi izler. Kurarken **Toplam Hacim**'i girin. Cora ayrıca Apex'in kendi sayacını zaman zaman sıfırlar ve Etkinlik günlüğü bunu *Apex'in kendi sayacı 150 L'ye sıfırlandı* olarak gösterir.
 
 Takviye ve Yem dışındaki her kafanın ayrıca bir **Elle verilecek en büyük dozaj** sınırı vardır, böylece bir yazım hatası elle bir dozu kastettiğinizden çok daha büyük bir şeye çeviremez. Takviye ve Yem kafaları bunun yerine küçük, sabit bir sınırı korur. Bu sınır ayarlandıktan sonra kafanın, varsayılan günde 10 mL'nin yerine geçen bir **Otomasyonlar ve Asistan için günlük sınır** değeri de olabilir.
 
@@ -124,7 +124,7 @@ Her Red Sea ünitesinin yaptığı işe uyan bir sayfası vardır:
 
 ![Cora Mobile'da bir ReefDose 4 sayfası](img/mobile-reefdose.webp "Durum, kafalar ve bugünün toplamı, tüketim için dozaj pompasını kullan, ardından her dozaj kafası.")
 
-Her kafa için **Günlük dozaj** ve **Şişede kalan** değerlerini ayarlayabilir, **Şimdi dozajla**'yı çalıştırabilir ve **Zamanlamayı etkinleştir** diyebilirsiniz. Dolum uyarıları, [Dozaj pompası uyarıları](#doser-alerts) bölümünde anlatıldığı gibi zil ile kafa başına kurulur.
+Her kafa için **Günlük dozaj** ve **Şişede kalan** değerlerini ayarlayabilir, **Şimdi dozajla**'yı çalıştırabilir ve **Zamanlamayı etkinleştir** diyebilirsiniz. Dolum uyarıları, [Dozaj pompası uyarıları](#doser-alerts) bölümünde anlatıldığı gibi üç nokta menüsündeki **Uyarılar** ile kafa başına kurulur.
 
 Her kafanın başlangıçta günde 300 mL olan bir **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın, sesin ve sizin ayarladığınız günlük dozun bir günde en çok ne kadar dozlayabileceğini sınırlar. **En yüksek günlük doz** kutucuğuna dokunun, günlük mL değerini girin (0'dan büyük, en çok 10.000) ve kaydedin ya da **Varsayılanı kullan**'a dokunun. Sınırın üstünde Cora *40 mL, bu kafanın 30 mL'lik en yüksek günlük dozunun üzerinde. Önce bu kafanın ayarlarından en yüksek günlük dozu yükselt.* der. Bir Neptune DŌS'un, başlangıçta 10 mL olan kendi **Otomasyonlar ve Asistan için günlük sınır** değeri vardır.
 
@@ -143,11 +143,11 @@ ReefMat sayfası gün ve metre olarak ne kadar rulo kaldığını gösterir. Mat
 
 ## ReefATO+ {#reefato}
 
-ReefATO+ sayfası depo seviyesini ve son su tamamlamaları gösterir. Zil ile bir depo uyarısı kurun. Cora deponun kaç gün yeteceğini son su tamamlama kullanımından tahmin eder ve bunu asistana da sorabilirsiniz.
+ReefATO+ sayfası depo seviyesini ve son su tamamlamaları gösterir. Üç nokta menüsündeki **Uyarılar** ile bir depo uyarısı kurun. Cora deponun kaç gün yeteceğini son su tamamlama kullanımından tahmin eder ve bunu asistana da sorabilirsiniz.
 
 ### Süreli dolum {#reefato-timed}
 
-**Su tamamlamayı başlat** ve **Su tamamlamayı durdur** düğmelerinin yanında süreli bir su tamamlama vardır. 1 ile 60 saniye arasında bir değer seçin (başlangıçta 10) ve **10 saniye doldur**'a dokunun. Cora **Süreli dolum başlatılsın mı?** diye sorar: *RO/DI suyu 10 saniye boyunca tanka akar, sonra Cora Max pompayı durdurur.* Sonra *10 saniye dolduruluyor. Süre dolunca Cora Max pompayı durdurur.* der. Süreli dolum her zaman akvaryumun Cora Max'i üzerinden internetle çalışır, bu yüzden çevrimiçi bir tane olmalıdır. Yoksa Cora *Süreli dolum internet üzerinden çalışır ve Cora ona ulaşamadı. Hiçbir şey başlatılmadı.* der. Biri çalışırken ikincisi *Bu ReefATO+ üzerinde zaten süreli bir dolum çalışıyor. Yeni bir şey başlatılmadı.* der. Etkinlikte **Süreli dolum** görünür.
+**Su tamamlamayı başlat** ve **Su tamamlamayı durdur** düğmelerinin yanında süreli bir su tamamlama vardır. 1 ile 60 saniye arasında bir değer seçin (başlangıçta 10) ve **10 saniye doldur**'a dokunun. Cora **Süreli dolum başlatılsın mı?** diye sorar: *RO/DI suyu 10 saniye boyunca tanka akar, sonra Cora Max pompayı durdurur.* Sonra *10 saniye dolduruluyor. Süre dolunca Cora Max pompayı durdurur.* der. Süreli dolum her zaman akvaryumun Cora Max'i üzerinden internetle çalışır, bu yüzden çevrimiçi bir tane olmalıdır. Yoksa Cora *Süreli dolum internet üzerinden çalışır ve Cora ona ulaşamadı. Hiçbir şey başlatılmadı.* der. Biri çalışırken ikincisi *Bu ReefATO+ üzerinde zaten süreli bir dolum çalışıyor. Yeni bir şey başlatılmadı.* der. Etkinlik günlüğünde **Süreli dolum** görünür.
 
 Sayfa ayrıca cihazın bildirdiği her ölçümü listeler ve her biri bir kuralda kullanılabilir. Ham sızıntı değeri **ATO sızıntı sensörü ham değeri** olarak adlandırılır ve sızıntı sensörü sayılmaz.
 
@@ -169,9 +169,9 @@ Bunlardan bazıları önce onay ister. Ünitenin ağından uzaktayken [Red Sea R
 
 ## Dozaj pompası uyarıları {#doser-alerts}
 
-Bir DŌS ve bir ReefDose uyarılarını kendi sayfalarında tutar. [Uyarı Merkezi](/help/mobile-alerts)'nin **Kurallar** sekmesinde her dozaj pompası için onu açan bir satır vardır ve bir dozaj pompası uyarısının **Dozaj pompasını aç** düğmesi de sizi buraya getirir.
+Bir DŌS ve bir ReefDose uyarılarını kendi sayfalarında tutar. [Uyarı eşikleri](/help/mobile-alerts) sayfasının **Kurallar** sekmesinde her dozaj pompası için onu açan bir satır vardır ve bir dozaj pompası uyarısının **Dozaj pompasını aç** düğmesi de sizi buraya getirir.
 
-Bir DŌS sayfasında **Uyarılar** kartına (ya da başlık çubuğundaki zile) dokunun. Sayfa her kafayı listeler ve her biri için şunları ayarlayabilirsiniz:
+Bir DŌS sayfasında üç nokta menüsünde **Uyarılar**'a dokunun. Sayfa her kafayı listeler ve her biri için şunları ayarlayabilirsiniz:
 
 - *[kafa] · kalan gün*, örneğin *İyot · kalan gün*: bu kadar günlük stokun altına düşünce uyarı alırsınız
 - *[kafa] · kalan*: kapta bu kadarın altında kalınca uyarı alırsınız
@@ -180,7 +180,7 @@ Bir DŌS sayfasında **Uyarılar** kartına (ya da başlık çubuğundaki zile) 
 
 Her eşiğin kendi anahtarı vardır, böylece birini kapatıp değerini saklayabilirsiniz. Bitirdiğinizde **Kaydet**'e dokunun.
 
-Bir ReefDose sayfasında başlık çubuğundaki zile dokunun. Her kafanın kendi kalan gün eşiği ve anahtarı vardır.
+Bir ReefDose sayfasında üç nokta menüsünde **Uyarılar**'a dokunun. Her kafanın kendi kalan gün eşiği ve anahtarı vardır.
 
 Varsayılanlar ve diğer sarf malzemeleri [Sarf malzemeleri](/help/mobile-consumables) sayfasında.
 
@@ -229,7 +229,7 @@ Cihaz sayfasındaki **Denetleyici** bölümünde Cora, kontrolörün bildirdikle
 
 Kart ayrıca pompayı ve pH probunu gösterir. Pompa arıza bildirdiğinde, pH probu bozulduğunda ya da ömrünün sonuna yaklaştığında Cora sizi uyarır. Bu, Cora Max olsun olmasın her AquaWiz için geçerlidir. Bir Cora Max üniteyi her saat okuyorsa kart su kutusu seviyesini de gösterir ve seviye bir saatten uzun süre düşük ya da yüksek kalırsa Cora sizi uyarır.
 
-Üniteniz kabını izliyorsa Cora takviye azaldığında, kontrolörde belirlediğiniz uyarı seviyesinde sizi uyarır. Bunu yine [Uyarı Merkezi](/help/mobile-alerts)'ndeki kuralından değiştirebilirsiniz ve değişikliğiniz korunur.
+Üniteniz kabını izliyorsa Cora takviye azaldığında, kontrolörde belirlediğiniz uyarı seviyesinde sizi uyarır. Bunu yine [Uyarı eşikleri](/help/mobile-alerts) sayfasındaki kuralından değiştirebilirsiniz ve değişikliğiniz korunur.
 
 Bir kural ya da sahne, **AquaWiz'i şimdi oku** adımıyla yeni bir okuma isteyebilir. AquaWiz başına en çok 15 dakikada bir okur ve daha erken çalışan bir kural okumayı atlar.
 
@@ -237,4 +237,4 @@ Bir kural ya da sahne, **AquaWiz'i şimdi oku** adımıyla yeni bir okuma isteye
 
 ## Bir şeyi değiştirdikten sonra ne olur {#what-happens-after-you-change-something}
 
-Her değişiklik, geldiği yüzeyle birlikte [Etkinlik](/help/mobile-activity) içine kaydedilir. Bir cihaz bir değişikliği kabul etmezse bu da orada kaydedilir.
+Her değişiklik, geldiği yüzeyle birlikte [Etkinlik günlüğü](/help/mobile-activity) içine kaydedilir. Bir cihaz bir değişikliği kabul etmezse bu da orada kaydedilir.

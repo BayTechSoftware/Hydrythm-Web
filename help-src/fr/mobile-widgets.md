@@ -1,8 +1,8 @@
 ---
 title: Référence des widgets
-description: Chaque type de widget du tableau de bord de Cora Mobile, de la valeur, la jauge, le graphique, l’état et la prise aux tuiles d’appareils, et quand utiliser chacun.
+description: Tous les widgets du tableau de bord de Cora Mobile, des styles de nombre, jauges et graphiques aux tuiles combinées, de dosage, de prise et d’appareils.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ Vous ajoutez et disposez les widgets dans [l’éditeur de tableau de bord](/hel
 
 | Type | Affiche |
 |---|---|
-| **Valeur** | La mesure actuelle, son unité, son âge et sa source |
-| **Jauge** | Un arc avec votre plage marquée dessus et un curseur sur la valeur |
+| **Essentiel**, **Plage**, **Tendance**, **Variation**, **Détaillé** | Une mesure en chiffre, en cinq styles |
+| **Jauge** | La mesure sur une échelle |
 | **Graphique** | Une tendance sur une plage de temps que vous choisissez |
-| **État** | La mesure en texte simple avec un point de couleur |
+| **État** | La mesure en texte simple |
+| **Combiné** | Plusieurs mesures dans une tuile |
+| **Dosage** | Vos têtes de dosage dans une tuile |
 | **Prise** | Une commande à trois positions : Auto, Off, On |
 | **ReefBeat** | Un appareil Red Sea, avec son propre résumé |
 | **Module Apex** | Un module Apex installé, comme un Trident ou un DŌS |
 | **Jecod** | Une pompe Jecod, avec son mode et son intensité |
 
-Tout ce qui suit Prise est une tuile d’**appareil**. Chacune appartient à un équipement plutôt qu’à un paramètre, et affiche ce que cet appareil remonte. Cora Max a aussi une tuile **Scène**, que vous ajoutez sur Cora Max. Voir [Modifier le tableau de bord Cora Max](/help/max-dashboard-editing).
+Les tuiles listées après **Prise** sont des tuiles d’**appareil**. Chacune appartient à un équipement plutôt qu’à un paramètre, et affiche ce que cet appareil remonte. Cora Max a aussi une tuile **Scène**, que vous ajoutez sur Cora Max. Voir [Modifier le tableau de bord Cora Max](/help/max-dashboard-editing).
 
 
 ## Taille {#sizing}
 
-**Largeur** et **Hauteur** peuvent chacune valoir **1×** ou **2×** : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Un graphique ne fait jamais une seule case de large. Sur un tableau de bord à trois colonnes, une jauge de deux cases de large occupe les deux tiers de la rangée. C’est en général une bonne forme pour votre paramètre le plus important.
+**Largeur** et **Hauteur** peuvent chacune valoir **1×** ou **2×** : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord. Les tuiles graphique et combinées font au moins deux cases de large.
 
 ## Ce qu’affiche un widget de paramètre {#what-a-parameter-widget-shows}
 
-Les widgets Valeur, Jauge, Graphique et État affichent tous un paramètre mesuré, et ils montrent toujours trois choses. Les tuiles de prises et d’appareils affichent leur propre état, car il n’y a pas une seule mesure derrière elles.
+Une tuile de paramètre affiche le nom du paramètre et la dernière valeur. Une mesure dans la plage ne porte aucun avertissement. Une mesure à surveiller fait passer la tuile à l’orange ou au rouge et dit pourquoi, par exemple **Proche limite** ou **Au-dessus de la cible**. Voir [Couleurs](/help/mobile-dashboard#colours).
 
-- **La valeur**, en grands caractères
-- **L’âge** (`maintenant`, `1 h`, `2 j`), c’est-à-dire depuis combien de temps la source a confirmé la valeur pour la dernière fois. Pour une sonde, c’est le dernier contact de son appareil, donc une mesure stable reste fraîche. Pour un résultat de kit de test ou d’ICP, c’est le moment où vous avez fait le test. Plus de détails dans [Lire votre tableau de bord](/help/mobile-dashboard#how-to-read-a-parameter-widget).
-- **La source**, un petit badge qui indique d’où vient le chiffre
+Dès qu’une mesure a plus de 15 minutes, la tuile affiche aussi son âge, comme `1 h` ou `2 j`. Plus de détails dans [Lire votre tableau de bord](/help/mobile-dashboard#how-to-read-a-parameter-widget).
 
 Un widget de paramètre n’a pas de réglage de plage ni de source à lui. La plage vient des seuils d’alerte de l’aquarium (appui long sur le widget dans le tableau de bord), et la source de l’[Association des paramètres](/help/mobile-probes). Touchez le widget dans le tableau de bord pour voir tout son historique, chaque source qui le signale et votre plage d’alerte.
 
-## Valeur {#value}
+## Tuiles de nombre {#value}
 
-C’est le chiffre brut. Il affiche la mesure actuelle, son unité, son âge et sa provenance.
+Une tuile de nombre affiche la mesure en grands caractères. Choisissez un style :
 
-Utilisez-le pour les paramètres que vous suivez par leur chiffre plus que par leur tendance, comme le calcium, le magnésium ou les nitrates.
+| Style | Ce qui s’ajoute au chiffre |
+|---|---|
+| **Essentiel** | Rien. Juste la valeur et l’éventuel avertissement |
+| **Plage** | Une barre qui situe la valeur par rapport à votre cible |
+| **Tendance** | De combien elle a bougé et un petit graphique |
+| **Variation** | La variation en grands caractères, et la valeur de départ |
+| **Détaillé** | Un graphique plus grand avec le minimum, le maximum, la moyenne et la cible |
+
+Les résultats de kit de test et de laboratoire sont comparés au test précédent. Les sondes et les testeurs automatiques sont comparés à la valeur d’il y a 24 heures.
+
+Une petite tuile en montre moins. **Détaillé** demande une tuile de deux cases de large et deux de haut, et s’affiche comme **Tendance** quand la place manque. **Plage** s’affiche aussi comme **Tendance** quand il n’y a pas de plage. Sur une tuile étroite, comme sur un tableau de bord à 4 colonnes, vous ne voyez parfois que le nom, la valeur et l’unité.
 
 ## Jauge {#gauge}
 
-Une jauge est un arc avec votre plage d’alerte marquée dessus, et un curseur sur la valeur actuelle. La couleur du curseur vous dit où vous en êtes : dans la plage, en dérive ou hors plage.
+Une jauge montre où se situe la valeur sur une échelle. Une grande tuile dessine un arc avec la valeur au milieu. Une petite tuile montre la valeur avec une fine barre en dessous. Des repères rouges apparaissent au bout de l’échelle quand la valeur est près de cette limite ou la dépasse. Sans plage, il n’y a pas de repère de valeur.
 
 Utilisez-la pour les paramètres que vous gérez activement, comme l’alcalinité, le pH, la salinité ou la température.
-
-:::note Faites des jauges d’au moins deux colonnes de large
-Sur une seule colonne, l’arc est trop petit pour être lu rapidement. Si vous manquez de place, utilisez un widget **Valeur**.
-:::
 
 ## Graphique {#graph}
 
@@ -75,11 +81,34 @@ Le pH oscille sur un cycle quotidien, donc 24 heures vous montrent le schéma. L
 
 ## État {#status}
 
-Il affiche la mesure en texte simple, avec un point de couleur pour dans la plage, en dérive ou hors plage. Utilisez-le pour un paramètre qui n’a pas de plage de jauge utile.
+Il affiche la mesure en texte simple. Quand elle demande un coup d’œil, il indique **Proche limite** ou **Hors plage**. Utilisez-le pour un paramètre qui n’a pas de plage de jauge utile.
+
+## Combiné {#combined}
+
+Une seule tuile pour plusieurs mesures. Touchez une mesure pour ouvrir son historique.
+
+- **Chimie** : alcalinité, calcium et magnésium.
+- **Nutriments** : nitrates et phosphates.
+- **Température** : les dernières 24 heures, avec sous le graphique une ligne qui montre quand votre chauffage, votre refroidisseur ou votre ventilateur était en marche. Vérifiez sous **Chauffage et refroidissement**, dans les réglages de la tuile, que chaque prise est bien désignée.
+- **pH et CO₂ ambiant** : les deux sur un seul graphique. La tuile est proposée quand l’aquarium mesure le CO₂ ambiant.
+
+## Dosage {#dosing-tile}
+
+Une seule tuile pour les têtes de dosage de l’aquarium, de votre Apex DŌS, de votre ReefDose ou de vos doseurs Jecod.
+
+- Une barre pleine représente ce que la pompe déclare avoir distribué.
+- Un repère noir montre où le programme devrait en être à cet instant.
+- Une barre vide en pointillés veut dire que le doseur ne remonte pas ses distributions. Une dose prévue n’est jamais affichée comme distribuée.
+
+Bleu veut dire conforme au programme, orange qu’il reste peu, et rouge une dose manquée, un récipient vide ou une panne. La tuile écrit la raison. Elle montre aussi la prochaine dose et ce qui reste quand le doseur les remonte.
+
+La tuile ne montre que ce que le doseur remonte. Elle ne peut pas savoir si le liquide est bien arrivé dans l’aquarium : vérifiez donc vos récipients et testez votre eau comme d’habitude.
+
+Dans les réglages de la tuile, vous pouvez ordonner les têtes et en masquer certaines.
 
 ## Prise {#outlet}
 
-C’est un interrupteur à trois positions pour une prise Apex : **Auto**, **Off** et **On**. Vous choisissez la prise qu’il commande.
+C’est un interrupteur à trois positions pour une prise, comme une prise Apex : **Auto**, **Off** et **On**. Vous choisissez la prise qu’il commande.
 
 - **Auto** rend la prise à ce qui la pilote normalement. Ce peut être un programme, une règle ou le contrôleur auquel elle appartient.
 - **Off** et **On** sont des forçages manuels. Ils restent en place jusqu’à ce que vous les changiez.

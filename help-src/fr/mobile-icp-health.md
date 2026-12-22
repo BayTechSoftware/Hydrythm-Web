@@ -2,7 +2,7 @@
 title: Rapports ICP et de santé
 description: Importez le PDF d’un test ICP ou faites-le envoyer par votre laboratoire, lisez le score, suivez chaque élément dans le temps et lancez un rapport de santé.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Touchez **Approuver** pour le faire entrer, ou **Refuser** pour le supprimer san
 
 ### Laboratoires de confiance et ce que voient les laboratoires {#trusted-labs}
 
-**Paramètres → Cora Assistant → Laboratoires de confiance** liste chaque laboratoire auquel vous avez fait confiance. La liste apparaît dès que vous avez fait confiance à au moins un laboratoire. **Révoquer** retire un laboratoire, et son prochain résultat demandera à nouveau votre approbation.
+**Paramètres → Partage des données → Laboratoires de confiance** liste chaque laboratoire auquel vous avez fait confiance. La liste apparaît dès que vous avez fait confiance à au moins un laboratoire. **Révoquer** retire un laboratoire, et son prochain résultat demandera à nouveau votre approbation.
 
 **Partager l’analyse de Cora avec les laboratoires**, sur le même écran, décide de ce que voit un laboratoire après vous avoir envoyé un résultat. Activé, il peut voir les scores et l’analyse écrite de Cora. Désactivé, il voit seulement que le résultat a été livré. C’est désactivé jusqu’à ce que vous l’activiez. Le même interrupteur apparaît aussi sur un rapport envoyé par un laboratoire.
 
@@ -136,4 +136,4 @@ En plus de la limite de votre forfait, Cora accepte jusqu’à 10 imports ICP pa
 
 L’écran Intelligence sépare les deux sortes. Les résultats de laboratoire sont sous **RAPPORTS ICP** et les bilans générés sous **RAPPORTS DE SANTÉ**. Chaque liste affiche les plus récents en premier, avec leur score. Touchez-en un pour le rouvrir en entier.
 
-Vous pouvez aussi y accéder depuis **Paramètres** : ouvrez un aquarium, puis **Rapports ICP** ou **Rapports de santé**.
+Les deux listes sont dans l’onglet **Intelligence**. Choisissez l’aquarium en haut.

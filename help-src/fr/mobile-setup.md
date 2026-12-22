@@ -2,7 +2,7 @@
 title: Configurer Cora Mobile
 description: Installez Cora Mobile, créez votre compte, ajoutez votre premier aquarium et affichez vos premières mesures à l’écran, étape par étape.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -88,13 +88,13 @@ Deux choses se passent la première fois que vous ouvrez le tableau de bord.
 
 ## Connecter votre équipement {#connect-your-equipment}
 
-Allez dans l’onglet **Appareils**, touchez **Ajouter un appareil** et choisissez la marque. Cora fonctionne avec le matériel que vous avez déjà. [Connecter votre équipement](/help/mobile-connections) liste ce qui est pris en charge et ce dont chaque appareil a besoin.
+Allez dans l’onglet **Appareils**, touchez **+** (**Ajouter un appareil**) et choisissez la marque. Cora fonctionne avec le matériel que vous avez déjà. [Connecter votre équipement](/help/mobile-connections) liste ce qui est pris en charge et ce dont chaque appareil a besoin.
 
 Vous pouvez passer cette étape et y revenir plus tard. Un aquarium fonctionne très bien sans appareil. Vous notez simplement les mesures à la main.
 
 ## Noter vos premières mesures {#log-your-first-readings}
 
-Certains paramètres ne viennent que d’un kit de test. Faites défiler le tableau de bord et touchez **Enregistrer les paramètres**, dans la rangée de boutons sous les widgets.
+Certains paramètres ne viennent que d’un kit de test. Sur le tableau de bord, touchez **Noter un test**, sous le nom de l’aquarium.
 
 ![Le formulaire Enregistrer les paramètres dans Cora Mobile](img/mobile-logparams.webp "Choisissez la date et l’heure, puis saisissez les résultats des kits de test sous Essentiel, Éléments et Nutriments.")
 
@@ -102,7 +102,7 @@ Cora enregistre chaque mesure avec sa source et son heure. C’est ainsi qu’il
 
 ### La carte du premier test {#the-first-test-card}
 
-Un aquarium sans mesure et sans équipement associé affiche une carte sous les widgets, juste au-dessus de **Enregistrer les paramètres**. Elle indique **Enregistrez votre premier test d’eau**. Une seule mesure suffit pour que Reef Buddy, les alertes et les analyses commencent à fonctionner. Touchez la carte et choisissez l’une de ces options.
+Un aquarium sans mesure et sans équipement associé affiche une carte sous les quatre boutons du tableau de bord. Elle indique **Enregistrez votre premier test d’eau**. Une seule mesure suffit pour que Reef Buddy, les alertes et les analyses commencent à fonctionner. Touchez la carte et choisissez l’une de ces options.
 
 
 - **Enregistrer les résultats maintenant** ouvre le formulaire **Enregistrer les paramètres**.
@@ -116,6 +116,6 @@ Si un aquarium n’a toujours aucune mesure trois jours après sa création, Cor
 
 ## À quoi ressemble une bonne configuration {#what-good-looks-like}
 
-Vous êtes prêt quand le tableau de bord affiche le nom de votre aquarium en haut et quelques widgets avec des chiffres. Une carte **Reef Buddy** suit une fois que le premier briefing a tourné pendant la nuit.
+Vous êtes prêt quand le tableau de bord affiche le nom de votre aquarium en haut et quelques widgets avec des chiffres. Une ligne **Reef Buddy** apparaît sous **Aujourd’hui** une fois que le premier briefing a tourné pendant la nuit.
 
 Ensuite, consultez [Se repérer dans Cora Mobile](/help/mobile-tour). Pour ajouter un deuxième aquarium, voir [Gérer vos aquariums](/help/mobile-tanks).

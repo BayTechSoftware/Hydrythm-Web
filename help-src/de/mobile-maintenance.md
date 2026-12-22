@@ -2,7 +2,7 @@
 title: Wartung
 description: Wiederkehrende Aufgaben wie Abschäumer reinigen oder Filtersocken wechseln hinzufügen, erinnert werden, wenn sie fällig sind, und sie als erledigt markieren oder verschieben.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Die Wartung hält die Aufgaben fest, die dein Becken regelmäßig braucht, mit einer Erinnerung für jede.
 
-Tippe in der Reihe von Tasten unter dem Dashboard auf **Wartung**. Du findest sie auch unter Einstellungen → dein Becken → **Wartung**.
+Tippe in den Tasten oben auf dem Dashboard auf **Wartung**. Du findest sie auch unter **Mehr für dieses Becken**.
 
 ![Die Wartungsliste](img/mobile-maintenance.webp "Erfüllung, Zahl der überfälligen Aufgaben und jede Aufgabe mit ihrer letzten Erledigung und ihrem nächsten Fälligkeitsdatum.")
 

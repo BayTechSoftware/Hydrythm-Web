@@ -2,14 +2,14 @@
 title: Einen Wasserwert genauer ansehen
 description: Tippe auf ein Widget, um den ganzen Verlauf eines Wasserwerts zu sehen, Quellen zu vergleichen, einen falschen Messwert auszuschließen und Sondenpflege festzuhalten.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Ein Widget zeigt dir eine Zahl. Tippe darauf, um die Geschichte hinter dieser Zahl zu sehen.
 
-Es gibt zwei Wege hinein. Tippe auf ein Widget auf dem Dashboard, oder tippe in der Reihe von Tasten unter den Widgets auf **Werteverlauf** und wähl einen Wasserwert. **Werteverlauf** listet jeden Wasserwert mit Daten auf, auch einen ohne Widget auf dem Dashboard.
+Es gibt zwei Wege hinein. Tippe auf ein Widget auf dem Dashboard, oder tippe unter **Mehr für dieses Becken → Aufzeichnungen** auf **Verlauf** und wähl einen Wasserwert. **Verlauf** listet jeden Wasserwert mit Daten auf, auch einen ohne Widget auf dem Dashboard.
 
 ## Was du bekommst {#what-you-get}
 
@@ -81,7 +81,7 @@ Tippe auf **Sondenpflege erfassen** (das Sensorsymbol in der oberen Leiste) und 
 
 ## Einen Messwert von Hand eintragen {#logging-a-reading-by-hand}
 
-Messwerte trägst du auf dem Dashboard ein, nicht auf diesem Bildschirm. Tippe unter den Widgets auf **Wasserwerte protokollieren** und gib ein, was dein Testkit anzeigt. Die Liste ist gruppiert, und die Gruppe **Spurenelemente** umfasst Jod, Eisen und Kupfer in µg/L und Kalium in mg/L. Von Hand eingetragene Messwerte zählen genauso viel wie alle anderen. Sie bekommen ihre eigene Quelle und Zeit, erscheinen im Diagramm und fließen in Reef Buddy ein. Mit ihnen prüft Cora auch deine Ausrüstung. Soll das Ergebnis eines Testkits als eigener Parameter getrennt von dem einer Sonde angezeigt werden, wähl es unter **Tests und Laborergebnisse** in der [Parameterzuordnung](/help/mobile-probes#tests-and-lab-results) aus.
+Messwerte trägst du auf dem Dashboard ein, nicht auf diesem Bildschirm. Tippe unter dem Beckennamen auf **Test eintragen** und gib ein, was dein Testkit anzeigt. Die Liste ist gruppiert, und die Gruppe **Spurenelemente** umfasst Jod, Eisen und Kupfer in µg/L und Kalium in mg/L. Von Hand eingetragene Messwerte zählen genauso viel wie alle anderen. Sie bekommen ihre eigene Quelle und Zeit, erscheinen im Diagramm und fließen in Reef Buddy ein. Mit ihnen prüft Cora auch deine Ausrüstung. Soll das Ergebnis eines Testkits als eigener Parameter getrennt von dem einer Sonde angezeigt werden, wähl es unter **Tests und Laborergebnisse** in der [Parameterzuordnung](/help/mobile-probes#tests-and-lab-results) aus.
 
 :::note Cora prüft seltsam aussehende Eingaben nach
 Liegt ein Wert weit weg von dem, wo das Becken bisher war, bittet Cora dich vor dem Speichern um Bestätigung. Das fängt ein Komma an der falschen Stelle ab oder einen Messwert, der beim falschen Wasserwert eingetragen wurde. Bestätigst du, wird der Messwert wie gewohnt gespeichert.

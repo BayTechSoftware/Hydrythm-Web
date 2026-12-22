@@ -2,7 +2,7 @@
 title: Reef Buddy and reports
 description: The morning Reef Buddy briefing on Cora Max, giving feedback on insights, recording probe care, ICP results, health reports and history charts.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Each day at your **Briefing time**, once today's briefing is ready, Reef Buddy a
 
 To read it again, tap the **Reef Buddy** icon in the top bar. A dot on the icon means you haven't opened today's briefing yet. The full Reef Buddy screen is in the tank menu. On the overlay, **See all details** opens the full Reef Buddy page.
 
-Set the time and the read-aloud switch in **Settings → Cora Max Settings → REEF BUDDY**. The **Briefing time** is the same on every device on your account.
+Set the time and the read-aloud switch in two places. The read-aloud switch, **Reef Buddy briefing**, is under **Settings → This screen → Sound and voice**. **Briefing time** is under **Settings → Alerts and briefing**, and it is the same on every device on your account.
 
 ## Reef Buddy
 

@@ -1,25 +1,25 @@
 ---
-title: Actividad y línea de tiempo
+title: Registro de actividad y línea de tiempo
 description: Ve cada cambio enviado a tus equipos, quién o qué lo pidió y si funcionó, y lee la línea de tiempo del acuario alrededor de una fecha.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 31
 group: Records
 twin: max-activity
 ---
 
-Actividad muestra cada intento de cambiar algo en tus equipos: encender o apagar tomas, ciclos de alimentación, dosis y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron.
+El Registro de actividad muestra los intentos de cambiar algo en tus equipos: tomas que se encienden o apagan, ciclos de alimentación, dosis, ajustes de bombas y luces, horarios, planes de dosificación y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron. Si hay un valor, un cabezal o un puerto, la fila lo muestra.
 
 
-Ve a **Ajustes → Actividad**. Elige qué mostrar con las etiquetas de arriba: **Todo**, **Casa** o uno de tus acuarios (mira [Todo, Casa y acuarios](#scopes)).
+Ve a **Ajustes** y toca el mosaico **Registro de actividad**, o abre el panel y toca **Registro de actividad** en **Más para este acuario → Control**. Desde el panel se abre en ese acuario. Elige qué mostrar con las etiquetas de arriba: **Todo**, **Casa** o uno de tus acuarios (mira [Todo, Casa y acuarios](#scopes)).
 
 Un relleno temporizado de un ReefATO+ aparece como **Relleno temporizado**. Si Cora Max no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manual, el detalle de la fila lo dice y te pide abrir Apex Fusion y poner el cabezal otra vez en Auto.
 
-![Actividad en Cora Mobile](img/mobile-activity.webp "La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.")
+![El Registro de actividad en Cora Mobile](img/mobile-activity.webp "La leyenda de resultados arriba y después cada acción con su resultado, su origen y su ruta.")
 
 ## Todo, Casa y acuarios {#scopes}
 
-Para ver qué hizo una escena o una automatización, abre **Ajustes → Actividad** y toca **Casa** (o **Todo**).
+Para ver qué hizo una escena o una automatización, abre el **Registro de actividad** y toca **Casa** (o **Todo**).
 
 - **Una etiqueta de acuario** lista lo que pasó en ese acuario.
 - **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena**.
@@ -27,6 +27,12 @@ Para ver qué hizo una escena o una automatización, abre **Ajustes → Activida
 
 Sin ningún acuario, Casa es la única lista y las etiquetas no se muestran.
 
+
+## Cambios hechos fuera de Cora {#outside-changes}
+
+Algunos equipos también se pueden conmutar en el propio dispositivo o en la app de su fabricante. En las tomas de Neptune Apex y en las bombas ReefRun de Red Sea, Cora también lo registra, como **Cambiado en el dispositivo**. Una toma del Apex cuenta cuando se pone a mano en encendido o apagado. Lo que hace el programa del Apex en Auto no se registra.
+
+Solo se registran el encendido y el apagado, no las velocidades ni los modos. Cora ve el cambio en su siguiente lectura, así que la hora de la fila puede llegar unos minutos tarde. Las bombas Jecod también se registran. Se leen con menos frecuencia, cada 30 minutos si no lo cambias, así que su fila puede llegar con ese retraso. No se registra nada si el cambio se hizo mientras Cora no estaba leyendo el dispositivo, por ejemplo mientras el Cora Max estaba apagado. Cuando Cora no puede saber quién lo conmutó, no pone la fila.
 
 ## Qué significan los resultados {#outcomes}
 
@@ -56,6 +62,7 @@ Cada fila indica su origen:
 | **Cora Assistant** | Le pediste a Cora Assistant que lo hiciera en un chat |
 | **Regla de automatización** | Lo hizo una [automatización o escena](/help/mobile-automation). Una ejecución de escena o de automatización aparece como una sola fila **Escena**, *Escena ejecutada*, con su nombre |
 | **Enviado desde Cora Cloud** | Llegó desde tu cuenta a través de Cora Cloud |
+| **Cambiado en el dispositivo** | Conmutado fuera de Cora. Mira [Cambios hechos fuera de Cora](#outside-changes) |
 | **Origen desconocido** | Se registró antes de que Cora pudiera saber de dónde venía |
 
 ## Por dónde llegó {#route}
@@ -72,11 +79,11 @@ Si tienes más de un Cora Max, la fila también indica cuál ejecutó la solicit
 
 ## La línea de tiempo del acuario {#tank-timeline}
 
-Actividad trata de los equipos. La línea de tiempo del acuario, llamada **Historia del acuario** en pantalla, trata del acuario. Ordena por fecha las entradas del diario, el mantenimiento, los cambios de fauna, las pruebas de agua y las alertas, con hitos por el camino.
+El Registro de actividad trata de los equipos. La línea de tiempo del acuario, llamada **Historia del acuario** en pantalla, trata del acuario. Ordena por fecha las entradas del diario, el mantenimiento, los cambios de fauna, las pruebas de agua y las alertas, con hitos por el camino.
 
 Para abrirla, ve al [diario](/help/mobile-journal) y toca el icono **Línea de tiempo del acuario** de arriba. Usa las etiquetas de arriba para mostrar solo **Diario**, **Mantenimiento**, **Fauna**, **Pruebas de agua** o **Alertas**, o **Todos**. **Cargar historia anterior** va más atrás. Desde aquí también puedes añadir una **Nueva entrada** o dictarla.
 
-Usa Actividad cuando quieras saber *"¿qué hizo algo?"*. Usa la línea de tiempo cuando quieras saber *"¿qué estaba pasando por estas fechas?"*.
+Usa el Registro de actividad cuando quieras saber *"¿qué hizo algo?"*. Usa la línea de tiempo cuando quieras saber *"¿qué estaba pasando por estas fechas?"*.
 
 :::note Usa la línea de tiempo con el diario
 La línea de tiempo reúne lo que registró Cora. El diario guarda lo que hiciste tú y por qué. Léelos juntos para ver qué causó qué alrededor de una fecha.

@@ -2,7 +2,7 @@
 title: Glossar
 description: Was Cora mit Becken, Quelle, Widget, Schwellenwert, Primäres Cora Max, Fütterungsmodus, Szene und den anderen Begriffen in Cora Mobile und am Cora Max meint.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -73,12 +73,12 @@ Eine Pumpe einer Neptune DŌS-Dosierpumpe. Du kannst jedem Kopf eine Aufgabe geb
 
 ## Entferntes Becken {#removed-tank}
 
-Ein Becken, das du entfernt hast. Seine Daten bleiben erhalten, und du kannst es unter **Einstellungen → Entfernte Becken** zurückholen. Siehe [Deine Becken verwalten](/help/mobile-tanks). Es wird nie angezeigt, sendet keine Warnungen oder Erinnerungen, und seine Automationen stoppen.
+Ein Becken, das du entfernt hast. Seine Daten bleiben erhalten, und du kannst es unter **Einstellungen → Becken verwalten → Entfernte Becken** zurückholen. Siehe [Deine Becken verwalten](/help/mobile-tanks). Es wird nie angezeigt, sendet keine Warnungen oder Erinnerungen, und seine Automationen stoppen.
 
 
 ## Fütterungsmodus {#feed-mode}
 
-Eine Pause zum Füttern. Bei einem Neptune Apex startet **Füttern** einen der Fütterungszyklen **A** bis **D**, die auf dem Apex programmiert sind, und der Apex entscheidet, was pausiert und wann es zurückkommt. Eine Jecod-Pumpe kann auf ihrer eigenen Seite für die Fütterung pausieren. Manche Jecod-Pumpen können die Pause nicht von selbst beenden: Lass die Seite der Pumpe auf dem Handy offen, bis die Pause endet, sonst bleibt die Pumpe stehen. Siehe [Steckdosen und Steuerung](/help/max-controls) und [Deine Ausrüstung steuern](/help/mobile-device-control).
+Eine Pause zum Füttern. **Füttern** öffnet deine Szenen, die als **Fütterung starten** und **Fütterung beenden** verknüpft sind, und bei einem Becken mit Neptune Apex die Fütterungszyklen **A** bis **D**, die auf dem Apex programmiert sind. Bei diesen entscheidet der Apex, was pausiert und wann es zurückkommt. Eine Jecod-Pumpe kann auf ihrer eigenen Seite für die Fütterung pausieren. Manche Jecod-Pumpen können die Pause nicht von selbst beenden: Lass die Seite der Pumpe auf dem Handy offen, bis die Pause endet, sonst bleibt die Pumpe stehen. Siehe [Steckdosen und Steuerung](/help/max-controls) und [Deine Ausrüstung steuern](/help/mobile-device-control).
 
 ## Fütterungsroutine {#feeding-routine}
 
@@ -212,4 +212,4 @@ Eine Kachel auf einem Dashboard, die eine Sache zeigt, etwa einen Wert, eine Anz
 
 ## Wiederherstellungs-PIN {#recovery-pin}
 
-Eine sechsstellige Zahl, die Cora Max am Ende der Einrichtung zeigt. Nur mit ihr kommst du auf diesem Cora Max in die Wiederherstellung. Du findest sie auch bei den Details des Cora Max in Cora Mobile. Siehe [Updates und Wiederherstellung](/help/max-updates).
+Eine sechsstellige Zahl, die Cora Max am Ende der Einrichtung zeigt. Sie öffnet die Wiederherstellung auf diesem Cora Max, und Cora Max fragt vor einem Werksreset oder neuen Koppeln danach. Du findest sie auch bei den Details des Cora Max in Cora Mobile. Siehe [Updates und Wiederherstellung](/help/max-updates).

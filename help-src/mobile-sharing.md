@@ -2,7 +2,7 @@
 title: Sharing your tank
 description: Share a picture of your tank's readings to social media or a friend with a tank snapshot card.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora can make a **tank snapshot**: one picture of your tank's current parameters
 
 ## Creating one {#creating-one}
 
-Tap the share icon in the tank header on the dashboard. You can also tap the camera icon at the top of a Health Report. **Tank Snapshot** opens with a preview of the card, and nothing is sent until you choose where it goes.
+Tap **Share snapshot** under **More for this tank → Tank** on the dashboard. You can also tap the camera icon at the top of a Health Report. **Tank Snapshot** opens with a preview of the card, and nothing is sent until you choose where it goes.
 
 ![The tank snapshot sheet](img/mobile-sharing.webp "Choose which metrics appear, and the shape of the card.")
 

@@ -2,7 +2,7 @@
 title: Rozmowa z Corą
 description: Korzystaj z głosu i „Hey Cora” na Cora Max, sprawdź, co można zrobić głosem, jak działa udostępnianie danych AI i limit miesięczny oraz co robić, gdy Cora nie odpowiada.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 14
 group: Intelligence
 twin: mobile-assistant
@@ -25,9 +25,9 @@ Albo dotknij ikony **Cora Assistant** na górnym pasku. Cora od razu zaczyna sł
 
 ## Ustawienia dźwięku i słowa aktywującego {#sound-and-wake-word-settings}
 
-![Przełączniki Dźwięk alertu, Alerty głosowe i Słowo aktywujące w Ustawieniach Cora Max, z przełącznikiem podsumowania Reef Buddy pod nimi](img/max-voice.webp "Dźwięk alertu, Alerty głosowe i Słowo aktywujące, a pod nimi Reef Buddy.")
+![Przełączniki Dźwięk alertu, Alerty głosowe i Słowo aktywujące na Cora Max, z przełącznikiem podsumowania Reef Buddy pod nimi](img/max-voice.webp "Dźwięk alertu, Alerty głosowe i Słowo aktywujące, a pod nimi Reef Buddy.")
 
-Są w **Ustawienia → Ustawienia Cora Max → DŹWIĘK I GŁOS** i dotyczą tylko tego ekranu.
+Są w **Ustawienia → Ten ekran → Dźwięk i głos** i dotyczą tylko tego ekranu.
 
 - **Słowo aktywujące** włącza albo wyłącza nasłuchiwanie w tle. Gdy jest wyłączone, dotknięcie ikony **Cora Assistant** nadal działa, więc użyj tego, jeśli wolisz, żeby ekran nie nasłuchiwał przez cały czas.
 - **Głośnik** wybiera, skąd wychodzi dźwięk: **Wewnętrzny**, **3.5 mm** albo **BT** (Bluetooth). Do głosu wbudowany głośnik jest najsłabszy z tych trzech. **BT** otwiera **Sparuj głośnik Bluetooth**, gdzie przełączasz głośnik w tryb parowania i wybierasz go z listy.
@@ -39,6 +39,8 @@ Jeśli masz w domu więcej niż jeden Cora Max, na frazę aktywującą odpowiada
 Zmienisz je w **Ustawienia → Cora Assistant** na dowolnym Cora Max albo w Cora Mobile. Dotyczy całego domu.
 
 Frazy „Hey Cora” nasłuchuje tylko **Urządzenie odpowiadające**. Pozostałe ekrany Cora Max nie nasłuchują, dopóki jest ono online. Jeśli przejdzie w tryb offline albo nie było widziane dłużej niż 15 minut, nasłuchiwanie przejmuje inny Cora Max i przestaje, gdy tamto wróci. Przełączenie trwa około minuty, więc jeśli tuż po nim nikt nie odpowie na „Hey Cora”, powiedz to jeszcze raz albo dotknij ikony **Cora Assistant**.
+
+Jeśli Urządzenie odpowiadające jest online, ale przestaje nasłuchiwać, żaden inny ekran go nie zastąpi. Po 15 minutach dostajesz alert. Uruchom ten Cora Max ponownie albo wybierz inny. Więcej w [Alertach i progach](/help/mobile-alerts#not-listening).
 
 ## O co możesz pytać
 
@@ -88,7 +90,7 @@ Zanim cokolwiek dotrze do sprzętu, Cora pyta Cię o zgodę. Mówi dokładnie, c
 
 Jeśli to, co mówisz, może znaczyć więcej niż jedno (masz dwie grzałki, a mówisz „grzałka”), Cora zapyta, o którą chodzi, zamiast zgadywać.
 
-Wszystko, co Cora robi ze sprzętem, pojawia się na ekranie z wynikiem i jest zapisywane w [Aktywności](/help/max-activity).
+Wszystko, co Cora robi ze sprzętem, pojawia się na ekranie z wynikiem i jest zapisywane w [Dzienniku aktywności](/help/max-activity).
 
 :::warning Potwierdzenie to Twoja decyzja
 Potwierdzenie jest po to, żeby nic Cię nie zaskoczyło. Przeczytaj je albo wysłuchaj, zanim się zgodzisz, zwłaszcza gdy chodzi o wyłączenie sprzętu podtrzymującego życie albo o dozowanie.
@@ -114,11 +116,11 @@ Gdy [Blokada rodzicielska](/help/max-settings#child-lock) zablokowała ekran, Co
 
 ## Gdy Cora źle słyszy
 
-Słownictwo akwarystyczne jest trudne, a nazwy sprzętu jeszcze trudniejsze. Jeśli Cora ciągle źle słyszy nazwę urządzenia, nadaj mu bardziej wyrazistą nazwę. Przejdź do **Ustawienia → Urządzenia**, dotknij ołówka obok urządzenia (albo **Zmień nazwę** na jego stronie) i wpisz krótką, codzienną nazwę. Nowa nazwa pojawi się też w telefonie.
+Słownictwo akwarystyczne jest trudne, a nazwy sprzętu jeszcze trudniejsze. Jeśli Cora ciągle źle słyszy nazwę urządzenia, nadaj mu bardziej wyrazistą nazwę. Przejdź do **Ustawienia → Urządzenia**, dotknij urządzenia, a potem **Zmień nazwę** (na jego własnej stronie jest ona w menu z trzema kropkami), i wpisz krótką, codzienną nazwę. Nowa nazwa pojawi się też w telefonie.
 
 ## Gdy Cora nie odpowiada
 
-- Sprawdź, czy **Słowo aktywujące** jest włączone (**Ustawienia → Ustawienia Cora Max → DŹWIĘK I GŁOS**), czy ten Cora Max jest Twoim **Urządzeniem odpowiadającym** (zobacz wyżej) i czy głośność jest podkręcona.
+- Sprawdź, czy **Słowo aktywujące** jest włączone (**Ustawienia → Ten ekran → Dźwięk i głos**), czy ten Cora Max jest Twoim **Urządzeniem odpowiadającym** (zobacz wyżej) i czy głośność jest podkręcona.
 - Głośny sump albo filtr tuż obok Cora Max może zagłuszać frazę aktywującą. Przestaw go albo mów trochę bliżej.
 
 Jeśli Cora Max zamiast słuchać pokazuje komunikat:

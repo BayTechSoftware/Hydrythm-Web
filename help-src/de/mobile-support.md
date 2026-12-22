@@ -2,7 +2,7 @@
 title: Ein Problem melden
 description: Einen Fehler melden oder Feedback aus Cora Mobile heraus schicken, sehen, was mitgeschickt wird, Absturzberichte einschalten oder dem Support schreiben.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Siehst du dir über einen geteilten Link das Becken von jemand anderem an, kanns
 
 ## Automatische Absturzberichte
 
-**Absturzberichte senden**, unter **Hilfe & Support** unter der Zeile zum Melden, erledigt dieselbe Aufgabe, ohne dass du merken musst, dass etwas kaputt ist, und es aufschreibst. Stürzt Cora Mobile ab oder lädt ein Bildschirm nicht, schickt es die technischen Details. Beckendaten, Fotos oder Kontodaten sind nicht dabei. Siehe [Cora Mobile-Einstellungen](/help/mobile-settings#getting-help).
+**Absturzberichte senden**, in den Einstellungen unter **Datenschutz und Daten**, erledigt dieselbe Aufgabe, ohne dass du merken musst, dass etwas kaputt ist, und es aufschreibst. Stürzt Cora Mobile ab oder lädt ein Bildschirm nicht, schickt es die technischen Details. Beckendaten, Fotos oder Kontodaten sind nicht dabei. Siehe [Cora Mobile-Einstellungen](/help/mobile-settings#your-data-and-privacy).
 
 ## Dem Support schreiben
 

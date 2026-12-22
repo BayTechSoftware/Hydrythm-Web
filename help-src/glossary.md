@@ -2,7 +2,7 @@
 title: Glossary
 description: What Cora means by tank, source, widget, threshold, Primary Cora Max, feed mode, scene and the other words you'll see in Cora Mobile and on Cora Max.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -89,7 +89,7 @@ One delivery of liquid from a DŌS head or another dosing pump, using the produc
 
 ## Feed mode
 
-A pause for feeding. On a Neptune Apex, **Feed** starts one of the feed cycles, **A** to **D**, programmed on the Apex, and the Apex decides what pauses and when it comes back. A Jecod pump can pause for feeding from its own page. Some Jecod pumps can't end the pause by themselves: keep the pump's page open on your phone until the pause ends, or the pump stays stopped. See [Outlets and controls](/help/max-controls) and [Controlling your equipment](/help/mobile-device-control).
+A pause for feeding. **Feed** opens your scenes linked as **Feed start** and **Feed stop**, and, on a tank with a Neptune Apex, the feed cycles **A** to **D** programmed on the Apex. For those, the Apex decides what pauses and when it comes back. A Jecod pump can pause for feeding from its own page. Some Jecod pumps can't end the pause by themselves: keep the pump's page open on your phone until the pause ends, or the pump stays stopped. See [Outlets and controls](/help/max-controls) and [Controlling your equipment](/help/mobile-device-control).
 
 ## Feeding routine
 
@@ -144,7 +144,7 @@ The Cora Max that reads a tank's equipment on your network for you. Set it to on
 
 ## Recovery PIN
 
-A six-digit number Cora Max shows at the end of setup. It's the only way into recovery on that Cora Max. You can also find it with the Cora Max's details in Cora Mobile. See [Updates and recovery](/help/max-updates).
+A six-digit number Cora Max shows at the end of setup. It opens recovery on that Cora Max, and Cora Max asks for it before a factory reset or a re-pair. You can also find it with the Cora Max's details in Cora Mobile. See [Updates and recovery](/help/max-updates).
 
 ## Red Sea ReefBeat
 
@@ -160,7 +160,7 @@ The Cora Max screen that shows all your tanks side by side. On screen it's calle
 
 ## Removed tank
 
-A tank you removed. Its data is kept, and you can bring it back from **Settings → Removed tanks**. See [Managing your tanks](/help/mobile-tanks). It is never shown, sends no alerts or reminders, and its automations stop.
+A tank you removed. Its data is kept, and you can bring it back from **Settings → Manage tanks → Removed tanks**. See [Managing your tanks](/help/mobile-tanks). It is never shown, sends no alerts or reminders, and its automations stop.
 
 
 ## Saved design

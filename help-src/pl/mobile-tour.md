@@ -1,16 +1,16 @@
 ---
 title: Jak poruszać się po Cora Mobile
-description: Przegląd pięciu zakładek Cora Mobile, czyli Panel, Urządzenia, Asystent, Inteligencja i Ustawienia, a także nagłówka akwarium, dzwonka i przycisku dziennika.
+description: Przegląd pięciu zakładek Cora Mobile, czyli Panel, Urządzenia, Wiedza, Asystent i Inteligencja, a także nagłówka, dzwonka, Ustawień i dziennika.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: max-tour
 ---
 
-Cora Mobile ma na dole pięć zakładek: **Panel**, **Urządzenia**, **Asystent**, **Inteligencja** i **Ustawienia**. Prawie wszystko, co robisz, dzieje się w jednej z nich.
+Cora Mobile ma na dole pięć zakładek: **Panel**, **Urządzenia**, **Wiedza**, **Asystent** i **Inteligencja**. Prawie wszystko, co robisz, dzieje się w jednej z nich. **Ustawienia** to koło zębate w prawym górnym rogu każdej zakładki, obok dzwonka.
 
-![Pięć zakładek Cora Mobile](img/mobile-tabs.webp "Panel, Urządzenia, Asystent, Inteligencja, Ustawienia.")
+![Pięć zakładek Cora Mobile](img/mobile-tabs.webp "Panel, Urządzenia, Wiedza, Asystent, Inteligencja.")
 
 ## Panel {#dashboard}
 
@@ -18,15 +18,11 @@ To główny ekran Cora Mobile. Pokazuje odczyty na żywo z jednego akwarium.
 
 Jeśli masz więcej niż jedno akwarium, przesuwaj palcem w lewo albo w prawo, żeby się między nimi przełączać. Kropki na górze pokazują, na którym jesteś. Zobacz [Zarządzanie akwariami](/help/mobile-tanks).
 
-W nagłówku akwarium jest nazwa akwarium (dotknij jej, żeby ją zmienić) i rząd ikon:
+Na górze jest nazwa akwarium. Dotknij jej, żeby przełączyć akwarium, **Zmień nazwę** albo otworzyć **Edytuj akwarium**. Pod nią są cztery przyciski: **Zapisz test**, **Karmienie**, **Konserwacja** i **Zapytaj Corę**.
 
-- **Karmienie** otwiera **Tryb karmienia**, w którym uruchamiasz jeden z cykli karmienia Neptune Apex. Widać go tylko przy akwarium z Apex. Zobacz [Nagłówek akwarium](/help/mobile-dashboard#the-tank-header).
-- Ikona gazety otwiera najnowsze podsumowanie **Reef Buddy**.
-- Ikona udostępniania tworzy zdjęcie akwarium do wysłania. Zobacz [Udostępnianie akwarium](/help/mobile-sharing).
-- Linijka otwiera **Jednostki**, które ustalają, jak to akwarium pokazuje odczyty.
-- Ołówek otwiera [profil akwarium](/help/mobile-tank-profile).
+Niżej są Twoje sekcje: **Dziś** (alerty, zadania na dziś i Reef Buddy), **Parametry** (Twoje widżety) i **Więcej dla tego akwarium**. **Edytuj panel** obok **Parametry** zmienia kafelki i kolejność sekcji.
 
-Tuż pod widżetami jest **Edytuj panel**, do zmiany samego panelu. Pod nim rząd przycisków ma **Zapisz parametry**, **Historia parametrów** i **Karmienie**, a dalej skróty do dziennika, alertów, konserwacji i obsady akwarium.
+**Więcej dla tego akwarium** prowadzi do wszystkiego innego: **Sterowanie** (**Sceny**, **Automatyzacje**, **Dziennik aktywności**), **Opieka** (**Konserwacja**, **Dziennik karmienia**, **Obsada**), **Zapisy** i **Akwarium**. Możesz przesunąć tę sekcję, ale nie możesz jej wyłączyć.
 
 Więcej znajdziesz w [Jak czytać panel](/help/mobile-dashboard).
 
@@ -42,6 +38,11 @@ Pytaj Corę o akwarium zwykłym językiem, pisząc albo mówiąc. Cora widzi Two
 
 Więcej w [Pytaniach do Cory](/help/mobile-assistant).
 
+## Wiedza {#knowledge}
+
+Materiały, z których korzystasz, prowadząc akwarium. **Biblioteka suplementów** przechowuje stężenia tego, co dozujesz, a korzystają z nich zarówno kalkulator dawek, jak i Asystent. Więcej w [Dozowaniu](/help/mobile-dosing).
+
+
 ## Inteligencja {#intelligence}
 
 Tu są Twoje wyniki z laboratorium i raporty zdrowia. Prześlij test ICP, a Cora go odczyta, będzie śledzić każdy pierwiastek w czasie i powie, co się zmieniło od ostatniego razu. Raport zdrowia to pełne sprawdzenie całego systemu, które uruchamiasz, kiedy chcesz.
@@ -50,18 +51,20 @@ Więcej w [ICP i raportach zdrowia](/help/mobile-icp-health).
 
 ## Ustawienia {#settings}
 
-Tu zarządzasz kontem, akwariami, produktami do dozowania, Cora Assistant, powiadomieniami, automatyzacjami i planem. Dotknij akwarium na liście, żeby otworzyć wszystko, co do niego należy, na przykład progi alertów, **Mapowanie parametrów** i **Jednostki**.
+Dotknij koła zębatego w prawym górnym rogu dowolnej zakładki. Tu zarządzasz kontem, akwariami, Cora Assistant, powiadomieniami i planem, a sceny, automatyzacje i Dziennik aktywności otwierasz z czterech kafelków. Dotknij akwarium na liście, żeby otworzyć wszystko, co do niego należy, na przykład progi alertów, **Mapowanie parametrów** i **Jednostki**.
 
 Więcej w [Ustawieniach Cora Mobile](/help/mobile-settings).
 
 ## Wprowadzenie przy pierwszym uruchomieniu {#the-first-run-tour}
 
-Gdy pierwszy raz otworzysz panel, Cora pokaże po kolei elementy ekranu: widżety, **Edytuj panel**, długie przytrzymanie widżetu, żeby dostroić jego zakres alertu, **Zapisz parametry**, skróty do zapisków oraz zakładki **Urządzenia**, **Asystent** i **Inteligencja**. Robi to tylko raz.
+Gdy pierwszy raz otworzysz panel, Cora pokaże po kolei elementy ekranu: widżety, **Edytuj panel**, długie przytrzymanie widżetu, żeby dostroić jego zakres alertu, **Zapisz test**, **Więcej dla tego akwarium** oraz zakładki **Urządzenia**, **Asystent** i **Inteligencja**. Robi to tylko raz.
 
 Żeby zobaczyć je jeszcze raz, przejdź do **Ustawienia → O aplikacji → Powtórz wskazówki**. Wprowadzenie zacznie się od nowa i przeniesie Cię na panel. Przydaje się po aktualizacji albo gdy dajesz telefon komuś innemu.
 
-## Dwa elementy poza zakładkami {#two-controls-outside-the-tabs}
+## Elementy poza zakładkami {#two-controls-outside-the-tabs}
 
 **Dzwonek** w prawym górnym rogu to historia powiadomień, ze wszystkimi alertami zgłoszonymi przez Corę, od najnowszych. Liczba na nim pokazuje, ile jeszcze nie przeczytano.
+
+**Koło zębate** obok dzwonka otwiera Ustawienia. Strzałka w lewym górnym rogu cofa Cię z powrotem.
 
 **Przycisk dziennika** unosi się w prawym dolnym rogu Panelu. Dotknij go i powiedz, co właśnie zrobiono, na przykład podmianę wody, nowy koral albo zmianę dawki. Gdy skończysz, dotknij przycisku stop, a Cora zapisze to w dzienniku. Zobacz [Dziennik](/help/mobile-journal).

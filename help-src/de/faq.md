@@ -2,7 +2,7 @@
 title: Häufige Fragen
 description: Kurze Antworten dazu, was du brauchst, zu Cora Max, Cora unterwegs, Ausrüstung, Warnungen, Reef Buddy, Sprachen, Abos und deinen Daten.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max und Cora Mobile zeigen weiter die letzten Daten, die sie haben, und arb
 
 ### Kann ich Cora Max in ein neues WLAN oder an einen neuen Router umziehen? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Ja. Verbinde Cora Max unter **Einstellungen → Cora Max-Einstellungen → WLAN** mit dem neuen Netzwerk. Deine Becken, Geräte und dein Konto bleiben gleich. Ausrüstung im alten Netzwerk ist nicht mehr erreichbar, bis sie sich mit dem neuen verbindet. Verbinde also jedes Gerät so neu, wie du es beim ersten Mal hinzugefügt hast. Mehr dazu unter [Cora Max einrichten](/help/max-setup).
+Ja. Verbinde Cora Max unter **Einstellungen → Dieser Bildschirm → WLAN und Updates** mit dem neuen Netzwerk. Deine Becken, Geräte und dein Konto bleiben gleich. Ausrüstung im alten Netzwerk ist nicht mehr erreichbar, bis sie sich mit dem neuen verbindet. Verbinde also jedes Gerät so neu, wie du es beim ersten Mal hinzugefügt hast. Mehr dazu unter [Cora Max einrichten](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ Einen gemeinsamen Zugriff zwischen zwei getrennten Konten gibt es noch nicht. Ei
 
 ### Ich habe aus Versehen ein Becken entfernt. Kann ich es zurückholen? {#can-i-get-a-removed-tank-back}
 
-Ja. Entfernen blendet ein Becken nur aus. Öffne **Einstellungen → Entfernte Becken** und tippe auf **Wiederherstellen**. Seine Messwerte, sein Tagebuch und seine Geräte kommen so zurück, wie sie waren. Wenn ein entferntes Becken noch Warnungen schickt, siehe [Problembehebung](/help/troubleshooting#alerts-from-a-removed-tank).
+Ja. Entfernen blendet ein Becken nur aus. Öffne **Einstellungen → Becken verwalten → Entfernte Becken** und tippe auf **Wiederherstellen**. Seine Messwerte, sein Tagebuch und seine Geräte kommen so zurück, wie sie waren. Wenn ein entferntes Becken noch Warnungen schickt, siehe [Problembehebung](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Ausrüstung
 
@@ -136,7 +136,7 @@ Cora bewertet es nicht: Die Warnung dafür ist aus, es hat keinen Bereich, oder 
 
 ### Kann ich Benachrichtigungen nachts abstellen? {#can-i-stop-notifications-at-night}
 
-Cora Mobile hat keine eigenen Ruhezeiten. Nutze den Fokus oder Nicht stören deines Handys und lass Cora durch, wenn du dringende Warnungen trotzdem bekommen willst. Auf Cora Max dimmt **Nachtdimmung** den Bildschirm nachts, und du kannst **Warnton** unter **TON & SPRACHE** in **Einstellungen → Cora Max-Einstellungen** ausschalten. Mehr dazu unter [Benachrichtigungen](/help/mobile-notifications#quiet-at-night).
+Cora Mobile hat keine eigenen Ruhezeiten. Nutze den Fokus oder Nicht stören deines Handys und lass Cora durch, wenn du dringende Warnungen trotzdem bekommen willst. Auf Cora Max dimmt **Nachtdimmung** den Bildschirm nachts, und du kannst **Warnton** unter **Einstellungen → Dieser Bildschirm → Ton und Sprache** ausschalten. Mehr dazu unter [Benachrichtigungen](/help/mobile-notifications#quiet-at-night).
 
 ### Warum bekam ich bei einem einzelnen seltsamen Messwert keine Warnung? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy ist dein tägliches Briefing, für dich geschrieben, ohne dass du fra
 
 ### Warum kommt mein Briefing nicht mehr, oder warum bekommt mein zweites Becken keins? {#why-did-my-briefing-stop}
 
-Reef Buddy gehört zu den kostenpflichtigen Abos und zur 30-tägigen Testphase. Jedes Abo deckt eine feste Zahl von Becken ab, gezählt in der Reihenfolge unter **Einstellungen → Becken neu anordnen**. An einem Tag, an dem sich nichts geändert hat, bleibt das Briefing still. Mehr dazu unter [Problembehebung](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy gehört zu den kostenpflichtigen Abos und zur 30-tägigen Testphase. Jedes Abo deckt eine feste Zahl von Becken ab, gezählt in der Reihenfolge unter **Einstellungen → Becken verwalten → Becken neu anordnen**. An einem Tag, an dem sich nichts geändert hat, bleibt das Briefing still. Mehr dazu unter [Problembehebung](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### Was kann ich Cora fragen, und was kann Cora tun? {#what-can-i-ask-cora}
 

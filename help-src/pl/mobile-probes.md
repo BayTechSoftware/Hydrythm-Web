@@ -2,7 +2,7 @@
 title: Mapowanie parametrów i sondy
 description: Zobacz odczyty każdego urządzenia na jednej liście, wybierz parametr, jako który się pokazują, i urządzenie, które je zasila, oraz zapisuj kalibrację i czyszczenie sond.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ W **Mapowaniu parametrów** mówisz Corze, jako jaki parametr ma się pokazywać
 
 ![Ustawienia akwarium w Cora Mobile, z Mapowaniem parametrów i Połączonymi partnerami](img/mobile-tank-settings.webp "Ustawienia, potem akwarium: Mapowanie parametrów to drugi wiersz.")
 
-Jest ono między **Edytuj akwarium** a **Progi alertów**. Ołówek na górze panelu otwiera **Edytuj akwarium**, gdzie go nie ma. Trafisz tu też ze stron urządzeń Neptune Apex.
+Jest ono między **Edytuj akwarium** a **Progi alertów**. **Edytuj akwarium**, w menu akwarium na panelu, go nie ma. Trafisz tu też ze stron urządzeń Neptune Apex.
 
 Ekran to jedna lista urządzeń z polem wyszukiwania (**Szukaj parametrów**) nad nią. Wyszukiwanie obejmuje nazwy parametrów, nazwy odczytów, urządzenia i marki. To samo pole wyszukiwania jest w każdym wyborze parametru.
 

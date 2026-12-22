@@ -2,7 +2,7 @@
 title: Alerts on Cora Max
 description: What to do when an alert pops up on Cora Max, how to snooze or dismiss it, change alert thresholds at the wall, and set the alert sound.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ If Snooze or Dismiss shows an error, try once more. If it keeps failing, see [An
 While an alert is snoozed or dismissed, this Cora Max stops popping it up, sounding it and speaking it, and it leaves the top bar. Your phone still gets its notifications, other Cora Max screens still show the alert, it stays in **Notification history**, and your alert settings don't change.
 :::
 
+If your **Answering device** is online but hasn't listened for "Hey Cora" for over 15 minutes, you also get an alert. See [Your answering device stops listening](/help/mobile-alerts#not-listening).
+
 ## Alerts in the top bar
 
 Every active alert also shows up as a small tag in the top bar, big enough to spot from across the room. If there are more than fit, you'll see **+2** (or however many).
@@ -36,7 +38,7 @@ Every active alert also shows up as a small tag in the top bar, big enough to sp
 
 ## The notification inbox
 
-**Settings → Cora Max Settings → Notification history** is the inbox for your whole account. It holds every briefing, alarm and account notice for your system, including the ones this screen didn't raise and anything your phone missed. When a reading goes out of range and comes back, you see both.
+**Settings → Alerts and briefing → Notification history** is the inbox for your whole account. It holds every briefing, alarm and account notice for your system, including the ones this screen didn't raise and anything your phone missed. When a reading goes out of range and comes back, you see both.
 
 ## Editing thresholds {#editing-thresholds}
 
@@ -54,7 +56,7 @@ The threshold sheet has the same switch at the top, next to **Alert on** or **Al
 
 ## Device and supply alerts {#doser-alerts}
 
-Equipment with something that runs out has an **Alert settings** button on its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea ReefDose, ReefATO+ and ReefMat. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, **Missed dose alerts** also tells you when the head misses its scheduled doses.
+Equipment with something that runs out has **Alerts** in the three-dot menu at the top right of its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea ReefDose, ReefATO+ and ReefMat. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, **Missed dose alerts** also tells you when the head misses its scheduled doses.
 
 What each doser alert means is in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ If Cora Max can't confirm that a DŌS head stopped after a manual dose, a red ba
 
 ## Alert sound, spoken alerts and waking the screen
 
-These belong to this screen only. Find them in **Settings → Cora Max Settings**.
+These belong to this screen only. Find them in **Settings → This screen**.
 
-- **Alert sound** (under **SOUND & VOICE**) plays a tone when a new alert arrives. Its slider sets the volume.
-- **Spoken alerts** (under **SOUND & VOICE**) has Cora say the alert out loud.
-- **Wake screen on alarm** (under **DISPLAY**) lights up a dimmed screen when an alert arrives. Critical alerts always wake it.
+- **Alert sound** (on the **Sound and voice** tab) plays a tone when a new alert arrives. Its slider sets the volume.
+- **Spoken alerts** (on the **Sound and voice** tab) has Cora say the alert out loud.
+- **Wake screen on alarm** (on the **Display** tab) lights up a dimmed screen when an alert arrives. Critical alerts always wake it.
 
 To stop a Cora Max showing alerts on its screen at all, open Cora Mobile, go to **Devices →** your Cora Max, and turn off **Alerts**. Notification history and your phone's notifications don't change.
 

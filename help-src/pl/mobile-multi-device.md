@@ -2,7 +2,7 @@
 title: Więcej niż jedno urządzenie Cora
 description: Gdy masz więcej niż jedno urządzenie Cora, wybierz, które odpowiada na Twój głos, a które odpytuje każde akwarium, i sprawdź, co działa poza domem.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Jeśli któryś z tych komunikatów się powtarza, sprawdź, czy Cora Max przy a
 
 ## Gdzie widać stan każdego urządzenia
 
-Cora Max pokazuje stan odpytywania każdego akwarium w **Ustawienia → Ustawienia Cora Max → Stan**. Więcej w [Urządzeniach i ich stanie](/help/max-devices).
+Cora Max pokazuje stan odpytywania każdego akwarium w **Ustawienia → Ten ekran → Stan**. Więcej w [Urządzeniach i ich stanie](/help/max-devices).

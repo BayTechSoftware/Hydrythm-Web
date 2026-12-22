@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#creating-one">Crearne una</a></li><li><a href="#what-it-contains">Cosa contiene</a></li><li><a href="#choosing-what-appears">Scegliere cosa mostrare</a></li><li><a href="#shape">Formato</a></li><li><a href="#sending-it">Inviarla</a></li></ul></nav>
 <p>Cora può creare un'<strong>istantanea della vasca</strong>: un'unica immagine con i parametri attuali della tua vasca, impaginata per i social o per un messaggio a un amico.</p>
 <h2 id="creating-one">Crearne una</h2>
-<p>Tocca l'icona di condivisione nell'intestazione della vasca, sulla dashboard. Puoi anche toccare l'icona della fotocamera in alto in un Report di salute. Si apre <strong>Istantanea della vasca</strong> con l'anteprima della scheda, e non parte nulla finché non scegli dove inviarla.</p>
+<p>Tocca <strong>Condividi istantanea</strong> sotto <strong>Altro per questa vasca → Vasca</strong> sulla dashboard. Puoi anche toccare l'icona della fotocamera in alto in un Report di salute. Si apre <strong>Istantanea della vasca</strong> con l'anteprima della scheda, e non parte nulla finché non scegli dove inviarla.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: Il pannello dell&#x27;istantanea della vasca"><img src="/help/img/mobile-sharing.webp" alt="Il pannello dell&#x27;istantanea della vasca" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Scegli quali parametri compaiono e la forma della scheda.</figcaption></figure>
 <h2 id="what-it-contains">Cosa contiene</h2>
 <p>La scheda mostra nome, età e tipo della vasca e il numero di animali, più il punteggio di salute quando ce n'è uno recente. Sotto ci sono i parametri che hai scelto, ciascuno con il valore attuale e la tendenza recente.</p>
@@ -190,7 +190,7 @@
 <p><strong>Condividi</strong> apre il normale menu di condivisione del telefono, quindi puoi mandare la scheda ovunque il telefono possa mandare un'immagine. Non esce niente dal tuo account finché non scegli dove inviarla.</p>
 <aside class="cal cal-note"><p class="cal-t">Un'istantanea non dà accesso</p><p>Un'istantanea è solo un'immagine. Non fa entrare nessuno nel tuo account, nel tuo storico o nella tua attrezzatura. Se qualcuno si occupa della vasca mentre sei via, usa <a href="/it/help/mobile-vacation">Andare in vacanza</a>: crea una pagina in sola lettura per quella persona. Se un'azienda di manutenzione si occupa della tua vasca, <a href="/it/help/mobile-partners">Partner collegati</a> le permette di leggerla con un codice che le dai.</p></aside>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-widgets"><span>Precedente</span><b>Guida ai widget</b></a><a class="pn-n" href="/it/help/mobile-devices"><span>Successivo</span><b>Aggiungere, modificare e rimuovere dispositivi</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-11-03.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -581,7 +581,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

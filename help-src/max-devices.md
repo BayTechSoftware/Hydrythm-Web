@@ -2,7 +2,7 @@
 title: Devices and device health
 description: Read the Devices page, from its health line and filters to each section and row, rename a device, add equipment, and fix a tank whose readings stopped.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -85,7 +85,7 @@ If the list says **Still loading some devices: this list may be incomplete.**, g
 
 ### Renaming a device {#renaming-a-device}
 
-Tap the device's row, tap **Rename** in its sheet, and type the new name. A device's own page has a pencil beside its name that does the same. Leave the name empty to go back to the device's own name. The name is shared with your phone, so it changes there too.
+Tap the device's row, tap **Rename** in its sheet, and type the new name. A device's own page has **Rename** in its three-dot menu, which does the same. Leave the name empty to go back to the device's own name. The name is shared with your phone, so it changes there too.
 
 ### Adding and removing devices {#adding-and-removing-devices}
 
@@ -113,8 +113,8 @@ If one tank's readings stop while another tank on the same screen keeps updating
 
 1. Open **Settings → [that tank] → Primary Cora Max**. Check that a device is assigned and that it's online.
 2. If another Cora Max for this tank shows **Main Cora offline** in its top bar, the primary has lost its connection. What the status tag means is explained in [The Cora Max home screen](/help/max-tour#what-the-status-pill-means).
-3. **Settings → Cora Max Settings → NETWORK & UPDATES → Device polling** shows how often this Cora Max reads your devices. You can only view it here. It's set from Cora Mobile.
-4. Check the **Status** section of **Settings → Cora Max Settings**. It shows polling status, last poll time and last cloud write for each tank, without changing anything.
+3. **Settings → This screen → Wi-Fi and updates → Device polling** shows how often this Cora Max reads your devices. You can only view it here. It's set from Cora Mobile.
+4. Check **Settings → This screen → Status**. It shows polling status, last poll time and last cloud write for each tank, without changing anything.
 
 If that doesn't help, have a look at [Troubleshooting](/help/troubleshooting).
 
@@ -135,4 +135,4 @@ These settings only affect **that one screen**, just as if you'd changed them at
 
 Under **Tanks**, each tank this Cora Max shows has a card with **Dashboard layout**, **Edit tank** and its polling device. **Add Tank** and the remove icon change which tanks it shows, and those changes apply to the whole account. You can only make them on your phone. The steps are in [Setting up Cora Max](/help/max-setup#changing-which-tanks-it-shows). Which device is the Primary Cora Max for a tank can be changed from either your phone or Cora Max.
 
-Under **Reset**, **Reset display** sends the screen back to its pairing screen. It stays on your Wi-Fi, so you can pair it again over Bluetooth, and your tank data is kept. **Remove device** takes it off your account. Your tank readings are kept, and you can pair it again later.
+Under **Reset**, **Reset display** sends the screen back to its pairing screen. It stays on your Wi-Fi, so you can pair it again over Bluetooth, and your tank data is kept. **Remove device**, in the page's three-dot menu, takes it off your account. Your tank readings are kept, and you can pair it again later.

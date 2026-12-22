@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Usa gli avvisi di rifornimento perché Cora ti avvisi prima che finiscano reagente, liquido di dosaggio, acqua di rabbocco o rotolo filtrante. Apri il dispositivo da **Dispositivi** (oppure tocca il suo riquadro sulla dashboard), poi tocca la **campanella** nella barra in alto.
+Usa gli avvisi di rifornimento perché Cora ti avvisi prima che finiscano reagente, liquido di dosaggio, acqua di rabbocco o rotolo filtrante. Apri il dispositivo da **Dispositivi** (oppure tocca il suo riquadro sulla dashboard), poi tocca **Avvisi** nel menu a tre puntini in alto a destra.
 
 ## Impostare un avviso di rifornimento {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ Il pannello si chiama **Avvisi:** seguito dal nome del dispositivo. Se l'attrezz
 
 Dove impostarlo:
 
-- **La maggior parte dei dispositivi**: la campanella nella barra in alto della pagina del dispositivo.
-- **DŌS**: la scheda **Avvisi** nella pagina del DŌS, oppure la campanella. Vedi [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
-- **Pompe dosometriche AquaWiz**: la loro regola nella scheda **Regole** del [Centro avvisi](/help/mobile-alerts).
+- **La maggior parte dei dispositivi**: **Avvisi** nel menu a tre puntini della pagina del dispositivo.
+- **DŌS**: **Avvisi** nel menu a tre puntini della pagina del DŌS. Vedi [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
+- **Pompe dosometriche AquaWiz**: la loro regola nella scheda **Regole** di [Soglie di avviso](/help/mobile-alerts).
 
 Quasi tutte le soglie sono in giorni, non in volume. Cora calcola quanto durerà quello che resta al ritmo con cui lo stai usando. "Quattro giorni di calcio rimasti" è un dato su cui puoi agire. "180 mL rimasti" no.
 
@@ -39,7 +39,7 @@ Quasi tutte le soglie sono in giorni, non in volume. Cora calcola quanto durerà
 | AquaWiz | Integratore di alcalinità rimasto | Il livello di avviso impostato sul controller (100 mL se non ne riporta uno) |
 
 
-Un avviso sui materiali di consumo funziona come tutti gli altri avvisi. Compare nel [Centro avvisi](/help/mobile-alerts) e può arrivarti come notifica sul telefono. Ricevi **una** notifica quando il livello supera la soglia, e l'avviso si chiude quando il livello torna sopra la soglia.
+Un avviso sui materiali di consumo funziona come tutti gli altri avvisi. Compare in [Soglie di avviso](/help/mobile-alerts) e può arrivarti come notifica sul telefono. Ricevi **una** notifica quando il livello supera la soglia, e l'avviso si chiude quando il livello torna sopra la soglia.
 
 ## Scegliere la soglia {#choosing-a-threshold}
 

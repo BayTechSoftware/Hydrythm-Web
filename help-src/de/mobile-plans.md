@@ -2,7 +2,7 @@
 title: Pläne und Abos
 description: Was die Pläne Free, Testphase, Essential, Advanced und Expert enthalten, wie du ein Abo abschließt oder upgradest, wo du deine Nutzung siehst und wie du kündigst.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ Der **Expert-Plan** ist ein Abo. **Cora Max** ist der Bildschirm neben deinem Be
 
 ### Welche Becken KI bekommen {#which-tanks-get-ai}
 
-Reef Buddy und die KI-Überwachung gelten für so viele Becken, wie dein Plan erlaubt, gezählt von oben in **Einstellungen → Becken neu anordnen**. Um ein Becken aufzunehmen, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.
+Reef Buddy und die KI-Überwachung gelten für so viele Becken, wie dein Plan erlaubt, gezählt von oben in **Einstellungen → Becken verwalten → Becken neu anordnen**. Um ein Becken aufzunehmen, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.
 
 ## Ein Abo abschließen oder upgraden {#subscribing}
 

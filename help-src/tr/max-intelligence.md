@@ -2,7 +2,7 @@
 title: Reef Buddy ve raporlar
 description: Cora Max'te sabah Reef Buddy özeti, içgörülere geri bildirim verme, prob bakımını kaydetme, ICP sonuçları, sağlık raporları ve geçmiş grafikleri.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Her gün **Özet saati**'nizde, bugünün özeti hazır olduğunda Reef Buddy pa
 
 Yeniden okumak için üst çubuktaki **Reef Buddy** simgesine dokunun. Simgedeki nokta, bugünün özetini henüz açmadığınızı gösterir. Tam Reef Buddy ekranı akvaryum menüsündedir. Kaplamada **Tüm ayrıntıları gör** tam Reef Buddy sayfasını açar.
 
-Saati ve sesli okuma anahtarını **Ayarlar → Cora Max Ayarları → REEF BUDDY** içinde ayarlayın. **Özet saati** hesabınızdaki her cihazda aynıdır.
+Bunlar iki yerde ayarlanır. Sesli okuma anahtarı olan **Reef Buddy özeti**, **Ayarlar → Bu ekran → Ses ve konuşma** altındadır. **Özet saati**, **Ayarlar → Uyarılar ve brifing** altındadır ve hesabınızdaki her cihazda aynıdır.
 
 ## Reef Buddy
 

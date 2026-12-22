@@ -2,14 +2,14 @@
 title: Bir parametreyi inceleme
 description: Bir parametrenin tüm geçmişini görmek, kaynakları ve parametreleri karşılaştırmak, hatalı bir ölçümü hariç tutmak ve prob bakımını kaydetmek için bir widget'a dokunun.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Widget size bir sayı gösterir. O sayının arkasındaki hikayeyi görmek için ona dokunun.
 
-İki yoldan girebilirsiniz. Panoda bir widget'a dokunun ya da widget'ların altındaki düğme satırında **Parametre geçmişi**'ne dokunup bir parametre seçin. **Parametre geçmişi**, panoda widget'ı olmasa bile verisi olan her parametreyi listeler.
+İki yoldan girebilirsiniz. Panoda bir widget'a dokunun ya da **Bu akvaryum için daha fazlası → Kayıtlar** altında **Geçmiş**'e dokunup bir parametre seçin. **Geçmiş**, panoda widget'ı olmasa bile verisi olan her parametreyi listeler.
 
 ## Neler görürsünüz {#what-you-get}
 
@@ -81,7 +81,7 @@ Yalnızca geçersiz olduğunu bildiğiniz bir ölçümü hariç tutun. Bir ölç
 
 ## Ölçümü elle kaydetme {#logging-a-reading-by-hand}
 
-Ölçümleri bu ekrandan değil, panodan kaydedersiniz. Widget'ların altındaki **Parametreleri Kaydet**'e dokunun ve test kitinizin gösterdiğini girin. Liste gruplanmıştır ve **İz Elementler** grubu iyot, demir ve bakırı µg/L, potasyumu mg/L cinsinden kapsar. Elle kaydedilen ölçümler diğerleri kadar sayılır. Kendi kaynakları ve zamanları olur, grafikte görünürler ve Reef Buddy'yi beslerler. Cora'nın ekipmanınızı karşılaştırdığı da onlardır. Bir test kiti sonucunun, bir probunkinden ayrı olarak kendi parametresi olarak görünmesini istiyorsanız onu [Parametre Eşlemesi](/help/mobile-probes#tests-and-lab-results) içindeki **Testler ve laboratuvar sonuçları**'ndan seçin.
+Ölçümleri bu ekrandan değil, panodan kaydedersiniz. Akvaryum adının altındaki **Test kaydet**'e dokunun ve test kitinizin gösterdiğini girin. Liste gruplanmıştır ve **İz Elementler** grubu iyot, demir ve bakırı µg/L, potasyumu mg/L cinsinden kapsar. Elle kaydedilen ölçümler diğerleri kadar sayılır. Kendi kaynakları ve zamanları olur, grafikte görünürler ve Reef Buddy'yi beslerler. Cora'nın ekipmanınızı karşılaştırdığı da onlardır. Bir test kiti sonucunun, bir probunkinden ayrı olarak kendi parametresi olarak görünmesini istiyorsanız onu [Parametre Eşlemesi](/help/mobile-probes#tests-and-lab-results) içindeki **Testler ve laboratuvar sonuçları**'ndan seçin.
 
 :::note Cora tuhaf görünen girişleri iki kez kontrol eder
 Bir değer akvaryumun olduğu yerden çok uzaksa Cora kaydetmeden önce onaylamanızı ister. Bu, yanlış yere konmuş bir ondalık ayırıcıyı ya da yanlış parametreye girilmiş bir ölçümü yakalar. Onayladığınızda ölçüm her zamanki gibi kaydedilir.

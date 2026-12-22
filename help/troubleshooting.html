@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -182,7 +182,7 @@
 <ol><li>Look at the age on nearby widgets. If they're all old too, it's the connection, not the parameter.</li><li>Open the <strong>Devices</strong> tab. If a device can't be reached, its row has a red dot or says so.</li><li>Check which tank the device is on. A device reporting to the wrong tank looks exactly like one that isn't reporting. Open the device and check its tank.</li><li>Check that something measures it. Nothing reports phosphate unless you have equipment that measures it or you log it by hand.</li></ol>
 <h3 id="a-widget-is-grey">A widget is grey</h3>
 <p>Grey means Cora isn't grading that reading. There are three usual reasons.</p>
-<ol><li>The alert for it is turned off. Turn it back on in the <strong>Rules</strong> tab of the Alert Center.</li><li>It has no range to judge it by. Long-press the widget and set a range.</li><li>The reading is too old. Check the age on the widget, then log a new reading or check the device.</li></ol>
+<ol><li>The alert for it is turned off. Turn it back on in the <strong>Rules</strong> tab of <strong>Alert thresholds</strong>.</li><li>It has no range to judge it by. Long-press the widget and set a range.</li><li>The reading is too old. Check the age on the widget, then log a new reading or check the device.</li></ol>
 <p>What each colour means is in <a href="/help/mobile-dashboard#colours">Reading your dashboard</a>.</p>
 <h3 id="a-reading-is-stale">A reading is stale</h3>
 <p>The age on the widget is right. Nothing new has come in.</p>
@@ -198,9 +198,9 @@
 <p>That's expected. Gauges, tiles and history redraw in the unit you picked. The values underneath haven't changed.</p>
 <h3 id="my-dashboard-looks-wrong-after-editing">My dashboard looks wrong after editing</h3>
 <p>Your readings, history and journal are stored apart from the layout, so you haven't lost anything.</p>
-<ul><li><strong>On your phone</strong>, the editor has no undo or saved designs. Open <strong>Edit dashboard</strong> and put the widgets back. More in <a href="/help/mobile-dashboard-editing">Editing your dashboard</a>.</li><li><strong>On Cora Max</strong>, load a saved design: open <strong>Dashboard layout</strong>, tap <strong>My dashboards</strong> and pick one. If you haven't saved one, rebuild the layout and tap <strong>Save this design</strong>, so next time it takes one tap. More in <a href="/help/max-dashboard-editing#saving-layouts">Editing the Cora Max dashboard</a>.</li></ul>
+<ul><li><strong>On your phone</strong>, tap <strong>Undo</strong> right after you remove a tile. The phone editor has no saved designs, so after that open <strong>Edit dashboard</strong> and put the widgets back. More in <a href="/help/mobile-dashboard-editing">Editing your dashboard</a>.</li><li><strong>On Cora Max</strong>, load a saved design: open <strong>Dashboard layout</strong>, tap <strong>My dashboards</strong> and pick one. If you haven't saved one, rebuild the layout and tap <strong>Save this design</strong>, so next time it takes one tap. More in <a href="/help/max-dashboard-editing#saving-layouts">Editing the Cora Max dashboard</a>.</li></ul>
 <h3 id="establishing-why-something-changed">Finding out why something changed</h3>
-<p><strong>Settings → Activity</strong> lists every outlet switch, feed and dose, and what asked for it: Cora Mobile, a Cora Max, voice, the Assistant, an automation or your account. More in <a href="/help/mobile-activity">Activity and timeline</a>.</p>
+<p>The <strong>Activity Log</strong> tile in <strong>Settings</strong> lists every outlet switch, feed and dose, and what asked for it: Cora Mobile, a Cora Max, voice, the Assistant, an automation or your account. More in <a href="/help/mobile-activity">Activity Log and timeline</a>.</p>
 <h2 id="device-not-reporting">A device stopped reporting or can't be reached</h2>
 <h3 id="device-stopped-reporting">"[Device]: stopped reporting"</h3>
 <p>Cora sends this when a device goes quiet. It doesn't mean the device is broken, only that Cora hasn't heard from it for a while. How long Cora waits for each brand is in <a href="/help/mobile-alerts#stopped-reporting">Alerts and thresholds</a>.</p>
@@ -211,7 +211,7 @@
 <h3 id="a-device-cannot-be-reached">A device cannot be reached</h3>
 <p>It's usually the network.</p>
 <ol><li>Is the equipment powered on and working in its own app?</li><li>Is it on the same network you added it on?</li><li>Has anything changed with your router (new hardware, new network name, guest network isolation)?</li></ol>
-<p>Equipment on your local network has to be reachable on that network. Equipment that connects through a manufacturer account doesn't, but that account still has to be valid. If the device's address changed, open it on the <strong>Devices</strong> tab and tap <strong>Edit connection</strong> under <strong>Connection</strong>.</p>
+<p>Equipment on your local network has to be reachable on that network. Equipment that connects through a manufacturer account doesn't, but that account still has to be valid. Cora Max finds most local devices again by itself: when one doesn't answer twice in a row at its saved address, Cora Max searches your network for that device and saves its new address. If the device's address changed and it still isn't found, open it on the <strong>Devices</strong> tab, tap <strong>Settings</strong> in its three-dot menu, then <strong>Edit connection</strong> under <strong>Connection</strong>.</p>
 <h3 id="a-device-says-the-sign-in-was-refused">A device says the sign-in was refused</h3>
 <p>The manufacturer rejected the saved sign-in. Almost always, that's because you changed your password with them. Open the device's row and sign in again. AquaWiz™ is the exception: Cora keeps no password for it, so changing your AquaWiz password changes nothing.</p>
 <h3 id="red-sea-readings-have-stopped-updating">"Red Sea readings have stopped updating"</h3>
@@ -225,7 +225,7 @@
 <p>If you have a Cora Max and the card still says <strong>From AquaWiz cloud, every 12 hours</strong>:</p>
 <ul><li>Check the controller is within Wi-Fi range of the tank's main Cora Max.</li><li>Check the controller's firmware is up to date in the AquaWiz app; older firmware has no local access.</li><li>After two failed reads in a row Cora Max waits until the next day. If it keeps failing, contact support.</li></ul>
 <h3 id="an-aquawiz-says-to-link-it-again">An AquaWiz says to link it again</h3>
-<p>AquaWiz reported that the username Cora has saved no longer owns this controller, for example because the controller moved to another AquaWiz account. The device shows orange. Open <strong>Devices → Add Device → AquaWiz</strong>, sign in with the account that owns the controller and link it again. Cora keeps no AquaWiz password or sign-in token, so nothing else expires.</p>
+<p>AquaWiz reported that the username Cora has saved no longer owns this controller, for example because the controller moved to another AquaWiz account. The device shows orange. Open <strong>Devices → Add device → AquaWiz</strong>, sign in with the account that owns the controller and link it again. Cora keeps no AquaWiz password or sign-in token, so nothing else expires.</p>
 <h2 id="command-did-not-go-through">A command didn't go through</h2>
 <p>Every command ends as <strong>Confirmed</strong>, <strong>Unconfirmed</strong>, <strong>Refused</strong> or <strong>No change</strong>. What each one means is in <a href="/help/mobile-device-control">Controlling your equipment</a>.</p>
 <h3 id="could-not-reach-this-pump-nothing-was-sent">"Could not reach this pump: nothing was sent"</h3>
@@ -238,46 +238,51 @@
 <ol><li>Open the Apex's own app and check it's online.</li><li>Check the network connection on the phone or Cora Max you're using. Changing a DŌS head from your phone needs the phone on the same network as the Apex.</li><li>Tap <strong>Retry</strong>.</li></ol>
 <h3 id="this-could-not-be-sent-no-device-on-this-tank-can-send-it">"… could not be sent: this Cora Max has no Apex details"</h3>
 <p>Cora Max shows this when it has no way to reach your Apex and no other device on the tank can send the command for it. The message says to add the Apex details in Settings, but they're now set on your phone.</p>
-<ol><li>On your phone, open <strong>Devices</strong>, then your Apex, and check its address and sign-in under <strong>Connection</strong>. Fix them with <strong>Edit connection</strong>.</li><li>Or make a working Cora Max the <strong>Primary Cora Max</strong> for this tank: <strong>Settings</strong>, open the tank, then <strong>Primary Cora Max</strong>.</li></ol>
+<ol><li>On your phone, open <strong>Devices</strong>, then your Apex, tap <strong>Settings</strong> in its three-dot menu, and check its address and sign-in under <strong>Connection</strong>. Fix them with <strong>Edit connection</strong>.</li><li>Or make a working Cora Max the <strong>Primary Cora Max</strong> for this tank: <strong>Settings</strong>, open the tank, then <strong>Primary Cora Max</strong>.</li></ol>
 <h3 id="feed-does-not-start">Feed doesn't start from the phone</h3>
-<p>On your phone, <strong>Feed</strong> only shows on a tank with a Neptune Apex, and it starts one of the feed cycles programmed on the Apex.</p>
+<p>On your phone, <strong>Feed</strong> opens the Feed menu on every tank. The feed cycles <strong>A</strong> to <strong>D</strong> only show on a tank with a Neptune Apex, and they are programmed on the Apex.</p>
 <ul><li><em>"No Cora on this tank can reach the Apex, and you're not on its network."</em> Join the Apex's Wi-Fi, or pair a Cora Max to the tank.</li><li><em>"The Apex didn't answer, but it may already be feeding."</em> Check the controller before you try again.</li></ul>
 <h3 id="head-may-still-be-dosing">"[Head]: may still be dosing"</h3>
 <p>Cora could not confirm that a DŌS head stopped after a manual dose, so it may still be dosing.</p>
 <ol><li>Open Apex Fusion now and set the head back to Auto.</li><li>Cora keeps trying to stop it. On Cora Max, <strong>Try to stop it now</strong> tries again at once.</li><li>When the head is no longer at Manual On in Apex Fusion, tap <strong>I checked the head in Fusion</strong> on the banner on the head's page, on your phone or on Cora Max, and confirm. On your phone the clearing goes through the tank's Cora Max, so the banner goes away once Cora Max has done it. If the request can't be sent, the banner stays. Try again.</li></ol>
 <p>When Cora does manage to stop the head, you get <em>"[Head]: confirmed stopped"</em>.</p>
+<h3 id="could-not-check-a-tank">A scene or automation says "Could not check" a tank</h3>
+<p>While you build a scene or automation, Cora reads the devices of every tank. If one tank can't be read, it says <em>Could not check &lt;tank&gt;.</em> and lists the others.</p>
+<ol><li>Tap <strong>Retry</strong>.</li><li>If it still fails, check your internet connection and open the builder again.</li></ol>
 <h2 id="cora-max">Cora Max</h2>
 <h3 id="my-cora-max-is-offline">My Cora Max is offline</h3>
 <p>On your phone, its row on the <strong>Devices</strong> tab has a red dot. While it's offline, equipment it reads stops updating, you may get "stopped reporting" alerts for that equipment, and commands sent from away can come back as <em>"Nothing was sent"</em>.</p>
-<ol><li>Check that Cora Max has power and the screen is on.</li><li>On Cora Max, check <strong>Settings → Cora Max Settings → Wi-Fi</strong>, and that your router is working.</li><li>If another Cora Max is on the tank, set <strong>Primary Cora Max</strong> to <strong>Any active (automatic)</strong> so it can take over. See <a href="/help/mobile-multi-device#primary-cora-max">More than one Cora device</a>.</li><li>If it won't start up properly, see <a href="/help/max-updates">Updates and recovery</a>.</li></ol>
+<ol><li>Check that Cora Max has power and the screen is on.</li><li>On Cora Max, check <strong>Settings → This screen → Wi-Fi and updates → Wi-Fi</strong>, and that your router is working.</li><li>If another Cora Max is on the tank, set <strong>Primary Cora Max</strong> to <strong>Any active (automatic)</strong> so it can take over. See <a href="/help/mobile-multi-device#primary-cora-max">More than one Cora device</a>.</li><li>If it won't start up properly, see <a href="/help/max-updates">Updates and recovery</a>.</li></ol>
 <aside class="cal cal-tip"><p class="cal-t">Get told next time</p><p>In Cora Mobile, open <strong>Settings → Automations</strong> and make a rule with the trigger <strong>When a device goes offline</strong>, pick your Cora Max, and add the action <strong>Notify Me</strong>. More in <a href="/help/mobile-automation">Automations and scenes</a>.</p></aside>
 <h3 id="pairing-a-cora-max-fails">Pairing a Cora Max fails</h3>
 <p>Cora Mobile finds a new Cora Max over Bluetooth, then gives it your Wi-Fi. Before you start, have at least one tank in Cora Mobile, Bluetooth on, and your phone near the screen. If pairing stops partway, Cora Mobile tells you why, with <strong>Cancel</strong> and <strong>Retry</strong> underneath.</p>
-<ul><li><em>"Bluetooth is off. Turn it on, then tap Scan again."</em> Turn Bluetooth on and scan again.</li><li><em>"Bluetooth permission is off for Cora. Enable it in Settings, then tap Scan again."</em> Allow Bluetooth for Cora in your phone's settings. <strong>Settings → Device access</strong> in Cora Mobile takes you there.</li><li><em>"No nearby Cora setup devices were found over Bluetooth."</em> Stand next to Cora Max, check that it shows its setup screen, and scan again.</li><li><strong>No Tanks Found</strong>: create a tank in Cora Mobile first, then pair.</li><li><em>"Your phone could not reach the Cora Max on your Wi-Fi."</em> Put your phone and Cora Max on the same Wi-Fi network. On iPhone, also check that Cora has Local Network access (<strong>Settings → Device access</strong>). Then tap <strong>Retry</strong>.</li><li><em>"The Cora Max did not accept this pairing session."</em> Retrying won't help. Close the screen and start again from <strong>Devices → Add Device → Cora</strong>.</li><li><em>"Setup took longer than 6 minutes, so it was stopped and Bluetooth was disconnected. Keep the device nearby and try again."</em> Stay close to Cora Max and tap <strong>Retry</strong>.</li></ul>
+<ul><li><em>"Bluetooth is off. Turn it on, then tap Scan again."</em> Turn Bluetooth on and scan again.</li><li><em>"Bluetooth permission is off for Cora. Enable it in Settings, then tap Scan again."</em> Allow Bluetooth for Cora in your phone's settings. <strong>Settings → Device access</strong> in Cora Mobile takes you there.</li><li><em>"No nearby Cora setup devices were found over Bluetooth."</em> Stand next to Cora Max, check that it shows its setup screen, and scan again.</li><li><strong>No Tanks Found</strong>: create a tank in Cora Mobile first, then pair.</li><li><em>"Your phone could not reach the Cora Max on your Wi-Fi."</em> Put your phone and Cora Max on the same Wi-Fi network. On iPhone, also check that Cora has Local Network access (<strong>Settings → Device access</strong>). Then tap <strong>Retry</strong>.</li><li><em>"The Cora Max did not accept this pairing session."</em> Retrying won't help. Close the screen and start again from <strong>Devices → Add device → Cora</strong>.</li><li><em>"Setup took longer than 6 minutes, so it was stopped and Bluetooth was disconnected. Keep the device nearby and try again."</em> Stay close to Cora Max and tap <strong>Retry</strong>.</li></ul>
 <p>For any other message, tap <strong>Retry</strong>. The whole setup is in <a href="/help/max-setup">Setting up Cora Max</a>.</p>
+<h3 id="cora-max-connecting">Cora Max says "Connecting"</h3>
+<p>Right after a start, the status tag can read <strong>Connecting</strong> for up to 90 seconds. Wait. If it turns into <strong>Offline</strong>, follow <a href="#my-cora-max-is-offline">My Cora Max is offline</a>.</p>
 <h3 id="cora-max-shows-old-data">Cora Max shows old data</h3>
 <p>Look at the status tag in the top bar. <strong>Online</strong> and <strong>Cloud</strong> are both fine. If you have more than one Cora Max, the one that isn't collecting the data shows <strong>Cloud</strong>, and its readings are just as current. <strong>Stale</strong> or <strong>Offline</strong> means Cora Max has lost its source and is showing the last data it got.</p>
-<ul><li>Check Wi-Fi under <strong>Settings → Cora Max Settings → Wi-Fi</strong>.</li><li>Check that your network itself is working.</li><li>If the tag says <strong>Online</strong> or <strong>Cloud</strong> and the data is still old, the problem is before Cora Max. Check the same tank on your phone.</li></ul>
+<ul><li>Check Wi-Fi under <strong>Settings → This screen → Wi-Fi and updates → Wi-Fi</strong>.</li><li>Check that your network itself is working.</li><li>If the tag says <strong>Online</strong> or <strong>Cloud</strong> and the data is still old, the problem is before Cora Max. Check the same tank on your phone.</li></ul>
 <h3 id="cora-max-shows-apex-password">Cora Max shows "Apex password"</h3>
-<p>Your Apex turned down the sign-in Cora has saved, usually because the Apex password was changed. On your phone, open <strong>Devices</strong>, then your Apex, and tap <strong>Edit connection</strong> under <strong>Connection</strong> to enter the new one.</p>
+<p>Your Apex turned down the sign-in Cora has saved, usually because the Apex password was changed. On your phone, open <strong>Devices</strong>, then your Apex, tap <strong>Settings</strong> in its three-dot menu and then <strong>Edit connection</strong> under <strong>Connection</strong> to enter the new one.</p>
 <h3 id="the-apex-refused-this-login">"The Apex refused this login"</h3>
 <p>You see this when you tap <strong>Continue</strong> while adding or editing a Neptune Apex. Cora tried the login you typed (if you entered a password), then the Apex's factory login, then no login, and the Apex turned all of them down.</p>
 <ol><li>Tap <strong>Cancel</strong>.</li><li>Check the username and password set on the Apex, under <strong>Network Setup</strong>, <strong>Login</strong>. If your Apex has no login, leave both fields empty.</li><li>Type them again and tap <strong>Continue</strong>.</li></ol>
 <p><strong>Save anyway</strong> keeps what you typed without the test passing. Use it only if you know the login is right. If you change the login on the Apex later, enter the new one as described in <a href="#cora-max-shows-apex-password">Cora Max shows "Apex password"</a>.</p>
 <h3 id="another-unit-answers-here">"Another Apex answers here"</h3>
-<p>Cora Max shows this card in <strong>Settings → Cora Max Settings</strong> when a different Apex answers at the address Cora has saved for the tank. Its serial number isn't the one Cora knows. Cora sends it nothing and keeps looking for yours.</p>
-<ul><li>If you replaced or reset your Apex, tap <strong>This is my new Apex</strong>, then <strong>Use it</strong>. Cora uses the new Apex from the next read.</li><li>If it isn't yours, such as a neighbour's controller on a similar address, tap <strong>Keep looking</strong> and check the Apex address under <strong>Connection</strong> on your phone.</li></ul>
+<p>Cora Max shows this card under <strong>Settings → This screen → Status</strong> when a different Apex answers at the address Cora has saved for the tank. Its serial number isn't the one Cora knows. Cora sends it nothing and keeps looking for yours.</p>
+<ul><li>If you replaced or reset your Apex, tap <strong>This is my new Apex</strong>, then <strong>Use it</strong>. Cora uses the new Apex from the next read.</li><li>If it isn't yours, such as a neighbour's controller on a similar address, tap <strong>Keep looking</strong> and check the Apex address on your phone, under <strong>Connection</strong> in the <strong>Settings</strong> of its three-dot menu.</li></ul>
 <p>Only pick the new one if you really replaced or reset your Apex. Otherwise another tank's controller could be controlled by mistake.</p>
 <h3 id="cora-max-shows-cloud-save-refused">Cora Max shows "Cloud save refused"</h3>
 <p>Cora Cloud is refusing to save some of this screen's data. Nothing is wrong with your tank or with Cora Max, and nothing needs changing on the screen. The fix is a Cora Cloud update.</p>
-<ol><li>Open <strong>Settings → Cora Max Settings</strong> and scroll to <strong>STATUS</strong>. The <strong>Cloud save</strong> line says which data is being refused, for example a device's readings or outlets.</li><li><a href="/support.html">Contact support</a> and tell us what that line says.</li></ol>
+<ol><li>Open <strong>Settings → This screen → Status</strong>. The <strong>Cloud save</strong> line says which data is being refused, for example a device's readings or outlets.</li><li><a href="/support.html">Contact support</a> and tell us what that line says.</li></ol>
 <p>Your readings keep showing on Cora Max in the meantime. They just aren't saved to your account until the fix is in.</p>
 <h3 id="a-secondary-cora-max-shows-main-cora-offline">A second Cora Max shows "Main Cora offline"</h3>
 <p>The Primary Cora Max for this tank has gone offline. This screen is showing the last data it received, so it isn't live.</p>
 <ol><li>Check the primary Cora Max's power and Wi-Fi.</li><li>Wait for it to reconnect, or change the <strong>Primary Cora Max</strong> to a device that's online.</li></ol>
 <h3 id="cora-max-wont-reconnect-right-away-after-a-wi-fi-outage">Cora Max won't reconnect right away after a Wi-Fi outage</h3>
 <p>After it loses its connection, Cora Max waits a bit longer before each retry so it doesn't flood your network. The wait grows to about a minute.</p>
-<ol><li>Give it about a minute after your network comes back.</li><li>If it still hasn't reconnected, check <strong>Settings → Cora Max Settings → Wi-Fi</strong>.</li></ol>
+<ol><li>Give it about a minute after your network comes back.</li><li>If it still hasn't reconnected, check <strong>Settings → This screen → Wi-Fi and updates → Wi-Fi</strong>.</li></ol>
 <h3 id="bluetooth-stopped-working">Cora Max says "Bluetooth stopped working"</h3>
 <p>A card with this title covers the screen: <em>Cora Max can't reach your Bluetooth devices (lights, pumps, sensors). Restarting Cora Max fixes this.</em> It appears when Cora Max's Bluetooth has stopped and only a restart brings it back.</p>
 <ol><li>Tap <strong>Restart now</strong>. Cora Max restarts.</li><li>If now is a bad time, tap <strong>Later</strong>. The card goes away for 30 minutes and comes back for as long as the problem lasts.</li><li>If nothing restarts when you tap <strong>Restart now</strong>, restart Cora Max by switching its power off and on.</li></ol>
@@ -286,7 +291,7 @@
 <ol><li>Check which name you're looking at: the one in your phone's device list, or the one on Cora Max's pairing screen.</li><li>To change the account label, rename it from your phone's device list.</li></ol>
 <h3 id="i-cant-find-where-to-turn-off-the-wake-word-on-cora-max">I can't find where to turn off the wake word</h3>
 <p>Wake-word controls are with the sound settings, not the Cora Assistant settings.</p>
-<ol><li>On Cora Max, go to <strong>Settings → Cora Max Settings</strong>, and find <strong>Wake word</strong> under <strong>SOUND &amp; VOICE</strong>.</li><li>Turn it off. You can still tap the <strong>Cora Assistant</strong> icon to start talking.</li></ol>
+<ol><li>On Cora Max, go to <strong>Settings → This screen → Sound and voice</strong>, and find <strong>Wake word</strong>.</li><li>Turn it off. You can still tap the <strong>Cora Assistant</strong> icon to start talking.</li></ol>
 <p>More in <a href="/help/max-voice">Talking to Cora</a>.</p>
 <h3 id="child-lock-wont-let-anyone-into-settings">Child lock won't let anyone into Settings</h3>
 <p>That's what child lock does. After a set time with no touch, it stops anyone switching equipment from this screen, by touch or by voice. Readings keep updating, and you can still ask Cora questions. To unlock:</p>
@@ -306,11 +311,11 @@
 <ol><li>In <strong>Settings → Notifications</strong>, check that the category is allowed to send notifications.</li><li>Check your phone's own notification permission for Cora.</li><li>The daily briefing stays quiet on days when nothing changed. If it has stopped altogether, see the next entry.</li></ol>
 <p>More in <a href="/help/mobile-notifications">Notifications</a>.</p>
 <h3 id="my-daily-briefing-stopped">My daily briefing stopped</h3>
-<ul><li>Your trial ended. Reef Buddy is part of the paid plans. After the 30-day trial, a free account stops getting the daily briefing. See <a href="/help/mobile-plans">Plans and subscriptions</a>.</li><li>The tank isn't covered by your plan. Each plan covers a set number of tanks, counted in the order of <strong>Settings → Reorder tanks</strong>. Move a tank up to include it.</li><li>Nothing changed today. The briefing stays quiet on a quiet day.</li></ul>
+<ul><li>Your trial ended. Reef Buddy is part of the paid plans. After the 30-day trial, a free account stops getting the daily briefing. See <a href="/help/mobile-plans">Plans and subscriptions</a>.</li><li>The tank isn't covered by your plan. Each plan covers a set number of tanks, counted in the order of <strong>Settings → Manage tanks → Reorder tanks</strong>. Move a tank up to include it.</li><li>Nothing changed today. The briefing stays quiet on a quiet day.</li></ul>
 <p>More in <a href="/help/mobile-reef-buddy">Reef Buddy</a>.</p>
 <h3 id="alerts-from-a-removed-tank">Alerts keep coming from a tank I removed</h3>
 <p>A removed tank is kept for its history, but it sends no alerts or reminders, and its automations stop. If you still get one:</p>
-<ol><li>Open <strong>Settings → Removed tanks</strong>. If the tank isn't listed, it hasn't been removed.</li><li>Update Cora Mobile and your Cora Max to the latest version.</li><li>Still getting alerts? Write to support with the alert text and the time you got it. See <a href="/help/mobile-support">Reporting a problem</a>.</li></ol>
+<ol><li>Open <strong>Settings → Manage tanks → Removed tanks</strong>. If the tank isn't listed, it hasn't been removed.</li><li>Update Cora Mobile and your Cora Max to the latest version.</li><li>Still getting alerts? Write to support with the alert text and the time you got it. See <a href="/help/mobile-support">Reporting a problem</a>.</li></ol>
 <p>More in <a href="/help/mobile-tanks">Managing your tanks</a>.</p>
 <h2 id="cora-assistant-and-voice">Cora Assistant and voice</h2>
 <h3 id="cora-assistant-answers-about-the-wrong-tank">Cora Assistant answers about the wrong tank</h3>
@@ -319,6 +324,9 @@
 <p><strong>Allow Cora Assistant to use saved tank data</strong> is turned off, so it has nothing to answer from. Tap <strong>Agree &amp; Continue</strong> on the consent screen, or turn the switch on in <strong>Settings → Cora Assistant</strong>.</p>
 <h3 id="voice-needs-your-ok">Cora Max says "Voice needs your OK"</h3>
 <p>Voice on Cora Max uses the same data-sharing choice as Cora Assistant on your phone. In Cora Mobile, open <strong>Settings → Cora Assistant</strong> and turn on <strong>Allow Cora Assistant to use saved tank data</strong>, then try again. More in <a href="/help/max-voice">Talking to Cora</a>.</p>
+<h3 id="not-listening-for-hey-cora">"Not listening for Hey Cora"</h3>
+<p>Your answering device is online but hasn't listened for over 15 minutes.</p>
+<ol><li>Restart that Cora Max.</li><li>Or choose another <strong>Answering device</strong> in <strong>Settings → Cora Assistant</strong>.</li><li>You get <em>listening again</em> once it recovers.</li></ol>
 <h2 id="lab-results-and-health-reports">Lab results and health reports</h2>
 <h3 id="a-lab-or-emailed-icp-result-never-showed-up">A lab or emailed ICP result never showed up</h3>
 <p>A result only attaches once it has a tank, sometimes Cora also needs to recognise the sender, and Cora needs your OK to read it.</p>
@@ -341,7 +349,7 @@
 <h2 id="still-stuck">Still stuck</h2>
 <p>Email <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>, or report it from Cora Mobile as described in <a href="/help/mobile-support">Reporting a problem</a>. Tell us which tank, which device, which screen, and what you expected to see.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-n" href="/help/how-do-i"><span>Next</span><b>How do I...?</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -732,7 +740,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Günlük Reef Buddy özetiniz, neleri kapsadığı, ne zaman geldiği, puanların nasıl okunduğu ve bir özetin neden gelmeyebileceği.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy, akvaryumunuza her gün kısaca bakar. Her sabah gelir, neyin değiştiğini söyler ve siz kendiniz fark etmeden önce ilgilenmeniz gereken her şeyi gösterir.
 
-Onu panonuzun üstünde bir kart olarak ve harekete geçmeye değer bir şey olduğunda tek bir bildirim olarak görürsünüz.
+Onu panonuzda **Bugün** altında bir satır olarak ve harekete geçmeye değer bir şey olduğunda tek bir bildirim olarak görürsünüz.
 
 ![Bir Reef Buddy özeti](img/mobile-reefbuddy.webp "Kararlılık ve Veri puanları, bir özet ve ardından arkalarındaki içgörüler.")
 
@@ -32,13 +32,13 @@ Sonra **Bugün bir bakışta** gelir, altında da her bulgu tek bir kart olarak 
 
 Cora içgörüleri size ulaşmadan önce süzer. Bir içgörünün birkaç ölçüm boyunca geçerli kalması gerekir. Tek bir ölçüm yetmez. Ayrıca tek bir grafiğin zaten göstermeyeceği bir şey söylemesi gerekir.
 
-O akvaryumun Reef Buddy sayfasını açmak için panodaki karta ya da günlük bildirime dokunun.
+O akvaryumun Reef Buddy sayfasını açmak için panodaki satıra ya da günlük bildirime dokunun.
 
 ## Özeti yeniden açma {#dismissing-the-card}
 
-Bugünün kartını panodan kaldırmak için **×**'e dokunun. Yarınki yine gelir.
+Bugünün satırını panodan kaldırmak için **×**'e dokunun. Yarınki yine gelir.
 
-Kartı kaldırdıktan sonra bugünün özetini açmak için panonun üstündeki gazete düğmesine dokunun. Daha eski bir özet kendi bildiriminden açılır.
+Kaldırdıktan sonra bugünün özetini açmak için **Bu akvaryum için daha fazlası → Kayıtlar** altında **Reef Buddy**'ye dokunun. Daha eski bir özet kendi bildiriminden açılır.
 
 ## Özeti yeni bir testle güncelleme {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Bir içgörünün altında **Bunu neden görüyorum?**'a dokunun. **Bunu neden g
 
 ## Ne zaman gelir {#when-it-arrives}
 
-Her akvaryum için günde bir kez, seçtiğiniz saatte. Bunu **Bildirimler**'in yanındaki **Ayarlar → Özet saati** içinde ayarlayın. Özet o saatten sonraki yaklaşık 15 dakika içinde, kendi saat diliminizde gelir. Hiç seçmezseniz 8:00'de gelir.
+Her akvaryum için günde bir kez, seçtiğiniz saatte. Bunu **Bildirimler**'in hemen altındaki **Ayarlar → Özet saati** içinde ayarlayın. Özet o saatten sonraki yaklaşık 15 dakika içinde, kendi saat diliminizde gelir. Hiç seçmezseniz 8:00'de gelir.
 
 Her zamanki sabah testinizden sonraki bir saat seçin, böylece bugünün sonucu özete girer.
 
@@ -68,7 +68,7 @@ Planınızın kapsadığı her akvaryum kendi özetini alır ve her biri yalnız
 :::
 
 :::note Cora Max'in kendi Reef Buddy ayarı var
-Cora Max'in Ayarlar'ında da bir **Reef Buddy** bölümü vardır. Oradaki **Özet saati** telefonunuzdakiyle aynı ayardır: birinde değiştirirseniz ikisi de izler. Ekrandaki özetin anahtarı yalnızca o Cora Max'e aittir. Orada kapatmak özetin telefonunuza gelmesini durdurmaz.
+Cora Max'te de bu ayarlar vardır. **Ayarlar → Uyarılar ve brifing** altındaki **Özet saati** telefonunuzdakiyle aynı ayardır: birinde değiştirirseniz ikisi de izler. **Ayarlar → Bu ekran → Ses ve konuşma** altındaki ekran özeti anahtarı yalnızca o Cora Max'e aittir. Orada kapatmak özetin telefonunuza gelmesini durdurmaz.
 :::
 
 ## Puanları okuma
@@ -87,15 +87,15 @@ Bir haftadır hiçbir şey test etmediyseniz Veri puanı düşer ve Kararlılık
 
 Reef Buddy ücretli planların bir parçasıdır. Hesabınızı oluşturduğunuzda başlayan 30 günlük denemeye de dahildir.
 
-Her plan belli sayıda akvaryumu kapsar: denemede ve Essential'da 1, Advanced'de 5, Expert'te 20. Özetler **Ayarlar → Akvaryumları yeniden sırala** içinde belirlenen sıradaki ilk akvaryumlara gider. Dışarıda kalan bir akvaryumu dahil etmek için onu listede yukarı taşıyın. Kaldırılan akvaryumlar yer kaplamaz. Hâlâ döngüsünü yaptığınız bir akvaryum (Yeni Akvaryum Modu) her zaman kapsanır ve yer kaplamaz.
+Her plan belli sayıda akvaryumu kapsar: denemede ve Essential'da 1, Advanced'de 5, Expert'te 20. Özetler **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** içinde belirlenen sıradaki ilk akvaryumlara gider. Dışarıda kalan bir akvaryumu dahil etmek için onu listede yukarı taşıyın. Kaldırılan akvaryumlar yer kaplamaz. Hâlâ döngüsünü yaptığınız bir akvaryum (Yeni Akvaryum Modu) her zaman kapsanır ve yer kaplamaz.
 
 Deneme bittikten sonra ücretsiz bir hesap, özetin olduğu yerde **Planları gör** düğmeli kilitli bir Reef Buddy kartı görür ve özet bildirimi almaz. Ayrıntılar [Planlar ve abonelikler](/help/mobile-plans) sayfasında.
 
 ## Özet gelmediyse
 
-- **İlgilenmeniz gereken bir şey yoktu.** Reef Buddy iyi bir günde sessiz kalır. Kart panoda yine durur.
+- **İlgilenmeniz gereken bir şey yoktu.** Reef Buddy iyi bir günde sessiz kalır. Satır panoda yine durur.
 - **Deneme süreniz bitti.** Ücretsiz bir hesap kilitli kartı alır ve bildirim almaz.
-- **Akvaryum planınızın sınırını aşıyor.** Onu **Ayarlar → Akvaryumları yeniden sırala** içinde yukarı taşıyın.
+- **Akvaryum planınızın sınırını aşıyor.** Onu **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** içinde yukarı taşıyın.
 - **Bildirimler kapalı.** [Bildirimler](/help/mobile-notifications) sayfasını kontrol edin.
 
 **Cora Assistant'ın kayıtlı akvaryum verilerini kullanmasına izin ver**'i kapattıysanız özet yine gelir, ama özeti sabit düz bir metindir ve yapay zekanın yazdığı gözlem çıkarılır. [Cora'ya sorun](/help/mobile-assistant#consent) sayfasına bakın.

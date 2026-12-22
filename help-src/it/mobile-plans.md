@@ -2,7 +2,7 @@
 title: Piani e abbonamenti
 description: Cosa comprendono i piani Free, prova, Essential, Advanced ed Expert, come abbonarti o passare a un piano superiore, dove vedere i consumi e come annullare.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ Il **piano Expert** è un abbonamento. **Cora Max** è lo schermo che sta accant
 
 ### Quali vasche hanno l'IA {#which-tanks-get-ai}
 
-Reef Buddy e il monitoraggio IA coprono tante vasche quante ne consente il tuo piano, contate dall'alto in **Impostazioni → Riordina vasche**. Per includere una vasca, spostala più in alto nell'elenco. Le vasche rimosse non occupano un posto. Una vasca che stai ancora facendo maturare (modalità Nuova vasca) è sempre coperta e non occupa un posto.
+Reef Buddy e il monitoraggio IA coprono tante vasche quante ne consente il tuo piano, contate dall'alto in **Impostazioni → Gestisci vasche → Riordina vasche**. Per includere una vasca, spostala più in alto nell'elenco. Le vasche rimosse non occupano un posto. Una vasca che stai ancora facendo maturare (modalità Nuova vasca) è sempre coperta e non occupa un posto.
 
 ## Abbonarsi o passare a un piano superiore {#subscribing}
 

@@ -71,7 +71,7 @@ Eine Bluetooth-Pumpe erreichst du nur von einem Handy in ihrer Nähe. Stell dich
 
 ## Ein Programm anwenden
 
-Du kannst einer Pumpe einen gespeicherten Zeitplan in einem Schritt geben, ohne die Zeiträume neu zu bauen. Öffne die Pumpe, tippe oben auf **Mehr** und wähl **Gespeicherte Zeitpläne…**. Die Liste enthält jeden Zeitplan, der an diesem Becken gespeichert ist, auch solche, die du an einer anderen Pumpe gebaut hast. Wähl einen und tippe auf **In den Editor laden**. Prüf ihn im Editor und tippe dann auf **Auf Pumpe speichern**. Er ersetzt den ganzen Tag der Pumpe.
+Du kannst einer Pumpe einen gespeicherten Zeitplan in einem Schritt geben, ohne die Zeiträume neu zu bauen. Öffne die Pumpe, tippe auf der Karte **Zeitplan** auf ⋮ und wähl **Gespeicherte Zeitpläne…**. Die Liste enthält jeden Zeitplan, der an diesem Becken gespeichert ist, auch solche, die du an einer anderen Pumpe gebaut hast. Wähl einen und tippe auf **In den Editor laden**. Prüf ihn im Editor und tippe dann auf **Auf Pumpe speichern**. Er ersetzt den ganzen Tag der Pumpe.
 
 ## Prüfen, ob es angekommen ist
 

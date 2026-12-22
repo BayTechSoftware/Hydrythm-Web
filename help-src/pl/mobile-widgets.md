@@ -1,8 +1,8 @@
 ---
 title: Rodzaje widżetów
-description: Każdy typ widżetu na panelu Cora Mobile, od wartości, wskaźnika, wykresu, stanu i gniazda po kafelki urządzeń, i kiedy używać każdego z nich.
+description: Każdy widżet na panelu Cora Mobile, od stylów liczbowych, wskaźników i wykresów po kafelki łączone, dozowania, gniazd i urządzeń.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ Widżety dodajesz i układasz w [edytorze panelu](/help/mobile-dashboard-editing
 
 | Typ | Co pokazuje |
 |---|---|
-| **Wartość** | Bieżący odczyt, jego jednostkę, wiek i źródło |
-| **Wskaźnik** | Łuk z naniesionym Twoim zakresem i znacznikiem na wartości |
+| **Podstawowy**, **Zakres**, **Trend**, **Zmiana**, **Szczegółowy** | Jeden odczyt jako liczba, w pięciu stylach |
+| **Wskaźnik** | Odczyt na skali |
 | **Wykres** | Trend w wybranym zakresie czasu |
-| **Stan** | Odczyt jako zwykły tekst z kolorową kropką |
+| **Stan** | Odczyt jako zwykły tekst |
+| **Połączony** | Kilka odczytów w jednym kafelku |
+| **Dozowanie** | Twoje głowice dozujące w jednym kafelku |
 | **Gniazdo** | Przełącznik z trzema pozycjami: Auto, Wył., Wł. |
 | **ReefBeat** | Jedno urządzenie Red Sea z jego własnym podsumowaniem |
 | **Moduł Apex** | Jeden zamontowany moduł Apex, na przykład Trident albo DŌS |
 | **Jecod** | Jedną pompę Jecod z trybem i intensywnością |
 
-Wszystko po Gnieździe to kafelki **urządzeń**. Każdy należy do konkretnego sprzętu, a nie do parametru, i pokazuje to, co zgłasza dane urządzenie. Cora Max ma też kafelek **Scena**, który dodajesz na Cora Max. Zobacz [Edytowanie panelu Cora Max](/help/max-dashboard-editing).
+Kafelki wymienione po **Gniazdo** to kafelki **urządzeń**. Każdy należy do konkretnego sprzętu, a nie do parametru, i pokazuje to, co zgłasza dane urządzenie. Cora Max ma też kafelek **Scena**, który dodajesz na Cora Max. Zobacz [Edytowanie panelu Cora Max](/help/max-dashboard-editing).
 
 
 ## Rozmiar {#sizing}
 
-**Szerokość** i **Wysokość** mogą mieć wartość **1×** albo **2×**, więc widżet ma jedną albo dwie komórki szerokości i jedną albo dwie wysokości. Wykres nigdy nie ma szerokości jednej komórki. Na panelu z trzema kolumnami wskaźnik o szerokości dwóch komórek zajmuje dwie trzecie rzędu. To zwykle dobry kształt dla najważniejszego parametru.
+**Szerokość** i **Wysokość** mogą mieć wartość **1×** albo **2×**, więc widżet ma jedną albo dwie komórki szerokości i jedną albo dwie wysokości. Kafelki **Połączony** i **Dozowanie** mogą być tak szerokie jak panel. Wykresy i kafelki **Połączony** mają co najmniej dwie komórki szerokości.
 
 ## Co pokazuje widżet parametru {#what-a-parameter-widget-shows}
 
-Widżety Wartość, Wskaźnik, Wykres i Stan pokazują zmierzony parametr i zawsze pokazują trzy rzeczy. Kafelki gniazd i urządzeń pokazują swój stan, bo nie stoi za nimi jeden odczyt.
+Kafelek parametru pokazuje nazwę parametru i ostatnią wartość. Odczyt w zakresie nie ma żadnego ostrzeżenia. Gdy coś wymaga uwagi, kafelek robi się pomarańczowy albo czerwony i mówi dlaczego, na przykład **Blisko granicy** albo **Powyżej celu**. Zobacz [Kolory](/help/mobile-dashboard#colours).
 
-- **Wartość**, dużymi znakami
-- **Wiek** (`teraz`, `1g`, `2d`), czyli jak dawno źródło ostatnio potwierdziło wartość. Dla sondy to chwila, gdy jej urządzenie ostatnio się zgłosiło, więc stały odczyt pozostaje świeży. Dla wyniku testu kropelkowego albo ICP to chwila wykonania testu. Więcej w [Jak czytać panel](/help/mobile-dashboard#how-to-read-a-parameter-widget).
-- **Źródło**, mały znaczek, który mówi, skąd pochodzi liczba
+Gdy odczyt ma ponad 15 minut, kafelek pokazuje też jego wiek, na przykład `1g` albo `2d`. Więcej w [Jak czytać panel](/help/mobile-dashboard#how-to-read-a-parameter-widget).
 
 Widżet parametru nie ma własnego ustawienia zakresu ani źródła. Zakres pochodzi z progów alertów akwarium (przytrzymaj widżet na panelu), a źródło z [Mapowania parametrów](/help/mobile-probes). Dotknij widżetu na panelu, żeby zobaczyć jego pełną historię, każde źródło, które go zgłasza, i pasmo alertu.
 
-## Wartość {#value}
+## Kafelki liczbowe {#value}
 
-To zwykła liczba. Pokazuje bieżący odczyt, jego jednostkę, wiek i źródło.
+Kafelek liczbowy pokazuje odczyt dużymi znakami. Wybierz styl:
 
-Używaj jej dla parametrów, które sprawdzasz po liczbie bardziej niż po trendzie, na przykład wapnia, magnezu albo azotanów.
+| Styl | Co dodaje do liczby |
+|---|---|
+| **Podstawowy** | Nic. Tylko wartość i ewentualne ostrzeżenie |
+| **Zakres** | Pasek pokazujący, gdzie wartość leży względem celu |
+| **Trend** | O ile się przesunęła i mały wykres |
+| **Zmiana** | Zmianę dużymi znakami i wartość, od której się przesunęła |
+| **Szczegółowy** | Większy wykres z minimum, maksimum, średnią i celem |
+
+Wyniki testów kropelkowych i z laboratorium są porównywane z poprzednim testem. Sondy i automatyczne testery są porównywane z wartością sprzed 24 godzin.
+
+Mały kafelek pokazuje mniej. **Szczegółowy** wymaga kafelka o dwóch komórkach szerokości i dwóch wysokości, a gdy brakuje miejsca, pokazuje się jako **Trend**. **Zakres** też pokazuje się jako **Trend**, gdy nie ma zakresu. Na wąskim kafelku, na przykład na panelu z 4 kolumnami, możesz widzieć tylko nazwę, wartość i jednostkę.
 
 ## Wskaźnik {#gauge}
 
-Wskaźnik to łuk z naniesionym zakresem alertu i znacznikiem na bieżącej wartości. Kolor znacznika mówi, gdzie jesteś: w zakresie, w dryfie albo poza nim.
+Wskaźnik pokazuje, gdzie wartość leży na skali. Duży kafelek rysuje łuk z wartością w środku. Mały pokazuje wartość z wąskim paskiem pod spodem. Gdy wartość jest blisko granicy albo za nią, na końcu skali pojawiają się czerwone znaczniki. Bez zakresu nie ma znacznika.
 
 Używaj go dla parametrów, którymi aktywnie zarządzasz, na przykład alkaliczności, pH, zasolenia albo temperatury.
-
-:::note Wskaźnik niech ma co najmniej dwie kolumny szerokości
-Przy jednej kolumnie łuk jest za mały, żeby szybko go odczytać. Jeśli brakuje miejsca, użyj widżetu **Wartość**.
-:::
 
 ## Wykres {#graph}
 
@@ -75,11 +81,34 @@ pH waha się w cyklu dobowym, więc 24 godziny pokazują jego wzorzec. Alkaliczn
 
 ## Stan {#status}
 
-Pokazuje odczyt jako zwykły tekst z kolorową kropką: w zakresie, w dryfie albo poza nim. Używaj go dla parametru, który nie ma przydatnego zakresu dla wskaźnika.
+Pokazuje odczyt jako zwykły tekst. Gdy coś wymaga uwagi, mówi **Blisko granicy** albo **Poza zakresem**. Używaj go dla parametru, który nie ma przydatnego zakresu dla wskaźnika.
+
+## Kafelek łączony {#combined}
+
+Jeden kafelek dla kilku odczytów. Dotknij odczytu, żeby otworzyć jego historię.
+
+- **Chemia wody**: alkaliczność, wapń i magnez.
+- **Biogeny**: azotany i fosforany.
+- **Temperatura**: ostatnie 24 godziny, z wierszem pod wykresem pokazującym, kiedy grzałka, chłodziarka lub wentylator były włączone. W **Ogrzewanie i chłodzenie** w ustawieniach kafelka sprawdź, czy każde gniazdo jest dobrze nazwane.
+- **pH i CO₂ w pokoju**: oba na jednym wykresie. Dostępne, gdy akwarium mierzy CO₂ w pokoju.
+
+## Dozowanie {#dosing-tile}
+
+Jeden kafelek dla głowic dozujących w akwarium, z Apex DŌS, ReefDose albo dozowników Jecod.
+
+- Pełny pasek to to, co pompa zgłasza jako podane.
+- Czarny znacznik pokazuje, gdzie harmonogram powinien być do tej pory.
+- Przerywany pusty pasek oznacza, że dozownik nie zgłasza podanych dawek. Zaplanowana dawka nigdy nie jest pokazana jako podana.
+
+Niebieski oznacza zgodność z harmonogramem, pomarańczowy, że coś się kończy, a czerwony pominiętą dawkę, pusty pojemnik albo usterkę. Kafelek podaje powód. Pokazuje też następną dawkę i ile zostało, jeśli dozownik to zgłasza.
+
+Kafelek pokazuje tylko to, co zgłasza dozownik. Nie wie, czy płyn naprawdę trafił do akwarium, więc jak zwykle sprawdzaj pojemniki i testuj wodę.
+
+W ustawieniach kafelka możesz ułożyć głowice w kolejności i część ukryć.
 
 ## Gniazdo {#outlet}
 
-To przełącznik z trzema pozycjami dla gniazda Apex: **Auto**, **Wył.** i **Wł.** Wybierasz, którym gniazdem steruje.
+To przełącznik z trzema pozycjami dla gniazda, na przykład gniazda Apex: **Auto**, **Wył.** i **Wł.** Wybierasz, którym gniazdem steruje.
 
 - **Auto** oddaje gniazdo temu, co nim zwykle steruje. Może to być harmonogram, reguła albo kontroler, do którego należy.
 - **Wył.** i **Wł.** to ręczne przełączenia. Obowiązują, dopóki ich nie zmienisz.

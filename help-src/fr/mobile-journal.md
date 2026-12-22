@@ -2,7 +2,7 @@
 title: Le journal
 description: Écrivez ou dictez ce que vous avez fait sur votre aquarium, notez les repas et interrogez Cora sur une entrée, pour retrouver plus tard ce qui a causé quoi.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 27
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Le journal est l’endroit où vous notez ce que vous avez fait sur l’aquarium : changements d’eau, nouveaux habitants, changements de dosage, interventions sur l’équipement et tout ce qui sort de l’ordinaire. Quand un paramètre bouge sans que vous sachiez pourquoi, le journal montre ce qui a changé autour de cette date.
 
-Touchez **Journal** dans la rangée de boutons sous le tableau de bord pour ouvrir le **Journal de l’aquarium**. Vous le trouvez aussi dans Paramètres → votre aquarium → **Journal**.
+Sur le tableau de bord, touchez **Journal** sous **Plus pour cet aquarium** pour ouvrir le **Journal de l’aquarium**.
 
 ![Le journal de l’aquarium dans Cora Mobile](img/mobile-journal.webp "Les entrées, de la plus récente à la plus ancienne, avec des puces de catégorie pour les filtrer.")
 
@@ -51,9 +51,9 @@ Certaines entrées sont écrites pour vous. Terminer une tâche d’[entretien](
 
 Dites une fois à Cora comment vous nourrissez d’habitude, puis ne notez que les exceptions.
 
-Pour régler votre routine, ouvrez **Modifier l’aquarium** (le crayon en haut du tableau de bord) et touchez **Routine de nourrissage**. Une carte sur le tableau de bord, **Comment nourrissez-vous d’habitude ?**, vous y mène avec **Configurer la routine** tant que vous ne l’avez pas fait. Pour chaque aliment, indiquez l’aliment, une **Quantité**, une **Unité** (cube, pincée, g, ml, goutte, cuillère ou feuille) et le nombre de **Fois par jour**. Touchez **Ajouter un aliment** pour en ajouter d’autres. Activez **J’utilise un distributeur automatique** si un appareil nourrit à votre place, et ses repas comptent dans la routine. Sous **Poids des portions (facultatif)**, vous pouvez indiquer ce que pèse un cube ou une pincée, pour que Cora puisse comparer les repas dans le temps en grammes.
+Pour régler votre routine, ouvrez **Modifier l’aquarium** (touchez le nom de l’aquarium sur le tableau de bord) et touchez **Routine de nourrissage**. Une carte sur le tableau de bord, **Comment nourrissez-vous d’habitude ?**, vous y mène avec **Configurer la routine** tant que vous ne l’avez pas fait. Pour chaque aliment, indiquez l’aliment, une **Quantité**, une **Unité** (cube, pincée, g, ml, goutte, cuillère ou feuille) et le nombre de **Fois par jour**. Touchez **Ajouter un aliment** pour en ajouter d’autres. Activez **J’utilise un distributeur automatique** si un appareil nourrit à votre place, et ses repas comptent dans la routine. Sous **Poids des portions (facultatif)**, vous pouvez indiquer ce que pèse un cube ou une pincée, pour que Cora puisse comparer les repas dans le temps en grammes.
 
-Quand une journée sort de la routine, touchez **Nourrissage** dans la rangée de boutons sous les widgets, ou l’icône de nourrissage en haut du journal. La feuille **Noter une exception de nourrissage** propose trois choix : **Repas en plus**, **Repas sauté** et **Aliment ou quantité modifié**. Vous pouvez ajouter une **Quantité (facultatif)**. Chacun est une entrée de journal ordinaire, et Reef Buddy s’en sert, pour qu’un aquarium stable ne soit pas mis en cause pour une gâterie que vous lui avez donnée.
+Quand une journée sort de la routine, touchez **Journal de nourrissage** sous **Plus pour cet aquarium → Soins**, ou l’icône de nourrissage en haut du journal. Vous pouvez aussi toucher **Nourrir** sous le nom de l’aquarium, puis **Journal de nourrissage**. La feuille **Journal de nourrissage** propose trois choix : **Repas en plus**, **Repas sauté** et **Aliment ou quantité modifié**. Vous pouvez ajouter une **Quantité (facultatif)**. Chacun est une entrée de journal ordinaire, et Reef Buddy s’en sert, pour qu’un aquarium stable ne soit pas mis en cause pour une gâterie que vous lui avez donnée.
 
 Autres façons dont un repas est noté :
 
@@ -74,7 +74,7 @@ Chaque aquarium a son propre journal, de la plus récente à la plus ancienne en
 
 Pour réduire un long journal, touchez une puce de catégorie en haut : **Observation**, **Préoccupation**, **Urgence**, **Changement** ou **Étape clé**.
 
-L’icône **Chronologie de l’aquarium** en haut ouvre l’histoire de l’aquarium, où les entrées du journal côtoient l’entretien, la population, les tests d’eau et les alertes. Voir [Activité et chronologie](/help/mobile-activity#tank-timeline).
+L’icône **Chronologie de l’aquarium** en haut ouvre l’histoire de l’aquarium, où les entrées du journal côtoient l’entretien, la population, les tests d’eau et les alertes. Voir [Journal d’activité et chronologie](/help/mobile-activity#tank-timeline).
 
 Cora Assistant lit aussi le journal. Il répond à des questions comme *« quand ai-je changé l’eau pour la dernière fois ? »* à partir de vos entrées comme de vos mesures.
 

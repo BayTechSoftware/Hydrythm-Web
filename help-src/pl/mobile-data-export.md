@@ -2,18 +2,18 @@
 title: Eksport danych i usuwanie konta
 description: Wyeksportuj odczyty, dziennik i alerty do plików arkusza kalkulacyjnego, wyloguj się albo usuń konto Cora i zobacz, co to usuwa.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 Zapisy z Twojego akwarium należą do Ciebie. Ta strona pokazuje, jak je wyeksportować i jak usunąć konto, jeśli chcesz.
 
-![Eksportuj moje dane i Usuń konto w Cora Mobile](img/mobile-data.webp "Ustawienia, potem Twoje konto: Eksportuj moje dane i Usuń konto są pod Wyloguj się.")
+![Eksportuj moje dane i Usuń konto w Cora Mobile](img/mobile-data.webp "Eksportuj moje dane i Usuń konto.")
 
 ## Eksport {#exporting}
 
-1. Otwórz **Ustawienia** i dotknij karty konta na górze. Otworzy się **Konto i subskrypcja**.
+1. Otwórz **Ustawienia** i przewiń do **Prywatność i dane**.
 2. Dotknij **Eksportuj moje dane**.
 
 Eksport jest **bezpłatny w każdym planie**, także w darmowym.
@@ -52,7 +52,7 @@ Subskrypcja w App Store albo Google Play należy do **sklepu**. Usunięcie konta
 :::
 
 1. Jeśli chcesz coś zachować, najpierw [to wyeksportuj](#exporting).
-2. Otwórz **Ustawienia**, dotknij karty konta, a potem **Usuń konto**.
+2. Otwórz **Ustawienia**, przewiń do **Prywatność i dane**, a potem dotknij **Usuń konto**.
 3. Przeczytaj potwierdzenie. Jeśli masz subskrypcję w sklepie, jest tam przycisk **Zarządzaj subskrypcją**, żeby najpierw ją anulować.
 4. Dotknij **Usuń**.
 
@@ -62,7 +62,7 @@ Jeśli logowanie było dawno, Cora może poprosić o potwierdzenie tożsamości,
 
 ## Udostępnianie zanonimizowanych danych {#contributing-anonymised-data}
 
-**Ustawienia → Cora Assistant → Udostępniaj zanonimizowane dane akwarium.**
+**Ustawienia → Udostępnianie danych → Udostępniaj zanonimizowane dane akwarium.**
 
 Gdy ten przełącznik jest włączony, historia parametrów akwarium jest zachowywana na potrzeby badań nad rafami, **bez żadnego powiązania z Tobą**. Dzieje się tak, gdy usuwasz akwarium i gdy usuwasz konto. Wyłącz go, a ta historia zostanie usunięta razem ze wszystkim innym.
 

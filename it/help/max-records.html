@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g" open>
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records" class="cur" aria-current="page">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#logging-readings">Registrare le letture</a></li><li><a href="#journal">Diario</a></li><li><a href="#manutenzione">Manutenzione</a></li><li><a href="#popolazione">Popolazione</a></li></ul></nav>
 <p>Cora Max mostra gli stessi registri del telefono, ma qui non puoi modificarli tutti. Ecco cosa puoi fare dallo schermo a parete.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Area</th><th>Su Cora Max</th></tr></thead><tbody><tr><td data-th="Area"><strong>Registra parametri</strong></td><td data-th="Su Cora Max">Inserisci i risultati dei test</td></tr><tr><td data-th="Area"><strong>Diario</strong></td><td data-th="Su Cora Max">Leggi le voci e aggiungine di nuove. Registra <strong>Pasto extra</strong> o <strong>Pasto saltato</strong> con un tocco</td></tr><tr><td data-th="Area"><strong>Manutenzione</strong></td><td data-th="Su Cora Max">Segna un'attività come <strong>Fatto</strong> oppure <strong>Rinvia</strong>. Le attività le crei e le modifichi dal telefono</td></tr><tr><td data-th="Area"><strong>Popolazione</strong></td><td data-th="Su Cora Max">Solo visualizzazione. Aggiungi e modifica dal telefono</td></tr></tbody></table></div>
-<p>Si trovano tutte nel <strong>menu della vasca</strong> (tocca il nome della vasca nella barra in alto) e in <strong>Impostazioni → [la tua vasca]</strong>. Tutto quello che aggiungi qui compare subito sul telefono, e viceversa.</p>
+<p>Si trovano tutte nel <strong>menu della vasca</strong> (tocca il nome della vasca nella barra in alto) e nella pagina della vasca, in <strong>Impostazioni → [la tua vasca]</strong>. Tutto quello che aggiungi qui compare subito sul telefono, e viceversa.</p>
 <h2 id="logging-readings">Registrare le letture</h2>
 <p>Apri <strong>Registra parametri</strong>, tocca un parametro, scrivi la lettura con il tastierino sullo schermo e salva. Va subito nella dashboard e nello storico della vasca, così puoi registrare un test alla vasca dove l'hai fatto. Puoi anche dire <em>"Hey Cora, registra alcalinità 8,1."</em></p>
 <p>Cora controlla ogni numero prima di salvarlo. Se uno sembra un errore di battitura, o è molto fuori dai tuoi ultimi 30 giorni, chiede <strong>Verificare questi valori?</strong> e può suggerire cosa intendevi (<em>"intendevi 8,1?"</em>). Tocca <strong>Torna indietro</strong> per correggerlo, o <strong>Salva comunque</strong> se la lettura è giusta.</p>
@@ -195,8 +195,8 @@
 <h2 id="popolazione">Popolazione</h2>
 <p>È l'inventario completo, con quello che è <strong>Nella vasca</strong> e quello che è <strong>Non più nella vasca</strong>. Qui è in sola visualizzazione. La popolazione si aggiunge e si modifica in Cora Mobile, e quello che aggiungi lì compare subito su questa schermata. Di più in <a href="/it/help/mobile-livestock">Popolazione</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Un solo insieme di registri</p><p>Ogni vasca ha un solo diario, un solo inventario della popolazione e un solo elenco di manutenzione. Cora Max e il telefono mostrano gli stessi registri.</p></aside>
-      <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-rules"><span>Precedente</span><b>Automazioni su Cora Max</b></a><a class="pn-n" href="/it/help/max-activity"><span>Successivo</span><b>Attività su Cora Max</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-10-18.</p>
+      <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-rules"><span>Precedente</span><b>Automazioni su Cora Max</b></a><a class="pn-n" href="/it/help/max-activity"><span>Successivo</span><b>Registro attività su Cora Max</b></a></nav>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -587,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -2,20 +2,20 @@
 title: Dosierprodukte und Dosierrechner
 description: Die Stärke deiner Alkalinitäts-, Calcium- und Magnesiumprodukte prüfen, eigene hinzufügen und mit dem Dosierrechner ausrechnen, wie viel du zugeben musst.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora kann nur dann Dosierungen berechnen, wenn es weiß, wie stark deine Produkte sind. Auf dieser Seite geht es um die Produktliste und den Dosierrechner, der sie nutzt.
 
-Geh zu **Einstellungen → Dosierprodukte**.
+Geh zum Tab **Wissen**, dann zur **Supplement-Bibliothek**.
 
-![Dosierprodukte](img/mobile-dosing.webp "Produkte tragen die Stärke, die Cora für Dosier- und Verbrauchsberechnungen nutzt.")
+![Supplement-Bibliothek](img/mobile-dosing.webp "Produkte tragen die Stärke, die Cora für Dosier- und Verbrauchsberechnungen nutzt.")
 
 ## Die Produktbibliothek {#the-product-library}
 
-Der Bildschirm **Dosierprodukte** listet schon gängige Produkte auf, gruppiert unter **Alkalinität (dKH)**, **Calcium (ppm)** und **Magnesium (ppm)**. Such deins und tippe darauf, um seine Stärke zu prüfen.
+Die **Supplement-Bibliothek** listet schon gängige Produkte auf, gruppiert unter **Alkalinität (dKH)**, **Calcium (ppm)** und **Magnesium (ppm)**. Such deins und tippe darauf, um seine Stärke zu prüfen.
 
 Jede Stärke gibt an, wie stark 1 ml (oder 1 g eines Trockenprodukts) den Wasserwert in einer festen Wassermenge anhebt. Mit dieser Zahl wird aus "5 ml" ein "+0,2 dKH in deinem Becken". Wechsle oben zwischen **pro 100 L** und **pro 100 gal**.
 
@@ -30,6 +30,8 @@ Die Stärke steht fast immer auf dem Etikett, etwa "1 ml pro 100 Liter hebt die 
 :::warning Nimm die Stärke, die der Hersteller angibt
 Stimmt die Stärke nicht, liegt jede Dosis, die Cora für dieses Produkt berechnet, im selben Verhältnis daneben. Findest du die Zahl nicht, lass das Produkt weg. Rate nicht.
 :::
+
+Soll Cora ein Produkt für alle aufnehmen, tippe am Ende der Liste auf **Produkt fehlt? Vorschlagen**. Trag die **Marke** ein und, wenn es um ein einzelnes Produkt geht, das **Produkt**, dann tippe auf **Senden**. Wir prüfen zuerst die Seite des Herstellers, es erscheint also nicht sofort.
 
 Nitrat- und Phosphatprodukte kommen im Rechner aus der eigenen Liste von Cora. Hier kannst du sie nicht hinzufügen.
 

@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -198,7 +198,7 @@
 <p>The first time a lab sends you a result, Cora asks you to approve it before adding it anywhere, even if you only have one tank. You'll see who sent it and can tick <strong>Trust this lab</strong> to skip this check next time a result comes from them.</p>
 <p>Tap <strong>Approve</strong> to bring it in, or <strong>Decline</strong> to delete it without adding it to any tank.</p>
 <h3 id="trusted-labs">Trusted labs and what labs can see</h3>
-<p><strong>Settings → Cora Assistant → Trusted labs</strong> lists every lab you've trusted. The list shows up once you've trusted at least one. <strong>Revoke</strong> removes a lab, so its next result needs your approval again.</p>
+<p><strong>Settings → Data sharing → Trusted labs</strong> lists every lab you've trusted. The list shows up once you've trusted at least one. <strong>Revoke</strong> removes a lab, so its next result needs your approval again.</p>
 <p><strong>Share Cora's analysis with labs</strong>, on the same screen, decides what a lab sees after it sends you a result. On, it can see Cora's scores and written analysis. Off, it only sees that the result was delivered. It's off until you turn it on. The same switch also shows on a report a lab sent you.</p>
 <p>If something here doesn't work, see <a href="/help/troubleshooting">Troubleshooting</a>.</p>
 <h2 id="what-you-get-back">What you get back</h2>
@@ -230,9 +230,9 @@
 <p>On top of your plan's limit, Cora accepts up to 10 ICP uploads a day. An upload turned down for that reason doesn't use up any of your plan's ICP analyses. Cora Mobile only shows a general upload error, though, so if uploads start failing after a lot in one day, try again tomorrow.</p>
 <h2 id="where-reports-live">Where reports live</h2>
 <p>The Intelligence screen keeps the two kinds apart. Lab results are under <strong>ICP REPORTS</strong> and generated reviews under <strong>HEALTH REPORTS</strong>. Each list shows the newest first, with its score. Tap one to open it again in full.</p>
-<p>You can also get to them from <strong>Settings</strong>: open a tank, then <strong>ICP Reports</strong> or <strong>Health Reports</strong>.</p>
+<p>Both lists are on the <strong>Intelligence</strong> tab. Pick the tank at the top.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-assistant"><span>Previous</span><b>Asking Cora</b></a><a class="pn-n" href="/help/mobile-journeys"><span>Next</span><b>Guided journeys</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

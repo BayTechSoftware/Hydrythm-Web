@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#mapping">One list of devices</a></li><li><a href="#shows-as">Choosing what a reading shows as</a></li><li><a href="#tests-and-lab-results">Tests and lab results</a></li><li><a href="#multiple-probes">Multiple probes for one parameter</a></li><li><a href="#recording-probe-care">Recording probe care</a></li></ul></nav>
 <p>Use <strong>Parameter Mapping</strong> to tell Cora which parameter each reading shows as and, when two devices report the same thing, which one to trust. Go to <strong>Settings</strong>, open the tank, and tap <strong>Parameter Mapping</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Tank settings in Cora Mobile, with Parameter Mapping and Connected partners"><img src="/help/img/mobile-tank-settings.webp" alt="Tank settings in Cora Mobile, with Parameter Mapping and Connected partners" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Settings, then your tank: Parameter Mapping is the second row.</figcaption></figure>
-<p>It sits between <strong>Edit tank</strong> and <strong>Alert thresholds</strong>. The pencil at the top of the dashboard opens <strong>Edit tank</strong>, which doesn't have it. You can also reach it from the Neptune™ Apex device page.</p>
+<p>It sits between <strong>Edit tank</strong> and <strong>Alert thresholds</strong>. <strong>Edit tank</strong>, in the tank menu on the dashboard, doesn't have it. You can also reach it from the Neptune™ Apex device page.</p>
 <p>The screen is one list of devices, with a search field (<strong>Search parameters</strong>) above it. Search looks at parameter names, reading names, devices and brands. The same search field is in every parameter picker.</p>
 <h2 id="mapping">One list of devices</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Parameter Mapping in Cora Mobile, with one device opened"><img src="/help/img/mobile-probe-mapping.webp" alt="Parameter Mapping in Cora Mobile, with one device opened" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>One list of devices. Open a device to see its readings and what each one shows as.</figcaption></figure>
@@ -219,7 +219,7 @@
 <p>The parameter view then shows how long ago that probe was calibrated. Probe care also works well as a recurring <a href="/help/mobile-maintenance">maintenance task</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Calibration dates explain disagreements</p><p>When a probe and a test kit disagree, check when you last calibrated the probe. That's usually the answer.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-schedules"><span>Previous</span><b>Scheduling equipment</b></a><a class="pn-n" href="/help/mobile-consumables"><span>Next</span><b>Consumables and refill alerts</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -610,7 +610,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

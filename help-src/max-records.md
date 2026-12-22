@@ -2,7 +2,7 @@
 title: Journal, livestock and maintenance
 description: Log a test, add a journal entry, record a feed and tick off maintenance on Cora Max, and what you still do on your phone.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max shows the same records as your phone, but you can't change all of them 
 | **Maintenance** | Mark a task **Done** or **Snooze** it. You create and edit tasks on your phone |
 | **Livestock** | View only. Add and edit on your phone |
 
-All of them are in the **tank menu** (tap the tank name in the top bar) and under **Settings → [your tank]**. Anything you add here shows up on your phone right away, and the other way round.
+All of them are in the **tank menu** (tap the tank name in the top bar) and on the tank's page under **Settings → [your tank]**. Anything you add here shows up on your phone right away, and the other way round.
 
 ## Logging readings {#logging-readings}
 

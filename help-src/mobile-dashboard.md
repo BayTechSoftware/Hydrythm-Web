@@ -1,112 +1,121 @@
 ---
 title: Reading your dashboard
-description: How to read Cora's dashboard, from widgets, reading age and sources to what the colours mean and the cards that come and go.
+description: How to read Cora's dashboard, from the quick actions and today's cards to reading age, colours and everything for the tank.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 6
 group: Your dashboard
 ---
 
-The dashboard is a grid of **widgets** for one tank. Each widget shows one thing. You decide what goes on it, as described in [Editing your dashboard](/help/mobile-dashboard-editing).
+The dashboard shows one tank. At the top are the tank's name and four buttons, then your sections: today's cards, your **widgets** and everything else for the tank. Each widget is one tile. You decide what goes on it, as described in [Editing your dashboard](/help/mobile-dashboard-editing).
 
 ![A Cora Mobile dashboard](img/mobile-dashboard.webp "The tank header and the Reef Buddy card, then gauges, values, graphs and device tiles.")
 
 ## The tank header {#the-tank-header}
 
-Every dashboard starts with:
+The tank name is at the top. Tap it to open the tank menu:
 
-- The tank name, with a small glyph next to it. Tap the name to rename the tank. That's all it does.
-- **Feed**, only on a tank with a Neptune Apex. It opens **Feed mode** with your Apex's **Feed A** to **Feed D** cycles. Your Apex decides what pauses and when it comes back, as you set it up there. While a cycle runs, the button shows which one, for example **Feed A**. Tap it and choose **Cancel feed** to end it early. Away from home, a Cora Max on the tank sends the command for you.
-- **Running now**, a small tag that shows while something is running, such as a feed mode, a scene or a dose. Tap it for a card with one row per running thing and its clock, and a **Stop** button where Cora can stop that kind of thing. Afterwards the row says **Stopped**, or **Not confirmed** if the device didn't confirm. A feed started outside Cora shows no tag.
-- The newspaper icon, which opens the latest **Reef Buddy** briefing.
-- The share icon, which makes a snapshot of the tank. See [Sharing your tank](/help/mobile-sharing).
-- The ruler, which opens **Units** for this tank. See [Your tank profile](/help/mobile-tank-profile#units).
-- The pencil on the right, which opens [the tank profile](/help/mobile-tank-profile).
+- Your tanks, under **Switch tank**.
+- **Rename**, to change the tank's name.
+- **Edit tank**, which opens [the tank profile](/help/mobile-tank-profile).
 
-:::note Three controls that look alike
-The tank name renames the tank. The pencil on the right opens the tank **profile**. To edit the dashboard itself, tap **Edit dashboard** just under the widgets.
-:::
+If you have more than one tank, you can also swipe sideways to move between them. See [Managing your tanks](/help/mobile-tanks).
 
-If you have more than one tank, swipe sideways to move between them. See [Managing your tanks](/help/mobile-tanks).
+Four buttons sit under the name:
+
+- **Log test**, for entering test-kit readings by hand.
+- **Feed** opens the Feed menu, on every tank. It shows your scenes linked as **Feed start** and **Feed stop**, then, on a tank with a Neptune Apex, your Apex's feed cycles **A** to **D**, then **Feeding log**. Where no scene is linked, **Create scene** makes one. **Edit** opens a linked scene, and a running timed scene shows its remaining time and **Stop**. For the Apex cycles, your Apex decides what pauses and when it comes back, as you set it up there. While a cycle runs, the button shows which one, for example **Feed A**. Tap it and choose **Cancel feed** to end it early. Away from home, a Cora Max on the tank sends the Apex command for you. **Feeding log** records a feeding that differs from your routine. See [The journal](/help/mobile-journal) and [Pause everything for feeding](/help/mobile-automation#pause-for-feeding).
+- **Maintenance**, for the tank's tasks.
+- **Ask Cora**, which opens the [Assistant](/help/mobile-assistant).
+
+While a feed mode, a scene or a dose is running, a banner with its name and a **Stop** button shows above the buttons. Tap the banner to see **Running now**, with one row for each running thing and its clock. **Stop** is there where Cora can stop that kind of thing. Afterwards the row says **Stopped**, or **Not confirmed** if the device didn't confirm. A feed started outside Cora shows no banner.
+
+## Today {#today}
+
+**Today** holds up to three cards. The heading only shows when there is a card.
+
+- **Alerts.** It says how many alerts are active and names them. Tap it to open **Alert thresholds**. With nothing active, a line says **No alerts**.
+- **Due today.** The oldest maintenance task that is due or overdue, with the number of others. Tap **Done** to complete it. You can undo that right away.
+- **Reef Buddy.** Today's briefing, described below.
+
+Tap **×** to put a card away. The alerts and **Due today** cards come back after midnight, or sooner if a new alert or task appears. Putting a card away doesn't clear the alert or finish the task. You can hide the whole **Today** section in **Edit dashboard**.
 
 ## The Reef Buddy card {#the-reef-buddy-card}
 
-Above the widgets, a card sums up the latest briefing. It shows the headline, a score out of 100 once Cora has enough data, the date it's from, and how many insights and drifting readings there are. Tap it to open the full briefing, or close it with **×**. A new card appears with the next briefing. More in [Reef Buddy](/help/mobile-reef-buddy).
+This line in **Today** shows the headline of the latest briefing. It also says if there are readings to review, and gives the date when the briefing isn't from today. Tap it to open the full briefing, or close it with **×** for that day. You can still open it from **Reef Buddy** under **More for this tank**. More in [Reef Buddy](/help/mobile-reef-buddy).
 
 ## How to read a parameter widget {#how-to-read-a-parameter-widget}
 
-A widget for a **measured parameter** always shows the same three things in the same places. Device and control tiles, like an outlet, a dosing unit or a pump, show their own state instead, since there's no single reading behind them.
+A widget for a **measured parameter** shows the reading under the parameter's name. Device and control tiles, like an outlet, a dosing unit or a pump, show their own state instead.
 
-The value is the reading itself, large and in the middle.
+The age, such as `1h` or `2d`, appears once a reading is more than 15 minutes old. It's how long ago the source last confirmed that value, not when the screen last refreshed. For a probe, that's when its device last checked in, so a steady reading from a working probe stays fresh even when the number doesn't change. For a test-kit or ICP result, it's when you took the test. An age that keeps growing on a probe means its device has stopped reporting.
 
-The age sits below or next to it, as `now`, `1h` or `2d`. It's how long ago the source last confirmed that value, not when the screen last refreshed. For a probe, that's when its device last checked in, so a steady reading from a working probe stays fresh even when the number doesn't change. For a test-kit or ICP result, it's when you took the test. An age that keeps growing on a probe means its device has stopped reporting.
+On **Gauge**, **Graph** and **Status** tiles a small source mark sits beside the age. Tap any parameter widget to see where the number came from: a probe, a controller, a lab result, or you with a test kit.
 
-The source badge is the small mark next to the age. It shows where the number came from: a probe, a controller, a lab result, or you with a test kit. Tap the widget to see the source written out, with its recent history.
+Under the **Parameters** heading, a line says when the readings were last updated. If it ends in **via Cora + Cora Cloud**, tap it to see how they reached your phone.
 
 :::note Why the age matters
-A perfect alkalinity reading from four days ago isn't your alkalinity today. Every value shows its age so you can see the difference quickly.
+A perfect alkalinity reading from four days ago isn't your alkalinity today. Check the age before you act on a number.
 :::
 
 ## Colours {#colours}
 
-Cora doesn't use much colour, and each colour always means the same thing:
+A tile whose reading is in range carries no warning. When something needs a look, the whole tile changes colour, shows a small warning sign and, where there's room, says why.
 
-| Colour | Meaning |
+| What you see | Meaning |
 |---|---|
-| Green | Comfortably inside the range for this parameter |
-| Amber | Near an edge. **Usually still inside the range**, in the last tenth of it |
-| Red | Past the edge, and worth acting on |
-| Grey | No verdict. There's no recent reading, or no usable range to judge it by |
+| A plain tile | Inside the range for this parameter, or no range to judge it by |
+| Amber tile: **Near limit** | **Still inside the range**, in the last tenth of it |
+| Amber tile: **Above target** or **Below target** | Just past a range **Cora supplied** |
+| Red tile: **Above target**, **Below target** or **Out of range** | Past your range, or well past Cora's, and worth acting on |
+
+The exact words depend on the tile. The marker on a gauge is also green while the reading is in range.
 
 :::note Amber usually means "fine for now, but drifting"
-Amber is a margin. A reading inside its range but in the last 10% of it turns amber, so you see drift while there's still time to act.
-
 There are two refinements.
 
-**A range you set yourself is a hard line.** Cross it and the widget goes straight to red, with no amber margin. A range **Cora supplied** is softer. Crossing it shows amber for the first 10% past the edge, then red beyond that.
+**A range you set yourself is a hard line.** Cross it and the tile goes straight to red. A range **Cora supplied** is softer. Crossing it shows amber for the first 10% past the edge, then red beyond that.
 
-**A one-sided limit**, such as a ceiling for a contaminant or a floor for a nutrient, is graded on its high edge only. So copper at zero shows green and doesn't turn amber for sitting near the bottom of the scale.
+**A one-sided limit**, such as a ceiling for a contaminant or a floor for a nutrient, is graded on that side only.
 :::
-
-A widget outlined in amber or red needs attention. The whole widget gets the outline, so you'll spot it while scrolling.
 
 To change a range, long-press the widget. More in [Alerts and thresholds](/help/mobile-alerts).
 
 ## Cards that come and go {#cards-that-come-and-go}
 
-Some cards only show when there's something to say. Most of them sit between the header and the widgets.
+Some cards only show when there's something to say. Most of them sit under the four buttons, above your sections.
 
 | Card | When it shows | What to tap |
 |---|---|---|
+| **Log your first water test** | No readings and no linked equipment | The card. See [Setting up Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **Starting a new tank?** | On a tank with no readings at all. Once you've started, it becomes **Continue cycling** | The card, to start guided cycling. See [Guided journeys](/help/mobile-journeys) |
-| **Tank parameters** with *No readings yet* | The tank has no readings yet | **Configure tank** |
-| *Couldn't reach your readings: showing what's cached.* | Cora can't load the latest readings, often with no connection | **Retry** |
 | **Lab result from {lab} is waiting.** | A lab sent a result and Cora needs to know which tank it's for | **Choose tank**. See [ICP and health reports](/help/mobile-icp-health) |
 | Profile prompt (**Unlock smarter insights**) | The tank profile is under 80% complete | The card, to carry on with the profile |
 | **Cora Advanced trial: 9 days left** | The last days of your trial | The card, or **Keep Advanced**. See [Plans and subscriptions](/help/mobile-plans) |
-| **Reef Buddy** | A briefing is ready | The card |
 | **How do you usually feed?** | You haven't set a feeding routine | **Set up routine** |
 | *Red Sea readings have stopped updating.* | Nothing is reading this tank's Red Sea devices | See [Alerts and thresholds](/help/mobile-alerts) |
-| **Log your first water test** | No readings and no linked equipment, under the widgets | The card. See [Setting up Cora Mobile](/help/mobile-setup#the-first-test-card) |
+| *No readings yet* (under **Parameters**) | The tank has no readings yet | **Configure tank** |
+| *Couldn't reach your readings: showing what's cached.* (under **Parameters**) | Cora can't load the latest readings, often with no connection | **Retry** |
 
-## Below the widgets {#below-the-widgets}
 
-![The foot of the dashboard in Cora Mobile](img/mobile-dashboard-foot.webp "Edit dashboard, the Log Parameters, Parameter History and Feeding buttons, and shortcuts to the four record areas.")
+## More for this tank {#below-the-widgets}
 
-From top to bottom you'll find:
+![The foot of the dashboard in Cora Mobile](img/mobile-dashboard-foot.webp)
 
-- A line saying when the dashboard last updated and which sources it used, with **Edit dashboard** beside it. That opens the [dashboard editor](/help/mobile-dashboard-editing).
-- The **Log your first water test** card, on a tank with no readings and no linked equipment.
-- **Log Parameters**, for entering test-kit readings by hand.
-- **Parameter History**, to open the history of any parameter that has data, even one with no widget. See [Looking into a parameter](/help/mobile-metric-detail).
-- **Feeding**, to log a feeding that differs from your routine. See [The journal](/help/mobile-journal).
-- **Journal · Alerts · Maintenance · Livestock**, shortcuts to those areas for this tank.
+This section reaches the rest of the tank's screens, in four groups:
+
+- **Control**: **Scenes**, **Automations** and **Activity Log**.
+- **Care**: **Maintenance**, **Feeding log** and **Livestock**.
+- **Records**: **Journal**, **History**, **Alert thresholds** and **Reef Buddy**. **History** opens the history of any parameter that has data, even one with no widget. See [Looking into a parameter](/help/mobile-metric-detail).
+- **Tank**: **Devices** (this tank's devices), **Edit tank**, **Units** and **Share snapshot**. See [Sharing your tank](/help/mobile-sharing).
+
+You can move **More for this tank** in **Edit dashboard**, but you can't switch it off.
 
 ## Tapping and long-pressing {#tapping-through}
 
 Tap any parameter widget to open its detail. You'll see the full history as a chart, every source that has reported it and your alert band. From there you can compare sources, exclude a bad reading or record probe care. See [Looking into a parameter](/help/mobile-metric-detail).
 
-**Long-press** a parameter widget to set its alert range straight from the dashboard.
+**Long-press** a single parameter widget to set its alert range straight from the dashboard.
 
 ## If a widget has no value {#if-a-widget-has-no-value}
 

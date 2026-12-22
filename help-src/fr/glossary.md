@@ -2,7 +2,7 @@
 title: Glossaire
 description: Ce que Cora entend par aquarium, source, widget, seuil, Cora Max principal, mode nourrissage, scène et les autres mots que vous verrez dans Cora Mobile et sur Cora Max.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -89,7 +89,7 @@ Une distribution de liquide par une tête DŌS ou une autre pompe doseuse, avec 
 
 ## Mode nourrissage {#feed-mode}
 
-Une pause pour nourrir. Sur un Neptune Apex, **Nourrir** lance l’un des cycles de nourrissage, **A** à **D**, programmés sur l’Apex, et l’Apex décide de ce qui se met en pause et du moment où cela repart. Une pompe Jecod peut se mettre en pause pour le nourrissage depuis sa propre page. Certaines pompes Jecod ne peuvent pas terminer la pause d’elles-mêmes : gardez la page de la pompe ouverte sur votre téléphone jusqu’à la fin de la pause, sinon la pompe reste arrêtée. Voir [Prises et commandes](/help/max-controls) et [Contrôler votre équipement](/help/mobile-device-control).
+Une pause pour nourrir. **Nourrir** ouvre vos scènes liées comme **Début du repas** et **Fin du repas** et, sur un aquarium équipé d’un Neptune Apex, les cycles de nourrissage **A** à **D** programmés sur l’Apex. Pour ceux-là, l’Apex décide de ce qui se met en pause et du moment où cela repart. Une pompe Jecod peut se mettre en pause pour le nourrissage depuis sa propre page. Certaines pompes Jecod ne peuvent pas terminer la pause d’elles-mêmes : gardez la page de la pompe ouverte sur votre téléphone jusqu’à la fin de la pause, sinon la pompe reste arrêtée. Voir [Prises et commandes](/help/max-controls) et [Contrôler votre équipement](/help/mobile-device-control).
 
 ## Routine d’alimentation {#feeding-routine}
 
@@ -145,7 +145,7 @@ Le Cora Max qui lit pour vous l’équipement d’un aquarium sur votre réseau.
 
 ## Code PIN de récupération {#recovery-pin}
 
-Un nombre à six chiffres que Cora Max affiche à la fin de la configuration. C’est le seul moyen d’entrer en récupération sur ce Cora Max. Vous le trouvez aussi avec les détails du Cora Max dans Cora Mobile. Voir [Mises à jour et récupération](/help/max-updates).
+Un nombre à six chiffres que Cora Max affiche à la fin de la configuration. Il ouvre la récupération sur ce Cora Max, et Cora Max le demande avant une réinitialisation d’usine ou une nouvelle association. Vous le trouvez aussi avec les détails du Cora Max dans Cora Mobile. Voir [Mises à jour et récupération](/help/max-updates).
 
 ## Red Sea ReefBeat
 
@@ -161,7 +161,7 @@ L’écran de Cora Max qui montre tous vos aquariums côte à côte. À l’écr
 
 ## Aquarium supprimé {#removed-tank}
 
-Un aquarium que vous avez retiré. Ses données sont conservées, et vous pouvez le faire revenir depuis **Paramètres → Aquariums supprimés**. Voir [Gérer vos aquariums](/help/mobile-tanks). Il n’est jamais affiché, n’envoie ni alertes ni rappels, et ses automatisations s’arrêtent.
+Un aquarium que vous avez retiré. Ses données sont conservées, et vous pouvez le faire revenir depuis **Paramètres → Gérer les aquariums → Aquariums supprimés**. Voir [Gérer vos aquariums](/help/mobile-tanks). Il n’est jamais affiché, n’envoie ni alertes ni rappels, et ses automatisations s’arrêtent.
 
 
 ## Design enregistré {#saved-design}

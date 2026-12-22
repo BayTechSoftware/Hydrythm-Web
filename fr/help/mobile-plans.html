@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -191,7 +191,7 @@
 <p>Les sessions vocales ont leur propre compteur, et chaque réponse parlée consomme aussi votre quota de messages. Tous les forfaits payants comprennent Reef Buddy, l’import et l’analyse ICP pour les laboratoires que Cora lit, la comparaison avec votre propre historique, et <strong>Concevoir avec l’IA</strong> pour les tableaux de bord (jusqu’à 5 designs réussis par jour pour chaque aquarium ; la journée redémarre à minuit UTC).</p>
 <aside class="cal cal-note"><p class="cal-t">Le forfait Expert n’est pas l’écran Cora Max</p><p>Le <strong>forfait Expert</strong> est un abonnement. <strong>Cora Max</strong> est l’écran installé près de votre aquarium. Vous n’avez pas besoin de l’un pour avoir l’autre.</p></aside>
 <h3 id="which-tanks-get-ai">Quels aquariums ont l’IA</h3>
-<p>Reef Buddy et la surveillance par l’IA couvrent autant d’aquariums que votre forfait le permet, comptés à partir du haut de <strong>Paramètres → Réorganiser les aquariums</strong>. Pour inclure un aquarium, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.</p>
+<p>Reef Buddy et la surveillance par l’IA couvrent autant d’aquariums que votre forfait le permet, comptés à partir du haut de <strong>Paramètres → Gérer les aquariums → Réorganiser les aquariums</strong>. Pour inclure un aquarium, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.</p>
 <h2 id="subscribing">S’abonner ou passer à un forfait supérieur</h2>
 <ol><li>Ouvrez <strong>Paramètres</strong> et touchez la carte du compte en haut. <strong>Compte et abonnement</strong> s’ouvre.</li><li>À côté de votre forfait, touchez <strong>Voir les forfaits</strong> (en Free ou pendant l’essai), <strong>Passer à un forfait supérieur</strong> (en Essential) ou <strong>Passer à Expert</strong> (en Advanced).</li><li>Choisissez <strong>Mensuel</strong> ou <strong>Annuel</strong>. Le prix annuel indique combien vous économisez.</li><li>Choisissez un forfait et touchez <strong>S’abonner</strong>.</li><li>Confirmez auprès de l’App Store ou de Google Play. Votre nouveau forfait se débloque dès que la boutique le confirme.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Le choix du forfait dans Cora Mobile, avec Mensuel et Annuel"><img src="/help/img/mobile-paywall.webp" alt="Le choix du forfait dans Cora Mobile, avec Mensuel et Annuel" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Choisissez Mensuel ou Annuel, puis un forfait, puis S’abonner.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>Si ce n’est toujours pas là, touchez <strong>Restaurer les achats</strong>. Si les Paramètres indiquent <em>Impossible de vérifier votre forfait</em>, vérifiez votre connexion et touchez <strong>Réessayer</strong>. Votre accès ne change pas pendant que Cora vérifie. Si rien de tout cela ne marche, écrivez à <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> en indiquant la date de l’achat.</p>
 <p>Vos données restent à vous quel que soit votre forfait. Plus de détails dans <a href="/fr/help/mobile-data-export">Exporter vos données et supprimer votre compte</a>. Pour signaler un problème de facturation depuis Cora Mobile, voir <a href="/fr/help/mobile-support">Signaler un problème</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-multi-device"><span>Précédent</span><b>Plus d’un appareil Cora</b></a><a class="pn-n" href="/fr/help/mobile-data-export"><span>Suivant</span><b>Exporter vos données et supprimer votre compte</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-10-18.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

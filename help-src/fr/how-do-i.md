@@ -75,6 +75,8 @@ Choisissez la tâche que vous voulez faire. Chaque lien ouvre les étapes corres
 - [Effacer un avertissement « dose peut-être encore »](/help/troubleshooting#head-may-still-be-dosing)
 - [Éteindre une pompe pour quelques minutes](/help/mobile-assistant#what-cora-can-change)
 - [Créer une automatisation](/help/mobile-automation)
+- [Lancer quelque chose quand une prise s’allume ou s’éteint](/help/mobile-automation#triggers)
+- [Voir ce qui a été commuté en dehors de Cora](/help/mobile-activity#outside-changes)
 - [Être prévenu quand mon Cora Max se déconnecte](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Suivi

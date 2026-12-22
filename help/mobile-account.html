@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -205,9 +205,9 @@
 <h2 id="lab-and-icp-emails">Lab and ICP emails</h2>
 <p>Labs and emailed ICP results find your account by email address. If your lab knows a different address from the one you sign in with, or you signed in with a hidden Apple email, add it under <strong>Settings → your account card → Lab &amp; ICP emails</strong>. Tap <strong>Add lab email</strong>, then <strong>Send code</strong>, enter the 6-digit code from the email and tap <strong>Verify</strong>. You can add up to 3. The steps are in <a href="/help/mobile-icp-health">ICP and health reports</a>.</p>
 <h2 id="signing-out">Signing out</h2>
-<p><strong>Settings → your account → Sign Out</strong> signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. <a href="/help/mobile-data-export">Your data</a> explains how signing out differs from deleting your account.</p>
+<p><strong>Settings → your account card → Sign Out</strong> signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. <a href="/help/mobile-data-export">Your data</a> explains how signing out differs from deleting your account.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-tanks"><span>Previous</span><b>Managing your tanks</b></a><a class="pn-n" href="/help/mobile-dashboard"><span>Next</span><b>Reading your dashboard</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

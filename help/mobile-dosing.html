@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing" class="cur" aria-current="page">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -175,16 +175,17 @@
       
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-product-library">The product library</a></li><li><a href="#adding-your-own">Adding your own</a></li><li><a href="#the-dose-calculator">The dose calculator</a></li><li><a href="#consumption">Consumption</a></li><li><a href="#dosing-equipment">Dosing equipment</a></li></ul></nav>
 <p>Cora can only do dosing maths if it knows how strong your products are. This page covers the product list and the dose calculator that uses it.</p>
-<p>Go to <strong>Settings → Dosing Products</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Dosing products"><img src="/help/img/mobile-dosing.webp" alt="Dosing products" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Products carry the strength Cora uses for dose and consumption calculations.</figcaption></figure>
+<p>Go to the <strong>Knowledge</strong> tab, then <strong>Supplement Library</strong>.</p>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Supplement Library"><img src="/help/img/mobile-dosing.webp" alt="Supplement Library" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Products carry the strength Cora uses for dose and consumption calculations.</figcaption></figure>
 <h2 id="the-product-library">The product library</h2>
-<p>The <strong>Dosing products</strong> screen already lists common products, grouped under <strong>Alkalinity (dKH)</strong>, <strong>Calcium (ppm)</strong> and <strong>Magnesium (ppm)</strong>. Find yours and tap it to check its strength.</p>
+<p>The <strong>Supplement Library</strong> already lists common products, grouped under <strong>Alkalinity (dKH)</strong>, <strong>Calcium (ppm)</strong> and <strong>Magnesium (ppm)</strong>. Find yours and tap it to check its strength.</p>
 <p>Each strength is how much 1 ml (or 1 g of a dry product) raises the parameter in a set volume of water. That's the number that turns "5 ml" into "+0.2 dKH in your tank". Switch between <strong>per 100 L</strong> and <strong>per 100 gal</strong> at the top.</p>
 <p>Only change a built-in strength if your bottle says something different. Tap the product to open <strong>Adjust strength</strong>. <strong>Reset to default</strong> puts Cora's figure back.</p>
 <h2 id="adding-your-own">Adding your own</h2>
 <p>If your product isn't listed, tap <strong>+</strong> (<strong>Add custom product</strong>). Give it a <strong>Product name</strong>, choose <strong>Liquid (ml)</strong> or <strong>Dry (g)</strong>, and fill in its strength for alkalinity, calcium or magnesium. Leave a field blank if the product doesn't move it. A two-part fills in one each, a balanced product several.</p>
 <p>The strength is almost always on the label, something like "1 ml per 100 litres raises alkalinity by 0.1 dKH".</p>
 <aside class="cal cal-warning"><p class="cal-t">Use the strength the manufacturer gives</p><p>If the strength is wrong, every dose Cora works out for that product is wrong by the same proportion. If you can't find the figure, leave the product out. Don't guess.</p></aside>
+<p>To ask Cora to add a product for everyone, tap <strong>Product missing? Suggest it</strong> at the end of the list. Fill in the <strong>Brand</strong>, and the <strong>Product</strong> if it's one product, then tap <strong>Send</strong>. We check the maker's page first, so it won't appear straight away.</p>
 <p>Nitrate and phosphate products come from Cora's own list in the calculator. You can't add them here.</p>
 <p>Your tank's <strong>salt mix</strong> isn't a dosing product. You set it on the tank's profile, and Cora has a catalog of common reef salts with their published figures, with sources, to choose from. See <a href="/help/mobile-tank-profile">Your tank profile</a>.</p>
 <h2 id="the-dose-calculator">The dose calculator</h2>
@@ -204,7 +205,7 @@
 <p>An automation can also dose from a DŌS head, capped at 10 mL per head per day unless you set a daily limit for that head in its settings. See <a href="/help/mobile-automation#actions">Automations and scenes</a>.</p>
 <p>A ReefDose head has its own <strong>Maximum daily dose</strong>, 300 mL a day to start with. It limits what automations, the Assistant and voice may dose, and you can change it in the head's settings. See <a href="/help/mobile-device-control#reefdose">ReefDose</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-journal"><span>Previous</span><b>The journal</b></a><a class="pn-n" href="/help/mobile-maintenance"><span>Next</span><b>Maintenance</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-12-06.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-23.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -595,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

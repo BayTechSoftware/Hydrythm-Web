@@ -2,14 +2,14 @@
 title: Tatile çıkarken: akvaryum bakıcınız için bir plan
 description: Tatil modunu açın, akvaryum bakıcınız için bir kontrol listesi hazırlayın ve bunu canlı ölçümler gösteren, hesap gerektirmeden açılan salt okunur bir sayfa olarak paylaşın.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 Tatil modu, siz yokken akvaryumunuza başka birinin bakmasına yardım eder. Tarihleri ve işleri siz seçersiniz, Cora da bakıcınıza göndereceğiniz bir web sayfası hazırlar.
 
-Ayarlar → akvaryumunuz → **Tatil modu** yoluna gidin. Birden fazla akvaryumunuz varsa en üstte akvaryumu seçin. Her akvaryumun kendi planı vardır.
+Ayarlar → akvaryumunuz → **Paylaşım** altındaki **Tatil modu** yoluna gidin. Birden fazla akvaryumunuz varsa en üstte akvaryumu seçin. Her akvaryumun kendi planı vardır.
 
 ![Cora Mobile'da tatil modu](img/mobile-vacation.webp "Akvaryum, uyarıların size gelmeye devam ettiğine dair bir hatırlatma, seyahat tarihleri ve bakıcı kontrol listesi.")
 
@@ -38,7 +38,7 @@ Bağlantı, dönüş tarihinizden 2 gün sonrasına kadar çalışır. **Yeni ba
 
 ## Siz yokken {#while-away}
 
-Ölçümler, uyarılar, Reef Buddy, dozaj ve otomasyonlar dahil her şey her zamanki gibi çalışmaya devam eder. Tatil modu hiçbir şeyi duraklatmaz. Açıkken Ayarlar'ın en üstünde *Tatil modu açık* yazar. Planı gözden geçirmek ya da sonlandırmak için buna dokunun.
+Ölçümler, uyarılar, Reef Buddy, dozaj ve otomasyonlar dahil her şey her zamanki gibi çalışmaya devam eder. Tatil modu hiçbir şeyi duraklatmaz. Açıkken Ayarlar'da akvaryumun satırında **Tatil açık** yazar. Planı gözden geçirmek ya da sonlandırmak için akvaryumu açıp **Tatil modu**'na dokunun.
 
 :::warning Uyarılar size gelmeye devam eder
 Bakıcının sayfası etkin uyarıları gösterir ama bakıcıya hiçbir zaman bildirim gitmez. Parametre uyarıları telefonunuza gelmeye devam eder. Telefonunuza ulaşılabilir olsun ve numaranızı plana yazın. Yola çıkmadan önce [bildirim ayarlarınıza](/help/mobile-notifications) göz atın.

@@ -1,32 +1,38 @@
 ---
-title: Attività su Cora Max
+title: Registro attività su Cora Max
 description: Controlla su Cora Max se un comando è davvero arrivato alla tua attrezzatura, chi o cosa l'ha chiesto e perché uno è stato rifiutato.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 12
 group: Records
 twin: mobile-activity
 ---
 
-Attività è il registro di ogni tentativo di cambiare qualcosa sulla tua attrezzatura, e di cosa ne è stato. È lo stesso registro che mostra il telefono. Guarda qui per prima cosa quando qualcosa che hai chiesto sembra non essere successo.
+Il Registro attività è il registro dei tentativi di cambiare qualcosa sulla tua attrezzatura, come commutazioni delle prese, dosi, impostazioni di pompe e luci, programmazioni e piani di dosaggio, e di cosa ne è stato. È lo stesso registro che mostra il telefono. Guarda qui per prima cosa quando qualcosa che hai chiesto sembra non essere successo.
 
-Aprilo dal **menu della vasca** (tocca il nome della vasca nella barra in alto), oppure vai in **Impostazioni → [la tua vasca] → Attività**.
+Aprilo dal **menu della vasca** (tocca il nome della vasca nella barra in alto), oppure vai in **Impostazioni → [la tua vasca] → Registro attività**. Il riquadro **Registro attività** nella schermata delle impostazioni mostra lo stesso registro per tutte le vasche, con un filtro per **Tutto**, **Casa** e ogni vasca.
 
 ![Il registro dell'attività su Cora Max](img/max-activity.webp "La legenda in alto spiega ogni esito.")
 
 ## Cosa ti dice ogni voce {#what-each-entry-tells-you}
 
-Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio *Risalita: Spenta*, e l'orario. Ti dice anche altre due cose.
+Ogni riga mostra l'attrezzatura e cosa è stato chiesto, per esempio *Risalita: Spenta*, e l'orario. Quando c'è un valore, una testa o una porta, la riga li mostra. Ti dice anche altre due cose.
 
 
 Per vedere cosa ha fatto una scena o un’automazione, tocca **Casa** (o **Tutto**).
 
 **Vasca, Casa o Tutto.** In alto ci sono tre etichette: il nome della tua vasca, **Casa** e **Tutto**. **Casa** elenca le azioni che non appartengono a nessuna vasca. Una scena o un’automazione che non tocca nessuna vasca, o ne tocca più di una, registra qui la sua riga **Scena** (*Scena eseguita*). **Tutto** mostra insieme la vasca e Casa, dal più recente.
 
-**Cosa l'ha chiesto.** Per esempio **Toccato su questo Cora**, **Voce su questo Cora**, **App Cora**, **Voce nell'app Cora**, **Regola di automazione** o **Inviato dal cloud**.
+**Cosa l'ha chiesto.** Per esempio **Toccato su un Cora**, **Voce su un Cora**, **App Cora**, **Voce nell’app Cora**, **Regola di automazione**, **Inviato da Cora Cloud** o **Modificato sul dispositivo**.
 
 
 **Che strada ha fatto.** **LAN** vuol dire che è passato sulla tua rete. **TRAMITE CLOUD** vuol dire che è passato da Cora Cloud. Se hai più di un Cora Max, la voce dice anche quale l'ha eseguito.
+
+## Cambi fatti fuori da Cora {#outside-changes}
+
+Una presa Neptune Apex o una pompa Red Sea ReefRun commutata sul dispositivo o nell'app del produttore compare come **Modificato sul dispositivo**. Una presa Apex conta quando viene messa a mano su On o Off. Quello che il programma Apex fa in Auto non viene registrato.
+
+Vengono registrati solo accensioni e spegnimenti, non velocità o modalità. Cora si accorge del cambio alla lettura successiva, quindi l'orario sulla riga può essere in ritardo di qualche minuto. Vengono registrate anche le pompe Jecod. Sono lette meno spesso, ogni 30 minuti se non lo cambi, quindi la loro riga può arrivare con questo ritardo. Non viene registrato nulla per una commutazione fatta mentre Cora non leggeva il dispositivo, per esempio mentre questo Cora Max era spento. Quando Cora non riesce a capire chi l'ha commutato, la riga non la scrive.
 
 ## I quattro esiti
 
@@ -55,4 +61,4 @@ Se i conti ancora non tornano, vedi [Capire perché qualcosa è cambiato](/help/
 
 ## Leggerla insieme al diario
 
-Attività mostra cosa ha fatto il sistema. Il [diario](/help/max-records#journal) mostra cosa hai fatto tu a mano. Insieme spiegano la maggior parte delle sorprese.
+Il Registro attività mostra cosa ha fatto il sistema. Il [diario](/help/max-records#journal) mostra cosa hai fatto tu a mano. Insieme spiegano la maggior parte delle sorprese.

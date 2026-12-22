@@ -57,9 +57,10 @@ Los tipos de tarjeta son Valor, Medidor, Gráfico, Estado, Toma, Escena, ReefBea
 
 
 
-## Tomas y alimentación {#outlets-feed}
 
-**Tomas y alimentación** en el editor elige qué tomas y ciclos de alimentación aparecen en **Controles**, el cajón que abres deslizando hacia arriba desde la parte de abajo del panel. No añade tarjetas. Si no eliges ninguno, Controles los lista todos. Para poner una toma en la propia cuadrícula, añade una tarjeta **Toma**. Más información en [Tomas y controles](/help/max-controls).
+## Alimentación y tomas {#outlets-feed}
+
+**Alimentación y tomas** en el editor elige qué tomas y ciclos de alimentación del Apex aparecen en el cajón que abres deslizando hacia arriba desde la parte de abajo del panel. No añade tarjetas. Si no eliges ninguno, el cajón los lista todos. Para poner una toma en la propia cuadrícula, añade una tarjeta **Toma**. Más información en [Tomas y controles](/help/max-controls).
 
 Cuando quitas un dispositivo de un acuario, sus mosaicos salen solos del panel, en tu teléfono y en cada Cora Max de ese acuario. Un mosaico cuyo dispositivo ya no está dice **Este dispositivo ya no está en este acuario** y no abre nada.
 

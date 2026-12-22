@@ -2,7 +2,7 @@
 title: Escenas en Cora Max
 description: Crea, ejecuta, edita y elimina escenas en Cora Max, desde Ajustes, Escenas o una tarjeta de escena en el panel, con todos los tipos de paso que puede tener una escena.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 9
 group: Alerts and automation
 twin: mobile-automation
@@ -16,7 +16,7 @@ Una escena no tiene disparador: la ejecutas tú, o la ejecuta una automatizació
 
 ## Dónde están las escenas {#where-to-find-scenes}
 
-**Ajustes → Escenas** abre la lista de todas las escenas de todos tus acuarios. Si tienes más de un acuario, hay una etiqueta de filtro para cada uno, además de **Todos los acuarios**. Justo debajo está **Ajustes → Automatizaciones**, que es la lista de automatizaciones, no de escenas.
+**Ajustes → Escenas** abre la lista de todas las escenas de todos tus acuarios. Si tienes más de un acuario, hay una etiqueta de filtro para cada uno, además de **Todos los acuarios**. Al lado está el mosaico **Automatizaciones**, que es la lista de automatizaciones, no de escenas.
 
 Toca una escena para editarla, o toca **Nueva escena** para crear una. Si tienes más de un acuario y no hay ningún filtro elegido, Cora Max pregunta **¿Para qué acuario es esta escena?**
 
@@ -27,10 +27,10 @@ Toca una escena para editarla, o toca **Nueva escena** para crear una. Si tienes
 ![Un formulario Nueva escena vacío en Cora Max](img/max-scene-builder.webp "Una escena nueva: un nombre, Permanente o Temporizada, Preguntar antes de ejecutar y después Añadir paso.")
 
 1. Escribe un **Nombre de la escena**.
-2. Toca **Añadir paso** y elige qué hace el paso. Solo ves los tipos de equipo que tiene este acuario:
+2. Toca **Añadir paso** y elige qué hace el paso. Ves los tipos de equipo que tiene cualquier acuario de este Cora Max. En un paso de dispositivo eliges el dispositivo entre todos esos acuarios, agrupados bajo el nombre de cada acuario, así que una escena puede usar varios acuarios. Si no se puede leer un acuario, Cora Max dice *No se pudo comprobar <tank>.* y muestra **Reintentar**. Los tipos de paso son:
    - **Controlar equipo del Apex**: pon una toma de Neptune Apex en **ENCENDIDO**, **APAGADO** o **AUTO**.
    - **Controlar un equipo Red Sea**: elige un **Dispositivo Red Sea** y qué **Hacer**. Mira la lista de más abajo.
-   - **Controlar una bomba de circulación**: fija el caudal, el modo de olas o la frecuencia de una bomba Jecod, enciéndela o apágala, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación.
+   - **Controlar una bomba Jecod o de circulación**: fija el caudal, el modo de olas o la frecuencia de una bomba Jecod, enciéndela o apágala, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación. Una bomba que solo se comunica por Bluetooth no se puede usar en una escena ni en una automatización.
    - **Iniciar o terminar un ciclo de alimentación Apex**: elige el **Ciclo** (Alimentación A, B y así) y **Iniciar el ciclo de alimentación**, o **Terminar ahora el ciclo de alimentación**. El Apex lleva el temporizador y se reanuda solo.
    - **Iniciar una prueba Trident**: alcalinidad, combinada o nutrientes. Cada ejecución gasta reactivo.
    - **Dosificar con un cabezal DŌS**: elige el **Cabezal DŌS** y **Qué hacer**: **Dosificar ahora** (con una cantidad), **Pausar el horario del cabezal**, **Reanudar el horario del cabezal** o **Fijar el volumen del recipiente** (el volumen actual del recipiente y, si quieres, su tamaño).
@@ -53,12 +53,29 @@ Toca una escena para editarla, o toca **Nueva escena** para crear una. Si tienes
 - **ReefMat:** **avanzar el rollo**, **avance automático**, **reanudar tras un atasco**, **sensor limpiado**, **avance programado**. Una regla reanuda el ReefMat como máximo una vez cada 30 minutos.
 - **ReefATO+:** **ATO: iniciar un llenado manual**, **detener el llenado**, **llenado automático**, **configurar volumen del depósito**, **borrar fallo / reanudar** y **rellenar durante un tiempo elegido** (de 1 a 60 segundos; Cora Max detiene la bomba al terminar el tiempo).
 
+
 :::note Dosis en una escena
 Un cabezal Neptune DŌS es un paso de escena: usa **Dosificar con un cabezal DŌS**. Un paso **ReefDose: dosificar ahora** también lo es, y tiene su propio **Máximo por dosis (mL)**. Déjalo vacío para 10 mL. Una dosis por encima de ese tope se rechaza, nunca se reduce.
 
 Además, cada cabezal dosificador tiene su propio límite diario para escenas, automatizaciones y Cora Assistant, que se aplica cuando la escena se ejecuta: el **Límite diario para automatizaciones y el asistente** en un cabezal DŌS (10 mL al día si no lo cambias en los ajustes del cabezal) y la **Dosis diaria máxima** en un cabezal ReefDose. Un paso que superaría el límite de su cabezal se rechaza. Deja **Preguntar antes de ejecutar** activado en cualquier escena que dosifique.
 :::
 
+
+### Pausar todo para dar de comer {#pause-for-feeding}
+
+**¿Cómo pauso todo mientras doy de comer?** Crea dos escenas y vincúlalas a Alimentación.
+
+1. Crea una escena para el inicio de la comida. Hazla **Temporizada**, unos minutos más larga de lo que sueles necesitar.
+2. Añade los pasos: pon las bombas en modo alimentación, pon en **Apagado** el skimmer y las demás tomas que no quieres en marcha, y empieza un ciclo de alimentación del Apex si tienes un Apex.
+3. En **Mostrar en el menú de alimentación**, elige **Iniciar comida**.
+4. Crea una segunda escena que lo vuelva a encender todo, y elige **Terminar comida** para ella.
+5. Desliza hacia arriba en el panel y toca tu escena de inicio. Cuando termines, toca tu escena de fin.
+
+Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Una alimentación de Jecod termina sola cuando pasa su tiempo.
+
+:::warning Vuelve a encender la bomba de retorno y el calentador
+Si **Iniciar comida** apaga la bomba de retorno o el calentador, **Terminar comida** debe volver a encenderlos. En una toma del Apex, vuelve a ponerla en **Auto**. Deja la escena **Iniciar comida** como **Temporizada**: cuando se acaba el tiempo, Cora restaura solo las tomas. El resto de equipos se queda como lo dejó la escena, así que **Terminar comida** todavía tiene que volver a arrancarlo.
+:::
 
 ## Ejecutar una escena {#running-a-scene}
 
@@ -68,7 +85,7 @@ Si la escena pregunta antes de ejecutarse, Cora Max lista primero lo que va a ha
 
 Mientras una escena temporizada está en marcha, su tarjeta hace una cuenta atrás hasta el final y muestra **Detener** por si quieres terminarla antes. La tarjeta de una escena permanente la muestra en marcha hasta que tocas **Detener**. Cuando una escena termina o la detienes, la tarjeta muestra **Restaurando…** mientras Cora devuelve los equipos a como estaban.
 
-Ejecutar o detener una escena pasa por Cora Cloud, como cualquier otra orden. Encontrarás el resultado en [Actividad](/help/max-activity).
+Ejecutar o detener una escena pasa por Cora Cloud, como cualquier otra orden. Encontrarás el resultado en el [Registro de actividad](/help/max-activity).
 
 También puedes ejecutar una escena por voz: *"Ejecuta la escena de cambio de agua."* El bloqueo infantil lo impide como cualquier otro control. Si no, usa la tarjeta, **Ajustes → Escenas** o tu teléfono.
 

@@ -2,7 +2,7 @@
 title: Sorun giderme
 description: Eski bir ölçümü, çevrimdışı olan bir cihazı, ulaşmayan bir komutu, eşleşmeyen bir Cora Max'i ya da kapanmayan bir uyarıyı düzeltin.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 1
 ---
 
@@ -33,7 +33,7 @@ Bunları sırayla kontrol edin.
 
 Gri, Cora'nın o ölçümü değerlendirmediği anlamına gelir. Üç olağan neden vardır.
 
-1. Onun uyarısı kapalı. Uyarı Merkezi'nin **Kurallar** sekmesinde yeniden açın.
+1. Onun uyarısı kapalı. **Uyarı eşikleri** sayfasının **Kurallar** sekmesinde yeniden açın.
 2. Onu değerlendirecek bir aralığı yok. Widget'a uzun basın ve bir aralık ayarlayın.
 3. Ölçüm çok eski. Widget'taki yaşı kontrol edin, sonra yeni bir ölçüm kaydedin ya da cihazı kontrol edin.
 
@@ -70,12 +70,12 @@ Bu beklenen bir durumdur. Göstergeler, kutucuklar ve geçmiş seçtiğiniz biri
 
 Ölçümleriniz, geçmişiniz ve günlüğünüz düzenden ayrı saklanır, bu yüzden hiçbir şey kaybetmediniz.
 
-- **Telefonunuzda** düzenleyicide geri alma ya da kayıtlı tasarım yoktur. **Panoyu düzenle**'yi açın ve widget'ları geri koyun. Ayrıntılar [Panonuzu düzenleme](/help/mobile-dashboard-editing) sayfasında.
+- **Telefonunuzda** bir kutucuğu kaldırdıktan hemen sonra **Geri al**'a dokunun. Telefon düzenleyicisinde kayıtlı tasarım yoktur, bu yüzden sonrasında **Panoyu düzenle**'yi açın ve widget'ları geri koyun. Ayrıntılar [Panonuzu düzenleme](/help/mobile-dashboard-editing) sayfasında.
 - **Cora Max'te** kayıtlı bir tasarım yükleyin: **Pano düzeni**'ni açın, **Panolarım**'a dokunun ve birini seçin. Kaydetmediyseniz düzeni yeniden oluşturun ve **Bu tasarımı kaydet**'e dokunun, böylece bir dahaki sefere tek dokunuş yeter. Ayrıntılar [Cora Max panosunu düzenleme](/help/max-dashboard-editing#saving-layouts) sayfasında.
 
 ### Bir şeyin neden değiştiğini bulma {#establishing-why-something-changed}
 
-**Ayarlar → Etkinlik**, her priz değişikliğini, beslemeyi ve dozu ve onu neyin istediğini listeler: Cora Mobile, bir Cora Max, ses, asistan, bir otomasyon ya da hesabınız. Ayrıntılar [Etkinlik ve zaman çizelgesi](/help/mobile-activity) sayfasında.
+**Ayarlar**'daki **Etkinlik günlüğü** kutucuğu, her priz değişikliğini, beslemeyi ve dozu ve onu neyin istediğini listeler: Cora Mobile, bir Cora Max, ses, asistan, bir otomasyon ya da hesabınız. Ayrıntılar [Etkinlik günlüğü ve zaman çizelgesi](/help/mobile-activity) sayfasında.
 
 ## Bir cihaz bildirmeyi bıraktı ya da ona ulaşılamıyor {#device-not-reporting}
 
@@ -103,7 +103,7 @@ Genellikle sorun ağdadır.
 2. Onu eklediğiniz ağda mı?
 3. Modeminizle ilgili bir şey değişti mi (yeni donanım, yeni ağ adı, misafir ağı yalıtımı)?
 
-Yerel ağınızdaki ekipmana o ağda ulaşılabilmelidir. Bir üretici hesabı üzerinden bağlanan ekipman için bu gerekmez, ama o hesabın yine de geçerli olması gerekir. Cihazın adresi değiştiyse onu **Cihazlar** sekmesinde açın ve **Bağlantı** altında **Bağlantıyı düzenle**'ye dokunun.
+Yerel ağınızdaki ekipmana o ağda ulaşılabilmelidir. Bir üretici hesabı üzerinden bağlanan ekipman için bu gerekmez, ama o hesabın yine de geçerli olması gerekir. Cora Max yerel cihazların çoğunu kendisi yeniden bulur: biri kayıtlı adresinde üst üste iki kez yanıt vermezse Cora Max onu ağınızda arar ve yeni adresini kaydeder. Cihazın adresi değiştiyse ve yine de bulunamıyorsa onu **Cihazlar** sekmesinde açın, üç nokta menüsünde **Ayarlar**'a, ardından **Bağlantı** altında **Bağlantıyı düzenle**'ye dokunun.
 
 ### Bir cihaz girişin reddedildiğini söylüyor {#a-device-says-the-sign-in-was-refused}
 
@@ -137,7 +137,7 @@ Bir Cora Max'iniz varsa ve kart hâlâ **AquaWiz bulutundan, 12 saatte bir** diy
 
 ### Bir AquaWiz yeniden bağlamanızı istiyor {#an-aquawiz-says-to-link-it-again}
 
-AquaWiz, Cora'da kayıtlı kullanıcı adının artık bu kontrolöre sahip olmadığını bildirdi; örneğin kontrolör başka bir AquaWiz hesabına geçmiş olabilir. Cihaz turuncu görünür. **Cihazlar → Cihaz Ekle → AquaWiz** yolunu açın, kontrolörün sahibi olan hesapla giriş yapın ve yeniden bağlayın. Cora AquaWiz için şifre ya da giriş belirteci saklamaz, bu yüzden başka bir şeyin süresi dolmaz.
+AquaWiz, Cora'da kayıtlı kullanıcı adının artık bu kontrolöre sahip olmadığını bildirdi; örneğin kontrolör başka bir AquaWiz hesabına geçmiş olabilir. Cihaz turuncu görünür. **Cihazlar → Cihaz ekle → AquaWiz** yolunu açın, kontrolörün sahibi olan hesapla giriş yapın ve yeniden bağlayın. Cora AquaWiz için şifre ya da giriş belirteci saklamaz, bu yüzden başka bir şeyin süresi dolmaz.
 
 ## Bir komut ulaşmadı {#command-did-not-go-through}
 
@@ -168,12 +168,12 @@ Bir Neptune Apex, Trident ya da DŌS kafası bir komuta ya da doz isteğine yan�
 
 Cora Max bunu Apex'inize ulaşmanın hiçbir yolu olmadığında ve akvaryumdaki başka hiçbir cihaz komutu onun yerine gönderemediğinde gösterir. Mesaj Apex bilgilerini Ayarlar'dan eklemenizi söyler, ama bunlar artık telefonunuzda ayarlanır.
 
-1. Telefonunuzda **Cihazlar**'ı, ardından Apex'inizi açın ve **Bağlantı** altında adresini ve giriş bilgisini kontrol edin. Onları **Bağlantıyı düzenle** ile düzeltin.
+1. Telefonunuzda **Cihazlar**'ı, ardından Apex'inizi açın, üç nokta menüsünde **Ayarlar**'a dokunun ve **Bağlantı** altında adresini ve giriş bilgisini kontrol edin. Onları **Bağlantıyı düzenle** ile düzeltin.
 2. Ya da çalışan bir Cora Max'i bu akvaryumun **Birincil Cora Max**'i yapın: **Ayarlar**, akvaryumu açın, sonra **Birincil Cora Max**.
 
 ### Besleme telefondan başlamıyor {#feed-does-not-start}
 
-Telefonunuzda **Besle** yalnızca Neptune Apex'i olan bir akvaryumda görünür ve Apex'te programlanmış besleme döngülerinden birini başlatır.
+Telefonunuzda **Besle** her akvaryumda Besle menüsünü açar. **A**'dan **D**'ye besleme döngüleri yalnızca Neptune Apex'i olan bir akvaryumda görünür ve Apex'te programlanır.
 
 - *"Bu akvaryumdaki hiçbir Cora Apex'e ulaşamıyor ve siz onun ağında değilsiniz."* Apex'in Wi-Fi'sine katılın ya da akvaryuma bir Cora Max eşleştirin.
 - *"Apex yanıt vermedi ama zaten besleme yapıyor olabilir."* Tekrar denemeden önce kontrolörü kontrol edin.
@@ -189,6 +189,13 @@ Cora, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadı, b
 Cora kafayı durdurmayı başarırsa *"[Kafa]: durduğu doğrulandı"* alırsınız.
 
 
+### Bir sahne ya da otomasyon bir akvaryum için "kontrol edilemedi" diyor {#could-not-check-a-tank}
+
+Bir sahne ya da otomasyon oluştururken Cora her akvaryumun cihazlarını okur. Bir akvaryum okunamazsa *<akvaryum> kontrol edilemedi.* der ve diğerlerini listeler.
+
+1. **Tekrar dene**'ye dokunun.
+2. Yine olmuyorsa internet bağlantınızı kontrol edin ve düzenleyiciyi yeniden açın.
+
 ## Cora Max {#cora-max}
 
 ### Cora Max'im çevrimdışı {#my-cora-max-is-offline}
@@ -196,7 +203,7 @@ Cora kafayı durdurmayı başarırsa *"[Kafa]: durduğu doğrulandı"* alırsın
 Telefonunuzda **Cihazlar** sekmesindeki satırında kırmızı bir nokta vardır. Çevrimdışıyken okuduğu ekipman güncellenmeyi bırakır, o ekipman için "bildirim yapmıyor" uyarıları alabilirsiniz ve uzaktan gönderilen komutlar *"Hiçbir şey gönderilmedi"* olarak dönebilir.
 
 1. Cora Max'in elektriği olduğunu ve ekranın açık olduğunu kontrol edin.
-2. Cora Max'te **Ayarlar → Cora Max Ayarları → Wi-Fi**'ı ve modeminizin çalıştığını kontrol edin.
+2. Cora Max'te **Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Wi-Fi**'ı ve modeminizin çalıştığını kontrol edin.
 3. Akvaryumda başka bir Cora Max varsa devralabilmesi için **Birincil Cora Max**'i **Aktif olan herhangi biri (otomatik)** olarak ayarlayın. [Birden fazla Cora cihazı](/help/mobile-multi-device#primary-cora-max) sayfasına bakın.
 4. Düzgün açılmıyorsa [Güncellemeler ve kurtarma](/help/max-updates) sayfasına bakın.
 
@@ -213,22 +220,26 @@ Cora Mobile yeni bir Cora Max'i Bluetooth üzerinden bulur, sonra ona Wi-Fi'nizi
 - *"Bluetooth üzerinden yakında Cora kurulum cihazı bulunamadı."* Cora Max'in yanında durun, kurulum ekranını gösterdiğini kontrol edin ve yeniden tarayın.
 - **Akvaryum Bulunamadı**: önce Cora Mobile'da bir akvaryum oluşturun, sonra eşleştirin.
 - *"Telefonunuz Wi-Fi'nizdeki Cora Max'e ulaşamadı."* Telefonunuzu ve Cora Max'i aynı Wi-Fi ağına koyun. iPhone'da Cora'nın Yerel Ağ erişimi olduğunu da kontrol edin (**Ayarlar → Cihaz erişimi**). Sonra **Tekrar dene**'ye dokunun.
-- *"Cora Max bu eşleştirme oturumunu kabul etmedi."* Yeniden denemek işe yaramaz. Ekranı kapatın ve **Cihazlar → Cihaz Ekle → Cora** yolundan yeniden başlayın.
+- *"Cora Max bu eşleştirme oturumunu kabul etmedi."* Yeniden denemek işe yaramaz. Ekranı kapatın ve **Cihazlar → Cihaz ekle → Cora** yolundan yeniden başlayın.
 - *"Kurulum 6 dakikadan uzun sürdü, bu yüzden durduruldu ve Bluetooth bağlantısı kesildi. Cihazı yakında tutup tekrar deneyin."* Cora Max'in yanında kalın ve **Tekrar dene**'ye dokunun.
 
 Diğer her mesaj için **Tekrar dene**'ye dokunun. Kurulumun tamamı [Cora Max'i kurma](/help/max-setup) sayfasında.
+
+### Cora Max "Bağlanıyor" diyor {#cora-max-connecting}
+
+Açılıştan hemen sonra durum etiketi en fazla 90 saniye **Bağlanıyor** gösterebilir. Bekleyin. **Çevrimdışı**'na dönerse [Cora Max'im çevrimdışı](#my-cora-max-is-offline) bölümünü izleyin.
 
 ### Cora Max eski veri gösteriyor {#cora-max-shows-old-data}
 
 Üst çubuktaki durum etiketine bakın. **Çevrimiçi** ve **Bulut** ikisi de sorunsuzdur. Birden fazla Cora Max'iniz varsa veriyi toplamayan **Bulut** gösterir ve ölçümleri aynı derecede günceldir. **Eski** ya da **Çevrimdışı**, Cora Max'in kaynağını kaybettiği ve aldığı son veriyi gösterdiği anlamına gelir.
 
-- **Ayarlar → Cora Max Ayarları → Wi-Fi** altından Wi-Fi'yi kontrol edin.
+- **Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Wi-Fi** altından Wi-Fi'yi kontrol edin.
 - Ağınızın kendisinin çalıştığını kontrol edin.
 - Etikette **Çevrimiçi** ya da **Bulut** yazıyor ve veri yine de eskiyse sorun Cora Max'ten öncedir. Aynı akvaryumu telefonunuzda kontrol edin.
 
 ### Cora Max "Apex şifresi" gösteriyor {#cora-max-shows-apex-password}
 
-Apex'iniz Cora'nın kaydettiği girişi reddetti, genellikle Apex şifresi değiştirildiği için. Telefonunuzda **Cihazlar**'ı, ardından Apex'inizi açın ve yenisini girmek için **Bağlantı** altında **Bağlantıyı düzenle**'ye dokunun.
+Apex'iniz Cora'nın kaydettiği girişi reddetti, genellikle Apex şifresi değiştirildiği için. Telefonunuzda **Cihazlar**'ı, ardından Apex'inizi açın, üç nokta menüsünde **Ayarlar**'a dokunun ve yenisini girmek için **Bağlantı** altında **Bağlantıyı düzenle**'ye dokunun.
 
 ### "Apex bu girişi reddetti" {#the-apex-refused-this-login}
 
@@ -242,10 +253,10 @@ Bu mesajı, bir Neptune Apex eklerken ya da düzenlerken **Devam et**'e dokundu�
 
 ### "Burada başka bir Apex yanıt veriyor" {#another-unit-answers-here}
 
-Cora Max, Cora'nın akvaryum için kaydettiği adreste farklı bir Apex yanıt verdiğinde bu kartı **Ayarlar → Cora Max Ayarları** içinde gösterir. Seri numarası Cora'nın bildiği değildir. Cora ona hiçbir şey göndermez ve sizinkini aramaya devam eder.
+Cora Max, Cora'nın akvaryum için kaydettiği adreste farklı bir Apex yanıt verdiğinde bu kartı **Ayarlar → Bu ekran → Durum** içinde gösterir. Seri numarası Cora'nın bildiği değildir. Cora ona hiçbir şey göndermez ve sizinkini aramaya devam eder.
 
 - Apex'inizi değiştirdiyseniz ya da sıfırladıysanız **Bu benim yeni Apex cihazım**'a, ardından **Kullan**'a dokunun. Cora bir sonraki okumadan itibaren yeni Apex'i kullanır.
-- Sizinki değilse, örneğin benzer bir adresteki komşunun kontrolcüsü, **Aramaya devam et**'e dokunun ve telefonunuzda **Bağlantı** altındaki Apex adresini kontrol edin.
+- Sizinki değilse, örneğin benzer bir adresteki komşunun kontrolcüsü, **Aramaya devam et**'e dokunun ve telefonunuzda, üç nokta menüsündeki **Ayarlar** içinde **Bağlantı** altındaki Apex adresini kontrol edin.
 
 Yeni olanı yalnızca Apex'inizi gerçekten değiştirdiyseniz ya da sıfırladıysanız seçin. Aksi halde başka bir akvaryumun kontrolcüsü yanlışlıkla yönetilebilir.
 
@@ -253,7 +264,7 @@ Yeni olanı yalnızca Apex'inizi gerçekten değiştirdiyseniz ya da sıfırlad�
 
 Cora Cloud bu ekranın bazı verilerini kaydetmeyi reddediyor. Akvaryumunuzda ya da Cora Max'te bir sorun yok ve ekranda değiştirilmesi gereken bir şey yok. Çözüm bir Cora Cloud güncellemesidir.
 
-1. **Ayarlar → Cora Max Ayarları**'nı açın ve **DURUM**'a kaydırın. **Bulut kaydı** satırı hangi verilerin reddedildiğini söyler, örneğin bir cihazın ölçümleri ya da prizleri.
+1. **Ayarlar → Bu ekran → Durum**'u açın. **Bulut kaydı** satırı hangi verilerin reddedildiğini söyler, örneğin bir cihazın ölçümleri ya da prizleri.
 2. [Destekle iletişime geçin](/support.html) ve o satırda ne yazdığını bize söyleyin.
 
 Bu arada ölçümleriniz Cora Max'te görünmeye devam eder. Yalnızca çözüm gelene kadar hesabınıza kaydedilmezler.
@@ -270,7 +281,7 @@ Bu akvaryumun Birincil Cora Max'i çevrimdışı oldu. Bu ekran aldığı son ve
 Bağlantısını kaybettikten sonra Cora Max, ağınızı boğmamak için her denemeden önce biraz daha uzun bekler. Bekleme yaklaşık bir dakikaya kadar çıkar.
 
 1. Ağınız geri geldikten sonra ona yaklaşık bir dakika verin.
-2. Hâlâ yeniden bağlanmadıysa **Ayarlar → Cora Max Ayarları → Wi-Fi**'ı kontrol edin.
+2. Hâlâ yeniden bağlanmadıysa **Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Wi-Fi**'ı kontrol edin.
 
 ### Cora Max "Bluetooth çalışmayı durdurdu" diyor {#bluetooth-stopped-working}
 
@@ -292,7 +303,7 @@ Telefonunuzda ayarladığınız ad, hesabın o cihaz için kullandığı etikett
 
 Uyandırma sözcüğü kontrolleri Cora Assistant ayarlarında değil, ses ayarlarındadır.
 
-1. Cora Max'te **Ayarlar → Cora Max Ayarları**'na gidin ve **SES VE KONUŞMA** altında **Uyandırma sözcüğü**'nü bulun.
+1. Cora Max'te **Ayarlar → Bu ekran → Ses ve konuşma**'ya gidin ve **Uyandırma sözcüğü**'nü bulun.
 2. Kapatın. Konuşmaya başlamak için **Cora Assistant** simgesine yine dokunabilirsiniz.
 
 Ayrıntılar [Cora ile konuşma](/help/max-voice) sayfasında.
@@ -342,7 +353,7 @@ Ayrıntılar [Bildirimler](/help/mobile-notifications) sayfasında.
 ### Günlük özetim durdu {#my-daily-briefing-stopped}
 
 - Deneme süreniz bitti. Reef Buddy ücretli planların bir parçasıdır. 30 günlük denemeden sonra ücretsiz bir hesap günlük özeti almayı bırakır. [Planlar ve abonelikler](/help/mobile-plans) sayfasına bakın.
-- Akvaryum planınızın kapsamında değil. Her plan, **Ayarlar → Akvaryumları yeniden sırala** sırasına göre sayılan belli sayıda akvaryumu kapsar. Dahil etmek için bir akvaryumu yukarı taşıyın.
+- Akvaryum planınızın kapsamında değil. Her plan, **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** sırasına göre sayılan belli sayıda akvaryumu kapsar. Dahil etmek için bir akvaryumu yukarı taşıyın.
 - Bugün hiçbir şey değişmedi. Özet sakin bir günde sessiz kalır.
 
 Ayrıntılar [Reef Buddy](/help/mobile-reef-buddy) sayfasında.
@@ -351,7 +362,7 @@ Ayrıntılar [Reef Buddy](/help/mobile-reef-buddy) sayfasında.
 
 Kaldırılan bir akvaryum geçmişi için saklanır, ama uyarı ya da hatırlatıcı göndermez ve otomasyonları durur. Yine de biri gelirse:
 
-1. **Ayarlar → Kaldırılan akvaryumlar** yolunu açın. Akvaryum orada yoksa kaldırılmamıştır.
+1. **Ayarlar → Akvaryumları yönet → Kaldırılan akvaryumlar** yolunu açın. Akvaryum orada yoksa kaldırılmamıştır.
 2. Cora Mobile'ı ve Cora Max'inizi en son sürüme güncelleyin.
 3. Uyarılar hâlâ geliyor mu? Uyarının metni ve geldiği saatle destek ekibine yazın. Bkz. [Sorun bildirme](/help/mobile-support).
 
@@ -371,6 +382,14 @@ Sormadan önce bir akvaryum seçmediniz ya da yanlış olan seçili. Kastettiği
 ### Cora Max "Sesli asistan onayınızı bekliyor" diyor {#voice-needs-your-ok}
 
 Cora Max'teki ses, telefonunuzdaki Cora Assistant ile aynı veri paylaşım seçimini kullanır. Cora Mobile'da **Ayarlar → Cora Assistant**'ı açın ve **Cora Assistant'ın kayıtlı akvaryum verilerini kullanmasına izin ver**'i açın, sonra tekrar deneyin. Ayrıntılar [Cora ile konuşma](/help/max-voice) sayfasında.
+
+### "Hey Cora dinlenmiyor" {#not-listening-for-hey-cora}
+
+Yanıtlayan cihazınız çevrimiçi ama 15 dakikadan uzun süredir dinlemiyor.
+
+1. O Cora Max'i yeniden başlatın.
+2. Ya da **Ayarlar → Cora Assistant** içinden başka bir **Yanıtlayan cihaz** seçin.
+3. Düzeldiğinde *yeniden dinliyor* bildirimi gelir.
 
 ## Laboratuvar sonuçları ve sağlık raporları {#lab-results-and-health-reports}
 

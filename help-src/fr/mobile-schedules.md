@@ -71,7 +71,7 @@ Une pompe Bluetooth n’est joignable que depuis un téléphone proche. Restez �
 
 ## Appliquer un programme
 
-Vous pouvez donner à une pompe un programme enregistré en une seule étape, sans recréer les périodes. Ouvrez la pompe, touchez **Plus** en haut et choisissez **Programmes enregistrés…**. La liste contient tous les programmes enregistrés pour cet aquarium, y compris ceux créés sur une autre pompe. Choisissez-en un et touchez **Charger dans l’éditeur**. Vérifiez-le dans l’éditeur, puis touchez **Enregistrer sur la pompe**. Il remplace toute la journée de la pompe.
+Vous pouvez donner à une pompe un programme enregistré en une seule étape, sans recréer les périodes. Ouvrez la pompe, touchez ⋮ sur la carte **Programme** et choisissez **Programmes enregistrés…**. La liste contient tous les programmes enregistrés pour cet aquarium, y compris ceux créés sur une autre pompe. Choisissez-en un et touchez **Charger dans l’éditeur**. Vérifiez-le dans l’éditeur, puis touchez **Enregistrer sur la pompe**. Il remplace toute la journée de la pompe.
 
 ## Vérifier que c’est passé
 

@@ -2,7 +2,7 @@
 title: Ausrüstung mit Cora Max steuern
 description: Geräteseiten auf Cora Max für Neptune Apex, Trident und DŌS, Red Sea ReefBeat, Jecod und AquaWiz, nach Marke sortiert.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ Auf dieser Seite geht es darum, was du auf der Seite jedes Geräts auf Cora Max 
 ![Eine Apex-Seite auf Cora Max mit ihren Fütterungstasten und Steckdosen](img/max-device-control.webp "Feed A bis D und Abbrechen, dann die Steckdosen, für einen Wandbildschirm angeordnet.")
 
 :::warning Diese Steuerung wirkt auf laufende Ausrüstung
-Es gibt keine Vorschau und kein Rückgängig. Ein Befehl geht raus, sobald du tippst, aber gesendet heißt nicht erledigt. Er kommt mit **Bestätigt**, **Unbestätigt**, **Abgelehnt** oder **Keine Änderung** zurück, und unter [Aktivität](/help/max-activity) siehst du, was davon.
+Es gibt keine Vorschau und kein Rückgängig. Ein Befehl geht raus, sobald du tippst, aber gesendet heißt nicht erledigt. Er kommt mit **Bestätigt**, **Unbestätigt**, **Abgelehnt** oder **Keine Änderung** zurück, und unter [Aktivitätsprotokoll](/help/max-activity) siehst du, was davon.
 :::
 
 Ausrüstung fügst du am Cora Max (**Gerät hinzufügen** unter **Einstellungen → Geräte**) oder auf dem Handy hinzu. An ein anderes Becken verschieben und entfernen geht auf dem Handy. Cora Max zeigt sie, sobald dein Konto sie hat. Siehe [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices) und [Deine Ausrüstung verbinden](/help/mobile-connections).
@@ -29,7 +29,11 @@ Ausrüstung fügst du am Cora Max (**Gerät hinzufügen** unter **Einstellungen 
 | **Jecod** | Pumpenmodus und Intensität und ihr Zeitplan |
 | **AquaWiz** | Seine Messwerte und die Pumpe, **Jetzt auslesen** und den Schalter **Auch pH-Wert lesen** |
 
-Die meisten Geräteseiten haben einen Stift, um das Gerät umzubenennen. Der neue Name erscheint auch auf deinem Handy. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices).
+Die meisten Geräteseiten haben oben rechts ein Drei-Punkte-Menü mit **Umbenennen**, **Warnungen**, **Einstellungen**, **In ein anderes Becken verschieben** und **Entfernen**, jeweils nur, was das Gerät unterstützt. Die Apex-Seite hat keines. Bei Leuchten wählst du vor **Umbenennen** eine Leuchte oder Gruppe aus. Ein neuer Name erscheint auch auf deinem Handy. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices).
+
+## Wenn das Internet ausfällt {#internet-down}
+
+Manche Ausrüstung schaltet dieses Cora Max direkt über dein Heimnetz, zum Beispiel deine Neptune Apex-Steckdosen auf dem Cora Max am Becken. Ein Tippen dort kann also auch funktionieren, wenn dein Internet ausgefallen ist. Befehle von deinem Handy, Szenen, Automationen und Befehle von einem zweiten Cora Max gehen über Cora Cloud und brauchen deshalb das Internet.
 
 ## Läuft gerade {#running-now}
 
@@ -39,7 +43,7 @@ Solange etwas läuft, sitzt in der Kopfzeile eine Anzeige **Läuft gerade**: ein
 
 Die Apex-Seite listet deine Sonden und Steckdosen auf, mit deinen Fütterungszyklen oben. Jede Steckdose schaltet zwischen **Auto**, **Aus** und **Ein**, und Steckdosen mit Vorhängeschloss bitten um Bestätigung. Wie die drei Zustände und der Fütterungsmodus funktionieren, steht unter [Steckdosen und Steuerung](/help/max-controls).
 
-Steckdosen erreichst du auch über die Schublade **Steckdosen & Füttern** unten auf dem Dashboard. Sie listet die Steckdosen auf, die für dieses Dashboard eingeschaltet sind (oder alle, wenn du keine ausgewählt hast).
+Steckdosen erreichst du auch über das Fenster **Füttern und Steckdosen**, das du unten auf dem Dashboard nach oben wischst. Es listet die Steckdosen auf, die für dieses Dashboard eingeschaltet sind (oder alle, wenn du keine ausgewählt hast).
 
 Ein großer Apex mit mehreren Modulen zeigt alle seine Steckdosen und Sonden. DŌS-Köpfe erscheinen nie in der Steckdosenliste, du kannst dort also keinen einschalten und laufen lassen. Dosiere über die eigene Seite des Kopfes.
 
@@ -49,7 +53,7 @@ Antwortet an der Adresse deines Beckens ein anderer Neptune Apex mit einer ander
 
 ### Trident {#trident}
 
-Die Trident-Seite zeigt den Teststatus und den Reagenz- und Abfallstand. Du kannst hier einen Test starten und mit **Warnungseinstellungen** eine Nachfüllwarnung festlegen.
+Die Trident-Seite zeigt den Teststatus und den Reagenz- und Abfallstand. Du kannst hier einen Test starten und mit **Warnungen** im Drei-Punkte-Menü der Seite eine Nachfüllwarnung festlegen.
 
 ## DŌS-Köpfe {#dos-heads}
 
@@ -57,7 +61,7 @@ Du musst einen DŌS-Kopf einmal messen, bevor Cora damit von Hand dosiert. **Zum
 
 Nach einer manuellen Dosierung bleibt ein Kopf, den du in Apex Fusion auf Aus gestellt hast, auf Aus. Jeder andere Kopf geht zurück auf Auto.
 
-Ein DŌS hat keinen Füllstandssensor und dosiert auch aus einem leeren Behälter weiter. Leg mit **Warnungseinstellungen** auf der DŌS-Seite eine Nachfüllwarnung fest. Mehr dazu unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
+Ein DŌS hat keinen Füllstandssensor und dosiert auch aus einem leeren Behälter weiter. Leg mit **Warnungen** im Drei-Punkte-Menü der DŌS-Seite eine Nachfüllwarnung fest. Mehr dazu unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
 Die Schaltfläche **Verbrauch** oben auf der Seite des DŌS öffnet **Dosierpumpe für Verbrauch verwenden**, einen einzigen Schalter für den ganzen DŌS, und das Produkt unter **Zählt als** jedes Kopfes, genauso wie auf deinem Handy. Siehe [Verbrauch](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ Nach einer manuellen Dosierung stoppt Cora Max den Kopf und prüft, ob er gestop
 
 ### Wofür ein Kopf verwendet wird {#what-a-head-is-used-for}
 
-In den Einstellungen eines Kopfes legst du unter **Verwendet für** fest, wofür er genutzt wird. Die Optionen sind **Supplement**, **Wasserwechsel: neues Salzwasser rein**, **Wasserwechsel: altes Wasser raus**, **Kalkwasser**, **Calciumreaktor**, **Futter** oder **Nachfüllen** und **Andere**. Der Verwendungstyp ändert zwei Dinge.
+In den Einstellungen eines Kopfes (**Einstellungen** im Drei-Punkte-Menü) legst du unter **Verwendet für** fest, wofür er genutzt wird. Die Optionen sind **Supplement**, **Wasserwechsel: neues Salzwasser rein**, **Wasserwechsel: altes Wasser raus**, **Kalkwasser**, **Calciumreaktor**, **Futter** oder **Nachfüllen** und **Andere**. Der Verwendungstyp ändert zwei Dinge.
 
 - Wie groß ein Behälter sein kann, den er verfolgt. Jeder Verwendungstyp kann einen Behälter mit bis zu 1.000 Litern verfolgen. Über dem eigenen 150-Liter-Zähler des Apex verfolgt Cora das Volumen selbst und setzt den Apex-Zähler alle 100 Liter zurück.
 - Ob er von Hand eine große Dosierung bekommen kann. Supplement- und Futter-Köpfe behalten die bisherige kleine, vorsichtige Obergrenze. Jeder andere Verwendungstyp kann eine eigene Grenze **Größte manuelle Dosierung** haben, bis zu einer festen Obergrenze von 10 Litern, und ein eigenes **Tageslimit für Automationen und den Assistant**.
@@ -77,7 +81,7 @@ Zwei Köpfe für den Wasserwechsel (neues Salzwasser rein, altes Wasser raus) ka
 
 ## Red Sea ReefBeat {#red-sea}
 
-Jedes Red Sea-Gerät hat eine Seite, die zu dem passt, was es tut: ReefDose-Köpfe und Behälter, den Nachfüllbehälter des ReefATO+, die Rollentage des ReefMat und die Pumpengeschwindigkeiten des ReefRun. Vorratswarnungen für ReefDose-Köpfe, den ReefATO+-Nachfüllbehälter und die ReefMat-Rolle legst du mit **Warnungseinstellungen** auf der Seite des Geräts fest.
+Jedes Red Sea-Gerät hat eine Seite, die zu dem passt, was es tut: ReefDose-Köpfe und Behälter, den Nachfüllbehälter des ReefATO+, die Rollentage des ReefMat und die Pumpengeschwindigkeiten des ReefRun. Vorratswarnungen für ReefDose-Köpfe, den ReefATO+-Nachfüllbehälter und die ReefMat-Rolle legst du mit **Warnungen** im Drei-Punkte-Menü der Geräteseite fest. Auf einer ReefDose-Seite enthält die Taste **Dosierung** die Einträge **Dosierwarteschlange**.
 
 Auf der Seite eines ReefDose kannst du **Dosierpumpe für Verbrauch verwenden** und das Produkt unter **Zählt als** jedes Kopfes auch hier einstellen, genauso wie auf deinem Handy. Cora Max listet die eingebauten Produkte; ein auf deinem Handy angelegtes eigenes Produkt erscheint als **Eigenes Produkt**. Siehe [Verbrauch](/help/mobile-dosing#consumption).
 
@@ -89,7 +93,7 @@ Jeder Kopf hat eine **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt
 
 ### Zeitgesteuertes Nachfüllen {#reefato-timed}
 
-Neben **Nachfüllung starten** und **Nachfüllung stoppen** gibt es ein zeitgesteuertes Nachfüllen. Stell 1 bis 60 Sekunden ein (anfangs 10) und tippe auf **10 Sekunden nachfüllen**. Cora fragt **Zeitgesteuertes Nachfüllen starten?**: *Osmosewasser läuft 10 Sekunden lang ins Becken, dann stoppt Cora Max die Pumpe.* Danach sagt es *Füllt 10 Sekunden lang nach. Cora Max stoppt die Pumpe, wenn die Zeit um ist.* Ein zeitgesteuertes Nachfüllen läuft immer über das Cora Max des Beckens und das Internet, es muss also eines online sein. Ist keines online, sagt Cora *Zeitgesteuertes Nachfüllen läuft über das Internet, und Cora konnte es nicht erreichen. Es wurde nichts gestartet.* Läuft schon eines, sagt ein zweites *Auf diesem ReefATO+ läuft schon ein zeitgesteuertes Nachfüllen. Es wurde nichts Neues gestartet.* Die Aktivität zeigt **Zeitgesteuertes Nachfüllen**.
+Neben **Nachfüllung starten** und **Nachfüllung stoppen** gibt es ein zeitgesteuertes Nachfüllen. Stell 1 bis 60 Sekunden ein (anfangs 10) und tippe auf **10 Sekunden nachfüllen**. Cora fragt **Zeitgesteuertes Nachfüllen starten?**: *Osmosewasser läuft 10 Sekunden lang ins Becken, dann stoppt Cora Max die Pumpe.* Danach sagt es *Füllt 10 Sekunden lang nach. Cora Max stoppt die Pumpe, wenn die Zeit um ist.* Ein zeitgesteuertes Nachfüllen läuft immer über das Cora Max des Beckens und das Internet, es muss also eines online sein. Ist keines online, sagt Cora *Zeitgesteuertes Nachfüllen läuft über das Internet, und Cora konnte es nicht erreichen. Es wurde nichts gestartet.* Läuft schon eines, sagt ein zweites *Auf diesem ReefATO+ läuft schon ein zeitgesteuertes Nachfüllen. Es wurde nichts Neues gestartet.* Das Aktivitätsprotokoll zeigt **Zeitgesteuertes Nachfüllen**.
 
 Die Seite listet außerdem jeden Messwert, den das Gerät meldet, und jeder davon lässt sich in einer Regel verwenden. Der rohe Lecklesewert heißt **Rohwert des ATO-Lecksensors** und gilt nicht als Lecksensor.
 
@@ -162,4 +166,4 @@ Ein paar Dinge funktionieren nur am Cora Max am Becken.
 
 ## Was geändert wurde, und wodurch {#what-was-changed-and-by-what}
 
-Jede Aktion wird zusammen mit ihrem Auslöser protokolliert. Mehr dazu unter [Aktivität auf Cora Max](/help/max-activity).
+Jede Aktion wird zusammen mit ihrem Auslöser protokolliert. Mehr dazu unter [Aktivitätsprotokoll auf Cora Max](/help/max-activity).

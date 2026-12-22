@@ -57,9 +57,10 @@ Les types de tuiles sont Valeur, Jauge, Graphique, État, Prise, Scène, ReefBea
 
 
 
-## Prises et nourrissage {#outlets-feed}
 
-**Prises et nourrissage**, dans l’éditeur, choisit quelles prises et quels cycles de nourrissage apparaissent dans **Commandes**, le tiroir que vous faites glisser vers le haut depuis le bas du tableau de bord. Cela n’ajoute pas de tuiles. Si vous n’en choisissez aucun, Commandes les liste tous. Pour mettre une prise sur la grille elle-même, ajoutez une tuile **Prise**. Plus de détails dans [Prises et commandes](/help/max-controls).
+## Nourrissage et prises {#outlets-feed}
+
+**Nourrissage et prises**, dans l’éditeur, choisit quelles prises et quels cycles de nourrissage Apex apparaissent dans le panneau que vous faites glisser vers le haut depuis le bas du tableau de bord. Cela n’ajoute pas de tuiles. Si vous n’en choisissez aucun, le panneau les liste tous. Pour mettre une prise sur la grille elle-même, ajoutez une tuile **Prise**. Plus de détails dans [Prises et commandes](/help/max-controls).
 
 Quand vous retirez un appareil d’un aquarium, ses tuiles quittent le tableau de bord toutes seules, sur votre téléphone et sur chaque Cora Max de cet aquarium. Une tuile dont l’appareil a disparu affiche **Cet appareil n'est plus dans cet aquarium** et n’ouvre rien.
 

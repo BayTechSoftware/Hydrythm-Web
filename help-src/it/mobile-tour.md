@@ -1,16 +1,16 @@
 ---
 title: Orientarsi in Cora Mobile
-description: Un giro delle cinque schede di Cora Mobile (Dashboard, Dispositivi, Assistente, Intelligence e Impostazioni), più l'intestazione della vasca, la campanella e il Diario.
+description: Un giro delle cinque schede di Cora Mobile (Dashboard, Dispositivi, Conoscenza, Assistente e Intelligence), l'intestazione, la campanella, le Impostazioni e il Diario.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: max-tour
 ---
 
-In basso Cora Mobile ha cinque schede: **Dashboard**, **Dispositivi**, **Assistente**, **Intelligence** e **Impostazioni**. Quasi tutto quello che fai passa da una di queste.
+In basso Cora Mobile ha cinque schede: **Dashboard**, **Dispositivi**, **Conoscenza**, **Assistente** e **Intelligence**. Quasi tutto quello che fai passa da una di queste. Le **Impostazioni** sono l'ingranaggio in alto a destra di ogni scheda, accanto alla campanella.
 
-![Le cinque schede di Cora Mobile](img/mobile-tabs.webp "Dashboard, Dispositivi, Assistente, Intelligence, Impostazioni.")
+![Le cinque schede di Cora Mobile](img/mobile-tabs.webp "Dashboard, Dispositivi, Conoscenza, Assistente, Intelligence.")
 
 ## Dashboard {#dashboard}
 
@@ -18,15 +18,11 @@ In basso Cora Mobile ha cinque schede: **Dashboard**, **Dispositivi**, **Assiste
 
 Se hai più di una vasca, scorri a sinistra o a destra per passare dall'una all'altra. I puntini in alto ti dicono in quale sei. Vedi [Gestire le tue vasche](/help/mobile-tanks).
 
-L'intestazione della vasca ha il nome della vasca, che tocchi per rinominarla, e una fila di icone:
+In alto c'è il nome della vasca. Toccalo per cambiare vasca, **Rinomina** la vasca o apri **Modifica vasca**. Sotto ci sono quattro pulsanti: **Registra test**, **Alimenta**, **Manutenzione** e **Chiedi a Cora**.
 
-- **Alimenta** apre la **Modalità alimentazione**, dove avvii uno dei cicli di alimentazione del tuo Neptune Apex. Compare solo su una vasca con un Apex. Vedi [L'intestazione della vasca](/help/mobile-dashboard#the-tank-header).
-- L'icona del giornale apre l'ultimo briefing di **Reef Buddy**.
-- L'icona di condivisione crea un'istantanea della vasca da inviare. Vedi [Condividere la tua vasca](/help/mobile-sharing).
-- Il righello apre **Unità**, che imposta come questa vasca mostra le sue letture.
-- La matita apre il [profilo della vasca](/help/mobile-tank-profile).
+Sotto vengono le tue sezioni: **Oggi** (avvisi, attività in scadenza e Reef Buddy), **Parametri** (i tuoi widget) e **Altro per questa vasca**. **Modifica dashboard**, accanto a **Parametri**, cambia i riquadri e l'ordine delle sezioni.
 
-Subito sotto i widget c'è **Modifica dashboard**, per cambiare la dashboard stessa. Più sotto, una fila di pulsanti con **Registra parametri**, **Storico parametri** e **Alimentazione**, poi le scorciatoie per diario, avvisi, manutenzione e popolazione della vasca.
+**Altro per questa vasca** porta a tutto il resto: **Controllo** (**Scene**, **Automazioni**, **Registro attività**), **Cura** (**Manutenzione**, **Registro alimentazione**, **Popolazione**), **Registri** e **Vasca**. Puoi spostare questa sezione, ma non puoi disattivarla.
 
 Trovi di più in [Leggere la dashboard](/help/mobile-dashboard).
 
@@ -42,6 +38,11 @@ Fai domande a Cora sulla tua vasca con parole semplici, scrivendo o a voce. Cora
 
 Di più in [Fare domande a Cora](/help/mobile-assistant).
 
+## Conoscenza {#knowledge}
+
+Materiale di consultazione da usare mentre gestisci la vasca. La **Biblioteca degli integratori** contiene la concentrazione di quello che dosi, usata sia dal calcolatore di dosaggio sia dall'Assistente. Di più in [Dosaggio](/help/mobile-dosing).
+
+
 ## Intelligence {#intelligence}
 
 Qui stanno i risultati di laboratorio e i report di salute. Carica un test ICP e Cora lo legge, segue ogni elemento nel tempo e ti dice cosa è cambiato dall'ultima volta. Un Report di salute è un controllo completo di tutto l'impianto, e lo avvii quando vuoi.
@@ -50,18 +51,20 @@ Di più in [ICP e report di salute](/help/mobile-icp-health).
 
 ## Impostazioni {#settings}
 
-Qui gestisci account, vasche, prodotti di dosaggio, Cora Assistant, notifiche, automazioni e il tuo piano. Tocca una vasca nell'elenco per aprire tutto quello che le appartiene, come le soglie di avviso, **Mappatura parametri** e **Unità**.
+Tocca l'ingranaggio in alto a destra di qualsiasi scheda. Qui gestisci account, vasche, Cora Assistant, notifiche e il tuo piano, e apri scene, automazioni e il Registro attività dai quattro riquadri. Tocca una vasca nell'elenco per aprire tutto quello che le appartiene, come le soglie di avviso, **Mappatura parametri** e **Unità**.
 
 Di più in [Impostazioni di Cora Mobile](/help/mobile-settings).
 
 ## Il tour del primo avvio {#the-first-run-tour}
 
-La prima volta che apri la dashboard, Cora ti mostra una alla volta le parti dello schermo: i widget, **Modifica dashboard**, la pressione prolungata su un widget per regolarne l'intervallo di avviso, **Registra parametri**, le scorciatoie ai tuoi registri e le schede **Dispositivi**, **Assistente** e **Intelligence**. Lo fa una volta sola.
+La prima volta che apri la dashboard, Cora ti mostra una alla volta le parti dello schermo: i widget, **Modifica dashboard**, la pressione prolungata su un widget per regolarne l'intervallo di avviso, **Registra test**, **Altro per questa vasca** e le schede **Dispositivi**, **Assistente** e **Intelligence**. Lo fa una volta sola.
 
 Per rivederlo vai in **Impostazioni → Informazioni → Riguarda i suggerimenti**. Il tour riparte e ti porta alla dashboard per cominciare. È utile dopo un aggiornamento o quando passi il telefono a qualcun altro.
 
-## Due comandi fuori dalle schede {#two-controls-outside-the-tabs}
+## Comandi fuori dalle schede {#two-controls-outside-the-tabs}
 
 **La campanella** in alto a destra contiene lo storico delle notifiche, con tutti gli avvisi che Cora ha generato, dal più recente. Il numero indica quanti non hai ancora letto.
+
+**L'ingranaggio** accanto alla campanella apre le Impostazioni. La freccia in alto a sinistra ti riporta indietro.
 
 **Il pulsante Diario** fluttua in basso a destra sulla Dashboard. Toccalo e racconta cosa hai appena fatto, per esempio un cambio d'acqua, un corallo nuovo o un dosaggio modificato. Tocca il pulsante di stop quando hai finito, e Cora lo scrive nel diario. Vedi [Il diario](/help/mobile-journal).

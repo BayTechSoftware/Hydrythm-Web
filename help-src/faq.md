@@ -2,7 +2,7 @@
 title: Frequently asked questions
 description: Short answers about what you need, Cora Max, using Cora away from home, equipment, alerts, Reef Buddy, languages, plans and your data.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max and Cora Mobile keep showing the last data they have and keep working w
 
 ### Can I move Cora Max to a new Wi-Fi network or router? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Yes. On Cora Max, join the new network under **Settings → Cora Max Settings → Wi-Fi**. Your tanks, devices and account stay the same. Equipment on the old network goes out of reach until it joins the new one, so reconnect each device the way you first added it. More in [Setting up Cora Max](/help/max-setup).
+Yes. On Cora Max, join the new network under **Settings → This screen → Wi-Fi and updates**. Your tanks, devices and account stay the same. Equipment on the old network goes out of reach until it joins the new one, so reconnect each device the way you first added it. More in [Setting up Cora Max](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ In Cora Mobile, open **Settings** and tap **Add tank**. Then move its devices to
 
 ### I removed a tank by mistake. Can I get it back? {#can-i-get-a-removed-tank-back}
 
-Yes. Removing a tank only hides it. Open **Settings → Removed tanks** and tap **Restore**. Its readings, journal and devices come back as they were. If a removed tank still sends alerts, see [Troubleshooting](/help/troubleshooting#alerts-from-a-removed-tank).
+Yes. Removing a tank only hides it. Open **Settings → Manage tanks → Removed tanks** and tap **Restore**. Its readings, journal and devices come back as they were. If a removed tank still sends alerts, see [Troubleshooting](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Equipment
 
@@ -136,7 +136,7 @@ Cora isn't grading it: the alert for it is off, it has no range, or the reading 
 
 ### Can I stop notifications at night? {#can-i-stop-notifications-at-night}
 
-Cora Mobile has no quiet hours of its own. Use your phone's Focus or Do Not Disturb, and let Cora through if you still want urgent alerts. On Cora Max, **Night dimming** dims the screen at night, and you can turn **Alert sound** off under **SOUND & VOICE** in **Settings → Cora Max Settings**. More in [Notifications](/help/mobile-notifications#quiet-at-night).
+Cora Mobile has no quiet hours of its own. Use your phone's Focus or Do Not Disturb, and let Cora through if you still want urgent alerts. On Cora Max, **Night dimming** dims the screen at night, and you can turn **Alert sound** off under **Settings → This screen → Sound and voice**. More in [Notifications](/help/mobile-notifications#quiet-at-night).
 
 ### Why didn't I get an alert for one odd reading? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy is your daily briefing, written for you without you asking. It has a 
 
 ### Why did my briefing stop, or why doesn't my second tank get one? {#why-did-my-briefing-stop}
 
-Reef Buddy is part of the paid plans and the 30-day trial. Each plan covers a set number of tanks, counted in the order of **Settings → Reorder tanks**. On a day when nothing changed, the briefing stays quiet. More in [Troubleshooting](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy is part of the paid plans and the 30-day trial. Each plan covers a set number of tanks, counted in the order of **Settings → Manage tanks → Reorder tanks**. On a day when nothing changed, the briefing stays quiet. More in [Troubleshooting](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### What can I ask Cora, and what can it do? {#what-can-i-ask-cora}
 

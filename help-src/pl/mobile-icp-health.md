@@ -2,7 +2,7 @@
 title: ICP i raporty zdrowia
 description: Prześlij PDF z testem ICP albo pozwól, żeby laboratorium go wysłało, przeczytaj ocenę, śledź każdy pierwiastek w czasie i uruchom Raport zdrowia całego systemu.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Dotknij **Zatwierdź**, żeby dodać wynik, albo **Odrzuć**, żeby go usunąć 
 
 ### Zaufane laboratoria i co widzą laboratoria {#trusted-labs}
 
-**Ustawienia → Cora Assistant → Zaufane laboratoria** wymienia każde laboratorium, któremu zaufano. Lista pojawia się, gdy zaufasz co najmniej jednemu. **Odwołaj** usuwa laboratorium, więc jego kolejny wynik znów wymaga zatwierdzenia.
+**Ustawienia → Udostępnianie danych → Zaufane laboratoria** wymienia każde laboratorium, któremu zaufano. Lista pojawia się, gdy zaufasz co najmniej jednemu. **Odwołaj** usuwa laboratorium, więc jego kolejny wynik znów wymaga zatwierdzenia.
 
 **Udostępniaj laboratoriom analizę Cora**, na tym samym ekranie, decyduje, co widzi laboratorium po wysłaniu Ci wyniku. Gdy jest włączone, widzi oceny i pisemną analizę Cory. Gdy jest wyłączone, widzi tylko, że wynik dotarł. Jest wyłączone, dopóki tego nie włączysz. Ten sam przełącznik jest też na raporcie przysłanym przez laboratorium.
 
@@ -136,4 +136,4 @@ Niezależnie od limitu planu Cora przyjmuje do 10 przesłanych ICP dziennie. Prz
 
 Ekran Inteligencja trzyma oba rodzaje osobno. Wyniki z laboratorium są w **RAPORTY ICP**, a wygenerowane przeglądy w **RAPORTY ZDROWIA**. Każda lista pokazuje najnowsze na górze, z oceną. Dotknij raportu, żeby otworzyć go ponownie w całości.
 
-Dotrzesz do nich też z **Ustawień**: otwórz akwarium, a potem **Raporty ICP** albo **Raporty zdrowia**.
+Obie listy są w zakładce **Inteligencja**. Wybierz akwarium na górze.

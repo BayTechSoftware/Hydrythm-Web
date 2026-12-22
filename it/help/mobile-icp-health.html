@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -198,7 +198,7 @@
 <p>La prima volta che un laboratorio ti manda un risultato, Cora ti chiede di approvarlo prima di aggiungerlo da qualche parte, anche se hai una sola vasca. Vedi chi l'ha inviato e puoi spuntare <strong>Fidati di questo laboratorio</strong> per saltare questo controllo la prossima volta che arriva un risultato da quel laboratorio.</p>
 <p>Tocca <strong>Approva</strong> per farlo entrare, oppure <strong>Rifiuta</strong> per eliminarlo senza aggiungerlo a nessuna vasca.</p>
 <h3 id="trusted-labs">Laboratori affidabili e cosa vedono i laboratori</h3>
-<p><strong>Impostazioni → Cora Assistant → Laboratori affidabili</strong> elenca ogni laboratorio di cui ti sei fidato. L'elenco compare dopo che ti sei fidato di almeno uno. <strong>Revoca</strong> toglie un laboratorio, così il suo prossimo risultato ha di nuovo bisogno della tua approvazione.</p>
+<p><strong>Impostazioni → Condivisione dei dati → Laboratori affidabili</strong> elenca ogni laboratorio di cui ti sei fidato. L'elenco compare dopo che ti sei fidato di almeno uno. <strong>Revoca</strong> toglie un laboratorio, così il suo prossimo risultato ha di nuovo bisogno della tua approvazione.</p>
 <p><strong>Condividi l'analisi di Cora con i laboratori</strong>, nella stessa schermata, decide cosa vede un laboratorio dopo che ti ha inviato un risultato. Se è attivo, vede i punteggi e l'analisi scritta di Cora. Se è spento, vede solo che il risultato è stato consegnato. È spento finché non lo accendi. Lo stesso interruttore compare anche su un report che ti ha inviato un laboratorio.</p>
 <p>Se qualcosa qui non funziona, vedi <a href="/it/help/troubleshooting">Risoluzione dei problemi</a>.</p>
 <h2 id="cosa-ricevi">Cosa ricevi</h2>
@@ -230,9 +230,9 @@
 <p>Oltre al limite del tuo piano, Cora accetta fino a 10 caricamenti ICP al giorno. Un caricamento rifiutato per questo motivo non consuma nessuna delle analisi ICP del tuo piano. Cora Mobile però mostra solo un errore di caricamento generico, quindi se i caricamenti iniziano a fallire dopo molti in un giorno, riprova domani.</p>
 <h2 id="dove-stanno-i-report">Dove stanno i report</h2>
 <p>La schermata Intelligence tiene separati i due tipi. I risultati di laboratorio sono sotto <strong>RAPPORTI ICP</strong> e le valutazioni generate sotto <strong>RAPPORTI DI SALUTE</strong>. Ogni elenco mostra prima il più recente, con il suo punteggio. Toccane uno per riaprirlo per intero.</p>
-<p>Ci arrivi anche dalle <strong>Impostazioni</strong>: apri una vasca, poi <strong>Report ICP</strong> o <strong>Report di salute</strong>.</p>
+<p>I due elenchi sono nella scheda <strong>Intelligence</strong>. Scegli la vasca in alto.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-assistant"><span>Precedente</span><b>Fare domande a Cora</b></a><a class="pn-n" href="/it/help/mobile-journeys"><span>Successivo</span><b>Percorsi guidati</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

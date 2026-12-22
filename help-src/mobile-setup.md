@@ -2,7 +2,7 @@
 title: Setting up Cora Mobile
 description: Install Cora Mobile, create your account, add your first tank and get your first readings on screen, step by step.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -69,7 +69,7 @@ Cora also judges readings against what's normal for a tank of that age. The wiza
 Next you'll see your tank's name with **is live**, for example **"Display" is live**. It offers four next steps. Pick any of them, or none.
 
 - **Set up my tank, guided** walks you through the rest of the profile, one section at a time. See [Guided setup](/help/mobile-tank-profile#guided-setup). It ends with **Add devices**, which takes you to adding your equipment.
-- **Connect your gear** pairs a Cora Max. For a Neptune Apex, Red Sea or any other brand, use **Devices → Add Device** instead (see below).
+- **Connect your gear** pairs a Cora Max. For a Neptune Apex, Red Sea or any other brand, use **Devices → Add device** instead (see below).
 - **Log your first test** opens the first-test step described in [The first-test card](/help/mobile-setup#the-first-test-card).
 - **Ask the assistant anything** opens Cora Assistant with a first question ready to send.
 
@@ -88,13 +88,13 @@ Two things happen the first time you open the dashboard.
 
 ## Connect your equipment {#connect-your-equipment}
 
-Go to the **Devices** tab, tap **Add Device** and pick the brand. Cora works with gear you already own. [Connecting your equipment](/help/mobile-connections) lists what's supported and what each device needs.
+Go to the **Devices** tab, tap **+** (**Add device**) and pick the brand. Cora works with gear you already own. [Connecting your equipment](/help/mobile-connections) lists what's supported and what each device needs.
 
 You can skip this and come back later. A tank works fine without devices. You just log readings by hand.
 
 ## Log your first readings {#log-your-first-readings}
 
-Some parameters only come from a test kit. Scroll down the dashboard and tap **Log Parameters**, in the row of buttons under the widgets.
+Some parameters only come from a test kit. On the dashboard, tap **Log test**, under the tank name.
 
 ![The Log Parameters form in Cora Mobile](img/mobile-logparams.webp "Pick the date and time, then enter test-kit results under Core, Elements and Nutrients.")
 
@@ -102,11 +102,11 @@ Cora saves each reading with its source and time. That's how it can tell you whe
 
 ### The first-test card {#the-first-test-card}
 
-A tank with no readings and no linked equipment shows a card under the widgets, just above **Log Parameters**. It says **Log your first water test**. One reading is enough for Reef Buddy, alerts and insights to start working. Tap the card and choose one of these.
+A tank with no readings and no linked equipment shows a card under the four buttons on the dashboard. It says **Log your first water test**. One reading is enough for Reef Buddy, alerts and insights to start working. Tap the card and choose one of these.
 
 
 - **Log test results now** opens the **Log Parameters** form.
-- **Link a device (Apex or Red Sea)** opens the pairing screen for a Cora Max. To link an Apex or a Red Sea unit, go to **Devices → Add Device** and pick the brand. If your tank profile already lists a device Cora can link, the card names it, for example *Link your Neptune Apex*.
+- **Link a device (Apex or Red Sea)** opens the pairing screen for a Cora Max. To link an Apex or a Red Sea unit, go to **Devices → Add device** and pick the brand. If your tank profile already lists a device Cora can link, the card names it, for example *Link your Neptune Apex*.
 - **Later** closes the sheet.
 - **Remind me to test every week** adds a weekly maintenance task called **Test water**. Pick the **Test day** first.
 
@@ -116,6 +116,6 @@ If a tank still has no readings three days after you create it, Cora sends one r
 
 ## What good looks like {#what-good-looks-like}
 
-You're set up when the Dashboard shows your tank name at the top and a few widgets with numbers in them. A **Reef Buddy** card follows once the first briefing runs overnight.
+You're set up when the Dashboard shows your tank name at the top and a few widgets with numbers in them. A **Reef Buddy** line shows under **Today** once the first briefing runs overnight.
 
 Next, have a look at [Finding your way around](/help/mobile-tour). To add a second tank, see [Managing your tanks](/help/mobile-tanks).

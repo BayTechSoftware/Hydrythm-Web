@@ -2,7 +2,7 @@
 title: Asking Cora
 description: Use Cora Assistant by typing or talking, what it can see, what it can do for you, the data sharing switch, and memory.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ The buttons only show when there's a screen or a page to open.
 
 The first time you open the dashboard, Cora asks **Enable Personalized Reef Guidance?** **Enable** turns on data sharing. **Not Now** leaves it off. If you use guided setup, its last page asks the same question.
 
-You can change it any time in **Settings → Cora Assistant**, which has two separate switches.
+There are two separate switches. The first is in **Settings → Cora Assistant**. The second is in **Settings → Data sharing**.
 
 - **Allow Cora Assistant to use saved tank data** has to be on for Cora Assistant to answer you. If it's off, Cora shows its consent screen again before your next message or voice conversation. The screen lists what Cora Assistant uses, and **Where your data goes** names the AI provider that writes the replies. **Agree & Continue** turns the switch back on and carries on. **Not now** sends nothing and keeps what you typed.
 - **Contribute anonymized tank data** is covered in [Exporting your data and deleting your account](/help/mobile-data-export#contributing-anonymised-data).
@@ -125,7 +125,7 @@ Cora reports the age of the readings it uses. If your latest alkalinity reading 
 
 ## Memory
 
-![Settings, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "The two data switches, AI memory, Answering device and Share Cora's analysis with labs.")
+![Settings, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "Cora Assistant settings.")
 
 Cora remembers things about your tank from one conversation to the next. For example, that you dose two-part, that your frag tank shares a sump, or that you're trying to bring nutrients up. You don't have to explain your system every time.
 

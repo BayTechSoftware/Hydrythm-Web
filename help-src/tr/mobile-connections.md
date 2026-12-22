@@ -2,14 +2,14 @@
 title: Ekipmanınızı bağlama
 description: Bir Neptune Apex, Red Sea ReefBeat, Jecod ya da AquaWiz ünitesini Cora'ya nasıl bağlayacağınız.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 12
 group: Equipment
 ---
 
-Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağlantının neye ihtiyaç duyduğunu gösterir. Hepsi aynı şekilde başlar: **Cihazlar → Cihaz Ekle**, ardından **Cora ürünleri** ya da **Diğer markalar**'ı ve sonra markayı seçin.
+Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağlantının neye ihtiyaç duyduğunu gösterir. Hepsi aynı şekilde başlar: **Cihazlar → Cihaz ekle**, ardından **Cora ürünleri** ya da **Diğer markalar**'ı ve sonra markayı seçin.
 
-![Cihaz Ekle'deki marka listesi](img/mobile-add-device-brands.webp "Marka listesi.")
+![Cihaz ekle'deki marka listesi](img/mobile-add-device-brands.webp "Marka listesi.")
 
 
 | Marka | Ne açılır | Cora Max olmadan |
@@ -33,7 +33,7 @@ Akvaryumdaki bir Cora Max bu ekipmanı gece gündüz okur ve siz uzaktayken komu
 
 Cora, Apex'inizi problar, prizler ve taktığınız tüm genişletme modülleri dahil yerel ağınız üzerinden okur.
 
-1. **Cihazlar → Cihaz Ekle → Neptune Apex** yoluna gidin.
+1. **Cihazlar → Cihaz ekle → Neptune Apex** yoluna gidin.
 2. **APEX için Ağı Tara**'ya dokunun ve Apex'inizi seçin ya da adresini **Veya IP'yi elle girin:** altına yazın.
 3. **Apex girişi (yalnızca Apex'te bir tane ayarladıysanız):** alanını doldurun. Bir şifre ayarlamadıysanız şifreyi boş bırakın.
 4. **APEX'ten parametreleri yükle**'ye dokunun ve **Takip edilecek parametreler** altında istediklerinizi işaretleyin.
@@ -51,16 +51,17 @@ Bağlandıktan sonra Apex'inizin bildirdiği her prob panoya koyabileceğiniz bi
 Cora, yerel ağınızdaki ReefBeat ekipmanıyla konuşur. **ReefDose**, **ReefATO+**, **ReefMat** ve **ReefRun**'ı destekler.
 
 1. Üniteyi önce Red Sea'nin ReefBeat uygulamasında kurun ve telefonunuzla aynı ağda olduğunu kontrol edin.
-2. **Cihazlar → Cihaz Ekle → Red Sea** yoluna gidin. Cora ağınızı tarar.
+2. **Cihazlar → Cihaz ekle → Red Sea** yoluna gidin. Cora ağınızı tarar.
 3. Her ünitenin hangi akvaryuma ait olduğunu seçin.
 
 Bir Red Sea ünitesi tek bir akvaryuma hizmet eder. Farklı birini seçmek onu oraya taşır.
 
 Her ünite kendi cihaz sayfasını alır ve ölçümleri kaynak olur. ReefDose kafalarını ve kaplarını, ReefATO+ deposunu ve dolumlarını, ReefMat kalan günlerini, ReefRun da pompa durumunu bildirir. Her sayfanın neler yapmanızı sağladığı [Ekipmanınızı kontrol etme](/help/mobile-device-control#red-sea) sayfasında.
 
+
 ## Jecod / Jebao {#jecod}
 
-Cora Jecod pompalarına bağlanır ve onları okuyup kontrol edebilir. Birini **Cihazlar → Cihaz Ekle → Jecod** yolundan ekleyin. Bir Jecod pompası Cora'ya iki yoldan biriyle ulaşır ve onunla ne yapabileceğinizi bu belirler.
+Cora Jecod pompalarına bağlanır ve onları okuyup kontrol edebilir. Birini **Cihazlar → Cihaz ekle → Jecod** yolundan ekleyin. Bir Jecod pompası Cora'ya iki yoldan biriyle ulaşır ve onunla ne yapabileceğinizi bu belirler.
 
 ![Cora Mobile'da henüz pompa bulunamamış Pompa ekle ekranı](img/mobile-connections.webp "Henüz hiçbiri görülmedi: tarama neye ihtiyaç duyduğunu ve bir pompanın neden bir taramayı kaçırabileceğini açıklar.")
 
@@ -84,7 +85,7 @@ Sayfası Cora'nın okuduğu son ayarları ve ne kadar önce okuduğunu gösterir
 
 Cora bir AquaWiz KH kontrolöründen alkaliniteyi AquaWiz'in bulutu üzerinden okur, bu yüzden evden uzaktayken çalışır ve Cora Max gerektirmez. Cora Max saatlik ölçüm ekler: bkz. [Cora AquaWiz'inizi nasıl okur](#how-cora-reads-aquawiz).
 
-1. **Cihazlar → Cihaz Ekle → AquaWiz** yoluna gidin.
+1. **Cihazlar → Cihaz ekle → AquaWiz** yoluna gidin.
 2. AquaWiz uygulamasında kullandığınız AquaWiz hesabıyla giriş yapın ve **Bağlan**'a dokunun.
 3. Akvaryumu seçin, **pH'ını da oku**'yu kontrol edin (pH bildiren bir ünitede başta açıktır) ve **Cora'ya Bağla**'ya dokunun.
 
@@ -92,7 +93,7 @@ Cora kontrolörlerinizi bulabilsin diye yalnızca bir kez giriş yaparsınız. S
 
 Kaynak olarak alkaliniteyi alırsınız. Üniteniz bildiriyorsa ve **pH'ını da oku** açıksa pH da gelir. İlk ölçümünüz bağlar bağlamaz, son 6 saatlik geçmişle birlikte gelir. Sonrasında AquaWiz'in Cora hizmeti 12 saatte bir ölçüm gönderir; bu AquaWiz'in sınırıdır, yani oradan gelen bir ölçüm yarım güne kadar eski olabilir. Akvaryumdaki bir Cora Max, ulaşabildiğinde kontrolörü her saat kendisi de okuyabilir. Her ölçümün ne zaman yapıldığını ve nereden geldiğini görmek için cihazın sayfasını açın, yenisi için **Şimdi oku**'ya dokunun (en fazla 15 dakikada bir). AquaWiz kartının ne gösterdiği ve uyarıları [Ekipmanınızı kontrol etme](/help/mobile-device-control#aquawiz) sayfasında.
 
-Kontrolörü başka bir akvaryuma taşımak için **Cihazlar** içinde sayfasını açın ve **Akvaryumlar** altında **Değiştir**'e dokunun. AquaWiz'e yeniden giriş yapmanız gerekmez.
+Kontrolörü başka bir akvaryuma taşımak için **Cihazlar** içinde sayfasını açın, üç nokta menüsünde **Ayarlar**'a, sonra **Akvaryumlar** altında **Değiştir**'e dokunun. AquaWiz'e yeniden giriş yapmanız gerekmez.
 
 :::note Cora yalnızca kullanıcı adınızı saklar
 Cora şifrenizi yalnızca bağlama sırasında bir kez kullanır ve saklamaz. AquaWiz şifrenizi değiştirmek Cora'nın bağlantısını kesmez. Bağlantıyı kaldırmak Cora'nın kontrolörü okumasını durdurur ve kullanıcı adınızı unutturur; sizi AquaWiz uygulamasından çıkarmaz. Mevcut ölçümleriniz korunur.
@@ -117,7 +118,7 @@ Cora kontrolörünüzün saatlik geçmişinin tamamını saklar. Bağladığın�
 
 ## Elle kaydetme {#logging-by-hand}
 
-Bazı parametreler ekipmandan değil, bir test kitinden gelir. Bir sonuç girmek için panonun en altına kaydırın ve **Parametreleri Kaydet**'e dokunun.
+Bazı parametreler ekipmandan değil, bir test kitinden gelir. Bir sonuç girmek için panoda akvaryum adının altındaki **Test kaydet**'e dokunun.
 
 Elle kaydettiğiniz ölçümler diğerleri kadar sayılır. Widget'larda kendi kaynakları ve yaşlarıyla görünürler ve Reef Buddy'yi beslerler. Cora, iki kaynağın uyuşmadığını size söylerken problarınızı da onlara göre kontrol eder.
 

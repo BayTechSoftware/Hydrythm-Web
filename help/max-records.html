@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g" open>
 <summary>Records</summary><ul>
 <li><a href="/help/max-records" class="cur" aria-current="page">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#logging-readings">Logging readings</a></li><li><a href="#journal">Journal</a></li><li><a href="#maintenance">Maintenance</a></li><li><a href="#livestock">Livestock</a></li></ul></nav>
 <p>Cora Max shows the same records as your phone, but you can't change all of them here. This is what you can do at the wall.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Area</th><th>On Cora Max</th></tr></thead><tbody><tr><td data-th="Area"><strong>Log parameters</strong></td><td data-th="On Cora Max">Type in test results</td></tr><tr><td data-th="Area"><strong>Journal</strong></td><td data-th="On Cora Max">Read entries and add new ones. Log <strong>Fed extra</strong> or <strong>Skipped a feed</strong> in one tap</td></tr><tr><td data-th="Area"><strong>Maintenance</strong></td><td data-th="On Cora Max">Mark a task <strong>Done</strong> or <strong>Snooze</strong> it. You create and edit tasks on your phone</td></tr><tr><td data-th="Area"><strong>Livestock</strong></td><td data-th="On Cora Max">View only. Add and edit on your phone</td></tr></tbody></table></div>
-<p>All of them are in the <strong>tank menu</strong> (tap the tank name in the top bar) and under <strong>Settings → [your tank]</strong>. Anything you add here shows up on your phone right away, and the other way round.</p>
+<p>All of them are in the <strong>tank menu</strong> (tap the tank name in the top bar) and on the tank's page under <strong>Settings → [your tank]</strong>. Anything you add here shows up on your phone right away, and the other way round.</p>
 <h2 id="logging-readings">Logging readings</h2>
 <p>Open <strong>Log parameters</strong>, tap a parameter, type the reading with the on-screen keypad and save. It goes straight to the tank's dashboard and history, so you can record a test at the tank where you did it. You can also say <em>"Hey Cora, log alkalinity 8.1."</em></p>
 <p>Cora checks each number before it saves. If one looks like a typo, or is far outside your last 30 days, it asks <strong>Double-check these values?</strong> and may suggest what you meant (<em>"did you mean 8.1?"</em>). Tap <strong>Go back</strong> to fix it, or <strong>Save anyway</strong> if the reading is right.</p>
@@ -195,8 +195,8 @@
 <h2 id="livestock">Livestock</h2>
 <p>This is the full inventory, with what's <strong>In the tank</strong> and what's <strong>No longer in the tank</strong>. It's view only here. You add and edit livestock in Cora Mobile, and what you add there shows up on this screen right away. More about this in <a href="/help/mobile-livestock">Livestock</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">One set of records</p><p>Each tank has one journal, one livestock inventory and one maintenance list. Cora Max and your phone show the same records.</p></aside>
-      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-rules"><span>Previous</span><b>Automations on Cora Max</b></a><a class="pn-n" href="/help/max-activity"><span>Next</span><b>Activity on Cora Max</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-18.</p>
+      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-rules"><span>Previous</span><b>Automations on Cora Max</b></a><a class="pn-n" href="/help/max-activity"><span>Next</span><b>Activity Log on Cora Max</b></a></nav>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -587,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

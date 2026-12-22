@@ -2,7 +2,7 @@
 title: Glosario
 description: Qué quiere decir Cora con acuario, fuente, widget, umbral, Cora Max principal, modo alimentación, escena y las demás palabras que verás en Cora Mobile y en Cora Max.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -14,7 +14,7 @@ Un volumen de agua que sigues. Un sistema de esquejes o un acuario de cuarentena
 
 ## Acuario eliminado {#removed-tank}
 
-Un acuario que has quitado. Sus datos se conservan, y puedes recuperarlo desde **Ajustes → Acuarios eliminados**. Consulta [Gestionar tus acuarios](/help/mobile-tanks). Nunca se muestra, no envía alertas ni recordatorios y sus automatizaciones se detienen.
+Un acuario que has quitado. Sus datos se conservan, y puedes recuperarlo desde **Ajustes → Gestionar acuarios → Acuarios eliminados**. Consulta [Gestionar tus acuarios](/help/mobile-tanks). Nunca se muestra, no envía alertas ni recordatorios y sus automatizaciones se detienen.
 
 ## Alerta {#alert}
 
@@ -144,7 +144,7 @@ Bombas Jecod y Jebao. Cora las lee y las controla por tu red o por Bluetooth. Co
 
 ## Modo alimentación {#feed-mode}
 
-Una pausa para alimentar. En un Neptune Apex, **Alimentar** empieza uno de los ciclos de alimentación, de **A** a **D**, programados en el Apex, y el Apex decide qué se pausa y cuándo vuelve. Una bomba Jecod puede pausarse para alimentar desde su propia página. Algunas bombas Jecod no pueden terminar la pausa por sí mismas: deja abierta la página de la bomba en tu teléfono hasta que termine la pausa, o la bomba se queda parada. Consulta [Tomas y controles](/help/max-controls) y [Controlar tus equipos](/help/mobile-device-control).
+Una pausa para alimentar. **Alimentar** abre tus escenas vinculadas como **Iniciar comida** y **Terminar comida** y, en un acuario con un Neptune Apex, los ciclos de alimentación de **A** a **D** programados en el Apex. En esos, el Apex decide qué se pausa y cuándo vuelve. Una bomba Jecod puede pausarse para alimentar desde su propia página. Algunas bombas Jecod no pueden terminar la pausa por sí mismas: deja abierta la página de la bomba en tu teléfono hasta que termine la pausa, o la bomba se queda parada. Consulta [Tomas y controles](/help/max-controls) y [Controlar tus equipos](/help/mobile-device-control).
 
 ## Modo vacaciones {#vacation-mode}
 
@@ -164,7 +164,7 @@ Algo que puedes medir en tu agua, como la alcalinidad, el calcio, el nitrato o l
 
 ## PIN de recuperación {#recovery-pin}
 
-Un número de seis dígitos que muestra Cora Max al final de la configuración. Es la única forma de entrar en la recuperación de ese Cora Max. También puedes encontrarlo con los datos del Cora Max en Cora Mobile. Consulta [Actualizaciones y recuperación](/help/max-updates).
+Un número de seis dígitos que muestra Cora Max al final de la configuración. Abre la recuperación de ese Cora Max, y Cora Max lo pide antes de restablecer de fábrica o volver a emparejar. También puedes encontrarlo con los datos del Cora Max en Cora Mobile. Consulta [Actualizaciones y recuperación](/help/max-updates).
 
 ## Posponer {#snooze}
 

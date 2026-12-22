@@ -2,14 +2,14 @@
 title: Akvaryum profiliniz
 description: Cora'nın ölçümleri değerlendirmek ve dozları hesaplamak için kullandığı akvaryum hacmini, türünü, canlıları, aydınlatmayı, dozajı ve ekipmanı doldurun ya da değiştirin.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 Akvaryum profili sisteminizi tanımlar. Cora onu ölçümleri değerlendirmek, dozları hesaplamak ve özellikle sizin akvaryumunuz için neyin normal olduğuna karar vermek için kullanır.
 
-Açmak için **akvaryum başlığının sağındaki kaleme** dokunun ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Akvaryumu düzenle**'yi seçin. Başlıktaki akvaryum adına dokunmak hızlıca adını değiştirmek içindir. Profili açmaz.
+Açmak için panoda akvaryum adına dokunun ve **Akvaryumu düzenle**'yi seçin ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Akvaryumu düzenle**'yi seçin. Aynı akvaryum menüsündeki **Yeniden adlandır** yalnızca adı değiştirir.
 
 ## Rehberli kurulum {#guided-setup}
 
@@ -62,12 +62,12 @@ Profilde bölümler şöyle listelenir. Açmak için birine dokunun. Her birinin
 ![Cora Mobile'da bir akvaryum profilinin alt yarısı](img/mobile-tank-profile-devices.webp "Parametre Kaynakları ve Zararlı ve Tedavi, en altta da Akvaryumu Kaldır.")
 
 :::note Cihazlar Cihazlar sekmesinde durur
-Apex'iniz, Red Sea üniteleriniz ve diğer her cihaz profilden değil, **Cihazlar** sekmesinden eklenir, atanır ve kaldırılır. [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) sayfasına bakın. Yalnızca neyin atandığını kontrol etmek istiyorsanız **Ayarlar**'daki akvaryum sayfası salt okunur bir **Bu akvaryumdaki cihazlar** listesi gösterir.
+Apex'iniz, Red Sea üniteleriniz ve diğer her cihaz profilden değil, **Cihazlar** sekmesinden eklenir, atanır ve kaldırılır. [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) sayfasına bakın. Yalnızca neyin atandığını kontrol etmek istiyorsanız **Ayarlar**'daki akvaryum sayfasında bir **Cihazlar** satırı vardır. Kaç cihaz atandığını gösterir ve listeyi açar.
 :::
 
 ## Birimler {#units}
 
-Her akvaryumun kendi görüntüleme birimleri vardır. Akvaryum başlığındaki cetvel simgesine dokunun ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Birimler**'i seçin. Bu akvaryumun tuzluluğu, sıcaklığı, alkaliniteyi, hacmi, fosfatı ve nitratı nasıl göstereceğini ayarlayabilirsiniz. Hacim litre, ABD galonu ya da İngiliz galonu olabilir.
+Her akvaryumun kendi görüntüleme birimleri vardır. Panoda **Bu akvaryum için daha fazlası → Akvaryum** altında **Birimler**'e dokunun ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Birimler**'i seçin. Bu akvaryumun tuzluluğu, sıcaklığı, alkaliniteyi, hacmi, fosfatı ve nitratı nasıl göstereceğini ayarlayabilirsiniz. Hacim litre, ABD galonu ya da İngiliz galonu olabilir.
 
 Birimler, bu akvaryumu açan her telefonda ve Cora Max'te geçerlidir. Ölçümleriniz değişmez, yalnızca nasıl gösterildikleri değişir. Göstergeler, kutucuklar, geçmiş, raporlar ve Cora Assistant'ın söyledikleri seçiminizi izler. Cora Max'te akvaryum menüsünü açın ve **Birimler**'e dokunun.
 

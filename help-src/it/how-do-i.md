@@ -75,6 +75,8 @@ Scegli l'attività che vuoi fare. Ogni link apre i passaggi. Se qualcosa non fun
 - [Cancellare un avviso "potrebbe stare ancora dosando"](/help/troubleshooting#head-may-still-be-dosing)
 - [Spegnere una pompa per qualche minuto](/help/mobile-assistant#what-cora-can-change)
 - [Creare un'automazione](/help/mobile-automation)
+- [Far partire qualcosa quando una presa si accende o si spegne](/help/mobile-automation#triggers)
+- [Vedere cosa è stato commutato fuori da Cora](/help/mobile-activity#outside-changes)
 - [Sapere quando il mio Cora Max va offline](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Registri

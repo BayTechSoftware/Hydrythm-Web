@@ -2,7 +2,7 @@
 title: Diario, fauna y mantenimiento
 description: Anota una prueba, añade una entrada al diario, registra una comida y marca el mantenimiento en Cora Max, y qué sigues haciendo en el teléfono.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max muestra los mismos registros que el teléfono, pero aquí no puedes cam
 | **Mantenimiento** | Marcar una tarea como **Listo** o elegir **Posponer**. Las tareas se crean y se editan en el teléfono |
 | **Fauna** | Solo consulta. Se añade y se edita en el teléfono |
 
-Todo está en el **menú del acuario** (toca el nombre del acuario en la barra superior) y en **Ajustes → [tu acuario]**. Lo que añadas aquí aparece al momento en tu teléfono, y al revés.
+Todo está en el **menú del acuario** (toca el nombre del acuario en la barra superior) y en la página del acuario, en **Ajustes → [tu acuario]**. Lo que añadas aquí aparece al momento en tu teléfono, y al revés.
 
 ## Anotar lecturas {#logging-readings}
 

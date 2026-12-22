@@ -2,7 +2,7 @@
 title: Questions fréquentes
 description: Des réponses courtes sur ce qu’il vous faut, Cora Max, l’accès à distance, l’équipement, les alertes, Reef Buddy, les langues, les forfaits et vos données.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max et Cora Mobile continuent d’afficher les dernières données qu’ils
 
 ### Puis-je passer Cora Max sur un nouveau réseau Wi-Fi ou un nouveau routeur ? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Oui. Sur Cora Max, rejoignez le nouveau réseau sous **Paramètres → Paramètres Cora Max → Wi-Fi**. Vos aquariums, appareils et compte restent les mêmes. L’équipement de l’ancien réseau devient injoignable tant qu’il n’a pas rejoint le nouveau, reconnectez donc chaque appareil comme vous l’avez ajouté la première fois. Plus de détails dans [Configurer Cora Max](/help/max-setup).
+Oui. Sur Cora Max, rejoignez le nouveau réseau sous **Paramètres → Cet écran → Wi-Fi et mises à jour**. Vos aquariums, appareils et compte restent les mêmes. L’équipement de l’ancien réseau devient injoignable tant qu’il n’a pas rejoint le nouveau, reconnectez donc chaque appareil comme vous l’avez ajouté la première fois. Plus de détails dans [Configurer Cora Max](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ Dans Cora Mobile, ouvrez **Paramètres** et touchez **Ajouter un aquarium**. Dé
 
 ### J’ai retiré un aquarium par erreur. Puis-je le récupérer ? {#can-i-get-a-removed-tank-back}
 
-Oui. Retirer un aquarium ne fait que le masquer. Ouvrez **Paramètres → Aquariums supprimés** et touchez **Restaurer**. Ses mesures, son journal et ses appareils reviennent comme avant. Si un aquarium retiré envoie encore des alertes, voir [Résolution de problèmes](/help/troubleshooting#alerts-from-a-removed-tank).
+Oui. Retirer un aquarium ne fait que le masquer. Ouvrez **Paramètres → Gérer les aquariums → Aquariums supprimés** et touchez **Restaurer**. Ses mesures, son journal et ses appareils reviennent comme avant. Si un aquarium retiré envoie encore des alertes, voir [Résolution de problèmes](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Équipement
 
@@ -136,7 +136,7 @@ Cora ne l’évalue pas : son alerte est désactivée, il n’a pas de plage, o
 
 ### Puis-je couper les notifications la nuit ? {#can-i-stop-notifications-at-night}
 
-Cora Mobile n’a pas d’heures calmes à lui. Utilisez le mode Concentration ou Ne pas déranger de votre téléphone, et laissez passer Cora si vous voulez quand même les alertes urgentes. Sur Cora Max, **Atténuation nocturne** baisse la luminosité de l’écran la nuit, et vous pouvez désactiver **Son d’alerte** sous **SON ET VOIX** dans **Paramètres → Paramètres Cora Max**. Plus de détails dans [Notifications](/help/mobile-notifications#quiet-at-night).
+Cora Mobile n’a pas d’heures calmes à lui. Utilisez le mode Concentration ou Ne pas déranger de votre téléphone, et laissez passer Cora si vous voulez quand même les alertes urgentes. Sur Cora Max, **Atténuation nocturne** baisse la luminosité de l’écran la nuit, et vous pouvez désactiver **Son d’alerte** sous **Paramètres → Cet écran → Son et voix**. Plus de détails dans [Notifications](/help/mobile-notifications#quiet-at-night).
 
 ### Pourquoi n’ai-je pas reçu d’alerte pour une seule mesure bizarre ? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy est votre briefing quotidien, écrit pour vous sans que vous le deman
 
 ### Pourquoi mon briefing s’est-il arrêté, ou pourquoi mon deuxième aquarium n’en reçoit-il pas ? {#why-did-my-briefing-stop}
 
-Reef Buddy fait partie des forfaits payants et de l’essai de 30 jours. Chaque forfait couvre un nombre fixe d’aquariums, comptés dans l’ordre de **Paramètres → Réorganiser les aquariums**. Un jour où rien n’a changé, le briefing reste silencieux. Plus de détails dans [Résolution de problèmes](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy fait partie des forfaits payants et de l’essai de 30 jours. Chaque forfait couvre un nombre fixe d’aquariums, comptés dans l’ordre de **Paramètres → Gérer les aquariums → Réorganiser les aquariums**. Un jour où rien n’a changé, le briefing reste silencieux. Plus de détails dans [Résolution de problèmes](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### Que puis-je demander à Cora, et que peut-il faire ? {#what-can-i-ask-cora}
 

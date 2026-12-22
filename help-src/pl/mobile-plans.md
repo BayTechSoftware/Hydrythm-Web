@@ -2,7 +2,7 @@
 title: Plany i subskrypcje
 description: Co obejmują plany Free, okres próbny, Essential, Advanced i Expert, jak wykupić subskrypcję albo przejść na wyższy plan, gdzie sprawdzić wykorzystanie i jak anulować.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ Sesje głosowe mają własny licznik, a każda odpowiedź głosowa zużywa też 
 
 ### Które akwaria dostają AI {#which-tanks-get-ai}
 
-Reef Buddy i monitorowanie AI obejmują tyle akwariów, na ile pozwala Twój plan, licząc od góry listy w **Ustawienia → Zmień kolejność akwariów**. Żeby objąć akwarium, przesuń je wyżej na liście. Usunięte akwaria nie zajmują miejsca. Akwarium, które wciąż cyklujesz (tryb nowego akwarium), jest zawsze objęte i nie zajmuje miejsca.
+Reef Buddy i monitorowanie AI obejmują tyle akwariów, na ile pozwala Twój plan, licząc od góry listy w **Ustawienia → Zarządzaj akwariami → Zmień kolejność akwariów**. Żeby objąć akwarium, przesuń je wyżej na liście. Usunięte akwaria nie zajmują miejsca. Akwarium, które wciąż cyklujesz (tryb nowego akwarium), jest zawsze objęte i nie zajmuje miejsca.
 
 ## Wykupienie subskrypcji albo przejście na wyższy plan {#subscribing}
 

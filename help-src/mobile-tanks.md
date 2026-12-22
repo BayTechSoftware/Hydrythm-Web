@@ -2,7 +2,7 @@
 title: Managing your tanks
 description: Add another tank, switch between tanks, change their order and which tanks get Reef Buddy, and remove or restore a tank.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -20,7 +20,7 @@ You can have as many tanks as you like on any plan. Your plan only decides how m
 
 Then give the tank its equipment:
 
-- To add new equipment for it, go to **Devices → Add Device**, pick the brand and choose this tank. See [Connecting your equipment](/help/mobile-connections).
+- To add new equipment for it, go to **Devices → Add device**, pick the brand and choose this tank. See [Connecting your equipment](/help/mobile-connections).
 - To move equipment you already have, open the device on the **Devices** tab and change its tank. See [Adding, editing and removing devices](/help/mobile-devices).
 - To show the tank on Cora Max, go to **Devices**, open your Cora Max and tap **Add Tank** under **Assigned Tanks**. A Cora Max shows up to 4 tanks.
 
@@ -39,19 +39,19 @@ On Cora Max, the Reef Room shows every tank side by side. See [The Reef Room](/h
 
 ## Changing the order {#changing-the-order}
 
-Go to **Settings** and tap **Reorder tanks**, then drag the tanks into the order you want. You can also drag a tank by its handle in the list on the Settings screen. **Reorder tanks** only works once you have two tanks or more.
+Go to **Settings**, tap **Manage tanks**, then **Reorder tanks**, and drag the tanks into the order you want. **Reorder tanks** only works once you have two tanks or more.
 
 The order is the order you swipe through on the dashboard.
 
 ### The order decides which tanks get Reef Buddy {#reef-buddy-and-tank-order}
 
-Your plan covers a set number of tanks for Reef Buddy's daily briefing. Cora gives it to the first ones in your **Reorder tanks** order. On Essential, and during the 30-day trial, that's your first tank only. Advanced covers 5 tanks and Expert covers 20. More in [Plans and subscriptions](/help/mobile-plans).
+Your plan covers a set number of tanks for Reef Buddy's daily briefing. Cora gives it to the first ones in your **Settings → Manage tanks → Reorder tanks** order. On Essential, and during the 30-day trial, that's your first tank only. Advanced covers 5 tanks and Expert covers 20. More in [Plans and subscriptions](/help/mobile-plans).
 
 If a tank gets no briefing, move it to the top of the list. Removed tanks don't count. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.
 
 ## Removing a tank {#removing-a-tank}
 
-1. Open the tank profile: tap the pencil in the tank header, or go to **Settings**, tap the tank and choose **Edit tank**.
+1. Open the tank profile: tap the tank name on the dashboard and choose **Edit tank**, or go to **Settings**, tap the tank and choose **Edit tank**.
 2. Scroll to the bottom and tap **Remove Tank**.
 3. Cora asks **Remove this tank?** Tap **Remove**.
 
@@ -69,6 +69,6 @@ When you remove a tank, a de-identified copy of its parameter history goes to re
 
 ## Restoring a removed tank {#restoring-a-removed-tank}
 
-Go to **Settings** and tap **Removed tanks**. The row only shows when you have a removed tank. Tap **Restore** next to the tank. Its readings, journal and devices come back exactly as they were.
+Go to **Settings**, tap **Manage tanks**, then **Removed tanks**. The **Removed tanks** row only shows when you have a removed tank. Tap **Restore** next to the tank. Its readings, journal and devices come back exactly as they were.
 
 Cora Mobile has no way to delete a single tank for good. The only way to delete a tank's data is to delete your account. See [Your data](/help/mobile-data-export).

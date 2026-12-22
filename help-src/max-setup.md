@@ -2,7 +2,7 @@
 title: Setting up Cora Max
 description: Pair a new Cora Max with Cora Mobile over Bluetooth, connect it to Wi-Fi, pick its tanks, and move it to another tank later.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -35,9 +35,9 @@ The same screen has a short notice about integrations with other makers' equipme
 
 Everything else happens in Cora Mobile. A sheet walks you through five steps, shown across its top: **Connect · WiFi · Auth · Tanks · Done**.
 
-1. **Find it.** Open the **Devices** tab, tap **Add Device**, then **Cora**. The **Add Your Cora** screen lists Cora devices on your network and nearby setup devices found over Bluetooth. Tap **Scan** if yours isn't there yet, then tap your Cora Max.
+1. **Find it.** Open the **Devices** tab, tap **Add device**, then **Cora**. The **Add Your Cora** screen lists Cora devices on your network and nearby setup devices found over Bluetooth. Tap **Scan** if yours isn't there yet, then tap your Cora Max.
 
-   ![The Add Your Cora screen in Cora Mobile, scanning for devices](img/mobile-add-device.webp "Add Device, then Cora. Cora Mobile looks on your Wi-Fi and over Bluetooth, with Enter IP Address Manually below.")
+   ![The Add Your Cora screen in Cora Mobile, scanning for devices](img/mobile-add-device.webp "Add device, then Cora. Cora Mobile looks on your Wi-Fi and over Bluetooth, with Enter IP Address Manually below.")
 
 2. **Connect.** Your phone connects to Cora Max over Bluetooth and shows its MAC address, firmware, variant and hardware revision. Check it's the right one, then tap **Continue**.
 
@@ -52,7 +52,7 @@ Everything else happens in Cora Mobile. A sheet walks you through five steps, sh
 6. **Done.** Your phone says Cora Max is set up and shows a **Recovery PIN**. Tap the button that opens your tank's dashboard, or **Go to Devices**. Cora Max shows **Paired**, then **Opening dashboard…**.
 
 :::warning Write the Recovery PIN down
-The **Recovery PIN** has six digits and it's the only way into recovery on that Cora Max. To use it, hold five fingers on the top-right corner of the screen for ten seconds, then enter the PIN. Recovery lets you redo Wi-Fi, pair again, check for an update or factory reset. You can find the PIN again on your phone under **Devices → your Cora Max → Recovery PIN**, but never on Cora Max itself.
+The **Recovery PIN** has six digits and it's the only way into recovery on that Cora Max. Cora Max also asks for it before a factory reset or a re-pair. To use it, hold five fingers on the top-right corner of the screen for ten seconds, then enter the PIN. Recovery lets you redo Wi-Fi, pair again, check for an update or factory reset. You can find the PIN again on your phone under **Devices → your Cora Max → Recovery PIN**, but never on Cora Max itself.
 :::
 
 ### If pairing gets stuck {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ If this Cora Max was the pinned Primary Cora Max for the tank you removed, that 
 
 ## Updates {#updates}
 
-Cora Max updates itself. A new version downloads in the background and installs at night. Your version is shown at the top of **Settings → Cora Max Settings**. More in [Updates and recovery](/help/max-updates).
+Cora Max updates itself. A new version downloads in the background and installs at night. Your version is shown under **Settings → This screen → Status**. More in [Updates and recovery](/help/max-updates).
 
 ## Moving it to a different Wi-Fi network {#moving-it-to-a-different-network}
 
-Go to **Settings → Cora Max Settings → Wi-Fi**, pick the new network and enter the password. Cora Max stays paired, so you don't need to set it up again.
+Go to **Settings → This screen → Wi-Fi and updates → Wi-Fi**, pick the new network and enter the password. Cora Max stays paired, so you don't need to set it up again.

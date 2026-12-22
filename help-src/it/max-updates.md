@@ -2,7 +2,7 @@
 title: Aggiornamenti e ripristino
 description: Come si aggiorna da solo Cora Max, finestra di installazione e canale di aggiornamento, controllo della versione, PIN di ripristino e cosa fare se Cora Max non si avvia.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ Non devi fare niente per restare aggiornato.
 
 ## Controllare la versione e le impostazioni di aggiornamento {#checking-the-version-and-update-settings}
 
-![Rete e aggiornamenti su Cora Max](img/max-updates.webp "Aggiornamento firmware, nella sezione RETE E AGGIORNAMENTI delle Impostazioni Cora Max.")
+![Rete e aggiornamenti su Cora Max](img/max-updates.webp "Aggiornamento firmware, nella scheda Wi-Fi e aggiornamenti di Questo schermo.")
 
-La tua versione è nella scheda in cima a **Impostazioni → Impostazioni Cora Max** (*Cora Max · firmware 0.28.x*), e in **AIUTO E INFORMAZIONI → Informazioni**.
+La tua versione è nella scheda in **Impostazioni → Questo schermo → Stato** (*Cora Max · firmware 0.28.x*), e in **Impostazioni → Aiuto e informazioni → Informazioni**.
 
-**Impostazioni → Impostazioni Cora Max → Aggiornamento firmware** (in **RETE E AGGIORNAMENTI**) mostra la versione che hai e se c'è un aggiornamento in attesa. Tocca **Controlla aggiornamenti** per controllare subito, oppure **Scarica e installa** quando ce n'è uno.
+**Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Aggiornamento firmware** mostra la versione che hai e se c'è un aggiornamento in attesa. Tocca **Controlla aggiornamenti** per controllare subito, oppure **Scarica e installa** quando ce n'è uno.
 
 In **Impostazioni aggiornamento** nella stessa schermata:
 
 - **Finestra di installazione** imposta le ore in cui gli aggiornamenti possono installarsi, con un orario di **Inizio** e di **Fine**, nell'ora locale di questo schermo. Il fuso orario si imposta in Cora Mobile, in **Dispositivi →** il tuo Cora Max **→ Fuso orario**.
 
-Per vedere se questo schermo sta leggendo i tuoi dispositivi e salvando in Cora Cloud, torna in **Impostazioni Cora Max** e scorri fino a **STATO**. Per ogni vasca mostra quanti dispositivi rispondono e quando è arrivata l’ultima lettura; una vasca con un Apex mostra anche **Polling dell’Apex**, **Ultimo polling** e **Ultima scrittura cloud**, e **Salvataggio cloud** compare quando un salvataggio viene rifiutato.
+Per vedere se questo schermo sta leggendo i tuoi dispositivi e salvando in Cora Cloud, vai in **Impostazioni → Questo schermo → Stato**. Per ogni vasca mostra quanti dispositivi rispondono e quando è arrivata l’ultima lettura; una vasca con un Apex mostra anche **Polling dell’Apex**, **Ultimo polling** e **Ultima scrittura cloud**, e **Salvataggio cloud** compare quando un salvataggio viene rifiutato.
 
 Se un aggiornamento si scarica lentamente, controlla la connessione con il **Test di velocità della rete** nella stessa schermata. **Avvia test** scarica fino a 16 MB del file di aggiornamento da Cora Cloud, per al massimo 20 secondi, e mostra la velocità in MB/s.
 
@@ -58,6 +58,8 @@ Il ripristino è una modalità di manutenzione per quando Cora Max non si avvia 
 Hai visto il PIN quando hai associato Cora Max. Lo trovi anche in Cora Mobile in **Dispositivi →** il tuo Cora Max **→ PIN di ripristino**. Cora Max non lo mostra mai, così un ospite o un bambino che si appoggia allo schermo non può entrare nel ripristino.
 
 Se sbagli il PIN tre volte, il ripristino si blocca per 30 secondi, e più a lungo dopo ogni altro tentativo sbagliato. **Troppi tentativi** ti dice quanto aspettare. Se Cora Max non è mai stato online dopo l'associazione, non ha ancora un PIN e mostra **Il ripristino non è disponibile**. Collegalo prima al Wi-Fi.
+
+**Ripristino di fabbrica** e **Riassocia questo dispositivo**, in **Impostazioni → Questo schermo → Ripristino**, chiedono lo stesso PIN, e i tentativi sbagliati si contano insieme.
 
 Da **Ripristino** puoi:
 

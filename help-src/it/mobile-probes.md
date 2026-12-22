@@ -2,7 +2,7 @@
 title: Mappatura parametri e sonde
 description: Vedi le letture di ogni dispositivo in un elenco, scegli il parametro con cui appare ogni lettura e quale dispositivo la alimenta, e registra calibrazione e pulizia.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Usa **Mappatura parametri** per dire a Cora con quale parametro appare ogni lett
 
 ![Le impostazioni della vasca in Cora Mobile, con Mappatura parametri e Partner collegati](img/mobile-tank-settings.webp "Impostazioni, poi la tua vasca: Mappatura parametri è la seconda riga.")
 
-Si trova tra **Modifica vasca** e **Soglie di avviso**. La matita in alto sulla dashboard apre **Modifica vasca**, che non la contiene. La raggiungi anche dalle pagine dei dispositivi Neptune Apex.
+Si trova tra **Modifica vasca** e **Soglie di avviso**. **Modifica vasca**, nel menu della vasca sulla dashboard, non la contiene. La raggiungi anche dalla pagina del dispositivo Neptune Apex.
 
 La schermata è un unico elenco di dispositivi, con un campo di ricerca (**Cerca parametri**) sopra. La ricerca guarda nei nomi dei parametri, nei nomi delle letture, nei dispositivi e nelle marche. Lo stesso campo di ricerca c'è in ogni selettore di parametri.
 

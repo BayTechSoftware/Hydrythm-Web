@@ -2,7 +2,7 @@
 title: Connexion et récupération de compte
 description: Impossible de vous connecter ? Réinitialisez un mot de passe oublié, vérifiez ou corrigez votre adresse e-mail, changez votre nom et déconnectez-vous de Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ Les laboratoires et les résultats ICP envoyés par e-mail retrouvent votre comp
 
 ## Se déconnecter {#signing-out}
 
-**Paramètres → Votre compte → Se déconnecter** déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. [Vos données](/help/mobile-data-export) explique la différence entre se déconnecter et supprimer votre compte.
+**Paramètres → la carte de votre compte → Se déconnecter** déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. [Vos données](/help/mobile-data-export) explique la différence entre se déconnecter et supprimer votre compte.

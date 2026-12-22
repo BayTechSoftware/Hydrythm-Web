@@ -57,9 +57,10 @@ I tipi di riquadro sono Valore, Indicatore, Grafico, Stato, Presa, Scena, ReefBe
 
 
 
-## Prese e alimentazione {#outlets-feed}
 
-**Prese e alimentazione** nell'editor sceglie quali prese e quali cicli di alimentazione compaiono in **Controlli**, il pannello che apri scorrendo verso l'alto dal fondo della dashboard. Non aggiunge riquadri. Se non ne scegli nessuno, Controlli li elenca tutti. Per mettere una presa sulla griglia stessa, aggiungi un riquadro **Presa**. Di più in [Prese e comandi](/help/max-controls).
+## Alimentazione e prese {#outlets-feed}
+
+**Alimentazione e prese** nell'editor sceglie quali prese e quali cicli di alimentazione Apex compaiono nel pannello che apri scorrendo verso l'alto dal fondo della dashboard. Non aggiunge riquadri. Se non ne scegli nessuno, il pannello li elenca tutti. Per mettere una presa sulla griglia stessa, aggiungi un riquadro **Presa**. Di più in [Prese e comandi](/help/max-controls).
 
 Quando togli un dispositivo da una vasca, i suoi riquadri lasciano la dashboard da soli, sul telefono e su ogni Cora Max di quella vasca. Un riquadro il cui dispositivo non c'è più dice **Questo dispositivo non è più in questa vasca** e non apre nulla.
 

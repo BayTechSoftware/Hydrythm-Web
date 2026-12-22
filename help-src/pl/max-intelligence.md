@@ -2,7 +2,7 @@
 title: Reef Buddy i raporty
 description: Poranne podsumowanie Reef Buddy na Cora Max, ocenianie spostrzeżeń, zapisywanie konserwacji sond, wyniki ICP, raporty zdrowia i wykresy historii.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Codziennie o Twojej **Godzinie podsumowania**, gdy dzisiejsze podsumowanie jest 
 
 Żeby przeczytać je ponownie, dotknij ikony **Reef Buddy** na górnym pasku. Kropka na ikonie oznacza, że dzisiejszego podsumowania jeszcze nie otwarto. Pełny ekran Reef Buddy jest w menu akwarium. Na nakładce **Zobacz wszystkie szczegóły** otwiera pełną stronę Reef Buddy.
 
-Godzinę i przełącznik czytania na głos ustawisz w **Ustawienia → Ustawienia Cora Max → REEF BUDDY**. **Godzina podsumowania** jest taka sama na każdym urządzeniu na Twoim koncie.
+Ustawisz je w dwóch miejscach. Przełącznik czytania na głos, **Podsumowanie Reef Buddy**, jest w **Ustawienia → Ten ekran → Dźwięk i głos**. **Godzina podsumowania** jest w **Ustawienia → Alerty i podsumowanie** i jest taka sama na każdym urządzeniu na Twoim koncie.
 
 ## Reef Buddy
 

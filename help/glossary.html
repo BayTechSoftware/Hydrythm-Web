@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -214,7 +214,7 @@
 <h2 id="dose">Dose</h2>
 <p>One delivery of liquid from a DŌS head or another dosing pump, using the product and amount you set. Cora logs every dose so your consumption and history match up.</p>
 <h2 id="feed-mode">Feed mode</h2>
-<p>A pause for feeding. On a Neptune Apex, <strong>Feed</strong> starts one of the feed cycles, <strong>A</strong> to <strong>D</strong>, programmed on the Apex, and the Apex decides what pauses and when it comes back. A Jecod™ pump can pause for feeding from its own page. Some Jecod pumps can't end the pause by themselves: keep the pump's page open on your phone until the pause ends, or the pump stays stopped. See <a href="/help/max-controls">Outlets and controls</a> and <a href="/help/mobile-device-control">Controlling your equipment</a>.</p>
+<p>A pause for feeding. <strong>Feed</strong> opens your scenes linked as <strong>Feed start</strong> and <strong>Feed stop</strong>, and, on a tank with a Neptune Apex, the feed cycles <strong>A</strong> to <strong>D</strong> programmed on the Apex. For those, the Apex decides what pauses and when it comes back. A Jecod™ pump can pause for feeding from its own page. Some Jecod pumps can't end the pause by themselves: keep the pump's page open on your phone until the pause ends, or the pump stays stopped. See <a href="/help/max-controls">Outlets and controls</a> and <a href="/help/mobile-device-control">Controlling your equipment</a>.</p>
 <h2 id="feeding-routine">Feeding routine</h2>
 <p>How you usually feed, set once for the tank (for example, flakes twice a day). After that you only log the days that differ, and Reef Buddy takes both into account. See <a href="/help/mobile-journal">The journal</a>.</p>
 <h2 id="guided-journey">Guided journey</h2>
@@ -240,7 +240,7 @@
 <h2 id="primary-cora-max">Primary Cora Max</h2>
 <p>The Cora Max that reads a tank's equipment on your network for you. Set it to one Cora Max, or to <strong>Any active (automatic)</strong>, where every online Cora Max for the tank shares the job. It's about reading equipment, not voice (that's the <a href="#answering-device">answering device</a>). Change it in Cora Mobile: <strong>Settings</strong>, open the tank, then <strong>Primary Cora Max</strong>. See <a href="/help/mobile-multi-device">More than one Cora device</a>.</p>
 <h2 id="recovery-pin">Recovery PIN</h2>
-<p>A six-digit number Cora Max shows at the end of setup. It's the only way into recovery on that Cora Max. You can also find it with the Cora Max's details in Cora Mobile. See <a href="/help/max-updates">Updates and recovery</a>.</p>
+<p>A six-digit number Cora Max shows at the end of setup. It opens recovery on that Cora Max, and Cora Max asks for it before a factory reset or a re-pair. You can also find it with the Cora Max's details in Cora Mobile. See <a href="/help/max-updates">Updates and recovery</a>.</p>
 <h2 id="red-sea-reefbeat">Red Sea™ ReefBeat</h2>
 <p>Red Sea's family of connected equipment: ReefDose, ReefRun, ReefMat and ReefATO+. Cora reads it on your home network. See <a href="/help/equipment-by-brand">Equipment by brand</a>.</p>
 <h2 id="reef-buddy">Reef Buddy</h2>
@@ -248,7 +248,7 @@
 <h2 id="reef-room">Reef Room</h2>
 <p>The Cora Max screen that shows all your tanks side by side. On screen it's called <strong>Cora Tanks</strong>. See <a href="/help/max-reef-room">The Reef Room</a>.</p>
 <h2 id="removed-tank">Removed tank</h2>
-<p>A tank you removed. Its data is kept, and you can bring it back from <strong>Settings → Removed tanks</strong>. See <a href="/help/mobile-tanks">Managing your tanks</a>. It is never shown, sends no alerts or reminders, and its automations stop.</p>
+<p>A tank you removed. Its data is kept, and you can bring it back from <strong>Settings → Manage tanks → Removed tanks</strong>. See <a href="/help/mobile-tanks">Managing your tanks</a>. It is never shown, sends no alerts or reminders, and its automations stop.</p>
 <h2 id="saved-design">Saved design</h2>
 <p>A Cora Max dashboard layout you've kept under <strong>My dashboards</strong>. You can apply it again later or load it onto another tank or Cora Max. The phone dashboard has no saved designs. See <a href="/help/max-dashboard-editing#saving-layouts">Editing the Cora Max dashboard</a>.</p>
 <h2 id="scene">Scene</h2>
@@ -276,7 +276,7 @@
 <h2 id="widget">Widget</h2>
 <p>One tile on a dashboard that shows one thing, such as a value, a gauge, a graph or an outlet. See <a href="/help/mobile-widgets">Widget reference</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/faq"><span>Previous</span><b>Frequently asked questions</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -667,7 +667,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

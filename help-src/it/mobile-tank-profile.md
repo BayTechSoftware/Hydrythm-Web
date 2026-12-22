@@ -2,14 +2,14 @@
 title: Il profilo della tua vasca
 description: Compila o cambia volume, tipo, popolazione, illuminazione, dosaggio e attrezzatura della vasca, che Cora usa per valutare le letture e calcolare le dosi.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 Il profilo della vasca descrive il tuo impianto. Cora lo usa per valutare le letture, calcolare le dosi e decidere cosa è normale per la tua vasca in particolare.
 
-Per aprirlo, tocca la **matita a destra dell'intestazione della vasca**, oppure vai in **Impostazioni**, tocca la vasca e scegli **Modifica vasca**. Toccare il nome della vasca nell'intestazione serve per rinominarla al volo. Non apre il profilo.
+Per aprirlo, tocca il nome della vasca sulla dashboard e scegli **Modifica vasca**, oppure vai in **Impostazioni**, tocca la vasca e scegli **Modifica vasca**. **Rinomina**, nello stesso menu della vasca, cambia solo il nome.
 
 ## Configurazione guidata {#guided-setup}
 
@@ -62,12 +62,12 @@ Quando aggiungi un riscaldatore, una pompa, una luce o uno schiumatoio in **Cont
 ![La metà inferiore del profilo di una vasca in Cora Mobile](img/mobile-tank-profile-devices.webp "Fonti dei parametri e Parassiti e trattamento, poi Rimuovi vasca in fondo.")
 
 :::note I dispositivi stanno nella scheda Dispositivi
-Il tuo Apex, le unità Red Sea e ogni altro dispositivo si aggiungono, si assegnano e si rimuovono dalla scheda **Dispositivi**, non dal profilo. Vedi [Aggiungere, modificare e rimuovere dispositivi](/help/mobile-devices). La pagina della vasca nelle **Impostazioni** mostra un elenco in sola lettura **Dispositivi su questa vasca** se vuoi solo controllare cosa è assegnato.
+Il tuo Apex, le unità Red Sea e ogni altro dispositivo si aggiungono, si assegnano e si rimuovono dalla scheda **Dispositivi**, non dal profilo. Vedi [Aggiungere, modificare e rimuovere dispositivi](/help/mobile-devices). La pagina della vasca nelle **Impostazioni** ha una riga **Dispositivi**. Mostra quanti dispositivi sono assegnati e apre l'elenco, se vuoi solo controllare.
 :::
 
 ## Unità {#units}
 
-Ogni vasca ha le sue unità di visualizzazione. Tocca l'icona del righello nell'intestazione della vasca, oppure vai in **Impostazioni**, tocca la vasca e scegli **Unità**. Puoi impostare come questa vasca mostra salinità, temperatura, alcalinità, volume, fosfati e nitrati. Il volume può essere in litri, galloni USA o galloni UK.
+Ogni vasca ha le sue unità di visualizzazione. Tocca **Unità** sotto **Altro per questa vasca → Vasca** sulla dashboard, oppure vai in **Impostazioni**, tocca la vasca e scegli **Unità**. Puoi impostare come questa vasca mostra salinità, temperatura, alcalinità, volume, fosfati e nitrati. Il volume può essere in litri, galloni USA o galloni UK.
 
 Le unità valgono per questa vasca su ogni telefono e Cora Max che la apre. Le tue letture non cambiano, cambia solo come vengono mostrate. Indicatori, riquadri, storico, report e quello che dice Cora Assistant seguono tutti la scelta. Su Cora Max, apri il menu della vasca e tocca **Unità**.
 

@@ -2,7 +2,7 @@
 title: Cora'ya sorun
 description: Cora Assistant'ı yazarak ya da konuşarak kullanın; neleri görebildiğini, sizin için neler yapabildiğini, veri paylaşım anahtarını ve hafızayı öğrenin.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ Düğmeler yalnızca açılacak bir ekran ya da sayfa varsa görünür.
 
 Panoyu ilk açtığınızda Cora **Kişiselleştirilmiş Resif Rehberliği Etkinleştirilsin mi?** diye sorar. **Etkinleştir** veri paylaşımını açar. **Şimdi Değil** onu kapalı bırakır. Rehberli kurulumu kullanırsanız son sayfası aynı soruyu sorar.
 
-Bunu istediğiniz zaman iki ayrı anahtarı olan **Ayarlar → Cora Assistant** içinde değiştirebilirsiniz.
+İki ayrı anahtar vardır. Birincisi **Ayarlar → Cora Assistant** içindedir. İkincisi **Ayarlar → Veri paylaşımı** içindedir.
 
 - **Cora Assistant'ın kayıtlı akvaryum verilerini kullanmasına izin ver**, Cora Assistant'ın size yanıt verebilmesi için açık olmalıdır. Kapalıysa Cora bir sonraki mesajınızdan ya da sesli sohbetinizden önce izin ekranını yeniden gösterir. Ekran Cora Assistant'ın neleri kullandığını listeler ve **Verileriniz nereye gidiyor**, yanıtları yazan yapay zeka sağlayıcısının adını verir. **Kabul Et ve Devam Et** anahtarı yeniden açar ve devam eder. **Şimdi Değil** hiçbir şey göndermez ve yazdığınızı saklar.
 - **Anonimleştirilmiş akvaryum verisine katkıda bulun**, [Verilerinizi dışa aktarma ve hesabınızı silme](/help/mobile-data-export#contributing-anonymised-data) sayfasında anlatılır.
@@ -125,7 +125,7 @@ Cora kullandığı ölçümlerin yaşını bildirir. En son alkalinite ölçüm�
 
 ## Hafıza
 
-![Cora Mobile'da Ayarlar, Cora Assistant](img/mobile-assistant-settings.webp "İki veri anahtarı, Yapay zeka hafızası, Yanıtlayan cihaz ve Cora'nın analizini laboratuvarlarla paylaşın.")
+![Cora Mobile'da Ayarlar, Cora Assistant](img/mobile-assistant-settings.webp "Cora Assistant ayarları.")
 
 Cora akvaryumunuzla ilgili şeyleri bir sohbetten diğerine hatırlar. Örneğin iki bileşenli dozaj yaptığınızı, frag akvaryumunuzun bir sump'ı paylaştığını ya da besinleri yükseltmeye çalıştığınızı. Sisteminizi her seferinde anlatmanız gerekmez.
 

@@ -109,7 +109,7 @@
 <li><a href="/pl/help/mobile-dosing">Produkty dozujące i kalkulator dawek</a></li>
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
-<li><a href="/pl/help/mobile-activity">Aktywność i oś czasu</a></li>
+<li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
 <li><a href="/pl/help/max-records">Dziennik, obsada i konserwacja</a></li>
-<li><a href="/pl/help/max-activity">Aktywność na Cora Max</a></li>
+<li><a href="/pl/help/max-activity">Dziennik aktywności na Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Inteligencja</summary><ul>
@@ -178,7 +178,7 @@
 <h2 id="poranne-podsumowanie">Poranne podsumowanie</h2>
 <p>Codziennie o Twojej <strong>Godzinie podsumowania</strong>, gdy dzisiejsze podsumowanie jest gotowe, Reef Buddy pojawia się nad panelem. Jeśli <strong>Podsumowanie Reef Buddy</strong> jest włączone, Cora odczytuje je na głos. Zamyka się samo po dziesięciu minutach, jeśli nikt go nie dotknie, albo możesz je zamknąć wcześniej.</p>
 <p>Żeby przeczytać je ponownie, dotknij ikony <strong>Reef Buddy</strong> na górnym pasku. Kropka na ikonie oznacza, że dzisiejszego podsumowania jeszcze nie otwarto. Pełny ekran Reef Buddy jest w menu akwarium. Na nakładce <strong>Zobacz wszystkie szczegóły</strong> otwiera pełną stronę Reef Buddy.</p>
-<p>Godzinę i przełącznik czytania na głos ustawisz w <strong>Ustawienia → Ustawienia Cora Max → REEF BUDDY</strong>. <strong>Godzina podsumowania</strong> jest taka sama na każdym urządzeniu na Twoim koncie.</p>
+<p>Ustawisz je w dwóch miejscach. Przełącznik czytania na głos, <strong>Podsumowanie Reef Buddy</strong>, jest w <strong>Ustawienia → Ten ekran → Dźwięk i głos</strong>. <strong>Godzina podsumowania</strong> jest w <strong>Ustawienia → Alerty i podsumowanie</strong> i jest taka sama na każdym urządzeniu na Twoim koncie.</p>
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Ekran Reef Buddy na Cora Max, z dzisiejszą oceną zdrowia, spostrzeżeniami i sekcją Od ostatniego ICP"><img src="/help/img/max-intelligence.webp" alt="Ekran Reef Buddy na Cora Max, z dzisiejszą oceną zdrowia, spostrzeżeniami i sekcją Od ostatniego ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Dzisiejsza ocena i podsumowanie, spostrzeżenia i to, co się zmieniło od ostatniego ICP.</figcaption></figure>
 <p>Strona Reef Buddy jest taka sama jak w telefonie: nagłówek i podsumowanie, <strong>Dziś w skrócie</strong>, a potem każde ustalenie (spostrzeżenia, odczyty, które się zmieniły, i codzienna obserwacja) jako karta z tym, co zobaczyła Cora, liczbami i małym wykresem. Lista jest po lewej, wybrana karta po prawej. Co oznaczają oceny, wyjaśnia <a href="/pl/help/mobile-reef-buddy">Reef Buddy</a>.</p>
@@ -208,8 +208,8 @@
 <p>Aktywna ścieżka wyświetla się jako wąski baner na górze panelu akwarium. Dotknij go, żeby zobaczyć kroki i postęp.</p>
 <p>Przy nowym akwarium, które się cykluje, możesz tu zapisywać odczyty. <strong>Zapisz test</strong> na ekranie cyklowania zapisuje amoniak, azotyny i azotany bez sięgania po telefon.</p>
 <p>Ścieżkę <strong>problemu</strong> możesz przy ścianie tylko przeglądać. Rozpoczęcie jej, zakończenie kroku, zapisanie wyniku oraz rozwiązanie albo zamknięcie odbywają się w telefonie. Więcej w <a href="/pl/help/mobile-journeys">Ścieżkach z przewodnikiem</a>.</p>
-      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-activity"><span>Poprzedni</span><b>Aktywność na Cora Max</b></a><a class="pn-n" href="/pl/help/max-voice"><span>Następny</span><b>Rozmowa z Corą</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-11-29.</p>
+      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-activity"><span>Poprzedni</span><b>Dziennik aktywności na Cora Max</b></a><a class="pn-n" href="/pl/help/max-voice"><span>Następny</span><b>Rozmowa z Corą</b></a></nav>
+      <p class="stamp">Napisano dla Cora Max 0.28.423 i Cora Mobile 1.4.74. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

@@ -2,7 +2,7 @@
 title: Updates and recovery
 description: How Cora Max updates itself, the install window and update channel, checking the version, the Recovery PIN, and what to do if Cora Max won't start or shows a support code.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ You don't need to do anything to stay current.
 
 ## Checking the version and update settings {#checking-the-version-and-update-settings}
 
-![Network and updates on Cora Max](img/max-updates.webp "Firmware Update, in the NETWORK & UPDATES section of Cora Max Settings.")
+![Network and updates on Cora Max](img/max-updates.webp "Firmware Update, on the Wi-Fi and updates tab of This screen.")
 
-Your version is on the card at the top of **Settings → Cora Max Settings** (*Cora Max · firmware 0.28.x*), and under **HELP & ABOUT → About**.
+Your version is on the card under **Settings → This screen → Status** (*Cora Max · firmware 0.28.x*), and under **Settings → Help and About → About**.
 
-**Settings → Cora Max Settings → Firmware Update** (in **NETWORK & UPDATES**) shows the version you're on and whether an update is waiting. Tap **Check for updates** to look now, or **Download & install** when one is there.
+**Settings → This screen → Wi-Fi and updates → Firmware Update** shows the version you're on and whether an update is waiting. Tap **Check for updates** to look now, or **Download & install** when one is there.
 
 Under **Update settings** on the same screen:
 
 - **Install window** sets the hours updates may install, with a **Start** and **End** time, in this screen's local time. The time zone is set in Cora Mobile, under **Devices →** your Cora Max **→ Time zone**.
 
-To see whether this screen is reading your devices and saving to Cora Cloud, go back to **Cora Max Settings** and scroll to **STATUS**. For each tank it shows how many devices are reporting and when the last reading arrived; a tank with an Apex also shows **Apex polling**, **Last poll** and **Last cloud write**, and **Cloud save** appears when a save is refused.
+To see whether this screen is reading your devices and saving to Cora Cloud, go to **Settings → This screen → Status**. For each tank it shows how many devices are reporting and when the last reading arrived; a tank with an Apex also shows **Apex polling**, **Last poll** and **Last cloud write**, and **Cloud save** appears when a save is refused.
 
 If an update downloads slowly, check your connection with the **Network speed test** on the same screen. **Run test** downloads up to 16 MB of the update file from Cora Cloud, for 20 seconds at most, and shows the speed in MB/s.
 
@@ -58,6 +58,8 @@ Recovery is a maintenance mode for when Cora Max won't start normally, or when y
 You saw the PIN when you paired Cora Max. You'll also find it in Cora Mobile under **Devices →** your Cora Max **→ Recovery PIN**. Cora Max itself never shows it, so a guest or a child leaning on the screen can't get into recovery.
 
 If you type the wrong PIN three times, recovery locks for 30 seconds, and for longer after each further wrong try. **Too many attempts** tells you how long to wait. If Cora Max has never been online since pairing, it has no PIN yet and shows **Recovery is unavailable**. Connect it to Wi-Fi first.
+
+**Factory reset** and **Re-pair this device** on **Settings → This screen → Reset** ask for the same PIN, and wrong tries count together.
 
 From **Recovery** you can:
 

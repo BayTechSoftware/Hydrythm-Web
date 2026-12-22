@@ -57,9 +57,10 @@ Kutucuk türleri şunlardır: Değer, Gösterge, Grafik, Durum, Priz, Sahne, Ree
 
 
 
-## Prizler ve Besleme {#outlets-feed}
 
-Düzenleyicideki **Prizler ve Besleme**, panonun altından yukarı kaydırdığınız çekmece olan **Kontroller**'de hangi prizlerin ve besleme döngülerinin görüneceğini seçer. Kutucuk eklemez. Hiçbirini seçmezseniz Kontroller hepsini listeler. Bir prizi ızgaranın kendisine koymak için bir **Priz** kutucuğu ekleyin. Ayrıntılar [Prizler ve kontroller](/help/max-controls) sayfasında.
+## Besleme ve prizler {#outlets-feed}
+
+Düzenleyicideki **Besleme ve prizler**, panonun altından yukarı kaydırdığınız panelde hangi prizlerin ve Apex besleme döngülerinin görüneceğini seçer. Kutucuk eklemez. Hiçbirini seçmezseniz panel hepsini listeler. Bir prizi ızgaranın kendisine koymak için bir **Priz** kutucuğu ekleyin. Ayrıntılar [Prizler ve kontroller](/help/max-controls) sayfasında.
 
 Bir cihazı akvaryumdan çıkardığınızda kutucukları panodan kendiliğinden kalkar, telefonunuzda ve o akvaryumdaki her Cora Max'te. Cihazı gitmiş bir kutucuk **Bu cihaz artık bu akvaryumda değil** yazar ve hiçbir şey açmaz.
 

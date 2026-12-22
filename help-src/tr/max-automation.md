@@ -2,7 +2,7 @@
 title: Cora Max'te sahneler
 description: Cora Max'te sahneleri oluşturun, çalıştırın, düzenleyin ve silin: Ayarlar, Sahneler ya da panodaki bir sahne kutucuğundan, bir sahnenin içerebileceği her adım türüyle.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 9
 group: Alerts and automation
 twin: mobile-automation
@@ -12,25 +12,25 @@ twin: mobile-automation
 
 Bir sahnenin tetikleyicisi yoktur: onu ya siz çalıştırırsınız ya da bir otomasyon çalıştırır. "Bu olduğunda şunu yap" türü kural bir **otomasyondur** ve bunları Cora Max'te de oluşturabilirsiniz. Onlar [Cora Max'te otomasyonlar](/help/max-rules) sayfasında. Telefon sayfası ikisini de kapsar: [Otomasyonlar ve sahneler](/help/mobile-automation).
 
-![Cora Max'te sahne listesi, her akvaryum için bir filtre çipi ve Yeni Sahne düğmesiyle](img/max-automation.webp "Akvaryuma göre süzülmüş sahne listesi. Henüz sahne yoksa bunu söyler ve Yeni Sahne'yi önerir.")
+![Cora Max'te sahne listesi, her akvaryum için bir filtre çipi ve Yeni sahne düğmesiyle](img/max-automation.webp "Akvaryuma göre süzülmüş sahne listesi. Henüz sahne yoksa bunu söyler ve Yeni sahne'yi önerir.")
 
 ## Sahneler nerede {#where-to-find-scenes}
 
-**Ayarlar → Sahneler**, tüm akvaryumlarınızın tüm sahnelerinin listesini açar. Birden fazla akvaryumunuz varsa her biri için bir filtre çipi ve ayrıca **Tüm akvaryumlar** çipi bulunur. Hemen altında **Ayarlar → Otomasyonlar** vardır; o sahnelerin değil, otomasyonların listesidir.
+**Ayarlar → Sahneler**, tüm akvaryumlarınızın tüm sahnelerinin listesini açar. Birden fazla akvaryumunuz varsa her biri için bir filtre çipi ve ayrıca **Tüm akvaryumlar** çipi bulunur. Yanında **Otomasyonlar** kutucuğu vardır; o sahnelerin değil, otomasyonların listesidir.
 
-Düzenlemek için bir sahneye, yeni bir sahne oluşturmak için **Yeni Sahne**'ye dokunun. Birden fazla akvaryumunuz varsa ve hiçbir filtre seçili değilse Cora Max **Bu sahne hangi akvaryum için?** diye sorar.
+Düzenlemek için bir sahneye, yeni bir sahne oluşturmak için **Yeni sahne**'ye dokunun. Birden fazla akvaryumunuz varsa ve hiçbir filtre seçili değilse Cora Max **Bu sahne hangi akvaryum için?** diye sorar.
 
 ## Sahne oluşturma {#building-a-scene}
 
 **Cora Assistant'ı bir otomasyondan nasıl başlatırım?** Sahneye ya da otomasyona **Cora Assistant'ı başlat** adımını ekleyin: Cora Max'inizde bir sesli oturum başlatır.
 
-![Cora Max'te boş bir Yeni Sahne formu](img/max-scene-builder.webp "Yeni bir sahne: ad, Kalıcı ya da Süreli, Çalıştırmadan önce sor, ardından Adım Ekle.")
+![Cora Max'te boş bir Yeni sahne formu](img/max-scene-builder.webp "Yeni bir sahne: ad, Kalıcı ya da Süreli, Çalıştırmadan önce sor, ardından Adım Ekle.")
 
 1. Bir **Sahne adı** yazın.
-2. **Adım Ekle**'ye dokunun ve adımın ne yapacağını seçin. Yalnızca bu akvaryumda bulunan ekipman türlerini görürsünüz:
+2. **Adım Ekle**'ye dokunun ve adımın ne yapacağını seçin. Bu Cora Max'teki herhangi bir akvaryumda bulunan ekipman türlerini görürsünüz. Cihaz adımında cihazı, her akvaryumun adı altında listelenen bütün bu akvaryumlardan seçersiniz, böylece tek bir sahne birkaç akvaryumu kullanabilir. Bir akvaryum okunamazsa Cora Max *<akvaryum> kontrol edilemedi.* der ve **Tekrar dene**'yi gösterir. Adım türleri şunlardır:
    - **Apex ekipmanını kontrol et**: bir Neptune Apex prizini **AÇIK**, **KAPALI** ya da **OTOMATİK** konumuna alır.
    - **Bir Red Sea ekipmanını kontrol et**: bir **Red Sea cihazı** seçin ve ne **Yap**acağını belirleyin. Aşağıdaki listeye bakın.
-   - **Bir dalga pompasını kontrol et**: bir Jecod pompasının akışını, dalga modunu ya da frekansını ayarlar, açar ya da kapatır veya **Besleme için duraklat**. Besleme bittiğinde akvaryumdaki Cora Max pompayı eski haline getirir.
+   - **Bir Jecod pompasını veya dalga pompasını kontrol et**: bir Jecod pompasının akışını, dalga modunu ya da frekansını ayarlar, açar ya da kapatır veya **Besleme için duraklat**. Besleme bittiğinde akvaryumdaki Cora Max pompayı eski haline getirir. Yalnızca Bluetooth ile konuşan bir pompa sahne ya da otomasyonda kullanılamaz.
    - **Bir Apex besleme döngüsünü başlat veya bitir**: **Döngü**'yü seçin (Besleme A, B ve benzeri) ve **Besleme döngüsünü başlat** ya da **Besleme döngüsünü şimdi bitir**. Besleme zamanlayıcısını Apex çalıştırır ve kendiliğinden devam eder.
    - **Bir Trident testi başlat**: alkalinite, birleşik ya da besinler. Her çalıştırma reaktif harcar.
    - **Bir DŌS kafasıyla dozla**: **DŌS kafası**'nı seçin ve **Ne yapılsın**: **Şimdi dozla** (bir miktarla), **Kafanın programını duraklat**, **Kafanın programını sürdür** ya da **Kap hacmini ayarla** (kaptaki hacim şu an ve isteğe bağlı olarak kap boyutu).
@@ -53,12 +53,29 @@ Düzenlemek için bir sahneye, yeni bir sahne oluşturmak için **Yeni Sahne**'y
 - **ReefMat:** **ruloyu ilerlet**, **otomatik ilerletme**, **sıkışmadan sonra devam et**, **sensör temizlendi**, **zamanlanmış ilerletme**. Bir kural ReefMat'i en fazla 30 dakikada bir devam ettirir.
 - **ReefATO+:** **ATO: manuel dolum başlat**, **dolumu durdur**, **otomatik dolum**, **depo hacmini ayarla**, **arızayı temizle / sürdür** ve **belirli bir süre doldur** (1 ile 60 saniye, süre dolunca Cora Max pompayı durdurur).
 
+
 :::note Sahnede dozaj
 Bir Neptune DŌS kafası bir sahne adımıdır: **Bir DŌS kafasıyla dozla**'yı kullanın. **ReefDose: şimdi dozla** adımı da öyledir ve kendi **Doz başına maks (mL)** alanı vardır. 10 mL için boş bırakın. Bu sınırın üstündeki bir doz reddedilir, asla küçültülmez.
 
 Her dozaj kafasının ayrıca sahneler, otomasyonlar ve Cora Assistant için kendi günlük sınırı vardır ve sahne çalışırken uygulanır: bir DŌS kafasında **Otomasyonlar ve Asistan için günlük sınır** (kafanın ayarlarında değiştirmezseniz günde 10 mL) ve bir ReefDose kafasında **En yüksek günlük doz**. Kafasının sınırını aşacak bir adım reddedilir. Dozaj yapan her sahnede **Çalıştırmadan önce sor**'u açık tutun.
 :::
 
+
+### Besleme için her şeyi duraklatma {#pause-for-feeding}
+
+**Yem verirken her şeyi nasıl duraklatırım?** İki sahne oluşturun ve onları beslemeye bağlayın.
+
+1. Beslemenin başlangıcı için bir sahne oluşturun. Onu **Süreli** yapın ve süreyi genelde ihtiyaç duyduğunuzdan birkaç dakika uzun tutun.
+2. Adımları ekleyin: pompalarınızı beslemeye alın, skimmer'ı ve çalışmasını istemediğiniz diğer prizleri **Kapalı** yapın, Apex'iniz varsa bir Apex besleme döngüsü başlatın.
+3. **Besleme menüsünde göster** altında **Beslemeyi başlat**'ı seçin.
+4. Her şeyi geri açan ikinci bir sahne oluşturun ve onun için **Beslemeyi bitir**'i seçin.
+5. Panoda yukarı kaydırın ve başlangıç sahnenize dokunun. İşiniz bitince bitiş sahnenize dokunun.
+
+Bir sahne bir ReefRun duraklamasını (pompa kapalı ve açık) ve bir Apex besleme döngüsünü başlatıp bitirebilir. Jecod beslemesi ayarlanan süre dolunca kendiliğinden biter.
+
+:::warning Ana pompayı ve ısıtıcıyı yeniden açın
+**Beslemeyi başlat** ana pompayı ya da ısıtıcıyı kapatıyorsa **Beslemeyi bitir** onları yeniden açmalıdır. Bir Apex prizini yeniden **Otomatik** konumuna alın. **Beslemeyi başlat** sahnesini **Süreli** olarak bırakın: süre dolunca Cora prizleri kendiliğinden eski haline getirir. Diğer ekipman sahnenin bıraktığı gibi kalır, bu yüzden onu yine **Beslemeyi bitir**'in yeniden başlatması gerekir.
+:::
 
 ## Sahne çalıştırma {#running-a-scene}
 
@@ -68,7 +85,7 @@ Sahne çalışmadan önce soruyorsa Cora Max önce ne yapacağını her adım i�
 
 Süreli bir sahne çalışırken kutucuğu bitişe kadar geri sayar ve erken bitirmek isterseniz **Durdur**'u gösterir. Kalıcı bir sahnenin kutucuğu, siz **Durdur**'a dokunana kadar onu çalışıyor olarak gösterir. Bir sahne bittiğinde ya da onu durdurduğunuzda, Cora ekipmanı eski haline getirirken kutucukta **Geri yükleniyor…** yazar.
 
-Bir sahneyi çalıştırmak ya da durdurmak, diğer her komut gibi Cora Cloud üzerinden gider. Sonucu [Etkinlik](/help/max-activity) içinde bulursunuz.
+Bir sahneyi çalıştırmak ya da durdurmak, diğer her komut gibi Cora Cloud üzerinden gider. Sonucu [Etkinlik günlüğü](/help/max-activity) içinde bulursunuz.
 
 Bir sahneyi sesle de çalıştırabilirsiniz: *"Su değişimi sahnesini çalıştır."* Çocuk kilidi bunu da diğer tüm kontroller gibi engeller. Aksi halde kutucuğu, **Ayarlar → Sahneler**'i ya da telefonunuzu kullanın.
 

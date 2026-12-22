@@ -2,7 +2,7 @@
 title: Birden fazla Cora cihazı
 description: Birden fazla Cora cihazınız olduğunda sesinize hangisinin yanıt vereceğini ve her akvaryumu hangisinin yoklayacağını seçin, evden uzaktayken neyin çalıştığını görün.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Bu mesajlardan biri tekrar tekrar çıkıyorsa akvaryumdaki bir Cora Max'in çev
 
 ## Her cihazın durumu nerede gösterilir
 
-Cora Max her akvaryumun yoklama durumunu **Ayarlar → Cora Max Ayarları → Durum** altında gösterir. Ayrıntılar [Cihazlar ve cihaz sağlığı](/help/max-devices) sayfasında.
+Cora Max her akvaryumun yoklama durumunu **Ayarlar → Bu ekran → Durum** altında gösterir. Ayrıntılar [Cihazlar ve cihaz sağlığı](/help/max-devices) sayfasında.

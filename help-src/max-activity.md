@@ -1,32 +1,38 @@
 ---
-title: Activity on Cora Max
+title: Activity Log on Cora Max
 description: Check on Cora Max whether a command really reached your equipment, who or what asked for it, and why one was refused.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 12
 group: Records
 twin: mobile-activity
 ---
 
-Activity is the log of every attempt to change something on your equipment, and what happened to it. It's the same log your phone shows. Look here first when something you asked for doesn't seem to have happened.
+The Activity Log is the log of attempts to change something on your equipment, such as outlet switches, doses, pump and light settings, schedules and dosing plans, and what happened to each. It's the same log your phone shows. Look here first when something you asked for doesn't seem to have happened.
 
-Open it from the **tank menu** (tap the tank name in the top bar), or go to **Settings → [your tank] → Activity**.
+Open it from the **tank menu** (tap the tank name in the top bar), or go to **Settings → [your tank] → Activity Log**. The **Activity Log** tile on the Settings screen shows the same log for all tanks, with a filter for **All**, **Home** and each tank.
 
 ![The activity log on Cora Max](img/max-activity.webp "The legend at the top explains each outcome.")
 
 ## What each entry tells you {#what-each-entry-tells-you}
 
-Each row shows the equipment and what was asked, for example *Return: Turned off*, and the time. It also tells you two more things.
+Each row shows the equipment and what was asked, for example *Return: Turned off*, and the time. Where there's a value, a head or a port, the row shows it. It also tells you two more things.
 
 
 To see what a scene or an automation did, tap **Home** (or **All**).
 
 **Tank, Home or All.** Three chips sit at the top: your tank's name, **Home** and **All**. **Home** lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its **Scene** row (*Ran the scene*) here. **All** shows the tank and Home together, newest first.
 
-**What asked for it.** For example **Tapped on this Cora**, **Voice on this Cora**, **Cora app**, **Voice in the Cora app**, **Automation rule** or **Sent from the cloud**.
+**What asked for it.** For example **Tapped on this Cora**, **Voice on this Cora**, **Cora app**, **Voice in the Cora app**, **Automation rule**, **Sent from Cora Cloud** or **Changed at the device**.
 
 
 **How it travelled.** **LAN** means it went over your own network. **VIA CLOUD** means it went through Cora Cloud. If you have more than one Cora Max, the entry also says which one carried it out.
+
+## Changes made outside Cora {#outside-changes}
+
+A Neptune Apex outlet or a Red Sea ReefRun pump switched on the device or in its maker's app shows as **Changed at the device**. An Apex outlet counts when it's switched to On or Off by hand. What the Apex program does in Auto isn't logged.
+
+Only on and off are logged, not speeds or modes. Cora notices the change at its next reading, so the time on the row can be a few minutes late. Jecod pumps are logged too. They are read less often, every 30 minutes unless you change it, so their row can be that late. Nothing is logged for a switch made while Cora wasn't reading the device, for example while this Cora Max was off. When Cora can't tell who switched it, it leaves the row out.
 
 ## The four outcomes
 
@@ -55,4 +61,4 @@ If it still doesn't add up, see [Establishing why something changed](/help/troub
 
 ## Reading it alongside the journal
 
-Activity shows what the system did. The [journal](/help/max-records#journal) shows what you did by hand. Between them, they explain most surprises.
+The Activity Log shows what the system did. The [journal](/help/max-records#journal) shows what you did by hand. Between them, they explain most surprises.

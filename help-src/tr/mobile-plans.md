@@ -2,7 +2,7 @@
 title: Planlar ve abonelikler
 description: Free, deneme, Essential, Advanced ve Expert planlarında neler var, nasıl abone olunur ya da yükseltilir ve iPhone'da ya da Android'de nasıl iptal edilir.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ Sesli oturumların kendi sayacı vardır ve her sesli yanıt mesaj hakkınızdan
 
 ### Hangi akvaryumlar yapay zeka alır {#which-tanks-get-ai}
 
-Reef Buddy ve yapay zeka izlemesi, **Ayarlar → Akvaryumları yeniden sırala** listesinin üstünden sayılarak planınızın izin verdiği kadar akvaryumu kapsar. Bir akvaryumu dahil etmek için onu listede yukarı taşıyın. Kaldırılan akvaryumlar yer kaplamaz. Hâlâ döngüsünü yaptığınız bir akvaryum (Yeni Akvaryum Modu) her zaman kapsanır ve yer kaplamaz.
+Reef Buddy ve yapay zeka izlemesi, **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** listesinin üstünden sayılarak planınızın izin verdiği kadar akvaryumu kapsar. Bir akvaryumu dahil etmek için onu listede yukarı taşıyın. Kaldırılan akvaryumlar yer kaplamaz. Hâlâ döngüsünü yaptığınız bir akvaryum (Yeni Akvaryum Modu) her zaman kapsanır ve yer kaplamaz.
 
 ## Abone olma ya da yükseltme {#subscribing}
 

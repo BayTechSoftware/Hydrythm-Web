@@ -1,61 +1,79 @@
 ---
 title: Canlılar
-description: Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin; kayıpları, fragları, satışları ve taşımaları kaydedin, böylece ileride örüntüleri fark edin.
+description: Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin, fotoğraf ve satın alma bilgilerini tutun, kayıp, frag, satış ve taşımaları kaydedin.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Canlılar, akvaryumunuzdaki mercanların, balıkların ve omurgasızların listesidir. Her biri için eklendiği tarihi ve o günden beri başına gelenleri saklar.
+Canlılar, akvaryumunuzdaki mercanların, balıkların ve omurgasızların listesidir. Her kaydın fotoğrafları, ayrıntıları ve geçmişi olan kendi sayfası vardır.
 
-Panonun altındaki düğme satırında **Canlılar**'a dokunun. Aynı ekran Ayarlar → akvaryumunuz → **Canlılar** yolunda da var.
+Panoda **Bu akvaryum için daha fazlası** bölümünü bulun ve **Bakım** altında **Canlılar**'a dokunun.
 
-![Canlı envanteri](img/mobile-livestock.webp "Envanter özeti ve son kayıplar. Kayıtlar türe göre gruplanır.")
+![Canlı envanteri](img/mobile-livestock.webp "Canlı listeniz.")
 
 ## Özet {#summary}
 
-En üstte **Envanter Özeti** yer alır: mercan, balık ve omurgasız toplamları ile son 90 günde kaydettiğiniz kayıp sayısı.
+En üstteki kart kaç canlının hayatta olduğunu ve bunların kaç çeşit olduğunu gösterir. Fiyat girdiyseniz ne kadar **harcandı** olduğunu da gösterir. **hayatta, 6 ay**, son altı ayda kaybettiklerinize göre hâlâ sizde olan canlıların oranıdır. Altında son 90 gündeki kayıplarınızı görürsünüz.
 
-Altında kayıtlar SPS mercan, LPS mercan, yumuşak mercan ve balık gibi türlere göre gruplanır. Her kayıtta miktar ve eklenme tarihi görünür.
+## Bir kaydı bulma {#list}
 
-Artık akvaryumda olmayanları görmek için üstteki **Kayıpları Göster**'e dokunun. **Canlıları Göster** sizi geri götürür.
+Liste **Balıklar**, **Mercanlar** ve **Omurgasızlar** olarak gruplanır. Anemonlar mercanlarla, **Diğer** omurgasızlarla listelenir.
 
-## Kayıt ekleme {#adding-something}
+- Tek bir kaydı bulmak için **Ad veya tür ara** alanına yazın.
+- Tek bir grubu görmek için **Tümü**, **Balıklar**, **Mercanlar** ya da **Omurgasızlar**'a dokunun.
+- **Canlı**, **Geçmiş** ya da **Tümü**'ne dokunun. **Geçmiş**, artık akvaryumda olmayanları tutar.
 
-Ekranın altındaki **Canlı Ekle**'ye dokunun ve şunları doldurun:
+Her satırda resim, ad, miktar ve akvaryumda geçen süre görünür. Sayfasını açmak için bir satıra dokunun. İşlemlerini görmek için satıra basılı tutun.
 
-- **Ad \***: canlıya verdiğiniz ad. Doldurmanız gereken tek alan budur.
-- **Tür**: SPS mercan, LPS mercan, yumuşak mercan, balık, omurgasız, anemon ya da diğer.
-- **Tür adı (isteğe bağlı)**: biliyorsanız.
-- **Miktar**: sürü ya da frag paketi gibi gruplar için.
-- **Notlar (isteğe bağlı)**: tedarikçi, yerleşim ya da fiyat gibi başka her şey için.
+Listeniz çok uzunsa Cora önce en yeni kayıtları gösterir. Daha fazlası için **Daha eski hayvanları ve mercanları göster**'e dokunun.
 
-Kaydettiğinizde eklenme tarihi bugün olarak ayarlanır.
+
+## Canlı ekleme {#adding-something}
+
+**Canlı Ekle**'ye dokunun. Yalnızca **Ad \*** zorunludur.
+
+- **Fotoğraflar**, her kayıt için en fazla 12. Telefonun kamerası ile çekin ya da **Fotoğraf arşivi**'nizden seçin.
+- **Temel bilgiler**: **Ad \***, **Tür adı (isteğe bağlı)**, **Tür** (SPS mercan, LPS mercan, yumuşak mercan, balık, omurgasız, anemon ya da diğer), **Miktar** ve **Akvaryuma eklendiği tarih**. Tarih bugün olarak başlar, değiştirebilirsiniz.
+- **Yerleşim**, mercanlar için: **Akvaryumdaki yükseklik**, **Kaya veya ada** ve **Yerleşim notu**.
+- **Satın alma**: **Fiyat** ve **Para birimi**, fiyatın **Tanesi** mi **Toplam** mı olduğu, **Alındığı yer**, **Alış tarihi**, **Köken** (**Doğadan**, **Üretim**, **Akuakültür** ya da **Frag veya takas**) ve **Alındığındaki boyut**.
+- **Notlar (isteğe bağlı)**.
+
+Sonra kaydedin. Cora kaydı ekleyemediğini ya da kaydedemediğini söylerse bağlantınızı kontrol edip tekrar deneyin.
+
+
+## Kayıt sayfası {#item}
+
+Sayfanın üstünde durum, miktar ve akvaryumda geçen süre görünür. Altında şu sekmeler vardır.
+
+- **Genel** ödenen fiyatı, akvaryumdaki gün sayısını, günlük notlarını, **Ayrıntılar**'ı, **Son günlük kaydı**'nı ve **Notlar**'ınızı gösterir.
+- **Fotoğraflar** kaydın resimlerini tutar. Buradan ekleyebilir ya da silebilirsiniz.
+- **Geçmiş** ne olduğunu listeler: ne zaman eklendiği, fotoğraflar, günlük notları ve durum değişiklikleri. Tek bir türü görmek için etiketleri kullanın.
+
+
+Alttaki düğmeler **Not**, **Fotoğraf**, **Cora'ya sor** ve **Daha fazla**'dır. **Cora'ya sor**, bu canlıyla ilgili bir soru yazılmış hâlde Cora Assistant'ı açar. Siz göndermeden hiçbir şey gönderilmez. Geçmişteki bir kayıtta **Not** ve **Fotoğraf** yerine **Geri al** ve **Yeniden ekle** görünür. Üstteki kalem kaydı düzenler.
 
 ## Bir şey değiştiğinde {#status}
 
-Yapabileceklerinizi görmek için bir kayda dokunun:
+**Daha fazla**'ya dokunun ya da listedeki satıra basılı tutun. **Düzenle**, **Fotoğraf ekle**, **Günlük notu**, **Cora'ya sor** ve şu seçenekler çıkar.
 
-- **Kayıp Olarak İşaretle**: bir canlı öldüğünde. Kaydın miktarı birden fazlaysa Cora **Kaç tane kayboldu?** diye sorar, böylece grubun yalnızca bir kısmını kaydedebilirsiniz. Kaybın tarihini ayarlayın ve ağarma, RTN, saldırganlık ya da bilinmiyor gibi bir **Neden** seçin.
-- **Frag alındı**: canlıyı kestiyseniz ve koloni yaşamaya devam ediyorsa.
-- **Satıldı**: başka birine gittiyse.
-- **Taşındı**: artık başka bir akvaryumunuzdaysa.
-- Artık canlı olmayan bir kayıtta **Canlıya geri döndür** değişikliği geri alır, örneğin yanlışlıkla işaretlediyseniz.
-- **Düzenle** ayrıntıları değiştirir. **Sil** kaydı tamamen kaldırır.
-- **Geçmişi görüntüle** kaydın hikayesini açar: ne zaman eklendiği, ne zaman kaybolduğu ya da akvaryumdan ayrıldığı.
+- Bir canlı öldüğünde **Kayıp Olarak İşaretle**. Miktar birden fazlaysa Cora **Kaç tane kayboldu?** diye sorar, böylece grubun bir kısmını kaydedebilirsiniz. Tarihi ayarlayın ve bilinmiyor, ağarma, rtn, saldırganlık ya da hastalık gibi bir **Neden** seçin.
+- **Frag alındı**, **Satıldı** ya da **Taşındı**. Kayıt **Geçmiş**'e geçer. Elinizde hâlâ bir parça varsa ya da başka bir akvaryumunuza taşındıysa onu orada kendi kaydı olarak ekleyin.
+- Geçmişteki bir kayıtta **Canlıya geri döndür** değişikliği geri alır. **Yeniden ekle** aynı ad, tür ve mağazayla yeni bir kayıt başlatır.
+- **Sil** kaydı ve fotoğraflarını kalıcı olarak kaldırır. Günlük kayıtlarınız kalır.
 
-Her kaybı kaydederseniz ileride örüntüler ortaya çıkar. Belki kayıplar akvaryumun bir köşesinde toplanıyordur ya da belli bir olayın ardından geliyordur.
 
-:::note "Bilinmiyor" da geçerli bir neden
+Her kaybı kaydederseniz ileride örüntüler ortaya çıkabilir, örneğin belli bir olayın ardından gelen kayıplar.
+
+:::note "bilinmiyor" da geçerli bir nedendir
 Nedenini bilmeseniz de tarihi kaydedin. İleride karşılaştıracağınız şey tarihtir.
 :::
 
 ## Canlılar ve Cora'nın geri kalanı {#livestock-and-cora}
 
-Cora parametrelerinizi değerlendirirken akvaryumun ne kadar kalabalık olduğunu da hesaba katar. Kalabalık bir SPS sistemiyle az canlılı bir yumuşak mercan akvaryumu aynı ölçüte göre değerlendirilmez.
+Cora Assistant bu listeyi okur, bu yüzden ona *"Çekiç mercanını ne zaman ekledim?"* ya da *"Bu yıl neleri kaybettim?"* gibi sorular sorabilirsiniz.
 
-Canlılarınızla ilgili soru da sorabilirsiniz. Cora Assistant, *"Çekiç mercanını ne zaman ekledim?"* ya da *"Bu yıl neleri kaybettim?"* gibi soruları bu listeye bakarak yanıtlar.
+Kayıplar ve durum değişiklikleri [günlüğe](/help/mobile-journal) de yazılır, canlı değişiklikleri [akvaryum zaman çizelgesinde](/help/mobile-activity#tank-timeline) görünür.
 
-Canlılarınızdaki değişiklikler [akvaryum zaman çizelgesinde](/help/mobile-activity#tank-timeline) de görünür. Bir kaybın ya da yeni gelen bir canlının hikayesini [günlüğe](/help/mobile-journal) yazın.

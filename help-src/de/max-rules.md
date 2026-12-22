@@ -2,7 +2,7 @@
 title: Automationen auf Cora Max
 description: Automationen auf Cora Max anlegen, einschalten, bearbeiten und löschen: Auslöser, Bedingungen, Wenn- und Jederzeit-Zweige, Schritte, Zeiten und Verlauf.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Schaltet eine Automation eine Pumpe, schaltet die Pumpe auch dann, wenn niemand 
 
 ## Wo du sie findest {#where-to-find-them}
 
-Öffne **Einstellungen** und tippe in der Gruppe **CORA** auf **Automationen**. Die Zeile darüber, **Szenen**, ist die getrennte Liste der Szenen.
+Öffne **Einstellungen** und tippe auf die Kachel **Automationen**. Die Kachel **Szenen** daneben ist die getrennte Liste der Szenen.
 
 Die Liste zeigt jede Automation jedes Beckens in deinem Konto. Hast du mehr als ein Becken, gibt es für jedes einen Filter-Chip und dazu **Alle Becken**.
 
@@ -31,7 +31,7 @@ Jede Zeile zeigt:
 
 Tippe auf eine Zeile, um sie zu bearbeiten. Solange es noch keine gibt, steht dort *Noch keine Automationen. Eine Automation führt ihre Schritte von selbst aus, sobald einer ihrer Auslöser anspricht.*
 
-Tippe auf **Neue Automation**, um eine anzulegen. Hast du mehr als ein Becken und ist kein Beckenfilter gewählt, fragt Cora Max zuerst **Für welches Becken sind die Schritte?** Wähl das Becken, dessen Ausrüstung die Schritte schalten sollen.
+Tippe auf **Neue Automation**, um eine anzulegen. Hast du mehr als ein Becken und ist kein Beckenfilter gewählt, fragt Cora Max zuerst **Für welches Becken sind die Schritte?** Ein Schritt für ein Gerät folgt trotzdem dem Becken dieses Geräts, du kannst also Geräte aus jedem Becken auf diesem Cora Max nutzen.
 
 ## Eine Automation anlegen {#building}
 
@@ -55,7 +55,10 @@ Tippe auf **Auslöser hinzufügen**. Wähl eine **Art**, füll die Felder aus un
 | **Wenn ein Alarm auslöst** | Ein Alarm **Ausgelöst** oder **Aufgehoben** wird, oder beides, festgelegt unter **Wenn er**. Welchen Alarm, wählst du unter **Alarm**, wie die nächste Tabelle zeigt |
 | **Zu einer Uhrzeit** | Eine **Uhrzeit** an den **Tagen**, die du wählst (keiner gewählt heißt jeden Tag). Sie läuft in deiner eigenen Zeitzone |
 | **Wenn ein Cora Gerät offline oder online geht** | Ein Cora Gerät (wähl es unter **Gerät**) **Offline** geht, wieder **Online** kommt oder beides, festgelegt unter **Wenn es** |
+| **Wenn sich eine Steckdose ein- oder ausschaltet** | Eine Steckdose schaltet, egal wer sie geschaltet hat. Wähl die **Steckdose** (aus jedem Becken auf diesem Cora Max) und die **Änderung**: **Schaltet sich ein**, **Schaltet sich aus** oder **Schaltet sich ein oder aus** |
 | **Wenn eine Fütterung startet** | Am Becken eine Fütterung beginnt. Wähl **Fütterung von**: **Jede Fütterung**, **Neptune Apex Fütterungszyklus**, **Jecod Pumpen-Fütterung** oder **Eine von Cora gestartete Fütterung** (aus Cora Mobile, einer Automation oder Cora Assistant). Damit schaltest du bei jeder Fütterung eine Pumpe oder einen Abschäumer aus |
+
+**Wenn sich eine Steckdose ein- oder ausschaltet** läuft, wenn Cora die Änderung an der Steckdose sieht, es kann also etwas nach dem Schalten kommen. Wechselt eine Steckdose zwischen Auto und manuell, ohne zu schalten, zählt das nicht. Eine Automation, die dieselbe Steckdose schaltet, die sie beobachtet, wartet mindestens 2 Minuten, bevor sie erneut laufen kann. Gibt es nichts zu wählen, steht dort *Noch keine Steckdose zum Beobachten.*
 
 :::tip Erfahre es, wenn ein Cora Gerät wegfällt
 Eine Automation mit **Wenn ein Cora Gerät offline oder online geht** und dem Schritt **Mir eine Benachrichtigung senden** sagt dir, wenn das Cora Max, das deine Ausrüstung abfragt, Strom oder WLAN verliert. Für Ausrüstung einer anderen Marke (Neptune Apex, Red Sea und so weiter) wähl **Wenn ein Alarm auslöst** und dann **Ein Gerät meldet sich nicht mehr**.
@@ -87,7 +90,7 @@ Diese Geräteprobleme kannst du wählen:
 
 ## Bedingungen {#conditions}
 
-Bedingungen entscheiden, ob die Schritte eines Blocks laufen. Tippe unter **Wenn** (oder **Sonst wenn**) auf **Bedingung hinzufügen**, wähl eine **Art** und füll sie aus.
+Bedingungen entscheiden, ob die Schritte eines Blocks laufen. Tippe unter **Wenn** (oder **Sonst wenn**) auf **Bedingung hinzufügen**, wähl eine **Art** und füll sie aus. Bei einem Gerät oder einer Steckdose wählst du das Gerät selbst, aus jedem Becken auf diesem Cora Max, aufgelistet unter dem Namen jedes Beckens. Kann ein Becken nicht gelesen werden, sagt Cora Max *<Becken> konnte nicht geprüft werden.* und zeigt **Erneut versuchen**.
 
 | Bedingung | Prüft |
 |---|---|
@@ -117,7 +120,7 @@ Hat eine Automation nur einen Block, zeigt **Wenn** einen Chip **Jederzeit**. W�
 
 ## Schritte {#steps}
 
-Tippe unter **Dann** auf **Schritt hinzufügen**, um zu wählen, was die Automation tut. Ein Schritt tut eine Sache, und sie laufen der Reihe nach. Die Schritte sind dieselben wie in einer Szene, und du siehst nur die Arten von Ausrüstung, die dieses Becken hat. Alle sind unter [Szenen auf Cora Max](/help/max-automation#building-a-scene) aufgelistet.
+Tippe unter **Dann** auf **Schritt hinzufügen**, um zu wählen, was die Automation tut. Ein Schritt tut eine Sache, und sie laufen der Reihe nach. Die Schritte sind dieselben wie in einer Szene, und du siehst nur die Arten von Ausrüstung, die deine Becken auf diesem Cora Max haben. Alle sind unter [Szenen auf Cora Max](/help/max-automation#building-a-scene) aufgelistet.
 
 An jedem Schritt:
 
@@ -148,7 +151,7 @@ Ein Auslöser, der während der Pause oder außerhalb der aktiven Zeit eintritt,
 
 Ein zurückgehaltener Lauf zeigt **Nicht gelaufen: Cora hat es zurückgehalten**. Gibt es noch keine Läufe, steht dort **Noch keine Läufe.** Lässt er sich nicht laden, siehst du **Der Verlauf konnte nicht geladen werden.** und **Erneut versuchen**.
 
-Ein Schritt, der fehlschlägt oder warten müsste, bleibt nicht offen. Er verfällt sofort, der Lauf wird als fehlgeschlagen festgehalten, und du bekommst eine Benachrichtigung, die die Automation, den Schritt und den Grund nennt. Ein Schritt scheitert zum Beispiel, wenn sein Gerät offline ist, kein Cora Max ihn ausführen kann, das Gerät ihn ablehnt oder nicht antwortet oder ein Heizer oder Kühler gerade erst geschaltet wurde. Jede Aktion, die eine Automation ausführt, wird mit **Automationsregel** als Auslöser unter [Aktivität](/help/max-activity) festgehalten.
+Ein Schritt, der fehlschlägt oder warten müsste, bleibt nicht offen. Er verfällt sofort, der Lauf wird als fehlgeschlagen festgehalten, und du bekommst eine Benachrichtigung, die die Automation, den Schritt und den Grund nennt. Ein Schritt scheitert zum Beispiel, wenn sein Gerät offline ist, kein Cora Max ihn ausführen kann, das Gerät ihn ablehnt oder nicht antwortet oder ein Heizer oder Kühler gerade erst geschaltet wurde. Jede Aktion, die eine Automation ausführt, wird mit **Automationsregel** als Auslöser unter [Aktivitätsprotokoll](/help/max-activity) festgehalten.
 
 ## Eine Automation ausschalten oder löschen {#turning-off-or-deleting}
 

@@ -1,17 +1,17 @@
 ---
-title: Etkinlik ve zaman çizelgesi
+title: Etkinlik günlüğü ve zaman çizelgesi
 description: Ekipmanınıza gönderilen her değişikliği, onu kimin ya da neyin istediğini ve çalışıp çalışmadığını görün, bir tarihin çevresinde akvaryumun zaman çizelgesini okuyun.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 31
 group: Records
 twin: max-activity
 ---
 
-Etkinlik, ekipmanınızda bir şeyi değiştirmeye yönelik her denemeyi listeler: priz açıp kapatma, besleme döngüleri, dozajlar ve bir sahnenin ya da otomasyonun yaptığı her şey. Her satır, isteği neyin verdiğini ve ardından ne olduğunu gösterir. Çalışmayan istekler de buna dahildir.
+Etkinlik günlüğü, ekipmanınızda bir şeyi değiştirme denemelerini listeler: priz açıp kapatma, besleme döngüleri, dozajlar, pompa ve ışık ayarları, zamanlamalar, dozaj planları ve bir sahnenin ya da otomasyonun yaptığı her şey. Her satır, isteği neyin verdiğini ve ardından ne olduğunu gösterir. Çalışmayan istekler de buna dahildir. Bir değer, kafa ya da port varsa satır onu da gösterir.
 
 
-**Ayarlar → Etkinlik** yoluna gidin. Neyin gösterileceğini üstteki çiplerle seçin: **Tümü**, **Ev** veya akvaryumlarınızdan biri ([Tümü, Ev ve akvaryumlar](#scopes) bölümüne bakın).
+**Ayarlar**'a gidip **Etkinlik günlüğü** kutucuğuna dokunun ya da panoyu açıp **Bu akvaryum için daha fazlası → Kontrol** altında **Etkinlik günlüğü**'ne dokunun. Panodan açınca o akvaryumla açılır. Neyin gösterileceğini üstteki çiplerle seçin: **Tümü**, **Ev** veya akvaryumlarınızdan biri ([Tümü, Ev ve akvaryumlar](#scopes) bölümüne bakın).
 
 Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamadıysa satırın ayrıntısı bunu söyler ve Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı ister.
 
@@ -19,7 +19,7 @@ Bir ReefATO+'ın süreli dolumu **Süreli dolum** olarak görünür. Cora Max, m
 
 ## Tümü, Ev ve akvaryumlar {#scopes}
 
-Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ayarlar → Etkinlik**'i açın ve **Ev**'e (ya da **Tümü**'ne) dokunun.
+Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Etkinlik günlüğü**'nü açın ve **Ev**'e (ya da **Tümü**'ne) dokunun.
 
 - **Bir akvaryum çipi**, o akvaryumda olanları listeler.
 - **Ev**, hiçbir akvaryuma ait olmayan işlemleri listeler. Hiçbir akvaryuma ya da birden fazlasına dokunan bir sahne veya otomasyon **Sahne** satırını buraya yazar.
@@ -27,6 +27,12 @@ Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ayarlar → Etki
 
 Hiç akvaryumunuz yoksa tek liste Ev'dir ve çipler gösterilmez.
 
+
+## Cora dışında yapılan değişiklikler {#outside-changes}
+
+Bazı ekipmanlar cihazın üzerinden ya da üreticinin uygulamasından da açılıp kapatılabilir. Cora, Neptune Apex prizleri ve Red Sea ReefRun pompaları için bunu da **Cihazda değiştirildi** olarak kaydeder. Bir Apex prizi elle Açık ya da Kapalı yapıldığında sayılır. Apex programının Otomatik modda yaptıkları günlüğe yazılmaz.
+
+Yalnızca açma ve kapama kaydedilir, hızlar ve modlar kaydedilmez. Cora değişikliği bir sonraki okumasında fark eder, bu yüzden satırdaki saat birkaç dakika geç olabilir. Jecod pompaları da kaydedilir. Daha seyrek okunurlar, siz değiştirmedikçe 30 dakikada bir, bu yüzden satırları o kadar geç gelebilir. Cora cihazı okumazken yapılan bir açma kapama kaydedilmez, örneğin Cora Max kapalıyken. Cora kimin açıp kapattığını bilemediğinde satırı yazmaz.
 
 ## Sonuçların anlamı {#outcomes}
 
@@ -56,6 +62,7 @@ Her satır nedenini söyler:
 | **Cora Assistant** | Bir sohbette Cora Assistant'tan bunu yapmasını istediniz |
 | **Otomasyon kuralı** | Bir [otomasyon ya da sahne](/help/mobile-automation) yaptı. Bir sahne veya otomasyon çalışması, adıyla tek bir **Sahne** satırı olarak görünür, *Sahne çalıştırıldı* |
 | **Cora Cloud'dan gönderildi** | Hesabınızdan Cora Cloud üzerinden geldi |
+| **Cihazda değiştirildi** | Cora dışında açılıp kapatıldı. [Cora dışında yapılan değişiklikler](#outside-changes) bölümüne bakın |
 | **Bilinmeyen kaynak** | Cora nereden geldiğini ayırt edebilmeden önce kaydedildi |
 
 ## Nasıl ulaştı {#route}
@@ -72,11 +79,11 @@ Birden fazla Cora Max'iniz varsa satır, isteği hangisinin yerine getirdiğini 
 
 ## Akvaryum zaman çizelgesi {#tank-timeline}
 
-Etkinlik ekipmanla ilgilidir. Ekranda adı **Akvaryum Hikayesi** olan akvaryum zaman çizelgesi ise akvaryumla ilgilidir. Günlük kayıtlarını, bakımı, canlılardaki değişiklikleri, su testlerini ve uyarıları tarih sırasıyla, aradaki kilometre taşlarıyla birlikte dizer.
+Etkinlik günlüğü ekipmanla ilgilidir. Ekranda adı **Akvaryum Hikayesi** olan akvaryum zaman çizelgesi ise akvaryumla ilgilidir. Günlük kayıtlarını, bakımı, canlılardaki değişiklikleri, su testlerini ve uyarıları tarih sırasıyla, aradaki kilometre taşlarıyla birlikte dizer.
 
 Açmak için [günlüğe](/help/mobile-journal) gidin ve üstteki **Akvaryum zaman çizelgesi** simgesine dokunun. Üstteki çiplerle yalnızca **Günlük**, **Bakım**, **Canlılar**, **Su testleri** ya da **Uyarılar**'ı ya da **Tümü**'nü gösterin. **Eski hikayeyi yükle** daha geriye gider. Buradan **Yeni Kayıt** da ekleyebilir ya da sesle kayıt yazdırabilirsiniz.
 
-*"Bir şey ne yaptı?"* sorusunun yanıtı için Etkinlik'e, *"Bu tarihin çevresinde neler oluyordu?"* sorusunun yanıtı için zaman çizelgesine bakın.
+*"Bir şey ne yaptı?"* sorusunun yanıtı için Etkinlik günlüğüne, *"Bu tarihin çevresinde neler oluyordu?"* sorusunun yanıtı için zaman çizelgesine bakın.
 
 :::note Zaman çizelgesini günlükle birlikte kullanın
 Zaman çizelgesi Cora'nın kaydettiklerini toplar. Günlük ise sizin ne yaptığınızı ve nedenini tutar. Bir tarihin çevresindeki neden ve sonucu görmek için ikisini yan yana okuyun.

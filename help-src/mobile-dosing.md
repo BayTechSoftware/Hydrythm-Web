@@ -2,20 +2,20 @@
 title: Dosing products and the dose calculator
 description: Check the strength of your alkalinity, calcium and magnesium products, add your own, and use the dose calculator to work out how much to add.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora can only do dosing maths if it knows how strong your products are. This page covers the product list and the dose calculator that uses it.
 
-Go to **Settings → Dosing Products**.
+Go to the **Knowledge** tab, then **Supplement Library**.
 
-![Dosing products](img/mobile-dosing.webp "Products carry the strength Cora uses for dose and consumption calculations.")
+![Supplement Library](img/mobile-dosing.webp "Products carry the strength Cora uses for dose and consumption calculations.")
 
 ## The product library {#the-product-library}
 
-The **Dosing products** screen already lists common products, grouped under **Alkalinity (dKH)**, **Calcium (ppm)** and **Magnesium (ppm)**. Find yours and tap it to check its strength.
+The **Supplement Library** already lists common products, grouped under **Alkalinity (dKH)**, **Calcium (ppm)** and **Magnesium (ppm)**. Find yours and tap it to check its strength.
 
 Each strength is how much 1 ml (or 1 g of a dry product) raises the parameter in a set volume of water. That's the number that turns "5 ml" into "+0.2 dKH in your tank". Switch between **per 100 L** and **per 100 gal** at the top.
 
@@ -30,6 +30,8 @@ The strength is almost always on the label, something like "1 ml per 100 litres 
 :::warning Use the strength the manufacturer gives
 If the strength is wrong, every dose Cora works out for that product is wrong by the same proportion. If you can't find the figure, leave the product out. Don't guess.
 :::
+
+To ask Cora to add a product for everyone, tap **Product missing? Suggest it** at the end of the list. Fill in the **Brand**, and the **Product** if it's one product, then tap **Send**. We check the maker's page first, so it won't appear straight away.
 
 Nitrate and phosphate products come from Cora's own list in the calculator. You can't add them here.
 

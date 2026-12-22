@@ -81,7 +81,7 @@ La page d’un appareil indique si vous pouvez le commander à distance, par le 
 
 ## Ajouter un équipement {#adding-equipment}
 
-1. Dans l’onglet **Appareils**, touchez **Ajouter un appareil**.
+1. Dans l’onglet **Appareils**, touchez **+** (**Ajouter un appareil**) en haut. Tant que rien n’est listé, la page a aussi un bouton **Ajouter un appareil**.
 2. Choisissez **Produits Cora** pour les appareils de Cora, ou **Autres marques** pour le reste : **Neptune Apex**, **Red Sea**, **Jecod** ou **AquaWiz**.
 3. Suivez les étapes de la marque. Selon la marque, c’est une recherche sur le réseau, une adresse IP, une connexion à un compte ou une clé d’appareil. [Connecter votre équipement](/help/mobile-connections) donne les étapes pour chaque marque.
 4. Choisissez l’aquarium auquel il appartient.
@@ -113,12 +113,12 @@ Cora vérifie le Cora Max principal de l’aquarium ou, si aucun n’est choisi,
 
 ## La page d’un appareil {#a-devices-page}
 
-Touchez n’importe quel appareil de la liste pour ouvrir sa page. Ses commandes viennent en premier, puis des sections qui fonctionnent de la même façon pour toutes les marques.
+Touchez n’importe quel appareil de la liste pour ouvrir sa page. Ses commandes sont sur la page. Un menu à trois points en haut à droite propose **Renommer**, **Alertes**, **Paramètres** et **Retirer l’appareil**, et n’affiche que ce que l’appareil prend en charge.
 
 - **État** affiche son état, son **Modèle** et son **Micrologiciel** et, si l’appareil ne fonctionne pas normalement, la dernière fois que Cora a eu de ses nouvelles (**Dernière connexion**). Son numéro de série et ses autres identifiants (ID d’appareil, ID matériel, adresse MAC) restent masqués jusqu’à ce que vous touchiez **Afficher les détails**. Touchez **Masquer les détails** pour les refermer.
-- **Aquariums** indique à quel aquarium (ou à quels aquariums) il est attribué, ou **Aucun aquarium assigné**. Touchez **Modifier** pour le réattribuer.
-- **Connexion** est l’endroit où vous modifiez son adresse IP, ses identifiants ou sa clé d’appareil.
-- **Retirer l'appareil**, en bas.
+- **Aquariums**, sous **Paramètres** dans le menu, indique à quel aquarium (ou à quels aquariums) il est attribué, ou **Aucun aquarium assigné**. Touchez **Modifier** pour le réattribuer.
+- **Connexion**, aussi sous **Paramètres**, est l’endroit où vous modifiez son adresse IP, ses identifiants ou sa clé d’appareil.
+- **Retirer l’appareil** se trouve dans le menu.
 
 Cora Max et Neptune Apex peuvent servir plusieurs aquariums, leur choix d’aquarium est donc une liste à cocher. Cora Max peut être attribué à quatre aquariums au plus. Voir [Plus d’un appareil Cora](/help/mobile-multi-device). Tout le reste sert un seul aquarium à la fois. En choisir un autre y déplace l’appareil et le retire de l’ancien.
 
@@ -130,7 +130,7 @@ Ce que font les commandes de chaque marque est expliqué dans [Contrôler votre 
 
 ## Renommer {#renaming}
 
-Ouvrez l’appareil et touchez le crayon à côté de son nom. Utilisez le nom que vous lui donnez au quotidien, comme « Remontée », « Gyre gauche » ou « Chauffage décantation ». Le nom apparaît sur les widgets, dans les alertes et dans tout ce que vous demandez à Cora.
+Ouvrez l’appareil et touchez **Renommer** dans son menu à trois points. Utilisez le nom que vous lui donnez au quotidien, comme « Remontée », « Gyre gauche » ou « Chauffage décantation ». Le nom apparaît sur les widgets, dans les alertes et dans tout ce que vous demandez à Cora.
 
 Les noms peuvent faire jusqu’à 40 caractères. Laissez le nom vide pour revenir au nom propre de l’appareil. Si deux appareils du même type n’ont pas de nom, Cora les distingue par un code court après le nom. Cora n’utilise jamais un numéro de série comme nom. Partout où un appareil est listé, par exemple dans l’Association des paramètres ou dans l’éditeur de tableau de bord de Cora Max, il apparaît sous le nom que vous lui avez donné ; son numéro de série ou son ID ne se trouvent que derrière **Afficher les détails** sur sa page.
 
@@ -162,7 +162,7 @@ Quand un appareil ne remonte plus de mesures, Cora peut vous alerter. Les délai
 
 ## Retirer un appareil {#removing-a-device}
 
-Ouvrez l’appareil et touchez **Retirer l'appareil**, ou balayez sa ligne vers la gauche dans l’onglet Appareils. Cora vous demande de confirmer : *« {name} sera retiré de Cora. L'appareil lui-même n'est ni réinitialisé ni modifié. »*
+Ouvrez l’appareil et touchez **Retirer l’appareil** dans son menu à trois points, ou balayez sa ligne vers la gauche dans l’onglet Appareils. Cora vous demande de confirmer : *« {name} sera retiré de Cora. L'appareil lui-même n'est ni réinitialisé ni modifié. »*
 
 **Vos mesures sont conservées.** Retirer un appareil arrête la collecte de nouvelles données par Cora. L’historique déjà recueilli reste sur l’aquarium, et tout widget qui l’utilisait garde ses mesures passées.
 

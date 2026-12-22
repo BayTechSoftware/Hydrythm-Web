@@ -1,8 +1,8 @@
 ---
 title: Ekran główny Cora Max
-description: Co oznaczają górny pasek, etykieta stanu, etykiety alertów, menu akwarium i panel na Cora Max oraz jak przełączać akwaria i otwierać Gniazda i karmienie.
+description: Co oznaczają górny pasek, etykieta stanu, etykiety alertów, menu akwarium i panel na Cora Max oraz jak przełączać akwaria i otwierać Karmienie i gniazda.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -21,7 +21,7 @@ Od lewej do prawej:
 1. **Ikona siatki** otwiera [Reef Room](/help/max-reef-room), przegląd wszystkich akwariów, które pokazuje ten ekran.
 2. **Nazwa akwarium** z małą strzałką. Dotknij jej, żeby otworzyć **menu akwarium** ze wszystkimi ekranami dla oglądanego akwarium. Pełna lista jest niżej.
 3. **Etykiety alertów** pokazują, co teraz wymaga uwagi: odczyty poza zakresem, usterki urządzeń, pominięte dawki albo kończące się zasoby. Dotknij etykiety, żeby przywrócić ten alert na środek ekranu. Jeśli wszystkie się nie mieszczą, zobaczysz **+2** (albo inną liczbę). Dotknij tego, żeby zobaczyć wszystkie aktywne alarmy.
-4. **Zegar**. Możesz go ukryć przełącznikiem **Pokaż zegar** w **Ustawienia → Ustawienia Cora Max**.
+4. **Zegar**. Możesz go ukryć przełącznikiem **Pokaż zegar** w **Ustawienia → Ten ekran → Ekran**.
 5. **Etykieta stanu** pokazuje, co ten ekran teraz robi. Zielona oznacza, że wszystko w porządku, niebieska, że ekran jest zajęty, pomarańczowa, że coś warto sprawdzić, a czerwona oznacza usterkę. Wszystkie stany są wymienione niżej.
 6. **Bateria i Wi-Fi**.
 7. **Ikona urządzeń** otwiera **Urządzenia**, przefiltrowane do tego akwarium. Akwarium bez urządzeń jej nie pokazuje.
@@ -42,10 +42,11 @@ Dotknięcie ikony Cora Assistant zaczyna sesję głosową na żywo. Jeśli chodz
 | **Odpytywanie Apex**, **Głos aktywny** | Ekran właśnie czymś się zajmuje (niebieska) |
 | **Odpytywanie wyłączone** | Zbieranie odczytów jest wyłączone dla tego akwarium. Możesz je włączyć z powrotem w Cora Mobile |
 | **Aktualizowanie** | Zbieranie jest wstrzymane na czas instalacji aktualizacji |
+| **Łączenie** | Cora Max dopiero się uruchomił i nie połączył się jeszcze z Cora Cloud (kolor bursztynowy). Pokazuje to do 90 sekund, a potem **Offline**, jeśli nadal nie ma połączenia |
 | **Nieaktualne** | Odczyty przestały napływać. Ekran pokazuje ostatnie, które dostał |
 | **Ponowna próba Apex 12 s** | Apex nie odpowiedział. Cora Max spróbuje ponownie, gdy skończy się odliczanie |
 | **Synchronizacja z chmurą nie powiodła się** | Apex odpowiedział, ale jego odczytów nie udało się zapisać w Cora Cloud, więc panel zostaje w tyle. Cora Max dalej próbuje |
-| **Zapis w chmurze odrzucony** | Cora Cloud odmawia zapisania części danych z tego ekranu. Z Twoim akwarium ani z Cora Max nic złego się nie dzieje i nic nie trzeba zmieniać na tym ekranie. Rozwiązaniem jest aktualizacja Cora Cloud. Otwórz **Ustawienia → Ustawienia Cora Max** i przewiń do sekcji **Stan**, gdzie linia **Zapis w chmurze** mówi, których danych to dotyczy. Potem [skontaktuj się z pomocą techniczną](/support.html) |
+| **Zapis w chmurze odrzucony** | Cora Cloud odmawia zapisania części danych z tego ekranu. Z Twoim akwarium ani z Cora Max nic złego się nie dzieje i nic nie trzeba zmieniać na tym ekranie. Rozwiązaniem jest aktualizacja Cora Cloud. Otwórz **Ustawienia → Ten ekran → Stan**, gdzie linia **Zapis w chmurze** mówi, których danych to dotyczy. Potem [skontaktuj się z pomocą techniczną](/support.html) |
 | **Offline** | Brak połączenia. Ekran pokazuje ostatnie dane, które dostał |
 | **Offline, ponowna próba za 30 s** | Sieć działa, ale Cora Cloud jest niedostępna od około 15 sekund. Cora Max połączy się ponownie sam, a odliczanie pokazuje, kiedy spróbuje następnym razem |
 | **Główne Cora offline** | Ten ekran to drugi Cora Max dla tego akwarium, a **Główne Cora Max** (to przypięte do odczytywania sprzętu tego akwarium) przeszło w tryb offline. Ten ekran pokazuje ostatnie dane, dopóki główne nie wróci albo nie wybierzesz innego Głównego Cora Max. Więcej w [Więcej niż jedno urządzenie Cora](/help/mobile-multi-device) |
@@ -73,45 +74,45 @@ Gdy coś trwa, na górnym pasku pojawia się etykieta **Trwa teraz**. Może to b
 
 ### Animacje {#animations}
 
-To, jak bardzo rusza się ekran, jest ustawieniem. Otwórz **Ustawienia → Ustawienia Cora Max** i pod **EKRAN** wybierz dla **Animacje** **Auto**, **Pełne**, **Ograniczone** albo **Wyłączone**. Cora Max, w którym nic nie ustawiono, startuje na **Wyłączone**, co odciąża jego procesor. **Ograniczone** pokazuje tylko krótkie przejścia. **Auto** startuje zgodnie z pomiarem i przechodzi na **Wyłączone** tylko wtedy, gdy ekran sobie nie radzi. Jeśli włączone jest ustawienie Androida **Usuń animacje**, nic się nie rusza, niezależnie od wyboru tutaj. Wybór dotyczy tylko tego Cora Max.
+To, jak bardzo rusza się ekran, jest ustawieniem. Otwórz **Ustawienia → Ten ekran → Ekran** i wybierz dla **Animacje** **Auto**, **Pełne**, **Ograniczone** albo **Wyłączone**. Cora Max, w którym nic nie ustawiono, startuje na **Wyłączone**, co odciąża jego procesor. **Ograniczone** pokazuje tylko krótkie przejścia. **Auto** startuje zgodnie z pomiarem i przechodzi na **Wyłączone** tylko wtedy, gdy ekran sobie nie radzi. Jeśli włączone jest ustawienie Androida **Usuń animacje**, nic się nie rusza, niezależnie od wyboru tutaj. Wybór dotyczy tylko tego Cora Max.
 
 ## Menu akwarium {#the-tank-menu}
 
 ![Menu akwarium otwarte nad panelem, z pozycjami Zapisz parametry, Dziennik, Reef Buddy i innymi ekranami akwarium](img/max-menu.webp "Menu akwarium, otwarte z nazwy akwarium na górnym pasku.")
 
-Dotknij nazwy akwarium, żeby otworzyć menu akwarium widocznego na ekranie.
+Dotknij nazwy akwarium, żeby otworzyć menu akwarium widocznego na ekranie. Ma cztery grupy: **Pielęgnacja**, **Zapisy**, **Raporty** i **Ustawienia akwarium**.
 
 | Pozycja | Co otwiera |
 |---|---|
 | **Zapisz parametry** | Wpisywanie wyników testów kropelkowych na klawiaturze ekranowej |
+| **Konserwacja** | [Listę zadań](/help/max-records) |
+| **Obsada** | Spis obsady tego akwarium, na tym ekranie tylko do odczytu |
 | **Dziennik** | [Dziennik](/help/max-records) tego akwarium |
+| **Historia parametrów** | Wybór dowolnego parametru z danymi i jego [wykres](/help/max-intelligence) |
+| **Dziennik aktywności** | [Każde gniazdo, karmienie i dawkę](/help/max-activity) oraz to, co się stało |
 | **Reef Buddy** | Najnowsze [podsumowanie](/help/max-intelligence) |
 | **Raporty zdrowia** | Oceny zdrowia |
-| **Konserwacja** | [Listę zadań](/help/max-records) |
 | **Raporty ICP** | Przesłane [wyniki z laboratorium](/help/max-intelligence) |
-| **Historia parametrów** | Wybór dowolnego parametru z danymi i jego [wykres](/help/max-intelligence) |
-| **Progi alertów** | [Prawidłowy zakres](/help/max-alerts) każdego parametru w tym akwarium |
-| **Obsada** | Spis obsady tego akwarium, na tym ekranie tylko do odczytu |
-| **Aktywność** | [Każde gniazdo, karmienie i dawkę](/help/max-activity) oraz to, co się stało |
-| **Układ panelu** | [Układanie widżetów na tym ekranie](/help/max-dashboard-editing) |
 | **Jednostki** | Jednostki wyświetlania odczytów tego akwarium |
+| **Progi alertów** | [Prawidłowy zakres](/help/max-alerts) każdego parametru w tym akwarium |
+| **Układ panelu** | [Układanie widżetów na tym ekranie](/help/max-dashboard-editing) |
 | **Ustawienia akwarium** | Pełny ekran ustawień tego akwarium |
 
 ## Przełączanie akwariów {#switching-tanks}
 
 Dotknij **ikony siatki** po lewej stronie górnego paska, żeby przejść do [Reef Room](/help/max-reef-room), a potem otwórz wybrane akwarium. Możesz też przesunąć palcem w bok na panelu. Każde akwarium ma własny układ panelu, więc przy przełączaniu zmienia się cały ekran.
 
-## Szuflada Gniazda i karmienie {#the-outlets-feed-drawer}
+## Szuflada Karmienie i gniazda {#the-outlets-feed-drawer}
 
-Przy akwarium z Neptune Apex na dole panelu jest mała etykieta **Gniazda i karmienie**. Dotknij jej albo przesuń palcem w górę w dowolnym miejscu panelu, żeby otworzyć **Sterowanie**.
+Przesuń palcem w górę w dowolnym miejscu panelu albo dotknij małej etykiety na dole. Otworzy się **Karmienie i gniazda** (przy akwarium bez Neptune Apex nazywa się **Karmienie**).
 
-- **KARMIENIE** uruchamia jeden z cykli karmienia Apex przyciskiem **A**, **B**, **C** albo **D**. **Anuluj** kończy go wcześniej.
+- **KARMIENIE** ma Twoje sceny oznaczone jako **Start karmienia** i **Stop karmienia**. Z Apex **KARMIENIE APEX** uruchamia cykl karmienia przyciskiem **A**, **B**, **C** albo **D**, a **Anuluj** kończy go wcześniej.
 - **GNIAZDA** możesz przełączać między Auto, Wył. i Wł.
 
-Szuflada wymienia gniazda i cykle karmienia wybrane dla tego panelu albo wszystkie, jeśli żadnych nie wybrano. Więcej w [Gniazdach i sterowaniu](/help/max-controls).
+Szuflada wymienia gniazda i cykle karmienia Apex wybrane dla tego panelu albo wszystkie, jeśli żadnych nie wybrano. Więcej w [Gniazdach i sterowaniu](/help/max-controls).
 
 :::warning Ta szuflada steruje prawdziwym sprzętem
-Polecenie wychodzi w chwili dotknięcia, ale wysłanie nie oznacza wykonania. Wraca jako Potwierdzono, Niepotwierdzone, Odmówiono albo Bez zmian, a który wynik, zobaczysz w [Aktywności](/help/max-activity). Tryb karmienia to bezpieczny sposób na wstrzymanie przepływu na czas karmienia, bo sam wszystko przywraca. Ręczne Wył. zostaje wyłączone, dopóki tego nie zmienisz.
+Polecenie wychodzi w chwili dotknięcia, ale wysłanie nie oznacza wykonania. Wraca jako Potwierdzono, Niepotwierdzone, Odmówiono albo Bez zmian, a który wynik, zobaczysz w [Dzienniku aktywności](/help/max-activity). Tryb karmienia to bezpieczny sposób na wstrzymanie przepływu na czas karmienia, bo sam wszystko przywraca. Ręczne Wył. zostaje wyłączone, dopóki tego nie zmienisz.
 :::
 
 ## Gdy coś wygląda nie tak {#if-something-looks-out-of-place}

@@ -1,8 +1,8 @@
 ---
 title: The Cora Max home screen
-description: What the top bar, status tag, alert tags, tank menu and dashboard on Cora Max mean, and how to switch tanks and open Outlets & Feed.
+description: What the top bar, status tag, alert tags, tank menu and dashboard on Cora Max mean, and how to switch tanks and open Feed and outlets.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -21,7 +21,7 @@ From left to right:
 1. **The grid icon** opens [the Reef Room](/help/max-reef-room), the overview of every tank this screen shows.
 2. **The tank name**, with a small arrow. Tap it to open the **tank menu**, which has every screen for the tank you're looking at. The full list is below.
 3. **Alert tags** show what needs attention right now: readings out of range, device faults, missed doses or low supplies. Tap a tag to bring that alert back to the middle of the screen. If there are more than fit, you'll see **+2** (or however many). Tap it to see every active alarm.
-4. **The clock**. You can hide it with **Show clock** in **Settings → Cora Max Settings**.
+4. **The clock**. You can hide it with **Show clock** under **Settings → This screen → Display**.
 5. **The status tag** shows what this screen is doing right now. Green means all is well, blue means busy, amber needs a look, and red is a fault. Every status is listed below.
 6. **Battery and Wi-Fi**.
 7. **The devices icon** opens **Devices**, filtered to this tank. A tank with no devices doesn't show it.
@@ -42,10 +42,11 @@ Tapping the Cora Assistant icon starts a live voice session. If you wanted setti
 | **Polling Apex**, **Voice active** | Busy with something right now (blue) |
 | **Polling off** | Collecting is turned off for this tank. You can turn it back on in Cora Mobile |
 | **Updating** | Collecting is paused while an update installs |
+| **Connecting** | Cora Max has just started and hasn't reached Cora Cloud yet (amber). It shows this for up to 90 seconds, then **Offline** if there's still no connection |
 | **Stale** | Readings have stopped coming in. The screen shows the last ones it got |
 | **Apex retry 12s** | Your Apex didn't answer. Cora Max tries again when the countdown ends |
 | **Cloud sync failed** | Your Apex answered, but its readings couldn't be saved to Cora Cloud, so the dashboard falls behind. Cora Max keeps trying |
-| **Cloud save refused** | Cora Cloud is refusing to save some of this screen's data. Nothing is wrong with your tank or with Cora Max, and nothing needs changing on this screen. The fix is a Cora Cloud update. Open **Settings → Cora Max Settings** and scroll to the **Status** section, where the **Cloud save** line says which data is affected. Then [contact support](/support.html) |
+| **Cloud save refused** | Cora Cloud is refusing to save some of this screen's data. Nothing is wrong with your tank or with Cora Max, and nothing needs changing on this screen. The fix is a Cora Cloud update. Open **Settings → This screen → Status**, where the **Cloud save** line says which data is affected. Then [contact support](/support.html) |
 | **Offline** | No connection. The screen shows the last data it got |
 | **Offline, retrying in 30s** | Your network is up, but Cora Cloud has been out of reach for about 15 seconds. Cora Max reconnects by itself, and the countdown shows when it tries next |
 | **Main Cora offline** | This screen is a second Cora Max for this tank, and the **Primary Cora Max** (the one pinned to read this tank's equipment) has gone offline. This screen keeps showing the last data it has until the primary comes back or you choose a different Primary Cora Max. More in [More than one Cora device](/help/mobile-multi-device) |
@@ -73,45 +74,45 @@ While something is running, a **Running now** tag shows in the top bar. That can
 
 ### Animations {#animations}
 
-How much the screen moves is a setting. Open **Settings → Cora Max Settings**, and under **DISPLAY** pick **Auto**, **Full**, **Reduced** or **Off** for **Animations**. A Cora Max that hasn't been set starts on **Off**, which saves its processor. **Reduced** shows only short fades. **Auto** starts as measured and only ever steps down to **Off** if the screen struggles. If Android's own **Remove animations** setting is on, nothing moves whatever you choose here. The choice belongs to this Cora Max only.
+How much the screen moves is a setting. Open **Settings → This screen → Display** and pick **Auto**, **Full**, **Reduced** or **Off** for **Animations**. A Cora Max that hasn't been set starts on **Off**, which saves its processor. **Reduced** shows only short fades. **Auto** starts as measured and only ever steps down to **Off** if the screen struggles. If Android's own **Remove animations** setting is on, nothing moves whatever you choose here. The choice belongs to this Cora Max only.
 
 ## The tank menu {#the-tank-menu}
 
 ![The tank menu open over the dashboard, listing Log parameters, Journal, Reef Buddy and the other screens for the tank](img/max-menu.webp "The tank menu, opened from the tank name in the top bar.")
 
-Tap the tank name to open the menu for the tank on screen.
+Tap the tank name to open the menu for the tank on screen. It has four groups: **Care**, **Records**, **Reports** and **Tank settings**.
 
 | Item | Opens |
 |---|---|
 | **Log parameters** | Type in test-kit readings on the on-screen keyboard |
+| **Maintenance** | The [task list](/help/max-records) |
+| **Livestock** | This tank's inventory, view only on this screen |
 | **Journal** | [The journal](/help/max-records) for this tank |
+| **Parameter History** | Pick any parameter that has data and open its [chart](/help/max-intelligence) |
+| **Activity Log** | [Every outlet, feed and dose](/help/max-activity), and what happened |
 | **Reef Buddy** | The latest [briefing](/help/max-intelligence) |
 | **Health Reports** | Health assessments |
-| **Maintenance** | The [task list](/help/max-records) |
 | **ICP Reports** | Uploaded [lab results](/help/max-intelligence) |
-| **Parameter History** | Pick any parameter that has data and open its [chart](/help/max-intelligence) |
-| **Alert thresholds** | The [healthy range](/help/max-alerts) for each metric on this tank |
-| **Livestock** | This tank's inventory, view only on this screen |
-| **Activity** | [Every outlet, feed and dose](/help/max-activity), and what happened |
-| **Dashboard layout** | [Arrange the widgets on this screen](/help/max-dashboard-editing) |
 | **Units** | The display units for this tank's readings |
+| **Alert thresholds** | The [healthy range](/help/max-alerts) for each metric on this tank |
+| **Dashboard layout** | [Arrange the widgets on this screen](/help/max-dashboard-editing) |
 | **Tank settings** | The full settings screen for this tank |
 
 ## Switching tanks {#switching-tanks}
 
 Tap the **grid icon** at the far left of the top bar to go to [the Reef Room](/help/max-reef-room), then open the tank you want. You can also swipe sideways on the dashboard. Each tank has its own dashboard layout, so the whole screen changes as you switch.
 
-## The Outlets & Feed drawer {#the-outlets-feed-drawer}
+## The Feed and outlets panel {#the-outlets-feed-drawer}
 
-On a tank with a Neptune Apex, a small **Outlets & Feed** label sits at the bottom of the dashboard. Tap it, or swipe up anywhere on the dashboard, to open **Controls**.
+Swipe up anywhere on the dashboard, or tap the small label at the bottom. It opens **Feed and outlets** (called **Feed** on a tank without a Neptune Apex).
 
-- **FEED** starts one of your Apex feed cycles with **A**, **B**, **C** or **D**. **Cancel** ends it early.
+- **FEED** has your scenes linked as **Feed start** and **Feed stop**. With an Apex, **APEX FEED** starts a feed cycle with **A**, **B**, **C** or **D**, and **Cancel** ends it early.
 - **Outlets** can each be switched between Auto, Off and On.
 
-It lists the outlets and feed cycles you picked for this dashboard, or all of them if you haven't picked any. More in [Outlets and controls](/help/max-controls).
+It lists the outlets and Apex feed cycles you picked for this dashboard, or all of them if you haven't picked any. More in [Outlets and controls](/help/max-controls).
 
-:::warning This drawer controls real equipment
-A command goes out the moment you tap, but sending it doesn't mean it's done. It comes back Confirmed, Unconfirmed, Refused or No change, and you can see which in [Activity](/help/max-activity). Feed mode is the safe way to pause flow for feeding, because it puts everything back by itself. A manual Off stays off until you change it back.
+:::warning This panel controls real equipment
+A command goes out the moment you tap, but sending it doesn't mean it's done. It comes back Confirmed, Unconfirmed, Refused or No change, and you can see which in the [Activity Log](/help/max-activity). Feed mode is the safe way to pause flow for feeding, because it puts everything back by itself. A manual Off stays off until you change it back.
 :::
 
 ## If something looks out of place {#if-something-looks-out-of-place}

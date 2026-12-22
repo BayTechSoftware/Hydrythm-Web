@@ -2,7 +2,7 @@
 title: Zgłaszanie problemu
 description: Zgłoś błąd albo wyślij opinię prosto z Cora Mobile, zobacz, co jest wysyłane razem ze zgłoszeniem, włącz raporty awarii albo napisz do pomocy.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Gdy oglądasz cudze akwarium przez udostępniony link, nie możesz dołączyć z
 
 ## Automatyczne raporty awarii
 
-**Wysyłaj raporty awarii**, w **Pomoc i wsparcie** pod wierszem zgłoszeń, robi to samo, tylko nie musisz samodzielnie zauważać, że coś się zepsuło, ani tego opisywać. Jeśli Cora Mobile się zatrzyma albo ekran się nie wczyta, aplikacja wyśle szczegóły techniczne. Nie zawierają danych akwarium, zdjęć ani danych konta. Zobacz [Ustawienia Cora Mobile](/help/mobile-settings#getting-help).
+**Wysyłaj raporty awarii**, w Ustawieniach w części **Prywatność i dane**, robi to samo, tylko nie musisz samodzielnie zauważać, że coś się zepsuło, ani tego opisywać. Jeśli Cora Mobile się zatrzyma albo ekran się nie wczyta, aplikacja wyśle szczegóły techniczne. Nie zawierają danych akwarium, zdjęć ani danych konta. Zobacz [Ustawienia Cora Mobile](/help/mobile-settings#your-data-and-privacy).
 
 ## Pisanie do pomocy
 

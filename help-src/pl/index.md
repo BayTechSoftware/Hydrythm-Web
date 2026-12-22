@@ -2,7 +2,7 @@
 title: Pomoc Cora
 description: Skonfiguruj Cora Mobile i Cora Max i korzystaj z nich: dodaj akwarium, podłącz sprzęt, ustaw alerty, czytaj Reef Buddy i wyniki ICP, sparuj Cora Max i rozwiązuj problemy.
 section: -
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 0
 ---
 
@@ -66,7 +66,7 @@ Każdy odczyt pokazuje swoje źródło i wiek. Jeśli dwa źródła się nie zga
 | Twój panel | [Jak czytać panel](/help/mobile-dashboard) · [Szczegóły parametru](/help/mobile-metric-detail) · [Edytowanie panelu](/help/mobile-dashboard-editing) · [Rodzaje widżetów](/help/mobile-widgets) · [Udostępnianie akwarium](/help/mobile-sharing) |
 | Sprzęt | [Dodawanie, edytowanie i usuwanie urządzeń](/help/mobile-devices) · [Podłączanie sprzętu](/help/mobile-connections) · [Sterowanie sprzętem](/help/mobile-device-control) · [Harmonogramy sprzętu](/help/mobile-schedules) · [Mapowanie parametrów i sondy](/help/mobile-probes) · [Materiały eksploatacyjne i alerty uzupełnienia](/help/mobile-consumables) |
 | Alerty i automatyzacja | [Alerty i progi](/help/mobile-alerts) · [Powiadomienia](/help/mobile-notifications) · [Automatyzacje i sceny](/help/mobile-automation) · [Wyjazd](/help/mobile-vacation) |
-| Zapisy | [Dziennik](/help/mobile-journal) · [Dozowanie](/help/mobile-dosing) · [Konserwacja](/help/mobile-maintenance) · [Obsada](/help/mobile-livestock) · [Aktywność i oś czasu](/help/mobile-activity) |
+| Zapisy | [Dziennik](/help/mobile-journal) · [Dozowanie](/help/mobile-dosing) · [Konserwacja](/help/mobile-maintenance) · [Obsada](/help/mobile-livestock) · [Dziennik aktywności i oś czasu](/help/mobile-activity) |
 | Inteligencja | [Reef Buddy](/help/mobile-reef-buddy) · [Pytania do Cory](/help/mobile-assistant) · [ICP i raporty zdrowia](/help/mobile-icp-health) · [Ścieżki z przewodnikiem](/help/mobile-journeys) |
 | Ustawienia i konto | [Ustawienia Cora Mobile](/help/mobile-settings) · [Więcej niż jedno urządzenie Cora](/help/mobile-multi-device) · [Plany i subskrypcje](/help/mobile-plans) · [Eksport danych i usuwanie konta](/help/mobile-data-export) · [Zgłaszanie problemu](/help/mobile-support) |
 
@@ -78,7 +78,7 @@ Każdy odczyt pokazuje swoje źródło i wiek. Jeśli dwa źródła się nie zga
 | Twój panel | [Edytowanie panelu Cora Max](/help/max-dashboard-editing) |
 | Sprzęt | [Gniazda i sterowanie](/help/max-controls) · [Sterowanie sprzętem z Cora Max](/help/max-device-control) · [Urządzenia i ich stan](/help/max-devices) |
 | Alerty i automatyzacja | [Alerty na Cora Max](/help/max-alerts) · [Sceny na Cora Max](/help/max-automation) · [Automatyzacje na Cora Max](/help/max-rules) |
-| Zapisy | [Dziennik, obsada i konserwacja](/help/max-records) · [Aktywność na Cora Max](/help/max-activity) |
+| Zapisy | [Dziennik, obsada i konserwacja](/help/max-records) · [Dziennik aktywności na Cora Max](/help/max-activity) |
 | Inteligencja | [Reef Buddy i raporty](/help/max-intelligence) · [Rozmowa z Corą](/help/max-voice) |
 | Ustawienia i konto | [Ustawienia Cora Max](/help/max-settings) · [Aktualizacje i odzyskiwanie](/help/max-updates) |
 

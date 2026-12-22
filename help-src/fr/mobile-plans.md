@@ -2,7 +2,7 @@
 title: Forfaits et abonnements
 description: Ce que comprennent les forfaits Free, essai, Essential, Advanced et Expert, comment s’abonner ou changer de forfait, où voir votre consommation et comment résilier.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ Le **forfait Expert** est un abonnement. **Cora Max** est l’écran installé p
 
 ### Quels aquariums ont l’IA {#which-tanks-get-ai}
 
-Reef Buddy et la surveillance par l’IA couvrent autant d’aquariums que votre forfait le permet, comptés à partir du haut de **Paramètres → Réorganiser les aquariums**. Pour inclure un aquarium, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.
+Reef Buddy et la surveillance par l’IA couvrent autant d’aquariums que votre forfait le permet, comptés à partir du haut de **Paramètres → Gérer les aquariums → Réorganiser les aquariums**. Pour inclure un aquarium, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.
 
 ## S’abonner ou passer à un forfait supérieur {#subscribing}
 

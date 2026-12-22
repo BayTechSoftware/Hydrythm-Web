@@ -2,7 +2,7 @@
 title: Fare domande a Cora
 description: Usa Cora Assistant scrivendo o parlando, scopri cosa vede, cosa può fare per te, l'interruttore di condivisione dei dati e la memoria.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ I pulsanti compaiono solo se c'è una schermata o una pagina da aprire.
 
 La prima volta che apri la dashboard, Cora chiede **Attivare la guida personalizzata per il reef?** **Attiva** accende la condivisione dei dati. **Non ora** la lascia spenta. Se usi la configurazione guidata, la sua ultima pagina fa la stessa domanda.
 
-Puoi cambiarlo quando vuoi in **Impostazioni → Cora Assistant**, che ha due interruttori separati.
+Ci sono due interruttori separati. Il primo è in **Impostazioni → Cora Assistant**. Il secondo è in **Impostazioni → Condivisione dei dati**.
 
 - **Consenti al Cora Assistant di usare i dati salvati della vasca** deve essere attivo perché Cora Assistant ti risponda. Se è spento, Cora ti mostra di nuovo la schermata del consenso prima del prossimo messaggio o della prossima conversazione vocale. La schermata elenca cosa usa Cora Assistant, e **Dove vanno i tuoi dati** indica il fornitore di IA che scrive le risposte. **Accetta e continua** riaccende l'interruttore e va avanti. **Non ora** non invia niente e tiene quello che hai scritto.
 - **Contribuisci con dati anonimi della vasca** è spiegato in [Esportare i tuoi dati ed eliminare l'account](/help/mobile-data-export#contributing-anonymised-data).
@@ -125,7 +125,7 @@ Cora indica l'età delle letture che usa. Se la tua ultima lettura di alcalinit�
 
 ## Memoria
 
-![Impostazioni, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "I due interruttori dei dati, Memoria IA, Dispositivo di risposta e Condividi l'analisi di Cora con i laboratori.")
+![Impostazioni, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "Le impostazioni di Cora Assistant.")
 
 Cora ricorda alcune cose della tua vasca da una conversazione all'altra. Per esempio, che dosi a due componenti, che la vasca dei frag condivide la sump, o che stai cercando di alzare i nutrienti. Non devi spiegare il tuo impianto ogni volta.
 

@@ -57,9 +57,10 @@ Typy kafelków to Wartość, Wskaźnik, Wykres, Stan, Gniazdo, Scena, ReefBeat, 
 
 
 
-## Gniazda i karmienie {#outlets-feed}
 
-**Gniazda i karmienie** w edytorze wybiera, które gniazda i cykle karmienia pojawią się w **Sterowaniu**, szufladzie wysuwanej z dołu panelu. Nie dodaje kafelków. Jeśli nic nie wybierzesz, Sterowanie wymienia wszystkie. Żeby umieścić gniazdo na samej siatce, dodaj kafelek **Gniazdo**. Więcej w [Gniazdach i sterowaniu](/help/max-controls).
+## Karmienie i gniazda {#outlets-feed}
+
+**Karmienie i gniazda** w edytorze wybiera, które gniazda i cykle karmienia Apex pojawią się w szufladzie wysuwanej z dołu panelu. Nie dodaje kafelków. Jeśli nic nie wybierzesz, szuflada wymienia wszystkie. Żeby umieścić gniazdo na samej siatce, dodaj kafelek **Gniazdo**. Więcej w [Gniazdach i sterowaniu](/help/max-controls).
 
 Gdy usuniesz urządzenie z akwarium, jego kafelki same znikają z panelu, w telefonie i na każdym Cora Max tego akwarium. Kafelek, którego urządzenia już nie ma, pokazuje **To urządzenie nie jest już w tym akwarium** i niczego nie otwiera.
 

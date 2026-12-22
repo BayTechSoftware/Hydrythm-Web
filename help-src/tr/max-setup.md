@@ -2,7 +2,7 @@
 title: Cora Max'i kurma
 description: Yeni bir Cora Max'i Bluetooth üzerinden Cora Mobile ile eşleştirin, Wi-Fi'ye bağlayın, akvaryumlarını seçin ve daha sonra başka bir akvaryuma taşıyın.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -25,7 +25,7 @@ Cora Max'i odanın öbür ucundan görebileceğiniz ve onunla konuşabileceğini
 
 ## Ekran ilk olarak ne gösterir {#what-the-screen-shows-first}
 
-Cora Max'i açın. **Telefonunuzdaki Cora uygulamasını açın**, ardından **Cihaz Ekle'ye dokunun.** ve **Cihazlar listesinden bu Cora Max'i seçin.** yazan bir eşleştirme ekranı gösterir. Altında **… olarak keşfedilebilir** ve kısa bir kodla biten adı yazar. Birden fazla cihaz eşleştiriyorsanız telefonunuzda onları bu kod ayırt eder.
+Cora Max'i açın. **Telefonunuzdaki Cora uygulamasını açın**, ardından **Cihaz ekle'ye dokunun.** ve **Cihazlar listesinden bu Cora Max'i seçin.** yazan bir eşleştirme ekranı gösterir. Altında **… olarak keşfedilebilir** ve kısa bir kodla biten adı yazar. Birden fazla cihaz eşleştiriyorsanız telefonunuzda onları bu kod ayırt eder.
 
 ![Telefonunuzu bekleyen Cora Max eşleştirme ekranı](img/max-pairing-screen.webp "Telefonunuzu bekliyor. Alt satır, telefonunuzun listeleyeceği adı gösterir.")
 
@@ -35,9 +35,9 @@ Aynı ekranda diğer üreticilerin ekipmanlarıyla entegrasyonlar hakkında kıs
 
 Geri kalan her şey Cora Mobile'da olur. Bir sayfa, üstünde gösterilen beş adımda size yol gösterir: **Bağlan · Wi-Fi · Kimlik Doğrulama · Akvaryumlar · Tamamlandı**.
 
-1. **Bulun.** **Cihazlar** sekmesini açın, **Cihaz Ekle**'ye, ardından **Cora**'ya dokunun. **Cora'nızı Ekleyin** ekranı ağınızdaki Cora cihazlarını ve Bluetooth üzerinden bulunan yakındaki kurulum cihazlarını listeler. Sizinki henüz orada değilse **Tara**'ya dokunun, sonra Cora Max'inize dokunun.
+1. **Bulun.** **Cihazlar** sekmesini açın, **Cihaz ekle**'ye, ardından **Cora**'ya dokunun. **Cora'nızı Ekleyin** ekranı ağınızdaki Cora cihazlarını ve Bluetooth üzerinden bulunan yakındaki kurulum cihazlarını listeler. Sizinki henüz orada değilse **Tara**'ya dokunun, sonra Cora Max'inize dokunun.
 
-   ![Cora Mobile'da cihaz arayan Cora'nızı Ekleyin ekranı](img/mobile-add-device.webp "Cihaz Ekle, ardından Cora. Cora Mobile Wi-Fi'nizde ve Bluetooth üzerinden arar, altta IP Adresini Elle Girin bulunur.")
+   ![Cora Mobile'da cihaz arayan Cora'nızı Ekleyin ekranı](img/mobile-add-device.webp "Cihaz ekle, ardından Cora. Cora Mobile Wi-Fi'nizde ve Bluetooth üzerinden arar, altta IP Adresini Elle Girin bulunur.")
 
 2. **Bağlan.** Telefonunuz Cora Max'e Bluetooth üzerinden bağlanır ve MAC adresini, yazılım sürümünü, modelini ve donanım revizyonunu gösterir. Doğru cihaz olduğunu kontrol edin, sonra **Devam et**'e dokunun.
 
@@ -52,7 +52,7 @@ Geri kalan her şey Cora Mobile'da olur. Bir sayfa, üstünde gösterilen beş a
 6. **Tamamlandı.** Telefonunuz Cora Max'in kurulduğunu söyler ve bir **Kurtarma PIN'i** gösterir. Akvaryumunuzun panosunu açan düğmeye ya da **Cihazlara Git**'e dokunun. Cora Max **Eşleştirildi**, ardından **Pano açılıyor…** gösterir.
 
 :::warning Kurtarma PIN'ini bir yere yazın
-**Kurtarma PIN'i** altı hanelidir ve o Cora Max'te kurtarmaya girmenin tek yoludur. Kullanmak için ekranın sağ üst köşesinde beş parmağınızı on saniye basılı tutun, sonra PIN'i girin. Kurtarma; Wi-Fi'yi yeniden kurmanıza, yeniden eşleştirmenize, güncelleme kontrol etmenize ya da fabrika ayarlarına sıfırlamanıza olanak verir. PIN'i telefonunuzda **Cihazlar → Cora Max'iniz → Kurtarma PIN'i** altında yeniden bulabilirsiniz, ama Cora Max'in kendisinde asla bulamazsınız.
+**Kurtarma PIN'i** altı hanelidir ve o Cora Max'te kurtarmaya girmenin tek yoludur. Cora Max, fabrika ayarlarına sıfırlamadan ya da yeniden eşleştirmeden önce de bu PIN'i ister. Kullanmak için ekranın sağ üst köşesinde beş parmağınızı on saniye basılı tutun, sonra PIN'i girin. Kurtarma; Wi-Fi'yi yeniden kurmanıza, yeniden eşleştirmenize, güncelleme kontrol etmenize ya da fabrika ayarlarına sıfırlamanıza olanak verir. PIN'i telefonunuzda **Cihazlar → Cora Max'iniz → Kurtarma PIN'i** altında yeniden bulabilirsiniz, ama Cora Max'in kendisinde asla bulamazsınız.
 :::
 
 ### Eşleştirme takılırsa {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ Bu Cora Max, kaldırdığınız akvaryumun sabitlenmiş Birincil Cora Max'iyse o
 
 ## Güncellemeler {#updates}
 
-Cora Max kendini günceller. Yeni bir sürüm arka planda iner ve gece yüklenir. Sürümünüz **Ayarlar → Cora Max Ayarları**'nın en üstünde gösterilir. Ayrıntılar [Güncellemeler ve kurtarma](/help/max-updates) sayfasında.
+Cora Max kendini günceller. Yeni bir sürüm arka planda iner ve gece yüklenir. Sürümünüz **Ayarlar → Bu ekran → Durum** altında gösterilir. Ayrıntılar [Güncellemeler ve kurtarma](/help/max-updates) sayfasında.
 
 ## Başka bir Wi-Fi ağına taşıma {#moving-it-to-a-different-network}
 
-**Ayarlar → Cora Max Ayarları → Wi-Fi** yoluna gidin, yeni ağı seçin ve şifreyi girin. Cora Max eşleşmiş olarak kalır, bu yüzden onu yeniden kurmanız gerekmez.
+**Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Wi-Fi** yoluna gidin, yeni ağı seçin ve şifreyi girin. Cora Max eşleşmiş olarak kalır, bu yüzden onu yeniden kurmanız gerekmez.

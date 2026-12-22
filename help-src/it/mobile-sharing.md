@@ -2,7 +2,7 @@
 title: Condividere la tua vasca
 description: Condividi sui social o con un amico un'immagine delle letture della tua vasca, con la scheda istantanea della vasca.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora può creare un'**istantanea della vasca**: un'unica immagine con i parametr
 
 ## Crearne una {#creating-one}
 
-Tocca l'icona di condivisione nell'intestazione della vasca, sulla dashboard. Puoi anche toccare l'icona della fotocamera in alto in un Report di salute. Si apre **Istantanea della vasca** con l'anteprima della scheda, e non parte nulla finché non scegli dove inviarla.
+Tocca **Condividi istantanea** sotto **Altro per questa vasca → Vasca** sulla dashboard. Puoi anche toccare l'icona della fotocamera in alto in un Report di salute. Si apre **Istantanea della vasca** con l'anteprima della scheda, e non parte nulla finché non scegli dove inviarla.
 
 ![Il pannello dell'istantanea della vasca](img/mobile-sharing.webp "Scegli quali parametri compaiono e la forma della scheda.")
 

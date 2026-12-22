@@ -2,7 +2,7 @@
 title: Più di un dispositivo Cora
 description: Con più di un dispositivo Cora, scegli quale risponde alla tua voce e quale legge ogni vasca, e scopri cosa funziona fuori casa.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Se uno dei due messaggi continua a comparire, controlla che un Cora Max nella va
 
 ## Dove si vede lo stato di ogni dispositivo
 
-Cora Max mostra lo stato di lettura di ogni vasca in **Impostazioni → Impostazioni Cora Max → Stato**. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices).
+Cora Max mostra lo stato di lettura di ogni vasca in **Impostazioni → Questo schermo → Stato**. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices).

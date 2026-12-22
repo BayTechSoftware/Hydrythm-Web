@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Your daily Reef Buddy briefing, what it covers, when it arrives, how to read the scores, and why a briefing might not come.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy is a short daily look at your tank. It comes each morning, tells you what changed, and points out anything that needs your attention before you'd notice it yourself.
 
-You'll see it as a card at the top of your dashboard, and as one notification when there's something worth acting on.
+You'll see it as a line under **Today** on your dashboard, and as one notification when there's something worth acting on.
 
 ![A Reef Buddy briefing](img/mobile-reefbuddy.webp "Stability and Data scores, a summary, then the insights behind them.")
 
@@ -32,13 +32,13 @@ Then comes **Today at a glance**, and below it every finding as one card: an ins
 
 Cora filters insights before they reach you. An insight has to hold up over several readings. One isn't enough. It also has to tell you something a single chart wouldn't already show.
 
-Tap the card on the dashboard, or the daily notification, to open the Reef Buddy page for that tank.
+Tap the line on the dashboard, or the daily notification, to open the Reef Buddy page for that tank.
 
 ## Opening the briefing again {#dismissing-the-card}
 
-Tap **×** to clear today's card from the dashboard. Tomorrow's still comes.
+Tap **×** to clear today's line from the dashboard. Tomorrow's still comes.
 
-To open today's briefing after you've cleared the card, tap the newspaper button at the top of the dashboard. An older briefing opens from its notification.
+To open today's briefing after you've cleared it, tap **Reef Buddy** under **More for this tank → Records**. An older briefing opens from its notification.
 
 ## Updating the briefing with a new test {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Briefings also draw on more than parameter readings. They can use the light sche
 
 ## When it arrives {#when-it-arrives}
 
-Once a day for each tank, at the hour you choose. Set it in **Settings → Briefing time**, next to **Notifications**. The briefing arrives within about 15 minutes of that hour, in your own time zone. If you never choose, it comes at 8:00.
+Once a day for each tank, at the hour you choose. Set it in **Settings → Briefing time**, just below **Notifications**. The briefing arrives within about 15 minutes of that hour, in your own time zone. If you never choose, it comes at 8:00.
 
 Pick an hour after your usual morning test, so today's result is in the briefing.
 
@@ -68,7 +68,7 @@ Each tank your plan covers gets its own briefing, and each one is only about tha
 :::
 
 :::note Cora Max has its own Reef Buddy setting
-Cora Max has a **Reef Buddy** section in its Settings too. Its **Briefing time** is the same setting as on your phone: change it on either one and both follow. The switch for the on-screen briefing belongs to that Cora Max only. Turning it off there doesn't stop the briefing reaching your phone.
+Cora Max has these too. Its **Briefing time**, under **Settings → Alerts and briefing**, is the same setting as on your phone: change it on either one and both follow. The switch for the on-screen briefing, under **Settings → This screen → Sound and voice**, belongs to that Cora Max only. Turning it off there doesn't stop the briefing reaching your phone.
 :::
 
 ## Reading the scores
@@ -87,15 +87,15 @@ A probe that has been silent for more than 24 hours isn't briefed as a current v
 
 Reef Buddy is part of the paid plans. It's also included in the 30-day trial that starts when you create your account.
 
-Each plan covers a set number of tanks: 1 on the trial and on Essential, 5 on Advanced and 20 on Expert. Briefings go to the first tanks in the order set in **Settings → Reorder tanks**. To include a tank that's missing out, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.
+Each plan covers a set number of tanks: 1 on the trial and on Essential, 5 on Advanced and 20 on Expert. Briefings go to the first tanks in the order set in **Settings → Manage tanks → Reorder tanks**. To include a tank that's missing out, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.
 
 After the trial, a free account sees a locked Reef Buddy card with **See plans** where the briefing was, and gets no briefing notification. More in [Plans and subscriptions](/help/mobile-plans).
 
 ## If no briefing came
 
-- **Nothing needed your attention.** Reef Buddy stays quiet on a good day. The card is still on the dashboard.
+- **Nothing needed your attention.** Reef Buddy stays quiet on a good day. The line is still on the dashboard.
 - **Your trial ended.** A free account gets the locked card and no notification.
-- **The tank is past your plan's limit.** Move it up in **Settings → Reorder tanks**.
+- **The tank is past your plan's limit.** Move it up in **Settings → Manage tanks → Reorder tanks**.
 - **Notifications are off.** Check [Notifications](/help/mobile-notifications).
 
 If you turned off **Allow Cora Assistant to use saved tank data**, the briefing still comes, but its summary is a plain fixed text and the AI-written observation is left out. See [Asking Cora](/help/mobile-assistant#consent).

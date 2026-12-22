@@ -2,7 +2,7 @@
 title: Akvaryumunuzu paylaşın
 description: Akvaryum anlık görüntüsü kartıyla akvaryumunuzun ölçümlerini gösteren bir resmi sosyal medyada ya da bir arkadaşınızla paylaşın.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora bir **akvaryum anlık görüntüsü** hazırlayabilir: akvaryumunuzun günc
 
 ## Kartı hazırlama {#creating-one}
 
-Panoda akvaryum başlığındaki paylaş simgesine dokunun. Bir Sağlık Raporunun üstündeki kamera simgesine de dokunabilirsiniz. **Akvaryum Anlık Görüntüsü** kartın önizlemesiyle açılır. Siz nereye gideceğini seçene kadar hiçbir şey gönderilmez.
+Panoda **Bu akvaryum için daha fazlası → Akvaryum** altında **Anlık görüntü paylaş**'a dokunun. Bir Sağlık Raporunun üstündeki kamera simgesine de dokunabilirsiniz. **Akvaryum Anlık Görüntüsü** kartın önizlemesiyle açılır. Siz nereye gideceğini seçene kadar hiçbir şey gönderilmez.
 
 ![Akvaryum anlık görüntüsü sayfası](img/mobile-sharing.webp "Hangi parametrelerin görüneceğini ve kartın biçimini seçin.")
 

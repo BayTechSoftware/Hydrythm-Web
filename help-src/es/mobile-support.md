@@ -2,7 +2,7 @@
 title: Informar de un problema
 description: Informa de un error o envía comentarios desde Cora Mobile, mira qué se envía con ellos, activa los informes de errores o escribe al soporte.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Si estás viendo el acuario de otra persona con un enlace compartido, no puedes 
 
 ## Informes de errores automáticos
 
-**Enviar informes de errores**, en **Ayuda y soporte** debajo de la fila de informes, hace lo mismo sin que tengas que darte cuenta del fallo ni escribir nada. Si Cora Mobile se detiene o una pantalla no carga, envía los detalles técnicos. No incluye datos del acuario, fotos ni datos de la cuenta. Consulta [Ajustes de Cora Mobile](/help/mobile-settings#getting-help).
+**Enviar informes de errores**, en los Ajustes, en **Privacidad y datos**, hace lo mismo sin que tengas que darte cuenta del fallo ni escribir nada. Si Cora Mobile se detiene o una pantalla no carga, envía los detalles técnicos. No incluye datos del acuario, fotos ni datos de la cuenta. Consulta [Ajustes de Cora Mobile](/help/mobile-settings#your-data-and-privacy).
 
 ## Escribir al soporte
 

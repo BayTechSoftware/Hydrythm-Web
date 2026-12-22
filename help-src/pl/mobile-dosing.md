@@ -2,20 +2,20 @@
 title: Produkty dozujące i kalkulator dawek
 description: Sprawdź stężenie swoich produktów do alkaliczności, wapnia i magnezu, dodaj własne i użyj kalkulatora dawek, żeby policzyć, ile dodać.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora policzy dawki tylko wtedy, gdy wie, jak mocne są Twoje produkty. Ta strona opisuje listę produktów i korzystający z niej kalkulator dawek.
 
-Przejdź do **Ustawienia → Produkty dozujące**.
+Przejdź do zakładki **Wiedza**, a potem do **Biblioteka suplementów**.
 
-![Produkty dozujące](img/mobile-dosing.webp "Każdy produkt ma stężenie, z którego Cora liczy dawki i zużycie.")
+![Biblioteka suplementów](img/mobile-dosing.webp "Każdy produkt ma stężenie, z którego Cora liczy dawki i zużycie.")
 
 ## Biblioteka produktów {#the-product-library}
 
-Ekran **Produkty dozujące** ma już na liście popularne produkty, pogrupowane w **Alkaliczność (dKH)**, **Wapń (ppm)** i **Magnez (ppm)**. Znajdź swój i dotknij go, żeby sprawdzić stężenie.
+**Biblioteka suplementów** ma już na liście popularne produkty, pogrupowane w **Alkaliczność (dKH)**, **Wapń (ppm)** i **Magnez (ppm)**. Znajdź swój i dotknij go, żeby sprawdzić stężenie.
 
 Każde stężenie mówi, o ile 1 ml (albo 1 g produktu sypkiego) podnosi parametr w określonej objętości wody. To ta liczba zamienia „5 ml” w „+0,2 dKH w Twoim akwarium”. Na górze przełączasz między **na 100 l** a **na 100 gal**.
 
@@ -30,6 +30,8 @@ Stężenie jest prawie zawsze na etykiecie, na przykład „1 ml na 100 litrów 
 :::warning Wpisz stężenie podane przez producenta
 Jeśli stężenie jest złe, każda dawka, którą Cora policzy dla tego produktu, będzie błędna w tej samej proporcji. Jeśli nie możesz znaleźć tej liczby, nie dodawaj produktu. Nie zgaduj.
 :::
+
+Żeby poprosić o dodanie produktu dla wszystkich, dotknij **Brakuje produktu? Zaproponuj go** na końcu listy. Wpisz **Marka**, a jeśli chodzi o jeden produkt, także **Produkt**, i dotknij **Wyślij**. Najpierw sprawdzamy stronę producenta, więc produkt nie pojawi się od razu.
 
 Produkty do azotanów i fosforanów pochodzą z własnej listy Cory w kalkulatorze. Nie możesz dodać ich tutaj.
 

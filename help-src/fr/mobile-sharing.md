@@ -2,7 +2,7 @@
 title: Partager votre aquarium
 description: Partagez une image des mesures de votre aquarium sur les réseaux sociaux ou avec un ami grâce à une carte d’instantané.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora peut créer un **instantané de l’aquarium** : une seule image des param
 
 ## En créer un {#creating-one}
 
-Touchez l’icône de partage dans l’en-tête de l’aquarium, sur le tableau de bord. Vous pouvez aussi toucher l’icône d’appareil photo en haut d’un rapport de santé. **Instantané de l’aquarium** s’ouvre avec un aperçu de la carte, et rien n’est envoyé tant que vous n’avez pas choisi la destination.
+Touchez **Partager un aperçu** sous **Plus pour cet aquarium → Aquarium** sur le tableau de bord. Vous pouvez aussi toucher l’icône d’appareil photo en haut d’un rapport de santé. **Instantané de l’aquarium** s’ouvre avec un aperçu de la carte, et rien n’est envoyé tant que vous n’avez pas choisi la destination.
 
 ![La feuille d’instantané de l’aquarium](img/mobile-sharing.webp "Choisissez les mesures qui apparaissent, et la forme de la carte.")
 

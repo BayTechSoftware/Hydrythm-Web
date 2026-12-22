@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -205,9 +205,9 @@
 <h2 id="lab-and-icp-emails">E-mails labo et ICP</h2>
 <p>Les laboratoires et les résultats ICP envoyés par e-mail retrouvent votre compte par l’adresse e-mail. Si votre laboratoire connaît une autre adresse que celle avec laquelle vous vous connectez, ou si vous vous êtes connecté avec une adresse Apple masquée, ajoutez-la sous <strong>Paramètres → carte de votre compte → E-mails labo et ICP</strong>. Touchez <strong>Ajouter un e-mail de labo</strong>, puis <strong>Envoyer le code</strong>, saisissez le code à 6 chiffres reçu par e-mail et touchez <strong>Vérifier</strong>. Vous pouvez en ajouter jusqu’à 3. Les étapes sont dans <a href="/fr/help/mobile-icp-health">Rapports ICP et de santé</a>.</p>
 <h2 id="signing-out">Se déconnecter</h2>
-<p><strong>Paramètres → Votre compte → Se déconnecter</strong> déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. <a href="/fr/help/mobile-data-export">Vos données</a> explique la différence entre se déconnecter et supprimer votre compte.</p>
+<p><strong>Paramètres → la carte de votre compte → Se déconnecter</strong> déconnecte cet appareil. Rien n’est supprimé, et quand vous vous reconnectez, vos aquariums, vos mesures et vos appareils sont tous là. <a href="/fr/help/mobile-data-export">Vos données</a> explique la différence entre se déconnecter et supprimer votre compte.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-tanks"><span>Précédent</span><b>Gérer vos aquariums</b></a><a class="pn-n" href="/fr/help/mobile-dashboard"><span>Suivant</span><b>Lire votre tableau de bord</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

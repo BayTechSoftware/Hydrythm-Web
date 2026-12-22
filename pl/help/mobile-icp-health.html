@@ -109,7 +109,7 @@
 <li><a href="/pl/help/mobile-dosing">Produkty dozujące i kalkulator dawek</a></li>
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
-<li><a href="/pl/help/mobile-activity">Aktywność i oś czasu</a></li>
+<li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Inteligencja</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
 <li><a href="/pl/help/max-records">Dziennik, obsada i konserwacja</a></li>
-<li><a href="/pl/help/max-activity">Aktywność na Cora Max</a></li>
+<li><a href="/pl/help/max-activity">Dziennik aktywności na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -198,7 +198,7 @@
 <p>Gdy laboratorium po raz pierwszy wysyła Ci wynik, Cora prosi o zatwierdzenie, zanim go gdziekolwiek doda, nawet jeśli masz tylko jedno akwarium. Zobaczysz, kto go wysłał, i możesz zaznaczyć <strong>Ufaj temu laboratorium</strong>, żeby następnym razem pominąć tę kontrolę dla wyników od niego.</p>
 <p>Dotknij <strong>Zatwierdź</strong>, żeby dodać wynik, albo <strong>Odrzuć</strong>, żeby go usunąć bez dodawania do żadnego akwarium.</p>
 <h3 id="trusted-labs">Zaufane laboratoria i co widzą laboratoria</h3>
-<p><strong>Ustawienia → Cora Assistant → Zaufane laboratoria</strong> wymienia każde laboratorium, któremu zaufano. Lista pojawia się, gdy zaufasz co najmniej jednemu. <strong>Odwołaj</strong> usuwa laboratorium, więc jego kolejny wynik znów wymaga zatwierdzenia.</p>
+<p><strong>Ustawienia → Udostępnianie danych → Zaufane laboratoria</strong> wymienia każde laboratorium, któremu zaufano. Lista pojawia się, gdy zaufasz co najmniej jednemu. <strong>Odwołaj</strong> usuwa laboratorium, więc jego kolejny wynik znów wymaga zatwierdzenia.</p>
 <p><strong>Udostępniaj laboratoriom analizę Cora</strong>, na tym samym ekranie, decyduje, co widzi laboratorium po wysłaniu Ci wyniku. Gdy jest włączone, widzi oceny i pisemną analizę Cory. Gdy jest wyłączone, widzi tylko, że wynik dotarł. Jest wyłączone, dopóki tego nie włączysz. Ten sam przełącznik jest też na raporcie przysłanym przez laboratorium.</p>
 <p>Jeśli coś tu nie działa, zobacz <a href="/pl/help/troubleshooting">Rozwiązywanie problemów</a>.</p>
 <h2 id="co-dostajesz">Co dostajesz</h2>
@@ -230,9 +230,9 @@
 <p>Niezależnie od limitu planu Cora przyjmuje do 10 przesłanych ICP dziennie. Przesłanie odrzucone z tego powodu nie zużywa analiz ICP z planu. Cora Mobile pokazuje jednak tylko ogólny błąd przesyłania, więc jeśli przesyłanie zacznie zawodzić po wielu próbach w jednym dniu, spróbuj jutro.</p>
 <h2 id="gdzie-sa-raporty">Gdzie są raporty</h2>
 <p>Ekran Inteligencja trzyma oba rodzaje osobno. Wyniki z laboratorium są w <strong>RAPORTY ICP</strong>, a wygenerowane przeglądy w <strong>RAPORTY ZDROWIA</strong>. Każda lista pokazuje najnowsze na górze, z oceną. Dotknij raportu, żeby otworzyć go ponownie w całości.</p>
-<p>Dotrzesz do nich też z <strong>Ustawień</strong>: otwórz akwarium, a potem <strong>Raporty ICP</strong> albo <strong>Raporty zdrowia</strong>.</p>
+<p>Obie listy są w zakładce <strong>Inteligencja</strong>. Wybierz akwarium na górze.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-assistant"><span>Poprzedni</span><b>Pytania do Cory</b></a><a class="pn-n" href="/pl/help/mobile-journeys"><span>Następny</span><b>Ścieżki z przewodnikiem</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.423 i Cora Mobile 1.4.74. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

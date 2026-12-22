@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#mapping">Una sola lista de dispositivos</a></li><li><a href="#shows-as">Elegir como qué se muestra una lectura</a></li><li><a href="#tests-and-lab-results">Pruebas y resultados de laboratorio</a></li><li><a href="#multiple-probes">Varias sondas para un mismo parámetro</a></li><li><a href="#recording-probe-care">Registrar el cuidado de las sondas</a></li></ul></nav>
 <p>Usa <strong>Asignación de parámetros</strong> para decirle a Cora con qué parámetro se muestra cada lectura y, cuando dos dispositivos informan de lo mismo, en cuál confiar. Ve a <strong>Ajustes</strong>, abre el acuario y toca <strong>Asignación de parámetros</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Los ajustes del acuario en Cora Mobile, con Asignación de parámetros y Socios conectados"><img src="/help/img/mobile-tank-settings.webp" alt="Los ajustes del acuario en Cora Mobile, con Asignación de parámetros y Socios conectados" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Ajustes y después tu acuario: Asignación de parámetros es la segunda fila.</figcaption></figure>
-<p>Está entre <strong>Editar acuario</strong> y <strong>Umbrales de alerta</strong>. El lápiz de la parte superior del panel abre <strong>Editar acuario</strong>, que no la tiene. También puedes llegar desde las páginas de dispositivo de Neptune™ Apex.</p>
+<p>Está entre <strong>Editar acuario</strong> y <strong>Umbrales de alerta</strong>. <strong>Editar acuario</strong>, en el menú del acuario del panel, no la tiene. También puedes llegar desde la página de dispositivo de Neptune™ Apex.</p>
 <p>La pantalla es una sola lista de dispositivos, con un campo de búsqueda (<strong>Buscar parámetros</strong>) encima. La búsqueda mira los nombres de parámetros, los nombres de lecturas, los dispositivos y las marcas. El mismo campo de búsqueda está en todos los selectores de parámetros.</p>
 <h2 id="mapping">Una sola lista de dispositivos</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Asignación de parámetros en Cora Mobile, con un dispositivo abierto"><img src="/help/img/mobile-probe-mapping.webp" alt="Asignación de parámetros en Cora Mobile, con un dispositivo abierto" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Una sola lista de dispositivos. Abre un dispositivo para ver sus lecturas y como qué se muestra cada una.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>La vista del parámetro muestra entonces cuánto hace que se calibró esa sonda. El cuidado de las sondas también funciona bien como <a href="/es/help/mobile-maintenance">tarea de mantenimiento</a> periódica.</p>
 <aside class="cal cal-note"><p class="cal-t">Las fechas de calibración explican las diferencias</p><p>Cuando una sonda y un kit de pruebas no coinciden, mira cuándo calibraste la sonda por última vez. Casi siempre esa es la respuesta.</p></aside>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-schedules"><span>Anterior</span><b>Programar equipos</b></a><a class="pn-n" href="/es/help/mobile-consumables"><span>Siguiente</span><b>Consumibles y alertas de reposición</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

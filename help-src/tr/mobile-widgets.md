@@ -1,8 +1,8 @@
 ---
 title: Widget rehberi
-description: Cora Mobile panosundaki her widget türü, değer, gösterge, grafik, durum ve prizden cihaz kutucuklarına kadar, ve her birini ne zaman kullanacağınız.
+description: Cora Mobile panosundaki her widget: sayı stilleri, gösterge ve grafikten birleşik, dozaj, priz ve cihaz kutucuklarına.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 9
 group: Your dashboard
 ---
@@ -17,47 +17,53 @@ Widget'ları [pano düzenleyicisinde](/help/mobile-dashboard-editing) ekler ve y
 
 | Tür | Ne gösterir |
 |---|---|
-| **Değer** | Güncel ölçüm, birimi, yaşı ve kaynağı |
-| **Gösterge** | Üzerinde aralığınızın işaretli olduğu bir yay ve değerde duran bir düğme |
-| **Grafik** | Seçtiğiniz zaman aralığındaki eğilim |
-| **Durum** | Renkli bir noktayla birlikte düz yazı olarak ölçüm |
+| **Temel**, **Aralık**, **Eğilim**, **Değişim**, **Ayrıntılı** | Sayı olarak tek bir ölçüm, beş stilde |
+| **Gösterge** | Bir ölçek üzerinde ölçüm |
+| **Grafik** | Seçtiğiniz bir zaman aralığında eğilim |
+| **Durum** | Düz yazı olarak ölçüm |
+| **Birleşik** | Tek kutucukta birkaç ölçüm |
+| **Dozaj** | Dozaj kafalarınız tek kutucukta |
 | **Priz** | Üç konumlu bir kontrol: Otomatik, Kapalı, Açık |
 | **ReefBeat** | Kendi özetiyle tek bir Red Sea ünitesi |
 | **Apex modülü** | Trident ya da DŌS gibi takılı tek bir Apex modülü |
 | **Jecod** | Modu ve yoğunluğuyla tek bir Jecod pompası |
 
-Priz'den sonraki her şey bir **cihaz** kutucuğudur. Her biri bir parametreye değil bir ekipmana aittir ve o ünite ne bildiriyorsa onu gösterir. Cora Max'te ayrıca Cora Max'te eklediğiniz bir **Sahne** kutucuğu vardır. [Cora Max panosunu düzenleme](/help/max-dashboard-editing) sayfasına bakın.
+**Priz**'den sonra listelenen kutucuklar **cihaz** kutucuklarıdır. Her biri bir parametreye değil bir ekipmana aittir ve o ünite ne bildiriyorsa onu gösterir. Cora Max'te ayrıca Cora Max'te eklediğiniz bir **Sahne** kutucuğu vardır. [Cora Max panosunu düzenleme](/help/max-dashboard-editing) sayfasına bakın.
 
 
 ## Boyut {#sizing}
 
-**Genişlik** ve **Yükseklik** her biri **1×** ya da **2×** olabilir, yani bir widget bir ya da iki hücre genişliğinde ve bir ya da iki hücre yüksekliğindedir. Grafik hiçbir zaman tek hücre genişliğinde olmaz. Üç sütunlu bir panoda iki hücre genişliğindeki bir gösterge satırın üçte ikisini kaplar. Bu genellikle en önemli parametreniz için iyi bir biçimdir.
+**Genişlik** ve **Yükseklik** her biri **1×** ya da **2×** olabilir, yani bir widget bir ya da iki hücre genişliğinde ve bir ya da iki hücre yüksekliğindedir. **Birleşik** ve **Dozaj** kutucukları pano kadar geniş olabilir. Grafik ve birleşik kutucuklar en az iki hücre genişliğindedir.
 
 ## Parametre widget'ı neler gösterir {#what-a-parameter-widget-shows}
 
-Değer, Gösterge, Grafik ve Durum widget'larının hepsi ölçülen bir parametreyi gösterir ve her zaman üç şey gösterirler. Priz ve cihaz kutucukları kendi durumlarını gösterir, çünkü arkalarında tek bir ölçüm yoktur.
+Bir parametre kutucuğu parametrenin adını ve son değeri gösterir. Aralıktaki bir ölçümde uyarı yoktur. Bakılması gereken bir ölçüm kutucuğu turuncuya ya da kırmızıya çevirir ve **Sınıra yakın** ya da **Hedefin üstünde** gibi nedenini yazar. [Renkler](/help/mobile-dashboard#colours) bölümüne bakın.
 
-- Büyük yazıyla **değer**
-- **Yaş** (`şimdi`, `1 sa`, `2 g`): kaynağın değeri en son ne kadar önce doğruladığı. Bir prob için bu, cihazının en son ne zaman bağlandığıdır, bu yüzden sabit bir ölçüm taze kalır. Bir test kiti ya da ICP sonucu için testi yaptığınız zamandır. Ayrıntılar [Panonuzu okuma](/help/mobile-dashboard#how-to-read-a-parameter-widget) sayfasında.
-- **Kaynak**: sayının nereden geldiğini söyleyen küçük bir rozet
+Ölçüm 15 dakikadan eski olunca kutucuk `1 sa` ya da `2 g` gibi yaşını da gösterir. Ayrıntılar [Panonuzu okuma](/help/mobile-dashboard#how-to-read-a-parameter-widget) sayfasında.
 
 Bir parametre widget'ının kendine ait aralık ya da kaynak ayarı yoktur. Aralık akvaryumun uyarı eşiklerinden (panoda widget'a uzun basın), kaynak da [Parametre Eşlemesi](/help/mobile-probes)'nden gelir. Tüm geçmişini, onu bildiren her kaynağı ve uyarı bandınızı görmek için panoda widget'a dokunun.
 
-## Değer {#value}
+## Sayı kutucukları {#value}
 
-Düz sayıdır. Güncel ölçümü, birimini, ne kadar eski olduğunu ve nereden geldiğini gösterir.
+Sayı kutucuğu ölçümü büyük yazıyla gösterir. Bir stil seçin:
 
-Eğiliminden çok sayısına baktığınız parametreler için kullanın, kalsiyum, magnezyum ya da nitrat gibi.
+| Stil | Sayıya ne ekler |
+|---|---|
+| **Temel** | Hiçbir şey. Yalnızca değer ve varsa uyarı |
+| **Aralık** | Değerin hedefinize göre nerede durduğunu gösteren bir çubuk |
+| **Eğilim** | Ne kadar değiştiği ve küçük bir grafik |
+| **Değişim** | Büyük yazıyla değişim ve hangi değerden geldiği |
+| **Ayrıntılı** | En düşük, en yüksek, ortalama ve hedefi gösteren daha büyük bir grafik |
+
+Test kiti ve laboratuvar sonuçları bir önceki testle karşılaştırılır. Problar ve otomatik test cihazları 24 saat öncesiyle karşılaştırılır.
+
+Küçük bir kutucuk daha az şey gösterir. **Ayrıntılı** için iki hücre genişliğinde ve iki hücre yüksekliğinde bir kutucuk gerekir, yer yoksa **Eğilim** olarak görünür. Aralık yoksa **Aralık** da **Eğilim** olarak görünür. 4 sütunlu pano gibi dar bir kutucukta yalnızca adı, değeri ve birimi görebilirsiniz.
 
 ## Gösterge {#gauge}
 
-Gösterge, üzerinde uyarı aralığınızın işaretli olduğu bir yay ve güncel değerde duran bir düğmedir. Düğmenin rengi nerede olduğunuzu söyler: aralığın içinde, kayıyor ya da dışında.
+Gösterge, değerin bir ölçekte nerede durduğunu gösterir. Büyük bir kutucuk ortasında değer olan bir yay çizer. Küçük bir kutucuk değeri, altında ince bir çubukla gösterir. Değer o sınıra yaklaştığında ya da geçtiğinde ölçeğin ucunda kırmızı işaretler görünür. Aralık yoksa işaret de yoktur.
 
 Aktif olarak yönettiğiniz parametreler için kullanın, alkalinite, pH, tuzluluk ya da sıcaklık gibi.
-
-:::note Göstergeleri en az iki sütun genişliğinde yapın
-Tek sütunda yay hızlıca okunamayacak kadar küçüktür. Yeriniz darsa bir **Değer** widget'ı kullanın.
-:::
 
 ## Grafik {#graph}
 
@@ -75,11 +81,34 @@ pH günlük bir döngüyle iner çıkar, bu yüzden 24 saat size deseni gösteri
 
 ## Durum {#status}
 
-Ölçümü aralıkta, kayıyor ya da dışında olduğunu gösteren renkli bir noktayla birlikte düz yazı olarak gösterir. İşe yarar bir gösterge aralığı olmayan bir parametre için kullanın.
+Ölçümü düz yazı olarak gösterir. Bakmak gerektiğinde **Sınıra yakın** ya da **Hedef dışı** yazar. İşe yarar bir gösterge aralığı olmayan bir parametre için kullanın.
+
+## Birleşik {#combined}
+
+Birkaç ölçüm için tek kutucuk. Geçmişini açmak için bir ölçüme dokunun.
+
+- **Su kimyası**: alkalinite, kalsiyum ve magnezyum.
+- **Besinler**: nitrat ve fosfat.
+- **Sıcaklık**: son 24 saat, grafiğin altında ısıtıcınızın, soğutucunuzun ya da fanınızın ne zaman açık olduğunu gösteren bir satırla. Kutucuğun ayarlarında **Isıtma ve soğutma** altından her prizin doğru adlandırıldığını kontrol edin.
+- **pH ve oda CO₂**: ikisi tek grafikte. Akvaryum oda CO₂'sini ölçüyorsa sunulur.
+
+## Dozaj {#dosing-tile}
+
+Akvaryumdaki Apex DŌS, ReefDose ya da Jecod dozaj pompalarınızın kafaları için tek kutucuk.
+
+- Dolu çubuk, pompanın verdiğini bildirdiği miktardır.
+- Siyah işaret, programın şu an nerede olması gerektiğini gösterir.
+- Kesik çizgili boş çubuk, dozaj pompasının teslimatı bildirmediği anlamına gelir. Planlanan bir doz hiçbir zaman verilmiş gibi gösterilmez.
+
+Mavi programda, turuncu azalıyor demektir. Kırmızı ise kaçırılan bir doz, boş bir kap ya da bir arızadır. Kutucuk nedenini yazar. Dozaj pompası bildiriyorsa bir sonraki dozu ve kalan miktarı da gösterir.
+
+Kutucuk yalnızca dozaj pompasının bildirdiğini gösterir. Sıvının akvaryuma gerçekten ulaşıp ulaşmadığını bilemez, bu yüzden kaplarınızı kontrol edin ve suyunuzu her zamanki gibi test edin.
+
+Kutucuğun ayarlarında kafaları sıralayabilir ve bazılarını gizleyebilirsiniz.
 
 ## Priz {#outlet}
 
-Bir Apex prizi için üç konumlu bir anahtardır: **Otomatik**, **Kapalı** ve **Açık**. Hangi prizi kontrol edeceğini siz seçersiniz.
+Bir priz için, örneğin bir Apex prizi için, üç konumlu bir anahtardır: **Otomatik**, **Kapalı** ve **Açık**. Hangi prizi kontrol edeceğini siz seçersiniz.
 
 - **Otomatik**, prizi normalde onu yöneten şeye geri verir. Bu bir zamanlama, bir kural ya da bağlı olduğu kontrolör olabilir.
 - **Kapalı** ve **Açık** elle yapılan geçersiz kılmalardır. Siz geri değiştirene kadar öyle kalırlar.

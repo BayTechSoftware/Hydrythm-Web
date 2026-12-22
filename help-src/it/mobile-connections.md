@@ -2,7 +2,7 @@
 title: Collegare la tua attrezzatura
 description: Come collegare a Cora un'unità Neptune Apex, Red Sea ReefBeat, Jecod o AquaWiz, usarla senza Cora Max e risolvere una connessione che si interrompe.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 12
 group: Equipment
 ---
@@ -58,6 +58,7 @@ Un'unità Red Sea serve una sola vasca. Sceglierne una diversa la sposta lì.
 
 Ogni unità ha la sua pagina dispositivo, e le sue letture diventano fonti. ReefDose riporta le sue teste e i contenitori, ReefATO+ il serbatoio e i rabbocchi, ReefMat i giorni che gli restano e ReefRun lo stato della pompa. Cosa ti permette di fare ogni pagina è spiegato in [Controllare la tua attrezzatura](/help/mobile-device-control#red-sea).
 
+
 ## Jecod / Jebao {#jecod}
 
 Cora si collega alle pompe Jecod e può leggerle e comandarle. Aggiungine una da **Dispositivi → Aggiungi dispositivo → Jecod**. Una pompa Jecod arriva a Cora in uno di due modi, e questo decide cosa puoi farci.
@@ -92,7 +93,7 @@ Accedi una sola volta, così Cora trova i tuoi controller. Dopo, Cora conserva s
 
 Ottieni l'alcalinità come fonte, e anche il pH se la tua unità lo riporta e **Leggi anche il pH** è attivo. La prima lettura arriva appena colleghi, insieme alle ultime 6 ore di storico. Dopo, il servizio Cora di AquaWiz invia una lettura ogni 12 ore, che è il limite di AquaWiz, quindi una lettura da lì può avere anche mezza giornata. Un Cora Max nella vasca può anche leggere il controller da solo ogni ora, quando riesce a raggiungerlo. Apri la pagina del dispositivo per vedere quando è stata misurata ogni lettura e da dove viene, e tocca **Leggi ora** per averne una fresca (al massimo una ogni 15 minuti). Cosa mostra la scheda AquaWiz, e i suoi avvisi, sono in [Controllare la tua attrezzatura](/help/mobile-device-control#aquawiz).
 
-Per spostare il controller in un'altra vasca, apri la sua pagina in **Dispositivi** e tocca **Modifica** sotto **Vasche**. Non devi accedere di nuovo ad AquaWiz.
+Per spostare il controller in un'altra vasca, apri la sua pagina in **Dispositivi** , tocca **Impostazioni** nel menu a tre puntini, poi **Modifica** sotto **Vasche**. Non devi accedere di nuovo ad AquaWiz.
 
 :::note Cora conserva solo il tuo nome utente
 Cora usa la tua password una sola volta, mentre colleghi, e non la memorizza. Cambiare la password AquaWiz non scollega Cora. Scollegare ferma la lettura del controller e fa dimenticare a Cora il tuo nome utente; non ti disconnette dall'app AquaWiz. Le letture esistenti restano.
@@ -117,7 +118,7 @@ Cora conserva tutto lo storico orario del tuo controller. Quando colleghi, recup
 
 ## Registrare a mano {#logging-by-hand}
 
-Alcuni parametri arrivano da un test, non dall'attrezzatura. Per inserire un risultato, scorri in fondo alla dashboard e tocca **Registra parametri**.
+Alcuni parametri arrivano da un test, non dall'attrezzatura. Per inserire un risultato, tocca **Registra test**, sotto il nome della vasca sulla dashboard.
 
 Le letture che registri a mano contano come tutte le altre. Compaiono sui widget con la loro fonte e la loro età, e alimentano Reef Buddy. Cora le usa anche per controllare le tue sonde quando ti dice che due fonti non concordano.
 

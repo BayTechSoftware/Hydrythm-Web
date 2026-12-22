@@ -2,7 +2,7 @@
 title: Giriş yapma ve hesap kurtarma
 description: Giriş yapamıyor musunuz? Unuttuğunuz şifreyi sıfırlayın, e-posta adresinizi doğrulayın ya da düzeltin, adınızı değiştirin ve Cora Mobile'dan çıkış yapın.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ Laboratuvarlar ve e-postayla gelen ICP sonuçları hesabınızı e-posta adresiy
 
 ## Çıkış yapma {#signing-out}
 
-**Ayarlar → hesabınız → Çıkış Yap** bu cihazdan çıkış yapar. Hiçbir şey silinmez ve yeniden giriş yaptığınızda akvaryumlarınız, ölçümleriniz ve cihazlarınız yerli yerindedir. Çıkış yapmanın hesabınızı silmekten farkı [Verileriniz](/help/mobile-data-export) sayfasında anlatılır.
+**Ayarlar → hesap kartınız → Çıkış Yap** bu cihazdan çıkış yapar. Hiçbir şey silinmez ve yeniden giriş yaptığınızda akvaryumlarınız, ölçümleriniz ve cihazlarınız yerli yerindedir. Çıkış yapmanın hesabınızı silmekten farkı [Verileriniz](/help/mobile-data-export) sayfasında anlatılır.

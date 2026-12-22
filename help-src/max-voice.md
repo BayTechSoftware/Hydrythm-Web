@@ -2,7 +2,7 @@
 title: Talking to Cora
 description: Use voice and "Hey Cora" on Cora Max, what it can and can't do by voice, AI data sharing and your monthly allowance, and what to do when Cora doesn't answer.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 14
 group: Intelligence
 twin: mobile-assistant
@@ -25,9 +25,9 @@ Or tap the **Cora Assistant** icon in the top bar. Cora starts listening right a
 
 ## Sound and wake word settings {#sound-and-wake-word-settings}
 
-![Alert sound, Spoken alerts and Wake word switches in Cora Max Settings, with the Reef Buddy briefing switch below](img/max-voice.webp "Alert sound, Spoken alerts and Wake word, with Reef Buddy below them.")
+![Alert sound, Spoken alerts and Wake word switches on Cora Max, with the Reef Buddy briefing switch below](img/max-voice.webp "Alert sound, Spoken alerts and Wake word, with Reef Buddy below them.")
 
-These are in **Settings → Cora Max Settings → SOUND & VOICE**, and apply to this screen only.
+These are in **Settings → This screen → Sound and voice**, and apply to this screen only.
 
 - **Wake word** turns background listening on or off. With it off, tapping the **Cora Assistant** icon still works, so use this if you'd rather the screen wasn't listening all the time.
 - **Speaker** picks where sound comes out: **Internal**, **3.5 mm** or **BT** (Bluetooth). For voice, the internal speaker is the weakest of the three. **BT** opens **Pair a Bluetooth speaker**, where you put your speaker in pairing mode and pick it from the list.
@@ -39,6 +39,8 @@ If you have more than one Cora Max at home, only one of them answers the wake ph
 Change it in **Settings → Cora Assistant** on any Cora Max, or in Cora Mobile. It applies to your whole household.
 
 Only the **Answering device** listens for "Hey Cora". Your other Cora Max screens don't listen while it's online. If it goes offline, or hasn't been seen for more than 15 minutes, another Cora Max starts listening in its place, and stops again once it's back. The switch takes about a minute, so if nobody answers "Hey Cora" right after one, say it again or tap the **Cora Assistant** icon.
+
+If the Answering device is online but stops listening, no other screen takes over. You get an alert after 15 minutes. Restart that Cora Max or choose another one. More in [Alerts and thresholds](/help/mobile-alerts#not-listening).
 
 ## What you can ask
 
@@ -88,7 +90,7 @@ Before anything reaches your equipment, Cora checks with you. It tells you exact
 
 If what you said could mean more than one thing (you have two heaters and said "the heater"), Cora asks which one instead of guessing.
 
-Anything Cora does to equipment shows on screen with its result, and is logged in [Activity](/help/max-activity).
+Anything Cora does to equipment shows on screen with its result, and is logged in the [Activity Log](/help/max-activity).
 
 :::warning Confirming is your call
 The confirmation is there so nothing catches you by surprise. Read or listen to it before you agree, especially for anything that switches off life support or doses.
@@ -114,11 +116,11 @@ While [Child lock](/help/max-settings#child-lock) has locked the screen, Cora st
 
 ## If it mishears
 
-Reef words are hard, and equipment names are harder. If Cora keeps mishearing a device, give it a more distinct name. Go to **Settings → Devices**, tap the pencil next to the device (or **Rename** on its page), and type a short, everyday name. The new name shows on your phone too.
+Reef words are hard, and equipment names are harder. If Cora keeps mishearing a device, give it a more distinct name. Go to **Settings → Devices**, tap the device, then **Rename** (on its own page it is in the three-dot menu), and type a short, everyday name. The new name shows on your phone too.
 
 ## If Cora doesn't respond
 
-- Check that **Wake word** is on (**Settings → Cora Max Settings → SOUND & VOICE**), that this Cora Max is your **Answering device** (see above), and that its volume is up.
+- Check that **Wake word** is on (**Settings → This screen → Sound and voice**), that this Cora Max is your **Answering device** (see above), and that its volume is up.
 - A noisy sump or a filter right next to Cora Max can stop it hearing the wake phrase. Move it, or speak a bit closer.
 
 If Cora Max shows a message instead of listening:

@@ -2,7 +2,7 @@
 title: Controlling equipment from Cora Max
 description: Device pages on Cora Max for Neptune Apex, Trident and DŌS, Red Sea ReefBeat, Jecod and AquaWiz, by brand.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ This page covers what you can see and do on each device's page on Cora Max, bran
 ![An Apex page on Cora Max with its feed buttons and outlets](img/max-device-control.webp "Feed A to D and Cancel, then the outlets, laid out for a wall screen.")
 
 :::warning These controls act on live equipment
-There's no preview and no undo. A command goes out the moment you tap, but sending it doesn't mean it's done. It comes back **Confirmed**, **Unconfirmed**, **Refused** or **No change**, and you can see which in [Activity](/help/max-activity).
+There's no preview and no undo. A command goes out the moment you tap, but sending it doesn't mean it's done. It comes back **Confirmed**, **Unconfirmed**, **Refused** or **No change**, and you can see which in the [Activity Log](/help/max-activity).
 :::
 
 You add equipment on Cora Max (**Add device** in **Settings → Devices**) or on your phone. Moving it to another tank and removing it are done on your phone. Cora Max shows it once your account has it. See [Adding and removing devices](/help/max-devices#adding-and-removing-devices) and [Connecting your equipment](/help/mobile-connections).
@@ -29,7 +29,11 @@ You add equipment on Cora Max (**Add device** in **Settings → Devices**) or on
 | **Jecod** | Pump mode and intensity, and its schedule |
 | **AquaWiz** | Its readings and pump, **Read now**, and the switch **Also read its pH** |
 
-Most device pages have a pencil to rename the device. The new name shows on your phone too. More in [Devices and device health](/help/max-devices).
+Most device pages have a three-dot menu at the top right with **Rename**, **Alerts**, **Settings**, **Move to another tank** and **Remove**, showing only what the device supports. The Apex page has none. For lights, pick one light or group before **Rename**. A new name shows on your phone too. More in [Devices and device health](/help/max-devices).
+
+## When the internet is down {#internet-down}
+
+This Cora Max switches some equipment straight over your home network, for example your Neptune Apex outlets on the Cora Max at the tank. A tap there can still work while your internet is down. Commands from your phone, scenes, automations and commands from a second Cora Max go through Cora Cloud, so they need the internet.
 
 ## Running now {#running-now}
 
@@ -39,7 +43,7 @@ While something is running, a **Running now** pill sits in the header: a feed mo
 
 The Apex page lists your probes and outlets, with your feed cycles at the top. Each outlet switches between **Auto**, **Off** and **On**, and padlocked outlets ask you to confirm. How the three states and feed mode work is in [Outlets and controls](/help/max-controls).
 
-You can also reach outlets from the **Outlets & Feed** drawer at the bottom of the dashboard. It lists the outlets turned on for this dashboard (or all of them, if you haven't picked any).
+You can also reach outlets from the **Feed and outlets** panel, which you swipe up from the bottom of the dashboard. It lists the outlets turned on for this dashboard (or all of them, if you haven't picked any).
 
 A large Apex with several modules shows all of its outlets and probes. DŌS heads never show up in the outlet list, so you can't switch one on there and leave it running. Dose from the head's own page.
 
@@ -49,7 +53,7 @@ If a different Neptune Apex answers at your tank's address, with another serial 
 
 ### Trident {#trident}
 
-The Trident page shows the test state and the reagent and waste levels. You can start a test from here, and set a refill alert with **Alert settings**.
+The Trident page shows the test state and the reagent and waste levels. You can start a test from here, and set a refill alert with **Alerts** in the page's three-dot menu.
 
 ## DŌS heads {#dos-heads}
 
@@ -57,7 +61,7 @@ You have to measure a DŌS head once before Cora will dose with it by hand. **Me
 
 After a manual dose, a head you'd set to Off in Apex Fusion stays Off. Any other head goes back to Auto.
 
-A DŌS has no level sensor and keeps dosing from an empty container. Set a refill alert with **Alert settings** on the DŌS page. More in [Doser alerts](/help/mobile-device-control#doser-alerts).
+A DŌS has no level sensor and keeps dosing from an empty container. Set a refill alert with **Alerts** in the DŌS page's three-dot menu. More in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
 The **Consumption** button at the top of the DŌS page opens **Use doser for consumption**, one switch for the whole DŌS, and each head's **Counts as** product, the same as on your phone. See [Consumption](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ After a manual dose, Cora Max stops the head and checks that it stopped. If it c
 
 ### What a head is used for {#what-a-head-is-used-for}
 
-In a head's settings sheet you can set what it is **Used for**. The options are **Supplement**, **Water change: new saltwater in**, **Water change: old water out**, **Kalkwasser**, **Calcium reactor**, **Food** or **Top-off**, and **Other**. The use type changes two things.
+In a head's settings sheet (**Settings** in the three-dot menu) you can set what it is **Used for**. The options are **Supplement**, **Water change: new saltwater in**, **Water change: old water out**, **Kalkwasser**, **Calcium reactor**, **Food** or **Top-off**, and **Other**. The use type changes two things.
 
 - How big a container it can track. Every use type can track a container of up to 1,000 litres. Above the Apex's own 150 litre counter, Cora tracks the volume itself, and Cora resets the Apex counter every 100 litres.
 - Whether it can take a large dose by hand. Supplement and Food heads keep today's small, careful ceiling. Every other use type can have its own **Largest dose by hand** limit, up to a hard ceiling of 10 litres, and its own **daily limit for automations and the Assistant**.
@@ -77,7 +81,7 @@ You can link a water-change pair (new saltwater in, old water out) as a **Paired
 
 ## Red Sea ReefBeat {#red-sea}
 
-Each Red Sea unit has a page that fits what it does: ReefDose heads and containers, the ReefATO+ reservoir, ReefMat roll days and ReefRun pump speeds. Supply alerts for ReefDose heads, the ReefATO+ reservoir and the ReefMat roll are set with **Alert settings** on the unit's page.
+Each Red Sea unit has a page that fits what it does: ReefDose heads and containers, the ReefATO+ reservoir, ReefMat roll days and ReefRun pump speeds. Supply alerts for ReefDose heads, the ReefATO+ reservoir and the ReefMat roll are set with **Alerts** in the three-dot menu of the unit's page. On a ReefDose page, the **Dosing** button holds **Dosing queue**.
 
 On a ReefDose page, **Use doser for consumption** and each head's **Counts as** product can be set here too, the same as on your phone. Cora Max lists the built-in products; a custom product made on your phone shows as **Custom product**. See [Consumption](/help/mobile-dosing#consumption).
 
@@ -89,7 +93,7 @@ Each head has a **Maximum daily dose**, 300 mL a day to start with. It limits wh
 
 ### Timed top-off {#reefato-timed}
 
-Next to **Start top-off** and **Stop top-off** there's a timed top-off. Slide to 1 to 60 seconds (10 to start with) and tap **Top off for 10 seconds**. Cora asks **Start a timed top-off?**: *RO/DI water runs into the tank for 10 seconds, then Cora Max stops the pump.* Then it says *Topping off for 10 seconds. Cora Max stops the pump when the time is up.* A timed top-off always runs through the tank's Cora Max over the internet, so one has to be online. If none is, Cora says *A timed top-off runs over the internet, and Cora could not reach it. Nothing was started.* While one runs, another says *A timed top-off is already running on this ReefATO+. Nothing new was started.* Activity shows **Timed top-off**.
+Next to **Start top-off** and **Stop top-off** there's a timed top-off. Slide to 1 to 60 seconds (10 to start with) and tap **Top off for 10 seconds**. Cora asks **Start a timed top-off?**: *RO/DI water runs into the tank for 10 seconds, then Cora Max stops the pump.* Then it says *Topping off for 10 seconds. Cora Max stops the pump when the time is up.* A timed top-off always runs through the tank's Cora Max over the internet, so one has to be online. If none is, Cora says *A timed top-off runs over the internet, and Cora could not reach it. Nothing was started.* While one runs, another says *A timed top-off is already running on this ReefATO+. Nothing new was started.* The Activity Log shows **Timed top-off**.
 
 The page also lists every reading the unit reports, and each one can be used in a rule. The raw leak read is named **ATO leak sensor raw read**, and it isn't treated as a leak sensor.
 
@@ -162,4 +166,4 @@ A few things only work on the Cora Max at the tank.
 
 ## What was changed, and by what {#what-was-changed-and-by-what}
 
-Every action is logged along with what caused it. More in [Activity on Cora Max](/help/max-activity).
+Every action is logged along with what caused it. More in [Activity Log on Cora Max](/help/max-activity).

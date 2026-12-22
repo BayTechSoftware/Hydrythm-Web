@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Editing your dashboard | Cora Help</title>
-  <meta name="description" content="Add, move, resize and remove widgets on your phone dashboard, set the column count, and edit a Cora Max dashboard from your phone.">
+  <meta name="description" content="Add, move, resize and remove widgets, pick tile styles and starter layouts, order the sections, and edit a Cora Max dashboard from your phone.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/help/mobile-dashboard-editing">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-dashboard-editing">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-dashboard-editing">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Editing your dashboard | Cora Help">
-  <meta property="og:description" content="Add, move, resize and remove widgets on your phone dashboard, set the column count, and edit a Cora Max dashboard from your phone.">
+  <meta property="og:description" content="Add, move, resize and remove widgets, pick tile styles and starter layouts, order the sections, and edit a Cora Max dashboard from your phone.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/help/mobile-dashboard-editing">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -173,37 +173,43 @@
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/help/">Help</a></li><li><a href="/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/help/mobile-dashboard">Your dashboard</a></li></ol></nav>
       <h1>Editing your dashboard</h1>
       <p class="twin">On Cora Max: <a href="/help/max-dashboard-editing">Editing the Cora Max dashboard</a></p>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#opening-the-editor">Opening the editor</a></li><li><a href="#setting-the-column-count">Setting the column count</a></li><li><a href="#adding-a-widget">Adding a widget</a></li><li><a href="#arranging-widgets">Arranging widgets</a></li><li><a href="#widget-settings">Widget settings</a></li><li><a href="#saving">Saving</a></li><li><a href="#editing-the-cora-max-dashboard">Editing the Cora Max dashboard</a></li></ul></nav>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#opening-the-editor">Opening the editor</a></li><li><a href="#setting-the-column-count">Setting the column count</a></li><li><a href="#adding-a-widget">Adding a widget</a></li><li><a href="#arranging-widgets">Arranging widgets</a></li><li><a href="#widget-settings">Widget settings</a></li><li><a href="#starter-layouts">Starter layouts</a></li><li><a href="#dashboard-sections">Sections</a></li><li><a href="#saving">Saving</a></li><li><a href="#editing-the-cora-max-dashboard">Editing the Cora Max dashboard</a></li></ul></nav>
 <p>The dashboard editor sets which widgets appear on a tank's dashboard and how they're arranged. Each tank has its own layout, and it follows your account to any phone you sign in on.</p>
 <h2 id="opening-the-editor">Opening the editor</h2>
-<p>Scroll down the dashboard and tap <strong>Edit dashboard</strong>, just under the widgets. The editor opens as <strong>Edit Dashboard</strong>, with the hint <strong>Long-press a tile to move it. Tap to configure.</strong></p>
-<aside class="cal cal-note"><p class="cal-t">The pencil in the tank header opens something else</p><p>It opens <strong>Edit tank</strong>, the tank profile with volume, livestock, dosing, lighting and flow. That's covered in <a href="/help/mobile-tank-profile">Your tank profile</a>.</p></aside>
+<p>Tap <strong>Edit dashboard</strong>, beside the <strong>Parameters</strong> heading. If you've hidden <strong>Parameters</strong>, the button is at the foot of the dashboard. The editor opens as <strong>Edit Dashboard</strong>, with the hint <strong>Long-press a tile to move it. Tap to configure.</strong></p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Edit Dashboard screen in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="The Edit Dashboard screen in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Columns at the top, then each tile with its name and type. Tap a red cross to remove it.</figcaption></figure>
 <h2 id="setting-the-column-count">Setting the column count</h2>
 <p>Pick <strong>2</strong>, <strong>3</strong> or <strong>4</strong> next to <strong>COLUMNS</strong> at the top of the editor. The grid grows downward as you add widgets, and the dashboard scrolls.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Columns</th><th>Use when</th></tr></thead><tbody><tr><td data-th="Columns">2</td><td data-th="Use when">You watch a few parameters and want big tiles</td></tr><tr><td data-th="Columns">3</td><td data-th="Use when">The default. Works for most tanks</td></tr><tr><td data-th="Columns">4</td><td data-th="Use when">You want a dense view, or you have a big phone</td></tr></tbody></table></div>
 <h2 id="adding-a-widget">Adding a widget</h2>
-<ol><li>Tap <strong>Add tile</strong> under the grid, or tap an empty cell.</li><li>In <strong>Add a tile</strong>, pick what kind it is. <strong>Metric</strong> covers a value, gauge, graph or status for a parameter. <strong>Outlet</strong> controls an Apex outlet. The other rows are for equipment, such as <strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong> or <strong>Jecod™</strong>. Most of them only appear when the tank has that equipment. <strong>Light</strong>, <strong>Wavemaker</strong> and <strong>Pump</strong> list every light, wavemaker or pump on the tank, whatever the brand, and each appears only when the tank has one. <strong>ReefBeat</strong> and <strong>Jecod</strong> keep the rest of their devices, such as a ReefDose or a Jecod doser.</li><li>Pick the parameter, outlet or device.</li><li>For a metric, pick the type. The <a href="/help/mobile-widgets">Widget reference</a> describes each one.</li></ol>
+<ol><li>Tap <strong>Add tile</strong> under the grid, or tap an empty cell.</li><li>In <strong>Add a tile</strong>, pick what kind it is. The table below lists them.</li><li>Pick the parameter, outlet or device.</li><li>For a metric, pick how it looks: <strong>Essential</strong>, <strong>Range</strong>, <strong>Trend</strong>, <strong>Change</strong>, <strong>Detailed</strong>, <strong>Gauge</strong>, <strong>Graph</strong> or <strong>Status</strong>. The <a href="/help/mobile-widgets">Widget reference</a> describes each one.</li></ol>
+<div class="tw"><table class="stack"><thead><tr><th>In <strong>Add a tile</strong></th><th>What you get</th></tr></thead><tbody><tr><td data-th="In **Add a tile**"><strong>Metric</strong></td><td data-th="What you get">One parameter</td></tr><tr><td data-th="In **Add a tile**"><strong>Combined</strong></td><td data-th="What you get">Several readings in one tile</td></tr><tr><td data-th="In **Add a tile**"><strong>Dosing</strong></td><td data-th="What you get">Your dosing heads in one tile, when the tank has any</td></tr><tr><td data-th="In **Add a tile**"><strong>Outlet</strong></td><td data-th="What you get">An outlet, such as an Apex outlet</td></tr><tr><td data-th="In **Add a tile**"><strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong>, <strong>Jecod™</strong></td><td data-th="What you get">A tile for that equipment</td></tr><tr><td data-th="In **Add a tile**"><strong>Light</strong>, <strong>Wavemaker</strong>, <strong>Pump</strong>, <strong>Skimmer</strong>, <strong>Doser</strong></td><td data-th="What you get">Every device of that kind on the tank, whatever the brand. A ReefDose or a Jecod doser is under <strong>Doser</strong></td></tr></tbody></table></div>
+<p>Most equipment rows only appear when the tank has that equipment.</p>
 <p>You only see parameters the tank has. A parameter with no source shows up once you connect equipment that reports it, or log a reading by hand.</p>
 <p>The grid holds up to 20 rows. When it's full, Cora says <strong>Dashboard is full: remove a tile first.</strong> A graph needs two free cells side by side.</p>
 <p>When you remove a device from a tank, its tiles leave the dashboard by themselves, on your phone and on every Cora Max of that tank. A tile whose device has gone says <strong>This device is no longer on this tank</strong> and opens nothing.</p>
 <h2 id="arranging-widgets">Arranging widgets</h2>
-<ul><li>To move a widget, press and hold it, then drag. The others move around it.</li><li>To remove a widget, tap the red cross in its corner, or tap the widget and then <strong>Remove</strong>.</li><li>To change a widget's settings, tap it.</li></ul>
+<ul><li>To move a widget, press and hold it, then drag. The others move around it.</li><li>To remove a widget, tap the red cross in its corner, or tap the widget and then <strong>Remove</strong>. Tap <strong>Undo</strong> in the message to get it back.</li><li>To change a widget's settings, tap it.</li></ul>
 <h2 id="widget-settings">Widget settings</h2>
 <p>Tap a widget in the editor to open its settings. Depending on the widget, you can set:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Setting</th><th>Applies to</th></tr></thead><tbody><tr><td data-th="Setting"><strong>Type</strong></td><td data-th="Applies to">Metric widgets: Value, Gauge, Graph or Status</td></tr><tr><td data-th="Setting"><strong>Parameter</strong></td><td data-th="Applies to">Metric widgets: which parameter it shows</td></tr><tr><td data-th="Setting">The outlet or device</td><td data-th="Applies to">Outlet and equipment tiles: which one it shows</td></tr><tr><td data-th="Setting"><strong>Show remaining as</strong></td><td data-th="Applies to">Doser tiles: <strong>Days</strong> or <strong>Milliliters (mL)</strong></td></tr><tr><td data-th="Setting"><strong>Width</strong></td><td data-th="Applies to">Every widget: <strong>1×</strong> or <strong>2×</strong>. A graph is always at least 2 wide</td></tr><tr><td data-th="Setting"><strong>Height</strong></td><td data-th="Applies to">Every widget: <strong>1×</strong> or <strong>2×</strong></td></tr><tr><td data-th="Setting"><strong>Time range</strong></td><td data-th="Applies to">Graph: 1h, 6h, 24h, 7d, 30d or 1y</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Setting</th><th>Applies to</th></tr></thead><tbody><tr><td data-th="Setting"><strong>Type</strong></td><td data-th="Applies to">Metric widgets: one of the five number styles, <strong>Gauge</strong>, <strong>Graph</strong> or <strong>Status</strong>. <strong>Combined</strong> tiles: which readings</td></tr><tr><td data-th="Setting"><strong>Heating and cooling</strong></td><td data-th="Applies to">The <strong>Temperature</strong> combined tile: what each outlet is, or <strong>Not shown</strong></td></tr><tr><td data-th="Setting">Dosing heads</td><td data-th="Applies to">The <strong>Dosing</strong> tile: drag to order, switch a head off to hide it</td></tr><tr><td data-th="Setting"><strong>Parameter</strong></td><td data-th="Applies to">Metric widgets: which parameter it shows</td></tr><tr><td data-th="Setting">The outlet or device</td><td data-th="Applies to">Outlet and equipment tiles: which one it shows</td></tr><tr><td data-th="Setting"><strong>Show remaining as</strong></td><td data-th="Applies to">Doser tiles: <strong>Days</strong> or <strong>Milliliters (mL)</strong></td></tr><tr><td data-th="Setting"><strong>Width</strong></td><td data-th="Applies to"><strong>1×</strong> or <strong>2×</strong>. <strong>Combined</strong> and <strong>Dosing</strong> tiles can be as wide as the dashboard. Graph and combined tiles are at least 2 wide</td></tr><tr><td data-th="Setting"><strong>Height</strong></td><td data-th="Applies to">Every widget: <strong>1×</strong> or <strong>2×</strong></td></tr><tr><td data-th="Setting"><strong>Time range</strong></td><td data-th="Applies to">Graph: 1h, 6h, 24h, 7d, 30d or 1y</td></tr></tbody></table></div>
 <p>Tap <strong>Done</strong> to keep the settings, or <strong>Remove</strong> to take the widget off.</p>
 <p>A widget has no label, source or range of its own. Its alert range comes from the tank's alert thresholds: long-press the widget on the dashboard, or see <a href="/help/mobile-alerts">Alerts and thresholds</a>. Which source a parameter follows is set per tank in <a href="/help/mobile-probes">Parameter Mapping</a>.</p>
+<h2 id="starter-layouts">Starter layouts</h2>
+<p>Tap <strong>Starter layouts</strong> under the grid, pick <strong>Overview</strong>, <strong>Chemistry</strong> or <strong>Minimal</strong>, then tap <strong>Use this layout</strong>.</p>
+<p>It replaces your reading tiles and sets the dashboard to 2 columns. Your device and outlet tiles stay, below the new ones. Nothing is kept until you tap <strong>Save</strong>.</p>
+<h2 id="dashboard-sections">Sections</h2>
+<p>Under <strong>Sections</strong>, at the top of the editor, you can drag <strong>Today</strong>, <strong>Parameters</strong> and <strong>More for this tank</strong> into another order, and switch a part off to hide it. <strong>More for this tank</strong> can be moved, but it can't be switched off. It's the way to your journal, livestock, maintenance and more.</p>
 <h2 id="saving">Saving</h2>
 <p>Tap <strong>Save</strong> to keep the layout. To throw your changes away, tap the close icon. If you changed anything, Cora asks <strong>Discard changes?</strong> Tap <strong>Discard</strong>, or <strong>Keep editing</strong> to go back.</p>
-<p>The phone editor has no undo and no saved designs. Readings, history and journal entries are stored apart from the layout, so editing a dashboard can never lose them.</p>
+<p>A dashboard needs at least one tile to be saved. The phone editor has no saved designs. Readings, history and journal entries are stored apart from the layout, so editing a dashboard can never lose them.</p>
 <h2 id="editing-the-cora-max-dashboard">Editing the Cora Max dashboard</h2>
 <p>You edit the Cora Max dashboard separately, from <strong>Devices →</strong> your Cora Max <strong>→ Dashboard layout</strong>, on the tank's card. It uses a fixed grid that doesn't scroll, and nothing reaches Cora Max until you tap <strong>Save &amp; Publish</strong>.</p>
 <p>That editor has three extras the phone dashboard doesn't:</p>
 <ul><li><strong>My dashboards</strong> keeps up to 30 saved designs on your account. Any Cora Max on the account can load one. Tiles the target can't fill are listed under <strong>Left behind:</strong> before you load.</li><li><strong>Templates</strong> opens <strong>Dashboard templates</strong>: <strong>Overview</strong>, <strong>Equipment</strong> and <strong>Parameters</strong>. It's open on every plan and doesn't use AI.</li><li><strong>Design with AI</strong>, on a paid plan or during the trial, proposes a whole layout from what the tank reports and has linked. You can make 5 designs per tank per day.</li></ul>
 <p>How each one works is in <a href="/help/max-dashboard-editing">Editing the Cora Max dashboard</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-metric-detail"><span>Previous</span><b>Looking into a parameter</b></a><a class="pn-n" href="/help/mobile-widgets"><span>Next</span><b>Widget reference</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-18.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -594,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

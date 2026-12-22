@@ -2,14 +2,14 @@
 title: Going away: a plan for your tank sitter
 description: Turn on vacation mode, build a checklist for your tank sitter, and share it as a read-only page with live readings that they open without an account.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 Vacation mode helps someone else look after your tank while you're away. You pick the dates and the jobs, and Cora makes a web page you send to your sitter.
 
-Go to Settings → your tank → **Vacation mode**. If you have more than one tank, pick the tank at the top. Each tank has its own plan.
+Go to Settings → your tank → **Vacation mode**, under **Sharing**. If you have more than one tank, pick the tank at the top. Each tank has its own plan.
 
 ![Vacation mode in Cora Mobile](img/mobile-vacation.webp "The tank, a reminder that alerts still come to you, the trip dates, then the sitter checklist.")
 
@@ -38,7 +38,7 @@ The link works until your end date plus 2 days. **New link** makes a fresh link 
 
 ## While you are away {#while-away}
 
-Everything else keeps working as usual, including readings, alerts, Reef Buddy, dosing and automations. Vacation mode doesn't pause anything. While it's on, the top of Settings says *Vacation mode is on*. Tap it to review the plan or end it.
+Everything else keeps working as usual, including readings, alerts, Reef Buddy, dosing and automations. Vacation mode doesn't pause anything. While it's on, the tank's row in Settings shows **Vacation on**. Open the tank and tap **Vacation mode** to review the plan or end it.
 
 :::warning Alerts still come to you
 The sitter's page shows active alerts, but the sitter is never notified. Parameter alerts keep going to your phone. Keep your phone reachable, and put your number in the plan. Check your [notification settings](/help/mobile-notifications) before you leave.

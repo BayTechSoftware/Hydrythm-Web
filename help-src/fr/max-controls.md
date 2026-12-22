@@ -1,13 +1,13 @@
 ---
 title: Prises et commandes
-description: Commandez les prises Apex depuis Cora Max, lancez ou annulez le mode nourrissage, utilisez le tiroir Prises et nourrissage, et ce que veulent dire Auto, Off et On.
+description: Commandez les prises Apex depuis Cora Max, lancez ou annulez le mode nourrissage, utilisez le panneau Nourrissage et prises, et ce que veulent dire Auto, Off et On.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 5
 group: Equipment
 ---
 
-Cette page explique comment commander les prises et lancer le mode nourrissage depuis Cora Max. Vous pouvez le faire depuis les tuiles de prises du tableau de bord, depuis le tiroir **Prises et nourrissage**, ou par la voix.
+Cette page explique comment commander les prises et lancer le mode nourrissage depuis Cora Max. Vous pouvez le faire depuis les tuiles de prises du tableau de bord, depuis le panneau **Nourrissage et prises**, ou par la voix.
 
 :::warning Ces commandes agissent sur votre aquarium
 On ne peut pas annuler. Les prises avec un cadenas vous demandent d’abord de confirmer. Les autres changent dès que vous touchez. Une commande peut revenir **Confirmé**, **Non confirmé** (envoyé, mais rien n’est revenu), **Refusé** ou **Aucun changement**. Plus de détails dans [Contrôler votre équipement](/help/mobile-device-control).
@@ -35,13 +35,13 @@ Certaines prises ont un **cadenas**. Il veut dire que la prise vous demande de c
 
 Par défaut, le cadenas est sur les chauffages, les groupes froids, les pompes de remontée, l’osmolateur (ATO), les nourrisseurs et toute prise que Cora ne sait pas classer. L’éclairage, les écumeurs, les pompes de brassage, les pompes doseuses, les réacteurs, les UV et les ventilateurs changent d’un seul appui.
 
-## Le tiroir Prises et nourrissage {#the-controls-drawer}
+## Le panneau Nourrissage et prises {#the-controls-drawer}
 
-Vous ne le voyez que sur un aquarium équipé d’un Neptune Apex. Touchez la petite étiquette **Prises et nourrissage** en bas du tableau de bord, ou balayez vers le haut n’importe où sur le tableau de bord. Cela ouvre **Commandes**, avec **NOURRISSAGE** en haut et **PRISES** en dessous.
+Balayez vers le haut n’importe où sur le tableau de bord, ou touchez la petite étiquette en bas. Cela fonctionne sur tous les aquariums. Avec un Neptune Apex, le panneau s’appelle **Nourrissage et prises** : **NOURRISSAGE** (vos scènes liées comme **Début du repas** et **Fin du repas**) vient en premier, puis **NOURRISSAGE APEX** et **PRISES**. Sans Apex, il s’appelle **Nourrissage** et affiche ces scènes.
 
 ![Le tiroir Commandes](img/max-controls.webp "Les cycles de nourrissage en haut, puis les prises choisies pour ce tableau de bord.")
 
-Il affiche les prises et les cycles de nourrissage que vous avez choisis sous **Prises et nourrissage** dans l’[éditeur du tableau de bord](/help/max-dashboard-editing#outlets-feed), ou tous s’il n’y en a aucun de choisi. Les prises avec un cadenas demandent aussi une confirmation ici. Les prises d’autres contrôleurs se commandent depuis la page de leur appareil, voir [Contrôler l’équipement depuis Cora Max](/help/max-device-control).
+Il affiche les prises et les cycles de nourrissage Apex que vous avez choisis sous **Nourrissage et prises** dans l’[éditeur du tableau de bord](/help/max-dashboard-editing#outlets-feed), ou tous s’il n’y en a aucun de choisi. Quand aucune scène n’est liée, **Créer une scène** en crée une. **Modifier**, ou un appui long sur le bouton d’une scène, ouvre la scène. Les prises avec un cadenas demandent aussi une confirmation ici. Les prises d’autres contrôleurs se commandent depuis la page de leur appareil, voir [Contrôler l’équipement depuis Cora Max](/help/max-device-control).
 
 Si un appui sur une prise revient avec *L’Apex n’a pas répondu : l’action a peut-être été appliquée*, vérifiez la prise avant de réessayer.
 
@@ -51,9 +51,9 @@ Le mode nourrissage est la façon sûre de couper le brassage pendant que vous n
 
 Utilisez-le plutôt que d’éteindre les pompes à la main. Il remet le système en route même si vous oubliez.
 
-Les cycles de nourrissage sont Feed A, Feed B, Feed C et Feed D, affichés **A**, **B**, **C** et **D** sous **NOURRISSAGE**. Ce sont les cycles programmés sur votre Apex, et chacun peut mettre en pause un groupe d’équipements différent. Choisissez celui qui correspond à ce que vous faites. **Annuler** arrête un cycle en cours avant la fin et remet tout en marche aussitôt.
+Les cycles de nourrissage sont Feed A, Feed B, Feed C et Feed D, affichés **A**, **B**, **C** et **D** sous **NOURRISSAGE APEX**. Ce sont les cycles programmés sur votre Apex, et chacun peut mettre en pause un groupe d’équipements différent. Choisissez celui qui correspond à ce que vous faites. **Annuler** arrête un cycle en cours avant la fin et remet tout en marche aussitôt.
 
-Lancez-en un depuis le tiroir, ou dites *« démarre le mode nourrissage »*.
+Lancez-en un depuis le panneau, ou dites *« démarre le mode nourrissage »*.
 
 Si Cora Max indique que l’Apex n’a pas répondu, le nourrissage est peut-être déjà en cours. Vérifiez la pompe de remontée avant de le relancer.
 
@@ -67,6 +67,6 @@ Plus de détails dans [Parler à Cora](/help/max-voice).
 
 ## Voir ce qui s’est passé {#seeing-what-happened}
 
-Chaque demande est enregistrée, avec ce qui l’a demandée et comment elle s’est passée, qu’elle vienne de Cora Mobile, d’un Cora Max, de la voix, de l’Assistant ou d’une automatisation. Sur Cora Max, touchez le nom de l’aquarium dans la barre du haut et choisissez **Activité**. Sur votre téléphone, c’est dans **Paramètres → Activité**. Plus de détails dans [Activité sur Cora Max](/help/max-activity).
+Chaque demande est enregistrée, avec ce qui l’a demandée et comment elle s’est passée, qu’elle vienne de Cora Mobile, d’un Cora Max, de la voix, de l’Assistant ou d’une automatisation. Sur Cora Max, touchez le nom de l’aquarium dans la barre du haut et choisissez **Journal d’activité**. Sur votre téléphone, touchez la tuile **Journal d’activité** dans les **Paramètres**. Plus de détails dans [Journal d’activité sur Cora Max](/help/max-activity).
 
 Quand quelque chose a changé sans que vous sachiez pourquoi, regardez là en premier.

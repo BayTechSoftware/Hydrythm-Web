@@ -2,7 +2,7 @@
 title: Warnungen auf Cora Max
 description: Was du tust, wenn auf Cora Max eine Warnung erscheint, wie du sie verschiebst oder verwirfst, Warnschwellen an der Wand änderst und den Warnton einstellst.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Zeigt Verschieben oder Verwerfen einen Fehler, versuch es noch einmal. Klappt es
 Solange eine Warnung verschoben oder verworfen ist, zeigt dieses Cora Max sie nicht mehr groß an, spielt keinen Ton und spricht sie nicht, und sie verschwindet aus der oberen Leiste. Dein Handy bekommt weiterhin seine Benachrichtigungen, andere Cora Max-Bildschirme zeigen die Warnung weiter, sie bleibt im **Benachrichtigungsverlauf**, und an deinen Warneinstellungen ändert sich nichts.
 :::
 
+Ist dein **Antwortgerät** online, hat aber seit mehr als 15 Minuten nicht auf „Hey Cora“ gehört, bekommst du auch eine Warnung. Siehe [Dein Antwortgerät hört nicht mehr zu](/help/mobile-alerts#not-listening).
+
 ## Warnungen in der oberen Leiste
 
 Jede aktive Warnung erscheint außerdem als kleiner Hinweis in der oberen Leiste, groß genug, um ihn quer durch den Raum zu sehen. Passen nicht alle hinein, siehst du **+2** (oder wie viele es eben sind).
@@ -36,7 +38,7 @@ Jede aktive Warnung erscheint außerdem als kleiner Hinweis in der oberen Leiste
 
 ## Der Benachrichtigungs-Posteingang
 
-**Einstellungen → Cora Max-Einstellungen → Benachrichtigungsverlauf** ist der Posteingang für dein ganzes Konto. Dort stehen alle Briefings, Alarme und Kontohinweise für dein System, auch die, die dieser Bildschirm nicht ausgelöst hat, und alles, was dein Handy verpasst hat. Verlässt ein Messwert den Bereich und kommt zurück, siehst du beides.
+**Einstellungen → Alarme und Briefing → Benachrichtigungsverlauf** ist der Posteingang für dein ganzes Konto. Dort stehen alle Briefings, Alarme und Kontohinweise für dein System, auch die, die dieser Bildschirm nicht ausgelöst hat, und alles, was dein Handy verpasst hat. Verlässt ein Messwert den Bereich und kommt zurück, siehst du beides.
 
 ## Schwellenwerte ändern {#editing-thresholds}
 
@@ -54,7 +56,7 @@ Das Schwellenwert-Fenster hat denselben Schalter oben, neben **Warnung an** oder
 
 ## Geräte- und Vorratswarnungen {#doser-alerts}
 
-Ausrüstung mit etwas, das zur Neige geht, hat auf ihrer Seite auf Cora Max eine Taste **Warnungseinstellungen**. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea ReefDose, ReefATO+ und ReefMat. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir **Warnungen bei verpasster Dosierung** außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.
+Ausrüstung mit etwas, das zur Neige geht, hat auf Cora Max im Drei-Punkte-Menü oben rechts auf ihrer Seite den Eintrag **Warnungen**. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea ReefDose, ReefATO+ und ReefMat. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir **Warnungen bei verpasster Dosierung** außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.
 
 Was jede Dosierpumpen-Warnung bedeutet, steht unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Ko
 
 ## Warnton, gesprochene Warnungen und Aufwecken des Bildschirms
 
-Diese Einstellungen gehören nur zu diesem Bildschirm. Du findest sie unter **Einstellungen → Cora Max-Einstellungen**.
+Diese Einstellungen gehören nur zu diesem Bildschirm. Du findest sie unter **Einstellungen → Dieser Bildschirm**.
 
-- **Warnton** (unter **TON & SPRACHE**) spielt einen Ton, wenn eine neue Warnung kommt. Sein Schieberegler stellt die Lautstärke ein.
-- **Gesprochene Warnungen** (unter **TON & SPRACHE**) lässt Cora die Warnung laut aussprechen.
-- **Bildschirm bei Alarm wecken** (unter **ANZEIGE**) schaltet einen gedimmten Bildschirm ein, wenn eine Warnung kommt. Kritische Warnungen wecken ihn immer.
+- **Warnton** (im Tab **Ton und Sprache**) spielt einen Ton, wenn eine neue Warnung kommt. Sein Schieberegler stellt die Lautstärke ein.
+- **Gesprochene Warnungen** (im Tab **Ton und Sprache**) lässt Cora die Warnung laut aussprechen.
+- **Bildschirm bei Alarm wecken** (im Tab **Anzeige**) schaltet einen gedimmten Bildschirm ein, wenn eine Warnung kommt. Kritische Warnungen wecken ihn immer.
 
 Damit ein Cora Max überhaupt keine Warnungen mehr auf seinem Bildschirm zeigt, öffne Cora Mobile, geh zu **Geräte →** dein Cora Max und schalte **Warnungen** aus. Der Benachrichtigungsverlauf und die Benachrichtigungen auf deinem Handy ändern sich nicht.
 

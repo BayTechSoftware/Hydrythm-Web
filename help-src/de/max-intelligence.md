@@ -2,7 +2,7 @@
 title: Reef Buddy und Berichte
 description: Das morgendliche Reef Buddy-Briefing auf Cora Max, Rückmeldung zu Insights, Sondenpflege erfassen, ICP-Ergebnisse, Gesundheitsberichte und Verlaufsdiagramme.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Jeden Tag zu deiner **Briefing-Zeit** erscheint Reef Buddy über dem Dashboard, 
 
 Um es noch einmal zu lesen, tippe in der oberen Leiste auf das Symbol **Reef Buddy**. Ein Punkt am Symbol heißt, dass du das heutige Briefing noch nicht geöffnet hast. Den vollständigen Reef Buddy-Bildschirm findest du im Beckenmenü. Auf dem Overlay öffnet **Alle Details ansehen** die vollständige Reef Buddy-Seite.
 
-Uhrzeit und Vorleseschalter stellst du unter **Einstellungen → Cora Max-Einstellungen → REEF BUDDY** ein. Die **Briefing-Zeit** ist auf jedem Gerät in deinem Konto dieselbe.
+Beides stellst du an zwei Stellen ein. Der Vorleseschalter **Reef Buddy Briefing** steht unter **Einstellungen → Dieser Bildschirm → Ton und Sprache**. Die **Briefing-Zeit** steht unter **Einstellungen → Alarme und Briefing** und ist auf jedem Gerät in deinem Konto dieselbe.
 
 ## Reef Buddy
 

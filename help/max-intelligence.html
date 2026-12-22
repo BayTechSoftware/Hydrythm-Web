@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligence</summary><ul>
@@ -178,7 +178,7 @@
 <h2 id="the-morning-briefing">The morning briefing</h2>
 <p>Each day at your <strong>Briefing time</strong>, once today's briefing is ready, Reef Buddy appears over the dashboard. If <strong>Reef Buddy briefing</strong> is on, Cora reads it out loud. It closes by itself after ten minutes if nobody touches it, or close it yourself.</p>
 <p>To read it again, tap the <strong>Reef Buddy</strong> icon in the top bar. A dot on the icon means you haven't opened today's briefing yet. The full Reef Buddy screen is in the tank menu. On the overlay, <strong>See all details</strong> opens the full Reef Buddy page.</p>
-<p>Set the time and the read-aloud switch in <strong>Settings → Cora Max Settings → REEF BUDDY</strong>. The <strong>Briefing time</strong> is the same on every device on your account.</p>
+<p>Set the time and the read-aloud switch in two places. The read-aloud switch, <strong>Reef Buddy briefing</strong>, is under <strong>Settings → This screen → Sound and voice</strong>. <strong>Briefing time</strong> is under <strong>Settings → Alerts and briefing</strong>, and it is the same on every device on your account.</p>
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: The Reef Buddy screen on Cora Max, with today&#x27;s daily health score, the insights and Since your last ICP"><img src="/help/img/max-intelligence.webp" alt="The Reef Buddy screen on Cora Max, with today&#x27;s daily health score, the insights and Since your last ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Today's score and summary, the insights, and what moved since your last ICP.</figcaption></figure>
 <p>The Reef Buddy page is the same as on your phone: a headline and summary, <strong>Today at a glance</strong>, then every finding (insights, readings that moved and the daily observation) as one card with what Cora saw, the numbers and a small chart. The list is on the left and the chosen card on the right. What the scores mean is explained in <a href="/help/mobile-reef-buddy">Reef Buddy</a>.</p>
@@ -208,8 +208,8 @@
 <p>An active journey shows as a slim banner at the top of the tank's dashboard. Tap it to see the steps and how far along you are.</p>
 <p>On a new tank that's cycling, you can take readings here. <strong>Log a test</strong> on the cycling screen records ammonia, nitrite and nitrate without reaching for your phone.</p>
 <p>An <strong>issue</strong> journey is view only at the wall. Starting one, completing a step, recording an outcome, and resolving or dismissing it all happen on your phone. More about this in <a href="/help/mobile-journeys">Guided journeys</a>.</p>
-      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-activity"><span>Previous</span><b>Activity on Cora Max</b></a><a class="pn-n" href="/help/max-voice"><span>Next</span><b>Talking to Cora</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-activity"><span>Previous</span><b>Activity Log on Cora Max</b></a><a class="pn-n" href="/help/max-voice"><span>Next</span><b>Talking to Cora</b></a></nav>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

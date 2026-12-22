@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -189,13 +189,13 @@
 <aside class="cal cal-warning"><p class="cal-t">El soporte de Cora verá tu captura</p><p>Cora Mobile lo avisa encima del botón. Revisa la imagen antes de adjuntarla. Una captura del panel muestra los nombres y las lecturas de tus acuarios, y todo lo que hubiera en pantalla en ese momento.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Sin capturas en el modo cuidador</p><p>Si estás viendo el acuario de otra persona con un enlace compartido, no puedes adjuntar una captura. Pondría los datos <em>de esa persona</em> en <em>tu</em> consulta de soporte, y ella nunca se enteraría.</p></aside>
 <h2 id="informes-de-errores-automaticos">Informes de errores automáticos</h2>
-<p><strong>Enviar informes de errores</strong>, en <strong>Ayuda y soporte</strong> debajo de la fila de informes, hace lo mismo sin que tengas que darte cuenta del fallo ni escribir nada. Si Cora Mobile se detiene o una pantalla no carga, envía los detalles técnicos. No incluye datos del acuario, fotos ni datos de la cuenta. Consulta <a href="/es/help/mobile-settings#getting-help">Ajustes de Cora Mobile</a>.</p>
+<p><strong>Enviar informes de errores</strong>, en los Ajustes, en <strong>Privacidad y datos</strong>, hace lo mismo sin que tengas que darte cuenta del fallo ni escribir nada. Si Cora Mobile se detiene o una pantalla no carga, envía los detalles técnicos. No incluye datos del acuario, fotos ni datos de la cuenta. Consulta <a href="/es/help/mobile-settings#your-data-and-privacy">Ajustes de Cora Mobile</a>.</p>
 <h2 id="escribir-al-soporte">Escribir al soporte</h2>
 <p><strong>Ajustes → Ayuda y soporte → Contactar soporte</strong> abre un correo a <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> con tu versión de Cora Mobile y el sistema operativo de tu teléfono ya incluidos. Solemos responder en un día. Si tu teléfono no tiene app de correo, escribe a esa dirección desde cualquier cuenta de correo.</p>
 <h2 id="otras-opciones">Otras opciones</h2>
 <ul><li>Si tienes una pregunta sobre tu propio acuario, suele ser más rápido preguntar a <a href="/es/help/mobile-assistant">Cora Assistant</a>, que puede ver tus lecturas.</li><li>Si algo no funciona como dice esta guía, mira primero <a href="/es/help/troubleshooting">Solución de problemas</a>.</li><li>Para una pregunta de facturación, consulta <a href="/es/help/mobile-plans">Planes y suscripciones</a>.</li></ul>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-data-export"><span>Anterior</span><b>Exportar tus datos y eliminar tu cuenta</b></a><a class="pn-n" href="/es/help/mobile-partners"><span>Siguiente</span><b>Socios conectados</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-10-13.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -586,7 +586,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

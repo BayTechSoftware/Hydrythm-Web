@@ -2,7 +2,7 @@
 title: Reef Buddy e informes
 description: El resumen matutino de Reef Buddy en Cora Max, tu opinión sobre los análisis, el cuidado de las sondas, los resultados de ICP, los informes de salud y el historial.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Cada día a tu **Hora del resumen**, cuando el resumen de hoy está listo, Reef 
 
 Para volver a leerlo, toca el icono de **Reef Buddy** de la barra superior. Un punto en el icono significa que todavía no has abierto el resumen de hoy. La pantalla completa de Reef Buddy está en el menú del acuario. En la superposición, **Ver todos los detalles** abre la página completa de Reef Buddy.
 
-La hora y el interruptor de lectura en voz alta se configuran en **Ajustes → Ajustes de Cora Max → REEF BUDDY**. La **Hora del resumen** es la misma en todos los dispositivos de tu cuenta.
+Se configuran en dos sitios. El interruptor de lectura en voz alta, **Resumen de Reef Buddy**, está en **Ajustes → Esta pantalla → Sonido y voz**. La **Hora del resumen** está en **Ajustes → Alertas y resumen** y es la misma en todos los dispositivos de tu cuenta.
 
 ## Reef Buddy
 

@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance" class="cur" aria-current="page">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -175,7 +175,7 @@
       <p class="twin">Sur Cora Max : <a href="/fr/help/max-records">Journal, population et entretien</a></p>
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#summary">Le résumé</a></li><li><a href="#adding-a-task">Ajouter une tâche</a></li><li><a href="#reminders">Rappels</a></li><li><a href="#marking-done">Marquer une tâche comme faite</a></li><li><a href="#done-earlier">Marquer une tâche comme faite plus tôt</a></li><li><a href="#editing">Modifier une tâche</a></li><li><a href="#snoozing">Reporter</a></li></ul></nav>
 <p>Entretien garde les tâches régulières dont votre aquarium a besoin, avec un rappel pour chacune.</p>
-<p>Touchez <strong>Entretien</strong> dans la rangée de boutons sous le tableau de bord. Vous le trouvez aussi dans Paramètres → votre aquarium → <strong>Entretien</strong>.</p>
+<p>Touchez <strong>Entretien</strong> dans les boutons en haut du tableau de bord. Vous le trouvez aussi sous <strong>Plus pour cet aquarium</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La liste d’entretien"><img src="/help/img/mobile-maintenance.webp" alt="La liste d’entretien" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Le taux de conformité, le nombre de tâches en retard, et chaque tâche avec sa dernière réalisation et sa prochaine échéance.</figcaption></figure>
 <h2 id="summary">Le résumé</h2>
 <p>En haut, vous voyez la <strong>Conformité de l’entretien</strong>, la part des tâches à jour en ce moment, et le nombre de tâches en retard.</p>
@@ -212,7 +212,7 @@
 <aside class="cal cal-warning"><p class="cal-t">Ne marquez une tâche comme faite que si vous l’avez faite</p><p>La prochaine échéance est calculée à partir de l’heure à laquelle vous avez fait la tâche. Si vous marquez comme faite une tâche encore à faire, toutes les échéances suivantes se décalent. Si vous l’avez faite plus tôt, utilisez <strong>Fait plus tôt…</strong> et choisissez l’heure réelle. Si vous ne l’avez pas faite, reportez-la plutôt.</p></aside>
 <p>Il n’est pas possible de mettre une tâche en pause. Pour une tâche qui ne s’applique pas cette saison, reportez-la de <strong>1 mois</strong>, ou supprimez-la et ajoutez-la à nouveau plus tard.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-dosing"><span>Précédent</span><b>Produits de dosage et calculateur de dose</b></a><a class="pn-n" href="/fr/help/mobile-livestock"><span>Suivant</span><b>Population</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-10-17.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

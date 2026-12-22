@@ -2,18 +2,18 @@
 title: Exportar tus datos y eliminar tu cuenta
 description: Exporta tus lecturas, tu diario y tus alertas como hojas de cálculo, cierra sesión o elimina tu cuenta de Cora y mira qué se borra.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 Los registros de tu acuario son tuyos. Esta página explica cómo exportarlos y cómo eliminar tu cuenta si quieres.
 
-![Exportar mis datos y Eliminar cuenta en Cora Mobile](img/mobile-data.webp "Ajustes y después tu cuenta: Exportar mis datos y Eliminar cuenta están debajo de Cerrar sesión.")
+![Exportar mis datos y Eliminar cuenta en Cora Mobile](img/mobile-data.webp "Exportar mis datos y Eliminar cuenta.")
 
 ## Exportar {#exporting}
 
-1. Abre **Ajustes** y toca la tarjeta de la cuenta, arriba. Se abre **Cuenta y suscripción**.
+1. Abre **Ajustes** y baja hasta **Privacidad y datos**.
 2. Toca **Exportar mis datos**.
 
 Exportar es **gratis en todos los planes**, también en el gratuito.
@@ -52,7 +52,7 @@ Una suscripción de App Store o Google Play pertenece a la **tienda**. Si elimin
 :::
 
 1. Si quieres conservar algo, [expórtalo](#exporting) primero.
-2. Abre **Ajustes**, toca la tarjeta de la cuenta y después **Eliminar cuenta**.
+2. Abre **Ajustes**, baja hasta **Privacidad y datos** y toca **Eliminar cuenta**.
 3. Lee la confirmación. Si tienes una suscripción de la tienda, incluye un botón **Gestionar suscripción** para que puedas cancelar primero.
 4. Toca **Eliminar**.
 
@@ -62,7 +62,7 @@ Si iniciaste sesión hace tiempo, Cora puede pedirte que demuestres que eres tú
 
 ## Contribuir con datos anonimizados {#contributing-anonymised-data}
 
-**Ajustes → Cora Assistant → Contribuir con datos anonimizados del acuario.**
+**Ajustes → Uso compartido de datos → Contribuir con datos anonimizados del acuario.**
 
 Mientras esta opción está activada, el historial de parámetros de tu acuario se guarda para investigación sobre arrecifes **sin ningún vínculo contigo**. Eso pasa cuando eliminas un acuario y cuando eliminas tu cuenta. Si la desactivas, ese historial se elimina junto con todo lo demás.
 

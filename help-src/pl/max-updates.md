@@ -2,7 +2,7 @@
 title: Aktualizacje i odzyskiwanie
 description: Jak Cora Max sam się aktualizuje, okno instalacji i kanał aktualizacji, sprawdzanie wersji, PIN odzyskiwania i co zrobić, gdy Cora Max się nie uruchamia.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ Nie musisz nic robić, żeby mieć aktualną wersję.
 
 ## Sprawdzanie wersji i ustawień aktualizacji {#checking-the-version-and-update-settings}
 
-![Sieć i aktualizacje na Cora Max](img/max-updates.webp "Aktualizacja oprogramowania w sekcji SIEĆ I AKTUALIZACJE w Ustawieniach Cora Max.")
+![Sieć i aktualizacje na Cora Max](img/max-updates.webp "Aktualizacja oprogramowania w zakładce Wi-Fi i aktualizacje w części Ten ekran.")
 
-Twoja wersja jest na karcie na górze **Ustawienia → Ustawienia Cora Max** (*Cora Max · oprogramowanie 0.28.x*) oraz w **POMOC I O APLIKACJI → O aplikacji**.
+Twoja wersja jest na karcie w **Ustawienia → Ten ekran → Stan** (*Cora Max · oprogramowanie 0.28.x*) oraz w **Ustawienia → Pomoc i informacje → O aplikacji**.
 
-**Ustawienia → Ustawienia Cora Max → Aktualizacja oprogramowania** (w **SIEĆ I AKTUALIZACJE**) pokazuje Twoją wersję i to, czy czeka aktualizacja. Dotknij **Sprawdź aktualizacje**, żeby sprawdzić teraz, albo **Pobierz i zainstaluj**, gdy jakaś jest.
+**Ustawienia → Ten ekran → Wi-Fi i aktualizacje → Aktualizacja oprogramowania** pokazuje Twoją wersję i to, czy czeka aktualizacja. Dotknij **Sprawdź aktualizacje**, żeby sprawdzić teraz, albo **Pobierz i zainstaluj**, gdy jakaś jest.
 
 W **Ustawieniach aktualizacji** na tym samym ekranie:
 
 - **Okno instalacji** ustawia godziny, w których mogą instalować się aktualizacje, z godziną **Początek** i **Koniec**, w czasie lokalnym tego ekranu. Strefę czasową ustawiasz w Cora Mobile, w **Urządzenia →** Twój Cora Max **→ Strefa czasowa**.
 
-Żeby sprawdzić, czy ten ekran odczytuje Twoje urządzenia i zapisuje do Cora Cloud, wróć do **Ustawienia Cora Max** i przewiń do **STAN**. Dla każdego akwarium pokazuje, ile urządzeń się zgłasza i kiedy przyszedł ostatni odczyt; akwarium z Apex pokazuje też **Odpytywanie Apex**, **Ostatnie odpytanie** i **Ostatni zapis do chmury**, a **Zapis w chmurze** pojawia się, gdy zapis zostanie odrzucony.
+Żeby sprawdzić, czy ten ekran odczytuje Twoje urządzenia i zapisuje do Cora Cloud, przejdź do **Ustawienia → Ten ekran → Stan**. Dla każdego akwarium pokazuje, ile urządzeń się zgłasza i kiedy przyszedł ostatni odczyt; akwarium z Apex pokazuje też **Odpytywanie Apex**, **Ostatnie odpytanie** i **Ostatni zapis do chmury**, a **Zapis w chmurze** pojawia się, gdy zapis zostanie odrzucony.
 
 Jeśli aktualizacja pobiera się wolno, sprawdź połączenie za pomocą **Testu prędkości sieci** na tym samym ekranie. **Uruchom test** pobiera do 16 MB pliku aktualizacji z Cora Cloud, przez najwyżej 20 sekund, i pokazuje prędkość w MB/s.
 
@@ -58,6 +58,8 @@ Odzyskiwanie to tryb serwisowy na wypadek, gdy Cora Max nie chce się normalnie 
 PIN pojawił się przy parowaniu Cora Max. Znajdziesz go też w Cora Mobile w **Urządzenia →** Twój Cora Max **→ PIN odzyskiwania**. Sam Cora Max nigdy go nie pokazuje, więc gość ani dziecko opierające się o ekran nie wejdą w odzyskiwanie.
 
 Jeśli trzy razy wpiszesz zły PIN, odzyskiwanie zablokuje się na 30 sekund, a po każdej kolejnej złej próbie na dłużej. **Za dużo prób** mówi, ile trzeba czekać. Jeśli Cora Max od parowania ani razu nie był online, nie ma jeszcze PIN-u i pokazuje **Odzyskiwanie jest niedostępne**. Najpierw połącz go z Wi-Fi.
+
+**Ustawienia fabryczne** i **Sparuj urządzenie ponownie** w **Ustawienia → Ten ekran → Resetowanie** proszą o ten sam PIN, a błędne próby liczą się razem.
 
 W **Odzyskiwaniu** możesz:
 

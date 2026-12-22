@@ -2,7 +2,7 @@
 title: Parametre Eşlemesi ve problar
 description: Her cihazın ölçümlerini tek listede görün, her ölçümün hangi parametre olarak göründüğünü ve hangi cihazın beslediğini seçin, prob kalibrasyonunu ve temizliğini kaydedin.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Her ölçümün hangi parametre olarak görüneceğini ve iki cihaz aynı şeyi 
 
 ![Cora Mobile'da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla](img/mobile-tank-settings.webp "Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi ikinci satırdır.")
 
-**Akvaryumu düzenle** ile **Uyarı eşikleri** arasında yer alır. Panonun üstündeki kalem **Akvaryumu düzenle**'yi açar ve orada bu seçenek yoktur. Ona Neptune Apex cihaz sayfalarından da ulaşabilirsiniz.
+**Akvaryumu düzenle** ile **Uyarı eşikleri** arasında yer alır. Panodaki akvaryum menüsünde bulunan **Akvaryumu düzenle** içinde bu seçenek yoktur. Ona Neptune Apex cihaz sayfalarından da ulaşabilirsiniz.
 
 Ekran tek bir cihaz listesidir ve üstünde bir arama alanı (**Parametre ara**) vardır. Arama parametre adlarına, ölçüm adlarına, cihazlara ve markalara bakar. Aynı arama alanı her parametre seçicisinde bulunur.
 

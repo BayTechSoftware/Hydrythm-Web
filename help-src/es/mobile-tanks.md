@@ -2,7 +2,7 @@
 title: Gestionar tus acuarios
 description: Añade otro acuario, pasa de un acuario a otro, cambia su orden y qué acuarios reciben Reef Buddy, y quita o restaura un acuario.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -39,19 +39,19 @@ En Cora Max, la sala del arrecife muestra todos los acuarios uno al lado del otr
 
 ## Cambiar el orden {#changing-the-order}
 
-Ve a **Ajustes** y toca **Reordenar acuarios**, y después arrastra los acuarios hasta dejarlos en el orden que quieras. También puedes arrastrar un acuario por su asa en la lista de la pantalla Ajustes. **Reordenar acuarios** solo funciona cuando tienes dos acuarios o más.
+Ve a **Ajustes**, toca **Gestionar acuarios** y después **Reordenar acuarios**, y arrastra los acuarios hasta dejarlos en el orden que quieras. **Reordenar acuarios** solo funciona cuando tienes dos acuarios o más.
 
 El orden es el orden en que los recorres al deslizar en el panel.
 
 ### El orden decide qué acuarios reciben Reef Buddy {#reef-buddy-and-tank-order}
 
-Tu plan cubre un número fijo de acuarios para el resumen diario de Reef Buddy. Cora se lo da a los primeros según tu orden de **Reordenar acuarios**. Con Essential, y durante la prueba gratuita de 30 días, es solo tu primer acuario. Advanced cubre 5 acuarios y Expert cubre 20. Más información en [Planes y suscripciones](/help/mobile-plans).
+Tu plan cubre un número fijo de acuarios para el resumen diario de Reef Buddy. Cora se lo da a los primeros según tu orden de **Ajustes → Gestionar acuarios → Reordenar acuarios**. Con Essential, y durante la prueba gratuita de 30 días, es solo tu primer acuario. Advanced cubre 5 acuarios y Expert cubre 20. Más información en [Planes y suscripciones](/help/mobile-plans).
 
 Si un acuario no recibe resumen, súbelo al principio de la lista. Los acuarios eliminados no cuentan. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.
 
 ## Quitar un acuario {#removing-a-tank}
 
-1. Abre el perfil del acuario: toca el lápiz de la cabecera del acuario, o ve a **Ajustes**, toca el acuario y elige **Editar acuario**.
+1. Abre el perfil del acuario: toca el nombre del acuario en el panel y elige **Editar acuario**, o ve a **Ajustes**, toca el acuario y elige **Editar acuario**.
 2. Baja hasta el final y toca **Quitar acuario**.
 3. Cora pregunta **¿Quitar este acuario?** Toca **Quitar**.
 
@@ -69,6 +69,6 @@ Cuando quitas un acuario, una copia anonimizada de su historial de parámetros v
 
 ## Restaurar un acuario eliminado {#restoring-a-removed-tank}
 
-Ve a **Ajustes** y toca **Acuarios eliminados**. La fila solo aparece cuando tienes algún acuario eliminado. Toca **Restaurar** junto al acuario. Sus lecturas, su diario y sus dispositivos vuelven tal como estaban.
+Ve a **Ajustes**, toca **Gestionar acuarios** y después **Acuarios eliminados**. La fila **Acuarios eliminados** solo aparece cuando tienes algún acuario eliminado. Toca **Restaurar** junto al acuario. Sus lecturas, su diario y sus dispositivos vuelven tal como estaban.
 
 Cora Mobile no tiene forma de borrar un solo acuario para siempre. La única forma de borrar los datos de un acuario es eliminar tu cuenta. Consulta [Tus datos](/help/mobile-data-export).

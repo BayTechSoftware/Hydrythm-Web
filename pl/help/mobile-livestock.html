@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Obsada | Pomoc Cora</title>
-  <meta name="description" content="Dodaj korale, ryby i bezkręgowce z akwarium i zapisuj straty, fragi, sprzedaże i przeniesienia, żeby później zauważyć wzorce.">
+  <meta name="description" content="Dodaj korale, ryby i bezkręgowce z akwarium, przechowuj ich zdjęcia i dane zakupu oraz zapisuj straty, fragi, sprzedaże i przeniesienia.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/pl/help/mobile-livestock">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-livestock">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-livestock">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Obsada | Pomoc Cora">
-  <meta property="og:description" content="Dodaj korale, ryby i bezkręgowce z akwarium i zapisuj straty, fragi, sprzedaże i przeniesienia, żeby później zauważyć wzorce.">
+  <meta property="og:description" content="Dodaj korale, ryby i bezkręgowce z akwarium, przechowuj ich zdjęcia i dane zakupu oraz zapisuj straty, fragi, sprzedaże i przeniesienia.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/pl/help/mobile-livestock">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/pl/help/mobile-dosing">Produkty dozujące i kalkulator dawek</a></li>
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock" class="cur" aria-current="page">Obsada</a></li>
-<li><a href="/pl/help/mobile-activity">Aktywność i oś czasu</a></li>
+<li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
 <li><a href="/pl/help/max-records">Dziennik, obsada i konserwacja</a></li>
-<li><a href="/pl/help/max-activity">Aktywność na Cora Max</a></li>
+<li><a href="/pl/help/max-activity">Dziennik aktywności na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -173,29 +173,35 @@
       <nav class="crumbs" aria-label="Ścieżka nawigacji"><ol><li><a href="/pl/help/">Pomoc</a></li><li><a href="/pl/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/pl/help/mobile-journal">Zapisy</a></li></ol></nav>
       <h1>Obsada</h1>
       <p class="twin">W Cora Max: <a href="/pl/help/max-records">Dziennik, obsada i konserwacja</a></p>
-      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#summary">Podsumowanie</a></li><li><a href="#adding-something">Dodawanie pozycji</a></li><li><a href="#status">Gdy coś się zmienia</a></li><li><a href="#livestock-and-cora">Obsada a reszta Cory</a></li></ul></nav>
-<p>Obsada to lista korali, ryb i bezkręgowców w Twoim akwarium. Przy każdej pozycji zapisana jest data dodania i to, co się z nią od tego czasu działo.</p>
-<p>Dotknij <strong>Obsada</strong> w rzędzie przycisków pod panelem. Znajdziesz ją też w Ustawieniach → Twoje akwarium → <strong>Obsada</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Spis obsady"><img src="/help/img/mobile-livestock.webp" alt="Spis obsady" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Podsumowanie obsady i ostatnie straty, z pozycjami pogrupowanymi według typu.</figcaption></figure>
+      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#summary">Podsumowanie</a></li><li><a href="#list">Jak znaleźć pozycję</a></li><li><a href="#adding-something">Dodawanie pozycji</a></li><li><a href="#item">Strona pozycji</a></li><li><a href="#status">Gdy coś się zmienia</a></li><li><a href="#livestock-and-cora">Obsada a reszta Cory</a></li></ul></nav>
+<p>Obsada to lista korali, ryb i bezkręgowców w Twoim akwarium. Każda pozycja ma własną stronę ze zdjęciami, szczegółami i historią.</p>
+<p>Na panelu znajdź <strong>Więcej dla tego akwarium</strong> i dotknij <strong>Obsada</strong> w grupie <strong>Opieka</strong>.</p>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Spis obsady"><img src="/help/img/mobile-livestock.webp" alt="Spis obsady" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Twoja lista obsady.</figcaption></figure>
 <h2 id="summary">Podsumowanie</h2>
-<p>Na górze zobaczysz <strong>Podsumowanie obsady</strong> z liczbą korali, ryb i bezkręgowców oraz z liczbą strat zapisanych w ostatnich 90 dniach.</p>
-<p>Pod nim pozycje są pogrupowane według typu, na przykład koral SPS, koral LPS, koral miękki i ryba. Przy każdej widać liczbę sztuk i datę dodania.</p>
-<p>Dotknij <strong>Pokaż utracone</strong> na górze, żeby zobaczyć to, czego nie ma już w akwarium. <strong>Pokaż żywe</strong> wraca do listy.</p>
+<p>Karta na górze pokazuje, ile zwierząt żyje i ile to rodzajów. Jeśli masz wpisane ceny, pokazuje też, ile <strong>wydano</strong>. <strong>przeżyło, 6 mies.</strong> to udział zwierząt, które nadal masz, w porównaniu z tymi utraconymi w ostatnich sześciu miesiącach. Pod nią zobaczysz straty z ostatnich 90 dni.</p>
+<h2 id="list">Jak znaleźć pozycję</h2>
+<p>Lista jest podzielona na grupy <strong>Ryby</strong>, <strong>Koralowce</strong> i <strong>Bezkręgowce</strong>. Ukwiały są razem z koralowcami, a <strong>Inne</strong> z bezkręgowcami.</p>
+<ul><li>Wpisz coś w <strong>Szukaj nazwy lub gatunku</strong>, żeby znaleźć pozycję.</li><li>Dotknij <strong>Wszystkie</strong>, <strong>Ryby</strong>, <strong>Koralowce</strong> albo <strong>Bezkręgowce</strong>, żeby zobaczyć jeden rodzaj.</li><li>Dotknij <strong>Żywe</strong>, <strong>Dawne</strong> albo <strong>Wszystkie</strong>. <strong>Dawne</strong> to to, czego nie ma już w akwarium.</li></ul>
+<p>Każdy wiersz pokazuje zdjęcie, nazwę, liczbę i czas w akwarium. Dotknij wiersza, żeby otworzyć stronę pozycji. Przytrzymaj wiersz, żeby zobaczyć dostępne akcje.</p>
+<p>Jeśli lista jest bardzo długa, Cora pokazuje najpierw najnowsze pozycje. Dotknij <strong>Pokaż starsze zwierzęta i koralowce</strong>, żeby zobaczyć więcej.</p>
 <h2 id="adding-something">Dodawanie pozycji</h2>
-<p>Dotknij <strong>Dodaj do obsady</strong> na dole ekranu i wypełnij:</p>
-<ul><li><strong>Nazwa \</strong>*, czyli jak to nazywasz. To jedyne pole, które musisz wypełnić.</li><li><strong>Typ</strong>: koral SPS, koral LPS, koral miękki, ryba, bezkręgowiec, ukwiał albo inne.</li><li><strong>Gatunek (opcjonalnie)</strong>, jeśli go znasz.</li><li><strong>Liczba</strong>, dla grup, takich jak ławica albo zestaw fragów.</li><li><strong>Notatki (opcjonalnie)</strong> na wszystko inne, na przykład sprzedawcę, miejsce w akwarium albo cenę.</li></ul>
-<p>Data dodania ustawia się na dzisiejszą w chwili zapisu.</p>
+<p>Dotknij <strong>Dodaj do obsady</strong>. Wymagane jest tylko pole <strong>Nazwa \</strong>*.</p>
+<ul><li><strong>Zdjęcia</strong>, do 12 na pozycję. Zrób je przez <strong>Aparat</strong> albo wybierz z <strong>Biblioteka zdjęć</strong>.</li><li><strong>Podstawowe dane</strong>: <strong>Nazwa \</strong>*, <strong>Gatunek (opcjonalnie)</strong>, <strong>Typ</strong> (Koralowiec SPS, Koralowiec LPS, Koralowiec miękki, Ryba, Bezkręgowiec, Anemon albo Inne), <strong>Liczba</strong> i <strong>Dodano do akwarium</strong>. Data domyślnie jest dzisiejsza i możesz ją zmienić.</li><li><strong>Umiejscowienie</strong>, dla koralowców: <strong>Wysokość w zbiorniku</strong>, <strong>Skała lub wyspa</strong> i <strong>Notatka o umieszczeniu</strong>.</li><li><strong>Zakup</strong>: <strong>Cena</strong> z polem <strong>Waluta</strong>, czy dotyczy opcji <strong>Za sztukę</strong> czy <strong>Łącznie</strong>, <strong>Kupiono w</strong>, <strong>Data zakupu</strong>, <strong>Pochodzenie</strong> (<strong>Dziki</strong>, <strong>Hodowlany</strong>, <strong>Z akwakultury</strong> albo <strong>Szczepka lub wymiana</strong>) i <strong>Rozmiar przy zakupie</strong>.</li><li><strong>Notatki (opcjonalnie)</strong>.</li></ul>
+<p>Potem zapisz. Jeśli Cora mówi, że nie udało się dodać albo zapisać pozycji, sprawdź połączenie i spróbuj ponownie.</p>
+<h2 id="item">Strona pozycji</h2>
+<p>Na górze strony są stan, liczba i czas w akwarium. Niżej są te zakładki.</p>
+<ul><li><strong>Przegląd</strong> pokazuje zapłaconą cenę, dni w akwarium, notatki w dzienniku, <strong>Szczegóły</strong>, <strong>Najnowszy wpis w dzienniku</strong> i Twoje <strong>Notatki</strong>.</li><li><strong>Zdjęcia</strong> przechowuje zdjęcia pozycji. Możesz je tu dodawać i usuwać.</li><li><strong>Historia</strong> wymienia, co się działo, na przykład dodanie, zdjęcia, notatki w dzienniku i zmiany stanu. Etykietami pokażesz tylko jeden rodzaj.</li></ul>
+<p>Przyciski na dole to <strong>Notatka</strong>, <strong>Zdjęcie</strong>, <strong>Zapytaj Corę</strong> i <strong>Więcej</strong>. <strong>Zapytaj Corę</strong> otwiera Cora Assistant z wpisanym pytaniem o to zwierzę. Nic nie zostanie wysłane, dopóki tego nie wyślesz. Przy dawnej pozycji zamiast <strong>Notatka</strong> i <strong>Zdjęcie</strong> zobaczysz <strong>Przywróć</strong> i <strong>Dodaj ponownie</strong>. Ołówek na górze otwiera edycję pozycji.</p>
 <h2 id="status">Gdy coś się zmienia</h2>
-<p>Dotknij pozycji, żeby zobaczyć, co możesz z nią zrobić:</p>
-<ul><li><strong>Oznacz jako utracone</strong>, gdy coś padnie. Jeśli pozycja ma liczbę większą niż jeden, Cora zapyta <strong>Ile utracono?</strong>, więc możesz zapisać stratę części grupy. Ustaw datę straty i wybierz <strong>Przyczynę</strong>, na przykład blaknięcie, RTN, agresję albo nieznaną.</li><li><strong>Odfragowano</strong>, gdy koral podzielono na fragi, a kolonia żyje dalej.</li><li><strong>Sprzedano</strong>, gdy trafiło do kogoś innego.</li><li><strong>Przeniesiono</strong>, gdy jest teraz w innym Twoim akwarium.</li><li>Przy pozycji, która już nie żyje, <strong>Przywróć jako żywe</strong> cofa zmianę, na przykład gdy oznaczysz coś przez pomyłkę.</li><li><strong>Edytuj</strong> zmienia szczegóły. <strong>Usuń</strong> całkowicie usuwa pozycję.</li><li><strong>Zobacz historię</strong> otwiera historię pozycji: kiedy ją dodano i kiedy przepadła albo opuściła akwarium.</li></ul>
-<p>Jeśli zapisujesz każdą stratę, później pojawią się wzorce. Może straty skupiają się w jednym rogu akwarium albo następują po konkretnym zdarzeniu.</p>
+<p>Dotknij <strong>Więcej</strong> albo przytrzymaj wiersz na liście. Znajdziesz tam <strong>Edytuj</strong>, <strong>Dodaj zdjęcie</strong>, <strong>Notatka w dzienniku</strong>, <strong>Zapytaj Corę</strong> i te opcje.</p>
+<ul><li><strong>Oznacz jako utracone</strong>, gdy coś padnie. Jeśli liczba jest większa niż jeden, Cora zapyta <strong>Ile utracono?</strong>, więc możesz zapisać stratę części grupy. Ustaw datę i wybierz <strong>Przyczynę</strong>, na przykład nieznane, wybielenie, rtn, agresję albo chorobę.</li><li><strong>Odfragowano</strong>, <strong>Sprzedano</strong> albo <strong>Przeniesiono</strong>. Pozycja trafia do <strong>Dawne</strong>. Jeśli nadal masz kawałek albo trafiła do innego Twojego akwarium, dodaj ją tam jako osobną pozycję.</li><li>Przy dawnej pozycji <strong>Przywróć jako żywe</strong> cofa zmianę. <strong>Dodaj ponownie</strong> zaczyna nową pozycję z tą samą nazwą, gatunkiem i sklepem.</li><li><strong>Usuń</strong> usuwa pozycję i jej zdjęcia na zawsze. Twoje wpisy w dzienniku zostają.</li></ul>
+<p>Jeśli zapisujesz każdą stratę, z czasem mogą się pojawić wzorce, na przykład straty po konkretnym zdarzeniu.</p>
 <aside class="cal cal-note"><p class="cal-t">„Nieznana” to też dobra przyczyna</p><p>Zapisz datę, nawet jeśli nie znasz przyczyny. To z datą będziesz później porównywać.</p></aside>
 <h2 id="livestock-and-cora">Obsada a reszta Cory</h2>
-<p>Cora ocenia Twoje parametry częściowo według tego, jak gęsto obsadzone jest akwarium. Gęsto obsadzony system SPS i lekko obsadzone akwarium z koralami miękkimi nie są oceniane tą samą miarą.</p>
-<p>Możesz też o nią pytać. Cora Assistant odpowiada na pytania w rodzaju <em>„Kiedy dodano Euphyllię młotkową?”</em> albo <em>„Co padło w tym roku?”</em> na podstawie tej listy.</p>
-<p>Zmiany w obsadzie pojawiają się też na <a href="/pl/help/mobile-activity#tank-timeline">osi czasu akwarium</a>. Historię straty albo nowej obsady opisz w <a href="/pl/help/mobile-journal">dzienniku</a>.</p>
-      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-maintenance"><span>Poprzedni</span><b>Konserwacja</b></a><a class="pn-n" href="/pl/help/mobile-activity"><span>Następny</span><b>Aktywność i oś czasu</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-10-13.</p>
+<p>Cora Assistant czyta tę listę, więc możesz pytać go o rzeczy w rodzaju <em>„Kiedy dodano Euphyllię młotkową?”</em> albo <em>„Co padło w tym roku?”</em>.</p>
+<p>Straty i zmiany stanu trafiają też do <a href="/pl/help/mobile-journal">dziennika</a>, a zmiany w obsadzie widać na <a href="/pl/help/mobile-activity#tank-timeline">osi czasu akwarium</a>.</p>
+      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-maintenance"><span>Poprzedni</span><b>Konserwacja</b></a><a class="pn-n" href="/pl/help/mobile-activity"><span>Następny</span><b>Dziennik aktywności i oś czasu</b></a></nav>
+      <p class="stamp">Napisano dla Cora Max 0.28.423 i Cora Mobile 1.4.74. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -586,7 +592,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

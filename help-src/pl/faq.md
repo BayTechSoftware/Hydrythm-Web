@@ -2,7 +2,7 @@
 title: Najczęstsze pytania
 description: Krótkie odpowiedzi o tym, czego potrzebujesz, o Cora Max, korzystaniu z Cory poza domem, sprzęcie, alertach, Reef Buddy, językach, planach i Twoich danych.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max i Cora Mobile dalej pokazują ostatnie dane, które mają, i dalej wsp�
 
 ### Czy mogę przenieść Cora Max do nowej sieci Wi-Fi albo nowego routera? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Tak. Na Cora Max połącz się z nową siecią w **Ustawienia → Ustawienia Cora Max → Wi-Fi**. Akwaria, urządzenia i konto zostają takie same. Sprzęt w starej sieci będzie nieosiągalny, dopóki nie dołączy do nowej, więc połącz ponownie każde urządzenie tak, jak je pierwotnie dodano. Więcej w [Konfiguracji Cora Max](/help/max-setup).
+Tak. Na Cora Max połącz się z nową siecią w **Ustawienia → Ten ekran → Wi-Fi i aktualizacje**. Akwaria, urządzenia i konto zostają takie same. Sprzęt w starej sieci będzie nieosiągalny, dopóki nie dołączy do nowej, więc połącz ponownie każde urządzenie tak, jak je pierwotnie dodano. Więcej w [Konfiguracji Cora Max](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ W Cora Mobile otwórz **Ustawienia** i dotknij **Dodaj akwarium**. Potem przenie
 
 ### Akwarium zostało usunięte przez pomyłkę. Czy mogę je odzyskać? {#can-i-get-a-removed-tank-back}
 
-Tak. Usunięcie akwarium tylko je ukrywa. Otwórz **Ustawienia → Usunięte akwaria** i dotknij **Przywróć**. Jego odczyty, dziennik i urządzenia wrócą takie, jakie były. Jeśli usunięte akwarium nadal wysyła alerty, zobacz [Rozwiązywanie problemów](/help/troubleshooting#alerts-from-a-removed-tank).
+Tak. Usunięcie akwarium tylko je ukrywa. Otwórz **Ustawienia → Zarządzaj akwariami → Usunięte akwaria** i dotknij **Przywróć**. Jego odczyty, dziennik i urządzenia wrócą takie, jakie były. Jeśli usunięte akwarium nadal wysyła alerty, zobacz [Rozwiązywanie problemów](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Sprzęt
 
@@ -136,7 +136,7 @@ Cora go nie ocenia: jego alert jest wyłączony, nie ma zakresu albo odczyt jest
 
 ### Czy mogę wyłączyć powiadomienia w nocy? {#can-i-stop-notifications-at-night}
 
-Cora Mobile nie ma własnych cichych godzin. Użyj w telefonie trybu skupienia albo Nie przeszkadzać i przepuść Corę, jeśli nadal chcesz pilnych alertów. Na Cora Max **Przygaszanie nocne** przyciemnia ekran w nocy, a **Dźwięk alertu** wyłączysz w **DŹWIĘK I GŁOS** w **Ustawienia → Ustawienia Cora Max**. Więcej w [Powiadomieniach](/help/mobile-notifications#quiet-at-night).
+Cora Mobile nie ma własnych cichych godzin. Użyj w telefonie trybu skupienia albo Nie przeszkadzać i przepuść Corę, jeśli nadal chcesz pilnych alertów. Na Cora Max **Przygaszanie nocne** przyciemnia ekran w nocy, a **Dźwięk alertu** wyłączysz w **Ustawienia → Ten ekran → Dźwięk i głos**. Więcej w [Powiadomieniach](/help/mobile-notifications#quiet-at-night).
 
 ### Dlaczego nie dostałem alertu za jeden dziwny odczyt? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy to Twoje codzienne podsumowanie, pisane dla Ciebie bez pytania. Ma na
 
 ### Dlaczego podsumowanie przestało przychodzić albo dlaczego moje drugie akwarium go nie dostaje? {#why-did-my-briefing-stop}
 
-Reef Buddy jest częścią płatnych planów i 30-dniowego okresu próbnego. Każdy plan obejmuje określoną liczbę akwariów, liczonych w kolejności z **Ustawienia → Zmień kolejność akwariów**. W dzień, w którym nic się nie zmieniło, podsumowanie milczy. Więcej w [Rozwiązywaniu problemów](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy jest częścią płatnych planów i 30-dniowego okresu próbnego. Każdy plan obejmuje określoną liczbę akwariów, liczonych w kolejności z **Ustawienia → Zarządzaj akwariami → Zmień kolejność akwariów**. W dzień, w którym nic się nie zmieniło, podsumowanie milczy. Więcej w [Rozwiązywaniu problemów](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### O co mogę pytać Corę i co może zrobić? {#what-can-i-ask-cora}
 

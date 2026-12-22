@@ -2,7 +2,7 @@
 title: Plus d’un appareil Cora
 description: Avec plusieurs appareils Cora, choisissez lequel répond à votre voix et lequel interroge chaque aquarium, et voyez ce qui fonctionne loin de chez vous.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Si l’un de ces messages revient sans cesse, vérifiez qu’un Cora Max à l’
 
 ## Où voir l’état de chaque appareil
 
-Cora Max affiche l’état d’interrogation de chaque aquarium sous **Paramètres → Paramètres Cora Max → État**. Plus de détails dans [Appareils et état des appareils](/help/max-devices).
+Cora Max affiche l’état d’interrogation de chaque aquarium sous **Paramètres → Cet écran → État**. Plus de détails dans [Appareils et état des appareils](/help/max-devices).

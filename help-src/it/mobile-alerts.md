@@ -2,7 +2,7 @@
 title: Avvisi e soglie
 description: Imposta l'intervallo ideale di ogni lettura, scegli ogni quanto un avviso può notificarti e scopri perché un dispositivo "ha smesso di inviare dati".
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Ricevi un avviso quando una lettura esce dall'intervallo che hai impostato. Questa pagina spiega come impostare quegli intervalli, cosa succede quando scatta un avviso e quanto aspetta Cora prima di dire che un dispositivo ha smesso di inviare dati.
 
-Per aprire il **Centro avvisi**, tocca **Avvisi** nella fila di pulsanti sotto la dashboard. Lo trovi anche in Impostazioni → la tua vasca → **Soglie di avviso**.
+Per aprire la pagina **Soglie di avviso**, tocca **Soglie di avviso** sulla dashboard, sotto **Altro per questa vasca → Registri**. Gli intervalli di avviso sono anche in Impostazioni → la tua vasca → **Soglie di avviso**.
 
-![La scheda Attivi del Centro avvisi in Cora Mobile](img/mobile-alerts.webp "Gli avvisi attivi, ognuno con la sua gravità, cosa l'ha fatto scattare e quando, più Vedi la regola e Spiega questo avviso.")
+![La scheda Attivi della pagina Soglie di avviso in Cora Mobile](img/mobile-alerts.webp "Gli avvisi attivi, ognuno con la sua gravità, cosa l'ha fatto scattare e quando, più Vedi la regola e Spiega questo avviso.")
 
-## Il Centro avvisi {#alert-center}
+## La pagina Soglie di avviso {#alert-center}
 
 Ha due schede. **Attivi** elenca gli avvisi in corso in questo momento, con un badge con il numero. **Regole** contiene le regole che li fanno scattare.
 
@@ -92,10 +92,14 @@ Un controller KH AquaWiz genera lo stesso tipo di avviso, per ogni AquaWiz e sen
 - la sua pompa di dosaggio segnala un guasto;
 - la sua sonda del pH si è guastata o sta per finire la sua vita.
 
-Quando l'integratore di alcalinità sta finendo, l'avviso usa il livello impostato sul controller. Puoi comunque cambiarlo nel Centro avvisi. Anche un livello del water box che resta basso o alto per oltre un'ora genera un avviso, ma serve la lettura oraria del Cora Max (vedi [Controllare l'attrezzatura da Cora Max](/help/max-device-control#aquawiz-hourly)): la lettura cloud di AquaWiz ogni 12 ore non lo trasporta.
+Quando l'integratore di alcalinità sta finendo, l'avviso usa il livello impostato sul controller. Puoi comunque cambiarlo nella pagina **Soglie di avviso**. Anche un livello del water box che resta basso o alto per oltre un'ora genera un avviso, ma serve la lettura oraria del Cora Max (vedi [Controllare l'attrezzatura da Cora Max](/help/max-device-control#aquawiz-hourly)): la lettura cloud di AquaWiz ogni 12 ore non lo trasporta.
 
 Se Cora Max non riesce a confermare che una testa DŌS si sia fermata dopo un dosaggio manuale, ricevi una volta una notifica critica, *"[Testa]: potrebbe stare ancora dosando"*. Un banner rosso nella pagina di quella testa, sul telefono e su Cora Max, ti dice di aprire Apex Fusion e rimettere la testa su Auto, e Cora continua a provare a fermarla. Dopo aver controllato la testa in Apex Fusion, tocca **Ho controllato la testa in Fusion** nel banner e conferma. Sul telefono la richiesta passa dal Cora Max della vasca, e il telefono dice *"Hai chiesto a Cora Max di cancellare l’avviso. Qui scompare quando Cora Max lo ha fatto."*
 
+
+## Il tuo dispositivo di risposta smette di ascoltare {#not-listening}
+
+Un Cora Max nella tua casa, il **Dispositivo di risposta**, ascolta "Hey Cora". Se è online ma non ascolta da più di 15 minuti, ricevi *"[Nome]: non ascolta "Hey Cora""*. Riavvia quel Cora Max o scegline un altro in **Impostazioni → Cora Assistant**. Quando torna ad ascoltare, ricevi *"[Nome]: di nuovo in ascolto"*. Non ricevi questo avviso se l'interruttore **Parola di attivazione** è spento. Rientra in **Guasti dell’apparecchiatura** in **Impostazioni → Notifiche**. Un Cora Max offline ha un avviso tutto suo.
 
 ## Un dispositivo ha smesso di inviare dati {#stopped-reporting}
 

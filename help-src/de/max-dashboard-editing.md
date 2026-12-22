@@ -57,9 +57,10 @@ Die Kacheltypen sind Wert, Anzeige, Diagramm, Status, Steckdose, Szene, ReefBeat
 
 
 
-## Steckdosen & Füttern {#outlets-feed}
 
-**Steckdosen & Füttern** im Editor wählt, welche Steckdosen und Fütterungszyklen in **Steuerung** erscheinen, der Schublade, die du unten auf dem Dashboard nach oben wischst. Kacheln fügt es nicht hinzu. Wählst du keine aus, listet Steuerung alle auf. Um eine Steckdose auf das Raster selbst zu legen, füg eine Kachel **Steckdose** hinzu. Mehr dazu unter [Steckdosen und Steuerung](/help/max-controls).
+## Füttern und Steckdosen {#outlets-feed}
+
+**Füttern und Steckdosen** im Editor wählt, welche Steckdosen und Apex-Fütterungszyklen in dem Fenster erscheinen, das du unten auf dem Dashboard nach oben wischst. Kacheln fügt es nicht hinzu. Wählst du keine aus, listet das Fenster alle auf. Um eine Steckdose auf das Raster selbst zu legen, füg eine Kachel **Steckdose** hinzu. Mehr dazu unter [Steckdosen und Steuerung](/help/max-controls).
 
 Entfernst du ein Gerät aus einem Becken, verschwinden seine Kacheln von selbst vom Dashboard, auf deinem Handy und auf jedem Cora Max dieses Beckens. Eine Kachel, deren Gerät weg ist, sagt **Dieses Gerät ist nicht mehr in diesem Becken** und öffnet nichts.
 

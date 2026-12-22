@@ -2,7 +2,7 @@
 title: ICP ve sağlık raporları
 description: ICP testi PDF'i yükleyin ya da laboratuvarınızın göndermesini sağlayın, puanı okuyun, her elementi zaman içinde izleyin ve Sağlık Raporu çalıştırın.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Bir laboratuvar size ilk kez bir sonuç gönderdiğinde Cora, tek bir akvaryumun
 
 ### Güvenilen laboratuvarlar ve laboratuvarların görebildikleri {#trusted-labs}
 
-**Ayarlar → Cora Assistant → Güvenilen laboratuvarlar**, güvendiğiniz her laboratuvarı listeler. Liste en az birine güvendiğinizde görünür. **Geri al** bir laboratuvarı çıkarır, böylece bir sonraki sonucu yeniden onayınızı gerektirir.
+**Ayarlar → Veri paylaşımı → Güvenilen laboratuvarlar**, güvendiğiniz her laboratuvarı listeler. Liste en az birine güvendiğinizde görünür. **Geri al** bir laboratuvarı çıkarır, böylece bir sonraki sonucu yeniden onayınızı gerektirir.
 
 Aynı ekrandaki **Cora'nın analizini laboratuvarlarla paylaşın**, bir laboratuvarın size sonuç gönderdikten sonra neyi göreceğini belirler. Açıkken Cora'nın puanlarını ve yazılı analizini görebilir. Kapalıyken yalnızca sonucun teslim edildiğini görür. Siz açana kadar kapalıdır. Aynı anahtar, bir laboratuvarın size gönderdiği raporda da görünür.
 
@@ -136,4 +136,4 @@ Planınızın sınırına ek olarak Cora günde en fazla 10 ICP yüklemesi kabul
 
 Zeka ekranı iki türü ayrı tutar. Laboratuvar sonuçları **ICP RAPORLARI**, oluşturulan incelemeler **SAĞLIK RAPORLARI** altındadır. Her liste en yeniyi en üstte, puanıyla gösterir. Yeniden tamamen açmak için birine dokunun.
 
-Onlara **Ayarlar**'dan da ulaşabilirsiniz: bir akvaryumu, ardından **ICP Raporları**'nı ya da **Sağlık Raporları**'nı açın.
+İki liste de **Zeka** sekmesindedir. Akvaryumu üstten seçin.

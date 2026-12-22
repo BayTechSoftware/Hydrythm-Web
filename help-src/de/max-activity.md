@@ -1,32 +1,38 @@
 ---
-title: Aktivität auf Cora Max
+title: Aktivitätsprotokoll auf Cora Max
 description: Prüf auf Cora Max, ob ein Befehl deine Ausrüstung wirklich erreicht hat, wer oder was ihn ausgelöst hat und warum einer abgelehnt wurde.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 12
 group: Records
 twin: mobile-activity
 ---
 
-Die Aktivität ist das Protokoll jedes Versuchs, etwas an deiner Ausrüstung zu ändern, und was daraus geworden ist. Es ist dasselbe Protokoll, das dein Handy zeigt. Schau zuerst hier nach, wenn etwas, worum du gebeten hast, anscheinend nicht passiert ist.
+Das Aktivitätsprotokoll ist das Protokoll der Versuche, etwas an deiner Ausrüstung zu ändern, etwa Steckdosen schalten, Dosierungen, Einstellungen von Pumpen und Licht, Zeitpläne und Dosierpläne, und was daraus geworden ist. Es ist dasselbe Protokoll, das dein Handy zeigt. Schau zuerst hier nach, wenn etwas, worum du gebeten hast, anscheinend nicht passiert ist.
 
-Du öffnest sie über das **Beckenmenü** (tippe in der oberen Leiste auf den Beckennamen) oder über **Einstellungen → [dein Becken] → Aktivität**.
+Du öffnest es über das **Beckenmenü** (tippe in der oberen Leiste auf den Beckennamen) oder über **Einstellungen → [dein Becken] → Aktivitätsprotokoll**. Die Kachel **Aktivitätsprotokoll** auf dem Einstellungsbildschirm zeigt dasselbe Protokoll für alle Becken, mit einem Filter für **Alle**, **Zuhause** und jedes Becken.
 
 ![Das Aktivitätsprotokoll auf Cora Max](img/max-activity.webp "Die Legende oben erklärt jedes Ergebnis.")
 
 ## Was dir jeder Eintrag sagt {#what-each-entry-tells-you}
 
-Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückförderpumpe: Ausgeschaltet*, und die Uhrzeit. Außerdem sagt sie dir zwei weitere Dinge.
+Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückförderpumpe: Ausgeschaltet*, und die Uhrzeit. Gibt es einen Wert, einen Kopf oder einen Anschluss, zeigt die Zeile ihn. Außerdem sagt sie dir zwei weitere Dinge.
 
 
 Um zu sehen, was eine Szene oder eine Automation getan hat, tippe auf **Zuhause** (oder **Alle**).
 
 **Becken, Zuhause oder Alle.** Oben sitzen drei Chips: der Name deines Beckens, **Zuhause** und **Alle**. **Zuhause** listet Aktionen, die zu keinem Becken gehören. Eine Szene oder Automation, die kein Becken oder mehr als eines betrifft, legt ihre Zeile **Szene** (*Szene ausgeführt*) hier ab. **Alle** zeigt das Becken und Zuhause zusammen, das Neueste zuerst.
 
-**Wer es ausgelöst hat.** Zum Beispiel **Auf diesem Cora getippt**, **Sprache auf diesem Cora**, **Cora-App**, **Sprache in der Cora-App**, **Automationsregel** oder **Aus der Cloud gesendet**.
+**Wer es ausgelöst hat.** Zum Beispiel **Auf diesem Cora getippt**, **Sprache auf diesem Cora**, **Cora-App**, **Sprache in der Cora-App**, **Automationsregel**, **Von Cora Cloud gesendet** oder **Am Gerät geändert**.
 
 
 **Welchen Weg es genommen hat.** **LAN** heißt, es lief über dein eigenes Netzwerk. **ÜBER CLOUD** heißt, es lief über Cora Cloud. Hast du mehr als ein Cora Max, steht im Eintrag auch, welches es ausgeführt hat.
+
+## Änderungen außerhalb von Cora {#outside-changes}
+
+Wird eine Neptune Apex-Steckdose oder eine Red Sea ReefRun-Pumpe am Gerät oder in der App des Herstellers geschaltet, erscheint sie als **Am Gerät geändert**. Eine Apex-Steckdose zählt, wenn sie von Hand auf Ein oder Aus geschaltet wird. Was das Apex-Programm in Auto tut, wird nicht protokolliert.
+
+Protokolliert werden nur Ein und Aus, keine Geschwindigkeiten oder Modi. Cora bemerkt die Änderung beim nächsten Ablesen, die Uhrzeit in der Zeile kann also ein paar Minuten später liegen. Auch Jecod-Pumpen werden protokolliert. Sie werden seltener gelesen, alle 30 Minuten, wenn du nichts änderst. Ihre Zeile kann also so viel später kommen. Für ein Schalten, während Cora das Gerät nicht gelesen hat, etwa während dieses Cora Max aus war, wird nichts protokolliert. Kann Cora nicht sagen, wer geschaltet hat, lässt es die Zeile weg.
 
 ## Die vier Ergebnisse
 
@@ -55,4 +61,4 @@ Wenn es dann immer noch keinen Sinn ergibt, siehe [Herausfinden, warum sich etwa
 
 ## Zusammen mit dem Tagebuch lesen
 
-Die Aktivität zeigt, was das System getan hat. Das [Tagebuch](/help/max-records#journal) zeigt, was du von Hand gemacht hast. Zusammen erklären sie die meisten Überraschungen.
+Das Aktivitätsprotokoll zeigt, was das System getan hat. Das [Tagebuch](/help/max-records#journal) zeigt, was du von Hand gemacht hast. Zusammen erklären sie die meisten Überraschungen.

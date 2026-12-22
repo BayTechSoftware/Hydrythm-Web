@@ -109,7 +109,7 @@
 <li><a href="/pl/help/mobile-dosing">Produkty dozujące i kalkulator dawek</a></li>
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
-<li><a href="/pl/help/mobile-activity">Aktywność i oś czasu</a></li>
+<li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Zapisy</summary><ul>
 <li><a href="/pl/help/max-records">Dziennik, obsada i konserwacja</a></li>
-<li><a href="/pl/help/max-activity">Aktywność na Cora Max</a></li>
+<li><a href="/pl/help/max-activity">Dziennik aktywności na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -181,11 +181,12 @@
 <p>Gdy alert dotyczy dozownika, na przykład kończącego się płynu w głowicy DŌS albo ReefDose lub pominiętej dawki, karta ma też przycisk <strong>Otwórz DŌS</strong> albo <strong>Otwórz ReefDose</strong>. Przenosi on na stronę tego dozownika, gdzie ustawia się jego alerty.</p>
 <p>Jeśli Uśpij albo Odrzuć pokaże błąd, spróbuj jeszcze raz. Jeśli błąd się powtarza, zobacz <a href="/pl/help/troubleshooting#an-alert-is-not-clearing">Alert nie znika</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Uśpienie działa tylko na tym Cora Max</p><p>Gdy alert jest uśpiony albo odrzucony, ten Cora Max przestaje go wyświetlać, odtwarzać dźwięk i wypowiadać, a alert znika z górnego paska. Telefon nadal dostaje powiadomienia, inne ekrany Cora Max nadal pokazują alert, alert zostaje w <strong>Historii powiadomień</strong>, a ustawienia alertów się nie zmieniają.</p></aside>
+<p>Gdy <strong>Urządzenie odpowiadające</strong> jest online, ale od ponad 15 minut nie nasłuchuje „Hey Cora”, też dostajesz alert. Zobacz <a href="/pl/help/mobile-alerts#not-listening">Urządzenie odpowiadające przestaje nasłuchiwać</a>.</p>
 <h2 id="alerty-na-gornym-pasku">Alerty na górnym pasku</h2>
 <p>Każdy aktywny alert pojawia się też jako mała etykieta na górnym pasku, dość duża, żeby zauważyć ją z drugiego końca pokoju. Jeśli wszystkie się nie mieszczą, zobaczysz <strong>+2</strong> (albo inną liczbę).</p>
 <ul><li>Dotknij etykiety, żeby przywrócić ten alert na środek ekranu.</li><li>Dotknij <strong>+2</strong>, żeby otworzyć <strong>Aktywne alarmy</strong>, listę wszystkiego, co jest aktywne. Dotknij pozycji na liście, żeby ją otworzyć.</li></ul>
 <h2 id="skrzynka-powiadomien">Skrzynka powiadomień</h2>
-<p><strong>Ustawienia → Ustawienia Cora Max → Historia powiadomień</strong> to skrzynka całego Twojego konta. Zawiera każde podsumowanie, alarm i komunikat konta dla Twojego systemu, także te, których nie zgłosił ten ekran, i wszystko, co ominęło telefon. Gdy odczyt wyjdzie poza zakres i wróci, zobaczysz oba zdarzenia.</p>
+<p><strong>Ustawienia → Alerty i podsumowanie → Historia powiadomień</strong> to skrzynka całego Twojego konta. Zawiera każde podsumowanie, alarm i komunikat konta dla Twojego systemu, także te, których nie zgłosił ten ekran, i wszystko, co ominęło telefon. Gdy odczyt wyjdzie poza zakres i wróci, zobaczysz oba zdarzenia.</p>
 <h2 id="editing-thresholds">Edytowanie progów</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Ustawienia akwarium na Cora Max, z Progami alertów, Jednostkami i Głównym Cora Max"><img src="/help/img/max-tank-settings.webp" alt="Ustawienia akwarium na Cora Max, z Progami alertów, Jednostkami i Głównym Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Najpierw Progi alertów i Jednostki, potem Główny Cora Max dla tego akwarium.</figcaption></figure>
 <p>Dotknij nazwy akwarium na górnym pasku i wybierz <strong>Progi alertów</strong> albo przejdź do <strong>Ustawienia → [Twoje akwarium] → Progi alertów</strong>. Oba otwierają te same zakresy, które widzisz w telefonie, a zmiana wprowadzona tutaj działa wszędzie.</p>
@@ -194,16 +195,16 @@
 <figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Lista Progi alertów na Cora Max"><img src="/help/img/max-alerts.webp" alt="Lista Progi alertów na Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Każdy odczyt ma własny przełącznik. Odczyt bez alertu pokazuje Brak ustawionego alertu i przycisk Dodaj alert.</figcaption></figure>
 <p>Arkusz progu ma ten sam przełącznik na górze, obok <strong>Alert włączony</strong> albo <strong>Alert wyłączony</strong>. Jeśli zapiszesz nowy zakres dla wyłączonego alertu, Cora zapyta <strong>Włączyć ten alert?</strong> Dotknij <strong>Włącz</strong>, żeby włączyć go z nowymi wartościami, albo <strong>Zostaw wyłączony</strong>, żeby zapisać wartości i zostawić alert wyłączony.</p>
 <h2 id="doser-alerts">Alerty urządzeń i zasobów</h2>
-<p>Sprzęt, w którym coś się kończy, ma na swojej stronie na Cora Max przycisk <strong>Ustawienia alertów</strong>. Dotyczy to Tridenta (odczynniki i odpady), głowic DŌS, Red Sea™ ReefDose, ReefATO+ i ReefMat. Wybierz poziom, o którym chcesz wiedzieć, a po jego przekroczeniu dostaniesz jedno powiadomienie. W głowicy DŌS <strong>Alerty o pominiętej dawce</strong> informują też, gdy głowica pominie zaplanowane dawki.</p>
+<p>Sprzęt, w którym coś się kończy, ma na swojej stronie na Cora Max pozycję <strong>Alerty</strong> w menu z trzema kropkami w prawym górnym rogu. Dotyczy to Tridenta (odczynniki i odpady), głowic DŌS, Red Sea™ ReefDose, ReefATO+ i ReefMat. Wybierz poziom, o którym chcesz wiedzieć, a po jego przekroczeniu dostaniesz jedno powiadomienie. W głowicy DŌS <strong>Alerty o pominiętej dawce</strong> informują też, gdy głowica pominie zaplanowane dawki.</p>
 <p>Co oznacza każdy alert dozownika, opisują <a href="/pl/help/mobile-device-control#doser-alerts">Alerty dozownika</a>.</p>
 <p>Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, czerwony baner na stronie tej głowicy mówi, że może nadal dozować, i prosi o otwarcie Apex Fusion oraz przestawienie jej na Auto. Cora Max próbuje ją dalej zatrzymać, a <strong>Spróbuj zatrzymać teraz</strong> próbuje od razu jeszcze raz. Dostajesz też raz krytyczne powiadomienie, <em>„[Głowica]: może nadal dozować”</em>. Gdy sprawdzisz głowicę w Apex Fusion, dotknij <strong>Głowicę sprawdzono w Fusion</strong> i potwierdź przyciskiem <strong>Wyczyść</strong>. Cora Max przestaje wtedy próbować, a do Apex nic nie jest wysyłane.</p>
 <h2 id="dzwiek-alertu-alerty-glosowe-i-wybudzanie-ekranu">Dźwięk alertu, alerty głosowe i wybudzanie ekranu</h2>
-<p>Te ustawienia dotyczą tylko tego ekranu. Znajdziesz je w <strong>Ustawienia → Ustawienia Cora Max</strong>.</p>
-<ul><li><strong>Dźwięk alertu</strong> (w <strong>DŹWIĘK I GŁOS</strong>) odtwarza dźwięk, gdy przychodzi nowy alert. Suwak ustawia głośność.</li><li><strong>Alerty głosowe</strong> (w <strong>DŹWIĘK I GŁOS</strong>) sprawiają, że Cora wypowiada alert na głos.</li><li><strong>Włącz ekran przy alarmie</strong> (w <strong>EKRAN</strong>) rozjaśnia przyciemniony ekran, gdy przychodzi alert. Alerty krytyczne zawsze go wybudzają.</li></ul>
+<p>Te ustawienia dotyczą tylko tego ekranu. Znajdziesz je w <strong>Ustawienia → Ten ekran</strong>.</p>
+<ul><li><strong>Dźwięk alertu</strong> (w zakładce <strong>Dźwięk i głos</strong>) odtwarza dźwięk, gdy przychodzi nowy alert. Suwak ustawia głośność.</li><li><strong>Alerty głosowe</strong> (w zakładce <strong>Dźwięk i głos</strong>) sprawiają, że Cora wypowiada alert na głos.</li><li><strong>Włącz ekran przy alarmie</strong> (w zakładce <strong>Ekran</strong>) rozjaśnia przyciemniony ekran, gdy przychodzi alert. Alerty krytyczne zawsze go wybudzają.</li></ul>
 <p>Żeby Cora Max w ogóle nie pokazywał alertów na ekranie, otwórz Cora Mobile, przejdź do <strong>Urządzenia →</strong> Twój Cora Max i wyłącz <strong>Alerty</strong>. Historia powiadomień i powiadomienia w telefonie się nie zmieniają.</p>
 <aside class="cal cal-note"><p class="cal-t">Jeden alert dla całego konta</p><p>Każde urządzenie nie tworzy własnej kopii alertu. Cora Max, telefon i każdy inny ekran pokazują ten sam, a znika on wszędzie, gdy odczyt wróci do zakresu z małym zapasem. Urządzenie, które raportuje cały czas, potrzebuje dwóch odczytów z rzędu poza zakresem, zanim zadziała nowy alert.</p></aside>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-devices"><span>Poprzedni</span><b>Urządzenia i ich stan</b></a><a class="pn-n" href="/pl/help/max-automation"><span>Następny</span><b>Sceny na Cora Max</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.395 i Cora Mobile 1.4.57. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.423 i Cora Mobile 1.4.74. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -594,7 +595,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=6afbc58d2a').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -205,9 +205,9 @@
 <h2 id="lab-and-icp-emails">Laboratuvar ve ICP e-postaları</h2>
 <p>Laboratuvarlar ve e-postayla gelen ICP sonuçları hesabınızı e-posta adresiyle bulur. Laboratuvarınız giriş yaptığınız adresten farklı bir adres biliyorsa ya da gizli bir Apple e-postasıyla giriş yaptıysanız onu <strong>Ayarlar → hesap kartınız → Laboratuvar ve ICP e-postaları</strong> altında ekleyin. <strong>Laboratuvar e-postası ekle</strong>'ye, ardından <strong>Kodu gönder</strong>'e dokunun, e-postadaki 6 haneli kodu girin ve <strong>Doğrula</strong>'ya dokunun. En fazla 3 adres ekleyebilirsiniz. Adımlar <a href="/tr/help/mobile-icp-health">ICP ve sağlık raporları</a> sayfasında.</p>
 <h2 id="signing-out">Çıkış yapma</h2>
-<p><strong>Ayarlar → hesabınız → Çıkış Yap</strong> bu cihazdan çıkış yapar. Hiçbir şey silinmez ve yeniden giriş yaptığınızda akvaryumlarınız, ölçümleriniz ve cihazlarınız yerli yerindedir. Çıkış yapmanın hesabınızı silmekten farkı <a href="/tr/help/mobile-data-export">Verileriniz</a> sayfasında anlatılır.</p>
+<p><strong>Ayarlar → hesap kartınız → Çıkış Yap</strong> bu cihazdan çıkış yapar. Hiçbir şey silinmez ve yeniden giriş yaptığınızda akvaryumlarınız, ölçümleriniz ve cihazlarınız yerli yerindedir. Çıkış yapmanın hesabınızı silmekten farkı <a href="/tr/help/mobile-data-export">Verileriniz</a> sayfasında anlatılır.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-tanks"><span>Önceki</span><b>Akvaryumlarınızı yönetme</b></a><a class="pn-n" href="/tr/help/mobile-dashboard"><span>Sonraki</span><b>Panonuzu okuma</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Référence des widgets | Aide Cora</title>
-  <meta name="description" content="Chaque type de widget du tableau de bord de Cora Mobile, de la valeur, la jauge, le graphique, l’état et la prise aux tuiles d’appareils, et quand utiliser chacun.">
+  <meta name="description" content="Tous les widgets du tableau de bord de Cora Mobile, des styles de nombre, jauges et graphiques aux tuiles combinées, de dosage, de prise et d’appareils.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/fr/help/mobile-widgets">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-widgets">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-widgets">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Référence des widgets | Aide Cora">
-  <meta property="og:description" content="Chaque type de widget du tableau de bord de Cora Mobile, de la valeur, la jauge, le graphique, l’état et la prise aux tuiles d’appareils, et quand utiliser chacun.">
+  <meta property="og:description" content="Tous les widgets du tableau de bord de Cora Mobile, des styles de nombre, jauges et graphiques aux tuiles combinées, de dosage, de prise et d’appareils.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/fr/help/mobile-widgets">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -173,26 +173,27 @@
       <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/fr/help/">Aide</a></li><li><a href="/fr/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/fr/help/mobile-dashboard">Votre tableau de bord</a></li></ol></nav>
       <h1>Référence des widgets</h1>
       
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-widget-types">Les types de widget</a></li><li><a href="#sizing">Taille</a></li><li><a href="#what-a-parameter-widget-shows">Ce qu’affiche un widget de paramètre</a></li><li><a href="#value">Valeur</a></li><li><a href="#gauge">Jauge</a></li><li><a href="#graph">Graphique</a></li><li><a href="#status">État</a></li><li><a href="#outlet">Prise</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Tuiles de doseur</a></li></ul></nav>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-widget-types">Les types de widget</a></li><li><a href="#sizing">Taille</a></li><li><a href="#what-a-parameter-widget-shows">Ce qu’affiche un widget de paramètre</a></li><li><a href="#value">Tuiles de nombre</a></li><li><a href="#gauge">Jauge</a></li><li><a href="#graph">Graphique</a></li><li><a href="#status">État</a></li><li><a href="#combined">Combiné</a></li><li><a href="#dosing-tile">Dosage</a></li><li><a href="#outlet">Prise</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Tuiles de doseur</a></li></ul></nav>
 <p>Un widget est une tuile de votre tableau de bord, et il affiche une seule chose. Cette page passe en revue chaque type et ce que vous pouvez y régler.</p>
 <p>Vous ajoutez et disposez les widgets dans <a href="/fr/help/mobile-dashboard-editing">l’éditeur de tableau de bord</a>. Touchez-y un widget pour ouvrir ses réglages : <strong>Type</strong> et <strong>Paramètre</strong> pour un paramètre, la prise ou l’appareil pour les autres, puis <strong>Largeur</strong> et <strong>Hauteur</strong>, et <strong>Plage de temps</strong> pour un graphique.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La feuille de réglages d’un widget dans Cora Mobile"><img src="/help/img/mobile-widget-config.webp" alt="La feuille de réglages d’un widget dans Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La moitié inférieure des réglages d’un widget : le paramètre, la largeur, la hauteur et la plage de temps, puis Retirer et Terminé.</figcaption></figure>
 <h2 id="the-widget-types">Les types de widget</h2>
-<div class="tw"><table class="stack"><thead><tr><th>Type</th><th>Affiche</th></tr></thead><tbody><tr><td data-th="Type"><strong>Valeur</strong></td><td data-th="Affiche">La mesure actuelle, son unité, son âge et sa source</td></tr><tr><td data-th="Type"><strong>Jauge</strong></td><td data-th="Affiche">Un arc avec votre plage marquée dessus et un curseur sur la valeur</td></tr><tr><td data-th="Type"><strong>Graphique</strong></td><td data-th="Affiche">Une tendance sur une plage de temps que vous choisissez</td></tr><tr><td data-th="Type"><strong>État</strong></td><td data-th="Affiche">La mesure en texte simple avec un point de couleur</td></tr><tr><td data-th="Type"><strong>Prise</strong></td><td data-th="Affiche">Une commande à trois positions : Auto, Off, On</td></tr><tr><td data-th="Type"><strong>ReefBeat</strong></td><td data-th="Affiche">Un appareil Red Sea™, avec son propre résumé</td></tr><tr><td data-th="Type"><strong>Module Apex</strong></td><td data-th="Affiche">Un module Apex installé, comme un Trident ou un DŌS</td></tr><tr><td data-th="Type"><strong>Jecod™</strong></td><td data-th="Affiche">Une pompe Jecod, avec son mode et son intensité</td></tr></tbody></table></div>
-<p>Tout ce qui suit Prise est une tuile d’<strong>appareil</strong>. Chacune appartient à un équipement plutôt qu’à un paramètre, et affiche ce que cet appareil remonte. Cora Max a aussi une tuile <strong>Scène</strong>, que vous ajoutez sur Cora Max. Voir <a href="/fr/help/max-dashboard-editing">Modifier le tableau de bord Cora Max</a>.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Type</th><th>Affiche</th></tr></thead><tbody><tr><td data-th="Type"><strong>Essentiel</strong>, <strong>Plage</strong>, <strong>Tendance</strong>, <strong>Variation</strong>, <strong>Détaillé</strong></td><td data-th="Affiche">Une mesure en chiffre, en cinq styles</td></tr><tr><td data-th="Type"><strong>Jauge</strong></td><td data-th="Affiche">La mesure sur une échelle</td></tr><tr><td data-th="Type"><strong>Graphique</strong></td><td data-th="Affiche">Une tendance sur une plage de temps que vous choisissez</td></tr><tr><td data-th="Type"><strong>État</strong></td><td data-th="Affiche">La mesure en texte simple</td></tr><tr><td data-th="Type"><strong>Combiné</strong></td><td data-th="Affiche">Plusieurs mesures dans une tuile</td></tr><tr><td data-th="Type"><strong>Dosage</strong></td><td data-th="Affiche">Vos têtes de dosage dans une tuile</td></tr><tr><td data-th="Type"><strong>Prise</strong></td><td data-th="Affiche">Une commande à trois positions : Auto, Off, On</td></tr><tr><td data-th="Type"><strong>ReefBeat</strong></td><td data-th="Affiche">Un appareil Red Sea™, avec son propre résumé</td></tr><tr><td data-th="Type"><strong>Module Apex</strong></td><td data-th="Affiche">Un module Apex installé, comme un Trident ou un DŌS</td></tr><tr><td data-th="Type"><strong>Jecod™</strong></td><td data-th="Affiche">Une pompe Jecod, avec son mode et son intensité</td></tr></tbody></table></div>
+<p>Les tuiles listées après <strong>Prise</strong> sont des tuiles d’<strong>appareil</strong>. Chacune appartient à un équipement plutôt qu’à un paramètre, et affiche ce que cet appareil remonte. Cora Max a aussi une tuile <strong>Scène</strong>, que vous ajoutez sur Cora Max. Voir <a href="/fr/help/max-dashboard-editing">Modifier le tableau de bord Cora Max</a>.</p>
 <h2 id="sizing">Taille</h2>
-<p><strong>Largeur</strong> et <strong>Hauteur</strong> peuvent chacune valoir <strong>1×</strong> ou <strong>2×</strong> : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Un graphique ne fait jamais une seule case de large. Sur un tableau de bord à trois colonnes, une jauge de deux cases de large occupe les deux tiers de la rangée. C’est en général une bonne forme pour votre paramètre le plus important.</p>
+<p><strong>Largeur</strong> et <strong>Hauteur</strong> peuvent chacune valoir <strong>1×</strong> ou <strong>2×</strong> : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Les tuiles <strong>Combiné</strong> et <strong>Dosage</strong> peuvent être aussi larges que le tableau de bord. Les tuiles graphique et combinées font au moins deux cases de large.</p>
 <h2 id="what-a-parameter-widget-shows">Ce qu’affiche un widget de paramètre</h2>
-<p>Les widgets Valeur, Jauge, Graphique et État affichent tous un paramètre mesuré, et ils montrent toujours trois choses. Les tuiles de prises et d’appareils affichent leur propre état, car il n’y a pas une seule mesure derrière elles.</p>
-<ul><li><strong>La valeur</strong>, en grands caractères</li><li><strong>L’âge</strong> (<code>maintenant</code>, <code>1 h</code>, <code>2 j</code>), c’est-à-dire depuis combien de temps la source a confirmé la valeur pour la dernière fois. Pour une sonde, c’est le dernier contact de son appareil, donc une mesure stable reste fraîche. Pour un résultat de kit de test ou d’ICP, c’est le moment où vous avez fait le test. Plus de détails dans <a href="/fr/help/mobile-dashboard#how-to-read-a-parameter-widget">Lire votre tableau de bord</a>.</li><li><strong>La source</strong>, un petit badge qui indique d’où vient le chiffre</li></ul>
+<p>Une tuile de paramètre affiche le nom du paramètre et la dernière valeur. Une mesure dans la plage ne porte aucun avertissement. Une mesure à surveiller fait passer la tuile à l’orange ou au rouge et dit pourquoi, par exemple <strong>Proche limite</strong> ou <strong>Au-dessus de la cible</strong>. Voir <a href="/fr/help/mobile-dashboard#colours">Couleurs</a>.</p>
+<p>Dès qu’une mesure a plus de 15 minutes, la tuile affiche aussi son âge, comme <code>1 h</code> ou <code>2 j</code>. Plus de détails dans <a href="/fr/help/mobile-dashboard#how-to-read-a-parameter-widget">Lire votre tableau de bord</a>.</p>
 <p>Un widget de paramètre n’a pas de réglage de plage ni de source à lui. La plage vient des seuils d’alerte de l’aquarium (appui long sur le widget dans le tableau de bord), et la source de l’<a href="/fr/help/mobile-probes">Association des paramètres</a>. Touchez le widget dans le tableau de bord pour voir tout son historique, chaque source qui le signale et votre plage d’alerte.</p>
-<h2 id="value">Valeur</h2>
-<p>C’est le chiffre brut. Il affiche la mesure actuelle, son unité, son âge et sa provenance.</p>
-<p>Utilisez-le pour les paramètres que vous suivez par leur chiffre plus que par leur tendance, comme le calcium, le magnésium ou les nitrates.</p>
+<h2 id="value">Tuiles de nombre</h2>
+<p>Une tuile de nombre affiche la mesure en grands caractères. Choisissez un style :</p>
+<div class="tw"><table class="stack"><thead><tr><th>Style</th><th>Ce qui s’ajoute au chiffre</th></tr></thead><tbody><tr><td data-th="Style"><strong>Essentiel</strong></td><td data-th="Ce qui s’ajoute au chiffre">Rien. Juste la valeur et l’éventuel avertissement</td></tr><tr><td data-th="Style"><strong>Plage</strong></td><td data-th="Ce qui s’ajoute au chiffre">Une barre qui situe la valeur par rapport à votre cible</td></tr><tr><td data-th="Style"><strong>Tendance</strong></td><td data-th="Ce qui s’ajoute au chiffre">De combien elle a bougé et un petit graphique</td></tr><tr><td data-th="Style"><strong>Variation</strong></td><td data-th="Ce qui s’ajoute au chiffre">La variation en grands caractères, et la valeur de départ</td></tr><tr><td data-th="Style"><strong>Détaillé</strong></td><td data-th="Ce qui s’ajoute au chiffre">Un graphique plus grand avec le minimum, le maximum, la moyenne et la cible</td></tr></tbody></table></div>
+<p>Les résultats de kit de test et de laboratoire sont comparés au test précédent. Les sondes et les testeurs automatiques sont comparés à la valeur d’il y a 24 heures.</p>
+<p>Une petite tuile en montre moins. <strong>Détaillé</strong> demande une tuile de deux cases de large et deux de haut, et s’affiche comme <strong>Tendance</strong> quand la place manque. <strong>Plage</strong> s’affiche aussi comme <strong>Tendance</strong> quand il n’y a pas de plage. Sur une tuile étroite, comme sur un tableau de bord à 4 colonnes, vous ne voyez parfois que le nom, la valeur et l’unité.</p>
 <h2 id="gauge">Jauge</h2>
-<p>Une jauge est un arc avec votre plage d’alerte marquée dessus, et un curseur sur la valeur actuelle. La couleur du curseur vous dit où vous en êtes : dans la plage, en dérive ou hors plage.</p>
+<p>Une jauge montre où se situe la valeur sur une échelle. Une grande tuile dessine un arc avec la valeur au milieu. Une petite tuile montre la valeur avec une fine barre en dessous. Des repères rouges apparaissent au bout de l’échelle quand la valeur est près de cette limite ou la dépasse. Sans plage, il n’y a pas de repère de valeur.</p>
 <p>Utilisez-la pour les paramètres que vous gérez activement, comme l’alcalinité, le pH, la salinité ou la température.</p>
-<aside class="cal cal-note"><p class="cal-t">Faites des jauges d’au moins deux colonnes de large</p><p>Sur une seule colonne, l’arc est trop petit pour être lu rapidement. Si vous manquez de place, utilisez un widget <strong>Valeur</strong>.</p></aside>
 <h2 id="graph">Graphique</h2>
 <p>Un graphique est une mini-courbe sur une plage de temps que vous choisissez : 1 h, 6 h, 24 h, 7 j, 30 j ou 1 an. Il marque le point haut et le point bas et indique la valeur actuelle.</p>
 <p>Pour un paramètre que vous testez (avec un Trident ou un kit de test), la courbe relie vos vrais tests. S’il n’y a qu’un test dans la période, la courbe part du test précédent, et il n’y a ni point haut ni point bas. S’il n’y a aucun test dans la période, ou rien d’antérieur à relier à un test unique, la tuile affiche <strong>Collecte en cours…</strong> à la place d’une courbe.</p>
@@ -200,9 +201,18 @@
 <p>Un graphique fait toujours <strong>au moins deux cases de large</strong>. Une mini-courbe serrée dans une seule case ne vous apprend rien, donc l’éditeur ne vous laisse pas en créer une.</p>
 <aside class="cal cal-note"><p class="cal-t">Choisissez la plage adaptée au paramètre</p><p>Le pH oscille sur un cycle quotidien, donc 24 heures vous montrent le schéma. L’alcalinité évolue sur plusieurs jours, donc 7 ou 30 jours vous en disent bien plus.</p></aside>
 <h2 id="status">État</h2>
-<p>Il affiche la mesure en texte simple, avec un point de couleur pour dans la plage, en dérive ou hors plage. Utilisez-le pour un paramètre qui n’a pas de plage de jauge utile.</p>
+<p>Il affiche la mesure en texte simple. Quand elle demande un coup d’œil, il indique <strong>Proche limite</strong> ou <strong>Hors plage</strong>. Utilisez-le pour un paramètre qui n’a pas de plage de jauge utile.</p>
+<h2 id="combined">Combiné</h2>
+<p>Une seule tuile pour plusieurs mesures. Touchez une mesure pour ouvrir son historique.</p>
+<ul><li><strong>Chimie</strong> : alcalinité, calcium et magnésium.</li><li><strong>Nutriments</strong> : nitrates et phosphates.</li><li><strong>Température</strong> : les dernières 24 heures, avec sous le graphique une ligne qui montre quand votre chauffage, votre refroidisseur ou votre ventilateur était en marche. Vérifiez sous <strong>Chauffage et refroidissement</strong>, dans les réglages de la tuile, que chaque prise est bien désignée.</li><li><strong>pH et CO₂ ambiant</strong> : les deux sur un seul graphique. La tuile est proposée quand l’aquarium mesure le CO₂ ambiant.</li></ul>
+<h2 id="dosing-tile">Dosage</h2>
+<p>Une seule tuile pour les têtes de dosage de l’aquarium, de votre Apex DŌS, de votre ReefDose ou de vos doseurs Jecod.</p>
+<ul><li>Une barre pleine représente ce que la pompe déclare avoir distribué.</li><li>Un repère noir montre où le programme devrait en être à cet instant.</li><li>Une barre vide en pointillés veut dire que le doseur ne remonte pas ses distributions. Une dose prévue n’est jamais affichée comme distribuée.</li></ul>
+<p>Bleu veut dire conforme au programme, orange qu’il reste peu, et rouge une dose manquée, un récipient vide ou une panne. La tuile écrit la raison. Elle montre aussi la prochaine dose et ce qui reste quand le doseur les remonte.</p>
+<p>La tuile ne montre que ce que le doseur remonte. Elle ne peut pas savoir si le liquide est bien arrivé dans l’aquarium : vérifiez donc vos récipients et testez votre eau comme d’habitude.</p>
+<p>Dans les réglages de la tuile, vous pouvez ordonner les têtes et en masquer certaines.</p>
 <h2 id="outlet">Prise</h2>
-<p>C’est un interrupteur à trois positions pour une prise Apex : <strong>Auto</strong>, <strong>Off</strong> et <strong>On</strong>. Vous choisissez la prise qu’il commande.</p>
+<p>C’est un interrupteur à trois positions pour une prise, comme une prise Apex : <strong>Auto</strong>, <strong>Off</strong> et <strong>On</strong>. Vous choisissez la prise qu’il commande.</p>
 <ul><li><strong>Auto</strong> rend la prise à ce qui la pilote normalement. Ce peut être un programme, une règle ou le contrôleur auquel elle appartient.</li><li><strong>Off</strong> et <strong>On</strong> sont des forçages manuels. Ils restent en place jusqu’à ce que vous les changiez.</li></ul>
 <aside class="cal cal-warning"><p class="cal-t">Les forçages manuels ne s’arrêtent pas tout seuls</p><p>Off veut dire éteint jusqu’à ce que vous remettiez sur Auto. Si vous éteignez une pompe de remontée pour travailler dans l’aquarium, remettez-la sur Auto quand vous avez fini. Cora ne le fera pas pour vous.</p></aside>
 <h2 id="reefbeat">ReefBeat</h2>
@@ -212,7 +222,7 @@
 <p>Une tuile de doseur (un DŌS Apex ou un ReefDose) affiche une ligne par tête. Un nom de tête n’est jamais réduit en dessous d’une taille lisible. Sur une tuile haute, la ligne prend deux lignes, avec le nom sur la première et ce qui reste sur la seconde, par exemple <em>40 j</em> et <em>2,8 L</em>. Sur une tuile basse, la ligne de détail disparaît et le nom reste lisible.</p>
 <p>Choisissez ce qui vient en premier avec <strong>Afficher le reste en</strong> : <strong>Jours</strong> ou <strong>Millilitres (mL)</strong>. Une tête ReefDose sans nom propre est affichée avec le nom de l’appareil suivi de « tête » et de son numéro. Une tuile de doseur Jecod est en lecture seule et affiche le plan quotidien, car Jecod n’indique pas combien il reste dans le flacon.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-dashboard-editing"><span>Précédent</span><b>Modifier votre tableau de bord</b></a><a class="pn-n" href="/fr/help/mobile-sharing"><span>Suivant</span><b>Partager votre aquarium</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-10-18.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -603,7 +613,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

@@ -2,7 +2,7 @@
 title: Geräte und Gerätezustand
 description: Die Geräteseite lesen, von der Gesundheitszeile und den Filtern bis zu Bereichen und Zeilen, ein Gerät umbenennen, Ausrüstung hinzufügen und ein stilles Becken reparieren.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Steht in der Liste **Einige Geräte werden noch geladen: Diese Liste ist möglic
 
 ### Ein Gerät umbenennen {#renaming-a-device}
 
-Tippe auf die Zeile des Geräts, dann in seinem Blatt auf **Umbenennen**, und gib den neuen Namen ein. Die Seite eines Geräts hat neben dem Namen einen Stift, der dasselbe tut. Lass den Namen leer, um zum eigenen Namen des Geräts zurückzukehren. Der Name wird mit deinem Handy geteilt und ändert sich dort also auch.
+Tippe auf die Zeile des Geräts, dann in seinem Blatt auf **Umbenennen**, und gib den neuen Namen ein. Die Seite eines Geräts hat **Umbenennen** in ihrem Drei-Punkte-Menü, das dasselbe tut. Lass den Namen leer, um zum eigenen Namen des Geräts zurückzukehren. Der Name wird mit deinem Handy geteilt und ändert sich dort also auch.
 
 ### Geräte hinzufügen und entfernen {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Bleiben die Messwerte eines Beckens stehen, während ein anderes Becken auf dems
 
 1. Öffne **Einstellungen → [dieses Becken] → Primäres Cora Max**. Prüf, ob ein Gerät zugewiesen und online ist.
 2. Zeigt ein anderes Cora Max für dieses Becken in seiner oberen Leiste **Haupt-Cora offline**, hat das primäre seine Verbindung verloren. Was die Statusanzeige bedeutet, steht unter [Der Cora Max-Startbildschirm](/help/max-tour#what-the-status-pill-means).
-3. **Einstellungen → Cora Max-Einstellungen → NETZWERK & UPDATES → Geräteabfrage** zeigt, wie oft dieses Cora Max deine Geräte abfragt. Hier kannst du es nur ansehen. Eingestellt wird es in Cora Mobile.
-4. Prüf den Bereich **Status** unter **Einstellungen → Cora Max-Einstellungen**. Er zeigt für jedes Becken den Abfragestatus, die letzte Abfrage und den letzten Schreibvorgang in die Cloud, ohne etwas zu ändern.
+3. **Einstellungen → Dieser Bildschirm → WLAN und Updates → Geräteabfrage** zeigt, wie oft dieses Cora Max deine Geräte abfragt. Hier kannst du es nur ansehen. Eingestellt wird es in Cora Mobile.
+4. Prüf **Einstellungen → Dieser Bildschirm → Status**. Dort steht für jedes Becken den Abfragestatus, die letzte Abfrage und den letzten Schreibvorgang in die Cloud, ohne etwas zu ändern.
 
 Hilft das nicht, schau in die [Problembehebung](/help/troubleshooting).
 
@@ -136,4 +136,4 @@ Diese Einstellungen gelten nur für **diesen einen Bildschirm**, genau als hätt
 
 Unter **Becken** hat jedes Becken, das dieses Cora Max zeigt, eine Karte mit **Dashboard-Layout**, **Becken bearbeiten** und seinem abfragenden Gerät. **Becken hinzufügen** und das Symbol zum Entfernen ändern, welche Becken es zeigt, und diese Änderungen gelten für das ganze Konto. Du kannst sie nur auf dem Handy machen. Die Schritte stehen unter [Cora Max einrichten](/help/max-setup#changing-which-tanks-it-shows). Welches Gerät das Primäre Cora Max für ein Becken ist, kannst du auf dem Handy oder auf Cora Max ändern.
 
-Unter **Zurücksetzen** schickt **Display zurücksetzen** den Bildschirm zurück zu seinem Kopplungsbildschirm. Er bleibt in deinem WLAN, du kannst ihn also wieder über Bluetooth koppeln, und deine Beckendaten bleiben erhalten. **Gerät entfernen** nimmt ihn aus deinem Konto. Deine Beckenmesswerte bleiben erhalten, und du kannst ihn später wieder koppeln.
+Unter **Zurücksetzen** schickt **Display zurücksetzen** den Bildschirm zurück zu seinem Kopplungsbildschirm. Er bleibt in deinem WLAN, du kannst ihn also wieder über Bluetooth koppeln, und deine Beckendaten bleiben erhalten. **Gerät entfernen**, im Drei-Punkte-Menü der Seite, nimmt ihn aus deinem Konto. Deine Beckenmesswerte bleiben erhalten, und du kannst ihn später wieder koppeln.

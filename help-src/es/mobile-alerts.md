@@ -2,7 +2,7 @@
 title: Alertas y umbrales
 description: Fija el rango saludable de cada lectura, elige cada cuánto puede avisarte una alerta y descubre por qué un dispositivo "dejó de informar".
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Recibes una alerta cuando una lectura sale del rango que fijaste para ella. Esta página explica cómo fijar esos rangos, qué pasa cuando salta una alerta y cuánto espera Cora antes de decir que un dispositivo ha dejado de informar.
 
-Para abrir el **Centro de alertas**, toca **Alertas** en la fila de botones que hay debajo del panel. También está en Ajustes → tu acuario → **Umbrales de alerta**.
+Para abrir la página **Umbrales de alerta**, toca **Umbrales de alerta** en el panel, en **Más para este acuario → Registros**. Los rangos de alerta también están en Ajustes → tu acuario → **Umbrales de alerta**.
 
-![La pestaña Activas del Centro de alertas en Cora Mobile](img/mobile-alerts.webp "Las alertas activas, cada una con su gravedad, qué la activó y cuándo, además de Ver regla y Explicar esta alerta.")
+![La pestaña Activas de la página Umbrales de alerta en Cora Mobile](img/mobile-alerts.webp "Las alertas activas, cada una con su gravedad, qué la activó y cuándo, además de Ver regla y Explicar esta alerta.")
 
-## El Centro de alertas {#alert-center}
+## La página Umbrales de alerta {#alert-center}
 
 Tiene dos pestañas. **Activas** lista las alertas que están saltando ahora mismo, con un contador. **Reglas** guarda las reglas que las generan.
 
@@ -92,10 +92,14 @@ Un AquaWiz KH Controller genera el mismo tipo de aviso, con cualquier AquaWiz y 
 - su bomba dosificadora informa de un fallo;
 - su sonda de pH ha fallado o está cerca del final de su vida.
 
-Cuando el suplemento de alcalinidad se acaba, el aviso usa el nivel que fijaste en el controlador. Aún puedes cambiarlo en el Centro de alertas. Un nivel de la caja de agua que se queda bajo o alto más de una hora también genera un aviso, pero para eso hace falta la lectura cada hora de Cora Max (mira [Controlar equipos desde Cora Max](/help/max-device-control#aquawiz-hourly)): la lectura de la nube de AquaWiz cada 12 horas no lo incluye.
+Cuando el suplemento de alcalinidad se acaba, el aviso usa el nivel que fijaste en el controlador. Aún puedes cambiarlo en la página **Umbrales de alerta**. Un nivel de la caja de agua que se queda bajo o alto más de una hora también genera un aviso, pero para eso hace falta la lectura cada hora de Cora Max (mira [Controlar equipos desde Cora Max](/help/max-device-control#aquawiz-hourly)): la lectura de la nube de AquaWiz cada 12 horas no lo incluye.
 
 Si Cora Max no puede confirmar que un cabezal DŌS se detuvo después de una dosis manual, recibes una vez una notificación crítica, *"[Cabezal]: puede que siga dosificando"*. Un banner rojo en la página de ese cabezal, en el móvil y en Cora Max, te dice que abras Apex Fusion y pongas el cabezal otra vez en Auto, y Cora sigue intentando detenerlo. Cuando hayas revisado el cabezal en Apex Fusion, toca **Ya revisé el cabezal en Fusion** en el banner y confirma. En el móvil la solicitud pasa por el Cora Max del acuario, y el móvil dice *"Se pidió a Cora Max que borre el aviso. Desaparece aquí en cuanto Cora Max lo haya hecho."*
 
+
+## Tu dispositivo que responde deja de escuchar {#not-listening}
+
+Un Cora Max de tu casa, el **Dispositivo que responde**, escucha "Hey Cora". Si está en línea pero lleva más de 15 minutos sin escuchar, recibes *"[Name]: no escucha "Hey Cora""*. Reinicia ese Cora Max o elige otro en **Ajustes → Cora Assistant**. Cuando vuelve a escuchar, recibes *"[Name]: vuelve a escuchar"*. No recibes esta alerta si el interruptor **Palabra de activación** está apagado. Se incluye en **Fallos de equipos** en **Ajustes → Notificaciones**. Un Cora Max sin conexión tiene su propia alerta.
 
 ## Un dispositivo ha dejado de informar {#stopped-reporting}
 

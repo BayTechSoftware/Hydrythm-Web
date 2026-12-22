@@ -2,7 +2,7 @@
 title: Avvisi su Cora Max
 description: Cosa fare quando compare un avviso su Cora Max, come rinviarlo o ignorarlo, cambiare le soglie di avviso dallo schermo a parete e impostare il suono degli avvisi.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Se Rinvia o Ignora mostra un errore, riprova una volta. Se continua a non funzio
 Mentre un avviso è rinviato o ignorato, questo Cora Max smette di mostrarlo, suonarlo e dirlo a voce, e l'avviso esce dalla barra in alto. Il telefono riceve comunque le sue notifiche, gli altri schermi Cora Max mostrano comunque l'avviso, resta in **Cronologia notifiche** e le tue impostazioni degli avvisi non cambiano.
 :::
 
+Se il tuo **Dispositivo di risposta** è online ma non ascolta "Hey Cora" da più di 15 minuti, ricevi anche un avviso. Vedi [Il tuo dispositivo di risposta smette di ascoltare](/help/mobile-alerts#not-listening).
+
 ## Gli avvisi nella barra in alto
 
 Ogni avviso attivo compare anche come piccola etichetta nella barra in alto, abbastanza grande da vederla dall'altra parte della stanza. Se sono più di quelli che ci stanno, vedrai **+2** (o quanti sono).
@@ -36,7 +38,7 @@ Ogni avviso attivo compare anche come piccola etichetta nella barra in alto, abb
 
 ## La casella delle notifiche
 
-**Impostazioni → Impostazioni Cora Max → Cronologia notifiche** è la casella di tutto il tuo account. Contiene ogni briefing, allarme e comunicazione dell'account per il tuo impianto, compresi quelli che questo schermo non ha mostrato e tutto quello che il telefono si è perso. Quando una lettura esce dall'intervallo e poi ci rientra, vedi entrambe le cose.
+**Impostazioni → Avvisi e briefing → Cronologia notifiche** è la casella di tutto il tuo account. Contiene ogni briefing, allarme e comunicazione dell'account per il tuo impianto, compresi quelli che questo schermo non ha mostrato e tutto quello che il telefono si è perso. Quando una lettura esce dall'intervallo e poi ci rientra, vedi entrambe le cose.
 
 ## Modificare le soglie {#editing-thresholds}
 
@@ -54,7 +56,7 @@ Il pannello della soglia ha lo stesso interruttore in alto, accanto ad **Avviso 
 
 ## Avvisi di dispositivi e scorte {#doser-alerts}
 
-L'attrezzatura con qualcosa che finisce ha un pulsante **Impostazioni avvisi** nella sua pagina su Cora Max. Sono il Trident (reagenti e rifiuti), le teste DŌS, Red Sea ReefDose, ReefATO+ e ReefMat. Scegli il livello di cui vuoi essere avvisato, e ricevi una notifica quando viene superato. Su una testa DŌS, **Avvisi di dose mancata** ti dice anche quando la testa salta le sue dosi programmate.
+L'attrezzatura con qualcosa che finisce ha **Avvisi** nel menu a tre puntini in alto a destra della sua pagina su Cora Max. Sono il Trident (reagenti e rifiuti), le teste DŌS, Red Sea ReefDose, ReefATO+ e ReefMat. Scegli il livello di cui vuoi essere avvisato, e ricevi una notifica quando viene superato. Su una testa DŌS, **Avvisi di dose mancata** ti dice anche quando la testa salta le sue dosi programmate.
 
 Cosa significa ogni avviso della pompa dosometrica è spiegato in [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ Se Cora Max non riesce a confermare che una testa DŌS si sia fermata dopo un do
 
 ## Suono degli avvisi, avvisi parlati e risveglio dello schermo
 
-Queste impostazioni valgono solo per questo schermo. Le trovi in **Impostazioni → Impostazioni Cora Max**.
+Queste impostazioni valgono solo per questo schermo. Le trovi in **Impostazioni → Questo schermo**.
 
-- **Suono degli avvisi** (sotto **AUDIO E VOCE**) suona un tono quando arriva un nuovo avviso. Il suo cursore imposta il volume.
-- **Avvisi parlati** (sotto **AUDIO E VOCE**) fa dire a Cora l'avviso ad alta voce.
-- **Attiva schermo con allarme** (sotto **SCHERMO**) riaccende uno schermo attenuato quando arriva un avviso. Gli avvisi critici lo riaccendono sempre.
+- **Suono degli avvisi** (nella scheda **Audio e voce**) suona un tono quando arriva un nuovo avviso. Il suo cursore imposta il volume.
+- **Avvisi parlati** (nella scheda **Audio e voce**) fa dire a Cora l'avviso ad alta voce.
+- **Attiva schermo con allarme** (nella scheda **Schermo**) riaccende uno schermo attenuato quando arriva un avviso. Gli avvisi critici lo riaccendono sempre.
 
 Per far sì che un Cora Max non mostri proprio gli avvisi sul suo schermo, apri Cora Mobile, vai in **Dispositivi →** il tuo Cora Max e spegni **Avvisi**. La cronologia delle notifiche e le notifiche del telefono non cambiano.
 

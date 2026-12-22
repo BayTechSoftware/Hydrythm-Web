@@ -2,7 +2,7 @@
 title: Cora ile konuşma
 description: Cora Max'te sesi ve "Hey Cora"yı kullanın; sesle neler yapılabildiğini, yapay zeka veri paylaşımını, aylık hakkınızı ve Cora yanıt vermezse ne yapacağınızı öğrenin.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 14
 group: Intelligence
 twin: mobile-assistant
@@ -25,9 +25,9 @@ Ya da üst çubuktaki **Cora Assistant** simgesine dokunun. Cora hemen dinlemeye
 
 ## Ses ve uyandırma sözcüğü ayarları {#sound-and-wake-word-settings}
 
-![Cora Max Ayarları'nda Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı](img/max-voice.webp "Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü, altlarında Reef Buddy.")
+![Cora Max'te Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı](img/max-voice.webp "Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü, altlarında Reef Buddy.")
 
-Bunlar **Ayarlar → Cora Max Ayarları → SES VE KONUŞMA** içindedir ve yalnızca bu ekran için geçerlidir.
+Bunlar **Ayarlar → Bu ekran → Ses ve konuşma** içindedir ve yalnızca bu ekran için geçerlidir.
 
 - **Uyandırma sözcüğü** arka planda dinlemeyi açar ya da kapatır. Kapalıyken **Cora Assistant** simgesine dokunmak yine çalışır, bu yüzden ekranın sürekli dinlemesini istemiyorsanız bunu kullanın.
 - **Hoparlör** sesin nereden çıkacağını seçer: **Dahili**, **3.5 mm** ya da **BT** (Bluetooth). Ses için dahili hoparlör üçü arasında en zayıfıdır. **BT**, hoparlörünüzü eşleştirme moduna alıp listeden seçtiğiniz **Bir Bluetooth hoparlörü eşleştir**'i açar.
@@ -39,6 +39,8 @@ Evde birden fazla Cora Max'iniz varsa uyandırma ifadesine yalnızca biri yanıt
 Onu herhangi bir Cora Max'te **Ayarlar → Cora Assistant** içinde ya da Cora Mobile'da değiştirin. Tüm eviniz için geçerlidir.
 
 "Hey Cora"yı yalnızca **Yanıtlayan cihaz** dinler. O çevrimiçiyken diğer Cora Max ekranlarınız dinlemez. Çevrimdışı olursa ya da 15 dakikadan uzun süredir görülmediyse başka bir Cora Max onun yerine dinlemeye başlar ve o geri gelince yeniden bırakır. Geçiş yaklaşık bir dakika sürer, bu yüzden hemen ardından "Hey Cora"ya kimse yanıt vermezse yeniden söyleyin ya da **Cora Assistant** simgesine dokunun.
+
+Yanıtlayan cihaz çevrimiçi olduğu hâlde dinlemeyi bırakırsa onun yerini başka bir ekran almaz. 15 dakika sonra bir uyarı alırsınız. O Cora Max'i yeniden başlatın ya da başka birini seçin. Ayrıntılar [Uyarılar ve eşikler](/help/mobile-alerts#not-listening) sayfasında.
 
 ## Neler sorabilirsiniz
 
@@ -88,7 +90,7 @@ Ekipmanınıza bir şey ulaşmadan önce Cora size danışır. Ne yapmak üzere 
 
 Söylediğiniz şey birden fazla anlama gelebiliyorsa (iki ısıtıcınız var ve "ısıtıcı" dediniz), Cora tahmin etmek yerine hangisi olduğunu sorar.
 
-Cora'nın ekipmana yaptığı her şey sonucuyla birlikte ekranda görünür ve [Etkinlik](/help/max-activity) içine kaydedilir.
+Cora'nın ekipmana yaptığı her şey sonucuyla birlikte ekranda görünür ve [Etkinlik günlüğü](/help/max-activity) içine kaydedilir.
 
 :::warning Onaylamak sizin kararınız
 Onay, hiçbir şey sizi şaşırtmasın diye vardır. Kabul etmeden önce onu okuyun ya da dinleyin, özellikle yaşam desteğini kapatan ya da dozaj yapan her şeyde.
@@ -114,11 +116,11 @@ Ekran hangi akvaryumu gösteriyorsa ondan. Önce üst çubuktan akvaryum değiş
 
 ## Yanlış duyarsa
 
-Resif sözcükleri zordur, ekipman adları daha da zordur. Cora bir cihazı sürekli yanlış duyuyorsa ona daha belirgin bir ad verin. **Ayarlar → Cihazlar**'a gidin, cihazın yanındaki kaleme (ya da sayfasındaki **Yeniden adlandır**'a) dokunun ve kısa, gündelik bir ad yazın. Yeni ad telefonunuzda da görünür.
+Resif sözcükleri zordur, ekipman adları daha da zordur. Cora bir cihazı sürekli yanlış duyuyorsa ona daha belirgin bir ad verin. **Ayarlar → Cihazlar**'a gidin, cihaza, sonra **Yeniden adlandır**'a dokunun (cihazın kendi sayfasında bu seçenek üç nokta menüsündedir) ve kısa, gündelik bir ad yazın. Yeni ad telefonunuzda da görünür.
 
 ## Cora yanıt vermiyorsa
 
-- **Uyandırma sözcüğü**'nün açık olduğunu (**Ayarlar → Cora Max Ayarları → SES VE KONUŞMA**), bu Cora Max'in **Yanıtlayan cihaz**'ınız olduğunu (yukarıya bakın) ve sesinin açık olduğunu kontrol edin.
+- **Uyandırma sözcüğü**'nün açık olduğunu (**Ayarlar → Bu ekran → Ses ve konuşma**), bu Cora Max'in **Yanıtlayan cihaz**'ınız olduğunu (yukarıya bakın) ve sesinin açık olduğunu kontrol edin.
 - Cora Max'in hemen yanındaki gürültülü bir sump ya da filtre onun uyandırma ifadesini duymasını engelleyebilir. Yerini değiştirin ya da biraz daha yakından konuşun.
 
 Cora Max dinlemek yerine bir mesaj gösterirse:

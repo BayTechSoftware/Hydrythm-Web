@@ -1,106 +1,115 @@
 ---
 title: Leer tu panel
-description: Cómo leer el panel de Cora, desde los widgets, la antigüedad de las lecturas y las fuentes hasta lo que significan los colores y las tarjetas que aparecen y desaparecen.
+description: Cómo leer el panel de Cora, desde las acciones rápidas y las tarjetas de hoy hasta la antigüedad de las lecturas, los colores y todo lo del acuario.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 6
 group: Your dashboard
 ---
 
-El panel es una cuadrícula de **widgets** de un acuario. Cada widget muestra una cosa. Tú decides qué va en él, como se explica en [Editar tu panel](/help/mobile-dashboard-editing).
+El panel muestra un acuario. Arriba están el nombre del acuario y cuatro botones, y después tus secciones: las tarjetas de hoy, tus **widgets** y todo lo demás del acuario. Cada widget es una tarjeta. Tú decides qué va en él, como se explica en [Editar tu panel](/help/mobile-dashboard-editing).
 
 ![Un panel de Cora Mobile](img/mobile-dashboard.webp "La cabecera del acuario y la tarjeta de Reef Buddy, y después medidores, valores, gráficos y tarjetas de dispositivos.")
 
 ## La cabecera del acuario {#the-tank-header}
 
-Cada panel empieza con:
+El nombre del acuario está arriba. Tócalo para abrir el menú del acuario:
 
-- El nombre del acuario, con un pequeño icono al lado. Toca el nombre para cambiar el nombre del acuario. No hace nada más.
-- **Alimentar**, solo en un acuario con un Neptune Apex. Abre el **Modo alimentación** con los ciclos **Feed A** a **Feed D** de tu Apex. Tu Apex decide qué se pausa y cuándo vuelve, según lo configuraste allí. Mientras un ciclo está en marcha, el botón muestra cuál, por ejemplo **Feed A**. Tócalo y elige **Cancelar alimentación** para terminarlo antes. Fuera de casa, un Cora Max del acuario envía la orden por ti.
-- **En curso**, una pequeña etiqueta que aparece mientras algo está en marcha, como un modo alimentación, una escena o una dosis. Tócala para ver una tarjeta con una fila por cada cosa en curso y su reloj, y un botón **Detener** donde Cora puede detener ese tipo de cosa. Después la fila dice **Detenido**, o **Sin confirmar** si el dispositivo no lo confirmó. Una alimentación iniciada fuera de Cora no muestra la etiqueta.
-- El icono del periódico, que abre el último resumen de **Reef Buddy**.
-- El icono de compartir, que crea una instantánea del acuario. Consulta [Compartir tu acuario](/help/mobile-sharing).
-- La regla, que abre **Unidades** para este acuario. Consulta [El perfil de tu acuario](/help/mobile-tank-profile#units).
-- El lápiz de la derecha, que abre [el perfil del acuario](/help/mobile-tank-profile).
+- Tus acuarios, en **Cambiar de acuario**.
+- **Cambiar nombre**, para cambiar el nombre del acuario.
+- **Editar acuario**, que abre [el perfil del acuario](/help/mobile-tank-profile).
 
-:::note Tres controles que se parecen
-El nombre del acuario cambia el nombre del acuario. El lápiz de la derecha abre el **perfil** del acuario. Para editar el propio panel, toca **Editar panel** justo debajo de los widgets.
-:::
+Si tienes más de un acuario, también puedes deslizar hacia los lados para pasar de uno a otro. Consulta [Gestionar tus acuarios](/help/mobile-tanks).
 
-Si tienes más de un acuario, desliza hacia los lados para pasar de uno a otro. Consulta [Gestionar tus acuarios](/help/mobile-tanks).
+Debajo del nombre hay cuatro botones:
+
+- **Registrar test**, para anotar a mano las lecturas de tus kits de pruebas.
+- **Alimentar** abre el menú Alimentar, en todos los acuarios. Muestra tus escenas vinculadas como **Iniciar comida** y **Terminar comida**, después, en un acuario con un Neptune Apex, los ciclos de alimentación de **A** a **D** de tu Apex, y luego **Registro de alimentación**. Donde no hay ninguna escena vinculada, **Crear escena** crea una. **Editar** abre una escena vinculada, y una escena temporizada en marcha muestra el tiempo que le queda y **Detener**. En los ciclos del Apex, tu Apex decide qué se pausa y cuándo vuelve, según lo configuraste allí. Mientras un ciclo está en marcha, el botón muestra cuál, por ejemplo **Feed A**. Tócalo y elige **Cancelar alimentación** para terminarlo antes. Fuera de casa, un Cora Max del acuario envía la orden del Apex por ti. **Registro de alimentación** anota una comida que se sale de tu rutina. Consulta [El diario](/help/mobile-journal) y [Pausar todo para dar de comer](/help/mobile-automation#pause-for-feeding).
+- **Mantenimiento**, para las tareas del acuario.
+- **Preguntarle a Cora**, que abre el [Asistente](/help/mobile-assistant).
+
+Mientras un modo alimentación, una escena o una dosis está en marcha, encima de los botones aparece una barra con su nombre y un botón **Detener**. Toca la barra para ver **En curso**, con una fila por cada cosa en curso y su reloj. **Detener** está donde Cora puede detener ese tipo de cosa. Después la fila dice **Detenido**, o **Sin confirmar** si el dispositivo no lo confirmó. Una alimentación iniciada fuera de Cora no muestra barra.
+
+## Hoy {#today}
+
+**Hoy** tiene hasta tres tarjetas. El encabezado solo aparece cuando hay una tarjeta.
+
+- **Alertas.** Dice cuántas alertas hay activas y las nombra. Tócala para abrir **Umbrales de alerta**. Si no hay ninguna, una línea dice **Sin alertas**.
+- **Para hoy.** La tarea de mantenimiento pendiente o atrasada más antigua, con el número de las demás. Toca **Listo** para completarla. Puedes deshacerlo justo después.
+- **Reef Buddy.** El resumen de hoy, que se explica abajo.
+
+Toca **×** para quitar una tarjeta. Las tarjetas de alertas y de **Para hoy** vuelven después de medianoche, o antes si aparece una alerta o tarea nueva. Quitar una tarjeta no borra la alerta ni termina la tarea. Puedes ocultar toda la sección **Hoy** en **Editar panel**.
 
 ## La tarjeta de Reef Buddy {#the-reef-buddy-card}
 
-Encima de los widgets, una tarjeta resume el último resumen. Muestra el titular, una puntuación sobre 100 cuando Cora tiene datos suficientes, la fecha del resumen y cuántos análisis y lecturas que se desvían hay. Tócala para abrir el resumen completo, o ciérrala con **×**. Con el siguiente resumen aparece una tarjeta nueva. Más información en [Reef Buddy](/help/mobile-reef-buddy).
+Esta línea de **Hoy** muestra el titular del último resumen. También dice si hay lecturas que revisar, y da la fecha cuando el resumen no es de hoy. Tócala para abrir el resumen completo, o ciérrala con **×** por ese día. Aún puedes abrirlo desde **Reef Buddy** en **Más para este acuario**. Más información en [Reef Buddy](/help/mobile-reef-buddy).
 
 ## Cómo leer un widget de parámetro {#how-to-read-a-parameter-widget}
 
-Un widget de un **parámetro medido** siempre muestra las mismas tres cosas en el mismo sitio. Las tarjetas de dispositivos y controles, como una toma, una unidad de dosificación o una bomba, muestran su propio estado, porque no hay una sola lectura detrás.
+Un widget de un **parámetro medido** muestra la lectura bajo el nombre del parámetro. Las tarjetas de dispositivos y controles, como una toma, una unidad de dosificación o una bomba, muestran su propio estado.
 
-El valor es la propia lectura, en grande y en el centro.
+La antigüedad, como `1h` o `2d`, aparece cuando una lectura tiene más de 15 minutos. Indica cuánto hace que la fuente confirmó ese valor por última vez, no cuándo se actualizó la pantalla. En una sonda, es cuándo se comunicó su dispositivo por última vez, así que una lectura estable de una sonda que funciona sigue reciente aunque el número no cambie. En un resultado de kit de pruebas o de ICP, es cuándo hiciste la prueba. Una antigüedad que no para de crecer en una sonda significa que su dispositivo ha dejado de informar.
 
-La antigüedad aparece debajo o al lado, como `now`, `1h` o `2d`. Indica cuánto hace que la fuente confirmó ese valor por última vez, no cuándo se actualizó la pantalla. En una sonda, es cuándo se comunicó su dispositivo por última vez, así que una lectura estable de una sonda que funciona sigue reciente aunque el número no cambie. En un resultado de kit de pruebas o de ICP, es cuándo hiciste la prueba. Una antigüedad que no para de crecer en una sonda significa que su dispositivo ha dejado de informar.
+En las tarjetas **Medidor**, **Gráfico** y **Estado**, una pequeña marca de fuente acompaña a la antigüedad. Toca cualquier widget de parámetro para ver de dónde viene el número: una sonda, un controlador, un resultado de laboratorio o tú con un kit de pruebas.
 
-La insignia de fuente es la pequeña marca junto a la antigüedad. Indica de dónde viene el número: una sonda, un controlador, un resultado de laboratorio o tú con un kit de pruebas. Toca el widget para ver la fuente escrita, con su historial reciente.
+Bajo el encabezado **Parámetros**, una línea dice cuándo se actualizaron las lecturas. Si termina en **vía Cora + Cora Cloud**, tócala para ver cómo llegaron a tu teléfono.
 
 :::note Por qué importa la antigüedad
-Una lectura de alcalinidad perfecta de hace cuatro días no es tu alcalinidad de hoy. Cada valor muestra su antigüedad para que veas la diferencia enseguida.
+Una lectura de alcalinidad perfecta de hace cuatro días no es tu alcalinidad de hoy. Mira la antigüedad antes de actuar según un número.
 :::
 
 ## Colores {#colours}
 
-Cora usa pocos colores, y cada uno significa siempre lo mismo:
+Una tarjeta cuya lectura está dentro del rango no lleva ningún aviso. Cuando algo necesita atención, toda la tarjeta cambia de color, muestra un pequeño signo de advertencia y, si hay sitio, dice por qué.
 
-| Color | Significado |
+| Lo que ves | Significado |
 |---|---|
-| Verde | Bien dentro del rango de este parámetro |
-| Ámbar | Cerca de un límite. **Normalmente aún dentro del rango**, en su última décima parte |
-| Rojo | Fuera del límite, y conviene hacer algo |
-| Gris | Sin valoración. No hay lectura reciente, o no hay un rango útil con el que valorarla |
+| Una tarjeta normal | Dentro del rango de este parámetro, o no hay rango con el que valorarla |
+| Tarjeta ámbar: **Cerca del límite** | **Aún dentro del rango**, en su última décima parte |
+| Tarjeta ámbar: **Por encima del objetivo** o **Por debajo del objetivo** | Justo fuera de un rango **que propone Cora** |
+| Tarjeta roja: **Por encima del objetivo**, **Por debajo del objetivo** o **Fuera de rango** | Fuera de tu rango, o bastante fuera del de Cora, y conviene hacer algo |
+
+Las palabras exactas dependen de la tarjeta. La marca de un medidor también está en verde mientras la lectura está dentro del rango.
 
 :::note Ámbar suele querer decir "bien por ahora, pero desviándose"
-El ámbar es un margen. Una lectura que está dentro de su rango, pero en su último 10 %, se pone en ámbar, para que veas la desviación cuando todavía hay tiempo de actuar.
-
 Hay dos matices.
 
-**Un rango que fijas tú es un límite firme.** Si lo cruzas, el widget pasa directamente a rojo, sin margen ámbar. Un rango **que propone Cora** es más flexible. Al cruzarlo se muestra en ámbar durante el primer 10 % fuera del límite, y en rojo a partir de ahí.
+**Un rango que fijas tú es un límite firme.** Si lo cruzas, la tarjeta pasa directamente a rojo. Un rango **que propone Cora** es más flexible. Al cruzarlo se muestra en ámbar durante el primer 10 % fuera del límite, y en rojo a partir de ahí.
 
-**Un límite de un solo lado**, como un máximo para un contaminante o un mínimo para un nutriente, solo se valora por su extremo superior. Así que el cobre a cero sale en verde y no se pone en ámbar por estar cerca del fondo de la escala.
+**Un límite de un solo lado**, como un máximo para un contaminante o un mínimo para un nutriente, solo se valora por ese lado.
 :::
-
-Un widget con borde ámbar o rojo necesita atención. El borde rodea todo el widget, así que lo verás mientras te desplazas.
 
 Para cambiar un rango, mantén pulsado el widget. Más información en [Alertas y umbrales](/help/mobile-alerts).
 
 ## Tarjetas que aparecen y desaparecen {#cards-that-come-and-go}
 
-Algunas tarjetas solo aparecen cuando hay algo que decir. La mayoría están entre la cabecera y los widgets.
+Algunas tarjetas solo aparecen cuando hay algo que decir. La mayoría están debajo de los cuatro botones, encima de tus secciones.
 
 | Tarjeta | Cuándo aparece | Qué tocar |
 |---|---|---|
+| **Registra tu primera prueba de agua** | Sin lecturas y sin equipos vinculados | La tarjeta. Consulta [Configurar Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **¿Estás empezando un acuario nuevo?** | En un acuario sin ninguna lectura. Cuando empiezas, pasa a ser **Continuar el ciclado** | La tarjeta, para empezar el ciclado guiado. Consulta [Itinerarios guiados](/help/mobile-journeys) |
-| **Parámetros del acuario** con *Aún no hay lecturas* | El acuario todavía no tiene lecturas | **Configurar acuario** |
-| *No se pudo acceder a tus lecturas: mostrando lo que hay en caché.* | Cora no puede cargar las últimas lecturas, a menudo por falta de conexión | **Reintentar** |
 | **Un resultado de laboratorio de {lab} te está esperando.** | Un laboratorio envió un resultado y Cora necesita saber de qué acuario es | **Elegir acuario**. Consulta [ICP e informes de salud](/help/mobile-icp-health) |
 | Aviso del perfil (**Desbloquea perspectivas más inteligentes**) | El perfil del acuario está completo en menos de un 80 % | La tarjeta, para seguir con el perfil |
 | **Prueba de Cora Advanced: quedan 9 días** | Los últimos días de tu prueba gratuita | La tarjeta, o **Mantener Advanced**. Consulta [Planes y suscripciones](/help/mobile-plans) |
-| **Reef Buddy** | Hay un resumen listo | La tarjeta |
 | **¿Cómo alimentas normalmente?** | No has configurado una rutina de alimentación | **Configurar rutina** |
 | *Las lecturas de Red Sea han dejado de actualizarse.* | Nada está leyendo los equipos Red Sea de este acuario | Consulta [Alertas y umbrales](/help/mobile-alerts) |
-| **Registra tu primera prueba de agua** | Sin lecturas y sin equipos vinculados, debajo de los widgets | La tarjeta. Consulta [Configurar Cora Mobile](/help/mobile-setup#the-first-test-card) |
+| *Aún no hay lecturas* (bajo **Parámetros**) | El acuario todavía no tiene lecturas | **Configurar acuario** |
+| *No se pudo acceder a tus lecturas: mostrando lo que hay en caché.* (bajo **Parámetros**) | Cora no puede cargar las últimas lecturas, a menudo por falta de conexión | **Reintentar** |
 
-## Debajo de los widgets {#below-the-widgets}
 
-![El final del panel en Cora Mobile](img/mobile-dashboard-foot.webp "Editar panel, los botones Registrar parámetros, Historial de parámetros y Alimentación, y accesos directos a las cuatro áreas de registro.")
+## Más para este acuario {#below-the-widgets}
 
-De arriba abajo encontrarás:
+![El final del panel en Cora Mobile](img/mobile-dashboard-foot.webp)
 
-- Una línea que dice cuándo se actualizó el panel por última vez y qué fuentes usó, con **Editar panel** al lado. Abre el [editor del panel](/help/mobile-dashboard-editing).
-- La tarjeta **Registra tu primera prueba de agua**, en un acuario sin lecturas y sin equipos vinculados.
-- **Registrar parámetros**, para anotar a mano las lecturas de tus kits de pruebas.
-- **Historial de parámetros**, para abrir el historial de cualquier parámetro que tenga datos, aunque no tenga widget. Consulta [Ver un parámetro a fondo](/help/mobile-metric-detail).
-- **Alimentación**, para anotar una comida que se sale de tu rutina. Consulta [El diario](/help/mobile-journal).
-- **Diario · Alertas · Mantenimiento · Fauna**, accesos directos a esas áreas de este acuario.
+Esta sección lleva al resto de pantallas del acuario, en cuatro grupos:
+
+- **Control**: **Escenas**, **Automatizaciones** y **Registro de actividad**.
+- **Cuidado**: **Mantenimiento**, **Registro de alimentación** y **Fauna**.
+- **Registros**: **Diario**, **Historial**, **Umbrales de alerta** y **Reef Buddy**. **Historial** abre el historial de cualquier parámetro que tenga datos, aunque no tenga widget. Consulta [Ver un parámetro a fondo](/help/mobile-metric-detail).
+- **Acuario**: **Dispositivos** (los de este acuario), **Editar acuario**, **Unidades** y **Compartir instantánea**. Consulta [Compartir tu acuario](/help/mobile-sharing).
+
+Puedes mover **Más para este acuario** en **Editar panel**, pero no desactivarlo.
 
 ## Tocar y mantener pulsado {#tapping-through}
 

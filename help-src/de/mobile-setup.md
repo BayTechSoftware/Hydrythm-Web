@@ -2,7 +2,7 @@
 title: Cora Mobile einrichten
 description: Cora Mobile installieren, dein Konto anlegen, dein erstes Becken hinzufügen und die ersten Messwerte auf den Bildschirm bringen, Schritt für Schritt.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -88,13 +88,13 @@ Zwei Dinge passieren, wenn du das Dashboard zum ersten Mal öffnest.
 
 ## Deine Ausrüstung verbinden {#connect-your-equipment}
 
-Geh zum Tab **Geräte**, tippe auf **Gerät hinzufügen** und wähl die Marke. Cora arbeitet mit Ausrüstung, die du schon hast. [Deine Ausrüstung verbinden](/help/mobile-connections) listet auf, was unterstützt wird und was jedes Gerät braucht.
+Geh zum Tab **Geräte**, tippe auf **+** (**Gerät hinzufügen**) und wähl die Marke. Cora arbeitet mit Ausrüstung, die du schon hast. [Deine Ausrüstung verbinden](/help/mobile-connections) listet auf, was unterstützt wird und was jedes Gerät braucht.
 
 Du kannst das überspringen und später wiederkommen. Ein Becken funktioniert auch gut ohne Geräte. Du trägst Messwerte dann einfach von Hand ein.
 
 ## Deine ersten Messwerte eintragen {#log-your-first-readings}
 
-Manche Wasserwerte kommen nur von einem Testkit. Scroll das Dashboard nach unten und tippe in der Reihe von Tasten unter den Widgets auf **Wasserwerte protokollieren**.
+Manche Wasserwerte kommen nur von einem Testkit. Tippe auf dem Dashboard unter dem Beckennamen auf **Test eintragen**.
 
 ![Das Formular Wasserwerte protokollieren in Cora Mobile](img/mobile-logparams.webp "Wähl Datum und Uhrzeit und trag dann Testkit-Ergebnisse unter Grundwerte, Elemente und Nährstoffe ein.")
 
@@ -102,7 +102,7 @@ Cora speichert jeden Messwert mit seiner Quelle und Zeit. So kann es dir sagen, 
 
 ### Die Karte für den ersten Test {#the-first-test-card}
 
-Ein Becken ohne Messwerte und ohne verknüpfte Ausrüstung zeigt unter den Widgets eine Karte, direkt über **Wasserwerte protokollieren**. Darauf steht **Trage deinen ersten Wassertest ein**. Ein Messwert reicht, damit Reef Buddy, Warnungen und Insights anfangen zu arbeiten. Tippe auf die Karte und wähl eins davon.
+Ein Becken ohne Messwerte und ohne verknüpfte Ausrüstung zeigt unter den vier Tasten auf dem Dashboard eine Karte. Darauf steht **Trage deinen ersten Wassertest ein**. Ein Messwert reicht, damit Reef Buddy, Warnungen und Insights anfangen zu arbeiten. Tippe auf die Karte und wähl eins davon.
 
 
 - **Testergebnisse jetzt eintragen** öffnet das Formular **Wasserwerte protokollieren**.
@@ -116,6 +116,6 @@ Hat ein Becken drei Tage nach dem Anlegen immer noch keine Messwerte, schickt Co
 
 ## So sieht es gut aus {#what-good-looks-like}
 
-Du bist eingerichtet, wenn das Dashboard oben deinen Beckennamen zeigt und ein paar Widgets mit Zahlen darin. Eine **Reef Buddy**-Karte folgt, sobald das erste Briefing über Nacht gelaufen ist.
+Du bist eingerichtet, wenn das Dashboard oben deinen Beckennamen zeigt und ein paar Widgets mit Zahlen darin. Eine **Reef Buddy**-Zeile erscheint unter **Heute**, sobald das erste Briefing über Nacht gelaufen ist.
 
 Schau dir als Nächstes [So findest du dich zurecht](/help/mobile-tour) an. Um ein zweites Becken hinzuzufügen, siehe [Deine Becken verwalten](/help/mobile-tanks).

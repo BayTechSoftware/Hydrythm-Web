@@ -1,52 +1,71 @@
 ---
 title: Besatz
-description: Die Korallen, Fische und Wirbellosen in deinem Becken hinzufügen und Verluste, Frags, Verkäufe und Umzüge festhalten, damit du später Muster erkennst.
+description: Korallen, Fische und Wirbellose im Becken hinzufügen, ihre Fotos und Kaufdaten festhalten und Verluste, Frags, Verkäufe und Umzüge eintragen.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Der Besatz ist deine Liste der Korallen, Fische und Wirbellosen in deinem Becken. Für jeden Eintrag hält er das Datum fest, an dem du ihn hinzugefügt hast, und was seitdem mit ihm passiert ist.
+Der Besatz ist deine Liste der Korallen, Fische und Wirbellosen in deinem Becken. Jeder Eintrag hat eine eigene Seite mit Fotos, Details und Verlauf.
 
-Tippe in der Reihe von Tasten unter dem Dashboard auf **Besatz**. Du findest ihn auch unter Einstellungen → dein Becken → **Besatz**.
+Such auf dem Dashboard **Mehr für dieses Becken** und tippe unter **Pflege** auf **Besatz**.
 
-![Der Besatzbestand](img/mobile-livestock.webp "Bestandsübersicht und jüngste Verluste, mit nach Typ gruppierten Einträgen.")
+![Der Besatzbestand](img/mobile-livestock.webp "Deine Besatzliste.")
 
 ## Die Übersicht {#summary}
 
-Oben siehst du die **Bestandsübersicht**, mit Summen für Korallen, Fische und Wirbellose und wie viele Verluste du in den letzten 90 Tagen festgehalten hast.
+Die Karte oben zeigt, wie viele Tiere leben und wie viele Arten das sind. Hast du Preise eingetragen, zeigt sie auch, was du **ausgegeben** hast. **am Leben, 6 Mon.** ist der Anteil deiner Tiere, die du noch hast, gerechnet gegen die, die du in den letzten sechs Monaten verloren hast. Darunter siehst du deine Verluste der letzten 90 Tage.
 
-Darunter sind die Einträge nach Typ gruppiert, etwa SPS-Koralle, LPS-Koralle, Weichkoralle und Fisch. Jeder zeigt seine Menge und das Datum, an dem du ihn hinzugefügt hast.
+## Einen Eintrag finden {#list}
 
-Tippe oben auf **Verlorene zeigen**, um zu sehen, was nicht mehr im Becken ist. **Lebende zeigen** bringt dich zurück.
+Die Liste ist in **Fische**, **Korallen** und **Wirbellose** gruppiert. Anemonen stehen bei den Korallen, **Andere** bei den Wirbellosen.
+
+- Tippe in **Name oder Art suchen**, um einen Eintrag zu finden.
+- Tippe auf **Alle**, **Fische**, **Korallen** oder **Wirbellose**, um nur eine Art zu zeigen.
+- Tippe auf **Lebend**, **Früher** oder **Alle**. **Früher** enthält, was nicht mehr im Becken ist.
+
+Jede Zeile zeigt Bild, Name, Menge und Zeit im Becken. Tippe auf eine Zeile, um ihre Seite zu öffnen. Halt eine Zeile gedrückt, um ihre Aktionen zu sehen.
+
+Ist deine Liste sehr lang, zeigt Cora zuerst die neuesten Einträge. Tippe auf **Ältere Tiere und Korallen anzeigen**, um mehr zu sehen.
+
 
 ## Etwas hinzufügen {#adding-something}
 
-Tippe unten auf dem Bildschirm auf **Besatz hinzufügen** und füll aus:
+Tippe auf **Besatz hinzufügen**. Nur **Name \*** ist Pflicht.
 
-- **Name \***, wie du es nennst. Das ist das einzige Pflichtfeld.
-- **Typ**: SPS-Koralle, LPS-Koralle, Weichkoralle, Fisch, Wirbelloses Tier, Anemone oder Andere.
-- **Art (optional)**, wenn du sie kennst.
-- **Menge**, für Gruppen wie einen Schwarm oder ein Frag-Paket.
-- **Notizen (optional)**, für alles andere, etwa Händler, Platz im Becken oder Preis.
+- **Fotos**, bis zu 12 pro Eintrag. Mach eins mit der Handykamera oder wähl eins aus deiner **Mediathek**.
+- **Grunddaten**: **Name \***, **Art (optional)**, **Typ** (SPS-Koralle, LPS-Koralle, Weichkoralle, Fisch, Wirbelloses Tier, Anemone oder Andere), **Menge** und **Ins Becken gesetzt**. Das Datum steht zuerst auf heute, du kannst es ändern.
+- **Platzierung**, für Korallen: **Höhe im Becken**, **Stein oder Insel** und **Notiz zur Platzierung**.
+- **Kauf**: **Preis** mit seiner **Währung**, ob er **Pro Stück** oder **Gesamt** gilt, **Gekauft bei**, **Kaufdatum**, **Herkunft** (**Wildfang**, **Aus Nachzucht**, **Aquakultur** oder **Ableger oder Tausch**) und **Größe beim Kauf**.
+- **Notizen (optional)**.
 
-Das Datum des Hinzufügens wird beim Speichern auf heute gesetzt.
+Dann speichern. Sagt Cora, dass es den Eintrag nicht hinzufügen oder speichern konnte, prüf deine Verbindung und versuch es erneut.
+
+
+## Die Seite eines Eintrags {#item}
+
+Oben auf der Seite stehen Status, Menge und Zeit im Becken. Darunter sind diese Tabs.
+
+- **Übersicht** zeigt den bezahlten Preis, die Tage im Becken, Tagebuchnotizen, **Details**, **Neuester Tagebucheintrag** und deine **Notizen**.
+- **Fotos** enthält die Bilder des Eintrags. Hier kannst du sie hinzufügen oder löschen.
+- **Verlauf** listet auf, was passiert ist, etwa wann er hinzugefügt wurde, Fotos, Tagebuchnotizen und Statusänderungen. Mit den Chips zeigst du nur eine Sorte.
+
+
+Die Tasten unten sind **Notiz**, **Foto**, **Cora fragen** und **Mehr**. **Cora fragen** öffnet Cora Assistant mit einer eingetippten Frage zu diesem Tier. Gesendet wird nichts, bis du es abschickst. Bei einem früheren Eintrag siehst du **Wiederherstellen** und **Erneut hinzufügen** statt **Notiz** und **Foto**. Der Stift oben bearbeitet den Eintrag.
 
 ## Wenn sich etwas ändert {#status}
 
-Tippe auf einen Eintrag, um zu sehen, was du damit tun kannst:
+Tippe auf **Mehr** oder halt die Zeile in der Liste gedrückt. Du findest **Bearbeiten**, **Foto hinzufügen**, **Tagebuchnotiz**, **Cora fragen** und diese Möglichkeiten.
 
-- **Als verloren markieren**, wenn etwas stirbt. Hat der Eintrag eine Menge über eins, fragt Cora **Wie viele verloren?**, damit du einen Teil einer Gruppe festhalten kannst. Leg das Datum des Verlusts fest und wähl einen **Grund**, etwa Bleiche, RTN, Aggression oder unbekannt.
-- **Gefraggt**, wenn du es zerteilt hast und die Kolonie weiterlebt.
-- **Verkauft**, wenn es an jemand anderen ging.
-- **Umgezogen**, wenn es jetzt in einem anderen deiner Becken ist.
-- Bei einem Eintrag, der nicht mehr lebt, macht **Als lebend wiederherstellen** die Änderung rückgängig, etwa wenn du es aus Versehen markiert hast.
-- **Bearbeiten** ändert die Details. **Löschen** entfernt den Eintrag ganz.
-- **Verlauf ansehen** öffnet die Geschichte des Eintrags: wann er hinzugefügt wurde und wann er verloren ging oder das Becken verlassen hat.
+- **Als verloren markieren**, wenn etwas stirbt. Bei einer Menge über eins fragt Cora **Wie viele verloren?**, damit du einen Teil einer Gruppe festhalten kannst. Leg das Datum fest und wähl einen **Grund**, etwa unbekannt, Bleiche, RTN, Aggression oder Krankheit.
+- **Gefraggt**, **Verkauft** oder **Umgezogen**. Der Eintrag wandert zu **Früher**. Hast du noch ein Stück, oder ist er in ein anderes deiner Becken umgezogen, füg ihn dort als eigenen Eintrag hinzu.
+- Bei einem früheren Eintrag macht **Als lebend wiederherstellen** die Änderung rückgängig. **Erneut hinzufügen** startet einen neuen Eintrag mit demselben Namen, derselben Art und demselben Händler.
+- **Löschen** entfernt den Eintrag und seine Fotos endgültig. Deine Tagebucheinträge bleiben.
 
-Trägst du jeden Verlust ein, zeigen sich später Muster. Vielleicht häufen sich die Verluste in einer Ecke des Beckens oder folgen einem bestimmten Ereignis.
+
+Trägst du jeden Verlust ein, können sich später Muster zeigen, etwa Verluste, die einem bestimmten Ereignis folgen.
 
 :::note "Unbekannt" ist ein guter Grund
 Trag das Datum ein, auch wenn du die Ursache nicht kennst. Das Datum ist es, womit du später vergleichst.
@@ -54,8 +73,7 @@ Trag das Datum ein, auch wenn du die Ursache nicht kennst. Das Datum ist es, wom
 
 ## Besatz und der Rest von Cora {#livestock-and-cora}
 
-Cora beurteilt deine Wasserwerte auch danach, wie dicht das Becken besetzt ist. Ein volles SPS-System und ein locker besetztes Weichkorallenbecken werden nicht am selben Maßstab gemessen.
+Cora Assistant liest diese Liste, du kannst ihn also zum Beispiel fragen: *"Wann habe ich die Hammerkoralle eingesetzt?"* oder *"Was habe ich dieses Jahr verloren?"*
 
-Du kannst auch danach fragen. Cora Assistant beantwortet Fragen wie *"Wann habe ich die Hammerkoralle eingesetzt?"* oder *"Was habe ich dieses Jahr verloren?"* aus dieser Liste.
+Verluste und Statusänderungen werden auch ins [Tagebuch](/help/mobile-journal) geschrieben, und Änderungen am Besatz erscheinen auf der [Zeitleiste des Beckens](/help/mobile-activity#tank-timeline).
 
-Änderungen am Besatz erscheinen auch auf der [Zeitleiste des Beckens](/help/mobile-activity#tank-timeline). Schreib die Geschichte hinter einem Verlust oder einem Neuzugang ins [Tagebuch](/help/mobile-journal).

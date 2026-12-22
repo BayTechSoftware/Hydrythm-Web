@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -202,11 +202,11 @@
 <p>Sans Cora Max à l’aquarium, vous ne pouvez changer une pompe que lorsque votre téléphone est sur son réseau. Plus de détails dans <a href="/fr/help/mobile-connections#local-only">Connecter votre équipement</a>.</p>
 <p>Une pompe Bluetooth n’est joignable que depuis un téléphone proche. Restez à portée pour changer son mode, modifier son programme ou utiliser l’un de ces éléments de menu.</p>
 <h2 id="appliquer-un-programme">Appliquer un programme</h2>
-<p>Vous pouvez donner à une pompe un programme enregistré en une seule étape, sans recréer les périodes. Ouvrez la pompe, touchez <strong>Plus</strong> en haut et choisissez <strong>Programmes enregistrés…</strong>. La liste contient tous les programmes enregistrés pour cet aquarium, y compris ceux créés sur une autre pompe. Choisissez-en un et touchez <strong>Charger dans l’éditeur</strong>. Vérifiez-le dans l’éditeur, puis touchez <strong>Enregistrer sur la pompe</strong>. Il remplace toute la journée de la pompe.</p>
+<p>Vous pouvez donner à une pompe un programme enregistré en une seule étape, sans recréer les périodes. Ouvrez la pompe, touchez ⋮ sur la carte <strong>Programme</strong> et choisissez <strong>Programmes enregistrés…</strong>. La liste contient tous les programmes enregistrés pour cet aquarium, y compris ceux créés sur une autre pompe. Choisissez-en un et touchez <strong>Charger dans l’éditeur</strong>. Vérifiez-le dans l’éditeur, puis touchez <strong>Enregistrer sur la pompe</strong>. Il remplace toute la journée de la pompe.</p>
 <h2 id="verifier-que-cest-passe">Vérifier que c’est passé</h2>
 <p>Après l’enregistrement, la page de l’appareil affiche le programme que la pompe exécute. S’il ne correspond pas à ce que vous avez enregistré, le changement n’est pas passé. Vérifiez que l’appareil est joignable et réessayez.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-device-control"><span>Précédent</span><b>Contrôler votre équipement</b></a><a class="pn-n" href="/fr/help/mobile-probes"><span>Suivant</span><b>Association des paramètres et sondes</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-11-03.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

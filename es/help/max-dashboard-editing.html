@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -173,7 +173,7 @@
       <nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/es/help/">Ayuda</a></li><li><a href="/es/help/max-setup" lang="en">Cora Max</a></li><li><a href="/es/help/max-dashboard-editing">Tu panel</a></li></ol></nav>
       <h1>Editar el panel de Cora Max</h1>
       <p class="twin">En Cora Mobile: <a href="/es/help/mobile-dashboard-editing">Editar tu panel</a></p>
-      <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#choosing-a-grid">Elegir una cuadrícula</a></li><li><a href="#adding-and-arranging">Añadir y colocar tarjetas</a></li><li><a href="#outlets-feed">Tomas y alimentación</a></li><li><a href="#templates">Plantillas</a></li><li><a href="#design-with-ai">Diseñar con IA</a></li><li><a href="#designing-for-distance">Diseñar para leer a distancia</a></li><li><a href="#saving-layouts">Guardar y reutilizar diseños</a></li><li><a href="#multiple-tanks">Varios acuarios</a></li></ul></nav>
+      <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#choosing-a-grid">Elegir una cuadrícula</a></li><li><a href="#adding-and-arranging">Añadir y colocar tarjetas</a></li><li><a href="#outlets-feed">Alimentación y tomas</a></li><li><a href="#templates">Plantillas</a></li><li><a href="#design-with-ai">Diseñar con IA</a></li><li><a href="#designing-for-distance">Diseñar para leer a distancia</a></li><li><a href="#saving-layouts">Guardar y reutilizar diseños</a></li><li><a href="#multiple-tanks">Varios acuarios</a></li></ul></nav>
 <p>Esta página explica cómo colocar las tarjetas de un panel de Cora Max. Usa una <strong>cuadrícula fija</strong>: la pantalla no se desplaza, así que todas las tarjetas tienen que caber en una sola pantalla. Es la principal diferencia con el panel del teléfono.</p>
 <p>Abre el editor desde el <strong>menú del acuario</strong>: toca el nombre del acuario en la barra superior y después <strong>Diseño del panel</strong>. También está en <strong>Ajustes → [tu acuario] → Diseño del panel</strong>.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: El editor del panel en Cora Max"><img src="/help/img/max-dashboard-editor.webp" alt="El editor del panel en Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Los tamaños de cuadrícula arriba y después las tarjetas. Es una pantalla de diseño, así que cada tarjeta muestra su tipo y su fuente en lugar de una lectura. No se guarda nada hasta que pulsas Guardar.</figcaption></figure>
@@ -190,8 +190,8 @@
 <p>En una tarjeta <strong>Valor</strong>, <strong>Medidor</strong>, <strong>Gráfico</strong> o <strong>Estado</strong>, la línea bajo el nombre dice qué dispositivo alimenta esa lectura ahora mismo, por ejemplo <em>Medidor · Main Apex</em>. Usa el nombre que le diste al dispositivo, o su marca si nunca le pusiste uno, y nunca un número de serie ni un ID. Una lectura que nadie ha informado aún dice <em>Aún sin lectura</em>. El selector de lecturas y los ajustes de la tarjeta nombran la fuente del mismo modo. Para cambiar qué dispositivo alimenta una lectura, usa <strong>Asignación de parámetros</strong> en Cora Mobile. Consulta <a href="/es/help/mobile-probes">Asignación de parámetros</a>.</p>
 <p>Los gestos aparecen arriba en el editor: <strong>toca una tarjeta para editar</strong>, <strong>mantén pulsado para mover</strong> y <strong>✕ para eliminar</strong>. <strong>Vaciar todo</strong> vacía la cuadrícula para que empieces de nuevo.</p>
 <p>Los tipos de tarjeta son Valor, Medidor, Gráfico, Estado, Toma, Escena, ReefBeat, Módulo del Apex y Jecod™. <strong>Luz</strong>, <strong>Bomba de circulación</strong> y <strong>Bomba</strong> enumeran todas las luces, bombas de circulación y bombas del acuario, sea cual sea la marca, y cada una aparece solo cuando el acuario tiene una. Las encontrarás en la <a href="/es/help/mobile-widgets">Referencia de widgets</a>. La tarjeta <strong>Escena</strong> solo existe en Cora Max. Ejecuta una <a href="/es/help/max-automation">escena</a> con un toque.</p>
-<h2 id="outlets-feed">Tomas y alimentación</h2>
-<p><strong>Tomas y alimentación</strong> en el editor elige qué tomas y ciclos de alimentación aparecen en <strong>Controles</strong>, el cajón que abres deslizando hacia arriba desde la parte de abajo del panel. No añade tarjetas. Si no eliges ninguno, Controles los lista todos. Para poner una toma en la propia cuadrícula, añade una tarjeta <strong>Toma</strong>. Más información en <a href="/es/help/max-controls">Tomas y controles</a>.</p>
+<h2 id="outlets-feed">Alimentación y tomas</h2>
+<p><strong>Alimentación y tomas</strong> en el editor elige qué tomas y ciclos de alimentación del Apex aparecen en el cajón que abres deslizando hacia arriba desde la parte de abajo del panel. No añade tarjetas. Si no eliges ninguno, el cajón los lista todos. Para poner una toma en la propia cuadrícula, añade una tarjeta <strong>Toma</strong>. Más información en <a href="/es/help/max-controls">Tomas y controles</a>.</p>
 <p>Cuando quitas un dispositivo de un acuario, sus mosaicos salen solos del panel, en tu teléfono y en cada Cora Max de ese acuario. Un mosaico cuyo dispositivo ya no está dice <strong>Este dispositivo ya no está en este acuario</strong> y no abre nada.</p>
 <h2 id="templates">Plantillas</h2>
 <p><strong>Plantillas</strong> está arriba en el editor, junto a <strong>Mis paneles</strong> y <strong>Diseñar con IA</strong>. Está disponible en todos los planes y nunca usa IA, así que también funciona sin el uso compartido de datos con la IA.</p>
@@ -212,7 +212,7 @@
 <h2 id="multiple-tanks">Varios acuarios</h2>
 <p>Cada acuario tiene su propio diseño. Cambia a ese acuario y abre <strong>Diseño del panel</strong> desde su menú del acuario, o usa <strong>Ajustes → [ese acuario] → Diseño del panel</strong>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-reef-room"><span>Anterior</span><b>La sala del arrecife</b></a><a class="pn-n" href="/es/help/max-controls"><span>Siguiente</span><b>Tomas y controles</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

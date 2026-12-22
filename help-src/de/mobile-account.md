@@ -2,7 +2,7 @@
 title: Anmelden und Konto wiederherstellen
 description: Du kommst nicht rein? Ein vergessenes Passwort zurücksetzen, deine E-Mail-Adresse bestätigen oder korrigieren, deinen Namen ändern und dich von Cora Mobile abmelden.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ Labore und per E-Mail geschickte ICP-Ergebnisse finden dein Konto über die E-Ma
 
 ## Abmelden {#signing-out}
 
-**Einstellungen → dein Konto → Abmelden** meldet dieses Gerät ab. Es wird nichts gelöscht, und wenn du dich wieder anmeldest, sind deine Becken, Messwerte und Geräte alle da. [Deine Daten](/help/mobile-data-export) erklärt, wie sich Abmelden vom Löschen deines Kontos unterscheidet.
+**Einstellungen → deine Kontokarte → Abmelden** meldet dieses Gerät ab. Es wird nichts gelöscht, und wenn du dich wieder anmeldest, sind deine Becken, Messwerte und Geräte alle da. [Deine Daten](/help/mobile-data-export) erklärt, wie sich Abmelden vom Löschen deines Kontos unterscheidet.

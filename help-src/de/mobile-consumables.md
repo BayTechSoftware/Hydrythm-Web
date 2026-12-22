@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Mit Nachfüllwarnungen warnt dich Cora, bevor Reagenz, Dosierflüssigkeit, Nachfüllwasser oder die Filterrolle ausgeht. Öffne das Gerät unter **Geräte** (oder tippe auf seine Kachel auf dem Dashboard) und tippe dann oben in der Leiste auf die **Glocke**.
+Mit Nachfüllwarnungen warnt dich Cora, bevor Reagenz, Dosierflüssigkeit, Nachfüllwasser oder die Filterrolle ausgeht. Öffne das Gerät unter **Geräte** (oder tippe auf seine Kachel auf dem Dashboard) und tippe dann im Drei-Punkte-Menü oben rechts auf **Warnungen**.
 
 ## Eine Nachfüllwarnung festlegen {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ Das Fenster heißt **Warnungen:** gefolgt vom Namen des Geräts. Hat die Ausrüs
 
 Wo du es einstellst:
 
-- **Die meisten Geräte**: die Glocke in der oberen Leiste der Geräteseite.
-- **DŌS**: die Karte **Warnungen** auf der DŌS-Seite oder die Glocke. Siehe [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
-- **AquaWiz-Dosierpumpen**: ihre Regel im Tab **Regeln** der [Warnzentrale](/help/mobile-alerts).
+- **Die meisten Geräte**: **Warnungen** im Drei-Punkte-Menü der Geräteseite.
+- **DŌS**: **Warnungen** im Drei-Punkte-Menü der DŌS-Seite. Siehe [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
+- **AquaWiz-Dosierpumpen**: ihre Regel im Tab **Regeln** von [Warnschwellen](/help/mobile-alerts).
 
 Die meisten Schwellenwerte sind in Tagen, nicht in Volumen. Cora rechnet aus, wie lange der Rest bei deinem Verbrauch noch reicht. "Calcium für vier Tage übrig" ist etwas, womit du arbeiten kannst. "180 ml übrig" nicht.
 
@@ -39,7 +39,7 @@ Die meisten Schwellenwerte sind in Tagen, nicht in Volumen. Cora rechnet aus, wi
 | AquaWiz | Verbleibender Alkalinitäts-Zusatz | Die am Controller eingestellte Warnstufe (100 ml, wenn er keine meldet) |
 
 
-Eine Verbrauchsmaterial-Warnung funktioniert wie jede andere Warnung. Sie erscheint in der [Warnzentrale](/help/mobile-alerts) und kann eine Push-Nachricht an dein Handy schicken. Du bekommst **eine** Benachrichtigung, wenn ein Stand unterschritten wird, und sie verschwindet, wenn der Stand wieder über dem Schwellenwert liegt.
+Eine Verbrauchsmaterial-Warnung funktioniert wie jede andere Warnung. Sie erscheint unter [Warnschwellen](/help/mobile-alerts) und kann eine Push-Nachricht an dein Handy schicken. Du bekommst **eine** Benachrichtigung, wenn ein Stand unterschritten wird, und sie verschwindet, wenn der Stand wieder über dem Schwellenwert liegt.
 
 ## Einen Schwellenwert wählen {#choosing-a-threshold}
 

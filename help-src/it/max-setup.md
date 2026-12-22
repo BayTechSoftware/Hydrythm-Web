@@ -2,7 +2,7 @@
 title: Configurare Cora Max
 description: Associa un nuovo Cora Max a Cora Mobile via Bluetooth, collegalo al Wi-Fi, scegli le sue vasche e spostalo su un'altra vasca più avanti.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -52,7 +52,7 @@ Tutto il resto succede in Cora Mobile. Un pannello ti guida in cinque passi, mos
 6. **Fatto.** Il telefono dice che Cora Max è configurato e mostra un **PIN di ripristino**. Tocca il pulsante che apre la dashboard della tua vasca, oppure **Vai a Dispositivi**. Cora Max mostra **Associato**, poi **Apertura dashboard…**.
 
 :::warning Annota il PIN di ripristino
-Il **PIN di ripristino** ha sei cifre ed è l'unico modo per entrare nel ripristino su quel Cora Max. Per usarlo, tieni cinque dita sull'angolo in alto a destra dello schermo per dieci secondi, poi inserisci il PIN. Il ripristino ti permette di rifare il Wi-Fi, associarlo di nuovo, controllare un aggiornamento o fare il ripristino di fabbrica. Puoi ritrovare il PIN sul telefono in **Dispositivi → il tuo Cora Max → PIN di ripristino**, ma mai su Cora Max stesso.
+Il **PIN di ripristino** ha sei cifre ed è l'unico modo per entrare nel ripristino su quel Cora Max. Cora Max lo chiede anche prima di un ripristino di fabbrica o di una nuova associazione. Per usarlo, tieni cinque dita sull'angolo in alto a destra dello schermo per dieci secondi, poi inserisci il PIN. Il ripristino ti permette di rifare il Wi-Fi, associarlo di nuovo, controllare un aggiornamento o fare il ripristino di fabbrica. Puoi ritrovare il PIN sul telefono in **Dispositivi → il tuo Cora Max → PIN di ripristino**, ma mai su Cora Max stesso.
 :::
 
 ### Se l'associazione si blocca {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ Se questo Cora Max era il Cora Max principale fissato per la vasca che hai tolto
 
 ## Aggiornamenti {#updates}
 
-Cora Max si aggiorna da solo. Una nuova versione si scarica in background e si installa di notte. La tua versione è mostrata in cima a **Impostazioni → Impostazioni Cora Max**. Di più in [Aggiornamenti e ripristino](/help/max-updates).
+Cora Max si aggiorna da solo. Una nuova versione si scarica in background e si installa di notte. La tua versione è mostrata in **Impostazioni → Questo schermo → Stato**. Di più in [Aggiornamenti e ripristino](/help/max-updates).
 
 ## Spostarlo su un'altra rete Wi-Fi {#moving-it-to-a-different-network}
 
-Vai in **Impostazioni → Impostazioni Cora Max → Wi-Fi**, scegli la nuova rete e inserisci la password. Cora Max resta associato, quindi non devi configurarlo di nuovo.
+Vai in **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi**, scegli la nuova rete e inserisci la password. Cora Max resta associato, quindi non devi configurarlo di nuovo.

@@ -2,14 +2,14 @@
 title: Profil akwarium
 description: Uzupełnij albo zmień objętość, typ, obsadę, oświetlenie, dozowanie i sprzęt akwarium, na podstawie których Cora ocenia odczyty i liczy dawki.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 Profil akwarium opisuje Twój system. Na jego podstawie Cora ocenia odczyty, liczy dawki i ustala, co jest normalne właśnie dla Twojego akwarium.
 
-Żeby go otworzyć, dotknij **ołówka po prawej stronie nagłówka akwarium** albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Edytuj akwarium**. Dotknięcie nazwy akwarium w nagłówku to szybka zmiana nazwy. Nie otwiera profilu.
+Żeby go otworzyć, dotknij nazwy akwarium na panelu i wybierz **Edytuj akwarium** albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Edytuj akwarium**. **Zmień nazwę** w tym samym menu akwarium zmienia tylko nazwę.
 
 ## Prowadzona konfiguracja {#guided-setup}
 
@@ -62,12 +62,12 @@ Gdy dodajesz grzałkę, pompę, lampę albo odpieniacz w **Kontrola temperatury*
 ![Dolna połowa profilu akwarium w Cora Mobile](img/mobile-tank-profile-devices.webp "Źródła parametrów oraz Szkodniki i leczenie, a na dole Usuń akwarium.")
 
 :::note Urządzenia są w zakładce Urządzenia
-Twój Apex, urządzenia Red Sea i każde inne urządzenie dodajesz, przypisujesz i usuwasz w zakładce **Urządzenia**, a nie w profilu. Zobacz [Dodawanie, edytowanie i usuwanie urządzeń](/help/mobile-devices). Strona akwarium w **Ustawieniach** pokazuje listę **Urządzenia w tym akwarium**, tylko do odczytu, jeśli chcesz po prostu sprawdzić, co jest przypisane.
+Twój Apex, urządzenia Red Sea i każde inne urządzenie dodajesz, przypisujesz i usuwasz w zakładce **Urządzenia**, a nie w profilu. Zobacz [Dodawanie, edytowanie i usuwanie urządzeń](/help/mobile-devices). Strona akwarium w **Ustawieniach** ma wiersz **Urządzenia**. Pokazuje, ile urządzeń jest przypisanych, i otwiera listę, jeśli chcesz po prostu sprawdzić.
 :::
 
 ## Jednostki {#units}
 
-Każde akwarium ma własne jednostki wyświetlania. Dotknij ikony linijki w nagłówku akwarium albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Jednostki**. Możesz ustawić, jak to akwarium pokazuje zasolenie, temperaturę, alkaliczność, objętość, fosforany i azotany. Objętość może być w litrach, galonach amerykańskich albo galonach brytyjskich.
+Każde akwarium ma własne jednostki wyświetlania. Dotknij **Jednostki** w **Więcej dla tego akwarium → Akwarium** na panelu albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Jednostki**. Możesz ustawić, jak to akwarium pokazuje zasolenie, temperaturę, alkaliczność, objętość, fosforany i azotany. Objętość może być w litrach, galonach amerykańskich albo galonach brytyjskich.
 
 Jednostki dotyczą tego akwarium na każdym telefonie i Cora Max, które je otwierają. Twoje odczyty się nie zmieniają, tylko sposób ich pokazywania. Wskaźniki, kafelki, historia, raporty i to, co mówi Cora Assistant, idą za tym wyborem. Na Cora Max otwórz menu akwarium i dotknij **Jednostki**.
 

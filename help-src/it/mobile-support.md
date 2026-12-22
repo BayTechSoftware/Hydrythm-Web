@@ -2,7 +2,7 @@
 title: Segnalare un problema
 description: Segnala un bug o invia un feedback da Cora Mobile, scopri cosa viene inviato insieme, attiva le segnalazioni di arresto anomalo o scrivi all'assistenza.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Quando guardi la vasca di un'altra persona tramite un link condiviso, non puoi a
 
 ## Segnalazioni automatiche di arresto anomalo
 
-**Invia segnalazioni di arresto anomalo**, in **Aiuto e assistenza** sotto la riga delle segnalazioni, fa lo stesso lavoro senza che tu debba accorgerti che qualcosa si è rotto e scriverlo. Se Cora Mobile si blocca o una schermata non si carica, invia i dettagli tecnici. Non include dati della vasca, foto o dati dell'account. Vedi [Impostazioni di Cora Mobile](/help/mobile-settings#getting-help).
+**Invia segnalazioni di arresto anomalo**, nelle Impostazioni sotto **Privacy e dati**, fa lo stesso lavoro senza che tu debba accorgerti che qualcosa si è rotto e scriverlo. Se Cora Mobile si blocca o una schermata non si carica, invia i dettagli tecnici. Non include dati della vasca, foto o dati dell'account. Vedi [Impostazioni di Cora Mobile](/help/mobile-settings#your-data-and-privacy).
 
 ## Scrivere all'assistenza
 

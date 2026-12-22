@@ -2,7 +2,7 @@
 title: Risoluzione dei problemi
 description: Sistema una lettura vecchia, un dispositivo andato offline, un comando che non è arrivato, un Cora Max che non si associa o un avviso che non si chiude.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 1
 ---
 
@@ -33,7 +33,7 @@ Controlla queste cose in ordine.
 
 Grigio vuol dire che Cora non sta valutando quella lettura. Ci sono tre motivi tipici.
 
-1. Il suo avviso è spento. Riattivalo nella scheda **Regole** del Centro avvisi.
+1. Il suo avviso è spento. Riattivalo nella scheda **Regole** di **Soglie di avviso**.
 2. Non ha un intervallo con cui valutarla. Tieni premuto il widget e imposta un intervallo.
 3. La lettura è troppo vecchia. Controlla l'età sul widget, poi registra una nuova lettura o controlla il dispositivo.
 
@@ -70,12 +70,12 @@ Sono le unità di visualizzazione della vasca. I tuoi dati vanno bene, e i valor
 
 Letture, storico e diario sono salvati separatamente dal layout, quindi non hai perso niente.
 
-- **Sul telefono**, l'editor non ha un annulla né design salvati. Apri **Modifica dashboard** e rimetti a posto i widget. Di più in [Modificare la dashboard](/help/mobile-dashboard-editing).
+- **Sul telefono**, tocca **Annulla** subito dopo aver rimosso un riquadro. L'editor del telefono non ha design salvati, quindi dopo apri **Modifica dashboard** e rimetti a posto i widget. Di più in [Modificare la dashboard](/help/mobile-dashboard-editing).
 - **Su Cora Max**, carica un design salvato: apri **Layout dashboard**, tocca **Le mie dashboard** e scegline uno. Se non ne hai salvato uno, ricostruisci il layout e tocca **Salva questo progetto**, così la prossima volta basta un tocco. Di più in [Modificare la dashboard di Cora Max](/help/max-dashboard-editing#saving-layouts).
 
 ### Capire perché qualcosa è cambiato {#establishing-why-something-changed}
 
-**Impostazioni → Attività** elenca ogni accensione o spegnimento di una presa, alimentazione e dose, e cosa l'ha chiesto: Cora Mobile, un Cora Max, la voce, l'Assistente, un'automazione o il tuo account. Di più in [Attività e cronologia](/help/mobile-activity).
+Il riquadro **Registro attività** nelle **Impostazioni** elenca ogni accensione o spegnimento di una presa, alimentazione e dose, e cosa l'ha chiesto: Cora Mobile, un Cora Max, la voce, l'Assistente, un'automazione o il tuo account. Di più in [Registro attività e cronologia](/help/mobile-activity).
 
 ## Un dispositivo ha smesso di inviare dati o non si raggiunge {#device-not-reporting}
 
@@ -103,7 +103,7 @@ Di solito è la rete.
 2. È sulla stessa rete su cui l'hai aggiunta?
 3. È cambiato qualcosa con il router (hardware nuovo, nuovo nome della rete, isolamento della rete ospiti)?
 
-L'attrezzatura sulla rete locale deve essere raggiungibile su quella rete. L'attrezzatura che si collega tramite un account del produttore no, ma quell'account deve comunque essere valido. Se l'indirizzo del dispositivo è cambiato, aprilo nella scheda **Dispositivi** e tocca **Modifica connessione** in **Connessione**.
+L'attrezzatura sulla rete locale deve essere raggiungibile su quella rete. L'attrezzatura che si collega tramite un account del produttore no, ma quell'account deve comunque essere valido. Cora Max ritrova da solo la maggior parte dei dispositivi locali: quando uno non risponde due volte di seguito al suo indirizzo salvato, Cora Max lo cerca sulla tua rete e salva il nuovo indirizzo. Se l'indirizzo del dispositivo è cambiato e non viene ancora trovato, aprilo nella scheda **Dispositivi** , tocca **Impostazioni** nel suo menu a tre puntini, poi **Modifica connessione** in **Connessione**.
 
 ### Un dispositivo dice che l'accesso è stato rifiutato {#a-device-says-the-sign-in-was-refused}
 
@@ -168,12 +168,12 @@ Un Neptune Apex, un Trident o una testa DŌS non ha risposto a un comando o a un
 
 Cora Max mostra questo messaggio quando non ha modo di raggiungere il tuo Apex e nessun altro dispositivo della vasca può inviare il comando al posto suo. Il messaggio dice di aggiungere i dati Apex nelle Impostazioni, ma ora si impostano sul telefono.
 
-1. Sul telefono, apri **Dispositivi**, poi il tuo Apex, e controlla indirizzo e accesso in **Connessione**. Correggili con **Modifica connessione**.
+1. Sul telefono, apri **Dispositivi**, poi il tuo Apex, tocca **Impostazioni** nel suo menu a tre puntini e controlla indirizzo e accesso in **Connessione**. Correggili con **Modifica connessione**.
 2. Oppure rendi un Cora Max funzionante il **Cora Max principale** di questa vasca: **Impostazioni**, apri la vasca, poi **Cora Max principale**.
 
 ### L'alimentazione non parte dal telefono {#feed-does-not-start}
 
-Sul telefono, **Alimenta** compare solo su una vasca con un Neptune Apex, e avvia uno dei cicli di alimentazione programmati sull'Apex.
+Sul telefono, **Alimenta** apre il menu Alimenta su ogni vasca. I cicli di alimentazione da **A** a **D** compaiono solo su una vasca con un Neptune Apex, e sono programmati sull'Apex.
 
 - *"Nessun Cora su questa vasca può raggiungere l'Apex, e non sei sulla sua rete."* Collegati al Wi-Fi dell'Apex, oppure associa un Cora Max alla vasca.
 - *"L'Apex non ha risposto, ma potrebbe già essere in fase di alimentazione."* Controlla il controller prima di riprovare.
@@ -189,6 +189,13 @@ Cora non è riuscita a confermare che una testa DŌS si sia fermata dopo un dosa
 Quando Cora riesce a fermare la testa, ricevi *"[Testa]: arresto confermato"*.
 
 
+### Una scena o un'automazione dice "Impossibile controllare" una vasca {#could-not-check-a-tank}
+
+Mentre crei una scena o un'automazione, Cora legge i dispositivi di tutte le vasche. Se una vasca non si può leggere, dice *Impossibile controllare <vasca>.* ed elenca le altre.
+
+1. Tocca **Riprova**.
+2. Se non funziona ancora, controlla la connessione internet e riapri l'editor.
+
 ## Cora Max {#cora-max}
 
 ### Il mio Cora Max è offline {#my-cora-max-is-offline}
@@ -196,7 +203,7 @@ Quando Cora riesce a fermare la testa, ricevi *"[Testa]: arresto confermato"*.
 Sul telefono, la sua riga nella scheda **Dispositivi** ha un pallino rosso. Mentre è offline, l'attrezzatura che legge smette di aggiornarsi, potresti ricevere avvisi "ha smesso di inviare dati" per quell'attrezzatura, e i comandi inviati da lontano possono tornare come *"Nulla è stato inviato"*.
 
 1. Controlla che Cora Max sia alimentato e che lo schermo sia acceso.
-2. Su Cora Max, controlla **Impostazioni → Impostazioni Cora Max → Wi-Fi**, e che il router funzioni.
+2. Su Cora Max, controlla **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi**, e che il router funzioni.
 3. Se sulla vasca c'è un altro Cora Max, imposta **Cora Max principale** su **Qualsiasi attivo (automatico)** così può prendere il suo posto. Vedi [Più di un dispositivo Cora](/help/mobile-multi-device#primary-cora-max).
 4. Se non si avvia correttamente, vedi [Aggiornamenti e ripristino](/help/max-updates).
 
@@ -218,17 +225,21 @@ Cora Mobile trova un Cora Max nuovo via Bluetooth, poi gli passa il tuo Wi-Fi. P
 
 Per qualsiasi altro messaggio, tocca **Riprova**. Tutta la configurazione è in [Configurare Cora Max](/help/max-setup).
 
+### Cora Max dice "Connessione…" {#cora-max-connecting}
+
+Subito dopo l'avvio, l'etichetta di stato può mostrare **Connessione…** per un massimo di 90 secondi. Aspetta. Se diventa **Offline**, segui [Il mio Cora Max è offline](#my-cora-max-is-offline).
+
 ### Cora Max mostra dati vecchi {#cora-max-shows-old-data}
 
 Guarda l'etichetta di stato nella barra in alto. **Online** e **Cloud** vanno entrambi bene. Se hai più di un Cora Max, quello che non sta raccogliendo i dati mostra **Cloud**, e le sue letture sono aggiornate allo stesso modo. **Non aggiornato** o **Offline** vuol dire che Cora Max ha perso la sua fonte e mostra gli ultimi dati ricevuti.
 
-- Controlla il Wi-Fi in **Impostazioni → Impostazioni Cora Max → Wi-Fi**.
+- Controlla il Wi-Fi in **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi**.
 - Controlla che la rete stessa funzioni.
 - Se l'etichetta dice **Online** o **Cloud** e i dati sono comunque vecchi, il problema è prima di Cora Max. Controlla la stessa vasca sul telefono.
 
 ### Cora Max mostra "Password Apex" {#cora-max-shows-apex-password}
 
-Il tuo Apex ha rifiutato l'accesso salvato da Cora, di solito perché la password dell'Apex è stata cambiata. Sul telefono, apri **Dispositivi**, poi il tuo Apex, e tocca **Modifica connessione** in **Connessione** per inserire quella nuova.
+Il tuo Apex ha rifiutato l'accesso salvato da Cora, di solito perché la password dell'Apex è stata cambiata. Sul telefono, apri **Dispositivi**, poi il tuo Apex, tocca **Impostazioni** nel suo menu a tre puntini e poi **Modifica connessione** in **Connessione** per inserire quella nuova.
 
 ### "L’Apex ha rifiutato queste credenziali" {#the-apex-refused-this-login}
 
@@ -242,10 +253,10 @@ Vedi questo messaggio quando tocchi **Continua** mentre aggiungi o modifichi un 
 
 ### "Qui risponde un altro Apex" {#another-unit-answers-here}
 
-Cora Max mostra questa scheda in **Impostazioni → Impostazioni Cora Max** quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.
+Cora Max mostra questa scheda in **Impostazioni → Questo schermo → Stato** quando un Apex diverso risponde all'indirizzo che Cora ha salvato per la vasca. Il suo numero di serie non è quello che Cora conosce. Cora non gli invia nulla e continua a cercare il tuo.
 
 - Se hai sostituito o reimpostato il tuo Apex, tocca **Questo è il mio nuovo Apex**, poi **Usalo**. Cora usa il nuovo Apex dalla prossima lettura.
-- Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca **Continua a cercare** e controlla l'indirizzo dell'Apex in **Connessione** sul telefono.
+- Se non è il tuo, per esempio il controller di un vicino con un indirizzo simile, tocca **Continua a cercare** e controlla l'indirizzo dell'Apex sul telefono, sotto **Connessione** nelle **Impostazioni** del suo menu a tre puntini.
 
 Scegli il nuovo solo se hai davvero sostituito o reimpostato il tuo Apex. Altrimenti si potrebbe controllare per errore il controller di un'altra vasca.
 
@@ -253,7 +264,7 @@ Scegli il nuovo solo se hai davvero sostituito o reimpostato il tuo Apex. Altrim
 
 Cora Cloud rifiuta di salvare alcuni dati di questo schermo. Non c'è niente che non va nella tua vasca o in Cora Max, e non c'è niente da cambiare sullo schermo. La soluzione è un aggiornamento di Cora Cloud.
 
-1. Apri **Impostazioni → Impostazioni Cora Max** e scorri fino a **STATO**. La riga **Salvataggio cloud** dice quali dati vengono rifiutati, per esempio le letture o le prese di un dispositivo.
+1. Apri **Impostazioni → Questo schermo → Stato**. La riga **Salvataggio cloud** dice quali dati vengono rifiutati, per esempio le letture o le prese di un dispositivo.
 2. [Contatta l'assistenza](/support.html) e dicci cosa dice quella riga.
 
 Nel frattempo le tue letture continuano a comparire su Cora Max. Semplicemente non vengono salvate nel tuo account finché non arriva la correzione.
@@ -270,7 +281,7 @@ Il Cora Max principale di questa vasca è andato offline. Questo schermo mostra 
 Dopo aver perso la connessione, Cora Max aspetta un po' di più prima di ogni nuovo tentativo, così non intasa la tua rete. L'attesa cresce fino a circa un minuto.
 
 1. Dagli circa un minuto dopo che la rete è tornata.
-2. Se ancora non si è ricollegato, controlla **Impostazioni → Impostazioni Cora Max → Wi-Fi**.
+2. Se ancora non si è ricollegato, controlla **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Wi-Fi**.
 
 ### Cora Max dice "Il Bluetooth ha smesso di funzionare" {#bluetooth-stopped-working}
 
@@ -292,7 +303,7 @@ Il nome che imposti sul telefono è l'etichetta dell'account per quel dispositiv
 
 I comandi della parola di attivazione stanno con le impostazioni del suono, non con quelle di Cora Assistant.
 
-1. Su Cora Max, vai in **Impostazioni → Impostazioni Cora Max**, e trova **Parola di attivazione** in **AUDIO E VOCE**.
+1. Su Cora Max, vai in **Impostazioni → Questo schermo → Audio e voce** e trova **Parola di attivazione**.
 2. Spegnila. Puoi comunque toccare l'icona di **Cora Assistant** per cominciare a parlare.
 
 Di più in [Parlare con Cora](/help/max-voice).
@@ -342,7 +353,7 @@ Di più in [Notifiche](/help/mobile-notifications).
 ### Il mio briefing giornaliero si è fermato {#my-daily-briefing-stopped}
 
 - La tua prova è finita. Reef Buddy fa parte dei piani a pagamento. Dopo la prova di 30 giorni, un account gratuito smette di ricevere il briefing giornaliero. Vedi [Piani e abbonamenti](/help/mobile-plans).
-- La vasca non è coperta dal tuo piano. Ogni piano copre un certo numero di vasche, contate nell'ordine di **Impostazioni → Riordina vasche**. Sposta una vasca più in alto per includerla.
+- La vasca non è coperta dal tuo piano. Ogni piano copre un certo numero di vasche, contate nell'ordine di **Impostazioni → Gestisci vasche → Riordina vasche**. Sposta una vasca più in alto per includerla.
 - Oggi non è cambiato niente. In una giornata tranquilla il briefing resta in silenzio.
 
 Di più in [Reef Buddy](/help/mobile-reef-buddy).
@@ -351,7 +362,7 @@ Di più in [Reef Buddy](/help/mobile-reef-buddy).
 
 Una vasca rimossa viene conservata per il suo storico, ma non invia avvisi né promemoria e le sue automazioni si fermano. Se ne ricevi ancora uno:
 
-1. Apri **Impostazioni → Vasche rimosse**. Se la vasca non è nell'elenco, non è stata rimossa.
+1. Apri **Impostazioni → Gestisci vasche → Vasche rimosse**. Se la vasca non è nell'elenco, non è stata rimossa.
 2. Aggiorna Cora Mobile e il tuo Cora Max all'ultima versione.
 3. Gli avvisi continuano? Scrivi all'assistenza con il testo dell'avviso e l'ora in cui l'hai ricevuto. Vedi [Segnalare un problema](/help/mobile-support).
 
@@ -371,6 +382,14 @@ Non hai scelto una vasca prima di chiedere, oppure è selezionata quella sbaglia
 ### Cora Max dice "La voce ha bisogno del tuo consenso" {#voice-needs-your-ok}
 
 La voce su Cora Max usa la stessa scelta di condivisione dei dati di Cora Assistant sul telefono. In Cora Mobile, apri **Impostazioni → Cora Assistant** e attiva **Consenti al Cora Assistant di usare i dati salvati della vasca**, poi riprova. Di più in [Parlare con Cora](/help/max-voice).
+
+### "Non ascolta Hey Cora" {#not-listening-for-hey-cora}
+
+Il tuo dispositivo di risposta è online ma non ascolta da più di 15 minuti.
+
+1. Riavvia quel Cora Max.
+2. Oppure scegli un altro **Dispositivo di risposta** in **Impostazioni → Cora Assistant**.
+3. Quando si riprende, ricevi *di nuovo in ascolto*.
 
 ## Risultati di laboratorio e report di salute {#lab-results-and-health-reports}
 

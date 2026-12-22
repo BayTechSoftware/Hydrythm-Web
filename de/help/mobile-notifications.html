@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -189,7 +189,7 @@
 <h2 id="quiet-at-night">Die Nächte ruhig halten</h2>
 <p>Cora Mobile hat keine Einstellung für Ruhezeiten. Eine Wasserwert-Warnung wird geschickt, sobald der Messwert deinen Bereich verlässt, Tag und Nacht. So hältst du eine Nacht ruhig:</p>
 <ul><li>Nutze den Fokus oder Nicht stören deines Handys. Die Benachrichtigungen von Cora warten still, und du findest sie am Morgen unter der Glocke. Sollen echte Notfälle dich wecken, lass Cora durch.</li><li>Schalte die Kategorien aus, die du nachts nicht brauchst. Vorräte und Wartung können meist warten. Ein Schalter bleibt aber den ganzen Tag aus.</li><li>Verlängere die Abklingzeit einer Regel. Weckt dich eine Warnung immer wieder wegen eines Problems, das du schon kennst, erhöhe ihre <strong>Abklingzeit zwischen Warnungen</strong>. Siehe <a href="/de/help/mobile-alerts#cooldowns">Abklingzeiten</a>.</li><li>Wähl, wann Erinnerungen kommen. Jede Wartungsaufgabe hat eine Uhrzeit unter <strong>Erinnere mich um</strong>, und Reef Buddy nutzt deine <strong>Briefing-Zeit</strong> (8:00, außer du änderst sie).</li></ul>
-<p>Auf Cora Max dimmt <strong>Nachtdimmung</strong> den Bildschirm über Nacht, und im Bereich Ton &amp; Sprache kannst du <strong>Warnton</strong> und <strong>Gesprochene Warnungen</strong> ausschalten. Diese beiden bleiben aus, bis du sie wieder einschaltest. Siehe <a href="/de/help/max-settings">Cora Max-Einstellungen</a>.</p>
+<p>Auf Cora Max dimmt <strong>Nachtdimmung</strong> den Bildschirm über Nacht, und im Tab <strong>Ton und Sprache</strong> kannst du <strong>Warnton</strong> und <strong>Gesprochene Warnungen</strong> ausschalten. Diese beiden bleiben aus, bis du sie wieder einschaltest. Siehe <a href="/de/help/max-settings">Cora Max-Einstellungen</a>.</p>
 <aside class="cal cal-warning"><p class="cal-t">Schalte nicht stumm, was du hören willst</p><p>Ein Heizer, der um 3 Uhr morgens nicht mehr abschaltet, ist genau die Warnung, die du willst. Schaltest du dein Handy nachts stumm, lass Cora im Fokus oder bei Nicht stören durch, damit dich eine solche Warnung trotzdem erreicht.</p></aside>
 <h2 id="the-bell">Die Glocke</h2>
 <p>Die Glocke sitzt oben rechts in den Haupt-Tabs. Sie enthält alles, was Cora gemeldet hat, die neuesten zuerst, egal ob es per Push kam oder nicht. Die Zahl daran zeigt, wie viele du noch nicht gelesen hast.</p>
@@ -203,7 +203,7 @@
 <p>Sieh dir deine Schwellenwerte an, bevor du Benachrichtigungen ausschaltest. Zu viele Warnungen heißen meist, dass ein Bereich enger ist, als das Becken wirklich läuft, oder dass eine Quelle kalibriert werden muss. Mehr dazu unter <a href="/de/help/mobile-alerts">Warnungen und Schwellenwerte</a>.</p>
 <p>Eine Kategorie auszuschalten macht sie ganz stumm. Ist es eine Warnung, die zu oft schickt, ändere stattdessen an dieser Regel die <strong>Abklingzeit zwischen Warnungen</strong>. Sie reicht von 15 Minuten bis zu 1 Woche. Die möglichen Abklingzeiten und was Verschieben auf Cora Max tut, stehen unter <a href="/de/help/mobile-alerts#cooldowns">Abklingzeiten</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-alerts"><span>Zurück</span><b>Warnungen und Schwellenwerte</b></a><a class="pn-n" href="/de/help/mobile-automation"><span>Weiter</span><b>Automationen und Szenen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -594,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

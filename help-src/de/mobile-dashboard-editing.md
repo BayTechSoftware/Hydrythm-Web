@@ -1,8 +1,8 @@
 ---
 title: Dein Dashboard bearbeiten
-description: Widgets auf deinem Handy-Dashboard hinzufügen, verschieben, in der Größe ändern und entfernen, die Spaltenzahl festlegen und ein Cora Max-Dashboard vom Handy aus bearbeiten.
+description: Widgets hinzufügen, verschieben und entfernen, Kachelstile und Startlayouts wählen, Bereiche ordnen und ein Cora Max-Dashboard vom Handy bearbeiten.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 8
 group: Your dashboard
 twin: max-dashboard-editing
@@ -12,11 +12,7 @@ Der Dashboard-Editor legt fest, welche Widgets auf dem Dashboard eines Beckens e
 
 ## Den Editor öffnen {#opening-the-editor}
 
-Scroll das Dashboard nach unten und tippe auf **Dashboard bearbeiten**, direkt unter den Widgets. Der Editor öffnet sich als **Dashboard bearbeiten**, mit dem Hinweis **Lange auf eine Kachel drücken, um sie zu verschieben. Tippen zum Konfigurieren.**
-
-:::note Der Stift in der Beckenkopfzeile öffnet etwas anderes
-Er öffnet **Becken bearbeiten**, das Beckenprofil mit Volumen, Besatz, Dosierung, Beleuchtung und Strömung. Darum geht es unter [Dein Beckenprofil](/help/mobile-tank-profile).
-:::
+Tippe auf **Dashboard bearbeiten** neben der Überschrift **Wasserwerte**. Hast du **Wasserwerte** ausgeblendet, sitzt die Taste unten auf dem Dashboard. Der Editor öffnet sich als **Dashboard bearbeiten**, mit dem Hinweis **Lange auf eine Kachel drücken, um sie zu verschieben. Tippen zum Konfigurieren.**
 
 ![Der Bildschirm Dashboard bearbeiten in Cora Mobile](img/mobile-edit.webp "Oben die Spalten, dann jede Kachel mit ihrem Namen und Typ. Tippe auf ein rotes Kreuz, um sie zu entfernen.")
 
@@ -33,9 +29,20 @@ Wähl oben im Editor neben **SPALTEN** **2**, **3** oder **4**. Das Raster wäch
 ## Ein Widget hinzufügen {#adding-a-widget}
 
 1. Tippe unter dem Raster auf **Kachel hinzufügen** oder auf eine leere Zelle.
-2. Wähl unter **Kachel hinzufügen**, welche Art es ist. **Wasserwert** umfasst einen Wert, eine Anzeige, ein Diagramm oder einen Status für einen Wasserwert. **Steckdose** steuert eine Apex-Steckdose. Die anderen Zeilen sind für Ausrüstung, etwa **ReefBeat**, **Trident**, **DŌS** oder **Jecod**. Die meisten erscheinen nur, wenn das Becken diese Ausrüstung hat. **Licht**, **Strömungspumpe** und **Pumpe** listen alle Leuchten, Strömungspumpen und Pumpen des Beckens auf, egal von welcher Marke, und jede erscheint nur, wenn das Becken so ein Gerät hat. **ReefBeat** und **Jecod** behalten die übrigen Geräte, etwa eine ReefDose oder eine Jecod-Dosierpumpe.
+2. Wähl unter **Kachel hinzufügen**, welche Art es ist. Die Tabelle unten listet sie auf.
 3. Wähl den Wasserwert, die Steckdose oder das Gerät.
-4. Bei einem Wasserwert wählst du den Typ. Die [Widget-Referenz](/help/mobile-widgets) beschreibt jeden.
+4. Bei einem Wasserwert wählst du, wie er aussieht: **Kompakt**, **Zielbereich**, **Trend**, **Änderung**, **Detailliert**, **Anzeige**, **Diagramm** oder **Status**. Die [Widget-Referenz](/help/mobile-widgets) beschreibt jeden.
+
+| Unter **Kachel hinzufügen** | Was du bekommst |
+|---|---|
+| **Wasserwert** | Einen Wasserwert |
+| **Kombiniert** | Mehrere Messwerte in einer Kachel |
+| **Dosierung** | Deine Dosierköpfe in einer Kachel, wenn das Becken welche hat |
+| **Steckdose** | Eine Steckdose, etwa eine Apex-Steckdose |
+| **ReefBeat**, **Trident**, **DŌS**, **Jecod** | Eine Kachel für diese Ausrüstung |
+| **Licht**, **Strömungspumpe**, **Pumpe**, **Abschäumer**, **Dosierpumpe** | Jedes Gerät dieser Art im Becken, egal von welcher Marke. Eine ReefDose oder eine Jecod-Dosierpumpe steht unter **Dosierpumpe** |
+
+Die meisten Zeilen für Ausrüstung erscheinen nur, wenn das Becken diese Ausrüstung hat.
 
 Du siehst nur Wasserwerte, die das Becken hat. Ein Wasserwert ohne Quelle erscheint, sobald du Ausrüstung verbindest, die ihn meldet, oder einen Messwert von Hand einträgst.
 
@@ -47,7 +54,7 @@ Entfernst du ein Gerät aus einem Becken, verschwinden seine Kacheln von selbst 
 ## Widgets anordnen {#arranging-widgets}
 
 - Um ein Widget zu verschieben, halt es gedrückt und zieh es. Die anderen weichen aus.
-- Um ein Widget zu entfernen, tippe auf das rote Kreuz in seiner Ecke oder tippe auf das Widget und dann auf **Entfernen**.
+- Um ein Widget zu entfernen, tippe auf das rote Kreuz in seiner Ecke oder tippe auf das Widget und dann auf **Entfernen**. Tippe in der Meldung auf **Rückgängig**, um es zurückzuholen.
 - Um die Einstellungen eines Widgets zu ändern, tippe darauf.
 
 ## Widget-Einstellungen {#widget-settings}
@@ -56,11 +63,13 @@ Tippe im Editor auf ein Widget, um seine Einstellungen zu öffnen. Je nach Widge
 
 | Einstellung | Gilt für |
 |---|---|
-| **Typ** | Wasserwert-Widgets: Wert, Anzeige, Diagramm oder Status |
+| **Typ** | Wasserwert-Widgets: einer der fünf Zahlenstile, **Anzeige**, **Diagramm** oder **Status**. Kacheln **Kombiniert**: welche Messwerte |
+| **Heizung und Kühlung** | Die kombinierte Kachel **Temperatur**: was jede Steckdose ist, oder **Nicht angezeigt** |
+| Dosierköpfe | Die Kachel **Dosierung**: ziehen, um die Reihenfolge zu ändern, einen Kopf ausschalten, um ihn auszublenden |
 | **Wasserwert** | Wasserwert-Widgets: welchen Wasserwert es zeigt |
 | Die Steckdose oder das Gerät | Steckdosen- und Ausrüstungskacheln: welche oder welches sie zeigen |
 | **Restmenge anzeigen als** | Dosierpumpen-Kacheln: **Tage** oder **Milliliter (mL)** |
-| **Breite** | Jedes Widget: **1×** oder **2×**. Ein Diagramm ist immer mindestens 2 breit |
+| **Breite** | **1×** oder **2×**. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein. Diagramme und kombinierte Kacheln sind mindestens 2 breit |
 | **Höhe** | Jedes Widget: **1×** oder **2×** |
 | **Zeitraum** | Diagramm: 1h, 6h, 24h, 7d, 30d oder 1y |
 
@@ -68,15 +77,26 @@ Tippe auf **Fertig**, um die Einstellungen zu behalten, oder auf **Entfernen**, 
 
 Ein Widget hat keine eigene Beschriftung, Quelle oder einen eigenen Bereich. Sein Warnbereich kommt aus den Warnschwellen des Beckens: Drück auf dem Dashboard lange auf das Widget oder siehe [Warnungen und Schwellenwerte](/help/mobile-alerts). Welcher Quelle ein Wasserwert folgt, legst du pro Becken unter [Parameterzuordnung](/help/mobile-probes) fest.
 
+## Startlayouts {#starter-layouts}
+
+Tippe unter dem Raster auf **Startlayouts**, wähl **Übersicht**, **Wasserchemie** oder **Minimal** und tippe dann auf **Dieses Layout verwenden**.
+
+Es ersetzt deine Messwert-Kacheln und stellt das Dashboard auf 2 Spalten. Deine Geräte- und Steckdosenkacheln bleiben, unter den neuen. Nichts wird behalten, bis du auf **Speichern** tippst.
+
+## Bereiche {#dashboard-sections}
+
+Unter **Bereiche**, oben im Editor, kannst du **Heute**, **Wasserwerte** und **Mehr für dieses Becken** in eine andere Reihenfolge ziehen und einen Teil ausschalten, um ihn auszublenden. **Mehr für dieses Becken** lässt sich verschieben, aber nicht ausschalten. Es ist der Weg zu deinem Tagebuch, Besatz, zur Wartung und mehr.
+
 ## Speichern {#saving}
 
 Tippe auf **Speichern**, um das Layout zu behalten. Um deine Änderungen zu verwerfen, tippe auf das Schließen-Symbol. Hast du etwas geändert, fragt Cora **Änderungen verwerfen?** Tippe auf **Verwerfen** oder auf **Weiter bearbeiten**, um zurückzugehen.
 
-Der Handy-Editor hat kein Rückgängig und keine gespeicherten Designs. Messwerte, Verlauf und Tagebucheinträge werden getrennt vom Layout gespeichert, beim Bearbeiten eines Dashboards kann davon also nie etwas verloren gehen.
+Ein Dashboard braucht mindestens eine Kachel, um gespeichert zu werden. Der Handy-Editor hat keine gespeicherten Designs. Messwerte, Verlauf und Tagebucheinträge werden getrennt vom Layout gespeichert, beim Bearbeiten eines Dashboards kann davon also nie etwas verloren gehen.
 
 ## Das Cora Max-Dashboard bearbeiten {#editing-the-cora-max-dashboard}
 
 Das Cora Max-Dashboard bearbeitest du getrennt, über **Geräte →** dein Cora Max **→ Dashboard-Layout**, auf der Karte des Beckens. Es nutzt ein festes Raster, das nicht scrollt, und auf Cora Max kommt nichts an, bis du auf **Speichern & veröffentlichen** tippst.
+
 
 Dieser Editor hat drei Extras, die das Handy-Dashboard nicht hat:
 

@@ -80,12 +80,12 @@ A device's page says whether you can control it from away, through the tank's Co
 
 ## Adding equipment {#adding-equipment}
 
-1. On the **Devices** tab, tap **Add Device**.
+1. On the **Devices** tab, tap **+** (**Add device**) at the top. With nothing listed yet, the page also has an **Add device** button.
 2. Pick **Cora products** for Cora's own devices, or **Other brands** for the rest: **Neptune Apex**, **Red Sea**, **Jecod** or **AquaWiz**.
 3. Follow the brand's steps. Depending on the brand that's a network scan, an IP address, a sign-in or a device key. [Connecting your equipment](/help/mobile-connections) has the steps for each brand.
 4. Choose the tank it belongs to.
 
-![The Add Device brand list](img/mobile-add-device-brands.webp "Pick the brand of the equipment you are adding.")
+![The Add device brand list](img/mobile-add-device-brands.webp "Pick the brand of the equipment you are adding.")
 
 
 
@@ -106,18 +106,18 @@ Cora checks the tank's primary Cora Max or, if none is chosen, the Cora Max with
 
 ## Pairing a Cora Max {#pairing-a-cora-max}
 
-![The Add Your Cora screen in Cora Mobile, scanning for devices](img/mobile-add-device.webp "Add Device, then Cora. Cora Mobile looks on your Wi-Fi and over Bluetooth, with Enter IP Address Manually below.")
+![The Add Your Cora screen in Cora Mobile, scanning for devices](img/mobile-add-device.webp "Add device, then Cora. Cora Mobile looks on your Wi-Fi and over Bluetooth, with Enter IP Address Manually below.")
 
 **Cora** is how you pair a new Cora Max. It finds units already on your Wi-Fi, or nearby ones over Bluetooth. If it can't find yours, use **Enter IP Address Manually** on the same screen. The full walk-through is in [Setting up Cora Max](/help/max-setup).
 
 ## A device's page {#a-devices-page}
 
-Tap any device in the list to open its page. Its controls come first, then sections that work the same way for every brand.
+Tap any device in the list to open its page. Its controls are on the page. A three-dot menu at the top right has **Rename**, **Alerts**, **Settings** and **Remove device**, showing only what the device supports.
 
 - **Status** shows its state, its **Model** and **Firmware** and, when the device isn't working normally, when Cora last heard from it (**Last seen**). Its serial number and other identifiers (device ID, hardware ID, MAC address) are hidden until you tap **Show details**. Tap **Hide details** to close them again.
-- **Tanks** shows which tank (or tanks) it's assigned to, or **No tank assigned**. Tap **Change** to reassign it.
-- **Connection** is where you edit its IP address, sign-in or device key.
-- **Remove device**, at the bottom.
+- **Tanks**, under **Settings** in the menu, shows which tank (or tanks) it's assigned to, or **No tank assigned**. Tap **Change** to reassign it.
+- **Connection**, also under **Settings**, is where you edit its IP address, sign-in or device key.
+- **Remove device** is in the menu.
 
 Cora Max and Neptune Apex can serve more than one tank, so their tank picker is a checklist. Cora Max can be assigned up to four. See [More than one Cora device](/help/mobile-multi-device). Everything else serves one tank at a time. Picking a different one moves the device there and takes it off the old one.
 
@@ -129,7 +129,7 @@ What each brand's controls do is in [Controlling your equipment](/help/mobile-de
 
 ## Renaming {#renaming}
 
-Open the device and tap the pencil beside its name. Use what you call it day to day, like "Return", "Left gyre" or "Sump heater". The name shows up on widgets, in alerts and in anything you ask Cora.
+Open the device and tap **Rename** in its three-dot menu. Use what you call it day to day, like "Return", "Left gyre" or "Sump heater". The name shows up on widgets, in alerts and in anything you ask Cora.
 
 Names can be up to 40 characters. Leave the name empty to go back to the device's own name. If two devices of the same kind have no name, Cora tells them apart with a short code after the name. Cora never uses a serial number as a name. Wherever a device is listed, such as in Parameter Mapping or in the Cora Max dashboard editor, it appears under the name you gave it; its serial number or ID is only behind **Show details** on its page.
 
@@ -161,7 +161,7 @@ When a device stops reporting, Cora can alert you. The timings are in [Alerts an
 
 ## Removing a device {#removing-a-device}
 
-Open the device and tap **Remove device**, or swipe its row to the left on the Devices tab. Cora asks you to confirm: *"{name} will be removed from Cora. It is not reset or changed on the device itself."*
+Open the device and tap **Remove device** in its three-dot menu, or swipe its row to the left on the Devices tab. Cora asks you to confirm: *"{name} will be removed from Cora. It is not reset or changed on the device itself."*
 
 **Your readings are kept.** Removing a device stops Cora collecting new data from it. The history it already gathered stays on the tank, and any widget that used it keeps its past readings.
 

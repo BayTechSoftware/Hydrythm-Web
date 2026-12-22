@@ -2,7 +2,7 @@
 title: Cora Mobile'ı kurma
 description: Cora Mobile'ı yükleyin, hesabınızı açın, ilk akvaryumunuzu ekleyin ve ilk ölçümlerinizi adım adım ekrana getirin.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -69,7 +69,7 @@ Cora ayrıca ölçümleri o yaştaki bir akvaryum için normal olana göre değe
 Ardından akvaryumunuzun adını **artık canlı** ile görürsünüz, örneğin **"Salon" artık canlı**. Dört sonraki adım önerir. Herhangi birini seçin ya da hiçbirini seçmeyin.
 
 - **Akvaryumumu rehberli kurayım**, profilin geri kalanında her seferinde bir bölüm olmak üzere size yol gösterir. [Rehberli kurulum](/help/mobile-tank-profile#guided-setup) bölümüne bakın. Sizi ekipmanınızı eklemeye götüren **Cihaz ekle** ile biter.
-- **Ekipmanınızı bağlayın** bir Cora Max eşleştirir. Neptune Apex, Red Sea ya da başka bir marka için bunun yerine **Cihazlar → Cihaz Ekle**'yi kullanın (aşağıya bakın).
+- **Ekipmanınızı bağlayın** bir Cora Max eşleştirir. Neptune Apex, Red Sea ya da başka bir marka için bunun yerine **Cihazlar → Cihaz ekle**'yi kullanın (aşağıya bakın).
 - **İlk testinizi kaydedin**, [İlk test kartı](/help/mobile-setup#the-first-test-card) bölümünde anlatılan ilk test adımını açar.
 - **Asistana her şeyi sorun**, gönderilmeye hazır bir ilk soruyla Cora Assistant'ı açar.
 
@@ -88,13 +88,13 @@ Panoyu ilk açtığınızda iki şey olur.
 
 ## Ekipmanınızı bağlayın {#connect-your-equipment}
 
-**Cihazlar** sekmesine gidin, **Cihaz Ekle**'ye dokunun ve markayı seçin. Cora zaten sahip olduğunuz ekipmanla çalışır. [Ekipmanınızı bağlama](/help/mobile-connections) neyin desteklendiğini ve her cihazın neye ihtiyaç duyduğunu listeler.
+**Cihazlar** sekmesine gidin, **+** (**Cihaz ekle**) düğmesine dokunun ve markayı seçin. Cora zaten sahip olduğunuz ekipmanla çalışır. [Ekipmanınızı bağlama](/help/mobile-connections) neyin desteklendiğini ve her cihazın neye ihtiyaç duyduğunu listeler.
 
 Bunu atlayıp sonra dönebilirsiniz. Bir akvaryum cihazsız da sorunsuz çalışır. Yalnızca ölçümleri elle kaydedersiniz.
 
 ## İlk ölçümlerinizi kaydedin {#log-your-first-readings}
 
-Bazı parametreler yalnızca bir test kitinden gelir. Panoda aşağı kaydırın ve widget'ların altındaki düğme satırında **Parametreleri Kaydet**'e dokunun.
+Bazı parametreler yalnızca bir test kitinden gelir. Panoda akvaryum adının altındaki **Test kaydet**'e dokunun.
 
 ![Cora Mobile'da Parametreleri Kaydet formu](img/mobile-logparams.webp "Tarihi ve saati seçin, sonra test kiti sonuçlarını Temel, Elementler ve Besinler altına girin.")
 
@@ -102,11 +102,11 @@ Cora her ölçümü kaynağı ve zamanıyla kaydeder. Bir prob ile bir test kiti
 
 ### İlk test kartı {#the-first-test-card}
 
-Ölçümü ve bağlı ekipmanı olmayan bir akvaryum, widget'ların altında, **Parametreleri Kaydet**'in hemen üstünde bir kart gösterir. Kartta **İlk su testini kaydet** yazar. Reef Buddy'nin, uyarıların ve içgörülerin çalışmaya başlaması için tek bir ölçüm yeterlidir. Karta dokunun ve bunlardan birini seçin.
+Ölçümü ve bağlı ekipmanı olmayan bir akvaryum, panodaki dört düğmenin altında bir kart gösterir. Kartta **İlk su testini kaydet** yazar. Reef Buddy'nin, uyarıların ve içgörülerin çalışmaya başlaması için tek bir ölçüm yeterlidir. Karta dokunun ve bunlardan birini seçin.
 
 
 - **Test sonuçlarını şimdi kaydet**, **Parametreleri Kaydet** formunu açar.
-- **Bir cihaz bağla (Apex veya Red Sea)**, bir Cora Max için eşleştirme ekranını açar. Bir Apex ya da Red Sea ünitesi bağlamak için **Cihazlar → Cihaz Ekle**'ye gidin ve markayı seçin. Akvaryum profiliniz Cora'nın bağlayabileceği bir cihazı zaten listeliyorsa kart onun adını verir, örneğin *Neptune Apex cihazını bağla*.
+- **Bir cihaz bağla (Apex veya Red Sea)**, bir Cora Max için eşleştirme ekranını açar. Bir Apex ya da Red Sea ünitesi bağlamak için **Cihazlar → Cihaz ekle**'ye gidin ve markayı seçin. Akvaryum profiliniz Cora'nın bağlayabileceği bir cihazı zaten listeliyorsa kart onun adını verir, örneğin *Neptune Apex cihazını bağla*.
 - **Sonra** sayfayı kapatır.
 - **Her hafta test etmemi hatırlat**, **Suyu test et** adında haftalık bir bakım görevi ekler. Önce **Test günü**'nü seçin.
 
@@ -116,6 +116,6 @@ Bir akvaryumda oluşturulduktan üç gün sonra hâlâ ölçüm yoksa Cora bir h
 
 ## Her şey yolundaysa nasıl görünür {#what-good-looks-like}
 
-Pano en üstte akvaryumunuzun adını ve içinde sayılar olan birkaç widget gösterdiğinde kurulumunuz tamamdır. İlk özet gece çalıştıktan sonra bir **Reef Buddy** kartı gelir.
+Pano en üstte akvaryumunuzun adını ve içinde sayılar olan birkaç widget gösterdiğinde kurulumunuz tamamdır. İlk özet gece çalıştıktan sonra **Bugün** altında bir **Reef Buddy** satırı görünür.
 
 Sırada [Yolunuzu bulma](/help/mobile-tour) var. İkinci bir akvaryum eklemek için [Akvaryumlarınızı yönetme](/help/mobile-tanks) sayfasına bakın.

@@ -2,7 +2,7 @@
 title: Tagebuch, Besatz und Wartung
 description: Auf Cora Max einen Test eintragen, einen Tagebucheintrag hinzufügen, eine Fütterung festhalten und Wartung abhaken, und was du weiterhin auf dem Handy machst.
 section: Cora Max
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 11
 group: Records
 twin: mobile-journal
@@ -17,7 +17,7 @@ Cora Max zeigt dieselben Aufzeichnungen wie dein Handy, aber nicht alle kannst d
 | **Wartung** | Eine Aufgabe als **Fertig** markieren oder **Verschieben**. Aufgaben anlegen und bearbeiten machst du auf dem Handy |
 | **Besatz** | Nur ansehen. Hinzufügen und bearbeiten auf dem Handy |
 
-Alle findest du im **Beckenmenü** (tippe in der oberen Leiste auf den Beckennamen) und unter **Einstellungen → [dein Becken]**. Was du hier hinzufügst, erscheint sofort auf deinem Handy, und umgekehrt.
+Alle findest du im **Beckenmenü** (tippe in der oberen Leiste auf den Beckennamen) und auf der Seite des Beckens unter **Einstellungen → [dein Becken]**. Was du hier hinzufügst, erscheint sofort auf deinem Handy, und umgekehrt.
 
 ## Messwerte eintragen {#logging-readings}
 

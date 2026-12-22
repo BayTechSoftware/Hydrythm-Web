@@ -57,9 +57,10 @@ The tile types are Value, Gauge, Graph, Status, Outlet, Scene, ReefBeat, Apex mo
 
 
 
-## Outlets & Feed {#outlets-feed}
 
-**Outlets & Feed** in the editor chooses which outlets and feed cycles appear in **Controls**, the drawer you swipe up from the bottom of the dashboard. It doesn't add tiles. If you pick none, Controls lists all of them. To put an outlet on the grid itself, add an **Outlet** tile. More in [Outlets and controls](/help/max-controls).
+## Feed and outlets {#outlets-feed}
+
+**Feed and outlets** in the editor chooses which outlets and Apex feed cycles appear in the panel you swipe up from the bottom of the dashboard. It doesn't add tiles. If you pick none, the panel lists all of them. To put an outlet on the grid itself, add an **Outlet** tile. More in [Outlets and controls](/help/max-controls).
 
 When you remove a device from a tank, its tiles leave the dashboard by themselves, on your phone and on every Cora Max of that tank. A tile whose device has gone says **This device is no longer on this tank** and opens nothing.
 

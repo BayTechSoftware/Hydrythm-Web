@@ -2,7 +2,7 @@
 title: Mises à jour et récupération
 description: Comment Cora Max se met à jour tout seul, la plage d’installation, le canal de mise à jour, la version, le PIN de récupération, et que faire s’il ne démarre pas.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ Vous n’avez rien à faire pour rester à jour.
 
 ## Vérifier la version et les réglages de mise à jour {#checking-the-version-and-update-settings}
 
-![Réseau et mises à jour sur Cora Max](img/max-updates.webp "Mise à jour du micrologiciel, dans la section RÉSEAU ET MISES À JOUR des Paramètres Cora Max.")
+![Réseau et mises à jour sur Cora Max](img/max-updates.webp "Mise à jour du micrologiciel, dans l’onglet Wi-Fi et mises à jour de Cet écran.")
 
-Votre version figure sur la carte en haut de **Paramètres → Paramètres Cora Max** (*Cora Max · micrologiciel 0.28.x*), et sous **AIDE ET À PROPOS → À propos**.
+Votre version figure sur la carte sous **Paramètres → Cet écran → État** (*Cora Max · micrologiciel 0.28.x*), et sous **Paramètres → Aide et à propos → À propos**.
 
-**Paramètres → Paramètres Cora Max → Mise à jour du micrologiciel** (dans **RÉSEAU ET MISES À JOUR**) affiche la version que vous avez et indique si une mise à jour attend. Touchez **Rechercher des mises à jour** pour vérifier maintenant, ou **Télécharger et installer** quand il y en a une.
+**Paramètres → Cet écran → Wi-Fi et mises à jour → Mise à jour du micrologiciel** affiche la version que vous avez et indique si une mise à jour attend. Touchez **Rechercher des mises à jour** pour vérifier maintenant, ou **Télécharger et installer** quand il y en a une.
 
 Sous **Paramètres de mise à jour**, sur le même écran :
 
 - **Plage d’installation** définit les heures pendant lesquelles les mises à jour peuvent s’installer, avec une heure de **Début** et de **Fin**, à l’heure locale de cet écran. Le fuseau horaire se règle dans Cora Mobile, sous **Appareils →** votre Cora Max **→ Fuseau horaire**.
 
-Pour voir si cet écran lit vos appareils et enregistre dans Cora Cloud, revenez à **Paramètres Cora Max** et faites défiler jusqu’à **ÉTAT**. Pour chaque aquarium, la section indique combien d’appareils transmettent et quand la dernière mesure est arrivée ; un aquarium avec un Apex affiche aussi **Interrogation de l’Apex**, **Dernière interrogation** et **Dernière écriture cloud**, et **Enregistrement cloud** apparaît quand un enregistrement est refusé.
+Pour voir si cet écran lit vos appareils et enregistre dans Cora Cloud, allez dans **Paramètres → Cet écran → État**. Pour chaque aquarium, la section indique combien d’appareils transmettent et quand la dernière mesure est arrivée ; un aquarium avec un Apex affiche aussi **Interrogation de l’Apex**, **Dernière interrogation** et **Dernière écriture cloud**, et **Enregistrement cloud** apparaît quand un enregistrement est refusé.
 
 Si une mise à jour se télécharge lentement, vérifiez votre connexion avec le **Test de débit réseau** sur le même écran. **Lancer le test** télécharge jusqu’à 16 Mo du fichier de mise à jour depuis Cora Cloud, pendant 20 secondes au plus, et affiche le débit en Mo/s.
 
@@ -58,6 +58,8 @@ La récupération est un mode de maintenance pour quand Cora Max ne démarre pas
 Vous avez vu le code PIN lors de l’association de Cora Max. Vous le trouvez aussi dans Cora Mobile sous **Appareils →** votre Cora Max **→ Code PIN de récupération**. Cora Max lui-même ne l’affiche jamais, pour qu’un invité ou un enfant appuyé contre l’écran ne puisse pas entrer en récupération.
 
 Si vous tapez un mauvais code PIN trois fois, la récupération se verrouille pendant 30 secondes, puis plus longtemps après chaque nouvel essai erroné. **Trop de tentatives** vous indique combien de temps attendre. Si Cora Max n’a jamais été en ligne depuis l’association, il n’a pas encore de code PIN et affiche **La récupération n’est pas disponible**. Connectez-le d’abord au Wi-Fi.
+
+**Réinitialisation d’usine** et **Réassocier cet appareil**, sous **Paramètres → Cet écran → Réinitialiser**, demandent le même code PIN, et les essais erronés comptent ensemble.
 
 Depuis **Récupération**, vous pouvez :
 

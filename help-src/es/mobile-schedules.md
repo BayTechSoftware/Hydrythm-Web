@@ -71,7 +71,7 @@ A una bomba Bluetooth solo se llega desde un teléfono que esté cerca. Acércat
 
 ## Aplicar un programa
 
-Puedes darle a una bomba un horario guardado en un solo paso, sin volver a crear los periodos. Abre la bomba, toca **Más** arriba y elige **Horarios guardados…**. La lista incluye todos los horarios guardados en este acuario, también los que creaste en otra bomba. Elige uno y toca **Cargar en el editor**. Revísalo en el editor y luego toca **Guardar en la bomba**. Sustituye el día completo de la bomba.
+Puedes darle a una bomba un horario guardado en un solo paso, sin volver a crear los periodos. Abre la bomba, toca ⋮ en la tarjeta **Horario** y elige **Horarios guardados…**. La lista incluye todos los horarios guardados en este acuario, también los que creaste en otra bomba. Elige uno y toca **Cargar en el editor**. Revísalo en el editor y luego toca **Guardar en la bomba**. Sustituye el día completo de la bomba.
 
 ## Comprobar que se ha aplicado
 

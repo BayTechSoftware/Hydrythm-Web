@@ -2,7 +2,7 @@
 title: Pytania do Cory
 description: Korzystaj z Cora Assistant, pisząc albo mówiąc, i sprawdź, co widzi, co może dla Ciebie zrobić, jak działa przełącznik udostępniania danych i pamięć.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ Przyciski pojawiają się tylko wtedy, gdy jest ekran lub strona do otwarcia.
 
 Gdy pierwszy raz otworzysz panel, Cora zapyta **Włączyć spersonalizowane wskazówki rafowe?** **Włącz** włącza udostępnianie danych. **Nie teraz** zostawia je wyłączone. Jeśli korzystasz z prowadzonej konfiguracji, jej ostatnia strona zadaje to samo pytanie.
 
-Możesz to zmienić w każdej chwili w **Ustawienia → Cora Assistant**, gdzie są dwa osobne przełączniki.
+Są dwa osobne przełączniki. Pierwszy jest w **Ustawienia → Cora Assistant**. Drugi jest w **Ustawienia → Udostępnianie danych**.
 
 - **Pozwól Cora Assistant korzystać z zapisanych danych akwarium** musi być włączone, żeby Cora Assistant Ci odpowiadał. Jeśli jest wyłączone, Cora przed kolejną wiadomością albo rozmową głosową znów pokaże ekran zgody. Ekran wymienia, z czego korzysta Cora Assistant, a **Dokąd idą Twoje dane** podaje dostawcę AI, który pisze odpowiedzi. **Zgadzam się i kontynuuję** włącza przełącznik z powrotem i przechodzi dalej. **Nie teraz** niczego nie wysyła i zachowuje wpisany tekst.
 - **Udostępniaj zanonimizowane dane akwarium** opisuje [Eksport danych i usuwanie konta](/help/mobile-data-export#contributing-anonymised-data).
@@ -125,7 +125,7 @@ Cora podaje wiek odczytów, z których korzysta. Jeśli ostatni odczyt alkaliczn
 
 ## Pamięć
 
-![Ustawienia, Cora Assistant w Cora Mobile](img/mobile-assistant-settings.webp "Dwa przełączniki danych, Pamięć AI, Urządzenie odpowiadające i Udostępniaj laboratoriom analizę Cora.")
+![Ustawienia, Cora Assistant w Cora Mobile](img/mobile-assistant-settings.webp "Ustawienia Cora Assistant.")
 
 Cora pamięta różne rzeczy o akwarium z rozmowy na rozmowę. Na przykład to, że dozujesz metodą dwuskładnikową, że akwarium z fragami ma wspólny sump albo że próbujesz podnieść poziom biogenów. Nie musisz za każdym razem tłumaczyć swojego systemu.
 

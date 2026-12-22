@@ -2,14 +2,14 @@
 title: Andare in vacanza: un piano per chi si occupa della vasca
 description: Attiva la modalità vacanza, prepara una lista di controllo per chi cura la vasca e condividila come pagina in sola lettura con letture in tempo reale.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 La modalità vacanza aiuta un'altra persona a occuparsi della tua vasca mentre sei via. Scegli tu le date e i lavori, e Cora crea una pagina web da mandare a chi ti sostituisce.
 
-Vai in Impostazioni → la tua vasca → **Modalità vacanza**. Se hai più di una vasca, scegli la vasca in alto. Ogni vasca ha il suo piano.
+Vai in Impostazioni → la tua vasca → **Modalità vacanza**, sotto **Condivisione**. Se hai più di una vasca, scegli la vasca in alto. Ogni vasca ha il suo piano.
 
 ![La modalità vacanza in Cora Mobile](img/mobile-vacation.webp "La vasca, un promemoria che gli avvisi arrivano comunque a te, le date del viaggio e poi la lista di controllo per chi si occupa della vasca.")
 
@@ -38,7 +38,7 @@ Il link funziona fino alla data di rientro più 2 giorni. **Nuovo link** crea un
 
 ## Mentre sei via {#while-away}
 
-Tutto il resto funziona come sempre, comprese letture, avvisi, Reef Buddy, dosaggio e automazioni. La modalità vacanza non mette in pausa niente. Finché è attiva, in alto nelle Impostazioni compare *La modalità vacanza è attiva*. Toccalo per rivedere il piano o terminarlo.
+Tutto il resto funziona come sempre, comprese letture, avvisi, Reef Buddy, dosaggio e automazioni. La modalità vacanza non mette in pausa niente. Finché è attiva, la riga della vasca nelle Impostazioni mostra **Vacanza attiva**. Apri la vasca e tocca **Modalità vacanza** per rivedere il piano o terminarlo.
 
 :::warning Gli avvisi arrivano comunque a te
 La pagina di chi si occupa della vasca mostra gli avvisi attivi, ma quella persona non riceve mai notifiche. Gli avvisi sui parametri continuano ad arrivare al tuo telefono. Tieni il telefono raggiungibile e metti il tuo numero nel piano. Controlla le [impostazioni delle notifiche](/help/mobile-notifications) prima di partire.

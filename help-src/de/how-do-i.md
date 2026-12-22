@@ -75,6 +75,8 @@ Such dir die Aufgabe aus, die du erledigen willst. Jeder Link führt zu den Schr
 - [Eine Warnung „dosiert möglicherweise noch“ beenden](/help/troubleshooting#head-may-still-be-dosing)
 - [Eine Pumpe für ein paar Minuten ausschalten](/help/mobile-assistant#what-cora-can-change)
 - [Eine Automation anlegen](/help/mobile-automation)
+- [Etwas laufen lassen, wenn sich eine Steckdose ein- oder ausschaltet](/help/mobile-automation#triggers)
+- [Sehen, was außerhalb von Cora geschaltet wurde](/help/mobile-activity#outside-changes)
 - [Benachrichtigt werden, wenn mein Cora Max offline geht](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Aufzeichnungen

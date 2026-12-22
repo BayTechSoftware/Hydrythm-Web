@@ -2,7 +2,7 @@
 title: Cora fragen
 description: Cora Assistant per Tippen oder Sprechen nutzen, was Cora sehen kann, was Cora für dich tun kann, der Schalter für das Teilen von Daten und das Gedächtnis.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ Die Schaltflächen erscheinen nur, wenn es einen Bildschirm oder eine Seite zum 
 
 Wenn du das Dashboard zum ersten Mal öffnest, fragt Cora **Personalisierte Riff-Beratung aktivieren?** **Aktivieren** schaltet das Teilen von Daten ein. **Nicht jetzt** lässt es aus. Nutzt du die geführte Einrichtung, stellt ihre letzte Seite dieselbe Frage.
 
-Du kannst es jederzeit unter **Einstellungen → Cora Assistant** ändern, wo es zwei getrennte Schalter gibt.
+Es gibt zwei getrennte Schalter. Der erste steht unter **Einstellungen → Cora Assistant**. Der zweite steht unter **Einstellungen → Datenfreigabe**.
 
 - **Cora Assistant erlauben, gespeicherte Beckendaten zu nutzen** muss eingeschaltet sein, damit Cora Assistant dir antworten kann. Ist er aus, zeigt Cora vor deiner nächsten Nachricht oder deinem nächsten Sprachgespräch wieder den Zustimmungsbildschirm. Der Bildschirm listet auf, was Cora Assistant nutzt, und **Wohin deine Daten gehen** nennt den KI-Anbieter, der die Antworten schreibt. **Zustimmen und fortfahren** schaltet den Schalter wieder ein und macht weiter. **Nicht jetzt** schickt nichts und behält, was du getippt hast.
 - **Anonymisierte Beckendaten beisteuern** ist unter [Daten exportieren und Konto löschen](/help/mobile-data-export#contributing-anonymised-data) erklärt.
@@ -125,7 +125,7 @@ Cora nennt das Alter der Messwerte, die es nutzt. Ist dein neuester Alkalinität
 
 ## Gedächtnis
 
-![Einstellungen, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "Die beiden Datenschalter, KI-Gedächtnis, Antwortgerät und Analyse von Cora mit Labors teilen.")
+![Einstellungen, Cora Assistant in Cora Mobile](img/mobile-assistant-settings.webp "Die Einstellungen von Cora Assistant.")
 
 Cora merkt sich von einem Gespräch zum nächsten Dinge über dein Becken. Zum Beispiel, dass du mit zwei Komponenten dosierst, dass dein Ablegerbecken am selben Technikbecken hängt oder dass du die Nährstoffe anheben willst. Du musst dein System nicht jedes Mal erklären.
 

@@ -2,20 +2,20 @@
 title: Productos de dosificación y la calculadora de dosis
 description: Comprueba la concentración de tus productos de alcalinidad, calcio y magnesio, añade los tuyos y usa la calculadora de dosis para saber cuánto añadir.
 section: Cora Mobile
-reviewed: 2026-12-06
+reviewed: 2026-12-23
 order: 28
 group: Records
 ---
 
 Cora solo puede hacer cálculos de dosificación si sabe la concentración de tus productos. Esta página explica la lista de productos y la calculadora de dosis que la usa.
 
-Ve a **Ajustes → Productos de dosificación**.
+Ve a la pestaña **Saber** y luego a **Biblioteca de suplementos**.
 
-![Productos de dosificación](img/mobile-dosing.webp "Cada producto lleva la concentración que usa Cora para calcular dosis y consumo.")
+![Biblioteca de suplementos](img/mobile-dosing.webp "Cada producto lleva la concentración que usa Cora para calcular dosis y consumo.")
 
 ## La biblioteca de productos {#the-product-library}
 
-La pantalla **Productos de dosificación** ya incluye productos habituales, agrupados en **Alcalinidad (dKH)**, **Calcio (ppm)** y **Magnesio (ppm)**. Busca el tuyo y tócalo para comprobar su concentración.
+La **Biblioteca de suplementos** ya incluye productos habituales, agrupados en **Alcalinidad (dKH)**, **Calcio (ppm)** y **Magnesio (ppm)**. Busca el tuyo y tócalo para comprobar su concentración.
 
 Cada concentración indica cuánto sube el parámetro 1 ml (o 1 g, en un producto seco) en un volumen fijo de agua. Con ese número, "5 ml" se convierte en "+0,2 dKH en tu acuario". Cambia entre **por 100 L** y **por 100 gal** arriba.
 
@@ -30,6 +30,8 @@ La concentración casi siempre viene en la etiqueta, con algo como "1 ml por 100
 :::warning Usa la concentración que indica el fabricante
 Si la concentración está mal, todas las dosis que Cora calcule para ese producto salen mal en la misma proporción. Si no encuentras el dato, no añadas el producto. No lo calcules a ojo.
 :::
+
+Para pedir que Cora añada un producto para todos, toca **¿Falta un producto? Sugiérelo** al final de la lista. Rellena la **Marca** y, si es un producto concreto, el **Producto**, y toca **Enviar**. Primero comprobamos la página del fabricante, así que no aparece enseguida.
 
 Los productos de nitrato y fosfato salen de la lista propia de Cora en la calculadora. No se pueden añadir aquí.
 

@@ -71,7 +71,7 @@ Z pompą Bluetooth połączy się tylko telefon, który jest blisko niej. Stań 
 
 ## Stosowanie programu
 
-Pompie możesz jednym krokiem nadać zapisany harmonogram, bez ponownego układania okresów. Otwórz pompę, dotknij **Więcej** na górze i wybierz **Zapisane harmonogramy…**. Na liście są wszystkie harmonogramy zapisane dla tego akwarium, także te utworzone na innej pompie. Wybierz jeden i dotknij **Wczytaj do edytora**. Sprawdź go w edytorze, a potem dotknij **Zapisz w pompie**. Zastąpi on cały dzień pompy.
+Pompie możesz jednym krokiem nadać zapisany harmonogram, bez ponownego układania okresów. Otwórz pompę, dotknij ⋮ na karcie **Harmonogram** i wybierz **Zapisane harmonogramy…**. Na liście są wszystkie harmonogramy zapisane dla tego akwarium, także te utworzone na innej pompie. Wybierz jeden i dotknij **Wczytaj do edytora**. Sprawdź go w edytorze, a potem dotknij **Zapisz w pompie**. Zastąpi on cały dzień pompy.
 
 ## Czy się zapisało
 

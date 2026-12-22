@@ -81,7 +81,7 @@ Strona urządzenia mówi, czy możesz nim sterować z daleka przez Cora Max akwa
 
 ## Dodawanie sprzętu {#adding-equipment}
 
-1. W zakładce **Urządzenia** dotknij **Dodaj urządzenie**.
+1. W zakładce **Urządzenia** dotknij **+** (**Dodaj urządzenie**) u góry. Gdy na liście nie ma jeszcze nic, strona ma też przycisk **Dodaj urządzenie**.
 2. Wybierz **Produkty Cora** dla urządzeń Cora albo **Inne marki** dla reszty: **Neptune Apex**, **Red Sea**, **Jecod** lub **AquaWiz**.
 3. Wykonaj kroki dla danej marki. W zależności od marki to skanowanie sieci, adres IP, logowanie albo klucz urządzenia. [Podłączanie sprzętu](/help/mobile-connections) opisuje kroki dla każdej marki.
 4. Wybierz akwarium, do którego należy.
@@ -113,12 +113,12 @@ Cora sprawdza główny Cora Max akwarium albo, jeśli żaden nie jest wybrany, C
 
 ## Strona urządzenia {#a-devices-page}
 
-Dotknij dowolnego urządzenia na liście, żeby otworzyć jego stronę. Najpierw są jego elementy sterowania, a potem sekcje, które działają tak samo dla każdej marki.
+Dotknij dowolnego urządzenia na liście, żeby otworzyć jego stronę. Jego elementy sterowania są na stronie. Menu z trzema kropkami w prawym górnym rogu ma **Zmień nazwę**, **Alerty**, **Ustawienia** i **Usuń urządzenie**, pokazując tylko to, co urządzenie obsługuje.
 
 - **Stan** pokazuje stan urządzenia, **Model** i **Oprogramowanie** oraz, gdy urządzenie nie działa normalnie, to, kiedy Cora ostatnio miała z nim kontakt (**Ostatnio widziano**). Numer seryjny i inne identyfikatory (ID urządzenia, ID sprzętowy, adres MAC) są ukryte, dopóki nie dotkniesz **Pokaż szczegóły**. Dotknij **Ukryj szczegóły**, aby je ponownie schować.
-- **Akwaria** pokazuje, do którego akwarium (lub akwariów) jest przypisane, albo **Brak przypisanego akwarium**. Stuknij **Zmień**, żeby przypisać je od nowa.
-- **Połączenie** to miejsce, w którym edytujesz jego adres IP, dane logowania albo klucz urządzenia.
-- **Usuń urządzenie**, na samym dole.
+- **Akwaria**, w **Ustawienia** w menu, pokazuje, do którego akwarium (lub akwariów) jest przypisane, albo **Brak przypisanego akwarium**. Stuknij **Zmień**, żeby przypisać je od nowa.
+- **Połączenie**, także w **Ustawienia**, to miejsce, w którym edytujesz jego adres IP, dane logowania albo klucz urządzenia.
+- **Usuń urządzenie** jest w menu.
 
 Cora Max i Neptune Apex mogą obsługiwać więcej niż jedno akwarium, więc ich wybór akwarium to lista z polami wyboru. Cora Max można przypisać do maksymalnie czterech. Zobacz [Więcej niż jedno urządzenie Cora](/help/mobile-multi-device). Wszystko inne obsługuje jedno akwarium naraz. Wybranie innego przenosi tam urządzenie i zdejmuje je ze starego.
 
@@ -130,7 +130,7 @@ Co robią elementy sterowania każdej marki, opisuje [Sterowanie sprzętem](/hel
 
 ## Zmiana nazwy {#renaming}
 
-Otwórz urządzenie i dotknij ołówka obok nazwy. Użyj nazwy, której używasz na co dzień, na przykład „Powrotna”, „Lewy gyre” albo „Grzałka w sumpie”. Nazwa pojawia się na widżetach, w alertach i we wszystkim, o co pytasz Corę.
+Otwórz urządzenie i dotknij **Zmień nazwę** w menu z trzema kropkami. Użyj nazwy, której używasz na co dzień, na przykład „Powrotna”, „Lewy gyre” albo „Grzałka w sumpie”. Nazwa pojawia się na widżetach, w alertach i we wszystkim, o co pytasz Corę.
 
 Nazwa może mieć do 40 znaków. Zostaw ją pustą, żeby wrócić do własnej nazwy urządzenia. Jeśli dwa urządzenia tego samego rodzaju nie mają nazwy, Cora odróżnia je krótkim kodem po nazwie. Cora nigdy nie używa numeru seryjnego jako nazwy. Wszędzie tam, gdzie urządzenie jest wymienione, na przykład w Mapowaniu parametrów albo w edytorze panelu Cora Max, widnieje pod nazwą, którą mu nadano; jego numer seryjny lub ID są tylko za przyciskiem **Pokaż szczegóły** na jego stronie.
 
@@ -162,7 +162,7 @@ Gdy urządzenie przestanie raportować, Cora może Cię o tym powiadomić. Czasy
 
 ## Usuwanie urządzenia {#removing-a-device}
 
-Otwórz urządzenie i dotknij **Usuń urządzenie** albo przesuń jego wiersz w lewo w zakładce Urządzenia. Cora poprosi o potwierdzenie: *„{name} zostanie usunięty z Cora. Samo urządzenie nie jest resetowane ani zmieniane.”*
+Otwórz urządzenie i dotknij **Usuń urządzenie** w menu z trzema kropkami albo przesuń jego wiersz w lewo w zakładce Urządzenia. Cora poprosi o potwierdzenie: *„{name} zostanie usunięty z Cora. Samo urządzenie nie jest resetowane ani zmieniane.”*
 
 **Twoje odczyty zostają.** Usunięcie urządzenia sprawia, że Cora przestaje zbierać z niego nowe dane. Zebrana już historia zostaje przy akwarium, a każdy widżet, który z niego korzystał, zachowuje wcześniejsze odczyty.
 

@@ -2,7 +2,7 @@
 title: Updates und Wiederherstellung
 description: Wie sich Cora Max selbst aktualisiert, Installationsfenster und Update-Kanal, Version prüfen, Wiederherstellungs-PIN und was du tust, wenn Cora Max nicht startet.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ Du musst nichts tun, um aktuell zu bleiben.
 
 ## Die Version und die Update-Einstellungen prüfen {#checking-the-version-and-update-settings}
 
-![Netzwerk und Updates auf Cora Max](img/max-updates.webp "Firmware-Update, im Bereich NETZWERK & UPDATES der Cora Max-Einstellungen.")
+![Netzwerk und Updates auf Cora Max](img/max-updates.webp "Firmware-Update, im Tab WLAN und Updates von Dieser Bildschirm.")
 
-Deine Version steht auf der Karte oben unter **Einstellungen → Cora Max-Einstellungen** (*Cora Max · Firmware 0.28.x*) und unter **HILFE & ÜBER → Über**.
+Deine Version steht auf der Karte unter **Einstellungen → Dieser Bildschirm → Status** (*Cora Max · Firmware 0.28.x*) und unter **Einstellungen → Hilfe und Info → Über**.
 
-**Einstellungen → Cora Max-Einstellungen → Firmware-Update** (in **NETZWERK & UPDATES**) zeigt die Version, die du hast, und ob ein Update wartet. Tippe auf **Nach Updates suchen**, um jetzt nachzusehen, oder auf **Herunterladen & installieren**, wenn eins da ist.
+**Einstellungen → Dieser Bildschirm → WLAN und Updates → Firmware-Update** zeigt die Version, die du hast, und ob ein Update wartet. Tippe auf **Nach Updates suchen**, um jetzt nachzusehen, oder auf **Herunterladen & installieren**, wenn eins da ist.
 
 Unter **Update-Einstellungen** auf demselben Bildschirm:
 
 - **Installationsfenster** legt die Stunden fest, in denen sich Updates installieren dürfen, mit einer Zeit für **Start** und **Ende**, in der Ortszeit dieses Bildschirms. Die Zeitzone stellst du in Cora Mobile ein, unter **Geräte →** dein Cora Max **→ Zeitzone**.
 
-Um zu sehen, ob dieser Bildschirm deine Geräte abfragt und in Cora Cloud speichert, geh zurück zu **Cora Max-Einstellungen** und scroll zu **STATUS**. Dort steht für jedes Becken, wie viele Geräte sich melden und wann der letzte Messwert kam; ein Becken mit Apex zeigt zusätzlich **Apex-Abfrage**, **Letzte Abfrage** und **Letzter Cloud-Schreibvorgang**, und **Cloud-Speichern** erscheint, wenn ein Speichern abgelehnt wird.
+Um zu sehen, ob dieser Bildschirm deine Geräte abfragt und in Cora Cloud speichert, geh zu **Einstellungen → Dieser Bildschirm → Status**. Dort steht für jedes Becken, wie viele Geräte sich melden und wann der letzte Messwert kam; ein Becken mit Apex zeigt zusätzlich **Apex-Abfrage**, **Letzte Abfrage** und **Letzter Cloud-Schreibvorgang**, und **Cloud-Speichern** erscheint, wenn ein Speichern abgelehnt wird.
 
 Lädt ein Update langsam herunter, prüf deine Verbindung mit dem **Netzwerk-Geschwindigkeitstest** auf demselben Bildschirm. **Test starten** lädt bis zu 16 MB der Update-Datei aus Cora Cloud herunter, höchstens 20 Sekunden lang, und zeigt die Geschwindigkeit in MB/s.
 
@@ -58,6 +58,8 @@ Die Wiederherstellung ist ein Wartungsmodus für den Fall, dass Cora Max nicht n
 Die PIN hast du beim Koppeln von Cora Max gesehen. Du findest sie auch in Cora Mobile unter **Geräte →** dein Cora Max **→ Wiederherstellungs-PIN**. Cora Max selbst zeigt sie nie, damit ein Gast oder ein Kind, das sich an den Bildschirm lehnt, nicht in die Wiederherstellung kommt.
 
 Gibst du dreimal die falsche PIN ein, sperrt sich die Wiederherstellung für 30 Sekunden und nach jedem weiteren falschen Versuch länger. **Zu viele Versuche** sagt dir, wie lange du warten musst. War Cora Max seit dem Koppeln nie online, hat es noch keine PIN und zeigt **Wiederherstellung nicht verfügbar**. Verbinde es zuerst mit dem WLAN.
+
+**Werksreset** und **Dieses Gerät neu koppeln** unter **Einstellungen → Dieser Bildschirm → Zurücksetzen** fragen nach derselben PIN, und falsche Versuche zählen zusammen.
 
 In der **Wiederherstellung** kannst du:
 

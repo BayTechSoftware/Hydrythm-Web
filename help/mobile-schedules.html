@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -202,11 +202,11 @@
 <p>Without a Cora Max at the tank, you can only change a pump while your phone is on its network. More in <a href="/help/mobile-connections#local-only">Connecting your equipment</a>.</p>
 <p>You can only reach a Bluetooth pump from a phone close to it. Stand in range to switch it, change its schedule or use any of those menu items.</p>
 <h2 id="applying-a-program">Applying a program</h2>
-<p>You can give a pump a saved schedule in one step, without building the periods again. Open the pump, tap <strong>More</strong> at the top and choose <strong>Saved schedules…</strong>. The list holds every schedule saved on this tank, including ones you built on another pump. Pick one and tap <strong>Load in editor</strong>. Check it in the editor, then tap <strong>Save to pump</strong>. It replaces the pump's whole day.</p>
+<p>You can give a pump a saved schedule in one step, without building the periods again. Open the pump, tap ⋮ on the <strong>Schedule</strong> card and choose <strong>Saved schedules…</strong>. The list holds every schedule saved on this tank, including ones you built on another pump. Pick one and tap <strong>Load in editor</strong>. Check it in the editor, then tap <strong>Save to pump</strong>. It replaces the pump's whole day.</p>
 <h2 id="checking-it-took">Checking it took</h2>
 <p>After you save, the device page shows the program the pump is running. If it doesn't match what you saved, the change didn't get through. Check that the device is reachable and try again.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-device-control"><span>Previous</span><b>Controlling your equipment</b></a><a class="pn-n" href="/help/mobile-probes"><span>Next</span><b>Parameter Mapping and probes</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-03.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-11-03.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

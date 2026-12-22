@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#creating-one">En créer un</a></li><li><a href="#what-it-contains">Ce qu’il contient</a></li><li><a href="#choosing-what-appears">Choisir ce qui apparaît</a></li><li><a href="#shape">Format</a></li><li><a href="#sending-it">L’envoyer</a></li></ul></nav>
 <p>Cora peut créer un <strong>instantané de l’aquarium</strong> : une seule image des paramètres actuels de votre aquarium, mise en page pour les réseaux sociaux ou pour un message à un ami.</p>
 <h2 id="creating-one">En créer un</h2>
-<p>Touchez l’icône de partage dans l’en-tête de l’aquarium, sur le tableau de bord. Vous pouvez aussi toucher l’icône d’appareil photo en haut d’un rapport de santé. <strong>Instantané de l’aquarium</strong> s’ouvre avec un aperçu de la carte, et rien n’est envoyé tant que vous n’avez pas choisi la destination.</p>
+<p>Touchez <strong>Partager un aperçu</strong> sous <strong>Plus pour cet aquarium → Aquarium</strong> sur le tableau de bord. Vous pouvez aussi toucher l’icône d’appareil photo en haut d’un rapport de santé. <strong>Instantané de l’aquarium</strong> s’ouvre avec un aperçu de la carte, et rien n’est envoyé tant que vous n’avez pas choisi la destination.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La feuille d’instantané de l’aquarium"><img src="/help/img/mobile-sharing.webp" alt="La feuille d’instantané de l’aquarium" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Choisissez les mesures qui apparaissent, et la forme de la carte.</figcaption></figure>
 <h2 id="what-it-contains">Ce qu’il contient</h2>
 <p>La carte affiche le nom de votre aquarium, son âge, son type et le nombre d’habitants, ainsi que son score de santé s’il y en a un récent. En dessous viennent les mesures que vous avez choisies, chacune avec sa valeur actuelle et sa tendance récente.</p>
@@ -190,7 +190,7 @@
 <p><strong>Partager</strong> ouvre le menu de partage habituel de votre téléphone. Vous pouvez donc envoyer la carte partout où votre téléphone peut envoyer une image. Rien ne quitte votre compte tant que vous n’avez pas choisi la destination.</p>
 <aside class="cal cal-note"><p class="cal-t">Un instantané ne donne aucun accès</p><p>Un instantané n’est qu’une image. Il ne donne à personne l’accès à votre compte, à votre historique ou à votre équipement. Si quelqu’un s’occupe de l’aquarium pendant votre absence, utilisez <a href="/fr/help/mobile-vacation">Partir en vacances</a>. Cela crée une page en lecture seule pour cette personne. Si une société d’entretien s’occupe de votre aquarium, <a href="/fr/help/mobile-partners">Partenaires connectés</a> lui permet de le consulter avec un code que vous lui donnez.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-widgets"><span>Précédent</span><b>Référence des widgets</b></a><a class="pn-n" href="/fr/help/mobile-devices"><span>Suivant</span><b>Ajouter, modifier et retirer des appareils</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-11-03.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -581,7 +581,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

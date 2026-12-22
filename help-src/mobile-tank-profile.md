@@ -2,14 +2,14 @@
 title: Your tank profile
 description: Fill in or change your tank's volume, type, livestock, lighting, dosing and equipment, which Cora uses to judge readings and work out doses.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 The tank profile describes your system. Cora uses it to judge readings, work out doses and decide what's normal for your tank in particular.
 
-To open it, tap the **pencil on the right of the tank header**, or go to **Settings**, tap the tank and choose **Edit tank**. Tapping the tank name in the header is a quick rename. It doesn't open the profile.
+To open it, tap the tank name on the dashboard and choose **Edit tank**, or go to **Settings**, tap the tank and choose **Edit tank**. **Rename** in the same tank menu only changes the name.
 
 ## Guided setup {#guided-setup}
 
@@ -62,12 +62,12 @@ When you add a heater, pump, light or skimmer under **Temperature Control**, **F
 ![The lower half of a tank profile in Cora Mobile](img/mobile-tank-profile-devices.webp "Parameter Sources and Pest & Treatment, then Remove Tank at the bottom.")
 
 :::note Devices live on the Devices tab
-Your Apex, Red Sea units and every other device are added, assigned and removed from the **Devices** tab, not from the profile. See [Adding, editing and removing devices](/help/mobile-devices). The tank's page in **Settings** shows a read-only **Devices on this tank** list if you just want to check what's assigned.
+Your Apex, Red Sea units and every other device are added, assigned and removed from the **Devices** tab, not from the profile. See [Adding, editing and removing devices](/help/mobile-devices). The tank's page in **Settings** has a **Devices** row. It shows how many devices are assigned and opens the list, if you just want to check.
 :::
 
 ## Units {#units}
 
-Each tank has its own display units. Tap the ruler icon in the tank header, or go to **Settings**, tap the tank and choose **Units**. You can set how this tank shows salinity, temperature, alkalinity, volume, phosphate and nitrate. Volume can be litres, US gallons or UK gallons.
+Each tank has its own display units. Tap **Units** under **More for this tank → Tank** on the dashboard, or go to **Settings**, tap the tank and choose **Units**. You can set how this tank shows salinity, temperature, alkalinity, volume, phosphate and nitrate. Volume can be litres, US gallons or UK gallons.
 
 The units apply to this tank on every phone and Cora Max that opens it. Your readings aren't changed, only how they're shown. Gauges, tiles, history, reports and what Cora Assistant says all follow the choice. On Cora Max, open the tank menu and tap **Units**.
 

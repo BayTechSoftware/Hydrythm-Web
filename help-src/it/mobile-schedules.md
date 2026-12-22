@@ -71,7 +71,7 @@ Una pompa Bluetooth si raggiunge solo da un telefono vicino. Mettiti a portata p
 
 ## Applicare una programmazione
 
-Puoi dare a una pompa una programmazione salvata in un solo passaggio, senza ricreare le fasce. Apri la pompa, tocca **Altro** in alto e scegli **Programmazioni salvate…**. L'elenco contiene tutte le programmazioni salvate su questa vasca, compresi quelli creati su un'altra pompa. Scegline uno e tocca **Carica nell’editor**. Controllala nell'editor, poi tocca **Salva sulla pompa**. Sostituisce l'intera giornata della pompa.
+Puoi dare a una pompa una programmazione salvata in un solo passaggio, senza ricreare le fasce. Apri la pompa, tocca ⋮ sulla scheda **Programmazione** e scegli **Programmazioni salvate…**. L'elenco contiene tutte le programmazioni salvate su questa vasca, compresi quelli creati su un'altra pompa. Scegline uno e tocca **Carica nell’editor**. Controllala nell'editor, poi tocca **Salva sulla pompa**. Sostituisce l'intera giornata della pompa.
 
 ## Controllare che sia arrivato
 

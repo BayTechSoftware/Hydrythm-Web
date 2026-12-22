@@ -2,7 +2,7 @@
 title: Der Cora Max-Startbildschirm
 description: Was die obere Leiste, die Statusanzeige, die Warnhinweise, das Beckenmenü und das Dashboard auf Cora Max bedeuten und wie du das Becken wechselst.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 2
 group: Getting started
 twin: mobile-tour
@@ -21,7 +21,7 @@ Von links nach rechts:
 1. **Das Raster-Symbol** öffnet [den Riffraum](/help/max-reef-room), die Übersicht über alle Becken, die dieser Bildschirm zeigt.
 2. **Der Beckenname**, mit einem kleinen Pfeil. Tippe darauf, um das **Beckenmenü** zu öffnen, das jeden Bildschirm für das angezeigte Becken enthält. Die ganze Liste steht unten.
 3. **Warnhinweise** zeigen, was gerade Aufmerksamkeit braucht: Messwerte außerhalb des Bereichs, Gerätefehler, verpasste Dosierungen oder knappe Vorräte. Tippe auf einen Hinweis, um diese Warnung wieder in die Mitte des Bildschirms zu holen. Passen nicht alle hinein, siehst du **+2** (oder wie viele es eben sind). Tippe darauf, um jeden aktiven Alarm zu sehen.
-4. **Die Uhr**. Du kannst sie mit **Uhr anzeigen** unter **Einstellungen → Cora Max-Einstellungen** ausblenden.
+4. **Die Uhr**. Du kannst sie mit **Uhr anzeigen** unter **Einstellungen → Dieser Bildschirm → Anzeige** ausblenden.
 5. **Die Statusanzeige** zeigt, was dieser Bildschirm gerade tut. Grün heißt alles gut, Blau heißt beschäftigt, Bernstein braucht einen Blick und Rot ist ein Fehler. Jeder Status steht unten.
 6. **Akku und WLAN**.
 7. **Das Gerätesymbol** öffnet **Geräte**, gefiltert auf dieses Becken. Ein Becken ohne Geräte zeigt es nicht.
@@ -42,10 +42,11 @@ Ein Tippen auf das Cora Assistant-Symbol startet sofort ein Live-Gespräch per S
 | **Apex-Abfrage**, **Sprache aktiv** | Gerade mit etwas beschäftigt (blau) |
 | **Abfrage aus** | Das Sammeln ist für dieses Becken ausgeschaltet. Du kannst es in Cora Mobile wieder einschalten |
 | **Aktualisierung läuft** | Das Sammeln pausiert, während ein Update installiert wird |
+| **Verbinde** | Cora Max ist gerade gestartet und hat Cora Cloud noch nicht erreicht (bernsteinfarben). Das steht bis zu 90 Sekunden da, dann **Offline**, wenn es immer noch keine Verbindung gibt |
 | **Veraltet** | Es kommen keine Messwerte mehr an. Der Bildschirm zeigt die letzten, die er bekommen hat |
 | **Apex erneut in 12s** | Dein Apex hat nicht geantwortet. Cora Max versucht es noch einmal, wenn der Countdown abgelaufen ist |
 | **Cloud-Abgleich fehlgeschlagen** | Dein Apex hat geantwortet, aber seine Messwerte ließen sich nicht in Cora Cloud speichern, deshalb hinkt das Dashboard hinterher. Cora Max versucht es weiter |
-| **Cloud-Speichern abgelehnt** | Cora Cloud lehnt es ab, einen Teil der Daten dieses Bildschirms zu speichern. Mit deinem Becken und mit Cora Max ist alles in Ordnung, und auf diesem Bildschirm musst du nichts ändern. Die Lösung ist ein Update von Cora Cloud. Öffne **Einstellungen → Cora Max-Einstellungen** und scroll zum Bereich **Status**, wo die Zeile **Cloud-Speichern** sagt, welche Daten betroffen sind. Dann [wende dich an den Support](/support.html) |
+| **Cloud-Speichern abgelehnt** | Cora Cloud lehnt es ab, einen Teil der Daten dieses Bildschirms zu speichern. Mit deinem Becken und mit Cora Max ist alles in Ordnung, und auf diesem Bildschirm musst du nichts ändern. Die Lösung ist ein Update von Cora Cloud. Öffne **Einstellungen → Dieser Bildschirm → Status**, wo die Zeile **Cloud-Speichern** sagt, welche Daten betroffen sind. Dann [wende dich an den Support](/support.html) |
 | **Offline** | Keine Verbindung. Der Bildschirm zeigt die letzten Daten, die er bekommen hat |
 | **Offline, erneuter Versuch in 30s** | Dein Netzwerk läuft, aber Cora Cloud ist seit etwa 15 Sekunden nicht erreichbar. Cora Max verbindet sich von selbst neu, und der Countdown zeigt, wann es den nächsten Versuch macht |
 | **Haupt-Cora offline** | Dieser Bildschirm ist ein zweites Cora Max für dieses Becken, und das **Primäre Cora Max** (das festgelegte Gerät, das die Ausrüstung dieses Beckens abfragt) ist offline gegangen. Dieser Bildschirm zeigt weiter die letzten Daten, die er hat, bis das primäre zurückkommt oder du ein anderes Primäres Cora Max wählst. Mehr dazu unter [Mehr als ein Cora-Gerät](/help/mobile-multi-device) |
@@ -73,45 +74,45 @@ Solange etwas läuft, erscheint in der oberen Leiste ein Etikett **Läuft gerade
 
 ### Animationen {#animations}
 
-Wie stark sich der Bildschirm bewegt, ist eine Einstellung. Öffne **Einstellungen → Cora Max-Einstellungen** und wähle unter **ANZEIGE** bei **Animationen** **Auto**, **Voll**, **Reduziert** oder **Aus**. Ein Cora Max, bei dem noch nichts eingestellt wurde, startet auf **Aus**, das entlastet den Prozessor. **Reduziert** zeigt nur kurze Überblendungen. **Auto** startet wie gemessen und schaltet nur auf **Aus** herunter, wenn der Bildschirm Mühe hat. Ist die Android-Einstellung **Animationen entfernen** an, bewegt sich nichts, egal was du hier wählst. Die Wahl gilt nur für dieses Cora Max.
+Wie stark sich der Bildschirm bewegt, ist eine Einstellung. Öffne **Einstellungen → Dieser Bildschirm → Anzeige** und wähle bei **Animationen** **Auto**, **Voll**, **Reduziert** oder **Aus**. Ein Cora Max, bei dem noch nichts eingestellt wurde, startet auf **Aus**, das entlastet den Prozessor. **Reduziert** zeigt nur kurze Überblendungen. **Auto** startet wie gemessen und schaltet nur auf **Aus** herunter, wenn der Bildschirm Mühe hat. Ist die Android-Einstellung **Animationen entfernen** an, bewegt sich nichts, egal was du hier wählst. Die Wahl gilt nur für dieses Cora Max.
 
 ## Das Beckenmenü {#the-tank-menu}
 
 ![Das Beckenmenü über dem Dashboard, mit Werte erfassen, Tagebuch, Reef Buddy und den anderen Bildschirmen für das Becken](img/max-menu.webp "Das Beckenmenü, geöffnet über den Beckennamen in der oberen Leiste.")
 
-Tippe auf den Beckennamen, um das Menü für das angezeigte Becken zu öffnen.
+Tippe auf den Beckennamen, um das Menü für das angezeigte Becken zu öffnen. Es hat vier Gruppen: **Pflege**, **Aufzeichnungen**, **Berichte** und **Beckeneinstellungen**.
 
 | Eintrag | Öffnet |
 |---|---|
 | **Werte erfassen** | Testkit-Messwerte über die Bildschirmtastatur eintippen |
+| **Wartung** | Die [Aufgabenliste](/help/max-records) |
+| **Besatz** | Der Bestand dieses Beckens, auf diesem Bildschirm nur zum Ansehen |
 | **Tagebuch** | [Das Tagebuch](/help/max-records) für dieses Becken |
+| **Werteverlauf** | Einen beliebigen Wasserwert mit Daten wählen und sein [Diagramm](/help/max-intelligence) öffnen |
+| **Aktivitätsprotokoll** | [Jede Steckdose, Fütterung und Dosierung](/help/max-activity) und was passiert ist |
 | **Reef Buddy** | Das neueste [Briefing](/help/max-intelligence) |
 | **Gesundheitsberichte** | Gesundheitsbewertungen |
-| **Wartung** | Die [Aufgabenliste](/help/max-records) |
 | **ICP-Berichte** | Hochgeladene [Laborergebnisse](/help/max-intelligence) |
-| **Werteverlauf** | Einen beliebigen Wasserwert mit Daten wählen und sein [Diagramm](/help/max-intelligence) öffnen |
-| **Warnschwellen** | Der [gesunde Bereich](/help/max-alerts) für jeden Wert dieses Beckens |
-| **Besatz** | Der Bestand dieses Beckens, auf diesem Bildschirm nur zum Ansehen |
-| **Aktivität** | [Jede Steckdose, Fütterung und Dosierung](/help/max-activity) und was passiert ist |
-| **Dashboard-Layout** | [Die Widgets auf diesem Bildschirm anordnen](/help/max-dashboard-editing) |
 | **Einheiten** | Die Anzeigeeinheiten für die Messwerte dieses Beckens |
+| **Warnschwellen** | Der [gesunde Bereich](/help/max-alerts) für jeden Wert dieses Beckens |
+| **Dashboard-Layout** | [Die Widgets auf diesem Bildschirm anordnen](/help/max-dashboard-editing) |
 | **Beckeneinstellungen** | Der vollständige Einstellungsbildschirm für dieses Becken |
 
 ## Das Becken wechseln {#switching-tanks}
 
 Tippe auf das **Raster-Symbol** ganz links in der oberen Leiste, um zu [dem Riffraum](/help/max-reef-room) zu gehen, und öffne dann das Becken, das du willst. Du kannst auch auf dem Dashboard zur Seite wischen. Jedes Becken hat sein eigenes Dashboard-Layout, der ganze Bildschirm ändert sich also beim Wechseln.
 
-## Die Schublade Steckdosen & Füttern {#the-outlets-feed-drawer}
+## Das Fenster Füttern und Steckdosen {#the-outlets-feed-drawer}
 
-Bei einem Becken mit Neptune Apex sitzt unten auf dem Dashboard eine kleine Beschriftung **Steckdosen & Füttern**. Tippe darauf oder wisch irgendwo auf dem Dashboard nach oben, um **Steuerung** zu öffnen.
+Wisch irgendwo auf dem Dashboard nach oben oder tippe auf die kleine Beschriftung ganz unten. Es öffnet sich **Füttern und Steckdosen** (bei einem Becken ohne Neptune Apex heißt es **Füttern**).
 
-- **FÜTTERN** startet einen deiner Apex-Fütterungszyklen mit **A**, **B**, **C** oder **D**. **Abbrechen** beendet ihn vorzeitig.
+- **FÜTTERN** enthält deine Szenen, die als **Fütterung starten** und **Fütterung beenden** verknüpft sind. Mit einem Apex startet **APEX-FÜTTERUNG** einen Fütterungszyklus mit **A**, **B**, **C** oder **D**, und **Abbrechen** beendet ihn vorzeitig.
 - **STECKDOSEN** lassen sich jeweils zwischen Auto, Aus und Ein schalten.
 
-Sie listet die Steckdosen und Fütterungszyklen auf, die du für dieses Dashboard ausgewählt hast, oder alle, wenn du keine ausgewählt hast. Mehr dazu unter [Steckdosen und Steuerung](/help/max-controls).
+Es listet die Steckdosen und Apex-Fütterungszyklen auf, die du für dieses Dashboard ausgewählt hast, oder alle, wenn du keine ausgewählt hast. Mehr dazu unter [Steckdosen und Steuerung](/help/max-controls).
 
-:::warning Diese Schublade steuert echte Ausrüstung
-Ein Befehl geht raus, sobald du tippst, aber gesendet heißt nicht erledigt. Er kommt mit Bestätigt, Unbestätigt, Abgelehnt oder Keine Änderung zurück, und unter [Aktivität](/help/max-activity) siehst du, was davon. Der Fütterungsmodus ist der sichere Weg, die Strömung zum Füttern zu pausieren, denn er stellt alles von selbst wieder her. Ein manuelles Aus bleibt aus, bis du es zurückstellst.
+:::warning Dieses Fenster steuert echte Ausrüstung
+Ein Befehl geht raus, sobald du tippst, aber gesendet heißt nicht erledigt. Er kommt mit Bestätigt, Unbestätigt, Abgelehnt oder Keine Änderung zurück, und unter [Aktivitätsprotokoll](/help/max-activity) siehst du, was davon. Der Fütterungsmodus ist der sichere Weg, die Strömung zum Füttern zu pausieren, denn er stellt alles von selbst wieder her. Ein manuelles Aus bleibt aus, bis du es zurückstellst.
 :::
 
 ## Wenn etwas nicht stimmt {#if-something-looks-out-of-place}

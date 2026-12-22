@@ -2,7 +2,7 @@
 title: Automations on Cora Max
 description: Build, switch on, edit and delete automations on Cora Max under Settings, Automations: triggers, conditions, If and Anytime branches, steps, hours and the Run history.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ If an automation switches a pump, the pump switches even when nobody is looking 
 
 ## Where to find them {#where-to-find-them}
 
-Open **Settings** and, in the **CORA** group, tap **Automations**. The row below it, **Scenes**, is the separate list of scenes.
+Open **Settings** and tap the **Automations** tile. The **Scenes** tile next to it is the separate list of scenes.
 
 The list shows every automation of every tank on your account. If you have more than one tank, there is a filter chip for each tank, plus **All tanks**.
 
@@ -31,11 +31,11 @@ Each row shows:
 
 Tap a row to edit it. With nothing yet, the list says *No automations yet. An automation runs its steps on its own when one of its triggers fires.*
 
-Tap **New automation** to build one. If you have more than one tank and no tank filter is picked, Cora Max first asks **Which tank are the steps for?** Pick the tank whose equipment the steps will switch.
+Tap **New automation** to build one. If you have more than one tank and no tank filter is picked, Cora Max first asks **Which tank are the steps for?** A step for a device still follows that device's own tank, so you can use devices from every tank on this Cora Max.
 
 ## Building an automation {#building}
 
-The editor is titled **New Automation**, or **Edit Automation** for an existing one. From the top down it has:
+The editor is titled **New automation**, or **Edit Automation** for an existing one. From the top down it has:
 
 1. **Name.** Tap the name field (**Name this automation**) and type a name. It is required.
 2. **On.** A switch. Turn it off to keep the automation without running it.
@@ -55,7 +55,10 @@ Tap **Add trigger**. Pick a **Type**, fill in its fields, and tap **Add**. You c
 | **When an alert fires** | An alert is **Raised**, **Cleared**, or either, set in **When it is**. Pick which alert in **Alert**, as the next table shows |
 | **At a time of day** | A **Time** of day, on the **Days** you pick (none picked is every day). It runs in your own timezone |
 | **When a Cora device goes offline or online** | A Cora device (pick it in **Device**) goes **Offline**, comes back **Online**, or either way, set in **When it goes** |
+| **When a socket turns on or off** | An outlet switches, whatever switched it. Pick the **Socket** (from every tank on this Cora Max) and the **Change**: **Turns on**, **Turns off** or **Turns on or off** |
 | **When a feed starts** | A feed begins on the tank. Pick **Feed from**: **Any feed**, **Neptune Apex feed cycle**, **Jecod pump feed** or **A feed Cora started** (from Cora Mobile, an automation or Cora Assistant). Use it to switch a pump or skimmer off for every feed |
+
+**When a socket turns on or off** runs when Cora sees the outlet change, so it can follow the switch by a little. An outlet going between auto and manual without switching doesn't count. An automation that switches the same outlet it watches waits at least 2 minutes before it can run again. With nothing to pick, it says *No socket to watch yet.*
 
 :::tip Hear about it when a Cora device drops off
 An automation with **When a Cora device goes offline or online** and the step **Send me a notification** tells you when the Cora Max that reads your equipment loses power or Wi-Fi. For another brand's equipment (Neptune Apex, Red Sea and so on), choose **When an alert fires** and then **A device stops reporting**.
@@ -87,7 +90,7 @@ The device problems you can pick:
 
 ## Conditions {#conditions}
 
-Conditions decide whether a block's steps run. Under **If** (or **Else if**), tap **Add condition**, pick a **Type** and fill it in.
+Conditions decide whether a block's steps run. Under **If** (or **Else if**), tap **Add condition**, pick a **Type** and fill it in. For a device or an outlet you pick the device itself, from every tank on this Cora Max, listed under each tank's name. If a tank can't be read, Cora Max says *Could not check <tank>.* and shows **Retry**.
 
 | Condition | Checks |
 |---|---|
@@ -117,7 +120,7 @@ When an automation has only one block, **If** shows an **Anytime** chip. Choose 
 
 ## Steps {#steps}
 
-Under **Then**, tap **Add step** to pick what the automation does. A step does one thing, and they run in order. The steps are the same as in a scene, and only the kinds of equipment this tank has are offered. All of them are listed in [Scenes on Cora Max](/help/max-automation#building-a-scene).
+Under **Then**, tap **Add step** to pick what the automation does. A step does one thing, and they run in order. The steps are the same as in a scene, and only the kinds of equipment your tanks on this Cora Max have are offered. All of them are listed in [Scenes on Cora Max](/help/max-automation#building-a-scene).
 
 On each step:
 
@@ -148,7 +151,7 @@ Open an automation and tap the clock icon in the top bar (**Run history**) to se
 
 A run that was held back shows **Did not run: Cora held it back**. With no runs yet, it says **No runs yet.** If it can't load, you see **Could not load the run history.** and **Try again**.
 
-A step that fails or has to wait does not stay pending. It expires at once, the run is recorded as failed, and you get a notification that names the automation, the step and why. A step fails when, for example, its device is offline, no Cora Max is available to carry it out, the device refuses it or doesn't answer, or a heater or chiller was switched a moment ago. Every action an automation takes is recorded in [Activity](/help/max-activity) with **Automation rule** as its cause.
+A step that fails or has to wait does not stay pending. It expires at once, the run is recorded as failed, and you get a notification that names the automation, the step and why. A step fails when, for example, its device is offline, no Cora Max is available to carry it out, the device refuses it or doesn't answer, or a heater or chiller was switched a moment ago. Every action an automation takes is recorded in the [Activity Log](/help/max-activity) with **Automation rule** as its cause.
 
 ## Turning an automation off, or deleting it {#turning-off-or-deleting}
 

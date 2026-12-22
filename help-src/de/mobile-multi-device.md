@@ -2,7 +2,7 @@
 title: Mehr als ein Cora-Gerät
 description: Mit mehr als einem Cora-Gerät festlegen, welches auf deine Stimme antwortet und welches jedes Becken abfragt, und sehen, was unterwegs funktioniert.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Taucht eine dieser Meldungen immer wieder auf, prüf, ob ein Cora Max am Becken 
 
 ## Wo du den Zustand jedes Geräts siehst
 
-Cora Max zeigt den Abfragestatus jedes Beckens unter **Einstellungen → Cora Max-Einstellungen → Status**. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices).
+Cora Max zeigt den Abfragestatus jedes Beckens unter **Einstellungen → Dieser Bildschirm → Status**. Mehr dazu unter [Geräte und Gerätezustand](/help/max-devices).

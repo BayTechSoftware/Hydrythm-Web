@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -200,9 +200,9 @@
 <ul><li><strong>"Rien n’a été envoyé"</strong> veut dire que la commande n’a jamais quitté votre téléphone, ou qu’aucun Cora Max à l’aquarium n’a pu la prendre. Rien ne s’est exécuté. Vous le verrez si le Cora Max principal de l’aquarium est hors ligne et qu’aucun autre appareil de cet aquarium ne peut prendre le relais.</li><li><strong>"Elle a peut-être déjà été exécutée"</strong> veut dire que la commande est partie, mais qu’aucun Cora Max ne l’a confirmée à temps. Cora ne sait vraiment pas si elle s’est exécutée. Vérifiez l’équipement lui-même avant de réessayer, pour ne pas l’envoyer deux fois.</li></ul>
 <p>Si l’un de ces messages revient sans cesse, vérifiez qu’un Cora Max à l’aquarium est en ligne. Vous pouvez aussi régler le <strong>Cora Max principal</strong> sur <strong>Tout appareil actif (automatique)</strong> pour que n’importe quel appareil en ligne puisse prendre la commande. Tous les résultats possibles d’une commande sont listés dans <a href="/fr/help/mobile-device-control">Contrôler votre équipement</a>.</p>
 <h2 id="ou-voir-letat-de-chaque-appareil">Où voir l’état de chaque appareil</h2>
-<p>Cora Max affiche l’état d’interrogation de chaque aquarium sous <strong>Paramètres → Paramètres Cora Max → État</strong>. Plus de détails dans <a href="/fr/help/max-devices">Appareils et état des appareils</a>.</p>
+<p>Cora Max affiche l’état d’interrogation de chaque aquarium sous <strong>Paramètres → Cet écran → État</strong>. Plus de détails dans <a href="/fr/help/max-devices">Appareils et état des appareils</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-settings"><span>Précédent</span><b>Paramètres de Cora Mobile</b></a><a class="pn-n" href="/fr/help/mobile-plans"><span>Suivant</span><b>Forfaits et abonnements</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -593,7 +593,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

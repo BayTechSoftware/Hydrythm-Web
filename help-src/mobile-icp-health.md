@@ -2,7 +2,7 @@
 title: ICP and health reports
 description: Upload an ICP test PDF or have your lab send it, read the score, track each element over time, and run a Health Report of your whole system.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Tap **Approve** to bring it in, or **Decline** to delete it without adding it to
 
 ### Trusted labs and what labs can see {#trusted-labs}
 
-**Settings → Cora Assistant → Trusted labs** lists every lab you've trusted. The list shows up once you've trusted at least one. **Revoke** removes a lab, so its next result needs your approval again.
+**Settings → Data sharing → Trusted labs** lists every lab you've trusted. The list shows up once you've trusted at least one. **Revoke** removes a lab, so its next result needs your approval again.
 
 **Share Cora's analysis with labs**, on the same screen, decides what a lab sees after it sends you a result. On, it can see Cora's scores and written analysis. Off, it only sees that the result was delivered. It's off until you turn it on. The same switch also shows on a report a lab sent you.
 
@@ -136,4 +136,4 @@ On top of your plan's limit, Cora accepts up to 10 ICP uploads a day. An upload 
 
 The Intelligence screen keeps the two kinds apart. Lab results are under **ICP REPORTS** and generated reviews under **HEALTH REPORTS**. Each list shows the newest first, with its score. Tap one to open it again in full.
 
-You can also get to them from **Settings**: open a tank, then **ICP Reports** or **Health Reports**.
+Both lists are on the **Intelligence** tab. Pick the tank at the top.

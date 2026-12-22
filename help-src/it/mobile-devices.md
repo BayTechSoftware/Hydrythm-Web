@@ -81,7 +81,7 @@ La pagina di un dispositivo dice se puoi comandarlo da lontano, tramite il Cora 
 
 ## Aggiungere attrezzatura {#adding-equipment}
 
-1. Nella scheda **Dispositivi**, tocca **Aggiungi dispositivo**.
+1. Nella scheda **Dispositivi**, tocca **+** (**Aggiungi dispositivo**) in alto. Quando non c'è ancora niente in elenco, la pagina ha anche un pulsante **Aggiungi dispositivo**.
 2. Scegli **Prodotti Cora** per i dispositivi di Cora, oppure **Altre marche** per tutto il resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
 3. Segui i passaggi della marca. A seconda della marca si tratta di una ricerca in rete, un indirizzo IP, un accesso o una chiave dispositivo. [Collegare la tua attrezzatura](/help/mobile-connections) ha i passaggi per ogni marca.
 4. Scegli la vasca a cui appartiene.
@@ -113,12 +113,12 @@ Cora controlla il Cora Max principale della vasca o, se non ne è scelto uno, il
 
 ## La pagina di un dispositivo {#a-devices-page}
 
-Tocca un dispositivo qualsiasi nell'elenco per aprirne la pagina. Prima vengono i suoi comandi, poi sezioni che funzionano allo stesso modo per ogni marca.
+Tocca un dispositivo qualsiasi nell'elenco per aprirne la pagina. I suoi comandi sono nella pagina. Un menu a tre puntini in alto a destra ha **Rinomina**, **Avvisi**, **Impostazioni** e **Rimuovi dispositivo**, e mostra solo ciò che il dispositivo supporta.
 
 - **Stato** mostra il suo stato, **Modello** e **Firmware** e, quando il dispositivo non funziona normalmente, quando Cora l'ha sentito l'ultima volta (**Ultimo contatto**). Il numero di serie e gli altri identificativi (ID del dispositivo, ID hardware, indirizzo MAC) restano nascosti finché non tocchi **Mostra dettagli**. Tocca **Nascondi dettagli** per richiuderli.
-- **Vasche** mostra a quale vasca (o a quali vasche) è assegnato, oppure **Nessuna vasca assegnata**. Tocca **Modifica** per riassegnarlo.
-- **Connessione** è dove modifichi il suo indirizzo IP, l'accesso o la chiave dispositivo.
-- **Rimuovi dispositivo**, in fondo.
+- **Vasche**, in **Impostazioni** nel menu, mostra a quale vasca (o a quali vasche) è assegnato, oppure **Nessuna vasca assegnata**. Tocca **Modifica** per riassegnarlo.
+- **Connessione**, sempre in **Impostazioni**, è dove modifichi il suo indirizzo IP, l'accesso o la chiave dispositivo.
+- **Rimuovi dispositivo** è nel menu.
 
 Cora Max e Neptune Apex possono servire più di una vasca, quindi il loro selettore di vasca è un elenco a scelta multipla. Cora Max si può assegnare a un massimo di quattro. Vedi [Più di un dispositivo Cora](/help/mobile-multi-device). Tutto il resto serve una vasca alla volta. Sceglierne una diversa sposta lì il dispositivo e lo toglie da quella vecchia.
 
@@ -130,7 +130,7 @@ Cosa fanno i comandi di ogni marca è spiegato in [Controllare la tua attrezzatu
 
 ## Rinominare {#renaming}
 
-Apri il dispositivo e tocca la matita accanto al nome. Usa il nome con cui lo chiami tutti i giorni, come "Risalita", "Gyre sinistra" o "Riscaldatore sump". Il nome compare sui widget, negli avvisi e in tutto quello che chiedi a Cora.
+Apri il dispositivo e tocca **Rinomina** nel suo menu a tre puntini. Usa il nome con cui lo chiami tutti i giorni, come "Risalita", "Gyre sinistra" o "Riscaldatore sump". Il nome compare sui widget, negli avvisi e in tutto quello che chiedi a Cora.
 
 I nomi possono avere fino a 40 caratteri. Lascia vuoto il nome per tornare al nome originale del dispositivo. Se due dispositivi dello stesso tipo non hanno un nome, Cora li distingue con un breve codice dopo il nome. Cora non usa mai un numero di serie come nome. Ovunque un dispositivo sia elencato, per esempio in Mappatura parametri o nell'editor della dashboard di Cora Max, compare con il nome che gli hai dato; il numero di serie o l'ID stanno solo dietro **Mostra dettagli** nella sua pagina.
 
@@ -162,7 +162,7 @@ Quando un dispositivo smette di inviare dati, Cora può avvisarti. I tempi sono 
 
 ## Rimuovere un dispositivo {#removing-a-device}
 
-Apri il dispositivo e tocca **Rimuovi dispositivo**, oppure scorri la sua riga verso sinistra nella scheda Dispositivi. Cora ti chiede di confermare: *"{name} verrà rimosso da Cora. Il dispositivo stesso non viene ripristinato né modificato."*
+Apri il dispositivo e tocca **Rimuovi dispositivo** nel suo menu a tre puntini, oppure scorri la sua riga verso sinistra nella scheda Dispositivi. Cora ti chiede di confermare: *"{name} verrà rimosso da Cora. Il dispositivo stesso non viene ripristinato né modificato."*
 
 **Le tue letture restano.** Rimuovere un dispositivo impedisce a Cora di raccogliere nuovi dati da quel dispositivo. Lo storico già raccolto resta sulla vasca, e ogni widget che lo usava mantiene le letture passate.
 

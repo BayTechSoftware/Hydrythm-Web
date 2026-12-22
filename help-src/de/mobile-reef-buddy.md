@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Dein tägliches Reef Buddy-Briefing, was es abdeckt, wann es kommt, wie du die Bewertungen liest und warum ein Briefing vielleicht nicht kommt.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy ist ein kurzer täglicher Blick auf dein Becken. Es kommt jeden Morgen, sagt dir, was sich geändert hat, und weist dich auf alles hin, was deine Aufmerksamkeit braucht, bevor es dir selbst auffallen würde.
 
-Du siehst es als Karte oben auf deinem Dashboard und als eine Benachrichtigung, wenn es etwas gibt, bei dem sich Handeln lohnt.
+Du siehst es als Zeile unter **Heute** auf deinem Dashboard und als eine Benachrichtigung, wenn es etwas gibt, bei dem sich Handeln lohnt.
 
 ![Ein Reef Buddy-Briefing](img/mobile-reefbuddy.webp "Bewertungen für Stabilität und Daten, eine Zusammenfassung, dann die Insights dahinter.")
 
@@ -32,13 +32,13 @@ Danach kommt **Heute im Überblick** und darunter jeder Befund als eine Karte: e
 
 Cora filtert Insights, bevor sie dich erreichen. Ein Insight muss sich über mehrere Messwerte halten. Einer reicht nicht. Es muss dir außerdem etwas sagen, das ein einzelnes Diagramm nicht schon zeigen würde.
 
-Tippe auf die Karte auf dem Dashboard oder auf die tägliche Benachrichtigung, um die Reef Buddy-Seite für dieses Becken zu öffnen.
+Tippe auf die Zeile auf dem Dashboard oder auf die tägliche Benachrichtigung, um die Reef Buddy-Seite für dieses Becken zu öffnen.
 
 ## Das Briefing wieder öffnen {#dismissing-the-card}
 
-Tippe auf **×**, um die heutige Karte vom Dashboard zu entfernen. Die von morgen kommt trotzdem.
+Tippe auf **×**, um die heutige Zeile vom Dashboard zu entfernen. Die von morgen kommt trotzdem.
 
-Um das heutige Briefing zu öffnen, nachdem du die Karte entfernt hast, tippe oben auf dem Dashboard auf die Zeitungstaste. Ein älteres Briefing öffnest du über seine Benachrichtigung.
+Um das heutige Briefing zu öffnen, nachdem du es entfernt hast, tippe unter **Mehr für dieses Becken → Aufzeichnungen** auf **Reef Buddy**. Ein älteres Briefing öffnest du über seine Benachrichtigung.
 
 ## Das Briefing mit einem neuen Test aktualisieren {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Briefings stützen sich auch auf mehr als Wasserwerte. Sie können die Lichtzeit
 
 ## Wann es kommt {#when-it-arrives}
 
-Einmal am Tag für jedes Becken, zu der Stunde, die du wählst. Stell sie unter **Einstellungen → Briefing-Zeit** ein, neben **Benachrichtigungen**. Das Briefing kommt innerhalb von etwa 15 Minuten nach dieser Stunde, in deiner eigenen Zeitzone. Wählst du nie etwas, kommt es um 8:00.
+Einmal am Tag für jedes Becken, zu der Stunde, die du wählst. Stell sie unter **Einstellungen → Briefing-Zeit** ein, direkt unter **Benachrichtigungen**. Das Briefing kommt innerhalb von etwa 15 Minuten nach dieser Stunde, in deiner eigenen Zeitzone. Wählst du nie etwas, kommt es um 8:00.
 
 Wähl eine Stunde nach deinem üblichen Morgentest, damit das heutige Ergebnis im Briefing ist.
 
@@ -68,7 +68,7 @@ Jedes Becken, das dein Abo abdeckt, bekommt sein eigenes Briefing, und jedes han
 :::
 
 :::note Cora Max hat eine eigene Reef Buddy-Einstellung
-Cora Max hat in seinen Einstellungen auch einen Bereich **Reef Buddy**. Seine **Briefing-Zeit** ist dieselbe Einstellung wie auf deinem Handy: Ändere sie auf einem von beiden, und beide folgen. Der Schalter für das Briefing auf dem Bildschirm gehört nur zu diesem Cora Max. Schaltest du ihn dort aus, erreicht das Briefing trotzdem dein Handy.
+Cora Max hat diese Einstellungen auch. Seine **Briefing-Zeit** unter **Einstellungen → Alarme und Briefing** ist dieselbe Einstellung wie auf deinem Handy: Ändere sie auf einem von beiden, und beide folgen. Der Schalter für das Briefing auf dem Bildschirm, unter **Einstellungen → Dieser Bildschirm → Ton und Sprache**, gehört nur zu diesem Cora Max. Schaltest du ihn dort aus, erreicht das Briefing trotzdem dein Handy.
 :::
 
 ## Die Bewertungen lesen
@@ -87,15 +87,15 @@ Eine Sonde, die länger als 24 Stunden still ist, wird nicht als aktueller Wert 
 
 Reef Buddy gehört zu den bezahlten Abos. Es ist auch in der 30-tägigen Testphase enthalten, die beginnt, wenn du dein Konto anlegst.
 
-Jedes Abo deckt eine feste Zahl von Becken ab: 1 in der Testphase und bei Essential, 5 bei Advanced und 20 bei Expert. Briefings gehen an die ersten Becken in der Reihenfolge unter **Einstellungen → Becken neu anordnen**. Um ein Becken aufzunehmen, das leer ausgeht, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.
+Jedes Abo deckt eine feste Zahl von Becken ab: 1 in der Testphase und bei Essential, 5 bei Advanced und 20 bei Expert. Briefings gehen an die ersten Becken in der Reihenfolge unter **Einstellungen → Becken verwalten → Becken neu anordnen**. Um ein Becken aufzunehmen, das leer ausgeht, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.
 
 Nach der Testphase sieht ein kostenloses Konto dort, wo das Briefing war, eine gesperrte Reef Buddy-Karte mit **Tarife ansehen** und bekommt keine Briefing-Benachrichtigung. Mehr dazu unter [Pläne und Abos](/help/mobile-plans).
 
 ## Wenn kein Briefing kam
 
-- **Nichts brauchte deine Aufmerksamkeit.** Reef Buddy bleibt an einem guten Tag still. Die Karte steht trotzdem auf dem Dashboard.
+- **Nichts brauchte deine Aufmerksamkeit.** Reef Buddy bleibt an einem guten Tag still. Die Zeile steht trotzdem auf dem Dashboard.
 - **Deine Testphase ist zu Ende.** Ein kostenloses Konto bekommt die gesperrte Karte und keine Benachrichtigung.
-- **Das Becken liegt über der Grenze deines Abos.** Schieb es unter **Einstellungen → Becken neu anordnen** nach oben.
+- **Das Becken liegt über der Grenze deines Abos.** Schieb es unter **Einstellungen → Becken verwalten → Becken neu anordnen** nach oben.
 - **Benachrichtigungen sind aus.** Prüf [Benachrichtigungen](/help/mobile-notifications).
 
 Hast du **Cora Assistant erlauben, gespeicherte Beckendaten zu nutzen** ausgeschaltet, kommt das Briefing trotzdem, aber seine Zusammenfassung ist ein einfacher fester Text, und die Beobachtung, die eine KI schreibt, fehlt. Siehe [Cora fragen](/help/mobile-assistant#consent).

@@ -2,7 +2,7 @@
 title: Alertes sur Cora Max
 description: Que faire quand une alerte apparaît sur Cora Max, comment la reporter ou l’ignorer, changer les seuils d’alerte au mur et régler le son d’alerte.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Si Reporter ou Ignorer affiche une erreur, réessayez une fois. Si cela échoue 
 Tant qu’une alerte est reportée ou ignorée, ce Cora Max cesse de l’afficher, de la faire sonner et de l’énoncer, et elle quitte la barre du haut. Votre téléphone reçoit toujours ses notifications, les autres écrans Cora Max affichent toujours l’alerte, elle reste dans l’**Historique des notifications**, et vos réglages d’alerte ne changent pas.
 :::
 
+Si votre **Appareil répondant** est en ligne mais n’a pas écouté « Hey Cora » depuis plus de 15 minutes, vous recevez aussi une alerte. Voir [Votre appareil répondant n’écoute plus](/help/mobile-alerts#not-listening).
+
 ## Les alertes dans la barre du haut
 
 Chaque alerte active apparaît aussi sous forme de petite étiquette dans la barre du haut, assez grande pour être repérée depuis l’autre bout de la pièce. S’il y en a plus que la place ne le permet, vous verrez **+2** (ou le nombre qui convient).
@@ -36,7 +38,7 @@ Chaque alerte active apparaît aussi sous forme de petite étiquette dans la bar
 
 ## La boîte de réception des notifications
 
-**Paramètres → Paramètres Cora Max → Historique des notifications** est la boîte de réception de tout votre compte. Elle contient chaque briefing, alarme et avis de compte de votre système, y compris ceux que cet écran n’a pas déclenchés et tout ce que votre téléphone a manqué. Quand une mesure sort de sa plage puis y revient, vous voyez les deux.
+**Paramètres → Alertes et briefing → Historique des notifications** est la boîte de réception de tout votre compte. Elle contient chaque briefing, alarme et avis de compte de votre système, y compris ceux que cet écran n’a pas déclenchés et tout ce que votre téléphone a manqué. Quand une mesure sort de sa plage puis y revient, vous voyez les deux.
 
 ## Modifier les seuils {#editing-thresholds}
 
@@ -54,7 +56,7 @@ La feuille du seuil a le même interrupteur en haut, à côté de **Alerte activ
 
 ## Alertes d’appareils et de consommables {#doser-alerts}
 
-Un équipement qui consomme quelque chose a un bouton **Paramètres d’alerte** sur sa page dans Cora Max. C’est le cas d’un Trident (réactifs et déchets), des têtes DŌS, des Red Sea ReefDose, ReefATO+ et ReefMat. Choisissez le niveau dont vous voulez être averti, et vous recevez une seule notification quand il est franchi. Sur une tête DŌS, **Alertes de dose manquée** vous prévient aussi quand la tête manque ses doses programmées.
+Un équipement qui consomme quelque chose a **Alertes** dans le menu à trois points en haut à droite de sa page dans Cora Max. C’est le cas d’un Trident (réactifs et déchets), des têtes DŌS, des Red Sea ReefDose, ReefATO+ et ReefMat. Choisissez le niveau dont vous voulez être averti, et vous recevez une seule notification quand il est franchi. Sur une tête DŌS, **Alertes de dose manquée** vous prévient aussi quand la tête manque ses doses programmées.
 
 La signification de chaque alerte de doseur est dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après u
 
 ## Son d’alerte, alertes vocales et réveil de l’écran
 
-Ces réglages ne concernent que cet écran. Vous les trouvez dans **Paramètres → Paramètres Cora Max**.
+Ces réglages ne concernent que cet écran. Vous les trouvez dans **Paramètres → Cet écran**.
 
-- **Son d’alerte** (sous **SON ET VOIX**) joue un son quand une nouvelle alerte arrive. Son curseur règle le volume.
-- **Alertes vocales** (sous **SON ET VOIX**) fait dire l’alerte à voix haute par Cora.
-- **Réveiller l’écran en cas d’alarme** (sous **AFFICHAGE**) rallume un écran atténué quand une alerte arrive. Les alertes critiques le réveillent toujours.
+- **Son d’alerte** (dans l’onglet **Son et voix**) joue un son quand une nouvelle alerte arrive. Son curseur règle le volume.
+- **Alertes vocales** (dans l’onglet **Son et voix**) fait dire l’alerte à voix haute par Cora.
+- **Réveiller l’écran en cas d’alarme** (dans l’onglet **Affichage**) rallume un écran atténué quand une alerte arrive. Les alertes critiques le réveillent toujours.
 
 Pour qu’un Cora Max n’affiche plus du tout d’alertes à l’écran, ouvrez Cora Mobile, allez dans **Appareils →** votre Cora Max, et désactivez **Alertes**. L’historique des notifications et les notifications de votre téléphone ne changent pas.
 

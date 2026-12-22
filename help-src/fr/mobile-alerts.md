@@ -2,7 +2,7 @@
 title: Alertes et seuils
 description: Réglez la plage saine de chaque mesure, choisissez à quelle fréquence une alerte peut vous prévenir, et découvrez pourquoi un appareil "ne remonte plus de mesures".
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Vous recevez une alerte quand une mesure sort de la plage que vous avez réglée pour elle. Cette page explique comment régler ces plages, ce qui se passe quand une alerte se déclenche, et combien de temps Cora attend avant de dire qu’un appareil ne remonte plus de mesures.
 
-Pour ouvrir le **Centre d’alertes**, touchez **Alertes** dans la rangée de boutons sous le tableau de bord. Vous le trouvez aussi dans Paramètres → votre aquarium → **Seuils d’alerte**.
+Pour ouvrir la page **Seuils d’alerte**, touchez **Seuils d’alerte** sur le tableau de bord, sous **Plus pour cet aquarium → Historique**. Les plages d’alerte se trouvent aussi dans Paramètres → votre aquarium → **Seuils d’alerte**.
 
-![L’onglet Actives du Centre d’alertes dans Cora Mobile](img/mobile-alerts.webp "Les alertes actives, chacune avec sa gravité, ce qui l’a déclenchée et quand, plus Voir la règle et Expliquer cette alerte.")
+![L’onglet Actives de la page Seuils d’alerte dans Cora Mobile](img/mobile-alerts.webp "Les alertes actives, chacune avec sa gravité, ce qui l’a déclenchée et quand, plus Voir la règle et Expliquer cette alerte.")
 
-## Le Centre d’alertes {#alert-center}
+## La page Seuils d’alerte {#alert-center}
 
 Il a deux onglets. **Actives** liste les alertes en cours, avec un badge de comptage. **Règles** contient les règles qui les déclenchent.
 
@@ -92,10 +92,14 @@ Un AquaWiz KH Controller déclenche le même type d’alerte, pour tout AquaWiz 
 - sa pompe doseuse signale une panne ;
 - sa sonde pH est défaillante ou proche de la fin de sa vie.
 
-Quand le supplément d’alcalinité s’épuise, l’alerte utilise le seuil réglé sur le contrôleur. Vous pouvez toujours le changer dans le Centre d’alertes. Un niveau de boîte à eau qui reste bas ou haut pendant plus d’une heure déclenche aussi une alerte, mais cela demande la lecture horaire par le Cora Max (voir [Contrôler l’équipement depuis Cora Max](/help/max-device-control#aquawiz-hourly)) : la lecture cloud d’AquaWiz toutes les 12 heures ne le transmet pas.
+Quand le supplément d’alcalinité s’épuise, l’alerte utilise le seuil réglé sur le contrôleur. Vous pouvez toujours le changer sur la page **Seuils d’alerte**. Un niveau de boîte à eau qui reste bas ou haut pendant plus d’une heure déclenche aussi une alerte, mais cela demande la lecture horaire par le Cora Max (voir [Contrôler l’équipement depuis Cora Max](/help/max-device-control#aquawiz-hourly)) : la lecture cloud d’AquaWiz toutes les 12 heures ne le transmet pas.
 
 Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, vous recevez une fois une notification critique, *« [Tête] : dose peut-être encore »*. Une bannière rouge sur la page de cette tête, sur le téléphone et sur Cora Max, vous dit d’ouvrir Apex Fusion et de remettre la tête sur Auto, et Cora continue d’essayer de l’arrêter. Une fois la tête vérifiée dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** sur la bannière et confirmez. Sur le téléphone, la demande passe par le Cora Max de l’aquarium, et le téléphone indique *« Cora Max a été invité à effacer l’avertissement. Il disparaît ici dès que Cora Max l’a fait. »*
 
+
+## Votre appareil répondant n’écoute plus {#not-listening}
+
+Un Cora Max de votre maison, l’**Appareil répondant**, écoute « Hey Cora ». S’il est en ligne mais n’écoute plus depuis plus de 15 minutes, vous recevez *« [Nom] : n’écoute plus « Hey Cora » »*. Redémarrez ce Cora Max, ou choisissez-en un autre dans **Paramètres → Cora Assistant**. Quand il écoute de nouveau, vous recevez *« [Nom] : écoute de nouveau »*. Vous ne recevez pas cette alerte si l’interrupteur **Mot d’activation** est désactivé. Elle relève de **Pannes d’équipement** dans **Paramètres → Notifications**. Un Cora Max hors ligne a sa propre alerte.
 
 ## Un appareil ne remonte plus de mesures {#stopped-reporting}
 

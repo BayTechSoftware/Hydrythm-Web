@@ -2,14 +2,14 @@
 title: Verreisen: ein Plan für deine Urlaubsvertretung
 description: Den Urlaubsmodus einschalten, eine Checkliste für deine Urlaubsvertretung erstellen und sie als Seite nur zum Lesen mit Live-Messwerten teilen, die ohne Konto geöffnet wird.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 Der Urlaubsmodus hilft jemand anderem, sich um dein Becken zu kümmern, während du weg bist. Du wählst die Daten und die Aufgaben, und Cora macht eine Webseite, die du deiner Urlaubsvertretung schickst.
 
-Geh zu Einstellungen → dein Becken → **Urlaubsmodus**. Hast du mehr als ein Becken, wähl oben das Becken. Jedes Becken hat seinen eigenen Plan.
+Geh zu Einstellungen → dein Becken → **Urlaubsmodus**, unter **Freigabe**. Hast du mehr als ein Becken, wähl oben das Becken. Jedes Becken hat seinen eigenen Plan.
 
 ![Urlaubsmodus in Cora Mobile](img/mobile-vacation.webp "Das Becken, ein Hinweis, dass Warnungen weiter zu dir kommen, die Reisedaten, dann die Checkliste für den Sitter.")
 
@@ -38,7 +38,7 @@ Der Link funktioniert bis zu deinem Enddatum plus 2 Tage. **Neuer Link** macht e
 
 ## Während du weg bist {#while-away}
 
-Alles andere funktioniert wie gewohnt weiter, auch Messwerte, Warnungen, Reef Buddy, Dosierung und Automationen. Der Urlaubsmodus pausiert nichts. Solange er an ist, steht oben in den Einstellungen *Urlaubsmodus ist aktiv*. Tippe darauf, um den Plan anzusehen oder zu beenden.
+Alles andere funktioniert wie gewohnt weiter, auch Messwerte, Warnungen, Reef Buddy, Dosierung und Automationen. Der Urlaubsmodus pausiert nichts. Solange er an ist, zeigt die Zeile des Beckens in den Einstellungen **Urlaub aktiv**. Öffne das Becken und tippe auf **Urlaubsmodus**, um den Plan anzusehen oder zu beenden.
 
 :::warning Warnungen kommen weiter zu dir
 Die Seite der Vertretung zeigt aktive Warnungen, aber die Vertretung wird nie benachrichtigt. Wasserwert-Warnungen gehen weiter an dein Handy. Bleib erreichbar und schreib deine Nummer in den Plan. Prüf vor der Abreise deine [Benachrichtigungseinstellungen](/help/mobile-notifications).

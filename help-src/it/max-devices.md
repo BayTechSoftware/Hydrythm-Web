@@ -2,7 +2,7 @@
 title: Dispositivi e salute dei dispositivi
 description: Leggi la pagina Dispositivi, dalla riga di salute e dai filtri fino a sezioni e righe, rinomina un dispositivo, aggiungi attrezzatura e sistema una vasca ferma.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Se l'elenco dice **Alcuni dispositivi sono ancora in caricamento: questo elenco 
 
 ### Rinominare un dispositivo {#renaming-a-device}
 
-Tocca la riga del dispositivo, poi **Rinomina** nella sua scheda, e scrivi il nuovo nome. La pagina del dispositivo ha accanto al nome una matita che fa la stessa cosa. Lascia il nome vuoto per tornare al nome proprio del dispositivo. Il nome è condiviso con il tuo telefono, quindi cambia anche lì.
+Tocca la riga del dispositivo, poi **Rinomina** nella sua scheda, e scrivi il nuovo nome. La pagina del dispositivo ha **Rinomina** nel suo menu a tre puntini, che fa la stessa cosa. Lascia il nome vuoto per tornare al nome proprio del dispositivo. Il nome è condiviso con il tuo telefono, quindi cambia anche lì.
 
 ### Aggiungere e rimuovere dispositivi {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Se le letture di una vasca si fermano mentre un'altra vasca sullo stesso schermo
 
 1. Apri **Impostazioni → [quella vasca] → Cora Max principale**. Controlla che sia assegnato un dispositivo e che sia online.
 2. Se un altro Cora Max di questa vasca mostra **Cora principale offline** nella sua barra in alto, il principale ha perso la connessione. Cosa significa l'etichetta di stato è spiegato in [La schermata principale di Cora Max](/help/max-tour#what-the-status-pill-means).
-3. **Impostazioni → Impostazioni Cora Max → RETE E AGGIORNAMENTI → Polling dispositivi** mostra ogni quanto questo Cora Max legge i tuoi dispositivi. Qui puoi solo vederlo. Si imposta da Cora Mobile.
-4. Controlla la sezione **Stato** di **Impostazioni → Impostazioni Cora Max**. Mostra per ogni vasca lo stato del polling, l'ora dell'ultima lettura e l'ultima scrittura nel cloud, senza cambiare niente.
+3. **Impostazioni → Questo schermo → Wi-Fi e aggiornamenti → Polling dispositivi** mostra ogni quanto questo Cora Max legge i tuoi dispositivi. Qui puoi solo vederlo. Si imposta da Cora Mobile.
+4. Controlla **Impostazioni → Questo schermo → Stato**. Mostra per ogni vasca lo stato del polling, l'ora dell'ultima lettura e l'ultima scrittura nel cloud, senza cambiare niente.
 
 Se non basta, dai un'occhiata a [Risoluzione dei problemi](/help/troubleshooting).
 
@@ -136,4 +136,4 @@ Queste impostazioni riguardano solo **quel singolo schermo**, come se le avessi 
 
 In **Vasche**, ogni vasca che questo Cora Max mostra ha una scheda con **Layout dashboard**, **Modifica vasca** e il suo dispositivo di polling. **Aggiungi vasca** e l'icona di rimozione cambiano quali vasche mostra, e queste modifiche valgono per tutto l'account. Puoi farle solo dal telefono. I passaggi sono in [Configurare Cora Max](/help/max-setup#changing-which-tanks-it-shows). Quale dispositivo è il Cora Max principale di una vasca si può cambiare sia dal telefono sia da Cora Max.
 
-In **Ripristino**, **Ripristina display** riporta lo schermo alla sua schermata di associazione. Resta sul tuo Wi-Fi, quindi puoi associarlo di nuovo via Bluetooth, e i dati della vasca vengono conservati. **Rimuovi dispositivo** lo toglie dal tuo account. Le letture della vasca vengono conservate, e puoi associarlo di nuovo più avanti.
+In **Ripristino**, **Ripristina display** riporta lo schermo alla sua schermata di associazione. Resta sul tuo Wi-Fi, quindi puoi associarlo di nuovo via Bluetooth, e i dati della vasca vengono conservati. **Rimuovi dispositivo**, nel menu a tre puntini della pagina, lo toglie dal tuo account. Le letture della vasca vengono conservate, e puoi associarlo di nuovo più avanti.

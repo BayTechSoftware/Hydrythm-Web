@@ -2,7 +2,7 @@
 title: Dziennik
 description: Zapisuj albo dyktuj, co robisz przy akwarium, zapisuj karmienie i pytaj Corę o wpis, żeby później zobaczyć, co było przyczyną czego.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 27
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 W dzienniku zapisujesz, co robisz przy akwarium: podmiany wody, nową obsadę, zmiany w dozowaniu, prace przy sprzęcie i wszystko nietypowe. Gdy parametr się zmieni, a Ty nie wiesz dlaczego, dziennik pokazuje, co zmieniło się w okolicach tej daty.
 
-Dotknij **Dziennik** w rzędzie przycisków pod panelem, żeby otworzyć **Dziennik akwarium**. Znajdziesz go też w Ustawieniach → Twoje akwarium → **Dziennik**.
+Na pulpicie dotknij **Dziennik** w **Więcej dla tego akwarium**, żeby otworzyć **Dziennik akwarium**.
 
 ![Dziennik akwarium w Cora Mobile](img/mobile-journal.webp "Najnowsze wpisy na górze, z chipami kategorii do filtrowania.")
 
@@ -51,9 +51,9 @@ Niektóre wpisy powstają same. Wykonanie zadania [konserwacyjnego](/help/mobile
 
 Powiedz Corze raz, jak zwykle karmisz, a potem zapisuj tylko wyjątki.
 
-Żeby ustawić plan, otwórz **Edytuj akwarium** (ołówek na górze panelu) i dotknij **Plan karmienia**. Karta na panelu, **Jak zwykle karmisz?**, prowadzi tam przyciskiem **Ustaw plan karmienia**, dopóki tego nie zrobisz. Dla każdego pokarmu podaj pokarm, **Ilość**, **Jednostkę** (kostka, szczypta, g, ml, kropla, miarka albo płat) i **Razy dziennie**. Dotknij **Dodaj pokarm**, żeby dodać kolejny. Włącz **Używam automatycznego karmnika**, jeśli karmi za Ciebie karmnik. Jego karmienia liczą się wtedy jako część planu. W **Waga porcji (opcjonalnie)** możesz podać, ile waży jedna kostka albo szczypta, żeby Cora mogła porównywać karmienia w czasie w gramach.
+Żeby ustawić plan, otwórz **Edytuj akwarium** (dotknij nazwy akwarium na panelu) i dotknij **Plan karmienia**. Karta na panelu, **Jak zwykle karmisz?**, prowadzi tam przyciskiem **Ustaw plan karmienia**, dopóki tego nie zrobisz. Dla każdego pokarmu podaj pokarm, **Ilość**, **Jednostkę** (kostka, szczypta, g, ml, kropla, miarka albo płat) i **Razy dziennie**. Dotknij **Dodaj pokarm**, żeby dodać kolejny. Włącz **Używam automatycznego karmnika**, jeśli karmi za Ciebie karmnik. Jego karmienia liczą się wtedy jako część planu. W **Waga porcji (opcjonalnie)** możesz podać, ile waży jedna kostka albo szczypta, żeby Cora mogła porównywać karmienia w czasie w gramach.
 
-Gdy dzień odbiega od planu, dotknij **Karmienie** w rzędzie przycisków pod widżetami albo ikony karmienia na górze dziennika. Arkusz **Zapisz wyjątek w karmieniu** ma trzy opcje: **Dodatkowe karmienie**, **Pominięte karmienie** i **Zmieniono pokarm lub ilość**. Możesz dodać **Ilość (opcjonalnie)**. Każda z nich to zwykły wpis w dzienniku, z którego korzysta Reef Buddy, więc stabilne akwarium nie dostanie winy za przekąskę, którą mu podano.
+Gdy dzień odbiega od planu, dotknij **Dziennik karmienia** w **Więcej dla tego akwarium → Opieka** albo ikony karmienia na górze dziennika. Możesz też dotknąć **Karmienie** pod nazwą akwarium, a potem **Dziennik karmienia**. Arkusz **Dziennik karmienia** ma trzy opcje: **Dodatkowe karmienie**, **Pominięte karmienie** i **Zmieniono pokarm lub ilość**. Możesz dodać **Ilość (opcjonalnie)**. Każda z nich to zwykły wpis w dzienniku, z którego korzysta Reef Buddy, więc stabilne akwarium nie dostanie winy za przekąskę, którą mu podano.
 
 Inne sposoby zapisania karmienia:
 
@@ -74,7 +74,7 @@ Każde akwarium ma własny dziennik, z najnowszymi wpisami na górze i zdjęciam
 
 Żeby zawęzić długi dziennik, dotknij chipa kategorii na górze: **Obserwacja**, **Niepokój**, **Sytuacja awaryjna**, **Zmiana** albo **Kamień milowy**.
 
-Ikona **Historia akwarium** na górze otwiera historię akwarium, w której wpisy z dziennika są obok konserwacji, obsady, testów wody i alertów. Zobacz [Aktywność i oś czasu](/help/mobile-activity#tank-timeline).
+Ikona **Historia akwarium** na górze otwiera historię akwarium, w której wpisy z dziennika są obok konserwacji, obsady, testów wody i alertów. Zobacz [Dziennik aktywności i oś czasu](/help/mobile-activity#tank-timeline).
 
 Cora Assistant też czyta dziennik. Na pytania w rodzaju *„kiedy była ostatnia podmiana wody?”* odpowiada na podstawie Twoich wpisów i odczytów.
 

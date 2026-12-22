@@ -2,7 +2,7 @@
 title: Konfiguracja Cora Mobile
 description: Zainstaluj Cora Mobile, załóż konto, dodaj pierwsze akwarium i krok po kroku zobacz pierwsze odczyty na ekranie.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -88,13 +88,13 @@ Przy pierwszym otwarciu panelu dzieją się dwie rzeczy.
 
 ## Podłącz sprzęt {#connect-your-equipment}
 
-Przejdź do zakładki **Urządzenia**, dotknij **Dodaj urządzenie** i wybierz markę. Cora współpracuje ze sprzętem, który już masz. [Podłączanie sprzętu](/help/mobile-connections) wymienia, co jest obsługiwane i czego potrzebuje każde urządzenie.
+Przejdź do zakładki **Urządzenia**, dotknij **+** (**Dodaj urządzenie**) i wybierz markę. Cora współpracuje ze sprzętem, który już masz. [Podłączanie sprzętu](/help/mobile-connections) wymienia, co jest obsługiwane i czego potrzebuje każde urządzenie.
 
 Możesz to pominąć i wrócić później. Akwarium działa dobrze bez urządzeń. Wtedy po prostu zapisujesz odczyty ręcznie.
 
 ## Zapisz pierwsze odczyty {#log-your-first-readings}
 
-Niektóre parametry pochodzą tylko z testów kropelkowych. Przewiń panel w dół i dotknij **Zapisz parametry** w rzędzie przycisków pod widżetami.
+Niektóre parametry pochodzą tylko z testów kropelkowych. Na panelu dotknij **Zapisz test** pod nazwą akwarium.
 
 ![Formularz Zapisz parametry w Cora Mobile](img/mobile-logparams.webp "Wybierz datę i godzinę, a potem wpisz wyniki testów w grupach Podstawowe, Pierwiastki i Biogeny.")
 
@@ -102,7 +102,7 @@ Cora zapisuje każdy odczyt z jego źródłem i czasem. Dzięki temu może Ci po
 
 ### Karta pierwszego testu {#the-first-test-card}
 
-Akwarium bez odczytów i bez podłączonego sprzętu pokazuje pod widżetami, tuż nad **Zapisz parametry**, kartę **Zapisz pierwszy test wody**. Jeden odczyt wystarczy, żeby zaczęły działać Reef Buddy, alerty i spostrzeżenia. Dotknij karty i wybierz jedną z opcji.
+Akwarium bez odczytów i bez podłączonego sprzętu pokazuje pod czterema przyciskami na panelu kartę **Zapisz pierwszy test wody**. Jeden odczyt wystarczy, żeby zaczęły działać Reef Buddy, alerty i spostrzeżenia. Dotknij karty i wybierz jedną z opcji.
 
 
 - **Zapisz wyniki testów teraz** otwiera formularz **Zapisz parametry**.
@@ -116,6 +116,6 @@ Jeśli akwarium nadal nie ma odczytów trzy dni po utworzeniu, Cora wysyła jedn
 
 ## Jak wygląda gotowa konfiguracja {#what-good-looks-like}
 
-Wszystko jest gotowe, gdy Panel pokazuje na górze nazwę akwarium i kilka widżetów z liczbami. Karta **Reef Buddy** pojawi się, gdy w nocy powstanie pierwsze podsumowanie.
+Wszystko jest gotowe, gdy Panel pokazuje na górze nazwę akwarium i kilka widżetów z liczbami. Linijka **Reef Buddy** pojawi się w sekcji **Dziś**, gdy w nocy powstanie pierwsze podsumowanie.
 
 Dalej zajrzyj do [Jak poruszać się po Cora Mobile](/help/mobile-tour). Żeby dodać drugie akwarium, zobacz [Zarządzanie akwariami](/help/mobile-tanks).

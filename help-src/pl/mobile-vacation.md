@@ -2,14 +2,14 @@
 title: Wyjazd: plan dla opiekuna akwarium
 description: Włącz tryb wakacyjny, przygotuj listę zadań dla opiekuna akwarium i udostępnij ją jako stronę tylko do odczytu z bieżącymi odczytami, którą otworzy bez konta.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 Tryb wakacyjny pomaga komuś innemu zająć się akwarium pod Twoją nieobecność. Wybierasz daty i zadania, a Cora tworzy stronę internetową, którą wyślesz opiekunowi.
 
-Przejdź do Ustawienia → Twoje akwarium → **Tryb wakacyjny**. Jeśli masz więcej niż jedno akwarium, wybierz je na górze. Każde akwarium ma własny plan.
+Przejdź do Ustawienia → Twoje akwarium → **Tryb wakacyjny**, w części **Udostępnianie**. Jeśli masz więcej niż jedno akwarium, wybierz je na górze. Każde akwarium ma własny plan.
 
 ![Tryb wakacyjny w Cora Mobile](img/mobile-vacation.webp "Akwarium, przypomnienie, że alerty nadal trafiają do Ciebie, daty wyjazdu, a pod nimi lista zadań dla opiekuna.")
 
@@ -38,7 +38,7 @@ Link działa do daty powrotu plus 2 dni. **Nowy link** tworzy świeży link, a s
 
 ## W czasie wyjazdu {#while-away}
 
-Wszystko inne działa jak zwykle, w tym odczyty, alerty, Reef Buddy, dozowanie i automatyzacje. Tryb wakacyjny niczego nie wstrzymuje. Gdy jest włączony, na górze Ustawień widać *Tryb wakacyjny jest włączony*. Dotknij tego, żeby przejrzeć plan albo go zakończyć.
+Wszystko inne działa jak zwykle, w tym odczyty, alerty, Reef Buddy, dozowanie i automatyzacje. Tryb wakacyjny niczego nie wstrzymuje. Gdy jest włączony, wiersz akwarium w Ustawieniach pokazuje **Urlop włączony**. Otwórz akwarium i dotknij **Tryb wakacyjny**, żeby przejrzeć plan albo go zakończyć.
 
 :::warning Alerty nadal trafiają do Ciebie
 Strona opiekuna pokazuje aktywne alerty, ale opiekun nigdy nie dostaje powiadomień. Alerty parametrów nadal trafiają na Twój telefon. Bądź pod telefonem i wpisz swój numer w planie. Przed wyjazdem sprawdź [ustawienia powiadomień](/help/mobile-notifications).

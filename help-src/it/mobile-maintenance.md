@@ -2,7 +2,7 @@
 title: Manutenzione
 description: Aggiungi lavori ricorrenti come pulire lo schiumatoio o cambiare le calze filtranti, ricevi un promemoria quando scadono e segnali come fatti o rinviali.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Manutenzione tiene i lavori che la tua vasca richiede a intervalli regolari, con un promemoria per ognuno.
 
-Tocca **Manutenzione** nella fila di pulsanti sotto la dashboard. La trovi anche in Impostazioni → la tua vasca → **Manutenzione**.
+Tocca **Manutenzione** nei pulsanti in alto sulla dashboard. La trovi anche sotto **Altro per questa vasca**.
 
 ![L'elenco della manutenzione](img/mobile-maintenance.webp "Conformità, numero di attività in ritardo e ogni attività con l'ultimo completamento e la prossima scadenza.")
 

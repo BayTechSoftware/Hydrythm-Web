@@ -2,7 +2,7 @@
 title: Das Tagebuch
 description: Aufschreiben oder diktieren, was du an deinem Becken gemacht hast, Fütterungen eintragen und Cora zu einem Eintrag fragen, damit du später siehst, was wozu geführt hat.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 27
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Im Tagebuch schreibst du auf, was du am Becken gemacht hast: Wasserwechsel, neuer Besatz, geänderte Dosierungen, Arbeiten an der Technik und alles Ungewöhnliche. Bewegt sich ein Wasserwert und du weißt nicht, warum, zeigt das Tagebuch, was sich rund um dieses Datum geändert hat.
 
-Tippe in der Reihe von Tasten unter dem Dashboard auf **Tagebuch**, um das **Becken-Tagebuch** zu öffnen. Du findest es auch unter Einstellungen → dein Becken → **Tagebuch**.
+Tippe auf dem Dashboard unter **Mehr für dieses Becken** auf **Tagebuch**, um das **Becken-Tagebuch** zu öffnen.
 
 ![Das Becken-Tagebuch in Cora Mobile](img/mobile-journal.webp "Einträge, die neuesten zuerst, mit Kategorie-Chips zum Filtern.")
 
@@ -51,9 +51,9 @@ Manche Einträge werden für dich geschrieben. Eine [Wartungsaufgabe](/help/mobi
 
 Sag Cora einmal, wie du normalerweise fütterst, und trag dann nur die Ausnahmen ein.
 
-Um deine Routine festzulegen, öffne **Becken bearbeiten** (der Stift oben auf dem Dashboard) und tippe auf **Fütterungsroutine**. Eine Karte auf dem Dashboard, **Wie fütterst du normalerweise?**, bringt dich mit **Routine einrichten** dorthin, bis du es erledigt hast. Gib für jedes Futter das Futter, eine **Menge**, eine **Einheit** (Würfel, Prise, g, ml, Tropfen, Messlöffel oder Blatt) und **Mal pro Tag** an. Tippe auf **Futter hinzufügen** für mehr. Schalte **Ich nutze einen Futterautomaten** ein, wenn einer für dich füttert, dann zählen seine Fütterungen zum Plan. Unter **Portionsgewichte (optional)** kannst du angeben, was ein Würfel oder eine Prise wiegt, damit Cora Fütterungen über die Zeit in Gramm vergleichen kann.
+Um deine Routine festzulegen, öffne **Becken bearbeiten** (tippe auf dem Dashboard auf den Beckennamen) und tippe auf **Fütterungsroutine**. Eine Karte auf dem Dashboard, **Wie fütterst du normalerweise?**, bringt dich mit **Routine einrichten** dorthin, bis du es erledigt hast. Gib für jedes Futter das Futter, eine **Menge**, eine **Einheit** (Würfel, Prise, g, ml, Tropfen, Messlöffel oder Blatt) und **Mal pro Tag** an. Tippe auf **Futter hinzufügen** für mehr. Schalte **Ich nutze einen Futterautomaten** ein, wenn einer für dich füttert, dann zählen seine Fütterungen zum Plan. Unter **Portionsgewichte (optional)** kannst du angeben, was ein Würfel oder eine Prise wiegt, damit Cora Fütterungen über die Zeit in Gramm vergleichen kann.
 
-Weicht ein Tag vom Plan ab, tippe in der Reihe von Tasten unter den Widgets auf **Fütterung** oder auf das Fütterungssymbol oben im Tagebuch. Das Fenster **Fütterungs-Ausnahme erfassen** hat drei Möglichkeiten: **Extra gefüttert**, **Fütterung ausgelassen** und **Futter oder Menge geändert**. Du kannst eine **Menge (optional)** hinzufügen. Jede ist ein normaler Tagebucheintrag, und Reef Buddy nutzt sie, damit ein stabiles Becken nicht für einen Snack verantwortlich gemacht wird, den du ihm gegeben hast.
+Weicht ein Tag vom Plan ab, tippe unter **Mehr für dieses Becken → Pflege** auf **Fütterungsprotokoll** oder auf das Fütterungssymbol oben im Tagebuch. Du kannst auch unter dem Beckennamen auf **Füttern** und dann auf **Fütterungsprotokoll** tippen. Das Fenster **Fütterungsprotokoll** hat drei Möglichkeiten: **Extra gefüttert**, **Fütterung ausgelassen** und **Futter oder Menge geändert**. Du kannst eine **Menge (optional)** hinzufügen. Jede ist ein normaler Tagebucheintrag, und Reef Buddy nutzt sie, damit ein stabiles Becken nicht für einen Snack verantwortlich gemacht wird, den du ihm gegeben hast.
 
 Andere Wege, wie eine Fütterung eingetragen wird:
 
@@ -74,7 +74,7 @@ Jedes Becken hat sein eigenes Tagebuch, die neuesten zuerst, mit Fotos im Text.
 
 Um ein langes Tagebuch einzugrenzen, tippe oben auf einen Kategorie-Chip: **Beobachtung**, **Bedenken**, **Notfall**, **Änderung** oder **Meilenstein**.
 
-Das Symbol **Beckenzeitleiste** oben öffnet die Geschichte des Beckens, wo Tagebucheinträge neben Wartung, Besatz, Wassertests und Warnungen stehen. Siehe [Aktivität und Zeitleiste](/help/mobile-activity#tank-timeline).
+Das Symbol **Beckenzeitleiste** oben öffnet die Geschichte des Beckens, wo Tagebucheinträge neben Wartung, Besatz, Wassertests und Warnungen stehen. Siehe [Aktivitätsprotokoll und Zeitleiste](/help/mobile-activity#tank-timeline).
 
 Cora Assistant liest das Tagebuch auch. Fragen wie *"Wann habe ich zuletzt Wasser gewechselt?"* beantwortet Cora aus deinen Einträgen und deinen Messwerten.
 

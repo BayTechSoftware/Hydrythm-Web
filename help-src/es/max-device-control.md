@@ -2,7 +2,7 @@
 title: Controlar equipos desde Cora Max
 description: Las páginas de dispositivo en Cora Max para Neptune Apex, Trident y DŌS, Red Sea ReefBeat, Jecod y AquaWiz, marca a marca.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ Esta página explica qué puedes ver y hacer en la página de cada dispositivo e
 ![La página de un Apex en Cora Max con sus botones de alimentación y sus tomas](img/max-device-control.webp "Feed A a D y Cancelar, y después las tomas, organizadas para una pantalla de pared.")
 
 :::warning Estos controles actúan sobre equipos en funcionamiento
-No hay vista previa ni deshacer. Una orden sale en cuanto tocas, pero enviarla no significa que esté hecha. Vuelve como **Confirmado**, **Sin confirmar**, **Rechazado** o **Sin cambios**, y puedes ver cuál en [Actividad](/help/max-activity).
+No hay vista previa ni deshacer. Una orden sale en cuanto tocas, pero enviarla no significa que esté hecha. Vuelve como **Confirmado**, **Sin confirmar**, **Rechazado** o **Sin cambios**, y puedes ver cuál en el [Registro de actividad](/help/max-activity).
 :::
 
 Los equipos se añaden en Cora Max (**Añadir dispositivo** en **Ajustes → Dispositivos**) o en tu teléfono. Moverlos a otro acuario y quitarlos se hace en tu teléfono. Cora Max los muestra en cuanto tu cuenta los tiene. Consulta [Añadir y quitar dispositivos](/help/max-devices#adding-and-removing-devices) y [Conectar tus equipos](/help/mobile-connections).
@@ -29,7 +29,11 @@ Los equipos se añaden en Cora Max (**Añadir dispositivo** en **Ajustes → Dis
 | **Jecod** | El modo y la intensidad de la bomba, y su programa diario |
 | **AquaWiz** | Sus lecturas y la bomba, **Leer ahora** y el interruptor **Leer también su pH** |
 
-La mayoría de las páginas de dispositivo tienen un lápiz para cambiar el nombre del dispositivo. El nombre nuevo también aparece en tu teléfono. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices).
+La mayoría de las páginas de dispositivo tienen arriba a la derecha un menú de tres puntos con **Renombrar**, **Alertas**, **Ajustes**, **Mover a otro acuario** y **Quitar**, y muestran solo lo que admite el dispositivo. La página del Apex no tiene ninguno. En las luces, elige una luz o un grupo antes de **Renombrar**. El nombre nuevo también aparece en tu teléfono. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices).
+
+## Cuando no hay internet {#internet-down}
+
+Este Cora Max conmuta algunos equipos directamente por tu red doméstica, por ejemplo tus tomas de Neptune Apex en el Cora Max del acuario. Ahí un toque puede seguir funcionando aunque no tengas internet. Las órdenes desde tu teléfono, las escenas, las automatizaciones y las órdenes desde un segundo Cora Max pasan por Cora Cloud, así que necesitan internet.
 
 ## En curso {#running-now}
 
@@ -39,7 +43,7 @@ Mientras algo está en marcha, en la cabecera aparece una píldora **En curso**:
 
 La página del Apex lista tus sondas y tomas, con tus ciclos de alimentación arriba. Cada toma cambia entre **Auto**, **Apagado** y **Encendido**, y las tomas con candado te piden que confirmes. Cómo funcionan los tres estados y el modo alimentación se explica en [Tomas y controles](/help/max-controls).
 
-También puedes llegar a las tomas desde el cajón **Tomas y alimentación** de la parte de abajo del panel. Lista las tomas activadas para este panel (o todas, si no has elegido ninguna).
+También puedes llegar a las tomas desde el cajón **Alimentación y tomas**, que abres deslizando hacia arriba desde la parte de abajo del panel. Lista las tomas activadas para este panel (o todas, si no has elegido ninguna).
 
 Un Apex grande con varios módulos muestra todas sus tomas y sondas. Los cabezales DŌS nunca aparecen en la lista de tomas, así que no puedes encender uno ahí y dejarlo funcionando. Dosifica desde la página del propio cabezal.
 
@@ -49,7 +53,7 @@ Si en la dirección de tu acuario responde otro Neptune Apex, con otro número d
 
 ### Trident {#trident}
 
-La página del Trident muestra el estado de la prueba y los niveles de reactivo y de residuos. Desde aquí puedes empezar una prueba, y fijar una alerta de reposición con **Configuración de alertas**.
+La página del Trident muestra el estado de la prueba y los niveles de reactivo y de residuos. Desde aquí puedes empezar una prueba, y fijar una alerta de reposición con **Alertas** en el menú de tres puntos de la página.
 
 ## Cabezales DŌS {#dos-heads}
 
@@ -57,7 +61,7 @@ Tienes que medir un cabezal DŌS una vez antes de que Cora dosifique con él a m
 
 Después de una dosis manual, un cabezal que tenías en Off en Apex Fusion se queda en Off. Cualquier otro cabezal vuelve a Auto.
 
-Un DŌS no tiene sensor de nivel y sigue dosificando con el recipiente vacío. Fija una alerta de reposición con **Configuración de alertas** en la página del DŌS. Más información en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
+Un DŌS no tiene sensor de nivel y sigue dosificando con el recipiente vacío. Fija una alerta de reposición con **Alertas** en el menú de tres puntos de la página del DŌS. Más información en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
 
 El botón **Consumo** de la parte superior de la página del DŌS abre **Usar la dosificadora para el consumo**, un solo interruptor para todo el DŌS, y el producto **Cuenta como** de cada cabezal, igual que en tu teléfono. Consulta [Consumo](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ Tras una dosis manual, Cora Max detiene el cabezal y comprueba que se haya deten
 
 ### Para qué se usa un cabezal {#what-a-head-is-used-for}
 
-En la hoja de ajustes de un cabezal puedes fijar su tipo de uso en **Usado para**. Las opciones son **Suplemento**, **Cambio de agua: entrada de agua salada nueva**, **Cambio de agua: salida de agua vieja**, **Agua de kalk**, **Reactor de calcio**, **Alimento** o **Relleno**, y **Otro**. El tipo de uso cambia dos cosas.
+En la hoja de ajustes de un cabezal (**Ajustes** en el menú de tres puntos) puedes fijar su tipo de uso en **Usado para**. Las opciones son **Suplemento**, **Cambio de agua: entrada de agua salada nueva**, **Cambio de agua: salida de agua vieja**, **Agua de kalk**, **Reactor de calcio**, **Alimento** o **Reposición**, y **Otro**. El tipo de uso cambia dos cosas.
 
 - El tamaño del recipiente que puede seguir. Todos los tipos de uso pueden seguir un recipiente de hasta 1.000 litros. Por encima del contador propio del Apex de 150 litros, Cora sigue el volumen por su cuenta, y restablece el contador del Apex cada 100 litros.
 - Si puede dar una dosis grande a mano. Los cabezales de Suplemento y Alimento mantienen el tope actual, pequeño y prudente. Todos los demás tipos de uso pueden tener su propio límite de **Dosis manual más grande**, hasta un tope máximo de 10 litros, y su propio **Límite diario para automatizaciones y el asistente**.
@@ -77,7 +81,7 @@ Puedes vincular una pareja de cambio de agua (entrada de agua salada nueva, sali
 
 ## Red Sea ReefBeat {#red-sea}
 
-Cada unidad Red Sea tiene una página adaptada a lo que hace: los cabezales y recipientes de ReefDose, el depósito de ReefATO+, los días de rollo de ReefMat y las velocidades de las bombas ReefRun. Las alertas de suministro de los cabezales ReefDose, el depósito de ReefATO+ y el rollo de ReefMat se fijan con **Configuración de alertas** en la página de la unidad.
+Cada unidad Red Sea tiene una página adaptada a lo que hace: los cabezales y recipientes de ReefDose, el depósito de ReefATO+, los días de rollo de ReefMat y las velocidades de las bombas ReefRun. Las alertas de suministro de los cabezales ReefDose, el depósito de ReefATO+ y el rollo de ReefMat se fijan con **Alertas** en el menú de tres puntos de la página de la unidad. En la página de una ReefDose, el botón **Dosificación** contiene **Cola de dosificación**.
 
 En la página de un ReefDose también puedes fijar aquí **Usar la dosificadora para el consumo** y el producto **Cuenta como** de cada cabezal, igual que en tu teléfono. Cora Max lista los productos integrados; un producto personalizado creado en tu teléfono aparece como **Producto personalizado**. Consulta [Consumo](/help/mobile-dosing#consumption).
 
@@ -162,4 +166,4 @@ Algunas cosas solo funcionan en el Cora Max del acuario.
 
 ## Qué se cambió, y qué lo cambió {#what-was-changed-and-by-what}
 
-Cada acción queda registrada junto con lo que la provocó. Más información en [Actividad en Cora Max](/help/max-activity).
+Cada acción queda registrada junto con lo que la provocó. Más información en [Registro de actividad en Cora Max](/help/max-activity).

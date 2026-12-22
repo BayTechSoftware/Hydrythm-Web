@@ -2,7 +2,7 @@
 title: Alertas en Cora Max
 description: Qué hacer cuando aparece una alerta en Cora Max, cómo posponerla o descartarla, cambiar los umbrales de alerta en la pantalla de pared y configurar el sonido de alerta.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Si Posponer o Descartar muestran un error, inténtalo una vez más. Si sigue fal
 Mientras una alerta está pospuesta o descartada, este Cora Max deja de mostrarla, de hacerla sonar y de decirla en voz alta, y desaparece de la barra superior. Tu teléfono sigue recibiendo sus notificaciones, otras pantallas Cora Max siguen mostrando la alerta, sigue en **Historial de notificaciones** y tus ajustes de alertas no cambian.
 :::
 
+Si tu **Dispositivo que responde** está en línea pero lleva más de 15 minutos sin escuchar "Hey Cora", también recibes una alerta. Mira [Tu dispositivo que responde deja de escuchar](/help/mobile-alerts#not-listening).
+
 ## Alertas en la barra superior
 
 Cada alerta activa también aparece como una pequeña etiqueta en la barra superior, lo bastante grande para verla desde el otro lado de la habitación. Si hay más de las que caben, verás **+2** (o las que sean).
@@ -36,7 +38,7 @@ Cada alerta activa también aparece como una pequeña etiqueta en la barra super
 
 ## La bandeja de notificaciones
 
-**Ajustes → Ajustes de Cora Max → Historial de notificaciones** es la bandeja de toda tu cuenta. Guarda cada resumen, alarma y aviso de la cuenta de tu sistema, incluidos los que no generó esta pantalla y todo lo que se le pasó a tu teléfono. Cuando una lectura sale de rango y vuelve, ves las dos cosas.
+**Ajustes → Alertas y resumen → Historial de notificaciones** es la bandeja de toda tu cuenta. Guarda cada resumen, alarma y aviso de la cuenta de tu sistema, incluidos los que no generó esta pantalla y todo lo que se le pasó a tu teléfono. Cuando una lectura sale de rango y vuelve, ves las dos cosas.
 
 ## Editar umbrales {#editing-thresholds}
 
@@ -54,7 +56,7 @@ La hoja del umbral tiene el mismo interruptor arriba, junto a **Alerta activada*
 
 ## Alertas de dispositivos y suministros {#doser-alerts}
 
-Los equipos con algo que se acaba tienen un botón **Configuración de alertas** en su página de Cora Max. Son el Trident (reactivos y residuos), los cabezales DŌS, las Red Sea ReefDose, ReefATO+ y ReefMat. Elige el nivel del que quieres enterarte, y recibes una notificación cuando se pasa. En un cabezal DŌS, **Alertas de dosis omitida** también te avisa cuando el cabezal se salta sus dosis programadas.
+Los equipos con algo que se acaba tienen **Alertas** en el menú de tres puntos arriba a la derecha de su página en Cora Max. Son el Trident (reactivos y residuos), los cabezales DŌS, las Red Sea ReefDose, ReefATO+ y ReefMat. Elige el nivel del que quieres enterarte, y recibes una notificación cuando se pasa. En un cabezal DŌS, **Alertas de dosis omitida** también te avisa cuando el cabezal se salta sus dosis programadas.
 
 Lo que significa cada alerta de dosificadora está en [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
 
@@ -63,11 +65,11 @@ Si Cora Max no puede confirmar que un cabezal DŌS se detuvo después de una dos
 
 ## Sonido de alerta, alertas habladas y encender la pantalla
 
-Estos ajustes son solo de esta pantalla. Están en **Ajustes → Ajustes de Cora Max**.
+Estos ajustes son solo de esta pantalla. Están en **Ajustes → Esta pantalla**.
 
-- **Sonido de alerta** (en **SONIDO Y VOZ**) reproduce un tono cuando llega una alerta nueva. Su control deslizante fija el volumen.
-- **Alertas habladas** (en **SONIDO Y VOZ**) hace que Cora diga la alerta en voz alta.
-- **Encender pantalla con alarma** (en **PANTALLA**) ilumina una pantalla atenuada cuando llega una alerta. Las alertas críticas siempre la encienden.
+- **Sonido de alerta** (en la pestaña **Sonido y voz**) reproduce un tono cuando llega una alerta nueva. Su control deslizante fija el volumen.
+- **Alertas habladas** (en la pestaña **Sonido y voz**) hace que Cora diga la alerta en voz alta.
+- **Encender pantalla con alarma** (en la pestaña **Pantalla**) ilumina una pantalla atenuada cuando llega una alerta. Las alertas críticas siempre la encienden.
 
 Para que un Cora Max deje de mostrar alertas en su pantalla, abre Cora Mobile, ve a **Dispositivos →** tu Cora Max y desactiva **Alertas**. El historial de notificaciones y las notificaciones de tu teléfono no cambian.
 

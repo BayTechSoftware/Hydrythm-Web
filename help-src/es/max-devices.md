@@ -2,7 +2,7 @@
 title: Dispositivos y estado de los dispositivos
 description: Lee la página Dispositivos, de la línea de estado y los filtros a las secciones y filas, renombra un dispositivo, añade equipos y arregla un acuario sin lecturas.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Si la lista dice **Todavía cargando algunos dispositivos: esta lista puede esta
 
 ### Cambiar el nombre de un dispositivo {#renaming-a-device}
 
-Toca la fila del dispositivo, luego **Renombrar** en su hoja, y escribe el nombre nuevo. La página del dispositivo tiene junto al nombre un lápiz que hace lo mismo. Deja el nombre vacío para volver al nombre propio del dispositivo. El nombre se comparte con tu teléfono, así que allí también cambia.
+Toca la fila del dispositivo, luego **Renombrar** en su hoja, y escribe el nombre nuevo. La página del dispositivo tiene **Renombrar** en su menú de tres puntos, que hace lo mismo. Deja el nombre vacío para volver al nombre propio del dispositivo. El nombre se comparte con tu teléfono, así que allí también cambia.
 
 ### Añadir y quitar dispositivos {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Si las lecturas de un acuario se detienen mientras otro acuario de la misma pant
 
 1. Abre **Ajustes → [ese acuario] → Cora Max principal**. Comprueba que hay un dispositivo asignado y que está en línea.
 2. Si otro Cora Max de este acuario muestra **Cora principal sin conexión** en su barra superior, el principal ha perdido la conexión. Qué significa la etiqueta de estado se explica en [La pantalla de inicio de Cora Max](/help/max-tour#what-the-status-pill-means).
-3. **Ajustes → Ajustes de Cora Max → RED Y ACTUALIZACIONES → Sondeo de dispositivos** muestra cada cuánto lee este Cora Max tus dispositivos. Aquí solo puedes verlo. Se configura desde Cora Mobile.
-4. Revisa la sección **Estado** de **Ajustes → Ajustes de Cora Max**. Muestra el estado de consulta, la hora de la última consulta y la última escritura en la nube de cada acuario, sin cambiar nada.
+3. **Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Sondeo de dispositivos** muestra cada cuánto lee este Cora Max tus dispositivos. Aquí solo puedes verlo. Se configura desde Cora Mobile.
+4. Revisa **Ajustes → Esta pantalla → Estado**. Muestra el estado de consulta, la hora de la última consulta y la última escritura en la nube de cada acuario, sin cambiar nada.
 
 Si eso no ayuda, echa un vistazo a [Solución de problemas](/help/troubleshooting).
 
@@ -136,4 +136,4 @@ Estos ajustes solo afectan a **esa pantalla**, igual que si los cambiaras en la 
 
 En **Acuarios**, cada acuario que muestra este Cora Max tiene una tarjeta con **Diseño del panel**, **Editar acuario** y su dispositivo de consulta. **Agregar acuario** y el icono de quitar cambian qué acuarios muestra, y esos cambios se aplican a toda la cuenta. Solo puedes hacerlos en tu teléfono. Los pasos están en [Configurar Cora Max](/help/max-setup#changing-which-tanks-it-shows). Qué dispositivo es el Cora Max principal de un acuario se puede cambiar desde tu teléfono o desde Cora Max.
 
-En **Restablecer**, **Restablecer pantalla** devuelve la pantalla a su pantalla de emparejamiento. Se queda en tu Wi-Fi, así que puedes volver a emparejarla por Bluetooth, y los datos de tu acuario se conservan. **Quitar dispositivo** la quita de tu cuenta. Las lecturas de tu acuario se conservan, y puedes volver a emparejarla más adelante.
+En **Restablecer**, **Restablecer pantalla** devuelve la pantalla a su pantalla de emparejamiento. Se queda en tu Wi-Fi, así que puedes volver a emparejarla por Bluetooth, y los datos de tu acuario se conservan. **Quitar dispositivo**, en el menú de tres puntos de la página, la quita de tu cuenta. Las lecturas de tu acuario se conservan, y puedes volver a emparejarla más adelante.

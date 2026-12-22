@@ -2,7 +2,7 @@
 title: Maintenance
 description: Add recurring jobs like cleaning the skimmer or changing filter socks, get reminded when they're due, and mark them done or snooze them.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Maintenance keeps the jobs your tank needs on a regular basis, with a reminder for each one.
 
-Tap **Maintenance** in the row of buttons under the dashboard. It's also in Settings → your tank → **Maintenance**.
+Tap **Maintenance** in the buttons at the top of the dashboard. It's also under **More for this tank**.
 
 ![The maintenance list](img/mobile-maintenance.webp "Compliance, overdue count, and each task with its last completion and next due date.")
 

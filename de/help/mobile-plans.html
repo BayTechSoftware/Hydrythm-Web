@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -191,7 +191,7 @@
 <p>Sprachsitzungen haben ihre eigene Zahl, und jede gesprochene Antwort verbraucht außerdem dein Nachrichtenkontingent. Jeder bezahlte Plan enthält Reef Buddy, ICP-Upload und -Analyse für die Labore, die Cora liest, den Vergleich mit deinem eigenen Verlauf und <strong>Mit KI gestalten</strong> für Dashboards (bis zu 5 erfolgreiche Entwürfe pro Tag für jedes Becken; der Tag beginnt um Mitternacht UTC neu).</p>
 <aside class="cal cal-note"><p class="cal-t">Der Expert-Plan ist nicht der Cora Max-Bildschirm</p><p>Der <strong>Expert-Plan</strong> ist ein Abo. <strong>Cora Max</strong> ist der Bildschirm neben deinem Becken. Für das eine brauchst du das andere nicht.</p></aside>
 <h3 id="which-tanks-get-ai">Welche Becken KI bekommen</h3>
-<p>Reef Buddy und die KI-Überwachung gelten für so viele Becken, wie dein Plan erlaubt, gezählt von oben in <strong>Einstellungen → Becken neu anordnen</strong>. Um ein Becken aufzunehmen, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.</p>
+<p>Reef Buddy und die KI-Überwachung gelten für so viele Becken, wie dein Plan erlaubt, gezählt von oben in <strong>Einstellungen → Becken verwalten → Becken neu anordnen</strong>. Um ein Becken aufzunehmen, schieb es in der Liste nach oben. Entfernte Becken belegen keinen Platz. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.</p>
 <h2 id="subscribing">Ein Abo abschließen oder upgraden</h2>
 <ol><li>Öffne <strong>Einstellungen</strong> und tippe oben auf die Kontokarte. <strong>Konto &amp; Abo</strong> öffnet sich.</li><li>Tippe neben deinem Plan auf <strong>Tarife ansehen</strong> (bei Free oder in der Testphase), <strong>Upgrade</strong> (bei Essential) oder <strong>Auf Expert upgraden</strong> (bei Advanced).</li><li>Wähl <strong>Monatlich</strong> oder <strong>Jährlich</strong>. Der Jahrespreis zeigt, wie viel du sparst.</li><li>Wähl einen Plan und tippe auf <strong>Abonnieren</strong>.</li><li>Bestätige beim App Store oder bei Google Play. Dein neuer Plan wird freigeschaltet, sobald der Store ihn bestätigt.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Die Planauswahl in Cora Mobile, mit Monatlich und Jährlich"><img src="/help/img/mobile-paywall.webp" alt="Die Planauswahl in Cora Mobile, mit Monatlich und Jährlich" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Wähl Monatlich oder Jährlich, dann einen Plan, dann Abonnieren.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>Ist er immer noch nicht da, tippe auf <strong>Käufe wiederherstellen</strong>. Sagen die Einstellungen <em>Dein Tarif konnte nicht überprüft werden</em>, prüf deine Verbindung und tippe auf <strong>Erneut versuchen</strong>. Dein Zugang ändert sich nicht, während Cora prüft. Hilft nichts davon, schreib eine E-Mail mit dem Kaufdatum an <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong>.</p>
 <p>Deine Daten bleiben deine, egal welchen Plan du hast. Mehr dazu unter <a href="/de/help/mobile-data-export">Daten exportieren und Konto löschen</a>. Um ein Abrechnungsproblem aus Cora Mobile heraus zu melden, siehe <a href="/de/help/mobile-support">Ein Problem melden</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-multi-device"><span>Zurück</span><b>Mehr als ein Cora-Gerät</b></a><a class="pn-n" href="/de/help/mobile-data-export"><span>Weiter</span><b>Daten exportieren und Konto löschen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-10-18.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

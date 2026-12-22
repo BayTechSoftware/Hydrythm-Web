@@ -2,14 +2,14 @@
 title: Dein Beckenprofil
 description: Volumen, Typ, Besatz, Beleuchtung, Dosierung und Ausrüstung deines Beckens eintragen oder ändern, die Cora nutzt, um Messwerte zu beurteilen und Dosierungen zu berechnen.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 Das Beckenprofil beschreibt dein System. Cora nutzt es, um Messwerte zu beurteilen, Dosierungen zu berechnen und zu entscheiden, was gerade für dein Becken normal ist.
 
-Um es zu öffnen, tippe auf den **Stift rechts in der Beckenkopfzeile** oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Becken bearbeiten**. Ein Tippen auf den Beckennamen in der Kopfzeile ist ein schnelles Umbenennen. Das Profil öffnet es nicht.
+Um es zu öffnen, tippe auf dem Dashboard auf den Beckennamen und wähl **Becken bearbeiten**, oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Becken bearbeiten**. **Umbenennen** im selben Beckenmenü ändert nur den Namen.
 
 ## Geführte Einrichtung {#guided-setup}
 
@@ -62,12 +62,12 @@ Fügst du unter **Temperaturregelung**, **Strömung & Filterung** oder **Beleuch
 ![Die untere Hälfte eines Beckenprofils in Cora Mobile](img/mobile-tank-profile-devices.webp "Wasserwert-Quellen und Schädlinge & Behandlung, dann ganz unten Becken entfernen.")
 
 :::note Geräte gehören in den Tab Geräte
-Deinen Apex, deine Red Sea-Geräte und jedes andere Gerät fügst du im Tab **Geräte** hinzu, weist sie dort zu und entfernst sie dort, nicht im Profil. Siehe [Geräte hinzufügen, bearbeiten und entfernen](/help/mobile-devices). Die Seite des Beckens unter **Einstellungen** zeigt eine Liste **Geräte an diesem Becken** nur zum Lesen, wenn du nur prüfen willst, was zugewiesen ist.
+Deinen Apex, deine Red Sea-Geräte und jedes andere Gerät fügst du im Tab **Geräte** hinzu, weist sie dort zu und entfernst sie dort, nicht im Profil. Siehe [Geräte hinzufügen, bearbeiten und entfernen](/help/mobile-devices). Die Seite des Beckens unter **Einstellungen** hat eine Zeile **Geräte**. Sie zeigt, wie viele Geräte zugewiesen sind, und öffnet die Liste, wenn du nur nachsehen willst.
 :::
 
 ## Einheiten {#units}
 
-Jedes Becken hat seine eigenen Anzeigeeinheiten. Tippe in der Beckenkopfzeile auf das Linealsymbol oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Einheiten**. Du kannst festlegen, wie dieses Becken Salinität, Temperatur, Alkalinität, Volumen, Phosphat und Nitrat zeigt. Das Volumen kann in Litern, US-Gallonen oder UK-Gallonen sein.
+Jedes Becken hat seine eigenen Anzeigeeinheiten. Tippe auf dem Dashboard unter **Mehr für dieses Becken → Becken** auf **Einheiten** oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Einheiten**. Du kannst festlegen, wie dieses Becken Salinität, Temperatur, Alkalinität, Volumen, Phosphat und Nitrat zeigt. Das Volumen kann in Litern, US-Gallonen oder UK-Gallonen sein.
 
 Die Einheiten gelten für dieses Becken auf jedem Handy und jedem Cora Max, das es öffnet. Deine Messwerte werden nicht verändert, nur wie sie angezeigt werden. Anzeigen, Kacheln, Verlauf, Berichte und was Cora Assistant sagt, folgen alle der Wahl. Auf Cora Max öffne das Beckenmenü und tippe auf **Einheiten**.
 

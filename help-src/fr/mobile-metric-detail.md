@@ -2,14 +2,14 @@
 title: Examiner un paramètre
 description: Touchez un widget pour voir tout l’historique d’un paramètre, comparer des sources et des paramètres, exclure une mesure erronée et noter l’entretien d’une sonde.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Un widget vous montre un chiffre. Touchez-le pour voir l’histoire derrière ce chiffre.
 
-Il y a deux façons d’y accéder. Touchez un widget sur le tableau de bord, ou touchez **Historique des paramètres** dans la rangée de boutons sous les widgets et choisissez un paramètre. **Historique des paramètres** liste tous les paramètres qui ont des données, même ceux qui n’ont pas de widget sur le tableau de bord.
+Il y a deux façons d’y accéder. Touchez un widget sur le tableau de bord, ou touchez **Historique** sous **Plus pour cet aquarium → Historique** et choisissez un paramètre. **Historique** liste tous les paramètres qui ont des données, même ceux qui n’ont pas de widget sur le tableau de bord.
 
 ## Ce que vous obtenez {#what-you-get}
 
@@ -81,7 +81,7 @@ Touchez **Enregistrer l’entretien de la sonde** (l’icône de capteur dans la
 
 ## Noter une mesure à la main {#logging-a-reading-by-hand}
 
-Vous notez les mesures depuis le tableau de bord, pas depuis cet écran. Touchez **Enregistrer les paramètres** sous les widgets et saisissez ce qu’indique votre kit de test. La liste est groupée, et le groupe **Oligoéléments** couvre l’iode, le fer et le cuivre en µg/L, et le potassium en mg/L. Les mesures notées à la main comptent autant que les autres. Elles ont leur propre source et leur propre heure, s’affichent sur le graphique et alimentent Reef Buddy. C’est aussi à elles que Cora compare votre équipement. Si vous voulez qu’un résultat de kit de test s’affiche comme un paramètre à part, distinct de celui d’une sonde, choisissez-le dans **Tests et résultats de laboratoire** de l’[Association des paramètres](/help/mobile-probes#tests-and-lab-results).
+Vous notez les mesures depuis le tableau de bord, pas depuis cet écran. Touchez **Noter un test**, sous le nom de l’aquarium, et saisissez ce qu’indique votre kit de test. La liste est groupée, et le groupe **Oligoéléments** couvre l’iode, le fer et le cuivre en µg/L, et le potassium en mg/L. Les mesures notées à la main comptent autant que les autres. Elles ont leur propre source et leur propre heure, s’affichent sur le graphique et alimentent Reef Buddy. C’est aussi à elles que Cora compare votre équipement. Si vous voulez qu’un résultat de kit de test s’affiche comme un paramètre à part, distinct de celui d’une sonde, choisissez-le dans **Tests et résultats de laboratoire** de l’[Association des paramètres](/help/mobile-probes#tests-and-lab-results).
 
 :::note Cora revérifie les saisies qui semblent bizarres
 Si une valeur est loin de là où se trouvait l’aquarium, Cora vous demande de la confirmer avant de l’enregistrer. Cela attrape une virgule mal placée, ou une mesure saisie sous le mauvais paramètre. Une fois confirmée, la mesure est enregistrée comme d’habitude.

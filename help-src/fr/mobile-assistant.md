@@ -2,7 +2,7 @@
 title: Interroger Cora
 description: Utilisez Cora Assistant à l’écrit ou à la voix, ce qu’il voit, ce qu’il peut faire pour vous, l’interrupteur de partage de données et la mémoire.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 33
 group: Intelligence
 twin: max-voice
@@ -87,7 +87,7 @@ Les boutons n’apparaissent que s’il y a un écran ou une page à ouvrir.
 
 La première fois que vous ouvrez le tableau de bord, Cora demande **Activer les conseils récifaux personnalisés ?** **Activer** active le partage de données. **Pas maintenant** le laisse désactivé. Si vous utilisez la configuration guidée, sa dernière page pose la même question.
 
-Vous pouvez le changer à tout moment dans **Paramètres → Cora Assistant**, qui a deux interrupteurs distincts.
+Il y a deux interrupteurs distincts. Le premier est dans **Paramètres → Cora Assistant**. Le second est dans **Paramètres → Partage des données**.
 
 - **Autoriser Cora Assistant à utiliser les données d’aquarium enregistrées** doit être activé pour que Cora Assistant vous réponde. S’il est désactivé, Cora affiche à nouveau son écran de consentement avant votre prochain message ou votre prochaine conversation vocale. L’écran liste ce qu’utilise Cora Assistant, et **Où vont vos données** nomme le fournisseur d’IA qui rédige les réponses. **Accepter et continuer** réactive l’interrupteur et continue. **Pas maintenant** n’envoie rien et garde ce que vous avez tapé.
 - **Contribuer des données d’aquarium anonymisées** est expliqué dans [Exporter vos données et supprimer votre compte](/help/mobile-data-export#contributing-anonymised-data).
@@ -125,7 +125,7 @@ Cora indique l’âge des mesures qu’il utilise. Si votre dernière mesure d�
 
 ## Mémoire
 
-![Paramètres, Cora Assistant dans Cora Mobile](img/mobile-assistant-settings.webp "Les deux interrupteurs de données, la mémoire IA, l’appareil répondant et le partage de l’analyse de Cora avec les laboratoires.")
+![Paramètres, Cora Assistant dans Cora Mobile](img/mobile-assistant-settings.webp "Les réglages de Cora Assistant.")
 
 Cora retient des choses sur votre aquarium d’une conversation à l’autre. Par exemple, que vous dosez en deux parties, que votre bac à boutures partage une décantation, ou que vous essayez de faire remonter les nutriments. Vous n’avez pas à expliquer votre système à chaque fois.
 

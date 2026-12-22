@@ -2,7 +2,7 @@
 title: Logowanie i odzyskiwanie konta
 description: Nie możesz się zalogować? Zresetuj zapomniane hasło, zweryfikuj albo popraw adres e-mail, zmień swoje imię i wyloguj się z Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ Laboratoria i wyniki ICP wysyłane e-mailem znajdują Twoje konto po adresie e-m
 
 ## Wylogowanie {#signing-out}
 
-**Ustawienia → Twoje konto → Wyloguj się** wylogowuje to urządzenie. Nic nie zostaje usunięte, a po ponownym zalogowaniu Twoje akwaria, odczyty i urządzenia będą na miejscu. [Twoje dane](/help/mobile-data-export) wyjaśniają, czym wylogowanie różni się od usunięcia konta.
+**Ustawienia → karta konta → Wyloguj się** wylogowuje to urządzenie. Nic nie zostaje usunięte, a po ponownym zalogowaniu Twoje akwaria, odczyty i urządzenia będą na miejscu. [Twoje dane](/help/mobile-data-export) wyjaśniają, czym wylogowanie różni się od usunięcia konta.

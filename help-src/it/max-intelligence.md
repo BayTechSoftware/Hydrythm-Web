@@ -2,7 +2,7 @@
 title: Reef Buddy e report
 description: Il briefing mattutino di Reef Buddy su Cora Max, il riscontro sulle osservazioni, la cura delle sonde, i risultati ICP, i report di salute e i grafici dello storico.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Ogni giorno al tuo **Orario del riepilogo**, appena il briefing di oggi è pront
 
 Per rileggerlo, tocca l'icona di **Reef Buddy** nella barra in alto. Un puntino sull'icona vuol dire che non hai ancora aperto il briefing di oggi. La schermata completa di Reef Buddy è nel menu della vasca. Sulla sovrapposizione, **Vedi tutti i dettagli** apre la pagina Reef Buddy completa.
 
-Imposta l'orario e l'interruttore della lettura ad alta voce in **Impostazioni → Impostazioni Cora Max → REEF BUDDY**. L'**Orario del riepilogo** è lo stesso su ogni dispositivo del tuo account.
+Si impostano in due punti. L'interruttore della lettura ad alta voce, **Riepilogo Reef Buddy**, è in **Impostazioni → Questo schermo → Audio e voce**. L'**Orario del riepilogo** è in **Impostazioni → Avvisi e briefing** ed è lo stesso su ogni dispositivo del tuo account.
 
 ## Reef Buddy
 

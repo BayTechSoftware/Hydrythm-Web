@@ -2,7 +2,7 @@
 title: Konserwacja
 description: Dodawaj powtarzalne prace, np. czyszczenie odpieniacza albo wymianę skarpet filtracyjnych, dostawaj przypomnienia i oznaczaj zadania jako wykonane albo je odkładaj.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Konserwacja przechowuje prace, których akwarium regularnie wymaga, z przypomnieniem dla każdej z nich.
 
-Dotknij **Konserwacja** w rzędzie przycisków pod panelem. Znajdziesz ją też w Ustawieniach → Twoje akwarium → **Konserwacja**.
+Dotknij **Konserwacja** w przyciskach na górze pulpitu. Znajdziesz ją też w **Więcej dla tego akwarium**.
 
 ![Lista konserwacji](img/mobile-maintenance.webp "Zgodność, liczba zaległych zadań i każde zadanie z ostatnim wykonaniem i kolejnym terminem.")
 

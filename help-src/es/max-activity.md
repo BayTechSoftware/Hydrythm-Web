@@ -1,32 +1,38 @@
 ---
-title: Actividad en Cora Max
+title: Registro de actividad en Cora Max
 description: Comprueba en Cora Max si una orden llegó de verdad a tu equipo, quién o qué la pidió y por qué se rechazó.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 12
 group: Records
 twin: mobile-activity
 ---
 
-Actividad es el registro de cada intento de cambiar algo en tu equipo y de lo que pasó con él. Es el mismo registro que muestra tu teléfono. Mira aquí primero cuando algo que pediste no parece haber pasado.
+El Registro de actividad es el registro de los intentos de cambiar algo en tu equipo, como conmutar tomas, dosis, ajustes de bombas y luces, horarios y planes de dosificación, y de lo que pasó con cada uno. Es el mismo registro que muestra tu teléfono. Mira aquí primero cuando algo que pediste no parece haber pasado.
 
-Ábrelo desde el **menú del acuario** (toca el nombre del acuario en la barra superior) o desde **Ajustes → [tu acuario] → Actividad**.
+Ábrelo desde el **menú del acuario** (toca el nombre del acuario en la barra superior) o desde **Ajustes → [tu acuario] → Registro de actividad**. El mosaico **Registro de actividad** de la pantalla de ajustes muestra el mismo registro de todos los acuarios, con un filtro para **Todo**, **Casa** y cada acuario.
 
 ![El registro de actividad en Cora Max](img/max-activity.webp "La leyenda de arriba explica cada resultado.")
 
 ## Qué indica cada entrada {#what-each-entry-tells-you}
 
-Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, y la hora. También te dice dos cosas más.
+Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, y la hora. Si hay un valor, un cabezal o un puerto, la fila lo muestra. También te dice dos cosas más.
 
 
 Para ver qué hizo una escena o una automatización, toca **Casa** (o **Todo**).
 
 **Acuario, Casa o Todo.** Arriba hay tres etiquetas: el nombre de tu acuario, **Casa** y **Todo**. **Casa** lista las acciones que no pertenecen a ningún acuario. Una escena o automatización que no toca ningún acuario, o toca más de uno, archiva aquí su fila **Escena** (*Escena ejecutada*). **Todo** muestra el acuario y Casa juntos, lo más reciente primero.
 
-**Quién lo pidió.** Por ejemplo **Tocado en este Cora**, **Voz en este Cora**, **App de Cora**, **Voz en la app de Cora**, **Regla de automatización** o **Enviado desde la nube**.
+**Quién lo pidió.** Por ejemplo **Tocado en este Cora**, **Voz en este Cora**, **App de Cora**, **Voz en la app de Cora**, **Regla de automatización**, **Enviado desde Cora Cloud** o **Cambiado en el dispositivo**.
 
 
 **Por dónde fue.** **LAN** significa que fue por tu propia red. **VÍA LA NUBE** significa que pasó por Cora Cloud. Si tienes más de un Cora Max, la entrada también dice cuál la ejecutó.
+
+## Cambios hechos fuera de Cora {#outside-changes}
+
+Una toma de Neptune Apex o una bomba ReefRun de Red Sea que se conmuta en el propio dispositivo o en la app de su fabricante aparece como **Cambiado en el dispositivo**. Una toma del Apex cuenta cuando se pone a mano en encendido o apagado. Lo que hace el programa del Apex en Auto no se registra.
+
+Solo se registran el encendido y el apagado, no las velocidades ni los modos. Cora ve el cambio en su siguiente lectura, así que la hora de la fila puede llegar unos minutos tarde. Las bombas Jecod también se registran. Se leen con menos frecuencia, cada 30 minutos si no lo cambias, así que su fila puede llegar con ese retraso. No se registra nada si el cambio se hizo mientras Cora no estaba leyendo el dispositivo, por ejemplo mientras este Cora Max estaba apagado. Cuando Cora no puede saber quién lo conmutó, no pone la fila.
 
 ## Los cuatro resultados
 
@@ -55,4 +61,4 @@ Si aun así no te cuadra, consulta [Saber por qué ha cambiado algo](/help/troub
 
 ## Con el diario al lado
 
-Actividad muestra lo que hizo el sistema. El [diario](/help/max-records#journal) muestra lo que hiciste tú a mano. Entre los dos se explican la mayoría de las sorpresas.
+El Registro de actividad muestra lo que hizo el sistema. El [diario](/help/max-records#journal) muestra lo que hiciste tú a mano. Entre los dos se explican la mayoría de las sorpresas.

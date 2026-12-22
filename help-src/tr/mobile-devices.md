@@ -81,12 +81,12 @@ Bir cihazın sayfası, onu akvaryumun Cora Max'i üzerinden uzaktan kontrol edip
 
 ## Ekipman ekleme {#adding-equipment}
 
-1. **Cihazlar** sekmesinde **Cihaz Ekle**'ye dokunun.
+1. **Cihazlar** sekmesinde üstteki **+** (**Cihaz ekle**) düğmesine dokunun. Henüz listede bir şey yoksa sayfada ayrıca bir **Cihaz ekle** düğmesi bulunur.
 2. Cora'nın kendi cihazları için **Cora ürünleri**'ni, geri kalanı için **Diğer markalar**'ı seçin: **Neptune Apex**, **Red Sea**, **Jecod** ya da **AquaWiz**.
 3. Markanın adımlarını izleyin. Markaya göre bu bir ağ taraması, bir IP adresi, bir giriş ya da bir cihaz anahtarıdır. Her markanın adımları [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 4. Ait olduğu akvaryumu seçin.
 
-![Cihaz Ekle'deki marka listesi](img/mobile-add-device-brands.webp "Eklediğiniz cihazın markasını seçin.")
+![Cihaz ekle'deki marka listesi](img/mobile-add-device-brands.webp "Eklediğiniz cihazın markasını seçin.")
 
 
 
@@ -107,18 +107,18 @@ Cora akvaryumun birincil Cora Max'ini, seçilmemişse en çok yeri olan Cora Max
 
 ## Cora Max eşleştirme {#pairing-a-cora-max}
 
-![Cora Mobile'da cihaz arayan Cora'nızı Ekleyin ekranı](img/mobile-add-device.webp "Cihaz Ekle, ardından Cora. Cora Mobile Wi-Fi'nizde ve Bluetooth üzerinden arar, altta IP Adresini Elle Girin bulunur.")
+![Cora Mobile'da cihaz arayan Cora'nızı Ekleyin ekranı](img/mobile-add-device.webp "Cihaz ekle, ardından Cora. Cora Mobile Wi-Fi'nizde ve Bluetooth üzerinden arar, altta IP Adresini Elle Girin bulunur.")
 
 Yeni bir Cora Max'i **Cora** ile eşleştirirsiniz. Wi-Fi'nizde zaten bulunan üniteleri ya da yakındakileri Bluetooth üzerinden bulur. Sizinkini bulamazsa aynı ekrandaki **IP Adresini Elle Girin**'i kullanın. Adım adım anlatım [Cora Max'i kurma](/help/max-setup) sayfasında.
 
 ## Bir cihazın sayfası {#a-devices-page}
 
-Sayfasını açmak için listedeki herhangi bir cihaza dokunun. Önce kontrolleri, ardından her markada aynı çalışan bölümler gelir.
+Sayfasını açmak için listedeki herhangi bir cihaza dokunun. Kontrolleri sayfanın üzerindedir. Sağ üstteki üç nokta menüsünde **Yeniden adlandır**, **Uyarılar**, **Ayarlar** ve **Cihazı kaldır** bulunur; yalnızca cihazın desteklediği seçenekler gösterilir.
 
 - **Durum**, durumunu, **Model** ve **Yazılım** bilgilerini ve cihaz normal çalışmıyorsa Cora'nın ondan en son ne zaman haber aldığını (**Son görülme**) gösterir. Seri numarası ve diğer tanımlayıcılar (cihaz kimliği, donanım kimliği, MAC adresi) **Ayrıntıları göster**'e dokunana kadar gizlidir. Tekrar kapatmak için **Ayrıntıları gizle**'ye dokunun.
-- **Akvaryumlar** cihazın hangi akvaryuma (ya da akvaryumlara) atandığını ya da **Akvaryum atanmadı** bilgisini gösterir. Yeniden atamak için **Değiştir**'e dokunun.
-- **Bağlantı**, IP adresini, giriş bilgisini ya da cihaz anahtarını düzenlediğiniz yerdir.
-- En altta **Cihazı kaldır**.
+- Menüdeki **Ayarlar** altında bulunan **Akvaryumlar**, cihazın hangi akvaryuma (ya da akvaryumlara) atandığını ya da **Akvaryum atanmadı** bilgisini gösterir. Yeniden atamak için **Değiştir**'e dokunun.
+- Yine **Ayarlar** altındaki **Bağlantı**, IP adresini, giriş bilgisini ya da cihaz anahtarını düzenlediğiniz yerdir.
+- **Cihazı kaldır** menüdedir.
 
 Cora Max ve Neptune Apex birden fazla akvaryuma hizmet edebilir, bu yüzden akvaryum seçicileri bir onay listesidir. Cora Max en fazla dört akvaryuma atanabilir. [Birden fazla Cora cihazı](/help/mobile-multi-device) sayfasına bakın. Diğer her şey aynı anda tek bir akvaryuma hizmet eder. Farklı birini seçmek cihazı oraya taşır ve eskisinden çıkarır.
 
@@ -130,7 +130,7 @@ Her markanın kontrollerinin ne yaptığı [Ekipmanınızı kontrol etme](/help/
 
 ## Adını değiştirme {#renaming}
 
-Cihazı açın ve adının yanındaki kaleme dokunun. Gündelik hayatta ona ne diyorsanız onu kullanın, "Ana pompa", "Sol gyre" ya da "Sump ısıtıcısı" gibi. Ad widget'larda, uyarılarda ve Cora'ya sorduğunuz her şeyde görünür.
+Cihazı açın ve üç nokta menüsünde **Yeniden adlandır**'a dokunun. Gündelik hayatta ona ne diyorsanız onu kullanın, "Ana pompa", "Sol gyre" ya da "Sump ısıtıcısı" gibi. Ad widget'larda, uyarılarda ve Cora'ya sorduğunuz her şeyde görünür.
 
 Adlar en fazla 40 karakter olabilir. Cihazın kendi adına dönmek için adı boş bırakın. Aynı türden iki cihazın adı yoksa Cora onları adın arkasındaki kısa bir kodla ayırt eder. Cora seri numarasını hiçbir zaman ad olarak kullanmaz. Parametre Eşlemesi ya da Cora Max pano düzenleyicisi gibi bir cihazın listelendiği her yerde cihaz, ona verdiğiniz adla görünür; seri numarası ya da kimliği yalnızca sayfasındaki **Ayrıntıları göster**'in arkasındadır.
 
@@ -162,7 +162,7 @@ Bir cihaz bildirmeyi bıraktığında Cora sizi uyarabilir. Süreler [Uyarılar 
 
 ## Bir cihazı kaldırma {#removing-a-device}
 
-Cihazı açın ve **Cihazı kaldır**'a dokunun ya da Cihazlar sekmesinde satırını sola kaydırın. Cora onaylamanızı ister: *"{name} Cora'dan kaldırılacak. Cihazın kendisi sıfırlanmaz veya değiştirilmez."*
+Cihazı açın ve üç nokta menüsünde **Cihazı kaldır**'a dokunun ya da Cihazlar sekmesinde satırını sola kaydırın. Cora onaylamanızı ister: *"{name} Cora'dan kaldırılacak. Cihazın kendisi sıfırlanmaz veya değiştirilmez."*
 
 **Ölçümleriniz korunur.** Bir cihazı kaldırmak Cora'nın ondan yeni veri toplamasını durdurur. Daha önce topladığı geçmiş akvaryumda kalır ve onu kullanan her widget geçmiş ölçümlerini tutar.
 

@@ -75,6 +75,8 @@ Yapmak istediğiniz işi seçin. Her bağlantı o işin adımlarını açar. Bir
 - ["Hâlâ dozluyor olabilir" uyarısını temizleme](/help/troubleshooting#head-may-still-be-dosing)
 - [Bir pompayı birkaç dakikalığına kapatma](/help/mobile-assistant#what-cora-can-change)
 - [Otomasyon oluşturma](/help/mobile-automation)
+- [Bir priz açıldığında veya kapandığında bir şey çalıştırma](/help/mobile-automation#triggers)
+- [Cora dışında neyin açılıp kapatıldığını görme](/help/mobile-activity#outside-changes)
 - [Cora Max'im çevrimdışı olduğunda haber alma](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Kayıtlar

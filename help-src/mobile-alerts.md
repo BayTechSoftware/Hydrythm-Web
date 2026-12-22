@@ -2,7 +2,7 @@
 title: Alerts and thresholds
 description: Set the healthy range for each reading, choose how often an alert can notify you, and find out why a device "stopped reporting".
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 You get an alert when a reading leaves the range you set for it. This page covers setting those ranges, what happens when an alert fires, and how long Cora waits before it says a device has stopped reporting.
 
-To open the **Alert Center**, tap **Alerts** in the row of buttons under the dashboard. It's also in Settings → your tank → **Alert thresholds**.
+To open the **Alert thresholds** page, tap **Alert thresholds** on the dashboard, under **More for this tank → Records**. The alert ranges are also in Settings → your tank → **Alert thresholds**.
 
-![The Active tab of the Alert Center in Cora Mobile](img/mobile-alerts.webp "Active alerts, each with its severity, what triggered it and when, plus View rule and Explain this alert.")
+![The Active tab of the Alert thresholds page in Cora Mobile](img/mobile-alerts.webp "Active alerts, each with its severity, what triggered it and when, plus View rule and Explain this alert.")
 
-## The Alert Center {#alert-center}
+## The Alert thresholds page {#alert-center}
 
 It has two tabs. **Active** lists the alerts that are up right now, with a count badge. **Rules** holds the rules that raise them.
 
@@ -92,10 +92,14 @@ An AquaWiz KH Controller raises the same kind of alert, for every AquaWiz and wi
 - its dosing pump reports a fault;
 - its pH probe has failed, or is near the end of its life.
 
-When the alkalinity supplement runs low, the alert uses the warning level you set on the controller. You can still change it in the Alert Center. A water box level that stays low or high for over an hour also raises an alert, but that needs the hourly reading from Cora Max (see [Cora Max device pages](/help/max-device-control#aquawiz-hourly)): AquaWiz's 12-hourly cloud reading doesn't carry it.
+When the alkalinity supplement runs low, the alert uses the warning level you set on the controller. You can still change it on the **Alert thresholds** page. A water box level that stays low or high for over an hour also raises an alert, but that needs the hourly reading from Cora Max (see [Cora Max device pages](/help/max-device-control#aquawiz-hourly)): AquaWiz's 12-hourly cloud reading doesn't carry it.
 
 If Cora Max can't confirm that a DŌS head stopped after a manual dose, you get a critical notification once, *"[Head]: may still be dosing"*. A red banner on that head's page, on your phone and on Cora Max, tells you to open Apex Fusion and set the head back to Auto, and Cora keeps trying to stop it. Once you've checked the head in Apex Fusion, tap **I checked the head in Fusion** on the banner and confirm. On your phone the request goes through the tank's Cora Max, and the phone says *"Asked Cora Max to clear the warning. It goes away here once Cora Max has done it."*
 
+
+## Your answering device stops listening {#not-listening}
+
+One Cora Max in your home, the **Answering device**, listens for "Hey Cora". If it's online but hasn't been listening for over 15 minutes, you get *"[Name]: not listening for "Hey Cora""*. Restart that Cora Max, or choose another one in **Settings → Cora Assistant**. When it listens again, you get *"[Name]: listening again"*. You don't get this alert if the **Wake word** switch is off. It falls under **Equipment Faults** in **Settings → Notifications**. An offline Cora Max has its own alert.
 
 ## A device has stopped reporting {#stopped-reporting}
 

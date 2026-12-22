@@ -2,7 +2,7 @@
 title: Deine Becken verwalten
 description: Ein weiteres Becken hinzufügen, zwischen Becken wechseln, ihre Reihenfolge ändern, Reef Buddy je Becken festlegen und ein Becken entfernen oder wiederherstellen.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -39,19 +39,19 @@ Auf Cora Max zeigt der Riffraum alle Becken nebeneinander. Siehe [Der Riffraum](
 
 ## Die Reihenfolge ändern {#changing-the-order}
 
-Geh zu **Einstellungen**, tippe auf **Becken neu anordnen** und zieh die Becken in die gewünschte Reihenfolge. Du kannst ein Becken auch an seinem Griff in der Liste auf dem Einstellungsbildschirm ziehen. **Becken neu anordnen** funktioniert erst, wenn du mindestens zwei Becken hast.
+Geh zu **Einstellungen**, tippe auf **Becken verwalten**, dann auf **Becken neu anordnen** und zieh die Becken in die gewünschte Reihenfolge. **Becken neu anordnen** funktioniert erst, wenn du mindestens zwei Becken hast.
 
 In dieser Reihenfolge wischst du auch durch das Dashboard.
 
 ### Die Reihenfolge entscheidet, welche Becken Reef Buddy bekommen {#reef-buddy-and-tank-order}
 
-Dein Abo deckt eine feste Zahl von Becken für das tägliche Briefing von Reef Buddy ab. Cora gibt es den ersten Becken in deiner Reihenfolge unter **Becken neu anordnen**. Bei Essential und während der 30-tägigen Testphase ist das nur dein erstes Becken. Advanced deckt 5 Becken ab und Expert 20. Mehr dazu unter [Pläne und Abos](/help/mobile-plans).
+Dein Abo deckt eine feste Zahl von Becken für das tägliche Briefing von Reef Buddy ab. Cora gibt es den ersten Becken in deiner Reihenfolge unter **Einstellungen → Becken verwalten → Becken neu anordnen**. Bei Essential und während der 30-tägigen Testphase ist das nur dein erstes Becken. Advanced deckt 5 Becken ab und Expert 20. Mehr dazu unter [Pläne und Abos](/help/mobile-plans).
 
 Bekommt ein Becken kein Briefing, schieb es an den Anfang der Liste. Entfernte Becken zählen nicht mit. Ein Becken, das du noch einfährst (Modus „Neues Becken“), ist immer abgedeckt und belegt keinen Platz.
 
 ## Ein Becken entfernen {#removing-a-tank}
 
-1. Öffne das Beckenprofil: Tippe auf den Stift in der Beckenkopfzeile oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Becken bearbeiten**.
+1. Öffne das Beckenprofil: Tippe auf dem Dashboard auf den Beckennamen und wähl **Becken bearbeiten**, oder geh zu **Einstellungen**, tippe auf das Becken und wähl **Becken bearbeiten**.
 2. Scroll ganz nach unten und tippe auf **Becken entfernen**.
 3. Cora fragt **Dieses Becken entfernen?** Tippe auf **Entfernen**.
 
@@ -69,6 +69,6 @@ Wenn du ein Becken entfernst, geht eine anonymisierte Kopie seines Wasserwerte-V
 
 ## Ein entferntes Becken wiederherstellen {#restoring-a-removed-tank}
 
-Geh zu **Einstellungen** und tippe auf **Entfernte Becken**. Die Zeile erscheint nur, wenn du ein entferntes Becken hast. Tippe neben dem Becken auf **Wiederherstellen**. Seine Messwerte, sein Tagebuch und seine Geräte kommen genau so zurück, wie sie waren.
+Geh zu **Einstellungen**, tippe auf **Becken verwalten** und dann auf **Entfernte Becken**. Die Zeile **Entfernte Becken** erscheint nur, wenn du ein entferntes Becken hast. Tippe neben dem Becken auf **Wiederherstellen**. Seine Messwerte, sein Tagebuch und seine Geräte kommen genau so zurück, wie sie waren.
 
 In Cora Mobile kannst du ein einzelnes Becken nicht endgültig löschen. Die Daten eines Beckens löschst du nur, indem du dein Konto löschst. Siehe [Deine Daten](/help/mobile-data-export).

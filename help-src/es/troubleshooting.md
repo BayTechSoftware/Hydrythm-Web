@@ -2,7 +2,7 @@
 title: Solución de problemas
 description: Arregla una lectura desactualizada, un dispositivo que está sin conexión, una orden que no llegó, un Cora Max que no se empareja o una alerta que no desaparece.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 1
 ---
 
@@ -33,7 +33,7 @@ Revisa esto en orden.
 
 Gris significa que Cora no está valorando esa lectura. Hay tres motivos habituales.
 
-1. Su alerta está desactivada. Vuelve a activarla en la pestaña **Reglas** del Centro de alertas.
+1. Su alerta está desactivada. Vuelve a activarla en la pestaña **Reglas** de **Umbrales de alerta**.
 2. No tiene un rango con el que valorarla. Mantén pulsado el widget y fija un rango.
 3. La lectura es demasiado antigua. Mira la antigüedad en el widget, y después anota una lectura nueva o revisa el dispositivo.
 
@@ -70,12 +70,12 @@ Es lo esperado. Los medidores, las tarjetas y el historial se vuelven a dibujar 
 
 Tus lecturas, tu historial y tu diario se guardan aparte del diseño, así que no has perdido nada.
 
-- **En tu teléfono**, el editor no tiene deshacer ni diseños guardados. Abre **Editar panel** y vuelve a colocar los widgets. Más información en [Editar tu panel](/help/mobile-dashboard-editing).
+- **En tu teléfono**, toca **Deshacer** justo después de quitar una tarjeta. El editor del teléfono no tiene diseños guardados, así que más tarde abre **Editar panel** y vuelve a colocar los widgets. Más información en [Editar tu panel](/help/mobile-dashboard-editing).
 - **En Cora Max**, carga un diseño guardado: abre **Diseño del panel**, toca **Mis paneles** y elige uno. Si no has guardado ninguno, vuelve a crear el diseño y toca **Guardar este diseño**, para que la próxima vez sea un solo toque. Más información en [Editar el panel de Cora Max](/help/max-dashboard-editing#saving-layouts).
 
 ### Saber por qué ha cambiado algo {#establishing-why-something-changed}
 
-**Ajustes → Actividad** lista cada cambio de toma, alimentación y dosis, y lo que lo pidió: Cora Mobile, un Cora Max, la voz, el Asistente, una automatización o tu cuenta. Más información en [Actividad y línea de tiempo](/help/mobile-activity).
+El mosaico **Registro de actividad** de **Ajustes** lista cada cambio de toma, alimentación y dosis, y lo que lo pidió: Cora Mobile, un Cora Max, la voz, el Asistente, una automatización o tu cuenta. Más información en [Registro de actividad y línea de tiempo](/help/mobile-activity).
 
 ## Un dispositivo ha dejado de informar o no se puede contactar {#device-not-reporting}
 
@@ -103,7 +103,7 @@ Normalmente es la red.
 2. ¿Está en la misma red en la que lo añadiste?
 3. ¿Ha cambiado algo en tu router (equipo nuevo, nombre de red nuevo, aislamiento de la red de invitados)?
 
-Un equipo de tu red local tiene que ser accesible en esa red. Un equipo que se conecta a través de una cuenta del fabricante no, pero esa cuenta tiene que seguir siendo válida. Si la dirección del dispositivo cambió, ábrelo en la pestaña **Dispositivos** y toca **Editar conexión** en **Conexión**.
+Un equipo de tu red local tiene que ser accesible en esa red. Un equipo que se conecta a través de una cuenta del fabricante no, pero esa cuenta tiene que seguir siendo válida. Cora Max vuelve a encontrar por sí solo la mayoría de los dispositivos locales: cuando uno no responde dos veces seguidas en su dirección guardada, Cora Max lo busca en tu red y guarda su nueva dirección. Si la dirección del dispositivo cambió y aun así no lo encuentra, ábrelo en la pestaña **Dispositivos** , toca **Ajustes** en su menú de tres puntos y después **Editar conexión** en **Conexión**.
 
 ### Un dispositivo dice que se rechazó el inicio de sesión {#a-device-says-the-sign-in-was-refused}
 
@@ -168,12 +168,12 @@ Un Neptune Apex, un Trident o un cabezal DŌS no respondió a una orden o a una 
 
 Cora Max muestra esto cuando no tiene forma de llegar a tu Apex y ningún otro dispositivo del acuario puede enviar la orden por él. El mensaje dice que añadas los datos del Apex en Ajustes, pero ahora se configuran en tu teléfono.
 
-1. En tu teléfono, abre **Dispositivos**, luego tu Apex, y comprueba su dirección y su inicio de sesión en **Conexión**. Corrígelos con **Editar conexión**.
+1. En tu teléfono, abre **Dispositivos**, luego tu Apex, toca **Ajustes** en su menú de tres puntos y comprueba su dirección y su inicio de sesión en **Conexión**. Corrígelos con **Editar conexión**.
 2. O haz que un Cora Max que funcione sea el **Cora Max principal** de este acuario: **Ajustes**, abre el acuario y después **Cora Max principal**.
 
 ### La alimentación no empieza desde el teléfono {#feed-does-not-start}
 
-En tu teléfono, **Alimentar** solo aparece en un acuario con un Neptune Apex, y empieza uno de los ciclos de alimentación programados en el Apex.
+En tu teléfono, **Alimentar** abre el menú Alimentar en todos los acuarios. Los ciclos de alimentación de **A** a **D** solo aparecen en un acuario con un Neptune Apex, y están programados en el Apex.
 
 - *"Ningún Cora de este acuario puede contactar al Apex, y no estás en su red."* Conéctate al Wi-Fi del Apex, o empareja un Cora Max con el acuario.
 - *"El Apex no respondió, pero puede que ya esté alimentando."* Revisa el controlador antes de volver a intentarlo.
@@ -189,6 +189,13 @@ Cora no pudo confirmar que un cabezal DŌS se detuvo después de una dosis manua
 Cuando Cora consigue detener el cabezal, recibes *"[Cabezal]: parada confirmada"*.
 
 
+### Una escena o automatización dice "No se pudo comprobar" un acuario {#could-not-check-a-tank}
+
+Mientras creas una escena o una automatización, Cora lee los dispositivos de todos los acuarios. Si no puede leer uno, dice *No se pudo comprobar <tank>.* y muestra los demás.
+
+1. Toca **Reintentar**.
+2. Si sigue fallando, revisa tu conexión a internet y vuelve a abrir el editor.
+
 ## Cora Max {#cora-max}
 
 ### Mi Cora Max está sin conexión {#my-cora-max-is-offline}
@@ -196,7 +203,7 @@ Cuando Cora consigue detener el cabezal, recibes *"[Cabezal]: parada confirmada"
 En tu teléfono, su fila de la pestaña **Dispositivos** tiene un punto rojo. Mientras está sin conexión, los equipos que lee dejan de actualizarse, puedes recibir alertas de "dejó de informar" de esos equipos, y las órdenes enviadas desde fuera pueden volver como *"No se envió nada"*.
 
 1. Comprueba que Cora Max tiene corriente y que la pantalla está encendida.
-2. En Cora Max, revisa **Ajustes → Ajustes de Cora Max → Wi-Fi**, y que tu router funciona.
+2. En Cora Max, revisa **Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Wi-Fi**, y que tu router funciona.
 3. Si hay otro Cora Max en el acuario, pon **Cora Max principal** en **Cualquiera activo (automático)** para que pueda tomar el relevo. Consulta [Más de un dispositivo Cora](/help/mobile-multi-device#primary-cora-max).
 4. Si no arranca bien, consulta [Actualizaciones y recuperación](/help/max-updates).
 
@@ -218,17 +225,21 @@ Cora Mobile encuentra un Cora Max nuevo por Bluetooth, y después le da tu Wi-Fi
 
 Con cualquier otro mensaje, toca **Reintentar**. Toda la configuración está en [Configurar Cora Max](/help/max-setup).
 
+### Cora Max dice "Conectando" {#cora-max-connecting}
+
+Justo después de arrancar, la etiqueta de estado puede decir **Conectando** hasta 90 segundos. Espera. Si pasa a **Sin conexión**, sigue [Mi Cora Max está sin conexión](#my-cora-max-is-offline).
+
 ### Cora Max muestra datos antiguos {#cora-max-shows-old-data}
 
 Mira la etiqueta de estado de la barra superior. **En línea** y **Nube** están bien los dos. Si tienes más de un Cora Max, el que no está recogiendo los datos muestra **Nube**, y sus lecturas están igual de al día. **Desactualizado** o **Sin conexión** significa que Cora Max ha perdido su fuente y muestra los últimos datos que recibió.
 
-- Revisa el Wi-Fi en **Ajustes → Ajustes de Cora Max → Wi-Fi**.
+- Revisa el Wi-Fi en **Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Wi-Fi**.
 - Comprueba que tu propia red funciona.
 - Si la etiqueta dice **En línea** o **Nube** y los datos siguen siendo antiguos, el problema está antes de Cora Max. Revisa el mismo acuario en tu teléfono.
 
 ### Cora Max muestra "Contraseña de Apex" {#cora-max-shows-apex-password}
 
-Tu Apex rechazó el inicio de sesión que tiene guardado Cora, normalmente porque se cambió la contraseña del Apex. En tu teléfono, abre **Dispositivos**, luego tu Apex, y toca **Editar conexión** en **Conexión** para escribir la nueva.
+Tu Apex rechazó el inicio de sesión que tiene guardado Cora, normalmente porque se cambió la contraseña del Apex. En tu teléfono, abre **Dispositivos**, luego tu Apex, toca **Ajustes** en su menú de tres puntos y después **Editar conexión** en **Conexión** para escribir la nueva.
 
 ### "El Apex rechazó este inicio de sesión" {#the-apex-refused-this-login}
 
@@ -242,10 +253,10 @@ Ves este mensaje cuando tocas **Continuar** al agregar o editar un Neptune Apex.
 
 ### "Aquí responde otro Apex" {#another-unit-answers-here}
 
-Cora Max muestra esta tarjeta en **Ajustes → Ajustes de Cora Max** cuando un Apex distinto responde en la dirección que Cora tiene guardada para el acuario. Su número de serie no es el que Cora conoce. Cora no le envía nada y sigue buscando el tuyo.
+Cora Max muestra esta tarjeta en **Ajustes → Esta pantalla → Estado** cuando un Apex distinto responde en la dirección que Cora tiene guardada para el acuario. Su número de serie no es el que Cora conoce. Cora no le envía nada y sigue buscando el tuyo.
 
 - Si cambiaste o restableciste tu Apex, toca **Este es mi nuevo Apex** y después **Usarlo**. Cora usará el nuevo Apex desde la próxima lectura.
-- Si no es el tuyo, por ejemplo el controlador de un vecino con una dirección parecida, toca **Seguir buscando** y comprueba la dirección del Apex en **Conexión** en el móvil.
+- Si no es el tuyo, por ejemplo el controlador de un vecino con una dirección parecida, toca **Seguir buscando** y comprueba la dirección del Apex en el móvil, en **Conexión** dentro de los **Ajustes** de su menú de tres puntos.
 
 Elige el nuevo solo si de verdad cambiaste o restableciste tu Apex. Si no, podría controlarse por error el controlador de otro acuario.
 
@@ -253,7 +264,7 @@ Elige el nuevo solo si de verdad cambiaste o restableciste tu Apex. Si no, podr�
 
 Cora Cloud se niega a guardar algunos datos de esta pantalla. No pasa nada con tu acuario ni con Cora Max, y no hay que cambiar nada en la pantalla. La solución es una actualización de Cora Cloud.
 
-1. Abre **Ajustes → Ajustes de Cora Max** y baja hasta **ESTADO**. La línea **Guardado en la nube** dice qué datos se están rechazando, por ejemplo las lecturas o las tomas de un dispositivo.
+1. Abre **Ajustes → Esta pantalla → Estado**. La línea **Guardado en la nube** dice qué datos se están rechazando, por ejemplo las lecturas o las tomas de un dispositivo.
 2. [Contacta con soporte](/support.html) y dinos lo que dice esa línea.
 
 Mientras tanto, tus lecturas se siguen mostrando en Cora Max. Simplemente no se guardan en tu cuenta hasta que llegue la solución.
@@ -270,7 +281,7 @@ El Cora Max principal de este acuario está sin conexión. Esta pantalla muestra
 Después de perder la conexión, Cora Max espera un poco más antes de cada reintento para no saturar tu red. La espera llega a más o menos un minuto.
 
 1. Dale más o menos un minuto después de que vuelva tu red.
-2. Si sigue sin conectarse, revisa **Ajustes → Ajustes de Cora Max → Wi-Fi**.
+2. Si sigue sin conectarse, revisa **Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Wi-Fi**.
 
 ### Cora Max dice "El Bluetooth dejó de funcionar" {#bluetooth-stopped-working}
 
@@ -292,7 +303,7 @@ El nombre que pones en tu teléfono es la etiqueta de la cuenta para ese disposi
 
 Los controles de la palabra de activación están con los ajustes de sonido, no con los de Cora Assistant.
 
-1. En Cora Max, ve a **Ajustes → Ajustes de Cora Max** y busca **Palabra de activación** en **SONIDO Y VOZ**.
+1. En Cora Max, ve a **Ajustes → Esta pantalla → Sonido y voz** y busca **Palabra de activación**.
 2. Desactívala. Todavía puedes tocar el icono de **Cora Assistant** para empezar a hablar.
 
 Más información en [Hablar con Cora](/help/max-voice).
@@ -342,7 +353,7 @@ Más información en [Notificaciones](/help/mobile-notifications).
 ### Mi resumen diario ha dejado de llegar {#my-daily-briefing-stopped}
 
 - Tu prueba gratuita ha terminado. Reef Buddy forma parte de los planes de pago. Después de la prueba de 30 días, una cuenta gratuita deja de recibir el resumen diario. Consulta [Planes y suscripciones](/help/mobile-plans).
-- Tu plan no cubre el acuario. Cada plan cubre un número fijo de acuarios, contados en el orden de **Ajustes → Reordenar acuarios**. Sube un acuario para incluirlo.
+- Tu plan no cubre el acuario. Cada plan cubre un número fijo de acuarios, contados en el orden de **Ajustes → Gestionar acuarios → Reordenar acuarios**. Sube un acuario para incluirlo.
 - Hoy no ha cambiado nada. El resumen no dice nada en un día tranquilo.
 
 Más información en [Reef Buddy](/help/mobile-reef-buddy).
@@ -351,7 +362,7 @@ Más información en [Reef Buddy](/help/mobile-reef-buddy).
 
 Un acuario eliminado se conserva por su historial, pero no envía alertas ni recordatorios y sus automatizaciones se detienen. Si aún recibes alguna:
 
-1. Abre **Ajustes → Acuarios eliminados**. Si el acuario no aparece, no se ha eliminado.
+1. Abre **Ajustes → Gestionar acuarios → Acuarios eliminados**. Si el acuario no aparece, no se ha eliminado.
 2. Actualiza Cora Mobile y tu Cora Max a la última versión.
 3. ¿Siguen llegando alertas? Escribe al soporte con el texto de la alerta y la hora a la que llegó. Consulta [Informar de un problema](/help/mobile-support).
 
@@ -371,6 +382,14 @@ No elegiste un acuario antes de preguntar, o está elegido el que no es. Elige e
 ### Cora Max dice "La voz necesita tu autorización" {#voice-needs-your-ok}
 
 La voz en Cora Max usa la misma elección de uso compartido de datos que Cora Assistant en tu teléfono. En Cora Mobile, abre **Ajustes → Cora Assistant** y activa **Permitir que el Cora Assistant use los datos guardados del acuario**, y vuelve a intentarlo. Más información en [Hablar con Cora](/help/max-voice).
+
+### "No escucha Hey Cora" {#not-listening-for-hey-cora}
+
+Tu dispositivo que responde está en línea pero lleva más de 15 minutos sin escuchar.
+
+1. Reinicia ese Cora Max.
+2. O elige otro **Dispositivo que responde** en **Ajustes → Cora Assistant**.
+3. Cuando se recupera, recibes *vuelve a escuchar*.
 
 ## Resultados de laboratorio e informes de salud {#lab-results-and-health-reports}
 

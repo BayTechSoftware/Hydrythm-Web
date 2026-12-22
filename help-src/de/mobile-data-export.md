@@ -2,18 +2,18 @@
 title: Daten exportieren und Konto löschen
 description: Deine Messwerte, dein Tagebuch und deine Warnungen als Tabellendateien exportieren, dich abmelden oder dein Cora-Konto löschen, und was das entfernt.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 Die Aufzeichnungen zu deinen Becken gehören dir. Diese Seite zeigt, wie du sie exportierst und wie du dein Konto löschst, wenn du das willst.
 
-![Meine Daten exportieren und Konto löschen in Cora Mobile](img/mobile-data.webp "Einstellungen, dann dein Konto: Meine Daten exportieren und Konto löschen stehen unter Abmelden.")
+![Meine Daten exportieren und Konto löschen in Cora Mobile](img/mobile-data.webp "Meine Daten exportieren und Konto löschen.")
 
 ## Exportieren {#exporting}
 
-1. Öffne **Einstellungen** und tippe oben auf die Kontokarte. **Konto & Abo** öffnet sich.
+1. Öffne **Einstellungen** und scroll zu **Datenschutz und Daten**.
 2. Tippe auf **Meine Daten exportieren**.
 
 Der Export ist **in jedem Abo kostenlos**, auch im kostenlosen.
@@ -52,7 +52,7 @@ Ein Abo aus dem App Store oder von Google Play gehört dem **Store**. Löschst d
 :::
 
 1. Willst du etwas behalten, [exportiere es](#exporting) zuerst.
-2. Öffne **Einstellungen**, tippe auf die Kontokarte und dann auf **Konto löschen**.
+2. Öffne **Einstellungen**, scroll zu **Datenschutz und Daten** und tippe auf **Konto löschen**.
 3. Lies die Bestätigung. Hast du ein Store-Abo, hat sie eine Taste **Abo verwalten**, damit du zuerst kündigen kannst.
 4. Tippe auf **Löschen**.
 
@@ -62,7 +62,7 @@ Hast du dich vor einer Weile angemeldet, bittet dich Cora vielleicht, zu beweise
 
 ## Anonymisierte Daten beisteuern {#contributing-anonymised-data}
 
-**Einstellungen → Cora Assistant → Anonymisierte Beckendaten beisteuern.**
+**Einstellungen → Datenfreigabe → Anonymisierte Beckendaten beisteuern.**
 
 Solange das eingeschaltet ist, wird der Wasserwert-Verlauf deines Beckens für die Riffforschung aufbewahrt, **ohne Verbindung zu dir**. Das passiert, wenn du ein Becken entfernst und wenn du dein Konto löschst. Schalte es aus, und dieser Verlauf wird mit allem anderen gelöscht.
 

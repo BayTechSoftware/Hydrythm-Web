@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Editar tu panel | Ayuda de Cora</title>
-  <meta name="description" content="Añade, mueve, cambia de tamaño y quita widgets en el panel del teléfono, elige el número de columnas y edita el panel de un Cora Max desde el teléfono.">
+  <meta name="description" content="Añade, mueve y quita widgets, elige estilos de tarjeta y diseños iniciales, ordena las secciones y edita un panel de Cora Max desde el teléfono.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/es/help/mobile-dashboard-editing">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-dashboard-editing">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-dashboard-editing">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Editar tu panel | Ayuda de Cora">
-  <meta property="og:description" content="Añade, mueve, cambia de tamaño y quita widgets en el panel del teléfono, elige el número de columnas y edita el panel de un Cora Max desde el teléfono.">
+  <meta property="og:description" content="Añade, mueve y quita widgets, elige estilos de tarjeta y diseños iniciales, ordena las secciones y edita un panel de Cora Max desde el teléfono.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/es/help/mobile-dashboard-editing">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -173,37 +173,43 @@
       <nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/es/help/">Ayuda</a></li><li><a href="/es/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/es/help/mobile-dashboard">Tu panel</a></li></ol></nav>
       <h1>Editar tu panel</h1>
       <p class="twin">En Cora Max: <a href="/es/help/max-dashboard-editing">Editar el panel de Cora Max</a></p>
-      <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#opening-the-editor">Abrir el editor</a></li><li><a href="#setting-the-column-count">Elegir el número de columnas</a></li><li><a href="#adding-a-widget">Añadir un widget</a></li><li><a href="#arranging-widgets">Ordenar widgets</a></li><li><a href="#widget-settings">Ajustes del widget</a></li><li><a href="#saving">Guardar</a></li><li><a href="#editing-the-cora-max-dashboard">Editar el panel de Cora Max</a></li></ul></nav>
+      <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#opening-the-editor">Abrir el editor</a></li><li><a href="#setting-the-column-count">Elegir el número de columnas</a></li><li><a href="#adding-a-widget">Añadir un widget</a></li><li><a href="#arranging-widgets">Ordenar widgets</a></li><li><a href="#widget-settings">Ajustes del widget</a></li><li><a href="#starter-layouts">Diseños iniciales</a></li><li><a href="#dashboard-sections">Secciones</a></li><li><a href="#saving">Guardar</a></li><li><a href="#editing-the-cora-max-dashboard">Editar el panel de Cora Max</a></li></ul></nav>
 <p>El editor del panel decide qué widgets aparecen en el panel de un acuario y cómo se colocan. Cada acuario tiene su propio diseño, y ese diseño sigue a tu cuenta en cualquier teléfono en el que inicies sesión.</p>
 <h2 id="opening-the-editor">Abrir el editor</h2>
-<p>Baja por el panel y toca <strong>Editar panel</strong>, justo debajo de los widgets. El editor se abre como <strong>Editar panel</strong>, con la indicación <strong>Mantén presionada una tarjeta para moverla. Tócala para configurarla.</strong></p>
-<aside class="cal cal-note"><p class="cal-t">El lápiz de la cabecera del acuario abre otra cosa</p><p>Abre <strong>Editar acuario</strong>, el perfil del acuario con el volumen, la fauna, la dosificación, la iluminación y el flujo. Se explica en <a href="/es/help/mobile-tank-profile">El perfil de tu acuario</a>.</p></aside>
+<p>Toca <strong>Editar panel</strong>, junto al encabezado <strong>Parámetros</strong>. Si has ocultado <strong>Parámetros</strong>, el botón está al final del panel. El editor se abre como <strong>Editar panel</strong>, con la indicación <strong>Mantén presionada una tarjeta para moverla. Tócala para configurarla.</strong></p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La pantalla Editar panel en Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="La pantalla Editar panel en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Las columnas arriba y después cada tarjeta con su nombre y su tipo. Toca una cruz roja para quitarla.</figcaption></figure>
 <h2 id="setting-the-column-count">Elegir el número de columnas</h2>
 <p>Elige <strong>2</strong>, <strong>3</strong> o <strong>4</strong> junto a <strong>COLUMNAS</strong>, arriba del editor. La cuadrícula crece hacia abajo cuando añades widgets, y el panel se desplaza.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Columnas</th><th>Cuándo usarlas</th></tr></thead><tbody><tr><td data-th="Columnas">2</td><td data-th="Cuándo usarlas">Sigues pocos parámetros y quieres tarjetas grandes</td></tr><tr><td data-th="Columnas">3</td><td data-th="Cuándo usarlas">La opción predeterminada. Va bien en la mayoría de acuarios</td></tr><tr><td data-th="Columnas">4</td><td data-th="Cuándo usarlas">Quieres una vista densa o tienes un teléfono grande</td></tr></tbody></table></div>
 <h2 id="adding-a-widget">Añadir un widget</h2>
-<ol><li>Toca <strong>Agregar tarjeta</strong> debajo de la cuadrícula, o toca una celda vacía.</li><li>En <strong>Agregar una tarjeta</strong>, elige de qué tipo es. <strong>Parámetro</strong> incluye un valor, un medidor, un gráfico o un estado de un parámetro. <strong>Toma</strong> controla una toma del Apex. Las demás filas son para equipos, como <strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong> o <strong>Jecod™</strong>. La mayoría solo aparecen cuando el acuario tiene ese equipo. <strong>Luz</strong>, <strong>Bomba de circulación</strong> y <strong>Bomba</strong> enumeran todas las luces, bombas de circulación y bombas del acuario, sea cual sea la marca, y cada una aparece solo cuando el acuario tiene una. <strong>ReefBeat</strong> y <strong>Jecod</strong> conservan el resto de sus dispositivos, como una ReefDose o una bomba dosificadora Jecod.</li><li>Elige el parámetro, la toma o el dispositivo.</li><li>En un parámetro, elige el tipo. La <a href="/es/help/mobile-widgets">Referencia de widgets</a> describe cada uno.</li></ol>
+<ol><li>Toca <strong>Agregar tarjeta</strong> debajo de la cuadrícula, o toca una celda vacía.</li><li>En <strong>Agregar una tarjeta</strong>, elige de qué tipo es. La tabla de abajo los enumera.</li><li>Elige el parámetro, la toma o el dispositivo.</li><li>En un parámetro, elige cómo se ve: <strong>Esencial</strong>, <strong>Rango</strong>, <strong>Tendencia</strong>, <strong>Cambio</strong>, <strong>Detallado</strong>, <strong>Medidor</strong>, <strong>Gráfico</strong> o <strong>Estado</strong>. La <a href="/es/help/mobile-widgets">Referencia de widgets</a> describe cada uno.</li></ol>
+<div class="tw"><table class="stack"><thead><tr><th>En <strong>Agregar una tarjeta</strong></th><th>Lo que obtienes</th></tr></thead><tbody><tr><td data-th="En **Agregar una tarjeta**"><strong>Parámetro</strong></td><td data-th="Lo que obtienes">Un parámetro</td></tr><tr><td data-th="En **Agregar una tarjeta**"><strong>Combinado</strong></td><td data-th="Lo que obtienes">Varias lecturas en una tarjeta</td></tr><tr><td data-th="En **Agregar una tarjeta**"><strong>Dosificación</strong></td><td data-th="Lo que obtienes">Tus cabezales dosificadores en una tarjeta, cuando el acuario tiene alguno</td></tr><tr><td data-th="En **Agregar una tarjeta**"><strong>Toma</strong></td><td data-th="Lo que obtienes">Una toma, por ejemplo una toma del Apex</td></tr><tr><td data-th="En **Agregar una tarjeta**"><strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong>, <strong>Jecod™</strong></td><td data-th="Lo que obtienes">Una tarjeta para ese equipo</td></tr><tr><td data-th="En **Agregar una tarjeta**"><strong>Luz</strong>, <strong>Bomba de circulación</strong>, <strong>Bomba</strong>, <strong>Skimmer</strong>, <strong>Dosificadora</strong></td><td data-th="Lo que obtienes">Todos los dispositivos de ese tipo del acuario, sea cual sea la marca. Una ReefDose o una dosificadora Jecod está en <strong>Dosificadora</strong></td></tr></tbody></table></div>
+<p>La mayoría de las filas de equipos solo aparecen cuando el acuario tiene ese equipo.</p>
 <p>Solo ves los parámetros que tiene el acuario. Un parámetro sin fuente aparece cuando conectas un equipo que lo informa o cuando registras una lectura a mano.</p>
 <p>La cuadrícula admite hasta 20 filas. Cuando está llena, Cora dice <strong>El panel está lleno: quita una tarjeta primero.</strong> Un gráfico necesita dos celdas libres una al lado de la otra.</p>
 <p>Cuando quitas un dispositivo de un acuario, sus mosaicos salen solos del panel, en tu teléfono y en cada Cora Max de ese acuario. Un mosaico cuyo dispositivo ya no está dice <strong>Este dispositivo ya no está en este acuario</strong> y no abre nada.</p>
 <h2 id="arranging-widgets">Ordenar widgets</h2>
-<ul><li>Para mover un widget, mantenlo pulsado y arrástralo. Los demás se recolocan a su alrededor.</li><li>Para quitar un widget, toca la cruz roja de su esquina, o toca el widget y luego <strong>Quitar</strong>.</li><li>Para cambiar los ajustes de un widget, tócalo.</li></ul>
+<ul><li>Para mover un widget, mantenlo pulsado y arrástralo. Los demás se recolocan a su alrededor.</li><li>Para quitar un widget, toca la cruz roja de su esquina, o toca el widget y luego <strong>Quitar</strong>. Toca <strong>Deshacer</strong> en el mensaje para recuperarlo.</li><li>Para cambiar los ajustes de un widget, tócalo.</li></ul>
 <h2 id="widget-settings">Ajustes del widget</h2>
 <p>Toca un widget en el editor para abrir sus ajustes. Según el widget, puedes configurar:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Ajuste</th><th>Se aplica a</th></tr></thead><tbody><tr><td data-th="Ajuste"><strong>Tipo</strong></td><td data-th="Se aplica a">Widgets de parámetro: Valor, Medidor, Gráfico o Estado</td></tr><tr><td data-th="Ajuste"><strong>Parámetro</strong></td><td data-th="Se aplica a">Widgets de parámetro: qué parámetro muestra</td></tr><tr><td data-th="Ajuste">La toma o el dispositivo</td><td data-th="Se aplica a">Tarjetas de toma y de equipo: cuál muestra</td></tr><tr><td data-th="Ajuste"><strong>Mostrar lo restante como</strong></td><td data-th="Se aplica a">Tarjetas de dosificadora: <strong>Días</strong> o <strong>Mililitros (mL)</strong></td></tr><tr><td data-th="Ajuste"><strong>Ancho</strong></td><td data-th="Se aplica a">Todos los widgets: <strong>1×</strong> o <strong>2×</strong>. Un gráfico siempre ocupa al menos 2 de ancho</td></tr><tr><td data-th="Ajuste"><strong>Alto</strong></td><td data-th="Se aplica a">Todos los widgets: <strong>1×</strong> o <strong>2×</strong></td></tr><tr><td data-th="Ajuste"><strong>Rango de tiempo</strong></td><td data-th="Se aplica a">Gráfico: 1h, 6h, 24h, 7d, 30d o 1y</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Ajuste</th><th>Se aplica a</th></tr></thead><tbody><tr><td data-th="Ajuste"><strong>Tipo</strong></td><td data-th="Se aplica a">Widgets de parámetro: uno de los cinco estilos de número, <strong>Medidor</strong>, <strong>Gráfico</strong> o <strong>Estado</strong>. Tarjetas <strong>Combinado</strong>: qué lecturas</td></tr><tr><td data-th="Ajuste"><strong>Calefacción y refrigeración</strong></td><td data-th="Se aplica a">La tarjeta combinada <strong>Temperatura</strong>: qué es cada toma, o <strong>No se muestra</strong></td></tr><tr><td data-th="Ajuste">Cabezales dosificadores</td><td data-th="Se aplica a">La tarjeta <strong>Dosificación</strong>: arrastra para ordenar, desactiva un cabezal para ocultarlo</td></tr><tr><td data-th="Ajuste"><strong>Parámetro</strong></td><td data-th="Se aplica a">Widgets de parámetro: qué parámetro muestra</td></tr><tr><td data-th="Ajuste">La toma o el dispositivo</td><td data-th="Se aplica a">Tarjetas de toma y de equipo: cuál muestra</td></tr><tr><td data-th="Ajuste"><strong>Mostrar lo restante como</strong></td><td data-th="Se aplica a">Tarjetas de dosificadora: <strong>Días</strong> o <strong>Mililitros (mL)</strong></td></tr><tr><td data-th="Ajuste"><strong>Ancho</strong></td><td data-th="Se aplica a"><strong>1×</strong> o <strong>2×</strong>. Las tarjetas <strong>Combinado</strong> y <strong>Dosificación</strong> pueden ser tan anchas como el panel. Las tarjetas de gráfico y combinadas ocupan al menos 2 de ancho</td></tr><tr><td data-th="Ajuste"><strong>Alto</strong></td><td data-th="Se aplica a">Todos los widgets: <strong>1×</strong> o <strong>2×</strong></td></tr><tr><td data-th="Ajuste"><strong>Rango de tiempo</strong></td><td data-th="Se aplica a">Gráfico: 1h, 6h, 24h, 7d, 30d o 1y</td></tr></tbody></table></div>
 <p>Toca <strong>Listo</strong> para conservar los ajustes, o <strong>Quitar</strong> para sacar el widget.</p>
 <p>Un widget no tiene etiqueta, fuente ni rango propios. Su rango de alerta sale de los umbrales de alerta del acuario: mantén pulsado el widget en el panel, o consulta <a href="/es/help/mobile-alerts">Alertas y umbrales</a>. La fuente que sigue un parámetro se elige para cada acuario en <a href="/es/help/mobile-probes">Asignación de parámetros</a>.</p>
+<h2 id="starter-layouts">Diseños iniciales</h2>
+<p>Toca <strong>Diseños iniciales</strong> debajo de la cuadrícula, elige <strong>Resumen</strong>, <strong>Química</strong> o <strong>Mínimo</strong> y toca <strong>Usar este diseño</strong>.</p>
+<p>Sustituye tus tarjetas de lecturas y pone el panel en 2 columnas. Tus tarjetas de dispositivos y tomas se quedan, debajo de las nuevas. No se guarda nada hasta que tocas <strong>Guardar</strong>.</p>
+<h2 id="dashboard-sections">Secciones</h2>
+<p>En <strong>Secciones</strong>, arriba del editor, puedes arrastrar <strong>Hoy</strong>, <strong>Parámetros</strong> y <strong>Más para este acuario</strong> a otro orden y desactivar una parte para ocultarla. <strong>Más para este acuario</strong> se puede mover, pero no desactivar. Es el camino a tu diario, fauna, mantenimiento y más.</p>
 <h2 id="saving">Guardar</h2>
 <p>Toca <strong>Guardar</strong> para conservar el diseño. Para descartar los cambios, toca el icono de cerrar. Si cambiaste algo, Cora pregunta <strong>¿Descartar cambios?</strong> Toca <strong>Descartar</strong>, o <strong>Seguir editando</strong> para volver.</p>
-<p>El editor del teléfono no tiene deshacer ni diseños guardados. Las lecturas, el historial y las entradas del diario se guardan aparte del diseño, así que editar un panel nunca puede borrarlos.</p>
+<p>Un panel necesita al menos una tarjeta para guardarse. El editor del teléfono no tiene diseños guardados. Las lecturas, el historial y las entradas del diario se guardan aparte del diseño, así que editar un panel nunca puede borrarlos.</p>
 <h2 id="editing-the-cora-max-dashboard">Editar el panel de Cora Max</h2>
 <p>El panel de Cora Max se edita aparte, desde <strong>Dispositivos →</strong> tu Cora Max <strong>→ Diseño del panel</strong>, en la tarjeta del acuario. Usa una cuadrícula fija que no se desplaza, y nada llega a Cora Max hasta que tocas <strong>Guardar y publicar</strong>.</p>
 <p>Ese editor tiene tres extras que el panel del teléfono no tiene:</p>
 <ul><li><strong>Mis paneles</strong> guarda hasta 30 diseños en tu cuenta. Cualquier Cora Max de la cuenta puede cargar uno. Las tarjetas que el destino no puede rellenar aparecen en <strong>Se quedan fuera:</strong> antes de cargarlo.</li><li><strong>Plantillas</strong> abre <strong>Plantillas de panel</strong>: <strong>Resumen</strong>, <strong>Equipo</strong> y <strong>Parámetros</strong>. Está disponible en todos los planes y no usa IA.</li><li><strong>Diseñar con IA</strong>, con un plan de pago o durante la prueba gratuita, propone un diseño completo a partir de lo que el acuario informa y tiene vinculado. Puedes hacer 5 diseños por acuario al día.</li></ul>
 <p>Cómo funciona cada uno se explica en <a href="/es/help/max-dashboard-editing">Editar el panel de Cora Max</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-metric-detail"><span>Anterior</span><b>Ver un parámetro a fondo</b></a><a class="pn-n" href="/es/help/mobile-widgets"><span>Siguiente</span><b>Referencia de widgets</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-10-18.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -594,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

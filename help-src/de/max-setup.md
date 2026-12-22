@@ -2,7 +2,7 @@
 title: Cora Max einrichten
 description: Ein neues Cora Max über Bluetooth mit Cora Mobile koppeln, mit dem WLAN verbinden, seine Becken wählen und es später zu einem anderen Becken umziehen.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -52,7 +52,7 @@ Alles Weitere passiert in Cora Mobile. Ein Fenster führt dich durch fünf Schri
 6. **Fertig.** Dein Handy meldet, dass Cora Max eingerichtet ist, und zeigt eine **Wiederherstellungs-PIN**. Tippe auf die Taste, die das Dashboard deines Beckens öffnet, oder auf **Zu Geräte gehen**. Cora Max zeigt **Gekoppelt** und dann **Dashboard wird geöffnet…**.
 
 :::warning Schreib dir die Wiederherstellungs-PIN auf
-Die **Wiederherstellungs-PIN** hat sechs Ziffern und ist der einzige Weg in die Wiederherstellung auf diesem Cora Max. Um sie zu nutzen, halte fünf Finger zehn Sekunden lang auf die obere rechte Ecke des Bildschirms und gib dann die PIN ein. In der Wiederherstellung kannst du das WLAN neu einrichten, neu koppeln, nach einem Update suchen oder einen Werksreset machen. Du findest die PIN auf dem Handy unter **Geräte → dein Cora Max → Wiederherstellungs-PIN** wieder, aber nie auf Cora Max selbst.
+Die **Wiederherstellungs-PIN** hat sechs Ziffern und ist der einzige Weg in die Wiederherstellung auf diesem Cora Max. Cora Max fragt auch vor einem Werksreset oder neuen Koppeln danach. Um sie zu nutzen, halte fünf Finger zehn Sekunden lang auf die obere rechte Ecke des Bildschirms und gib dann die PIN ein. In der Wiederherstellung kannst du das WLAN neu einrichten, neu koppeln, nach einem Update suchen oder einen Werksreset machen. Du findest die PIN auf dem Handy unter **Geräte → dein Cora Max → Wiederherstellungs-PIN** wieder, aber nie auf Cora Max selbst.
 :::
 
 ### Wenn das Koppeln hängen bleibt {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ War dieses Cora Max das festgelegte Primäre Cora Max für das Becken, das du en
 
 ## Updates {#updates}
 
-Cora Max aktualisiert sich selbst. Eine neue Version lädt im Hintergrund und installiert sich nachts. Deine Version steht oben unter **Einstellungen → Cora Max-Einstellungen**. Mehr dazu unter [Updates und Wiederherstellung](/help/max-updates).
+Cora Max aktualisiert sich selbst. Eine neue Version lädt im Hintergrund und installiert sich nachts. Deine Version steht unter **Einstellungen → Dieser Bildschirm → Status**. Mehr dazu unter [Updates und Wiederherstellung](/help/max-updates).
 
 ## In ein anderes WLAN umziehen {#moving-it-to-a-different-network}
 
-Geh zu **Einstellungen → Cora Max-Einstellungen → WLAN**, wähl das neue Netzwerk und gib das Passwort ein. Cora Max bleibt gekoppelt, du musst es also nicht neu einrichten.
+Geh zu **Einstellungen → Dieser Bildschirm → WLAN und Updates → WLAN**, wähl das neue Netzwerk und gib das Passwort ein. Cora Max bleibt gekoppelt, du musst es also nicht neu einrichten.

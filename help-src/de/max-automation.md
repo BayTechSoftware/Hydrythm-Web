@@ -2,7 +2,7 @@
 title: Szenen auf Cora Max
 description: Szenen auf Cora Max anlegen, starten, bearbeiten und löschen, über Einstellungen, Szenen oder eine Szenen-Kachel, mit allen Schrittarten.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 9
 group: Alerts and automation
 twin: mobile-automation
@@ -16,7 +16,7 @@ Eine Szene hat keinen Auslöser: Du startest sie selbst, oder eine Automation st
 
 ## Wo du Szenen findest {#where-to-find-scenes}
 
-**Einstellungen → Szenen** öffnet die Liste aller Szenen für alle deine Becken. Hast du mehr als ein Becken, gibt es für jedes einen Filter-Chip und dazu **Alle Becken**. Direkt darunter liegt **Einstellungen → Automationen**, das ist die Liste der Automationen, nicht der Szenen.
+**Einstellungen → Szenen** öffnet die Liste aller Szenen für alle deine Becken. Hast du mehr als ein Becken, gibt es für jedes einen Filter-Chip und dazu **Alle Becken**. Daneben liegt die Kachel **Automationen**, das ist die Liste der Automationen, nicht der Szenen.
 
 Tippe auf eine Szene, um sie zu bearbeiten, oder auf **Neue Szene**, um eine anzulegen. Hast du mehr als ein Becken und ist kein Filter gewählt, fragt Cora Max **Für welches Becken ist diese Szene?**
 
@@ -27,10 +27,10 @@ Tippe auf eine Szene, um sie zu bearbeiten, oder auf **Neue Szene**, um eine anz
 ![Ein leeres Formular Neue Szene auf Cora Max](img/max-scene-builder.webp "Eine neue Szene: ein Name, Dauerhaft oder Zeitgesteuert, Vor der Ausführung fragen, dann Schritt hinzufügen.")
 
 1. Gib einen **Szenenname** ein.
-2. Tippe auf **Schritt hinzufügen** und wähl, was der Schritt tut. Du siehst nur die Arten von Ausrüstung, die dieses Becken hat:
+2. Tippe auf **Schritt hinzufügen** und wähl, was der Schritt tut. Du siehst die Arten von Ausrüstung, die irgendein Becken auf diesem Cora Max hat. Für einen Geräteschritt wählst du das Gerät aus all diesen Becken, aufgelistet unter dem Namen jedes Beckens, eine Szene kann also mehrere Becken nutzen. Kann ein Becken nicht gelesen werden, sagt Cora Max *<Becken> konnte nicht geprüft werden.* und zeigt **Erneut versuchen**. Diese Arten von Schritten gibt es:
    - **Apex-Gerät steuern**: eine Neptune Apex-Steckdose auf **EIN**, **AUS** oder **AUTO** schalten.
    - **Ein Red-Sea-Gerät steuern**: wähl ein **Red-Sea-Gerät** und eine **Aktion**. Siehe die Liste unten.
-   - **Eine Strömungspumpe steuern**: Strömung, Wellenmodus oder Frequenz einer Jecod-Pumpe einstellen, sie ein- oder ausschalten oder **Für Fütterung pausieren**. Das Cora Max am Becken stellt die Pumpe zurück, wenn die Fütterung endet.
+   - **Eine Jecod-Pumpe oder Strömungspumpe steuern**: Strömung, Wellenmodus oder Frequenz einer Jecod-Pumpe einstellen, sie ein- oder ausschalten oder **Für Fütterung pausieren**. Das Cora Max am Becken stellt die Pumpe zurück, wenn die Fütterung endet. Eine Pumpe, die nur über Bluetooth spricht, lässt sich nicht aus einer Szene oder Automation nutzen.
    - **Einen Apex-Fütterungszyklus starten oder beenden**: wähl den **Zyklus** (Fütterung A, B und so weiter) und **Fütterungszyklus starten** oder **Fütterungszyklus jetzt beenden**. Der Apex führt den Fütterungstimer selbst und macht danach allein weiter.
    - **Einen Trident-Test starten**: Alkalinität, kombiniert oder Nährstoffe. Jeder Lauf verbraucht Reagenz.
    - **Einen DŌS-Kopf dosieren**: wähl den **DŌS-Kopf** und **Was tun**: **Jetzt dosieren** (mit einer Menge), **Zeitplan des Kopfs pausieren**, **Zeitplan des Kopfs fortsetzen** oder **Behältervolumen setzen** (das Volumen jetzt im Behälter und optional seine Größe).
@@ -53,12 +53,29 @@ Tippe auf eine Szene, um sie zu bearbeiten, oder auf **Neue Szene**, um eine anz
 - **ReefMat:** **Rolle weiterspulen**, **automatischer Vorschub**, **nach einem Stau fortsetzen**, **Sensor gereinigt**, **geplanter Vorschub**. Eine Regel setzt die ReefMat höchstens einmal alle 30 Minuten fort.
 - **ReefATO+:** **ATO: manuelle Befüllung starten**, **Befüllung stoppen**, **automatische Befüllung**, **Behältervolumen einstellen**, **Fehler löschen / fortsetzen** und **für eine bestimmte Zeit nachfüllen** (1 bis 60 Sekunden, und Cora Max stoppt die Pumpe, wenn die Zeit um ist).
 
+
 :::note Dosierungen in einer Szene
 Ein Neptune DŌS-Kopf ist ein Szenenschritt: Nimm **Einen DŌS-Kopf dosieren**. Ein Schritt **ReefDose: jetzt dosieren** ist es auch, und er hat sein eigenes **Max. pro Dosis (ml)**. Lass es leer für 10 ml. Eine Dosierung über dieser Obergrenze wird abgelehnt, nie verkleinert.
 
 Jeder Dosierkopf hat außerdem sein eigenes Tageslimit für Szenen, Automationen und Cora Assistant, das beim Ausführen der Szene gilt: **Tageslimit für Automationen und den Assistant** an einem DŌS-Kopf (10 mL am Tag, solange du es nicht in den Einstellungen des Kopfes änderst) und **Maximale Tagesdosis** an einem ReefDose-Kopf. Ein Schritt, der das Limit seines Kopfes überschreiten würde, wird abgelehnt. Lass **Vor der Ausführung fragen** bei jeder Szene eingeschaltet, die dosiert.
 :::
 
+
+### Alles zum Füttern pausieren {#pause-for-feeding}
+
+**Wie pausiere ich alles, während ich füttere?** Leg zwei Szenen an und verknüpf sie mit dem Füttern.
+
+1. Leg eine Szene für den Beginn der Fütterung an. Mach sie **Zeitgesteuert**, ein paar Minuten länger, als du normalerweise brauchst.
+2. Füg die Schritte hinzu: Stell deine Pumpen auf Fütterung, schalte den Abschäumer und andere Steckdosen, die nicht laufen sollen, auf **Aus** und starte einen Apex-Fütterungszyklus, wenn du einen Apex hast.
+3. Wähl unter **Im Fütterungsmenü zeigen** die Option **Fütterung starten**.
+4. Leg eine zweite Szene an, die alles wieder zurückstellt, und wähl für sie **Fütterung beenden**.
+5. Wisch auf dem Dashboard nach oben und tippe auf deine Startszene. Tippe auf deine Stoppszene, wenn du fertig bist.
+
+Eine Szene kann eine ReefRun-Pause (Pumpe aus und ein) und einen Apex-Fütterungszyklus starten und beenden. Eine Jecod-Fütterung endet nach der eingestellten Zeit von selbst.
+
+:::warning Schalte Rückförderpumpe und Heizer wieder ein
+Schaltet **Fütterung starten** die Rückförderpumpe oder den Heizer aus, muss **Fütterung beenden** sie wieder einschalten. Eine Apex-Steckdose stellst du zurück auf **Auto**. Lass die Szene **Fütterung starten** **Zeitgesteuert**: Ist die Zeit um, stellt Cora Steckdosen von selbst zurück. Andere Ausrüstung bleibt so, wie die Szene sie hinterlassen hat, deshalb muss **Fütterung beenden** sie trotzdem neu starten.
+:::
 
 ## Eine Szene starten {#running-a-scene}
 
@@ -68,7 +85,7 @@ Fragt die Szene vor der Ausführung, listet Cora Max zuerst auf, was gleich pass
 
 Während eine zeitgesteuerte Szene läuft, zählt ihre Kachel bis zum Ende herunter und zeigt **Stopp**, falls du sie früher beenden willst. Die Kachel einer dauerhaften Szene zeigt sie als laufend, bis du auf **Stopp** tippst. Wenn eine Szene endet oder du sie stoppst, zeigt die Kachel **Wird wiederhergestellt…**, während Cora die Ausrüstung zurückstellt.
 
-Das Starten oder Stoppen einer Szene läuft wie jeder andere Befehl über Cora Cloud. Das Ergebnis findest du unter [Aktivität](/help/max-activity).
+Das Starten oder Stoppen einer Szene läuft wie jeder andere Befehl über Cora Cloud. Das Ergebnis findest du unter [Aktivitätsprotokoll](/help/max-activity).
 
 Du kannst eine Szene auch per Sprache starten: *"Starte die Szene Wasserwechsel."* Die Kindersicherung blockiert das wie jede andere Steuerung. Sonst nutze die Kachel, **Einstellungen → Szenen** oder dein Handy.
 

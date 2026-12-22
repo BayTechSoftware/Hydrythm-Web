@@ -2,7 +2,7 @@
 title: Scenes on Cora Max
 description: Build, run, edit and delete scenes on Cora Max, from Settings, Scenes or a scene tile on the dashboard, with every kind of step a scene can hold.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 9
 group: Alerts and automation
 twin: mobile-automation
@@ -12,25 +12,25 @@ A **scene** is a saved set of equipment actions that run together, either for a 
 
 A scene has no trigger: you run it yourself, or an automation runs it. The "when this happens, do that" kind of rule is an **automation**, and you can build those on Cora Max too. They are in [Automations on Cora Max](/help/max-rules). The phone page covers both: [Automations and scenes](/help/mobile-automation).
 
-![The Scenes list on Cora Max, with a filter chip for each tank and a New Scene button](img/max-automation.webp "The Scenes list, filtered by tank. With no scenes yet, it says so and offers New Scene.")
+![The Scenes list on Cora Max, with a filter chip for each tank and a New scene button](img/max-automation.webp "The Scenes list, filtered by tank. With no scenes yet, it says so and offers New scene.")
 
 ## Where to find scenes {#where-to-find-scenes}
 
-**Settings → Scenes** opens the list of every scene for all your tanks. If you have more than one tank, there's a filter chip for each, plus **All tanks**. Right below it is **Settings → Automations**, which is the list of automations, not scenes.
+**Settings → Scenes** opens the list of every scene for all your tanks. If you have more than one tank, there's a filter chip for each, plus **All tanks**. Next to it is the **Automations** tile, which is the list of automations, not scenes.
 
-Tap a scene to edit it, or tap **New Scene** to build one. If you have more than one tank and no filter is picked, Cora Max asks **Which tank is this scene for?**
+Tap a scene to edit it, or tap **New scene** to build one. If you have more than one tank and no filter is picked, Cora Max asks **Which tank is this scene for?**
 
 ## Building a scene {#building-a-scene}
 
 **How do I start Cora Assistant from an automation?** Add the step **Start Cora Assistant** to the scene or automation: it starts a voice session on your Cora Max.
 
-![An empty New Scene form on Cora Max](img/max-scene-builder.webp "A new scene: a name, Permanent or Timed, Ask before running, then Add Step.")
+![An empty New scene form on Cora Max](img/max-scene-builder.webp "A new scene: a name, Permanent or Timed, Ask before running, then Add Step.")
 
 1. Type a **Scene name**.
-2. Tap **Add Step** and pick what the step does. You only see the kinds of equipment this tank has:
+2. Tap **Add Step** and pick what the step does. You see the kinds of equipment that any tank on this Cora Max has. For a device step you pick the device from all those tanks, listed under each tank's name, so one scene can use several tanks. If a tank can't be read, Cora Max says *Could not check <tank>.* and shows **Retry**. The kinds of step are:
    - **Control Apex equipment**: switch a Neptune Apex outlet to **ON**, **OFF** or **AUTO**.
    - **Control Red Sea equipment**: pick a **Red Sea device** and what to **Do**. See the list below.
-   - **Control a wavemaker**: set a Jecod pump's flow, wave mode or frequency, turn it on or off, or **Pause for feeding**. The Cora Max at the tank puts the pump back when the feed ends.
+   - **Control a Jecod pump or wavemaker**: set a Jecod pump's flow, wave mode or frequency, turn it on or off, or **Pause for feeding**. The Cora Max at the tank puts the pump back when the feed ends. A pump that only talks over Bluetooth can't be used from a scene or automation.
    - **Start or end an Apex feed cycle**: pick the **Cycle** (Feed A, B and so on) and **Start the feed cycle**, or **End the feed cycle now**. The Apex runs the feed timer and resumes by itself.
    - **Run a Trident test**: alkalinity, combined or nutrients. Each run uses reagent.
    - **Dose a DŌS head**: pick the **DŌS head** and **Do what**: **Dose now** (with an amount), **Pause the head's schedule**, **Resume the head's schedule**, or **Set the container volume** (the volume in the container now, and optionally its size).
@@ -53,12 +53,29 @@ Tap a scene to edit it, or tap **New Scene** to build one. If you have more than
 - **ReefMat:** **advance the roll**, **auto advance**, **resume after a jam**, **sensor cleaned**, **scheduled advance**. A rule resumes the ReefMat at most once every 30 minutes.
 - **ReefATO+:** **ATO: start a manual fill**, **stop filling**, **auto fill**, **set reservoir volume**, **clear fault / resume**, and **top off for a set time** (1 to 60 seconds, and Cora Max stops the pump when the time is up).
 
+
 :::note Doses in a scene
 A Neptune DŌS head is a scene step: use **Dose a DŌS head**. A **ReefDose: dose now** step is one too, and it has its own **Max per dose (mL)**. Leave it empty for 10 mL. A dose above that ceiling is refused, never made smaller.
 
 Every dosing head also has its own daily limit for scenes, automations and Cora Assistant, which is applied when the scene runs: **Daily limit for automations and the Assistant** on a DŌS head (10 mL a day unless you change it in the head's settings) and **Maximum daily dose** on a ReefDose head. A step that would go over its head's limit is refused. Keep **Ask before running** on for any scene that doses.
 :::
 
+
+### Pause everything for feeding {#pause-for-feeding}
+
+**How do I pause everything while I feed?** Make two scenes and link them to Feed.
+
+1. Make a scene for the start of feeding. Make it **Timed**, a few minutes longer than you usually need.
+2. Add the steps: set your pumps to feed, switch the skimmer and other outlets you don't want running to **Off**, and start an Apex feed cycle if you have an Apex.
+3. Under **Show in Feed menu**, pick **Feed start**.
+4. Make a second scene that turns everything back, and pick **Feed stop** for it.
+5. Swipe up on the dashboard and tap your start scene. Tap your stop scene when you're done.
+
+A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. A Jecod feed ends by itself after its set time.
+
+:::warning Turn the return pump and heater back on
+If **Feed start** turns off the return pump or the heater, **Feed stop** must turn them back on. For an Apex outlet, set it back to **Auto**. Keep the **Feed start** scene **Timed**: when the time is up, Cora puts outlets back by itself. Other equipment stays as the scene left it, so **Feed stop** still has to restart it.
+:::
 
 ## Running a scene {#running-a-scene}
 
@@ -68,7 +85,7 @@ If the scene asks before running, Cora Max first lists what it's about to do, on
 
 While a timed scene runs, its tile counts down to the end and shows **Stop** if you want to end it early. A permanent scene's tile shows it as running until you tap **Stop**. When a scene ends or you stop it, the tile shows **Restoring…** while Cora puts the equipment back.
 
-Running or stopping a scene goes through Cora Cloud, like any other command. You'll find the result in [Activity](/help/max-activity).
+Running or stopping a scene goes through Cora Cloud, like any other command. You'll find the result in the [Activity Log](/help/max-activity).
 
 You can also run a scene by voice: *"Run the water change scene."* Child lock blocks it like any other control. Otherwise use the tile, **Settings → Scenes**, or your phone.
 

@@ -2,7 +2,7 @@
 title: Güncellemeler ve kurtarma
 description: Cora Max kendini nasıl günceller, yükleme penceresi ve güncelleme kanalı, sürümü kontrol etme, Kurtarma PIN'i ve Cora Max açılmazsa ne yapılacağı.
 section: Cora Max
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 16
 group: Settings and account
 ---
@@ -17,17 +17,17 @@ Güncel kalmak için bir şey yapmanız gerekmez.
 
 ## Sürümü ve güncelleme ayarlarını kontrol etme {#checking-the-version-and-update-settings}
 
-![Cora Max'te ağ ve güncellemeler](img/max-updates.webp "Yazılım Güncellemesi, Cora Max Ayarları'nın AĞ VE GÜNCELLEMELER bölümünde.")
+![Cora Max'te ağ ve güncellemeler](img/max-updates.webp "Yazılım Güncellemesi, Bu ekran'ın Wi-Fi ve güncellemeler sekmesinde.")
 
-Sürümünüz **Ayarlar → Cora Max Ayarları** ekranının en üstündeki kartta (*Cora Max · yazılım 0.28.x*) ve **YARDIM VE HAKKINDA → Hakkında** altında yazar.
+Sürümünüz **Ayarlar → Bu ekran → Durum** altındaki kartta (*Cora Max · yazılım 0.28.x*) ve **Ayarlar → Yardım ve Hakkında → Hakkında** altında yazar.
 
-**Ayarlar → Cora Max Ayarları → Yazılım Güncellemesi** (**AĞ VE GÜNCELLEMELER** içinde), kullandığınız sürümü ve bekleyen bir güncelleme olup olmadığını gösterir. Hemen bakmak için **Güncellemeleri kontrol et**'e, bir güncelleme varsa **İndir ve yükle**'ye dokunun.
+**Ayarlar → Bu ekran → Wi-Fi ve güncellemeler → Yazılım Güncellemesi**, kullandığınız sürümü ve bekleyen bir güncelleme olup olmadığını gösterir. Hemen bakmak için **Güncellemeleri kontrol et**'e, bir güncelleme varsa **İndir ve yükle**'ye dokunun.
 
 Aynı ekranda **Güncelleme ayarları** altında:
 
 - **Yükleme penceresi**, güncellemelerin yüklenebileceği saatleri bu ekranın yerel saatine göre bir **Başlangıç** ve **Bitiş** saatiyle belirler. Saat dilimi Cora Mobile'da **Cihazlar →** Cora Max'iniz **→ Saat dilimi** altında ayarlanır.
 
-Bu ekranın cihazlarınızı okuyup okumadığını ve Cora Cloud'a kaydedip kaydetmediğini görmek için **Cora Max Ayarları**'na dönün ve **DURUM**'a kaydırın. Her akvaryum için kaç cihazın veri gönderdiği ve son okumanın ne zaman geldiği gösterilir; Apex olan bir akvaryumda ayrıca **Apex yoklaması**, **Son yoklama** ve **Son bulut yazımı** görünür, bir kayıt reddedildiğinde de **Bulut kaydı** çıkar.
+Bu ekranın cihazlarınızı okuyup okumadığını ve Cora Cloud'a kaydedip kaydetmediğini görmek için **Ayarlar → Bu ekran → Durum**'a gidin. Her akvaryum için kaç cihazın veri gönderdiği ve son okumanın ne zaman geldiği gösterilir; Apex olan bir akvaryumda ayrıca **Apex yoklaması**, **Son yoklama** ve **Son bulut yazımı** görünür, bir kayıt reddedildiğinde de **Bulut kaydı** çıkar.
 
 Bir güncelleme yavaş iniyorsa aynı ekrandaki **Ağ hız testi** ile bağlantınızı kontrol edin. **Testi başlat**, güncelleme dosyasının en fazla 16 MB'ını Cora Cloud'dan en çok 20 saniye boyunca indirir ve hızı MB/s olarak gösterir.
 
@@ -58,6 +58,8 @@ Kurtarma, Cora Max normal açılmadığında ya da kurulumunu dizüstü bilgisay
 PIN'i Cora Max'i eşleştirdiğinizde görmüştünüz. Onu Cora Mobile'da **Cihazlar →** Cora Max'iniz **→ Kurtarma PIN'i** altında da bulursunuz. Cora Max'in kendisi onu hiçbir zaman göstermez, böylece bir misafir ya da ekrana yaslanan bir çocuk kurtarmaya giremez.
 
 PIN'i üç kez yanlış yazarsanız kurtarma 30 saniye, sonraki her yanlış denemede daha uzun süre kilitlenir. **Çok fazla deneme yapıldı** ne kadar beklemeniz gerektiğini söyler. Cora Max eşleştirmeden beri hiç çevrimiçi olmadıysa henüz bir PIN'i yoktur ve **Kurtarma kullanılamıyor** gösterir. Önce onu Wi-Fi'ye bağlayın.
+
+**Ayarlar → Bu ekran → Sıfırlama** altındaki **Fabrika ayarlarına sıfırla** ve **Bu cihazı yeniden eşleştir** aynı PIN'i ister ve yanlış denemeler birlikte sayılır.
 
 **Kurtarma** ekranından şunları yapabilirsiniz:
 

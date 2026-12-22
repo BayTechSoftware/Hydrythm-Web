@@ -2,7 +2,7 @@
 title: Signing in and account recovery
 description: Can't sign in? Reset a forgotten password, verify or fix your email address, change your name, and sign out of Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ Labs and emailed ICP results find your account by email address. If your lab kno
 
 ## Signing out {#signing-out}
 
-**Settings → your account → Sign Out** signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. [Your data](/help/mobile-data-export) explains how signing out differs from deleting your account.
+**Settings → your account card → Sign Out** signs this device out. Nothing is deleted, and when you sign back in your tanks, readings and devices are all there. [Your data](/help/mobile-data-export) explains how signing out differs from deleting your account.

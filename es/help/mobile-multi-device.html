@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -200,9 +200,9 @@
 <ul><li><strong>"No se envió nada"</strong>: la orden no salió de tu teléfono o ningún Cora Max junto al acuario pudo recibirla. No se ejecutó nada. Es lo que verás si el Cora Max principal del acuario está desconectado y ningún otro dispositivo de ese acuario puede sustituirlo.</li><li><strong>"Puede que ya se haya ejecutado"</strong>: la orden se envió, pero ningún Cora Max respondió a tiempo para confirmarla. Cora no sabe si se ejecutó. Revisa el estado del equipo antes de volver a intentarlo, para no enviarla dos veces.</li></ul>
 <p>Si alguno de estos mensajes aparece una y otra vez, comprueba que haya un Cora Max en línea junto al acuario. También puedes poner <strong>Cora Max principal</strong> en <strong>Cualquiera activo (automático)</strong> para que cualquier dispositivo en línea pueda recibir la orden. Todos los resultados posibles de una orden están en <a href="/es/help/mobile-device-control">Controlar tus equipos</a>.</p>
 <h2 id="donde-se-ve-el-estado-de-cada-dispositivo">Dónde se ve el estado de cada dispositivo</h2>
-<p>Cora Max muestra el estado de consulta de cada acuario en <strong>Ajustes → Ajustes de Cora Max → Estado</strong>. Más información en <a href="/es/help/max-devices">Dispositivos y estado de los dispositivos</a>.</p>
+<p>Cora Max muestra el estado de consulta de cada acuario en <strong>Ajustes → Esta pantalla → Estado</strong>. Más información en <a href="/es/help/max-devices">Dispositivos y estado de los dispositivos</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-settings"><span>Anterior</span><b>Ajustes de Cora Mobile</b></a><a class="pn-n" href="/es/help/mobile-plans"><span>Siguiente</span><b>Planes y suscripciones</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -593,7 +593,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

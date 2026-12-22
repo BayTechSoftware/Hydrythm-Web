@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g" open>
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records" class="cur" aria-current="page">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#logging-readings">Anotar lecturas</a></li><li><a href="#journal">Diario</a></li><li><a href="#mantenimiento">Mantenimiento</a></li><li><a href="#fauna">Fauna</a></li></ul></nav>
 <p>Cora Max muestra los mismos registros que el teléfono, pero aquí no puedes cambiarlos todos. Esto es lo que puedes hacer en la pantalla de pared.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Apartado</th><th>En Cora Max</th></tr></thead><tbody><tr><td data-th="Apartado"><strong>Registrar parámetros</strong></td><td data-th="En Cora Max">Anotar resultados de pruebas</td></tr><tr><td data-th="Apartado"><strong>Diario</strong></td><td data-th="En Cora Max">Leer entradas y añadir nuevas. Anota <strong>Comida extra</strong> o <strong>Comida omitida</strong> con un toque</td></tr><tr><td data-th="Apartado"><strong>Mantenimiento</strong></td><td data-th="En Cora Max">Marcar una tarea como <strong>Listo</strong> o elegir <strong>Posponer</strong>. Las tareas se crean y se editan en el teléfono</td></tr><tr><td data-th="Apartado"><strong>Fauna</strong></td><td data-th="En Cora Max">Solo consulta. Se añade y se edita en el teléfono</td></tr></tbody></table></div>
-<p>Todo está en el <strong>menú del acuario</strong> (toca el nombre del acuario en la barra superior) y en <strong>Ajustes → [tu acuario]</strong>. Lo que añadas aquí aparece al momento en tu teléfono, y al revés.</p>
+<p>Todo está en el <strong>menú del acuario</strong> (toca el nombre del acuario en la barra superior) y en la página del acuario, en <strong>Ajustes → [tu acuario]</strong>. Lo que añadas aquí aparece al momento en tu teléfono, y al revés.</p>
 <h2 id="logging-readings">Anotar lecturas</h2>
 <p>Abre <strong>Registrar parámetros</strong>, toca un parámetro, escribe la lectura con el teclado en pantalla y guarda. Va directamente al panel y al historial del acuario, así que puedes anotar una prueba junto al acuario donde la hiciste. También puedes decir <em>"Hey Cora, anota alcalinidad 8,1."</em></p>
 <p>Cora revisa cada número antes de guardarlo. Si uno parece una errata, o está muy fuera de tus últimos 30 días, te pregunta <strong>¿Revisar estos valores?</strong> y puede sugerirte lo que querías poner (<em>"¿quisiste decir 8,1?"</em>). Toca <strong>Volver</strong> para corregirlo, o <strong>Guardar de todos modos</strong> si la lectura es correcta.</p>
@@ -195,8 +195,8 @@
 <h2 id="fauna">Fauna</h2>
 <p>Es el inventario completo, con lo que está <strong>En el acuario</strong> y lo que <strong>Ya no está en el acuario</strong>. Aquí es solo de consulta. La fauna se añade y se edita en Cora Mobile, y lo que añadas allí aparece enseguida en esta pantalla. Más información en <a href="/es/help/mobile-livestock">Fauna</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Un solo registro para todo</p><p>Cada acuario tiene un único diario, un único inventario de fauna y una única lista de mantenimiento. Cora Max y tu teléfono muestran los mismos registros.</p></aside>
-      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-rules"><span>Anterior</span><b>Automatizaciones en Cora Max</b></a><a class="pn-n" href="/es/help/max-activity"><span>Siguiente</span><b>Actividad en Cora Max</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-10-18.</p>
+      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-rules"><span>Anterior</span><b>Automatizaciones en Cora Max</b></a><a class="pn-n" href="/es/help/max-activity"><span>Siguiente</span><b>Registro de actividad en Cora Max</b></a></nav>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -587,7 +587,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

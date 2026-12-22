@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Tu resumen diario de Reef Buddy: qué incluye, cuándo llega, cómo leer las puntuaciones y por qué puede no llegar un resumen.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy es un breve repaso diario de tu acuario. Llega cada mañana, te cuenta qué ha cambiado y te señala lo que necesita tu atención antes de que lo notes tú.
 
-Lo verás como una tarjeta en la parte superior de tu panel, y como una notificación cuando hay algo con lo que merece la pena actuar.
+Lo verás como una línea en **Hoy** en tu panel, y como una notificación cuando hay algo con lo que merece la pena actuar.
 
 ![Un resumen de Reef Buddy](img/mobile-reefbuddy.webp "Las puntuaciones de Estabilidad y Datos, un resumen y después los análisis en los que se basan.")
 
@@ -32,13 +32,13 @@ Después viene **Hoy de un vistazo** y debajo cada hallazgo como una tarjeta: un
 
 Cora filtra los análisis antes de que te lleguen. Un análisis tiene que mantenerse a lo largo de varias lecturas. Con una no basta. También tiene que contarte algo que un solo gráfico no te mostraría ya.
 
-Toca la tarjeta del panel, o la notificación diaria, para abrir la página de Reef Buddy de ese acuario.
+Toca la línea del panel, o la notificación diaria, para abrir la página de Reef Buddy de ese acuario.
 
 ## Volver a abrir el resumen {#dismissing-the-card}
 
-Toca **×** para quitar del panel la tarjeta de hoy. La de mañana llegará igual.
+Toca **×** para quitar del panel la línea de hoy. La de mañana llegará igual.
 
-Para abrir el resumen de hoy después de quitar la tarjeta, toca el botón del periódico de arriba del panel. Un resumen anterior se abre desde su notificación.
+Para abrir el resumen de hoy después de quitarlo, toca **Reef Buddy** en **Más para este acuario → Registros**. Un resumen anterior se abre desde su notificación.
 
 ## Actualizar el resumen con una prueba nueva {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Los resúmenes también usan más que las lecturas de parámetros. Pueden usar l
 
 ## Cuándo llega {#when-it-arrives}
 
-Una vez al día para cada acuario, a la hora que elijas. Configúrala en **Ajustes → Hora del resumen**, junto a **Notificaciones**. El resumen llega dentro de unos 15 minutos de esa hora, en tu propia zona horaria. Si nunca eliges una, llega a las 8:00.
+Una vez al día para cada acuario, a la hora que elijas. Configúrala en **Ajustes → Hora del resumen**, justo debajo de **Notificaciones**. El resumen llega dentro de unos 15 minutos de esa hora, en tu propia zona horaria. Si nunca eliges una, llega a las 8:00.
 
 Elige una hora posterior a tu prueba habitual de la mañana, para que el resultado de hoy entre en el resumen.
 
@@ -68,7 +68,7 @@ Cada acuario que cubre tu plan recibe su propio resumen, y cada uno habla solo d
 :::
 
 :::note Cora Max tiene su propio ajuste de Reef Buddy
-Cora Max también tiene una sección **Reef Buddy** en sus Ajustes. Su **Hora del resumen** es el mismo ajuste que el de tu teléfono: cámbialo en cualquiera de los dos y los dos lo siguen. El interruptor del resumen en pantalla pertenece solo a ese Cora Max. Desactivarlo ahí no impide que el resumen llegue a tu teléfono.
+Cora Max también tiene estos ajustes. Su **Hora del resumen**, en **Ajustes → Alertas y resumen**, es el mismo ajuste que el de tu teléfono: cámbialo en cualquiera de los dos y los dos lo siguen. El interruptor del resumen en pantalla, en **Ajustes → Esta pantalla → Sonido y voz**, pertenece solo a ese Cora Max. Desactivarlo ahí no impide que el resumen llegue a tu teléfono.
 :::
 
 ## Cómo leer las puntuaciones
@@ -87,15 +87,15 @@ Una sonda que lleva más de 24 horas en silencio no se presenta como un valor ac
 
 Reef Buddy forma parte de los planes de pago. También está incluido en la prueba gratuita de 30 días que empieza cuando creas tu cuenta.
 
-Cada plan cubre un número fijo de acuarios: 1 en la prueba y en Essential, 5 en Advanced y 20 en Expert. Los resúmenes van a los primeros acuarios según el orden de **Ajustes → Reordenar acuarios**. Para incluir un acuario que se queda fuera, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.
+Cada plan cubre un número fijo de acuarios: 1 en la prueba y en Essential, 5 en Advanced y 20 en Expert. Los resúmenes van a los primeros acuarios según el orden de **Ajustes → Gestionar acuarios → Reordenar acuarios**. Para incluir un acuario que se queda fuera, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.
 
 Después de la prueba, una cuenta gratuita ve una tarjeta de Reef Buddy bloqueada con **Ver planes** donde estaba el resumen, y no recibe la notificación del resumen. Más información en [Planes y suscripciones](/help/mobile-plans).
 
 ## Si no llegó ningún resumen
 
-- **No había nada que necesitara tu atención.** Reef Buddy no dice nada en un buen día. La tarjeta sigue en el panel.
+- **No había nada que necesitara tu atención.** Reef Buddy no dice nada en un buen día. La línea sigue en el panel.
 - **Tu prueba gratuita terminó.** Una cuenta gratuita recibe la tarjeta bloqueada y ninguna notificación.
-- **El acuario está fuera del límite de tu plan.** Súbelo en **Ajustes → Reordenar acuarios**.
+- **El acuario está fuera del límite de tu plan.** Súbelo en **Ajustes → Gestionar acuarios → Reordenar acuarios**.
 - **Las notificaciones están desactivadas.** Revisa [Notificaciones](/help/mobile-notifications).
 
 Si desactivaste **Permitir que el Cora Assistant use los datos guardados del acuario**, el resumen sigue llegando, pero su párrafo de resumen es un texto fijo y sencillo y se omite la observación escrita por la IA. Consulta [Preguntar a Cora](/help/mobile-assistant#consent).

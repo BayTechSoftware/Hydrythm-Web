@@ -2,7 +2,7 @@
 title: El diario
 description: Escribe o dicta lo que hiciste en tu acuario, anota la alimentación y pregúntale a Cora por una entrada, para ver más adelante qué causó qué.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 27
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 En el diario apuntas lo que haces en el acuario: cambios de agua, fauna nueva, cambios de dosificación, trabajos en el equipo y cualquier cosa rara. Cuando un parámetro cambia y no sabes por qué, el diario te muestra qué cambió por esas fechas.
 
-Toca **Diario** en la fila de botones que hay debajo del panel para abrir el **Diario del acuario**. También está en Ajustes → tu acuario → **Diario**.
+En el panel, toca **Diario** en **Más para este acuario** para abrir el **Diario del acuario**.
 
 ![El diario del acuario en Cora Mobile](img/mobile-journal.webp "Las entradas, de la más nueva a la más antigua, con etiquetas de categoría para filtrarlas.")
 
@@ -51,9 +51,9 @@ Algunas entradas se escriben solas. Completar una tarea de [mantenimiento](/help
 
 Dile a Cora una vez cómo sueles alimentar y anota solo las excepciones.
 
-Para configurar tu rutina, abre **Editar acuario** (el lápiz de arriba del panel) y toca **Rutina de alimentación**. Una tarjeta del panel, **¿Cómo alimentas normalmente?**, te lleva ahí con **Configurar rutina** hasta que lo hagas. Para cada alimento, indica el alimento, una **Cantidad**, una **Unidad** (cubo, pizca, g, ml, gota, cucharada o lámina) y **Veces al día**. Toca **Añadir alimento** para añadir más. Activa **Uso un alimentador automático** si alimenta uno por ti, y sus comidas cuentan como parte de la rutina. En **Peso de las porciones (opcional)** puedes indicar cuánto pesa un cubo o una pizca, para que Cora pueda comparar las comidas con el tiempo en gramos.
+Para configurar tu rutina, abre **Editar acuario** (toca el nombre del acuario en el panel) y toca **Rutina de alimentación**. Una tarjeta del panel, **¿Cómo alimentas normalmente?**, te lleva ahí con **Configurar rutina** hasta que lo hagas. Para cada alimento, indica el alimento, una **Cantidad**, una **Unidad** (cubo, pizca, g, ml, gota, cucharada o lámina) y **Veces al día**. Toca **Añadir alimento** para añadir más. Activa **Uso un alimentador automático** si alimenta uno por ti, y sus comidas cuentan como parte de la rutina. En **Peso de las porciones (opcional)** puedes indicar cuánto pesa un cubo o una pizca, para que Cora pueda comparar las comidas con el tiempo en gramos.
 
-Cuando un día se sale de la rutina, toca **Alimentación** en la fila de botones bajo los widgets, o el icono de alimentación de arriba del diario. La hoja **Registrar una excepción de alimentación** tiene tres opciones: **Comida extra**, **Comida omitida** y **Alimento o cantidad cambiado**. Puedes añadir una **Cantidad (opcional)**. Cada una es una entrada normal del diario, y Reef Buddy la tiene en cuenta, así que a un acuario estable no se le echa la culpa por un capricho que le diste.
+Cuando un día se sale de la rutina, toca **Registro de alimentación** en **Más para este acuario → Cuidado**, o el icono de alimentación de arriba del diario. También puedes tocar **Alimentar** bajo el nombre del acuario y después **Registro de alimentación**. La hoja **Registro de alimentación** tiene tres opciones: **Comida extra**, **Comida omitida** y **Alimento o cantidad cambiado**. Puedes añadir una **Cantidad (opcional)**. Cada una es una entrada normal del diario, y Reef Buddy la tiene en cuenta, así que a un acuario estable no se le echa la culpa por un capricho que le diste.
 
 Otras formas de anotar una comida:
 
@@ -74,7 +74,7 @@ Cada acuario tiene su propio diario, con lo más nuevo arriba y las fotos dentro
 
 Para acotar un diario largo, toca una etiqueta de categoría arriba: **Observación**, **Preocupación**, **Emergencia**, **Cambio** o **Hito**.
 
-El icono **Línea de tiempo del acuario** de arriba abre la historia del acuario, donde las entradas del diario están junto al mantenimiento, la fauna, las pruebas de agua y las alertas. Consulta [Actividad y línea de tiempo](/help/mobile-activity#tank-timeline).
+El icono **Línea de tiempo del acuario** de arriba abre la historia del acuario, donde las entradas del diario están junto al mantenimiento, la fauna, las pruebas de agua y las alertas. Consulta [Registro de actividad y línea de tiempo](/help/mobile-activity#tank-timeline).
 
 Cora Assistant también lee el diario. Responde a preguntas como *"¿cuándo cambié el agua por última vez?"* con tus entradas y tus lecturas.
 

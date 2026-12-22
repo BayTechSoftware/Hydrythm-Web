@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligenz</summary><ul>
@@ -178,7 +178,7 @@
 <h2 id="das-morgendliche-briefing">Das morgendliche Briefing</h2>
 <p>Jeden Tag zu deiner <strong>Briefing-Zeit</strong> erscheint Reef Buddy über dem Dashboard, sobald das heutige Briefing fertig ist. Ist <strong>Reef Buddy Briefing</strong> eingeschaltet, liest Cora es laut vor. Es schließt sich von selbst nach zehn Minuten, wenn niemand es berührt, oder du schließt es selbst.</p>
 <p>Um es noch einmal zu lesen, tippe in der oberen Leiste auf das Symbol <strong>Reef Buddy</strong>. Ein Punkt am Symbol heißt, dass du das heutige Briefing noch nicht geöffnet hast. Den vollständigen Reef Buddy-Bildschirm findest du im Beckenmenü. Auf dem Overlay öffnet <strong>Alle Details ansehen</strong> die vollständige Reef Buddy-Seite.</p>
-<p>Uhrzeit und Vorleseschalter stellst du unter <strong>Einstellungen → Cora Max-Einstellungen → REEF BUDDY</strong> ein. Die <strong>Briefing-Zeit</strong> ist auf jedem Gerät in deinem Konto dieselbe.</p>
+<p>Beides stellst du an zwei Stellen ein. Der Vorleseschalter <strong>Reef Buddy Briefing</strong> steht unter <strong>Einstellungen → Dieser Bildschirm → Ton und Sprache</strong>. Die <strong>Briefing-Zeit</strong> steht unter <strong>Einstellungen → Alarme und Briefing</strong> und ist auf jedem Gerät in deinem Konto dieselbe.</p>
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Der Reef Buddy-Bildschirm auf Cora Max, mit der heutigen Gesundheitsbewertung, den Insights und Seit deinem letzten ICP"><img src="/help/img/max-intelligence.webp" alt="Der Reef Buddy-Bildschirm auf Cora Max, mit der heutigen Gesundheitsbewertung, den Insights und Seit deinem letzten ICP" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Die heutige Bewertung und Zusammenfassung, die Insights und was sich seit deinem letzten ICP bewegt hat.</figcaption></figure>
 <p>Die Reef Buddy-Seite ist dieselbe wie auf deinem Handy: eine Schlagzeile mit Zusammenfassung, <strong>Heute im Überblick</strong>, dann jeder Befund (Insights, Messwerte, die sich bewegt haben, und die tägliche Beobachtung) als eine Karte mit dem, was Cora gesehen hat, den Zahlen und einem kleinen Diagramm. Links steht die Liste, rechts die gewählte Karte. Was die Bewertungen bedeuten, steht unter <a href="/de/help/mobile-reef-buddy">Reef Buddy</a>.</p>
@@ -208,8 +208,8 @@
 <p>Eine aktive Journey erscheint als schmales Banner oben auf dem Dashboard des Beckens. Tippe darauf, um die Schritte zu sehen und wie weit du bist.</p>
 <p>Bei einem neuen Becken, das einfährt, kannst du hier Messwerte eintragen. <strong>Test erfassen</strong> auf dem Einfahr-Bildschirm hält Ammoniak, Nitrit und Nitrat fest, ohne dass du zum Handy greifen musst.</p>
 <p>Eine <strong>Problem</strong>-Journey kannst du an der Wand nur ansehen. Eine starten, einen Schritt abschließen, ein Ergebnis festhalten und sie lösen oder verwerfen machst du alles auf dem Handy. Mehr dazu unter <a href="/de/help/mobile-journeys">Geführte Journeys</a>.</p>
-      <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-activity"><span>Zurück</span><b>Aktivität auf Cora Max</b></a><a class="pn-n" href="/de/help/max-voice"><span>Weiter</span><b>Mit Cora sprechen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-activity"><span>Zurück</span><b>Aktivitätsprotokoll auf Cora Max</b></a><a class="pn-n" href="/de/help/max-voice"><span>Weiter</span><b>Mit Cora sprechen</b></a></nav>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

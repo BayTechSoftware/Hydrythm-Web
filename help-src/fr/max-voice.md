@@ -2,7 +2,7 @@
 title: Parler à Cora
 description: Utilisez la voix et "Hey Cora" sur Cora Max : ce qu’elle permet, le partage de données avec l’IA, votre quota mensuel et que faire si Cora ne répond pas.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 14
 group: Intelligence
 twin: mobile-assistant
@@ -25,9 +25,9 @@ Ou touchez l’icône **Cora Assistant** dans la barre du haut. Cora commence à
 
 ## Réglages du son et du mot d’activation {#sound-and-wake-word-settings}
 
-![Les interrupteurs Son d’alerte, Alertes vocales et Mot d’activation dans les Paramètres Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous](img/max-voice.webp "Son d’alerte, Alertes vocales et Mot d’activation, avec Reef Buddy en dessous.")
+![Les interrupteurs Son d’alerte, Alertes vocales et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous](img/max-voice.webp "Son d’alerte, Alertes vocales et Mot d’activation, avec Reef Buddy en dessous.")
 
-Ils se trouvent dans **Paramètres → Paramètres Cora Max → SON ET VOIX**, et ne concernent que cet écran.
+Ils se trouvent dans **Paramètres → Cet écran → Son et voix**, et ne concernent que cet écran.
 
 - **Mot d’activation** active ou désactive l’écoute en arrière-plan. Quand il est désactivé, toucher l’icône **Cora Assistant** fonctionne toujours : utilisez-le si vous préférez que l’écran n’écoute pas en permanence.
 - **Haut-parleur** choisit d’où sort le son : **Interne**, **3.5 mm** ou **BT** (Bluetooth). Pour la voix, le haut-parleur interne est le plus faible des trois. **BT** ouvre **Associer une enceinte Bluetooth**, où vous mettez votre enceinte en mode association et la choisissez dans la liste.
@@ -39,6 +39,8 @@ Si vous avez plusieurs Cora Max à la maison, un seul répond à la phrase d’a
 Changez-le dans **Paramètres → Cora Assistant** sur n’importe quel Cora Max, ou dans Cora Mobile. Il s’applique à tout votre foyer.
 
 Seul l’**Appareil répondant** écoute "Hey Cora". Vos autres écrans Cora Max n’écoutent pas tant qu’il est en ligne. S’il se déconnecte, ou qu’on ne l’a pas vu depuis plus de 15 minutes, un autre Cora Max se met à écouter à sa place, et s’arrête dès qu’il revient. Le relais prend environ une minute : si personne ne répond à "Hey Cora" juste après, redites-le ou touchez l’icône **Cora Assistant**.
+
+Si l’Appareil répondant est en ligne mais n’écoute plus, aucun autre écran ne prend le relais. Vous recevez une alerte au bout de 15 minutes. Redémarrez ce Cora Max ou choisissez-en un autre. Plus de détails dans [Alertes et seuils](/help/mobile-alerts#not-listening).
 
 ## Ce que vous pouvez demander
 
@@ -88,7 +90,7 @@ Avant que quoi que ce soit n’atteigne votre équipement, Cora vérifie avec vo
 
 Si ce que vous avez dit peut vouloir dire plusieurs choses (vous avez deux chauffages et avez dit « le chauffage »), Cora demande lequel au lieu de deviner.
 
-Tout ce que Cora fait sur l’équipement s’affiche à l’écran avec son résultat, et est enregistré dans [Activité](/help/max-activity).
+Tout ce que Cora fait sur l’équipement s’affiche à l’écran avec son résultat, et est enregistré dans le [Journal d’activité](/help/max-activity).
 
 :::warning Confirmer, c’est votre décision
 La confirmation est là pour que rien ne vous prenne par surprise. Lisez-la ou écoutez-la avant d’accepter, surtout pour tout ce qui coupe un équipement vital ou qui dose.
@@ -114,11 +116,11 @@ Tant que le [verrouillage enfant](/help/max-settings#child-lock) a verrouillé l
 
 ## S’il comprend mal
 
-Les mots du récif sont difficiles, et les noms d’équipement encore plus. Si Cora comprend sans cesse mal un appareil, donnez-lui un nom plus distinct. Allez dans **Paramètres → Appareils**, touchez le crayon à côté de l’appareil (ou **Renommer** sur sa page), et tapez un nom court et courant. Le nouveau nom apparaît aussi sur votre téléphone.
+Les mots du récif sont difficiles, et les noms d’équipement encore plus. Si Cora comprend sans cesse mal un appareil, donnez-lui un nom plus distinct. Allez dans **Paramètres → Appareils**, touchez l’appareil, puis **Renommer** (sur sa propre page, il est dans le menu à trois points), et tapez un nom court et courant. Le nouveau nom apparaît aussi sur votre téléphone.
 
 ## Si Cora ne répond pas
 
-- Vérifiez que **Mot d’activation** est activé (**Paramètres → Paramètres Cora Max → SON ET VOIX**), que ce Cora Max est votre **Appareil répondant** (voir plus haut), et que son volume est monté.
+- Vérifiez que **Mot d’activation** est activé (**Paramètres → Cet écran → Son et voix**), que ce Cora Max est votre **Appareil répondant** (voir plus haut), et que son volume est monté.
 - Une décantation bruyante ou un filtre juste à côté de Cora Max peut l’empêcher d’entendre la phrase d’activation. Déplacez-le, ou parlez un peu plus près.
 
 Si Cora Max affiche un message au lieu d’écouter :

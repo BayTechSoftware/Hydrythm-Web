@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -181,11 +181,12 @@
 <p>Geht es bei der Warnung um eine Dosierpumpe, etwa einen DŌS- oder ReefDose-Kopf, der zur Neige geht, oder eine verpasste Dosierung, hat die Karte zusätzlich eine Taste <strong>DŌS öffnen</strong> oder <strong>ReefDose öffnen</strong>. Sie bringt dich zur Seite dieser Dosierpumpe, wo ihre Warnungen eingestellt werden.</p>
 <p>Zeigt Verschieben oder Verwerfen einen Fehler, versuch es noch einmal. Klappt es weiterhin nicht, siehe <a href="/de/help/troubleshooting#an-alert-is-not-clearing">Eine Warnung verschwindet nicht</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Verschieben wirkt nur auf diesem Cora Max</p><p>Solange eine Warnung verschoben oder verworfen ist, zeigt dieses Cora Max sie nicht mehr groß an, spielt keinen Ton und spricht sie nicht, und sie verschwindet aus der oberen Leiste. Dein Handy bekommt weiterhin seine Benachrichtigungen, andere Cora Max-Bildschirme zeigen die Warnung weiter, sie bleibt im <strong>Benachrichtigungsverlauf</strong>, und an deinen Warneinstellungen ändert sich nichts.</p></aside>
+<p>Ist dein <strong>Antwortgerät</strong> online, hat aber seit mehr als 15 Minuten nicht auf „Hey Cora“ gehört, bekommst du auch eine Warnung. Siehe <a href="/de/help/mobile-alerts#not-listening">Dein Antwortgerät hört nicht mehr zu</a>.</p>
 <h2 id="warnungen-in-der-oberen-leiste">Warnungen in der oberen Leiste</h2>
 <p>Jede aktive Warnung erscheint außerdem als kleiner Hinweis in der oberen Leiste, groß genug, um ihn quer durch den Raum zu sehen. Passen nicht alle hinein, siehst du <strong>+2</strong> (oder wie viele es eben sind).</p>
 <ul><li>Tippe auf einen Hinweis, um diese Warnung wieder in die Mitte des Bildschirms zu holen.</li><li>Tippe auf <strong>+2</strong>, um <strong>Aktive Alarme</strong> zu öffnen, die Liste mit allem, was gerade aktiv ist. Tippe in der Liste auf einen Eintrag, um ihn zu öffnen.</li></ul>
 <h2 id="der-benachrichtigungs-posteingang">Der Benachrichtigungs-Posteingang</h2>
-<p><strong>Einstellungen → Cora Max-Einstellungen → Benachrichtigungsverlauf</strong> ist der Posteingang für dein ganzes Konto. Dort stehen alle Briefings, Alarme und Kontohinweise für dein System, auch die, die dieser Bildschirm nicht ausgelöst hat, und alles, was dein Handy verpasst hat. Verlässt ein Messwert den Bereich und kommt zurück, siehst du beides.</p>
+<p><strong>Einstellungen → Alarme und Briefing → Benachrichtigungsverlauf</strong> ist der Posteingang für dein ganzes Konto. Dort stehen alle Briefings, Alarme und Kontohinweise für dein System, auch die, die dieser Bildschirm nicht ausgelöst hat, und alles, was dein Handy verpasst hat. Verlässt ein Messwert den Bereich und kommt zurück, siehst du beides.</p>
 <h2 id="editing-thresholds">Schwellenwerte ändern</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Einstellungen eines Beckens auf Cora Max, mit Warnschwellen, Einheiten und Primäres Cora Max"><img src="/help/img/max-tank-settings.webp" alt="Die Einstellungen eines Beckens auf Cora Max, mit Warnschwellen, Einheiten und Primäres Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Zuerst Warnschwellen und Einheiten, dann das primäre Cora Max für dieses Becken.</figcaption></figure>
 <p>Tippe in der oberen Leiste auf den Beckennamen und wähl <strong>Warnschwellen</strong>, oder geh zu <strong>Einstellungen → [dein Becken] → Warnschwellen</strong>. Beide öffnen dieselben Bereiche, die du auf dem Handy siehst, und eine Änderung hier gilt überall.</p>
@@ -194,16 +195,16 @@
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Liste der Warnschwellen auf Cora Max"><img src="/help/img/max-alerts.webp" alt="Die Liste der Warnschwellen auf Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Jeder Messwert hat seinen eigenen Schalter. Ein Messwert ohne Warnung zeigt Keine Warnung eingerichtet und eine Taste Warnung hinzufügen.</figcaption></figure>
 <p>Das Schwellenwert-Fenster hat denselben Schalter oben, neben <strong>Warnung an</strong> oder <strong>Warnung aus</strong>. Speicherst du einen neuen Bereich für eine ausgeschaltete Warnung, fragt Cora <strong>Diese Warnung einschalten?</strong> Tippe auf <strong>Einschalten</strong>, um sie mit den neuen Werten einzuschalten, oder auf <strong>Aus lassen</strong>, um sie zu speichern und ausgeschaltet zu lassen.</p>
 <h2 id="doser-alerts">Geräte- und Vorratswarnungen</h2>
-<p>Ausrüstung mit etwas, das zur Neige geht, hat auf ihrer Seite auf Cora Max eine Taste <strong>Warnungseinstellungen</strong>. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea™ ReefDose, ReefATO+ und ReefMat. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir <strong>Warnungen bei verpasster Dosierung</strong> außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.</p>
+<p>Ausrüstung mit etwas, das zur Neige geht, hat auf Cora Max im Drei-Punkte-Menü oben rechts auf ihrer Seite den Eintrag <strong>Warnungen</strong>. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea™ ReefDose, ReefATO+ und ReefMat. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir <strong>Warnungen bei verpasster Dosierung</strong> außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.</p>
 <p>Was jede Dosierpumpen-Warnung bedeutet, steht unter <a href="/de/help/mobile-device-control#doser-alerts">Dosierpumpen-Warnungen</a>.</p>
 <p>Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, steht auf der Seite dieses Kopfes ein roter Banner: Er dosiert vielleicht noch, öffne Apex Fusion und setze ihn wieder auf Auto. Cora Max versucht weiter, ihn zu stoppen, und <strong>Jetzt versuchen zu stoppen</strong> probiert es sofort noch einmal. Du bekommst außerdem einmal eine kritische Benachrichtigung, <em>„[Kopf]: dosiert möglicherweise noch“</em>. Hast du den Kopf in Apex Fusion geprüft, tippe auf <strong>Ich habe den Kopf in Fusion geprüft</strong> und bestätige mit <strong>Löschen</strong>. Cora Max hört dann auf, es zu versuchen, und an den Apex wird nichts gesendet.</p>
 <h2 id="warnton-gesprochene-warnungen-und-aufwecken-des-bildschirms">Warnton, gesprochene Warnungen und Aufwecken des Bildschirms</h2>
-<p>Diese Einstellungen gehören nur zu diesem Bildschirm. Du findest sie unter <strong>Einstellungen → Cora Max-Einstellungen</strong>.</p>
-<ul><li><strong>Warnton</strong> (unter <strong>TON &amp; SPRACHE</strong>) spielt einen Ton, wenn eine neue Warnung kommt. Sein Schieberegler stellt die Lautstärke ein.</li><li><strong>Gesprochene Warnungen</strong> (unter <strong>TON &amp; SPRACHE</strong>) lässt Cora die Warnung laut aussprechen.</li><li><strong>Bildschirm bei Alarm wecken</strong> (unter <strong>ANZEIGE</strong>) schaltet einen gedimmten Bildschirm ein, wenn eine Warnung kommt. Kritische Warnungen wecken ihn immer.</li></ul>
+<p>Diese Einstellungen gehören nur zu diesem Bildschirm. Du findest sie unter <strong>Einstellungen → Dieser Bildschirm</strong>.</p>
+<ul><li><strong>Warnton</strong> (im Tab <strong>Ton und Sprache</strong>) spielt einen Ton, wenn eine neue Warnung kommt. Sein Schieberegler stellt die Lautstärke ein.</li><li><strong>Gesprochene Warnungen</strong> (im Tab <strong>Ton und Sprache</strong>) lässt Cora die Warnung laut aussprechen.</li><li><strong>Bildschirm bei Alarm wecken</strong> (im Tab <strong>Anzeige</strong>) schaltet einen gedimmten Bildschirm ein, wenn eine Warnung kommt. Kritische Warnungen wecken ihn immer.</li></ul>
 <p>Damit ein Cora Max überhaupt keine Warnungen mehr auf seinem Bildschirm zeigt, öffne Cora Mobile, geh zu <strong>Geräte →</strong> dein Cora Max und schalte <strong>Warnungen</strong> aus. Der Benachrichtigungsverlauf und die Benachrichtigungen auf deinem Handy ändern sich nicht.</p>
 <aside class="cal cal-note"><p class="cal-t">Eine Warnung für das ganze Konto</p><p>Jedes Gerät erzeugt keine eigene Kopie einer Warnung. Cora Max, dein Handy und jeder andere Bildschirm zeigen dieselbe, und sie verschwindet überall, sobald der Messwert um eine kleine Spanne wieder im Bereich liegt. Ein Gerät, das ständig meldet, braucht zwei Messwerte hintereinander außerhalb des Bereichs, bevor eine neue Warnung auslöst.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/max-devices"><span>Zurück</span><b>Geräte und Gerätezustand</b></a><a class="pn-n" href="/de/help/max-automation"><span>Weiter</span><b>Szenen auf Cora Max</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -594,7 +595,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

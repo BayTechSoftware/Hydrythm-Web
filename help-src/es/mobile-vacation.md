@@ -2,14 +2,14 @@
 title: Irse de viaje: un plan para quien cuida tu acuario
 description: Activa el modo vacaciones, prepara una lista de tareas para quien cuida tu acuario y compártela como una página de solo lectura con lecturas en directo que se abre sin cuenta.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 26
 group: Alerts and automation
 ---
 
 El modo vacaciones ayuda a otra persona a cuidar tu acuario mientras no estás. Eliges las fechas y las tareas, y Cora crea una página web que envías a quien lo cuida.
 
-Ve a Ajustes → tu acuario → **Modo vacaciones**. Si tienes más de un acuario, elige el acuario arriba. Cada acuario tiene su propio plan.
+Ve a Ajustes → tu acuario → **Modo vacaciones**, en **Compartir**. Si tienes más de un acuario, elige el acuario arriba. Cada acuario tiene su propio plan.
 
 ![Modo vacaciones en Cora Mobile](img/mobile-vacation.webp "El acuario, un recordatorio de que las alertas te siguen llegando a ti, las fechas del viaje y la lista para el cuidador.")
 
@@ -38,7 +38,7 @@ El enlace funciona hasta tu fecha de vuelta más 2 días. **Nuevo enlace** crea 
 
 ## Mientras estás fuera {#while-away}
 
-Todo lo demás sigue funcionando como siempre, incluidas las lecturas, las alertas, Reef Buddy, la dosificación y las automatizaciones. El modo vacaciones no pausa nada. Mientras está activo, la parte de arriba de Ajustes dice *El modo vacaciones está activado*. Tócalo para revisar el plan o terminarlo.
+Todo lo demás sigue funcionando como siempre, incluidas las lecturas, las alertas, Reef Buddy, la dosificación y las automatizaciones. El modo vacaciones no pausa nada. Mientras está activo, la fila del acuario en Ajustes muestra **Vacaciones activas**. Abre el acuario y toca **Modo vacaciones** para revisar el plan o terminarlo.
 
 :::warning Las alertas te siguen llegando a ti
 La página del cuidador muestra las alertas activas, pero al cuidador nunca se le notifica. Las alertas de parámetros siguen llegando a tu teléfono. Ten el teléfono a mano y pon tu número en el plan. Revisa tus [ajustes de notificaciones](/help/mobile-notifications) antes de irte.

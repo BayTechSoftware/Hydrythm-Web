@@ -2,7 +2,7 @@
 title: Contrôler l’équipement depuis Cora Max
 description: Les pages d’appareils sur Cora Max pour Neptune Apex, Trident et DŌS, Red Sea ReefBeat, Jecod et AquaWiz, marque par marque.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ Cette page explique ce que vous pouvez voir et faire sur la page de chaque appar
 ![La page d’un Apex sur Cora Max avec ses boutons de nourrissage et ses prises](img/max-device-control.webp "Feed A à D et Annuler, puis les prises, disposés pour un écran mural.")
 
 :::warning Ces commandes agissent sur un équipement en fonctionnement
-Il n’y a ni aperçu ni annulation. Une commande part dès que vous touchez, mais l’envoyer ne veut pas dire qu’elle est faite. Elle revient **Confirmé**, **Non confirmé**, **Refusé** ou **Aucun changement**, et vous voyez lequel dans [Activité](/help/max-activity).
+Il n’y a ni aperçu ni annulation. Une commande part dès que vous touchez, mais l’envoyer ne veut pas dire qu’elle est faite. Elle revient **Confirmé**, **Non confirmé**, **Refusé** ou **Aucun changement**, et vous voyez lequel dans le [Journal d’activité](/help/max-activity).
 :::
 
 Vous ajoutez l’équipement sur Cora Max (**Ajouter un appareil** dans **Paramètres → Appareils**) ou sur votre téléphone. Le déplacer vers un autre aquarium et le retirer se font sur votre téléphone. Cora Max l’affiche dès que votre compte l’a. Voir [Ajouter et retirer des appareils](/help/max-devices#adding-and-removing-devices) et [Connecter votre équipement](/help/mobile-connections).
@@ -29,7 +29,11 @@ Vous ajoutez l’équipement sur Cora Max (**Ajouter un appareil** dans **Param�
 | **Jecod** | Le mode et l’intensité de la pompe, et son programme journalier |
 | **AquaWiz** | Ses mesures et sa pompe, **Lire maintenant**, et l’interrupteur **Lire aussi son pH** |
 
-La plupart des pages d’appareils ont un crayon pour renommer l’appareil. Le nouveau nom apparaît aussi sur votre téléphone. Plus de détails dans [Appareils et état des appareils](/help/max-devices).
+La plupart des pages d’appareils ont en haut à droite un menu à trois points avec **Renommer**, **Alertes**, **Paramètres**, **Déplacer vers un autre aquarium** et **Retirer**, qui n’affiche que ce que l’appareil prend en charge. La page de l’Apex n’en a pas. Pour les lampes, choisissez une lampe ou un groupe avant **Renommer**. Un nouveau nom apparaît aussi sur votre téléphone. Plus de détails dans [Appareils et état des appareils](/help/max-devices).
+
+## Quand Internet est coupé {#internet-down}
+
+Ce Cora Max commute certains équipements directement sur votre réseau domestique, par exemple vos prises Neptune Apex sur le Cora Max de l’aquarium. Un appui à cet endroit peut donc fonctionner même sans Internet. Les commandes de votre téléphone, les scènes, les automatisations et les commandes d’un second Cora Max passent par Cora Cloud : elles ont besoin d’Internet.
 
 ## En cours {#running-now}
 
@@ -39,7 +43,7 @@ Tant que quelque chose tourne, une pastille **En cours** apparaît dans l’en-t
 
 La page de l’Apex liste vos sondes et vos prises, avec vos cycles de nourrissage en haut. Chaque prise passe de **Auto** à **Off** ou **On**, et les prises avec un cadenas demandent une confirmation. Le fonctionnement des trois états et du mode nourrissage est expliqué dans [Prises et commandes](/help/max-controls).
 
-Vous pouvez aussi atteindre les prises depuis le tiroir **Prises et nourrissage** en bas du tableau de bord. Il liste les prises activées pour ce tableau de bord (ou toutes, si vous n’en avez choisi aucune).
+Vous pouvez aussi atteindre les prises depuis le panneau **Nourrissage et prises**, que vous faites glisser vers le haut depuis le bas du tableau de bord. Il liste les prises activées pour ce tableau de bord (ou toutes, si vous n’en avez choisi aucune).
 
 Un grand Apex avec plusieurs modules affiche toutes ses prises et sondes. Les têtes DŌS n’apparaissent jamais dans la liste des prises, vous ne pouvez donc pas en allumer une là et la laisser tourner. Dosez depuis la page de la tête.
 
@@ -49,7 +53,7 @@ Si un autre Neptune Apex répond à l’adresse de votre aquarium, avec un autre
 
 ### Trident {#trident}
 
-La page du Trident affiche l’état du test et les niveaux de réactifs et de déchets. Vous pouvez lancer un test d’ici, et régler une alerte de réapprovisionnement avec **Paramètres d’alerte**.
+La page du Trident affiche l’état du test et les niveaux de réactifs et de déchets. Vous pouvez lancer un test d’ici, et régler une alerte de réapprovisionnement avec **Alertes** dans le menu à trois points de la page.
 
 ## Têtes DŌS {#dos-heads}
 
@@ -57,7 +61,7 @@ Vous devez mesurer une tête DŌS une fois avant que Cora ne dose avec elle à l
 
 Après une dose manuelle, une tête que vous aviez mise sur Off dans Apex Fusion reste sur Off. Toute autre tête repasse sur Auto.
 
-Un DŌS n’a pas de capteur de niveau et continue de doser depuis un réservoir vide. Réglez une alerte de réapprovisionnement avec **Paramètres d’alerte** sur la page du DŌS. Plus de détails dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
+Un DŌS n’a pas de capteur de niveau et continue de doser depuis un réservoir vide. Réglez une alerte de réapprovisionnement avec **Alertes** dans le menu à trois points de la page du DŌS. Plus de détails dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
 Le bouton **Consommation** en haut de la page du DŌS ouvre **Utiliser ce doseur pour le suivi de consommation**, un seul interrupteur pour tout le DŌS, et le produit **Compte comme** de chaque tête, comme sur votre téléphone. Voir [Consommation](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ Après un dosage manuel, Cora Max arrête la tête et vérifie qu’elle s’est
 
 ### À quoi sert une tête {#what-a-head-is-used-for}
 
-Dans la feuille de réglages d’une tête, vous pouvez régler son type d’usage sous **Utilisée pour**. Les options sont **Complément**, **Changement d’eau : entrée d’eau salée neuve**, **Changement d’eau : sortie d’eau ancienne**, **Kalkwasser**, **Réacteur à calcium**, **Nourriture** ou **Appoint**, et **Autre**. Le type d’usage change deux choses.
+Dans la feuille de réglages d’une tête (**Paramètres** dans le menu à trois points), vous pouvez régler son type d’usage sous **Utilisée pour**. Les options sont **Complément**, **Changement d’eau : entrée d’eau salée neuve**, **Changement d’eau : sortie d’eau ancienne**, **Kalkwasser**, **Réacteur à calcium**, **Nourriture** ou **Appoint**, et **Autre**. Le type d’usage change deux choses.
 
 - La taille du réservoir qu’elle peut suivre. Chaque type d’usage peut suivre un réservoir jusqu’à 1 000 litres. Au-delà du compteur de 150 litres de l’Apex, Cora suit lui-même le volume, et Cora remet le compteur de l’Apex à zéro tous les 100 litres.
 - Si elle peut faire une grosse dose à la main. Les têtes Complément et Nourriture gardent le plafond actuel, petit et prudent. Tout autre type d’usage peut avoir sa propre limite de **Dosage manuel maximal**, jusqu’à un plafond absolu de 10 litres, et sa propre **Limite quotidienne pour les automatisations et l’Assistant**.
@@ -77,7 +81,7 @@ Vous pouvez associer une paire de changement d’eau (entrée d’eau salée neu
 
 ## Red Sea ReefBeat {#red-sea}
 
-Chaque appareil Red Sea a une page adaptée à ce qu’il fait : têtes et réservoirs ReefDose, réservoir ReefATO+, jours de rouleau ReefMat et vitesses de pompe ReefRun. Les alertes de consommables des têtes ReefDose, du réservoir ReefATO+ et du rouleau ReefMat se règlent avec **Paramètres d’alerte** sur la page de l’appareil.
+Chaque appareil Red Sea a une page adaptée à ce qu’il fait : têtes et réservoirs ReefDose, réservoir ReefATO+, jours de rouleau ReefMat et vitesses de pompe ReefRun. Les alertes de consommables des têtes ReefDose, du réservoir ReefATO+ et du rouleau ReefMat se règlent avec **Alertes** dans le menu à trois points de la page de l’appareil. Sur la page d’un ReefDose, le bouton **Dosage** regroupe **File de dosage**.
 
 Sur la page d'un ReefDose, vous pouvez aussi régler ici **Utiliser ce doseur pour le suivi de consommation** et le produit **Compte comme** de chaque tête, comme sur votre téléphone. Cora Max liste les produits intégrés ; un produit personnalisé créé sur votre téléphone s'affiche comme **Produit personnalisé**. Voir [Consommation](/help/mobile-dosing#consumption).
 
@@ -89,7 +93,7 @@ Chaque tête a une **Dose quotidienne maximale**, de 300 mL par jour au départ.
 
 ### Appoint minuté {#reefato-timed}
 
-À côté de **Démarrer l’appoint** et **Arrêter l’appoint**, il y a un appoint minuté. Réglez de 1 à 60 secondes (10 au départ) et touchez **Remplir 10 secondes**. Cora demande **Lancer un remplissage minuté ?** : *L’eau osmosée coule dans le bac pendant 10 secondes, puis Cora Max arrête la pompe.* Puis elle dit *Remplissage pendant 10 secondes. Cora Max arrête la pompe à la fin.* Un appoint minuté passe toujours par le Cora Max de l’aquarium et par Internet, il faut donc qu’il y en ait un en ligne. Sinon, Cora dit *Un remplissage minuté passe par Internet, et Cora n’a pas pu le joindre. Rien n’a été lancé.* Pendant qu’un appoint tourne, un deuxième dit *Un remplissage minuté est déjà en cours sur ce ReefATO+. Rien de nouveau n’a été lancé.* L’activité affiche **Remplissage minuté**.
+À côté de **Démarrer l’appoint** et **Arrêter l’appoint**, il y a un appoint minuté. Réglez de 1 à 60 secondes (10 au départ) et touchez **Remplir 10 secondes**. Cora demande **Lancer un remplissage minuté ?** : *L’eau osmosée coule dans le bac pendant 10 secondes, puis Cora Max arrête la pompe.* Puis elle dit *Remplissage pendant 10 secondes. Cora Max arrête la pompe à la fin.* Un appoint minuté passe toujours par le Cora Max de l’aquarium et par Internet, il faut donc qu’il y en ait un en ligne. Sinon, Cora dit *Un remplissage minuté passe par Internet, et Cora n’a pas pu le joindre. Rien n’a été lancé.* Pendant qu’un appoint tourne, un deuxième dit *Un remplissage minuté est déjà en cours sur ce ReefATO+. Rien de nouveau n’a été lancé.* Le Journal d’activité affiche **Remplissage minuté**.
 
 La page liste aussi chaque mesure que l’appareil remonte, et chacune peut servir dans une règle. La lecture brute de fuite s’appelle **Valeur brute du capteur de fuite ATO**, et elle n’est pas traitée comme un détecteur de fuite.
 
@@ -162,4 +166,4 @@ Quelques fonctions ne marchent que sur le Cora Max de l’aquarium.
 
 ## Ce qui a été changé, et par quoi {#what-was-changed-and-by-what}
 
-Chaque action est enregistrée avec ce qui l’a causée. Plus de détails dans [Activité sur Cora Max](/help/max-activity).
+Chaque action est enregistrée avec ce qui l’a causée. Plus de détails dans [Journal d’activité sur Cora Max](/help/max-activity).

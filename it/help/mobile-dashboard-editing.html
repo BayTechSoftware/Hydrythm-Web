@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Modificare la dashboard | Aiuto Cora</title>
-  <meta name="description" content="Aggiungi, sposta, ridimensiona e rimuovi i widget sulla dashboard del telefono, imposta il numero di colonne e modifica dal telefono la dashboard di un Cora Max.">
+  <meta name="description" content="Aggiungi, sposta e ridimensiona i widget, scegli stili e layout iniziali, ordina le sezioni e modifica dal telefono la dashboard di un Cora Max.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/it/help/mobile-dashboard-editing">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-dashboard-editing">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-dashboard-editing">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Modificare la dashboard | Aiuto Cora">
-  <meta property="og:description" content="Aggiungi, sposta, ridimensiona e rimuovi i widget sulla dashboard del telefono, imposta il numero di colonne e modifica dal telefono la dashboard di un Cora Max.">
+  <meta property="og:description" content="Aggiungi, sposta e ridimensiona i widget, scegli stili e layout iniziali, ordina le sezioni e modifica dal telefono la dashboard di un Cora Max.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/it/help/mobile-dashboard-editing">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/it/help/mobile-dosing">Prodotti di dosaggio e calcolatore di dosaggio</a></li>
 <li><a href="/it/help/mobile-maintenance">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
-<li><a href="/it/help/mobile-activity">Attività e cronologia</a></li>
+<li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registri</summary><ul>
 <li><a href="/it/help/max-records">Diario, popolazione e manutenzione</a></li>
-<li><a href="/it/help/max-activity">Attività su Cora Max</a></li>
+<li><a href="/it/help/max-activity">Registro attività su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -173,37 +173,43 @@
       <nav class="crumbs" aria-label="Percorso di navigazione"><ol><li><a href="/it/help/">Aiuto</a></li><li><a href="/it/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/it/help/mobile-dashboard">La tua dashboard</a></li></ol></nav>
       <h1>Modificare la dashboard</h1>
       <p class="twin">Su Cora Max: <a href="/it/help/max-dashboard-editing">Modificare la dashboard di Cora Max</a></p>
-      <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#opening-the-editor">Aprire l&#x27;editor</a></li><li><a href="#setting-the-column-count">Impostare il numero di colonne</a></li><li><a href="#adding-a-widget">Aggiungere un widget</a></li><li><a href="#arranging-widgets">Disporre i widget</a></li><li><a href="#widget-settings">Impostazioni del widget</a></li><li><a href="#saving">Salvare</a></li><li><a href="#editing-the-cora-max-dashboard">Modificare la dashboard di Cora Max</a></li></ul></nav>
+      <nav class="toc" aria-label="In questa pagina"><p>In questa pagina</p><ul><li><a href="#opening-the-editor">Aprire l&#x27;editor</a></li><li><a href="#setting-the-column-count">Impostare il numero di colonne</a></li><li><a href="#adding-a-widget">Aggiungere un widget</a></li><li><a href="#arranging-widgets">Disporre i widget</a></li><li><a href="#widget-settings">Impostazioni del widget</a></li><li><a href="#starter-layouts">Layout iniziali</a></li><li><a href="#dashboard-sections">Sezioni</a></li><li><a href="#saving">Salvare</a></li><li><a href="#editing-the-cora-max-dashboard">Modificare la dashboard di Cora Max</a></li></ul></nav>
 <p>L'editor della dashboard decide quali widget compaiono sulla dashboard di una vasca e come sono disposti. Ogni vasca ha il suo layout, che segue il tuo account su qualsiasi telefono con cui accedi.</p>
 <h2 id="opening-the-editor">Aprire l'editor</h2>
-<p>Scorri la dashboard verso il basso e tocca <strong>Modifica dashboard</strong>, subito sotto i widget. L'editor si apre come <strong>Modifica dashboard</strong>, con il suggerimento <strong>Tocca a lungo un riquadro per spostarlo. Tocca per configurarlo.</strong></p>
-<aside class="cal cal-note"><p class="cal-t">La matita nell'intestazione della vasca apre un'altra cosa</p><p>Apre <strong>Modifica vasca</strong>, il profilo della vasca con volume, popolazione, dosaggio, illuminazione e flusso. Ne parliamo in <a href="/it/help/mobile-tank-profile">Il profilo della vasca</a>.</p></aside>
+<p>Tocca <strong>Modifica dashboard</strong>, accanto al titolo <strong>Parametri</strong>. Se hai nascosto <strong>Parametri</strong>, il pulsante è in fondo alla dashboard. L'editor si apre come <strong>Modifica dashboard</strong>, con il suggerimento <strong>Tocca a lungo un riquadro per spostarlo. Tocca per configurarlo.</strong></p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: La schermata Modifica dashboard in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="La schermata Modifica dashboard in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Le colonne in alto, poi ogni riquadro con il suo nome e tipo. Tocca una croce rossa per rimuoverlo.</figcaption></figure>
 <h2 id="setting-the-column-count">Impostare il numero di colonne</h2>
 <p>Scegli <strong>2</strong>, <strong>3</strong> o <strong>4</strong> accanto a <strong>COLONNE</strong> in alto nell'editor. La griglia si allunga verso il basso man mano che aggiungi widget, e la dashboard scorre.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Colonne</th><th>Quando usarle</th></tr></thead><tbody><tr><td data-th="Colonne">2</td><td data-th="Quando usarle">Segui pochi parametri e vuoi riquadri grandi</td></tr><tr><td data-th="Colonne">3</td><td data-th="Quando usarle">L'impostazione predefinita. Va bene per la maggior parte delle vasche</td></tr><tr><td data-th="Colonne">4</td><td data-th="Quando usarle">Vuoi una vista fitta, o hai un telefono grande</td></tr></tbody></table></div>
 <h2 id="adding-a-widget">Aggiungere un widget</h2>
-<ol><li>Tocca <strong>Aggiungi riquadro</strong> sotto la griglia, oppure tocca una cella vuota.</li><li>In <strong>Aggiungi un riquadro</strong>, scegli di che tipo è. <strong>Parametro</strong> comprende un valore, un indicatore, un grafico o uno stato per un parametro. <strong>Presa</strong> comanda una presa Apex. Le altre righe sono per l'attrezzatura, come <strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong> o <strong>Jecod™</strong>. La maggior parte compare solo quando la vasca ha quell'attrezzatura. <strong>Luce</strong>, <strong>Pompa di movimento</strong> e <strong>Pompa</strong> elencano tutte le luci, le pompe di movimento e le pompe della vasca, di qualsiasi marca, e ciascuna compare solo quando la vasca ne ha una. <strong>ReefBeat</strong> e <strong>Jecod</strong> tengono gli altri dispositivi, come una ReefDose o una pompa dosometrica Jecod.</li><li>Scegli il parametro, la presa o il dispositivo.</li><li>Per un parametro, scegli il tipo. La <a href="/it/help/mobile-widgets">Guida ai widget</a> li descrive tutti.</li></ol>
+<ol><li>Tocca <strong>Aggiungi riquadro</strong> sotto la griglia, oppure tocca una cella vuota.</li><li>In <strong>Aggiungi un riquadro</strong>, scegli di che tipo è. La tabella qui sotto li elenca.</li><li>Scegli il parametro, la presa o il dispositivo.</li><li>Per un parametro, scegli come si presenta: <strong>Essenziale</strong>, <strong>Intervallo</strong>, <strong>Andamento</strong>, <strong>Variazione</strong>, <strong>Dettagliato</strong>, <strong>Indicatore</strong>, <strong>Grafico</strong> o <strong>Stato</strong>. La <a href="/it/help/mobile-widgets">Guida ai widget</a> li descrive tutti.</li></ol>
+<div class="tw"><table class="stack"><thead><tr><th>In <strong>Aggiungi un riquadro</strong></th><th>Cosa ottieni</th></tr></thead><tbody><tr><td data-th="In **Aggiungi un riquadro**"><strong>Parametro</strong></td><td data-th="Cosa ottieni">Un parametro</td></tr><tr><td data-th="In **Aggiungi un riquadro**"><strong>Combinato</strong></td><td data-th="Cosa ottieni">Più letture in un solo riquadro</td></tr><tr><td data-th="In **Aggiungi un riquadro**"><strong>Dosaggio</strong></td><td data-th="Cosa ottieni">Le tue teste di dosaggio in un solo riquadro, quando la vasca ne ha</td></tr><tr><td data-th="In **Aggiungi un riquadro**"><strong>Presa</strong></td><td data-th="Cosa ottieni">Una presa, per esempio una presa Apex</td></tr><tr><td data-th="In **Aggiungi un riquadro**"><strong>ReefBeat</strong>, <strong>Trident</strong>, <strong>DŌS</strong>, <strong>Jecod™</strong></td><td data-th="Cosa ottieni">Un riquadro per quell'attrezzatura</td></tr><tr><td data-th="In **Aggiungi un riquadro**"><strong>Luce</strong>, <strong>Pompa di movimento</strong>, <strong>Pompa</strong>, <strong>Schiumatoio</strong>, <strong>Dosatore</strong></td><td data-th="Cosa ottieni">Tutti i dispositivi di quel tipo nella vasca, di qualsiasi marca. Una ReefDose o una pompa dosometrica Jecod è sotto <strong>Dosatore</strong></td></tr></tbody></table></div>
+<p>La maggior parte delle righe per l'attrezzatura compare solo quando la vasca ha quell'attrezzatura.</p>
 <p>Vedi solo i parametri che la vasca ha. Un parametro senza fonte compare quando colleghi un'attrezzatura che lo riporta, oppure registri una lettura a mano.</p>
 <p>La griglia contiene fino a 20 righe. Quando è piena, Cora dice <strong>La dashboard è piena: rimuovi prima un riquadro.</strong> Un grafico ha bisogno di due celle libere affiancate.</p>
 <p>Quando togli un dispositivo da una vasca, i suoi riquadri lasciano la dashboard da soli, sul telefono e su ogni Cora Max di quella vasca. Un riquadro il cui dispositivo non c'è più dice <strong>Questo dispositivo non è più in questa vasca</strong> e non apre nulla.</p>
 <h2 id="arranging-widgets">Disporre i widget</h2>
-<ul><li>Per spostare un widget, tienilo premuto e trascinalo. Gli altri si spostano intorno.</li><li>Per rimuovere un widget, tocca la croce rossa nel suo angolo, oppure tocca il widget e poi <strong>Rimuovi</strong>.</li><li>Per cambiare le impostazioni di un widget, toccalo.</li></ul>
+<ul><li>Per spostare un widget, tienilo premuto e trascinalo. Gli altri si spostano intorno.</li><li>Per rimuovere un widget, tocca la croce rossa nel suo angolo, oppure tocca il widget e poi <strong>Rimuovi</strong>. Tocca <strong>Annulla</strong> nel messaggio per riaverlo.</li><li>Per cambiare le impostazioni di un widget, toccalo.</li></ul>
 <h2 id="widget-settings">Impostazioni del widget</h2>
 <p>Tocca un widget nell'editor per aprirne le impostazioni. A seconda del widget, puoi impostare:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Impostazione</th><th>Vale per</th></tr></thead><tbody><tr><td data-th="Impostazione"><strong>Tipo</strong></td><td data-th="Vale per">Widget di parametro: Valore, Indicatore, Grafico o Stato</td></tr><tr><td data-th="Impostazione"><strong>Parametro</strong></td><td data-th="Vale per">Widget di parametro: quale parametro mostra</td></tr><tr><td data-th="Impostazione">La presa o il dispositivo</td><td data-th="Vale per">Riquadri di prese e attrezzatura: quale mostra</td></tr><tr><td data-th="Impostazione"><strong>Mostra il rimanente come</strong></td><td data-th="Vale per">Riquadri delle pompe dosometriche: <strong>Giorni</strong> o <strong>Millilitri (mL)</strong></td></tr><tr><td data-th="Impostazione"><strong>Larghezza</strong></td><td data-th="Vale per">Ogni widget: <strong>1×</strong> o <strong>2×</strong>. Un grafico è sempre largo almeno 2</td></tr><tr><td data-th="Impostazione"><strong>Altezza</strong></td><td data-th="Vale per">Ogni widget: <strong>1×</strong> o <strong>2×</strong></td></tr><tr><td data-th="Impostazione"><strong>Intervallo di tempo</strong></td><td data-th="Vale per">Grafico: 1h, 6h, 24h, 7g, 30g o 1a</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Impostazione</th><th>Vale per</th></tr></thead><tbody><tr><td data-th="Impostazione"><strong>Tipo</strong></td><td data-th="Vale per">Widget di parametro: uno dei cinque stili numerici, <strong>Indicatore</strong>, <strong>Grafico</strong> o <strong>Stato</strong>. Riquadri <strong>Combinato</strong>: quali letture</td></tr><tr><td data-th="Impostazione"><strong>Riscaldamento e raffreddamento</strong></td><td data-th="Vale per">Il riquadro combinato <strong>Temperatura</strong>: cos'è ogni presa, oppure <strong>Non mostrata</strong></td></tr><tr><td data-th="Impostazione">Teste di dosaggio</td><td data-th="Vale per">Il riquadro <strong>Dosaggio</strong>: trascina per ordinare, disattiva una testa per nasconderla</td></tr><tr><td data-th="Impostazione"><strong>Parametro</strong></td><td data-th="Vale per">Widget di parametro: quale parametro mostra</td></tr><tr><td data-th="Impostazione">La presa o il dispositivo</td><td data-th="Vale per">Riquadri di prese e attrezzatura: quale mostra</td></tr><tr><td data-th="Impostazione"><strong>Mostra il rimanente come</strong></td><td data-th="Vale per">Riquadri delle pompe dosometriche: <strong>Giorni</strong> o <strong>Millilitri (mL)</strong></td></tr><tr><td data-th="Impostazione"><strong>Larghezza</strong></td><td data-th="Vale per"><strong>1×</strong> o <strong>2×</strong>. I riquadri <strong>Combinato</strong> e <strong>Dosaggio</strong> possono essere larghi quanto la dashboard. I riquadri Grafico e combinati sono larghi almeno 2</td></tr><tr><td data-th="Impostazione"><strong>Altezza</strong></td><td data-th="Vale per">Ogni widget: <strong>1×</strong> o <strong>2×</strong></td></tr><tr><td data-th="Impostazione"><strong>Intervallo di tempo</strong></td><td data-th="Vale per">Grafico: 1h, 6h, 24h, 7g, 30g o 1a</td></tr></tbody></table></div>
 <p>Tocca <strong>Fatto</strong> per tenere le impostazioni, oppure <strong>Rimuovi</strong> per togliere il widget.</p>
 <p>Un widget non ha un'etichetta, una fonte o un intervallo suoi. Il suo intervallo di avviso viene dalle soglie di avviso della vasca: tieni premuto il widget sulla dashboard, oppure vedi <a href="/it/help/mobile-alerts">Avvisi e soglie</a>. Quale fonte segue un parametro si imposta per vasca in <a href="/it/help/mobile-probes">Mappatura parametri</a>.</p>
+<h2 id="starter-layouts">Layout iniziali</h2>
+<p>Tocca <strong>Layout iniziali</strong> sotto la griglia, scegli <strong>Panoramica</strong>, <strong>Chimica</strong> o <strong>Minimale</strong>, poi tocca <strong>Usa questo layout</strong>.</p>
+<p>Sostituisce i tuoi riquadri delle letture e imposta la dashboard su 2 colonne. I riquadri dei dispositivi e delle prese restano, sotto quelli nuovi. Niente viene salvato finché non tocchi <strong>Salva</strong>.</p>
+<h2 id="dashboard-sections">Sezioni</h2>
+<p>Sotto <strong>Sezioni</strong>, in cima all'editor, puoi trascinare <strong>Oggi</strong>, <strong>Parametri</strong> e <strong>Altro per questa vasca</strong> in un altro ordine, e disattivare una parte per nasconderla. <strong>Altro per questa vasca</strong> si può spostare, ma non disattivare. È la strada per il diario, la popolazione, la manutenzione e altro.</p>
 <h2 id="saving">Salvare</h2>
 <p>Tocca <strong>Salva</strong> per tenere il layout. Per buttare via le modifiche, tocca l'icona di chiusura. Se hai cambiato qualcosa, Cora chiede <strong>Scartare le modifiche?</strong> Tocca <strong>Scarta</strong>, oppure <strong>Continua a modificare</strong> per tornare indietro.</p>
-<p>L'editor del telefono non ha un annulla e non ha design salvati. Letture, storico e voci del diario sono salvati separatamente dal layout, quindi modificare una dashboard non può mai farli perdere.</p>
+<p>Per salvare una dashboard serve almeno un riquadro. L'editor del telefono non ha design salvati. Letture, storico e voci del diario sono salvati separatamente dal layout, quindi modificare una dashboard non può mai farli perdere.</p>
 <h2 id="editing-the-cora-max-dashboard">Modificare la dashboard di Cora Max</h2>
 <p>La dashboard di Cora Max la modifichi a parte, da <strong>Dispositivi →</strong> il tuo Cora Max <strong>→ Layout dashboard</strong>, sulla scheda della vasca. Usa una griglia fissa che non scorre, e niente arriva su Cora Max finché non tocchi <strong>Salva e pubblica</strong>.</p>
 <p>Quell'editor ha tre cose in più rispetto alla dashboard del telefono:</p>
 <ul><li><strong>Le mie dashboard</strong> conserva fino a 30 design salvati sul tuo account. Qualsiasi Cora Max dell'account può caricarne uno. I riquadri che la destinazione non può riempire sono elencati sotto <strong>Lasciati indietro:</strong> prima del caricamento.</li><li><strong>Modelli</strong> apre <strong>Modelli di dashboard</strong>: <strong>Panoramica</strong>, <strong>Attrezzatura</strong> e <strong>Parametri</strong>. È disponibile con tutti i piani e non usa l'IA.</li><li><strong>Progetta con l'IA</strong>, con un piano a pagamento o durante la prova, propone un layout completo in base a quello che la vasca riporta e ha collegato. Puoi fare 5 design per vasca al giorno.</li></ul>
 <p>Come funziona ognuno è spiegato in <a href="/it/help/max-dashboard-editing">Modificare la dashboard di Cora Max</a>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-metric-detail"><span>Precedente</span><b>Approfondire un parametro</b></a><a class="pn-n" href="/it/help/mobile-widgets"><span>Successivo</span><b>Guida ai widget</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.395 e Cora Mobile 1.4.57. Ultimo controllo il 2026-10-18.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -594,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=6c669d6811').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

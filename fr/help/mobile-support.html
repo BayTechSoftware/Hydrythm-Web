@@ -109,7 +109,7 @@
 <li><a href="/fr/help/mobile-dosing">Produits de dosage et calculateur de dose</a></li>
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
-<li><a href="/fr/help/mobile-activity">Activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Journaux</summary><ul>
 <li><a href="/fr/help/max-records">Journal, population et entretien</a></li>
-<li><a href="/fr/help/max-activity">Activité sur Cora Max</a></li>
+<li><a href="/fr/help/max-activity">Journal d’activité sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -189,13 +189,13 @@
 <aside class="cal cal-warning"><p class="cal-t">L’assistance Cora verra votre capture d’écran</p><p>Cora Mobile vous l’indique au-dessus du bouton. Regardez l’image avant de la joindre. Une capture du tableau de bord montre les noms et les mesures de vos aquariums, plus tout ce qui était à l’écran.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">Pas de capture d’écran en mode gardien</p><p>Quand vous consultez l’aquarium de quelqu’un d’autre par un lien partagé, vous ne pouvez pas joindre de capture d’écran. Elle mettrait <em>ses</em> données dans <em>votre</em> demande d’assistance, sans que cette personne le sache jamais.</p></aside>
 <h2 id="rapports-de-plantage-automatiques">Rapports de plantage automatiques</h2>
-<p><strong>Envoyer les rapports de plantage</strong>, dans <strong>Aide et assistance</strong> sous la ligne de signalement, fait le même travail sans que vous ayez à remarquer le problème et à le décrire. Si Cora Mobile s’arrête ou qu’un écran ne se charge pas, il envoie les détails techniques. Aucune donnée d’aquarium, aucune photo ni aucun détail de compte n’est inclus. Voir <a href="/fr/help/mobile-settings#getting-help">Paramètres de Cora Mobile</a>.</p>
+<p><strong>Envoyer les rapports de plantage</strong>, dans les Paramètres sous <strong>Confidentialité et données</strong>, fait le même travail sans que vous ayez à remarquer le problème et à le décrire. Si Cora Mobile s’arrête ou qu’un écran ne se charge pas, il envoie les détails techniques. Aucune donnée d’aquarium, aucune photo ni aucun détail de compte n’est inclus. Voir <a href="/fr/help/mobile-settings#your-data-and-privacy">Paramètres de Cora Mobile</a>.</p>
 <h2 id="ecrire-a-lassistance">Écrire à l’assistance</h2>
 <p><strong>Paramètres → Aide et assistance → Contacter l’assistance</strong> ouvre un e-mail à <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> avec votre version de Cora Mobile et le système d’exploitation de votre téléphone déjà remplis. Nous répondons en général sous un jour. Si votre téléphone n’a pas d’application de messagerie, écrivez à cette adresse depuis n’importe quel compte e-mail.</p>
 <h2 id="ailleurs">Ailleurs</h2>
 <ul><li>Pour une question sur votre propre aquarium, <a href="/fr/help/mobile-assistant">Cora Assistant</a> répond souvent plus vite, car il voit vos mesures.</li><li>Si quelque chose ne marche pas comme ce guide le dit, consultez d’abord <a href="/fr/help/troubleshooting">Résolution de problèmes</a>.</li><li>Pour une question de facturation, voir <a href="/fr/help/mobile-plans">Forfaits et abonnements</a>.</li></ul>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-data-export"><span>Précédent</span><b>Exporter vos données et supprimer votre compte</b></a><a class="pn-n" href="/fr/help/mobile-partners"><span>Suivant</span><b>Partenaires connectés</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.395 et Cora Mobile 1.4.57. Vérifié pour la dernière fois le 2026-10-13.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.423 et Cora Mobile 1.4.74. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -586,7 +586,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=b8530faebb').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

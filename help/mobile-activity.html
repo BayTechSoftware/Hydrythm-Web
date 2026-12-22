@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Activity and timeline | Cora Help</title>
+  <title>Activity Log and timeline | Cora Help</title>
   <meta name="description" content="See every change sent to your equipment, who or what asked for it and whether it worked, and read the tank&#x27;s timeline around a date.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/help/mobile-activity">
@@ -16,7 +16,7 @@
   <link rel="alternate" hreflang="pl" href="https://coraiq.tech/pl/help/mobile-activity">
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-activity">
   <meta property="og:site_name" content="Cora">
-  <meta property="og:title" content="Activity and timeline | Cora Help">
+  <meta property="og:title" content="Activity Log and timeline | Cora Help">
   <meta property="og:description" content="See every change sent to your equipment, who or what asked for it and whether it worked, and read the tank&#x27;s timeline around a date.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/help/mobile-activity">
@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="/fonts.css?v=b2f805be29" media="print" onload="this.media='all'">
   <noscript><link rel="stylesheet" href="/fonts.css?v=b2f805be29"></noscript>
   <link rel="stylesheet" href="/help/help.css?v=5c60e1e60e">
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Help","item":"https://coraiq.tech/help/"},{"@type":"ListItem","position":2,"name":"Cora Mobile","item":"https://coraiq.tech/help/mobile-setup"},{"@type":"ListItem","position":3,"name":"Records","item":"https://coraiq.tech/help/mobile-journal"},{"@type":"ListItem","position":4,"name":"Activity and timeline"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Help","item":"https://coraiq.tech/help/"},{"@type":"ListItem","position":2,"name":"Cora Mobile","item":"https://coraiq.tech/help/mobile-setup"},{"@type":"ListItem","position":3,"name":"Records","item":"https://coraiq.tech/help/mobile-journal"},{"@type":"ListItem","position":4,"name":"Activity Log and timeline"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity" class="cur" aria-current="page">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity" class="cur" aria-current="page">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -171,17 +171,20 @@
   <main class="hmain" id="main">
     <article class="doc">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/help/">Help</a></li><li><a href="/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/help/mobile-journal">Records</a></li></ol></nav>
-      <h1>Activity and timeline</h1>
-      <p class="twin">On Cora Max: <a href="/help/max-activity">Activity on Cora Max</a></p>
-      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#scopes">All, Home and tanks</a></li><li><a href="#outcomes">What the outcomes mean</a></li><li><a href="#causes">What caused it</a></li><li><a href="#route">How it travelled</a></li><li><a href="#tank-timeline">The tank timeline</a></li></ul></nav>
-<p>Activity lists every attempt to change something on your equipment: outlet switches, feed cycles, doses, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work.</p>
-<p>Go to <strong>Settings → Activity</strong>. Pick what to show with the chips at the top: <strong>All</strong>, <strong>Home</strong> or one of your tanks (see <a href="#scopes">All, Home and tanks</a>).</p>
+      <h1>Activity Log and timeline</h1>
+      <p class="twin">On Cora Max: <a href="/help/max-activity">Activity Log on Cora Max</a></p>
+      <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#scopes">All, Home and tanks</a></li><li><a href="#outside-changes">Changes made outside Cora</a></li><li><a href="#outcomes">What the outcomes mean</a></li><li><a href="#causes">What caused it</a></li><li><a href="#route">How it travelled</a></li><li><a href="#tank-timeline">The tank timeline</a></li></ul></nav>
+<p>The Activity Log lists attempts to change something on your equipment: outlet switches, feed cycles, doses, pump and light settings, schedules, dosing plans, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work. Where there's a value, a head or a port, the row shows it.</p>
+<p>Go to <strong>Settings</strong> and tap the <strong>Activity Log</strong> tile, or open the dashboard and tap <strong>Activity Log</strong> under <strong>More for this tank → Control</strong>. From the dashboard it opens on that tank. Pick what to show with the chips at the top: <strong>All</strong>, <strong>Home</strong> or one of your tanks (see <a href="#scopes">All, Home and tanks</a>).</p>
 <p>A ReefATO+ timed top-off shows as <strong>Timed top-off</strong>. If Cora Max couldn't confirm that a DŌS head stopped after a manual dose, the row's detail says so and tells you to open Apex Fusion and set the head back to Auto.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Activity in Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="Activity in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The outcome key at the top, then each action with its outcome, cause and route.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Activity Log in Cora Mobile"><img src="/help/img/mobile-activity.webp" alt="The Activity Log in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The outcome key at the top, then each action with its outcome, cause and route.</figcaption></figure>
 <h2 id="scopes">All, Home and tanks</h2>
-<p>To see what a scene or an automation did, open <strong>Settings → Activity</strong> and tap <strong>Home</strong> (or <strong>All</strong>).</p>
+<p>To see what a scene or an automation did, open the <strong>Activity Log</strong> and tap <strong>Home</strong> (or <strong>All</strong>).</p>
 <ul><li><strong>A tank chip</strong> lists what happened on that tank.</li><li><strong>Home</strong> lists actions that belong to no tank. A scene or automation that touches no tank, or more than one, files its <strong>Scene</strong> row here.</li><li><strong>All</strong> shows every tank and Home together, newest first. Each row's caption starts with the tank's name, or <strong>Home</strong>.</li></ul>
 <p>With no tank at all, Home is the only list and the chips are not shown.</p>
+<h2 id="outside-changes">Changes made outside Cora</h2>
+<p>Some equipment can also be switched on the device itself or in its maker's app. For Neptune™ Apex outlets and Red Sea™ ReefRun pumps, Cora logs that too, as <strong>Changed at the device</strong>. An Apex outlet counts when it's switched to On or Off by hand. What the Apex program does in Auto isn't logged.</p>
+<p>Only on and off are logged, not speeds or modes. Cora notices the change at its next reading, so the time on the row can be a few minutes late. Jecod™ pumps are logged too. They are read less often, every 30 minutes unless you change it, so their row can be that late. Nothing is logged for a switch made while Cora wasn't reading the device, for example while the Cora Max was off. When Cora can't tell who switched it, it leaves the row out.</p>
 <h2 id="outcomes">What the outcomes mean</h2>
 <p>Each row carries an outcome. The same key is at the top of the screen under <strong>WHAT THE OUTCOMES MEAN</strong>.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Outcome</th><th>Means</th></tr></thead><tbody><tr><td data-th="Outcome"><strong>Confirmed</strong></td><td data-th="Means">The device said it did it</td></tr><tr><td data-th="Outcome"><strong>Unconfirmed</strong></td><td data-th="Means">It was sent, but nothing reported back. It may or may not have reached the device</td></tr><tr><td data-th="Outcome"><strong>Refused</strong></td><td data-th="Means">It was turned down and didn't run. Read the row to see why</td></tr><tr><td data-th="Outcome"><strong>No change</strong></td><td data-th="Means">The equipment was already in that state, so nothing was sent</td></tr></tbody></table></div>
@@ -189,18 +192,18 @@
 <p>A command that quietly did nothing is exactly what you want to find here, so failed and unchanged requests are kept along with the ones that worked.</p>
 <h2 id="causes">What caused it</h2>
 <p>Each row names its cause:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Cause</th><th>Means</th></tr></thead><tbody><tr><td data-th="Cause"><strong>This app</strong></td><td data-th="Means">You tapped it in Cora Mobile</td></tr><tr><td data-th="Cause"><strong>Voice in this app</strong></td><td data-th="Means">You asked by voice, on this phone</td></tr><tr><td data-th="Cause"><strong>Tapped on a Cora</strong></td><td data-th="Means">Someone used a Cora Max screen. The row says which one</td></tr><tr><td data-th="Cause"><strong>Voice on a Cora Max</strong></td><td data-th="Means">Someone spoke to a Cora Max</td></tr><tr><td data-th="Cause"><strong>Cora Assistant</strong></td><td data-th="Means">You asked Cora Assistant to do it in a chat</td></tr><tr><td data-th="Cause"><strong>Automation rule</strong></td><td data-th="Means">An <a href="/help/mobile-automation">automation or scene</a> did it. A scene or automation run shows as one <strong>Scene</strong> row, <em>Ran the scene</em>, with its name</td></tr><tr><td data-th="Cause"><strong>Sent from Cora Cloud</strong></td><td data-th="Means">It came from your account through Cora Cloud</td></tr><tr><td data-th="Cause"><strong>Unknown source</strong></td><td data-th="Means">Recorded before Cora could tell where it came from</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Cause</th><th>Means</th></tr></thead><tbody><tr><td data-th="Cause"><strong>This app</strong></td><td data-th="Means">You tapped it in Cora Mobile</td></tr><tr><td data-th="Cause"><strong>Voice in this app</strong></td><td data-th="Means">You asked by voice, on this phone</td></tr><tr><td data-th="Cause"><strong>Tapped on a Cora</strong></td><td data-th="Means">Someone used a Cora Max screen. The row says which one</td></tr><tr><td data-th="Cause"><strong>Voice on a Cora Max</strong></td><td data-th="Means">Someone spoke to a Cora Max</td></tr><tr><td data-th="Cause"><strong>Cora Assistant</strong></td><td data-th="Means">You asked Cora Assistant to do it in a chat</td></tr><tr><td data-th="Cause"><strong>Automation rule</strong></td><td data-th="Means">An <a href="/help/mobile-automation">automation or scene</a> did it. A scene or automation run shows as one <strong>Scene</strong> row, <em>Ran the scene</em>, with its name</td></tr><tr><td data-th="Cause"><strong>Sent from Cora Cloud</strong></td><td data-th="Means">It came from your account through Cora Cloud</td></tr><tr><td data-th="Cause"><strong>Changed at the device</strong></td><td data-th="Means">Switched outside Cora. See <a href="#outside-changes">Changes made outside Cora</a></td></tr><tr><td data-th="Cause"><strong>Unknown source</strong></td><td data-th="Means">Recorded before Cora could tell where it came from</td></tr></tbody></table></div>
 <h2 id="route">How it travelled</h2>
 <p>Each row also has a route chip. When something goes wrong, how the request reached your equipment often explains why.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Chip</th><th>Means</th></tr></thead><tbody><tr><td data-th="Chip"><strong>LAN</strong></td><td data-th="Means">Sent over your own network, straight to the equipment</td></tr><tr><td data-th="Chip"><strong>VIA CLOUD</strong></td><td data-th="Means">Sent through your account, for equipment Cora can't reach directly</td></tr><tr><td data-th="Chip"><strong>ROUTE ?</strong></td><td data-th="Means">Recorded before routes were tracked, so the route is unknown</td></tr></tbody></table></div>
 <p>If you have more than one Cora Max, the row also says which one carried out the request.</p>
 <h2 id="tank-timeline">The tank timeline</h2>
-<p>Activity is about equipment. The tank timeline, called <strong>Tank Story</strong> on screen, is about the tank. It lays out journal entries, maintenance, livestock changes, water tests and alerts in date order, with milestones along the way.</p>
+<p>The Activity Log is about equipment. The tank timeline, called <strong>Tank Story</strong> on screen, is about the tank. It lays out journal entries, maintenance, livestock changes, water tests and alerts in date order, with milestones along the way.</p>
 <p>To open it, go to the <a href="/help/mobile-journal">journal</a> and tap the <strong>Tank timeline</strong> icon at the top. Use the chips at the top to show only <strong>Journal</strong>, <strong>Maintenance</strong>, <strong>Livestock</strong>, <strong>Water tests</strong> or <strong>Alerts</strong>, or <strong>All</strong>. <strong>Load older story</strong> goes further back. You can add a <strong>New Entry</strong> or dictate one from here too.</p>
-<p>Use Activity when you want to know <em>"what did something do?"</em> Use the timeline when you want to know <em>"what was happening around this date?"</em></p>
+<p>Use the Activity Log when you want to know <em>"what did something do?"</em> Use the timeline when you want to know <em>"what was happening around this date?"</em></p>
 <aside class="cal cal-note"><p class="cal-t">Use the timeline with the journal</p><p>The timeline gathers what Cora recorded. The journal holds what you did and why. Read them side by side to see cause and effect around a date.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-livestock"><span>Previous</span><b>Livestock</b></a><a class="pn-n" href="/help/mobile-reef-buddy"><span>Next</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-12-02.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -591,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

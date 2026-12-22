@@ -2,7 +2,7 @@
 title: Reef Buddy et rapports
 description: Le briefing Reef Buddy du matin sur Cora Max, votre avis sur les analyses, l’entretien des sondes, les résultats ICP et les rapports de santé.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 13
 group: Intelligence
 twin: mobile-reef-buddy
@@ -16,7 +16,7 @@ Chaque jour à votre **Heure du briefing**, une fois le briefing du jour prêt, 
 
 Pour le relire, touchez l’icône **Reef Buddy** dans la barre du haut. Un point sur l’icône veut dire que vous n’avez pas encore ouvert le briefing du jour. L’écran Reef Buddy complet se trouve dans le menu de l’aquarium. Sur la superposition, **Voir tous les détails** ouvre la page Reef Buddy complète.
 
-Réglez l’heure et l’interrupteur de lecture à voix haute dans **Paramètres → Paramètres Cora Max → REEF BUDDY**. L’**Heure du briefing** est la même sur tous les appareils de votre compte.
+Ils se règlent à deux endroits. L’interrupteur de lecture à voix haute, **Briefing Reef Buddy**, est sous **Paramètres → Cet écran → Son et voix**. L’**Heure du briefing** est sous **Paramètres → Alertes et briefing** et elle est la même sur tous les appareils de votre compte.
 
 ## Reef Buddy
 

@@ -2,7 +2,7 @@
 title: Configurare Cora Mobile
 description: Installa Cora Mobile, crea il tuo account, aggiungi la prima vasca e porta sullo schermo le prime letture, passo dopo passo.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -88,13 +88,13 @@ La prima volta che apri la dashboard succedono due cose.
 
 ## Collegare l'attrezzatura {#connect-your-equipment}
 
-Vai nella scheda **Dispositivi**, tocca **Aggiungi dispositivo** e scegli la marca. Cora funziona con l'attrezzatura che hai già. [Collegare la tua attrezzatura](/help/mobile-connections) elenca cosa è supportato e cosa serve a ogni dispositivo.
+Vai nella scheda **Dispositivi**, tocca **+** (**Aggiungi dispositivo**) e scegli la marca. Cora funziona con l'attrezzatura che hai già. [Collegare la tua attrezzatura](/help/mobile-connections) elenca cosa è supportato e cosa serve a ogni dispositivo.
 
 Puoi saltare questo passaggio e tornarci dopo. Una vasca funziona bene anche senza dispositivi. Registri semplicemente le letture a mano.
 
 ## Registrare le prime letture {#log-your-first-readings}
 
-Alcuni parametri arrivano solo da un test. Scorri la dashboard verso il basso e tocca **Registra parametri**, nella fila di pulsanti sotto i widget.
+Alcuni parametri arrivano solo da un test. Sulla dashboard, tocca **Registra test**, sotto il nome della vasca.
 
 ![Il modulo Registra parametri in Cora Mobile](img/mobile-logparams.webp "Scegli data e ora, poi inserisci i risultati dei test in Principali, Elementi e Nutrienti.")
 
@@ -102,7 +102,7 @@ Cora salva ogni lettura con la sua fonte e il suo orario. È così che può dirt
 
 ### La scheda del primo test {#the-first-test-card}
 
-Una vasca senza letture e senza attrezzatura collegata mostra una scheda sotto i widget, subito sopra **Registra parametri**. Dice **Registra il tuo primo test dell’acqua**. Basta una lettura perché Reef Buddy, gli avvisi e le osservazioni comincino a funzionare. Tocca la scheda e scegli una di queste voci.
+Una vasca senza letture e senza attrezzatura collegata mostra una scheda sotto i quattro pulsanti della dashboard. Dice **Registra il tuo primo test dell’acqua**. Basta una lettura perché Reef Buddy, gli avvisi e le osservazioni comincino a funzionare. Tocca la scheda e scegli una di queste voci.
 
 
 - **Registra i risultati ora** apre il modulo **Registra parametri**.
@@ -116,6 +116,6 @@ Se una vasca non ha ancora letture tre giorni dopo averla creata, Cora manda una
 
 ## Quando è tutto a posto {#what-good-looks-like}
 
-La configurazione è fatta quando la Dashboard mostra il nome della vasca in alto e qualche widget con dei numeri. Una scheda **Reef Buddy** arriva dopo che il primo riepilogo (briefing) è stato preparato durante la notte.
+La configurazione è fatta quando la Dashboard mostra il nome della vasca in alto e qualche widget con dei numeri. Una riga **Reef Buddy** compare sotto **Oggi** dopo che il primo briefing è stato preparato durante la notte.
 
 Poi dai un'occhiata a [Orientarsi in Cora Mobile](/help/mobile-tour). Per aggiungere una seconda vasca, vedi [Gestire le tue vasche](/help/mobile-tanks).

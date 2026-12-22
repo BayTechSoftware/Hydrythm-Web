@@ -2,7 +2,7 @@
 title: Automatizaciones en Cora Max
 description: Crea, activa, edita y elimina automatizaciones en Cora Max: disparadores, condiciones, ramas Si y Siempre, pasos, horas y el historial de ejecuciones.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Si una automatización apaga una bomba, la bomba se apaga aunque nadie esté mir
 
 ## Dónde están {#where-to-find-them}
 
-Abre **Ajustes** y, en el grupo **CORA**, toca **Automatizaciones**. La fila de encima, **Escenas**, es la lista aparte de escenas.
+Abre **Ajustes** y toca el mosaico **Automatizaciones**. El mosaico **Escenas**, a su lado, es la lista aparte de escenas.
 
 La lista muestra todas las automatizaciones de todos los acuarios de tu cuenta. Si tienes más de un acuario, hay una etiqueta de filtro para cada uno, además de **Todos los acuarios**.
 
@@ -31,7 +31,7 @@ Cada fila muestra:
 
 Toca una fila para editarla. Si todavía no hay ninguna, la lista dice *Aún no hay automatizaciones. Una automatización ejecuta sus pasos sola cuando salta uno de sus disparadores.*
 
-Toca **Nueva automatización** para crear una. Si tienes más de un acuario y no hay ningún filtro de acuario elegido, Cora Max pregunta primero **¿Para qué acuario son los pasos?** Elige el acuario cuyos equipos van a manejar los pasos.
+Toca **Nueva automatización** para crear una. Si tienes más de un acuario y no hay ningún filtro de acuario elegido, Cora Max pregunta primero **¿Para qué acuario son los pasos?** Un paso de un dispositivo sigue el acuario de ese dispositivo, así que puedes usar dispositivos de todos los acuarios de este Cora Max.
 
 ## Crear una automatización {#building}
 
@@ -55,7 +55,10 @@ Toca **Añadir disparador**. Elige un **Tipo**, rellena sus campos y toca **Aña
 | **Cuando salta una alerta** | Una alerta queda **Activada**, **Resuelta**, o cualquiera de las dos, según **Cuando está**. Elige qué alerta en **Alerta**, como muestra la tabla siguiente |
 | **A una hora del día** | Una **Hora** del día, en los **Días** que elijas (ninguno elegido es todos los días). Se ejecuta en tu propia zona horaria |
 | **Cuando un dispositivo Cora se desconecta o se conecta** | Un dispositivo Cora (elígelo en **Dispositivo**) queda **Desconectado**, vuelve a estar **Conectado**, o cualquiera de las dos, según **Cuando pasa a** |
+| **Cuando una toma se enciende o se apaga** | Una toma se conmuta, la conmute lo que la conmute. Elige la **Toma** (de todos los acuarios de este Cora Max) y el **Cambio**: **Se enciende**, **Se apaga** o **Se enciende o se apaga** |
 | **Cuando empieza una alimentación** | Empieza una alimentación en el acuario. Elige **Alimentación de**: **Cualquier alimentación**, **Ciclo de alimentación Neptune Apex**, **Alimentación de bomba Jecod** o **Una alimentación iniciada por Cora** (desde Cora Mobile, una automatización o Cora Assistant). Úsalo para apagar una bomba o un skimmer en cada alimentación |
+
+**Cuando una toma se enciende o se apaga** se ejecuta cuando Cora ve cambiar la toma, así que puede ir un poco por detrás del cambio. Que una toma pase de auto a manual sin conmutarse no cuenta. Una automatización que conmuta la misma toma que vigila espera al menos 2 minutos antes de volver a ejecutarse. Si no hay nada que elegir, dice *Aún no hay ninguna toma que vigilar.*
 
 :::tip Entérate cuando un dispositivo Cora se desconecta
 Una automatización con **Cuando un dispositivo Cora se desconecta o se conecta** y el paso **Enviarme una notificación** te avisa cuando el Cora Max que lee tus equipos se queda sin corriente o sin Wi-Fi. Para los equipos de otra marca (Neptune Apex, Red Sea y otros), elige **Cuando salta una alerta** y después **Un dispositivo deja de informar**.
@@ -87,7 +90,7 @@ Los problemas de dispositivo que puedes elegir:
 
 ## Condiciones {#conditions}
 
-Las condiciones deciden si se ejecutan los pasos de un bloque. En **Si** (o **Si no, si**), toca **Añadir condición**, elige un **Tipo** y rellénalo.
+Las condiciones deciden si se ejecutan los pasos de un bloque. En **Si** (o **Si no, si**), toca **Añadir condición**, elige un **Tipo** y rellénalo. Para un dispositivo o una toma eliges el propio dispositivo, entre todos los acuarios de este Cora Max, agrupados bajo el nombre de cada acuario. Si no se puede leer un acuario, Cora Max dice *No se pudo comprobar <tank>.* y muestra **Reintentar**.
 
 | Condición | Comprueba |
 |---|---|
@@ -117,7 +120,7 @@ Cuando una automatización tiene un solo bloque, **Si** muestra una etiqueta **E
 
 ## Pasos {#steps}
 
-En **Entonces**, toca **Añadir paso** para elegir qué hace la automatización. Un paso hace una sola cosa, y se ejecutan en orden. Los pasos son los mismos que en una escena, y solo se ofrecen los tipos de equipo que tiene este acuario. Todos están en [Escenas en Cora Max](/help/max-automation#building-a-scene).
+En **Entonces**, toca **Añadir paso** para elegir qué hace la automatización. Un paso hace una sola cosa, y se ejecutan en orden. Los pasos son los mismos que en una escena, y solo se ofrecen los tipos de equipo que tienen tus acuarios en este Cora Max. Todos están en [Escenas en Cora Max](/help/max-automation#building-a-scene).
 
 En cada paso:
 
@@ -148,7 +151,7 @@ Abre una automatización y toca el icono del reloj de la barra superior (**Histo
 
 Una ejecución retenida muestra **No se ejecutó: Cora la retuvo**. Si todavía no hay ejecuciones, dice **Aún no hay ejecuciones.** Si no se puede cargar, ves **No se pudo cargar el historial.** y **Reintentar**.
 
-Un paso que falla o que tendría que esperar no se queda pendiente. Caduca al instante, la ejecución se registra como fallida y recibes una notificación que nombra la automatización, el paso y el motivo. Un paso falla, por ejemplo, si su dispositivo está sin conexión, si ningún Cora Max puede ejecutarlo, si el dispositivo lo rechaza o no responde, o si un calentador o enfriador se acaba de conmutar. Cada acción que hace una automatización queda registrada en [Actividad](/help/max-activity) con **Regla de automatización** como origen.
+Un paso que falla o que tendría que esperar no se queda pendiente. Caduca al instante, la ejecución se registra como fallida y recibes una notificación que nombra la automatización, el paso y el motivo. Un paso falla, por ejemplo, si su dispositivo está sin conexión, si ningún Cora Max puede ejecutarlo, si el dispositivo lo rechaza o no responde, o si un calentador o enfriador se acaba de conmutar. Cada acción que hace una automatización queda registrada en el [Registro de actividad](/help/max-activity) con **Regla de automatización** como origen.
 
 ## Desactivar o eliminar una automatización {#turning-off-or-deleting}
 

@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -202,7 +202,7 @@
 <h2 id="consent">Consent</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Assistant consent"><img src="/help/img/mobile-assistant-consent.webp" alt="Assistant consent" width="620" height="620" loading="lazy" decoding="async"></button><figcaption>Two separate permissions, and the memory Cora keeps.</figcaption></figure>
 <p>The first time you open the dashboard, Cora asks <strong>Enable Personalized Reef Guidance?</strong> <strong>Enable</strong> turns on data sharing. <strong>Not Now</strong> leaves it off. If you use guided setup, its last page asks the same question.</p>
-<p>You can change it any time in <strong>Settings → Cora Assistant</strong>, which has two separate switches.</p>
+<p>There are two separate switches. The first is in <strong>Settings → Cora Assistant</strong>. The second is in <strong>Settings → Data sharing</strong>.</p>
 <ul><li><strong>Allow Cora Assistant to use saved tank data</strong> has to be on for Cora Assistant to answer you. If it's off, Cora shows its consent screen again before your next message or voice conversation. The screen lists what Cora Assistant uses, and <strong>Where your data goes</strong> names the AI provider that writes the replies. <strong>Agree &amp; Continue</strong> turns the switch back on and carries on. <strong>Not now</strong> sends nothing and keeps what you typed.</li><li><strong>Contribute anonymized tank data</strong> is covered in <a href="/help/mobile-data-export#contributing-anonymised-data">Exporting your data and deleting your account</a>.</li></ul>
 <h3 id="what-the-switch-covers">What the switch covers</h3>
 <p><strong>Allow Cora Assistant to use saved tank data</strong> isn't only for chat. Every feature that sends your tank data to the AI needs it:</p>
@@ -217,7 +217,7 @@
 <p>Ask <em>"How are my devices doing?"</em> and Cora gives one summary of your equipment's status. For a Red Sea device it includes every reading and fault alarm.</p>
 <aside class="cal cal-note"><p class="cal-t">It tells you how old the data is</p><p>Cora reports the age of the readings it uses. If your latest alkalinity reading is four days old, the answer says so and doesn't pass it off as current.</p></aside>
 <h2 id="memory">Memory</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Settings, Cora Assistant in Cora Mobile"><img src="/help/img/mobile-assistant-settings.webp" alt="Settings, Cora Assistant in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The two data switches, AI memory, Answering device and Share Cora's analysis with labs.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Settings, Cora Assistant in Cora Mobile"><img src="/help/img/mobile-assistant-settings.webp" alt="Settings, Cora Assistant in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Cora Assistant settings.</figcaption></figure>
 <p>Cora remembers things about your tank from one conversation to the next. For example, that you dose two-part, that your frag tank shares a sump, or that you're trying to bring nutrients up. You don't have to explain your system every time.</p>
 <p><strong>Settings → Cora Assistant → AI memory</strong> shows what Cora has recorded about your tank and lets you reset it. Each tank has its own memory, so pick the tank first. The row only shows while <strong>Allow Cora Assistant to use saved tank data</strong> is on.</p>
 <aside class="cal cal-note"><p class="cal-t">What clearing memory touches</p><p>Clearing removes what Cora has remembered <em>about your conversations</em> for one tank. That's its profile of your system, the concerns it was tracking, and every stored session. If any part of that can't be removed, Cora Mobile tells you it failed.</p>
@@ -230,7 +230,7 @@
 <p>If an answer sounds sure of itself but wrong, check the data chip first. Often the answer is right about the data Cora was given. The real problem is a stale reading, or a source assigned to the wrong tank.</p>
 <p>Rate an answer with the thumbs under it. A thumbs down asks <em>What was wrong with it?</em> Pick a reason, such as <strong>Wrong</strong> or <strong>Missed my tank</strong>, and tap <strong>Send rating</strong>. That's what helps us fix it.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-reef-buddy"><span>Previous</span><b>Reef Buddy</b></a><a class="pn-n" href="/help/mobile-icp-health"><span>Next</span><b>ICP and health reports</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -621,7 +621,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

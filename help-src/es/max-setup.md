@@ -2,7 +2,7 @@
 title: Configurar Cora Max
 description: Empareja un Cora Max nuevo con Cora Mobile por Bluetooth, conéctalo al Wi-Fi, elige sus acuarios y cámbialo de acuario más adelante.
 section: Cora Max
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: mobile-setup
@@ -52,7 +52,7 @@ Todo lo demás se hace en Cora Mobile. Una hoja te guía por cinco pasos, que se
 6. **Listo.** Tu teléfono dice que Cora Max está configurado y muestra un **PIN de recuperación**. Toca el botón que abre el panel de tu acuario, o **Ir a Dispositivos**. Cora Max muestra **Emparejado** y después **Abriendo panel…**.
 
 :::warning Apunta el PIN de recuperación
-El **PIN de recuperación** tiene seis dígitos y es la única forma de entrar en la recuperación de ese Cora Max. Para usarlo, mantén cinco dedos en la esquina superior derecha de la pantalla durante diez segundos y después escribe el PIN. La recuperación te permite volver a configurar el Wi-Fi, emparejar de nuevo, buscar una actualización o restablecer de fábrica. Puedes volver a encontrar el PIN en tu teléfono, en **Dispositivos → tu Cora Max → PIN de recuperación**, pero nunca en el propio Cora Max.
+El **PIN de recuperación** tiene seis dígitos y es la única forma de entrar en la recuperación de ese Cora Max. Cora Max también lo pide antes de restablecer de fábrica o volver a emparejar. Para usarlo, mantén cinco dedos en la esquina superior derecha de la pantalla durante diez segundos y después escribe el PIN. La recuperación te permite volver a configurar el Wi-Fi, emparejar de nuevo, buscar una actualización o restablecer de fábrica. Puedes volver a encontrar el PIN en tu teléfono, en **Dispositivos → tu Cora Max → PIN de recuperación**, pero nunca en el propio Cora Max.
 :::
 
 ### Si el emparejamiento se queda atascado {#if-pairing-gets-stuck}
@@ -95,8 +95,8 @@ Si este Cora Max era el Cora Max principal fijado para el acuario que quitaste, 
 
 ## Actualizaciones {#updates}
 
-Cora Max se actualiza solo. Una versión nueva se descarga en segundo plano y se instala por la noche. Tu versión aparece arriba en **Ajustes → Ajustes de Cora Max**. Más información en [Actualizaciones y recuperación](/help/max-updates).
+Cora Max se actualiza solo. Una versión nueva se descarga en segundo plano y se instala por la noche. Tu versión aparece en **Ajustes → Esta pantalla → Estado**. Más información en [Actualizaciones y recuperación](/help/max-updates).
 
 ## Cambiarlo a otra red Wi-Fi {#moving-it-to-a-different-network}
 
-Ve a **Ajustes → Ajustes de Cora Max → Wi-Fi**, elige la red nueva y escribe la contraseña. Cora Max sigue emparejado, así que no tienes que volver a configurarlo.
+Ve a **Ajustes → Esta pantalla → Wi-Fi y actualizaciones → Wi-Fi**, elige la red nueva y escribe la contraseña. Cora Max sigue emparejado, así que no tienes que volver a configurarlo.

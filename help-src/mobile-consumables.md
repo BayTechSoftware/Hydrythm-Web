@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Use refill alerts so Cora warns you before reagent, dosing liquid, top-off water or filter roll runs out. Open the device from **Devices** (or tap its tile on the dashboard), then tap the **bell** in the top bar.
+Use refill alerts so Cora warns you before reagent, dosing liquid, top-off water or filter roll runs out. Open the device from **Devices** (or tap its tile on the dashboard), then tap **Alerts** in the three-dot menu at the top right.
 
 ## Setting a refill alert {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ The sheet is called **Alerts:** followed by the device's name. If the equipment 
 
 Where to set it:
 
-- **Most devices**: the bell in the top bar of the device's page.
-- **DŌS**: the **Alerts** card on the DŌS page, or the bell. See [Doser alerts](/help/mobile-device-control#doser-alerts).
-- **AquaWiz**: the rule on the **Rules** tab of the [Alert Center](/help/mobile-alerts).
+- **Most devices**: **Alerts** in the three-dot menu of the device's page.
+- **DŌS**: **Alerts** in the DŌS page's three-dot menu. See [Doser alerts](/help/mobile-device-control#doser-alerts).
+- **AquaWiz**: the rule on the **Rules** tab of [Alert thresholds](/help/mobile-alerts).
 
 Most thresholds are in days, not volume. Cora works out how long what's left will last at the rate you're using it. "Four days of calcium left" is something you can act on. "180 mL left" isn't.
 
@@ -39,7 +39,7 @@ Most thresholds are in days, not volume. Cora works out how long what's left wil
 | AquaWiz | Alkalinity supplement left | The warning level set on the controller (100 mL if it reports none) |
 
 
-A consumable alert works like any other alert. It shows in the [Alert Center](/help/mobile-alerts) and can push to your phone. You get **one** notification when a level is crossed, and it clears when the level is back above the threshold.
+A consumable alert works like any other alert. It shows in [Alert thresholds](/help/mobile-alerts) and can push to your phone. You get **one** notification when a level is crossed, and it clears when the level is back above the threshold.
 
 ## Choosing a threshold {#choosing-a-threshold}
 

@@ -109,7 +109,7 @@
 <li><a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a></li>
 <li><a href="/es/help/mobile-maintenance" class="cur" aria-current="page">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
-<li><a href="/es/help/mobile-activity">Actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Registros</summary><ul>
 <li><a href="/es/help/max-records">Diario, fauna y mantenimiento</a></li>
-<li><a href="/es/help/max-activity">Actividad en Cora Max</a></li>
+<li><a href="/es/help/max-activity">Registro de actividad en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -175,7 +175,7 @@
       <p class="twin">En Cora Max: <a href="/es/help/max-records">Diario, fauna y mantenimiento</a></p>
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#summary">El resumen</a></li><li><a href="#adding-a-task">Añadir una tarea</a></li><li><a href="#reminders">Recordatorios</a></li><li><a href="#marking-done">Marcar una tarea como hecha</a></li><li><a href="#done-earlier">Marcar una tarea como hecha antes</a></li><li><a href="#editing">Editar una tarea</a></li><li><a href="#snoozing">Posponer</a></li></ul></nav>
 <p>Mantenimiento guarda las tareas que tu acuario necesita con regularidad, con un recordatorio para cada una.</p>
-<p>Toca <strong>Mantenimiento</strong> en la fila de botones que hay debajo del panel. También está en Ajustes → tu acuario → <strong>Mantenimiento</strong>.</p>
+<p>Toca <strong>Mantenimiento</strong> en los botones de la parte de arriba del panel. También está en <strong>Más para este acuario</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La lista de mantenimiento"><img src="/help/img/mobile-maintenance.webp" alt="La lista de mantenimiento" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>El cumplimiento, las tareas atrasadas y, en cada tarea, cuándo se hizo por última vez y cuándo toca la próxima.</figcaption></figure>
 <h2 id="summary">El resumen</h2>
 <p>Arriba verás el <strong>Cumplimiento de mantenimiento</strong>, la parte de las tareas que ahora mismo están al día, y cuántas tareas están atrasadas.</p>
@@ -212,7 +212,7 @@
 <aside class="cal cal-warning"><p class="cal-t">Marca una tarea como hecha solo cuando la hayas hecho</p><p>La próxima fecha se cuenta a partir de la hora en que hiciste la tarea. Si marcas como hecha una tarea pendiente, se mueven todas las fechas siguientes. Si la hiciste antes, usa <strong>Hecho antes…</strong> y elige la hora real. Si no la hiciste, mejor posponla.</p></aside>
 <p>No hay forma de pausar una tarea. Para una tarea que no toca en esta temporada, posponla <strong>1 mes</strong>, o elimínala y vuelve a añadirla más adelante.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-dosing"><span>Anterior</span><b>Productos de dosificación y la calculadora de dosis</b></a><a class="pn-n" href="/es/help/mobile-livestock"><span>Siguiente</span><b>Fauna</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.395 y Cora Mobile 1.4.57. Última revisión el 2026-10-17.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f628a9e462').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

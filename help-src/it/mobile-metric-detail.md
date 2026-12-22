@@ -2,14 +2,14 @@
 title: Approfondire un parametro
 description: Tocca un widget per vedere lo storico completo di un parametro, confrontare fonti e parametri, escludere una lettura sbagliata e registrare la cura delle sonde.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 Un widget ti mostra un numero. Toccalo per vedere la storia che c'è dietro.
 
-Ci sono due modi per arrivarci. Tocca un widget sulla dashboard, oppure tocca **Storico parametri** nella fila di pulsanti sotto i widget e scegli un parametro. **Storico parametri** elenca ogni parametro che ha dati, anche uno senza widget sulla dashboard.
+Ci sono due modi per arrivarci. Tocca un widget sulla dashboard, oppure tocca **Cronologia** sotto **Altro per questa vasca → Registri** e scegli un parametro. **Cronologia** elenca ogni parametro che ha dati, anche uno senza widget sulla dashboard.
 
 ## Cosa trovi {#what-you-get}
 
@@ -81,7 +81,7 @@ Tocca **Registra cura della sonda** (l'icona del sensore nella barra in alto) e 
 
 ## Registrare una lettura a mano {#logging-a-reading-by-hand}
 
-Le letture si registrano dalla dashboard, non da questa schermata. Tocca **Registra parametri** sotto i widget e inserisci quello che dice il tuo test. L'elenco è raggruppato, e il gruppo **Oligoelementi** comprende iodio, ferro e rame in µg/L, e potassio in mg/L. Le letture registrate a mano contano come tutte le altre. Hanno una fonte e un orario propri, compaiono sul grafico e alimentano Reef Buddy. Sono anche il riferimento con cui Cora controlla la tua attrezzatura. Se vuoi che il risultato di un test appaia come parametro a sé, separato da quello di una sonda, sceglilo in **Test e risultati di laboratorio** in [Mappatura parametri](/help/mobile-probes#tests-and-lab-results).
+Le letture si registrano dalla dashboard, non da questa schermata. Tocca **Registra test**, sotto il nome della vasca, e inserisci quello che dice il tuo test. L'elenco è raggruppato, e il gruppo **Oligoelementi** comprende iodio, ferro e rame in µg/L, e potassio in mg/L. Le letture registrate a mano contano come tutte le altre. Hanno una fonte e un orario propri, compaiono sul grafico e alimentano Reef Buddy. Sono anche il riferimento con cui Cora controlla la tua attrezzatura. Se vuoi che il risultato di un test appaia come parametro a sé, separato da quello di una sonda, sceglilo in **Test e risultati di laboratorio** in [Mappatura parametri](/help/mobile-probes#tests-and-lab-results).
 
 :::note Cora ricontrolla i valori strani
 Se un valore è molto lontano da quelli della vasca finora, Cora ti chiede di confermarlo prima di salvarlo. Così intercetta una virgola al posto sbagliato, o una lettura inserita nel parametro sbagliato. Quando confermi, la lettura viene salvata come al solito.

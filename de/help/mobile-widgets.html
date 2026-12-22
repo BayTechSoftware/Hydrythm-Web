@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Widget-Referenz | Cora Hilfe</title>
-  <meta name="description" content="Jeder Widget-Typ auf dem Dashboard von Cora Mobile, von Wert, Anzeige, Diagramm, Status und Steckdose bis zu den Gerätekacheln, und wann du welchen nimmst.">
+  <meta name="description" content="Jedes Widget auf dem Dashboard von Cora Mobile, von Zahlenstilen, Anzeigen und Diagrammen bis zu kombinierten, Dosier-, Steckdosen- und Gerätekacheln.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/de/help/mobile-widgets">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-widgets">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-widgets">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Widget-Referenz | Cora Hilfe">
-  <meta property="og:description" content="Jeder Widget-Typ auf dem Dashboard von Cora Mobile, von Wert, Anzeige, Diagramm, Status und Steckdose bis zu den Gerätekacheln, und wann du welchen nimmst.">
+  <meta property="og:description" content="Jedes Widget auf dem Dashboard von Cora Mobile, von Zahlenstilen, Anzeigen und Diagrammen bis zu kombinierten, Dosier-, Steckdosen- und Gerätekacheln.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/de/help/mobile-widgets">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -173,26 +173,27 @@
       <nav class="crumbs" aria-label="Navigationspfad"><ol><li><a href="/de/help/">Hilfe</a></li><li><a href="/de/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/de/help/mobile-dashboard">Dein Dashboard</a></li></ol></nav>
       <h1>Widget-Referenz</h1>
       
-      <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#the-widget-types">Die Widget-Typen</a></li><li><a href="#sizing">Größe</a></li><li><a href="#what-a-parameter-widget-shows">Was ein Wasserwert-Widget zeigt</a></li><li><a href="#value">Wert</a></li><li><a href="#gauge">Anzeige</a></li><li><a href="#graph">Diagramm</a></li><li><a href="#status">Status</a></li><li><a href="#outlet">Steckdose</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Dosierpumpen-Kacheln</a></li></ul></nav>
+      <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#the-widget-types">Die Widget-Typen</a></li><li><a href="#sizing">Größe</a></li><li><a href="#what-a-parameter-widget-shows">Was ein Wasserwert-Widget zeigt</a></li><li><a href="#value">Zahlenkacheln</a></li><li><a href="#gauge">Anzeige</a></li><li><a href="#graph">Diagramm</a></li><li><a href="#status">Status</a></li><li><a href="#combined">Kombiniert</a></li><li><a href="#dosing-tile">Dosierung</a></li><li><a href="#outlet">Steckdose</a></li><li><a href="#reefbeat">ReefBeat</a></li><li><a href="#doser-tiles">Dosierpumpen-Kacheln</a></li></ul></nav>
 <p>Ein Widget ist eine Kachel auf deinem Dashboard, und es zeigt eine Sache. Diese Seite geht jeden Typ durch und was du daran einstellen kannst.</p>
 <p>Widgets fügst du im <a href="/de/help/mobile-dashboard-editing">Dashboard-Editor</a> hinzu und ordnest sie dort an. Tippe dort auf ein Widget, um seine Einstellungen zu öffnen: <strong>Typ</strong> und <strong>Wasserwert</strong> bei einem Wasserwert, die Steckdose oder das Gerät bei den anderen, dann <strong>Breite</strong> und <strong>Höhe</strong> und <strong>Zeitraum</strong> bei einem Diagramm.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Das Einstellungsfenster eines Widgets in Cora Mobile"><img src="/help/img/mobile-widget-config.webp" alt="Das Einstellungsfenster eines Widgets in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Die untere Hälfte der Einstellungen eines Widgets: der Wasserwert, Breite, Höhe und Zeitraum, dann Entfernen und Fertig.</figcaption></figure>
 <h2 id="the-widget-types">Die Widget-Typen</h2>
-<div class="tw"><table class="stack"><thead><tr><th>Typ</th><th>Zeigt</th></tr></thead><tbody><tr><td data-th="Typ"><strong>Wert</strong></td><td data-th="Zeigt">Den aktuellen Messwert, seine Einheit, sein Alter und seine Quelle</td></tr><tr><td data-th="Typ"><strong>Anzeige</strong></td><td data-th="Zeigt">Einen Bogen mit deinem Bereich als Band und einem Knopf beim Wert</td></tr><tr><td data-th="Typ"><strong>Diagramm</strong></td><td data-th="Zeigt">Einen Trend über einen Zeitraum, den du wählst</td></tr><tr><td data-th="Typ"><strong>Status</strong></td><td data-th="Zeigt">Den Messwert als einfachen Text mit einem farbigen Punkt</td></tr><tr><td data-th="Typ"><strong>Steckdose</strong></td><td data-th="Zeigt">Eine Steuerung mit drei Stellungen: Auto, Aus, Ein</td></tr><tr><td data-th="Typ"><strong>ReefBeat</strong></td><td data-th="Zeigt">Ein Red Sea™-Gerät, mit seiner eigenen Zusammenfassung</td></tr><tr><td data-th="Typ"><strong>Apex-Modul</strong></td><td data-th="Zeigt">Ein eingebautes Apex-Modul, etwa ein Trident oder DŌS</td></tr><tr><td data-th="Typ"><strong>Jecod™</strong></td><td data-th="Zeigt">Eine Jecod-Pumpe, mit Modus und Intensität</td></tr></tbody></table></div>
-<p>Alles nach Steckdose ist eine <strong>Gerätekachel</strong>. Jede gehört zu einem Stück Ausrüstung statt zu einem Wasserwert und zeigt, was dieses Gerät meldet. Cora Max hat außerdem eine Kachel <strong>Szene</strong>, die du auf Cora Max hinzufügst. Siehe <a href="/de/help/max-dashboard-editing">Das Cora Max-Dashboard bearbeiten</a>.</p>
+<div class="tw"><table class="stack"><thead><tr><th>Typ</th><th>Zeigt</th></tr></thead><tbody><tr><td data-th="Typ"><strong>Kompakt</strong>, <strong>Zielbereich</strong>, <strong>Trend</strong>, <strong>Änderung</strong>, <strong>Detailliert</strong></td><td data-th="Zeigt">Einen Messwert als Zahl, in fünf Stilen</td></tr><tr><td data-th="Typ"><strong>Anzeige</strong></td><td data-th="Zeigt">Den Messwert auf einer Skala</td></tr><tr><td data-th="Typ"><strong>Diagramm</strong></td><td data-th="Zeigt">Einen Trend über einen Zeitraum, den du wählst</td></tr><tr><td data-th="Typ"><strong>Status</strong></td><td data-th="Zeigt">Den Messwert als einfachen Text</td></tr><tr><td data-th="Typ"><strong>Kombiniert</strong></td><td data-th="Zeigt">Mehrere Messwerte in einer Kachel</td></tr><tr><td data-th="Typ"><strong>Dosierung</strong></td><td data-th="Zeigt">Deine Dosierköpfe in einer Kachel</td></tr><tr><td data-th="Typ"><strong>Steckdose</strong></td><td data-th="Zeigt">Eine Steuerung mit drei Stellungen: Auto, Aus, Ein</td></tr><tr><td data-th="Typ"><strong>ReefBeat</strong></td><td data-th="Zeigt">Ein Red Sea™-Gerät, mit seiner eigenen Zusammenfassung</td></tr><tr><td data-th="Typ"><strong>Apex-Modul</strong></td><td data-th="Zeigt">Ein eingebautes Apex-Modul, etwa ein Trident oder DŌS</td></tr><tr><td data-th="Typ"><strong>Jecod™</strong></td><td data-th="Zeigt">Eine Jecod-Pumpe, mit Modus und Intensität</td></tr></tbody></table></div>
+<p>Die nach <strong>Steckdose</strong> aufgeführten Kacheln sind <strong>Gerätekacheln</strong>. Jede gehört zu einem Stück Ausrüstung statt zu einem Wasserwert und zeigt, was dieses Gerät meldet. Cora Max hat außerdem eine Kachel <strong>Szene</strong>, die du auf Cora Max hinzufügst. Siehe <a href="/de/help/max-dashboard-editing">Das Cora Max-Dashboard bearbeiten</a>.</p>
 <h2 id="sizing">Größe</h2>
-<p><strong>Breite</strong> und <strong>Höhe</strong> können jeweils <strong>1×</strong> oder <strong>2×</strong> sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Ein Diagramm ist nie eine Zelle breit. Auf einem Dashboard mit drei Spalten belegt eine zwei Zellen breite Anzeige zwei Drittel der Zeile. Das ist meist eine gute Form für deinen wichtigsten Wasserwert.</p>
+<p><strong>Breite</strong> und <strong>Höhe</strong> können jeweils <strong>1×</strong> oder <strong>2×</strong> sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Kacheln <strong>Kombiniert</strong> und <strong>Dosierung</strong> können so breit wie das Dashboard sein. Diagramme und kombinierte Kacheln sind mindestens zwei Zellen breit.</p>
 <h2 id="what-a-parameter-widget-shows">Was ein Wasserwert-Widget zeigt</h2>
-<p>Die Widgets Wert, Anzeige, Diagramm und Status zeigen alle einen gemessenen Wasserwert, und sie zeigen immer drei Dinge. Steckdosen- und Gerätekacheln zeigen ihren eigenen Zustand, weil hinter ihnen kein einzelner Messwert steht.</p>
-<ul><li><strong>Den Wert</strong>, in großer Schrift</li><li><strong>Das Alter</strong> (<code>now</code>, <code>1h</code>, <code>2d</code>), also wie lange es her ist, dass die Quelle den Wert zuletzt bestätigt hat. Bei einer Sonde ist das, wann ihr Gerät sich zuletzt gemeldet hat, ein gleichbleibender Messwert bleibt also frisch. Bei einem Testkit- oder ICP-Ergebnis ist es, wann du den Test gemacht hast. Mehr dazu unter <a href="/de/help/mobile-dashboard#how-to-read-a-parameter-widget">Dein Dashboard lesen</a>.</li><li><strong>Die Quelle</strong>, ein kleines Abzeichen, das sagt, woher die Zahl kommt</li></ul>
+<p>Eine Wasserwert-Kachel zeigt den Namen des Wasserwerts und den neuesten Wert. Ein Messwert im Bereich zeigt keine Warnung. Braucht einer deinen Blick, wird die Kachel bernsteinfarben oder rot und sagt warum, etwa <strong>Nahe Grenze</strong> oder <strong>Über dem Ziel</strong>. Siehe <a href="/de/help/mobile-dashboard#colours">Farben</a>.</p>
+<p>Sobald ein Messwert älter als 15 Minuten ist, zeigt die Kachel auch sein Alter, etwa <code>1h</code> oder <code>2d</code>. Mehr dazu unter <a href="/de/help/mobile-dashboard#how-to-read-a-parameter-widget">Dein Dashboard lesen</a>.</p>
 <p>Ein Wasserwert-Widget hat keine eigene Einstellung für Bereich oder Quelle. Der Bereich kommt aus den Warnschwellen des Beckens (drück auf dem Dashboard lange auf das Widget) und die Quelle aus der <a href="/de/help/mobile-probes">Parameterzuordnung</a>. Tippe auf dem Dashboard auf das Widget, um seinen ganzen Verlauf, jede Quelle, die ihn meldet, und dein Warnband zu sehen.</p>
-<h2 id="value">Wert</h2>
-<p>Das ist die reine Zahl. Sie zeigt den aktuellen Messwert, seine Einheit, wie alt er ist und woher er kommt.</p>
-<p>Nimm ihn für Wasserwerte, bei denen du eher auf die Zahl schaust als auf den Trend, etwa Calcium, Magnesium oder Nitrat.</p>
+<h2 id="value">Zahlenkacheln</h2>
+<p>Eine Zahlenkachel zeigt den Messwert in großer Schrift. Wähl einen Stil:</p>
+<div class="tw"><table class="stack"><thead><tr><th>Stil</th><th>Ergänzt zur Zahl</th></tr></thead><tbody><tr><td data-th="Stil"><strong>Kompakt</strong></td><td data-th="Ergänzt zur Zahl">Nichts. Nur den Wert und gegebenenfalls eine Warnung</td></tr><tr><td data-th="Stil"><strong>Zielbereich</strong></td><td data-th="Ergänzt zur Zahl">Einen Balken, der zeigt, wo der Wert im Vergleich zu deinem Ziel liegt</td></tr><tr><td data-th="Stil"><strong>Trend</strong></td><td data-th="Ergänzt zur Zahl">Wie weit er sich bewegt hat, und ein kleines Diagramm</td></tr><tr><td data-th="Stil"><strong>Änderung</strong></td><td data-th="Ergänzt zur Zahl">Die Änderung in großer Schrift und den Wert, von dem aus er sich bewegt hat</td></tr><tr><td data-th="Stil"><strong>Detailliert</strong></td><td data-th="Ergänzt zur Zahl">Ein größeres Diagramm mit Tiefstwert, Höchstwert, Durchschnitt und Ziel</td></tr></tbody></table></div>
+<p>Testkit- und Laborergebnisse werden mit dem Test davor verglichen. Sonden und automatische Tester werden mit dem Stand vor 24 Stunden verglichen.</p>
+<p>Eine kleine Kachel zeigt weniger. <strong>Detailliert</strong> braucht eine Kachel, die zwei Zellen breit und zwei hoch ist, und erscheint als <strong>Trend</strong>, wo kein Platz ist. <strong>Zielbereich</strong> erscheint auch als <strong>Trend</strong>, wenn es keinen Bereich gibt. Auf einer schmalen Kachel, etwa auf einem Dashboard mit 4 Spalten, siehst du vielleicht nur Name, Wert und Einheit.</p>
 <h2 id="gauge">Anzeige</h2>
-<p>Eine Anzeige ist ein Bogen, auf dem dein Warnbereich markiert ist, mit einem Knopf beim aktuellen Wert. Die Farbe des Knopfs sagt dir, wo du stehst: im Bereich, abdriftend oder außerhalb.</p>
+<p>Eine Anzeige zeigt, wo der Wert auf einer Skala liegt. Eine große Kachel zeichnet einen Bogen mit dem Wert in der Mitte. Eine kleine Kachel zeigt den Wert mit einem schmalen Balken darunter. Rote Markierungen erscheinen am Ende der Skala, wenn der Wert nah an dieser Grenze oder darüber hinaus ist. Ohne Bereich gibt es keine Markierung.</p>
 <p>Nimm sie für die Wasserwerte, die du aktiv steuerst, etwa Alkalinität, pH, Salinität oder Temperatur.</p>
-<aside class="cal cal-note"><p class="cal-t">Mach Anzeigen mindestens zwei Spalten breit</p><p>In einer Spalte ist der Bogen zu klein, um ihn schnell abzulesen. Fehlt dir Platz, nimm ein Widget <strong>Wert</strong>.</p></aside>
 <h2 id="graph">Diagramm</h2>
 <p>Ein Diagramm ist eine kleine Verlaufskurve über einen Zeitraum, den du wählst: 1h, 6h, 24h, 7d, 30d oder 1y. Es markiert Höchst- und Tiefstwert und beschriftet den aktuellen Wert.</p>
 <p>Bei einem Wasserwert, den du testest (mit einem Trident oder einem Testkit), verbindet die Linie deine echten Tests. Gibt es im Zeitraum nur einen Test, kommt die Linie vom Test davor, und es gibt keinen Höchst- oder Tiefstwert. Gibt es im Zeitraum keinen Test oder nichts Früheres, mit dem sich ein einzelner Test verbinden ließe, zeigt die Kachel <strong>Wird gesammelt…</strong> statt einer Linie.</p>
@@ -200,9 +201,18 @@
 <p>Ein Diagramm ist immer <strong>mindestens zwei Zellen breit</strong>. Eine Verlaufskurve, die in eine Zelle gequetscht ist, sagt dir nichts, deshalb lässt der Editor das nicht zu.</p>
 <aside class="cal cal-note"><p class="cal-t">Wähl den Zeitraum, der zum Wasserwert passt</p><p>pH schwankt im Tagesrhythmus, 24 Stunden zeigen dir also das Muster. Alkalinität bewegt sich über Tage, 7 oder 30 Tage sagen dir also viel mehr.</p></aside>
 <h2 id="status">Status</h2>
-<p>Das zeigt den Messwert als einfachen Text, mit einem farbigen Punkt für im Bereich, abdriftend oder außerhalb. Nimm es für einen Wasserwert, der keinen sinnvollen Bereich für eine Anzeige hat.</p>
+<p>Das zeigt den Messwert als einfachen Text. Braucht er deinen Blick, steht dort <strong>Nahe Grenze</strong> oder <strong>Außerhalb</strong>. Nimm es für einen Wasserwert, der keinen sinnvollen Bereich für eine Anzeige hat.</p>
+<h2 id="combined">Kombiniert</h2>
+<p>Eine Kachel für mehrere Messwerte. Tippe auf einen Messwert, um seinen Verlauf zu öffnen.</p>
+<ul><li><strong>Wasserchemie</strong>: Alkalinität, Calcium und Magnesium.</li><li><strong>Nährstoffe</strong>: Nitrat und Phosphat.</li><li><strong>Temperatur</strong>: die letzten 24 Stunden, mit einer Zeile unter dem Diagramm, die zeigt, wann Heizung, Kühler oder Lüfter an waren. Prüf in den Einstellungen der Kachel unter <strong>Heizung und Kühlung</strong>, ob jede Steckdose richtig benannt ist.</li><li><strong>pH und Raum-CO₂</strong>: beide in einem Diagramm. Es wird angeboten, wenn das Becken das Raum-CO₂ misst.</li></ul>
+<h2 id="dosing-tile">Dosierung</h2>
+<p>Eine Kachel für die Dosierköpfe des Beckens, von deinem Apex DŌS, deiner ReefDose oder deinen Jecod-Dosierpumpen.</p>
+<ul><li>Ein voller Balken ist das, was die Pumpe als abgegeben meldet.</li><li>Eine schwarze Markierung zeigt, wo der Zeitplan inzwischen sein sollte.</li><li>Ein gestrichelter leerer Balken heißt, dass die Dosierpumpe keine Abgaben meldet. Eine geplante Dosis wird nie als abgegeben gezeigt.</li></ul>
+<p>Blau heißt im Plan, Bernstein heißt, es wird knapp, und Rot heißt eine verpasste Dosis, ein leerer Behälter oder ein Fehler. Die Kachel schreibt den Grund dazu. Sie zeigt auch die nächste Dosis und was übrig ist, wo die Dosierpumpe das meldet.</p>
+<p>Die Kachel zeigt nur, was die Dosierpumpe meldet. Sie kann nicht feststellen, ob wirklich Flüssigkeit im Becken angekommen ist. Prüf also wie gewohnt deine Behälter und teste dein Wasser.</p>
+<p>In den Einstellungen der Kachel kannst du die Köpfe ordnen und einige ausblenden.</p>
 <h2 id="outlet">Steckdose</h2>
-<p>Das ist ein Schalter mit drei Stellungen für eine Apex-Steckdose: <strong>Auto</strong>, <strong>Aus</strong> und <strong>Ein</strong>. Du wählst, welche Steckdose er steuert.</p>
+<p>Das ist ein Schalter mit drei Stellungen für eine Steckdose, etwa eine Apex-Steckdose: <strong>Auto</strong>, <strong>Aus</strong> und <strong>Ein</strong>. Du wählst, welche Steckdose er steuert.</p>
 <ul><li><strong>Auto</strong> gibt die Steckdose an das zurück, was sie normalerweise steuert. Das kann ein Zeitplan sein, eine Regel oder der Controller, zu dem sie gehört.</li><li><strong>Aus</strong> und <strong>Ein</strong> sind manuelle Übersteuerungen. Sie bleiben, bis du sie zurückstellst.</li></ul>
 <aside class="cal cal-warning"><p class="cal-t">Manuelle Übersteuerungen laufen nicht ab</p><p>Aus heißt aus, bis du es zurück auf Auto stellst. Schaltest du eine Rückförderpumpe aus, um im Becken zu arbeiten, stell sie danach zurück auf Auto. Cora tut das nicht für dich.</p></aside>
 <h2 id="reefbeat">ReefBeat</h2>
@@ -212,7 +222,7 @@
 <p>Eine Kachel für eine Dosierpumpe (ein Apex DŌS oder ein ReefDose) zeigt eine Zeile pro Kopf. Ein Kopfname wird nie unter eine lesbare Größe verkleinert. Auf einer hohen Kachel nimmt die Zeile zwei Zeilen ein, mit dem Namen in der ersten und dem, was übrig ist, in der zweiten, zum Beispiel <em>40d</em> und <em>2.8 L</em>. Auf einer niedrigen Kachel fällt die Detailzeile weg, und der Name bleibt lesbar.</p>
 <p>Leg mit <strong>Restmenge anzeigen als</strong> fest, was zuerst kommt: <strong>Tage</strong> oder <strong>Milliliter (mL)</strong>. Ein ReefDose-Kopf ohne eigenen Namen wird als Gerätename, gefolgt von "Kopf" und seiner Nummer, angezeigt. Eine Jecod-Dosierpumpen-Kachel ist nur zum Lesen und zeigt den Tagesplan, weil Jecod nicht meldet, wie viel noch in der Flasche ist.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-dashboard-editing"><span>Zurück</span><b>Dein Dashboard bearbeiten</b></a><a class="pn-n" href="/de/help/mobile-sharing"><span>Weiter</span><b>Dein Becken teilen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-10-18.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -603,7 +613,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

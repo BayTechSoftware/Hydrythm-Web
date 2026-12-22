@@ -81,7 +81,7 @@ Auf der Seite eines Geräts steht, ob du es von unterwegs über das Cora Max des
 
 ## Ausrüstung hinzufügen {#adding-equipment}
 
-1. Tippe im Tab **Geräte** auf **Gerät hinzufügen**.
+1. Tippe im Tab **Geräte** oben auf **+** (**Gerät hinzufügen**). Ist noch nichts aufgelistet, hat die Seite auch eine Taste **Gerät hinzufügen**.
 2. Wähl **Cora-Produkte** für Cora-eigene Geräte oder **Andere Marken** für den Rest: **Neptune Apex**, **Red Sea**, **Jecod** oder **AquaWiz**.
 3. Folge den Schritten der Marke. Je nach Marke ist das ein Netzwerkscan, eine IP-Adresse, eine Anmeldung oder ein Geräteschlüssel. [Deine Ausrüstung verbinden](/help/mobile-connections) hat die Schritte für jede Marke.
 4. Wähl das Becken, zu dem es gehört.
@@ -113,12 +113,12 @@ Cora prüft das primäre Cora Max des Beckens oder, wenn keins gewählt ist, das
 
 ## Die Seite eines Geräts {#a-devices-page}
 
-Tippe auf ein beliebiges Gerät in der Liste, um seine Seite zu öffnen. Zuerst kommen seine Steuerungen, dann Bereiche, die bei jeder Marke gleich funktionieren.
+Tippe auf ein beliebiges Gerät in der Liste, um seine Seite zu öffnen. Seine Steuerungen stehen auf der Seite. Ein Drei-Punkte-Menü oben rechts hat **Umbenennen**, **Warnungen**, **Einstellungen** und **Gerät entfernen**, jeweils nur, was das Gerät unterstützt.
 
 - **Status** zeigt den Zustand, **Modell** und **Firmware** und, wenn das Gerät nicht normal arbeitet, wann Cora zuletzt von ihm gehört hat (**Zuletzt gesehen**). Seriennummer und andere Kennungen (Geräte-ID, Hardware-ID, MAC-Adresse) bleiben verborgen, bis du auf **Details anzeigen** tippst. Mit **Details ausblenden** schließt du sie wieder.
-- **Becken** zeigt, welchem Becken (oder welchen Becken) es zugewiesen ist, oder **Kein Becken zugewiesen**. Tippe auf **Ändern**, um es neu zuzuweisen.
-- **Verbindung** ist, wo du seine IP-Adresse, Anmeldung oder seinen Geräteschlüssel bearbeitest.
-- **Gerät entfernen**, ganz unten.
+- **Becken**, unter **Einstellungen** im Menü, zeigt, welchem Becken (oder welchen Becken) es zugewiesen ist, oder **Kein Becken zugewiesen**. Tippe auf **Ändern**, um es neu zuzuweisen.
+- **Verbindung**, ebenfalls unter **Einstellungen**, ist, wo du seine IP-Adresse, Anmeldung oder seinen Geräteschlüssel bearbeitest.
+- **Gerät entfernen** steht im Menü.
 
 Cora Max und Neptune Apex können mehr als ein Becken versorgen, deshalb ist ihre Beckenauswahl eine Checkliste. Cora Max kann bis zu vier zugewiesen bekommen. Siehe [Mehr als ein Cora-Gerät](/help/mobile-multi-device). Alles andere versorgt immer ein Becken. Wählst du ein anderes, wandert das Gerät dorthin und verschwindet beim alten.
 
@@ -130,7 +130,7 @@ Was die Steuerungen jeder Marke tun, steht unter [Deine Ausrüstung steuern](/he
 
 ## Umbenennen {#renaming}
 
-Öffne das Gerät und tippe auf den Stift neben seinem Namen. Nimm den Namen, den du im Alltag benutzt, etwa "Rückförderung", "Gyre links" oder "Heizer Technikbecken". Der Name erscheint auf Widgets, in Warnungen und in allem, was du Cora fragst.
+Öffne das Gerät und tippe in seinem Drei-Punkte-Menü auf **Umbenennen**. Nimm den Namen, den du im Alltag benutzt, etwa "Rückförderung", "Gyre links" oder "Heizer Technikbecken". Der Name erscheint auf Widgets, in Warnungen und in allem, was du Cora fragst.
 
 Namen können bis zu 40 Zeichen lang sein. Lass den Namen leer, um zum eigenen Namen des Geräts zurückzukehren. Haben zwei Geräte derselben Art keinen Namen, unterscheidet Cora sie mit einem kurzen Code hinter dem Namen. Eine Seriennummer nutzt Cora nie als Namen. Überall, wo ein Gerät aufgelistet ist, etwa in der Parameterzuordnung oder im Dashboard-Editor von Cora Max, steht es unter dem Namen, den du ihm gegeben hast; Seriennummer oder ID stehen nur hinter **Details anzeigen** auf seiner Seite.
 
@@ -162,7 +162,7 @@ Meldet sich ein Gerät nicht mehr, kann Cora dich warnen. Die Zeiten stehen unte
 
 ## Ein Gerät entfernen {#removing-a-device}
 
-Öffne das Gerät und tippe auf **Gerät entfernen**, oder wisch seine Zeile im Tab Geräte nach links. Cora bittet um Bestätigung: *"{name} wird aus Cora entfernt. Das Gerät selbst wird dabei nicht zurückgesetzt oder verändert."*
+Öffne das Gerät und tippe im Drei-Punkte-Menü auf **Gerät entfernen**, oder wisch seine Zeile im Tab Geräte nach links. Cora bittet um Bestätigung: *"{name} wird aus Cora entfernt. Das Gerät selbst wird dabei nicht zurückgesetzt oder verändert."*
 
 **Deine Messwerte bleiben erhalten.** Ein Gerät zu entfernen beendet, dass Cora neue Daten von ihm sammelt. Der Verlauf, den es schon gesammelt hat, bleibt beim Becken, und jedes Widget, das es genutzt hat, behält seine vergangenen Messwerte.
 

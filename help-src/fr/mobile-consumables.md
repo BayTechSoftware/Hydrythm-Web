@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Utilisez les alertes de réapprovisionnement pour que Cora vous prévienne avant que le réactif, le liquide de dosage, l’eau d’appoint ou le rouleau filtrant ne s’épuise. Ouvrez l’appareil depuis **Appareils** (ou touchez sa tuile sur le tableau de bord), puis touchez la **cloche** dans la barre du haut.
+Utilisez les alertes de réapprovisionnement pour que Cora vous prévienne avant que le réactif, le liquide de dosage, l’eau d’appoint ou le rouleau filtrant ne s’épuise. Ouvrez l’appareil depuis **Appareils** (ou touchez sa tuile sur le tableau de bord), puis touchez **Alertes** dans le menu à trois points en haut à droite.
 
 ## Régler une alerte de réapprovisionnement {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ La feuille s’appelle **Alertes :** suivi du nom de l’appareil. Si l’équi
 
 Où le régler :
 
-- **La plupart des appareils** : la cloche dans la barre du haut de la page de l’appareil.
-- **DŌS** : la carte **Alertes** sur la page du DŌS, ou la cloche. Voir [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
-- **AquaWiz** : leur règle dans l’onglet **Règles** du [Centre d’alertes](/help/mobile-alerts).
+- **La plupart des appareils** : **Alertes** dans le menu à trois points de la page de l’appareil.
+- **DŌS** : **Alertes** dans le menu à trois points de la page du DŌS. Voir [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
+- **AquaWiz** : leur règle dans l’onglet **Règles** de [Seuils d’alerte](/help/mobile-alerts).
 
 La plupart des seuils se règlent en jours, pas en volume. Cora calcule combien de temps durera ce qui reste au rythme où vous l’utilisez. « Encore quatre jours de calcium » vous permet d’agir. « Encore 180 mL », non.
 
@@ -39,7 +39,7 @@ La plupart des seuils se règlent en jours, pas en volume. Cora calcule combien 
 | AquaWiz | Produit d’alcalinité restant | Le seuil d’alerte réglé sur le contrôleur (100 mL s’il n’en signale pas) |
 
 
-Une alerte de consommable fonctionne comme les autres alertes. Elle apparaît dans le [Centre d’alertes](/help/mobile-alerts) et peut arriver sur votre téléphone. Vous recevez **une seule** notification quand un niveau passe le seuil, et l’alerte se ferme quand le niveau repasse au-dessus du seuil.
+Une alerte de consommable fonctionne comme les autres alertes. Elle apparaît dans [Seuils d’alerte](/help/mobile-alerts) et peut arriver sur votre téléphone. Vous recevez **une seule** notification quand un niveau passe le seuil, et l’alerte se ferme quand le niveau repasse au-dessus du seuil.
 
 ## Choisir un seuil {#choosing-a-threshold}
 

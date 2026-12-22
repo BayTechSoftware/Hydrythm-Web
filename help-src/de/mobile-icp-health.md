@@ -2,7 +2,7 @@
 title: ICP und Gesundheitsberichte
 description: Ein ICP-Test-PDF hochladen oder vom Labor schicken lassen, die Bewertung lesen, jedes Element über die Zeit verfolgen und einen Gesundheitsbericht erstellen.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Tippe auf **Genehmigen**, um es zu übernehmen, oder auf **Ablehnen**, um es zu 
 
 ### Vertraute Labore und was Labore sehen können {#trusted-labs}
 
-**Einstellungen → Cora Assistant → Vertraute Labore** listet jedes Labor auf, dem du vertraut hast. Die Liste erscheint, sobald du mindestens einem vertraut hast. **Entziehen** entfernt ein Labor, sein nächstes Ergebnis braucht dann wieder deine Genehmigung.
+**Einstellungen → Datenfreigabe → Vertraute Labore** listet jedes Labor auf, dem du vertraut hast. Die Liste erscheint, sobald du mindestens einem vertraut hast. **Entziehen** entfernt ein Labor, sein nächstes Ergebnis braucht dann wieder deine Genehmigung.
 
 **Analyse von Cora mit Labors teilen**, auf demselben Bildschirm, entscheidet, was ein Labor sieht, nachdem es dir ein Ergebnis geschickt hat. Eingeschaltet sieht es die Bewertungen und die geschriebene Analyse von Cora. Ausgeschaltet sieht es nur, dass das Ergebnis zugestellt wurde. Es ist aus, bis du es einschaltest. Derselbe Schalter erscheint auch bei einem Bericht, den dir ein Labor geschickt hat.
 
@@ -136,4 +136,4 @@ Zusätzlich zur Grenze deines Abos nimmt Cora bis zu 10 ICP-Uploads pro Tag an. 
 
 Der Intelligenz-Bildschirm hält die beiden Arten getrennt. Laborergebnisse stehen unter **ICP-BERICHTE** und erstellte Bewertungen unter **GESUNDHEITSBERICHTE**. Jede Liste zeigt die neuesten zuerst, mit ihrer Bewertung. Tippe auf einen, um ihn wieder vollständig zu öffnen.
 
-Du erreichst sie auch über **Einstellungen**: Öffne ein Becken, dann **ICP-Berichte** oder **Gesundheitsberichte**.
+Beide Listen stehen im Tab **Intelligenz**. Wähl oben das Becken.

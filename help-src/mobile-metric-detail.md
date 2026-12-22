@@ -2,14 +2,14 @@
 title: Looking into a parameter
 description: Tap a widget to see a parameter's full history, compare sources and parameters, exclude a bad reading and record probe care.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 7
 group: Your dashboard
 ---
 
 A widget shows you a number. Tap it to see the story behind that number.
 
-There are two ways in. Tap a widget on the dashboard, or tap **Parameter History** in the row of buttons under the widgets and choose a parameter. **Parameter History** lists every parameter that has data, even one with no widget on the dashboard.
+There are two ways in. Tap a widget on the dashboard, or tap **History** under **More for this tank → Records** and choose a parameter. **History** lists every parameter that has data, even one with no widget on the dashboard.
 
 ## What you get {#what-you-get}
 
@@ -81,7 +81,7 @@ Tap **Record probe care** (the sensor icon in the top bar) and pick what you did
 
 ## Logging a reading by hand {#logging-a-reading-by-hand}
 
-You log readings from the dashboard, not from this screen. Tap **Log Parameters** under the widgets and enter what your test kit says. The list is grouped, and the **Trace** group covers iodine, iron and copper in µg/L, and potassium in mg/L. Hand-logged readings count as much as any other. They get their own source and time, show on the chart and feed Reef Buddy. They're also what Cora checks your equipment against. If you want a test kit's result to show as a parameter of its own, apart from a probe's, choose it in **Tests and lab results** in [Parameter Mapping](/help/mobile-probes#tests-and-lab-results).
+You log readings from the dashboard, not from this screen. Tap **Log test**, under the tank name, and enter what your test kit says. The list is grouped, and the **Trace** group covers iodine, iron and copper in µg/L, and potassium in mg/L. Hand-logged readings count as much as any other. They get their own source and time, show on the chart and feed Reef Buddy. They're also what Cora checks your equipment against. If you want a test kit's result to show as a parameter of its own, apart from a probe's, choose it in **Tests and lab results** in [Parameter Mapping](/help/mobile-probes#tests-and-lab-results).
 
 :::note Cora double-checks odd-looking entries
 If a value is far from where the tank has been, Cora asks you to confirm it before saving. This catches a decimal point in the wrong place, or a reading entered under the wrong parameter. Once you confirm, the reading is saved as usual.

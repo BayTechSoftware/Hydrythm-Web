@@ -2,7 +2,7 @@
 title: ICP e report di salute
 description: Carica il PDF di un test ICP o fallo inviare dal tuo laboratorio, leggi il punteggio, segui ogni elemento nel tempo e avvia un Report di salute di tutto l'impianto.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 34
 group: Intelligence
 twin: max-intelligence
@@ -66,7 +66,7 @@ Tocca **Approva** per farlo entrare, oppure **Rifiuta** per eliminarlo senza agg
 
 ### Laboratori affidabili e cosa vedono i laboratori {#trusted-labs}
 
-**Impostazioni → Cora Assistant → Laboratori affidabili** elenca ogni laboratorio di cui ti sei fidato. L'elenco compare dopo che ti sei fidato di almeno uno. **Revoca** toglie un laboratorio, così il suo prossimo risultato ha di nuovo bisogno della tua approvazione.
+**Impostazioni → Condivisione dei dati → Laboratori affidabili** elenca ogni laboratorio di cui ti sei fidato. L'elenco compare dopo che ti sei fidato di almeno uno. **Revoca** toglie un laboratorio, così il suo prossimo risultato ha di nuovo bisogno della tua approvazione.
 
 **Condividi l'analisi di Cora con i laboratori**, nella stessa schermata, decide cosa vede un laboratorio dopo che ti ha inviato un risultato. Se è attivo, vede i punteggi e l'analisi scritta di Cora. Se è spento, vede solo che il risultato è stato consegnato. È spento finché non lo accendi. Lo stesso interruttore compare anche su un report che ti ha inviato un laboratorio.
 
@@ -136,4 +136,4 @@ Oltre al limite del tuo piano, Cora accetta fino a 10 caricamenti ICP al giorno.
 
 La schermata Intelligence tiene separati i due tipi. I risultati di laboratorio sono sotto **RAPPORTI ICP** e le valutazioni generate sotto **RAPPORTI DI SALUTE**. Ogni elenco mostra prima il più recente, con il suo punteggio. Toccane uno per riaprirlo per intero.
 
-Ci arrivi anche dalle **Impostazioni**: apri una vasca, poi **Report ICP** o **Report di salute**.
+I due elenchi sono nella scheda **Intelligence**. Scegli la vasca in alto.

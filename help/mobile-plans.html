@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -191,7 +191,7 @@
 <p>Voice sessions have their own count, and every spoken reply also uses up your message allowance. Every paid plan includes Reef Buddy, ICP upload and analysis for the labs Cora reads, comparison with your own history, and <strong>Design with AI</strong> for dashboards (up to 5 successful designs a day for each tank; the day resets at midnight UTC).</p>
 <aside class="cal cal-note"><p class="cal-t">The Expert plan isn't the Cora Max screen</p><p>The <strong>Expert plan</strong> is a subscription. <strong>Cora Max</strong> is the screen that sits by your tank. You don't need one to have the other.</p></aside>
 <h3 id="which-tanks-get-ai">Which tanks get AI</h3>
-<p>Reef Buddy and AI monitoring cover as many tanks as your plan allows, counted from the top of <strong>Settings → Reorder tanks</strong>. To bring a tank in, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.</p>
+<p>Reef Buddy and AI monitoring cover as many tanks as your plan allows, counted from the top of <strong>Settings → Manage tanks → Reorder tanks</strong>. To bring a tank in, move it up the list. Removed tanks don't take a place. A tank you are still cycling (New Tank Mode) is always covered and doesn't use up a place.</p>
 <h2 id="subscribing">Subscribing or upgrading</h2>
 <ol><li>Open <strong>Settings</strong> and tap the account card at the top. <strong>Account &amp; Subscription</strong> opens.</li><li>Next to your plan, tap <strong>See plans</strong> (on Free or the trial), <strong>Upgrade</strong> (on Essential) or <strong>Upgrade to Expert</strong> (on Advanced).</li><li>Choose <strong>Monthly</strong> or <strong>Annual</strong>. The annual price shows how much you save.</li><li>Pick a plan and tap <strong>Subscribe</strong>.</li><li>Confirm with the App Store or Google Play. Your new plan unlocks as soon as the store confirms it.</li></ol>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The plan picker in Cora Mobile, with Monthly and Annual"><img src="/help/img/mobile-paywall.webp" alt="The plan picker in Cora Mobile, with Monthly and Annual" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Pick Monthly or Annual, then a plan, then Subscribe.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>If it still isn't there, tap <strong>Restore Purchases</strong>. If Settings says <em>Couldn't verify your plan</em>, check your connection and tap <strong>Retry</strong>. Your access doesn't change while Cora checks. If none of that works, email <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> with the date you bought it.</p>
 <p>Your data stays yours whatever plan you're on. More in <a href="/help/mobile-data-export">Exporting your data and deleting your account</a>. To report a billing problem from inside Cora Mobile, see <a href="/help/mobile-support">Reporting a problem</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-multi-device"><span>Previous</span><b>More than one Cora device</b></a><a class="pn-n" href="/help/mobile-data-export"><span>Next</span><b>Exporting your data and deleting your account</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-18.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

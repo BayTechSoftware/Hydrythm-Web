@@ -2,7 +2,7 @@
 title: Planes y suscripciones
 description: Qué incluyen los planes Free, prueba gratuita, Essential, Advanced y Expert, cómo suscribirte o mejorar tu plan, dónde ver tu uso y cómo cancelar en iPhone o Android.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 38
 group: Settings and account
 ---
@@ -69,7 +69,7 @@ El **plan Expert** es una suscripción. **Cora Max** es la pantalla que está ju
 
 ### Qué acuarios tienen IA {#which-tanks-get-ai}
 
-Reef Buddy y la vigilancia con IA cubren tantos acuarios como permita tu plan, contados desde arriba en **Ajustes → Reordenar acuarios**. Para incluir un acuario, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.
+Reef Buddy y la vigilancia con IA cubren tantos acuarios como permita tu plan, contados desde arriba en **Ajustes → Gestionar acuarios → Reordenar acuarios**. Para incluir un acuario, súbelo en la lista. Los acuarios eliminados no ocupan sitio. Un acuario que todavía estás ciclando (modo Acuario Nuevo) siempre queda cubierto y no ocupa sitio.
 
 ## Suscribirte o mejorar tu plan {#subscribing}
 

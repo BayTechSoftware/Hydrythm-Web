@@ -2,7 +2,7 @@
 title: Cora Yardım
 description: Cora Mobile ve Cora Max'i kurun: akvaryum ekleyin, ekipmanı bağlayın, uyarıları ayarlayın, Reef Buddy ve ICP sonuçlarını okuyun, Cora Max'i eşleştirin, sorunları çözün.
 section: -
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 0
 ---
 
@@ -22,7 +22,7 @@ Resif akvaryumunuzu Cora ile yönetmek için gereken her şey burada. Bir iş se
 ## Hızlı başlangıç
 
 1. Cora Mobile'ı yükleyin, kaydolun ve ilk akvaryumunuzu ekleyin. [Cora Mobile'ı kurma](/help/mobile-setup) sayfasına bakın.
-2. Ekipmanınızı **Cihazlar → Cihaz Ekle** yolundan bağlayın ya da bir su testini elle kaydedin. [Ekipmanınızı bağlama](/help/mobile-connections) sayfasına bakın.
+2. Ekipmanınızı **Cihazlar → Cihaz ekle** yolundan bağlayın ya da bir su testini elle kaydedin. [Ekipmanınızı bağlama](/help/mobile-connections) sayfasına bakın.
 3. Her parametrenin uyarı aralığını kontrol edin. [Uyarılar ve eşikler](/help/mobile-alerts) sayfasına bakın.
 4. Cora Mobile'ın bildirim göndermesine izin verin ve hangilerinin geleceğini seçin. [Bildirimler](/help/mobile-notifications) sayfasına bakın.
 5. Cora Max'iniz varsa onu telefonunuzdan eşleştirin. [Cora Max'i kurma](/help/max-setup) sayfasına bakın.
@@ -66,7 +66,7 @@ Her ölçüm kaynağını ve yaşını gösterir. Bir prob ile bir test kiti gib
 | Panonuz | [Panonuzu okuma](/help/mobile-dashboard) · [Bir parametreyi inceleme](/help/mobile-metric-detail) · [Panonuzu düzenleme](/help/mobile-dashboard-editing) · [Widget rehberi](/help/mobile-widgets) · [Akvaryumunuzu paylaşın](/help/mobile-sharing) |
 | Ekipman | [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) · [Ekipmanınızı bağlama](/help/mobile-connections) · [Ekipmanınızı kontrol etme](/help/mobile-device-control) · [Ekipman zamanlamaları](/help/mobile-schedules) · [Parametre Eşlemesi ve problar](/help/mobile-probes) · [Sarf malzemeleri ve dolum uyarıları](/help/mobile-consumables) |
 | Uyarılar ve otomasyon | [Uyarılar ve eşikler](/help/mobile-alerts) · [Bildirimler](/help/mobile-notifications) · [Otomasyonlar ve sahneler](/help/mobile-automation) · [Tatile çıkarken](/help/mobile-vacation) |
-| Kayıtlar | [Günlük](/help/mobile-journal) · [Dozaj](/help/mobile-dosing) · [Bakım](/help/mobile-maintenance) · [Canlılar](/help/mobile-livestock) · [Etkinlik ve zaman çizelgesi](/help/mobile-activity) |
+| Kayıtlar | [Günlük](/help/mobile-journal) · [Dozaj](/help/mobile-dosing) · [Bakım](/help/mobile-maintenance) · [Canlılar](/help/mobile-livestock) · [Etkinlik günlüğü ve zaman çizelgesi](/help/mobile-activity) |
 | Zeka | [Reef Buddy](/help/mobile-reef-buddy) · [Cora'ya sorun](/help/mobile-assistant) · [ICP ve sağlık raporları](/help/mobile-icp-health) · [Rehberli yolculuklar](/help/mobile-journeys) |
 | Ayarlar ve hesap | [Cora Mobile ayarları](/help/mobile-settings) · [Birden fazla Cora cihazı](/help/mobile-multi-device) · [Planlar ve abonelikler](/help/mobile-plans) · [Verilerinizi dışa aktarma ve hesabınızı silme](/help/mobile-data-export) · [Sorun bildirme](/help/mobile-support) |
 
@@ -78,7 +78,7 @@ Her ölçüm kaynağını ve yaşını gösterir. Bir prob ile bir test kiti gib
 | Panonuz | [Cora Max panosunu düzenleme](/help/max-dashboard-editing) |
 | Ekipman | [Prizler ve kontroller](/help/max-controls) · [Cora Max'ten ekipman kontrolü](/help/max-device-control) · [Cihazlar ve cihaz sağlığı](/help/max-devices) |
 | Uyarılar ve otomasyon | [Cora Max'te uyarılar](/help/max-alerts) · [Cora Max'te sahneler](/help/max-automation) · [Cora Max'te otomasyonlar](/help/max-rules) |
-| Kayıtlar | [Günlük, canlılar ve bakım](/help/max-records) · [Cora Max'te etkinlik](/help/max-activity) |
+| Kayıtlar | [Günlük, canlılar ve bakım](/help/max-records) · [Cora Max'te Etkinlik günlüğü](/help/max-activity) |
 | Zeka | [Reef Buddy ve raporlar](/help/max-intelligence) · [Cora ile konuşma](/help/max-voice) |
 | Ayarlar ve hesap | [Cora Max ayarları](/help/max-settings) · [Güncellemeler ve kurtarma](/help/max-updates) |
 

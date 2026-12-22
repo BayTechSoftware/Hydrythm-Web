@@ -109,7 +109,7 @@
 <li><a href="/help/mobile-dosing">Dosing products and the dose calculator</a></li>
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
-<li><a href="/help/mobile-activity">Activity and timeline</a></li>
+<li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Records</summary><ul>
 <li><a href="/help/max-records">Journal, livestock and maintenance</a></li>
-<li><a href="/help/max-activity">Activity on Cora Max</a></li>
+<li><a href="/help/max-activity">Activity Log on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -189,13 +189,13 @@
 <aside class="cal cal-warning"><p class="cal-t">Cora support will see your screenshot</p><p>Cora Mobile tells you this above the button. Check the image before you attach it. A dashboard screenshot shows your tank names and readings, plus anything else that was on screen.</p></aside>
 <aside class="cal cal-note"><p class="cal-t">No screenshots in sitter mode</p><p>When you're looking at someone else's tank through a shared link, you can't attach a screenshot. It would put <em>their</em> data in <em>your</em> support ticket, and they'd never know.</p></aside>
 <h2 id="automatic-crash-reports">Automatic crash reports</h2>
-<p><strong>Send crash reports</strong>, in <strong>Help &amp; Support</strong> under the report row, does the same job without you having to notice something broke and write it up. If Cora Mobile stops or a screen fails to load, it sends the technical details. No tank data, photos or account details are included. See <a href="/help/mobile-settings#getting-help">Cora Mobile settings</a>.</p>
+<p><strong>Send crash reports</strong>, in Settings under <strong>Privacy and data</strong>, does the same job without you having to notice something broke and write it up. If Cora Mobile stops or a screen fails to load, it sends the technical details. No tank data, photos or account details are included. See <a href="/help/mobile-settings#your-data-and-privacy">Cora Mobile settings</a>.</p>
 <h2 id="emailing-support">Emailing support</h2>
 <p><strong>Settings → Help &amp; Support → Contact Support</strong> opens an email to <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> with your Cora Mobile version and your phone's operating system filled in. We usually reply within a day. If your phone has no mail app, write to that address from any email account.</p>
 <h2 id="elsewhere">Elsewhere</h2>
 <ul><li>Questions about your own tank are usually quicker to answer with <a href="/help/mobile-assistant">Cora Assistant</a>, since it can see your readings.</li><li>If something doesn't work the way this guide says, check <a href="/help/troubleshooting">Troubleshooting</a> first.</li><li>For a billing question, see <a href="/help/mobile-plans">Plans and subscriptions</a>.</li></ul>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-data-export"><span>Previous</span><b>Exporting your data and deleting your account</b></a><a class="pn-n" href="/help/mobile-partners"><span>Next</span><b>Connected partners</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.395 and Cora Mobile 1.4.57. Last checked 2026-10-13.</p>
+      <p class="stamp">Written for Cora Max 0.28.423 and Cora Mobile 1.4.74. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -586,7 +586,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=718e6ef629').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

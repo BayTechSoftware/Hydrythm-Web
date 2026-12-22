@@ -2,7 +2,7 @@
 title: Cora Hilfe
 description: Cora Mobile und Cora Max einrichten und nutzen: Becken hinzufügen, Ausrüstung verbinden, Warnungen festlegen, Reef Buddy und ICP-Ergebnisse lesen, Probleme lösen.
 section: -
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 0
 ---
 
@@ -66,7 +66,7 @@ Bei jedem Messwert siehst du Quelle und Alter. Widersprechen sich zwei Quellen, 
 | Dein Dashboard | [Dein Dashboard lesen](/help/mobile-dashboard) · [Einen Wasserwert genauer ansehen](/help/mobile-metric-detail) · [Dein Dashboard bearbeiten](/help/mobile-dashboard-editing) · [Widget-Referenz](/help/mobile-widgets) · [Dein Becken teilen](/help/mobile-sharing) |
 | Ausrüstung | [Geräte hinzufügen, bearbeiten und entfernen](/help/mobile-devices) · [Deine Ausrüstung verbinden](/help/mobile-connections) · [Deine Ausrüstung steuern](/help/mobile-device-control) · [Ausrüstung planen](/help/mobile-schedules) · [Parameterzuordnung und Sonden](/help/mobile-probes) · [Verbrauchsmaterial und Nachfüllwarnungen](/help/mobile-consumables) |
 | Warnungen und Automation | [Warnungen und Schwellenwerte](/help/mobile-alerts) · [Benachrichtigungen](/help/mobile-notifications) · [Automationen und Szenen](/help/mobile-automation) · [Verreisen](/help/mobile-vacation) |
-| Aufzeichnungen | [Das Tagebuch](/help/mobile-journal) · [Dosierung](/help/mobile-dosing) · [Wartung](/help/mobile-maintenance) · [Besatz](/help/mobile-livestock) · [Aktivität und Zeitleiste](/help/mobile-activity) |
+| Aufzeichnungen | [Das Tagebuch](/help/mobile-journal) · [Dosierung](/help/mobile-dosing) · [Wartung](/help/mobile-maintenance) · [Besatz](/help/mobile-livestock) · [Aktivitätsprotokoll und Zeitleiste](/help/mobile-activity) |
 | Intelligenz | [Reef Buddy](/help/mobile-reef-buddy) · [Cora fragen](/help/mobile-assistant) · [ICP und Gesundheitsberichte](/help/mobile-icp-health) · [Geführte Journeys](/help/mobile-journeys) |
 | Einstellungen und Konto | [Cora Mobile-Einstellungen](/help/mobile-settings) · [Mehr als ein Cora-Gerät](/help/mobile-multi-device) · [Pläne und Abos](/help/mobile-plans) · [Daten exportieren und Konto löschen](/help/mobile-data-export) · [Ein Problem melden](/help/mobile-support) |
 
@@ -78,7 +78,7 @@ Bei jedem Messwert siehst du Quelle und Alter. Widersprechen sich zwei Quellen, 
 | Dein Dashboard | [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing) |
 | Ausrüstung | [Steckdosen und Steuerung](/help/max-controls) · [Ausrüstung mit Cora Max steuern](/help/max-device-control) · [Geräte und Gerätezustand](/help/max-devices) |
 | Warnungen und Automation | [Warnungen auf Cora Max](/help/max-alerts) · [Szenen auf Cora Max](/help/max-automation) · [Automationen auf Cora Max](/help/max-rules) |
-| Aufzeichnungen | [Tagebuch, Besatz und Wartung](/help/max-records) · [Aktivität auf Cora Max](/help/max-activity) |
+| Aufzeichnungen | [Tagebuch, Besatz und Wartung](/help/max-records) · [Aktivitätsprotokoll auf Cora Max](/help/max-activity) |
 | Intelligenz | [Reef Buddy und Berichte](/help/max-intelligence) · [Mit Cora sprechen](/help/max-voice) |
 | Einstellungen und Konto | [Cora Max-Einstellungen](/help/max-settings) · [Updates und Wiederherstellung](/help/max-updates) |
 

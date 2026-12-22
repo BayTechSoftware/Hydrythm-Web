@@ -2,7 +2,7 @@
 title: Mit Cora sprechen
 description: Sprache und "Hey Cora" auf Cora Max nutzen, was per Sprache geht, Teilen von Daten mit der KI, dein Monatskontingent und was du tust, wenn Cora nicht antwortet.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 14
 group: Intelligence
 twin: mobile-assistant
@@ -25,9 +25,9 @@ Oder tippe in der oberen Leiste auf das Symbol **Cora Assistant**. Cora hört so
 
 ## Einstellungen für Ton und Weckwort {#sound-and-wake-word-settings}
 
-![Die Schalter Warnton, Gesprochene Warnungen und Weckwort in den Cora Max-Einstellungen, darunter der Schalter für das Reef Buddy-Briefing](img/max-voice.webp "Warnton, Gesprochene Warnungen und Weckwort, darunter Reef Buddy.")
+![Die Schalter Warnton, Gesprochene Warnungen und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing](img/max-voice.webp "Warnton, Gesprochene Warnungen und Weckwort, darunter Reef Buddy.")
 
-Diese stehen unter **Einstellungen → Cora Max-Einstellungen → TON & SPRACHE** und gelten nur für diesen Bildschirm.
+Diese stehen unter **Einstellungen → Dieser Bildschirm → Ton und Sprache** und gelten nur für diesen Bildschirm.
 
 - **Weckwort** schaltet das Zuhören im Hintergrund ein oder aus. Ist es aus, funktioniert ein Tippen auf das Symbol **Cora Assistant** trotzdem. Nutze das, wenn der Bildschirm nicht ständig zuhören soll.
 - **Lautsprecher** wählt, wo der Ton herauskommt: **Intern**, **3.5 mm** oder **BT** (Bluetooth). Für Sprache ist der interne Lautsprecher der schwächste der drei. **BT** öffnet **Bluetooth-Lautsprecher koppeln**, wo du deinen Lautsprecher in den Kopplungsmodus versetzt und ihn aus der Liste wählst.
@@ -39,6 +39,8 @@ Hast du zu Hause mehr als ein Cora Max, antwortet nur eins auf das Weckwort. Das
 Du änderst es unter **Einstellungen → Cora Assistant** auf jedem Cora Max oder in Cora Mobile. Es gilt für deinen ganzen Haushalt.
 
 Nur das **Antwortgerät** hört auf "Hey Cora". Deine anderen Cora Max-Bildschirme hören nicht zu, solange es online ist. Geht es offline oder wurde es länger als 15 Minuten nicht gesehen, fängt ein anderes Cora Max an seiner Stelle an zuzuhören und hört wieder auf, sobald es zurück ist. Der Wechsel dauert etwa eine Minute. Antwortet direkt nach einem Wechsel niemand auf "Hey Cora", sag es noch einmal oder tippe auf das Symbol **Cora Assistant**.
+
+Ist das Antwortgerät online, hört aber nicht mehr zu, übernimmt kein anderer Bildschirm. Nach 15 Minuten bekommst du eine Warnung. Starte dieses Cora Max neu oder wähl ein anderes. Mehr dazu unter [Warnungen und Schwellenwerte](/help/mobile-alerts#not-listening).
 
 ## Was du fragen kannst
 
@@ -88,7 +90,7 @@ Bevor etwas deine Ausrüstung erreicht, fragt Cora bei dir nach. Cora sagt dir g
 
 Kann das, was du gesagt hast, mehr als eins bedeuten (du hast zwei Heizer und sagst "den Heizer"), fragt Cora nach, welchen du meinst, statt zu raten.
 
-Alles, was Cora an der Ausrüstung tut, erscheint mit seinem Ergebnis auf dem Bildschirm und wird unter [Aktivität](/help/max-activity) protokolliert.
+Alles, was Cora an der Ausrüstung tut, erscheint mit seinem Ergebnis auf dem Bildschirm und wird unter [Aktivitätsprotokoll](/help/max-activity) protokolliert.
 
 :::warning Die Bestätigung ist deine Entscheidung
 Die Bestätigung ist da, damit dich nichts überrascht. Lies oder hör sie dir an, bevor du zustimmst, besonders bei allem, was lebenswichtige Technik abschaltet oder dosiert.
@@ -114,11 +116,11 @@ Solange die [Kindersicherung](/help/max-settings#child-lock) den Bildschirm gesp
 
 ## Wenn Cora dich falsch versteht
 
-Riff-Begriffe sind schwierig, Gerätenamen noch mehr. Versteht Cora ein Gerät immer wieder falsch, gib ihm einen deutlicheren Namen. Geh zu **Einstellungen → Geräte**, tippe auf den Stift neben dem Gerät (oder auf **Umbenennen** auf seiner Seite) und gib einen kurzen, alltäglichen Namen ein. Der neue Name erscheint auch auf deinem Handy.
+Riff-Begriffe sind schwierig, Gerätenamen noch mehr. Versteht Cora ein Gerät immer wieder falsch, gib ihm einen deutlicheren Namen. Geh zu **Einstellungen → Geräte**, tippe auf das Gerät, dann auf **Umbenennen** (auf seiner eigenen Seite steht es im Drei-Punkte-Menü), und gib einen kurzen, alltäglichen Namen ein. Der neue Name erscheint auch auf deinem Handy.
 
 ## Wenn Cora nicht antwortet
 
-- Prüf, ob **Weckwort** eingeschaltet ist (**Einstellungen → Cora Max-Einstellungen → TON & SPRACHE**), ob dieses Cora Max dein **Antwortgerät** ist (siehe oben) und ob seine Lautstärke aufgedreht ist.
+- Prüf, ob **Weckwort** eingeschaltet ist (**Einstellungen → Dieser Bildschirm → Ton und Sprache**), ob dieses Cora Max dein **Antwortgerät** ist (siehe oben) und ob seine Lautstärke aufgedreht ist.
 - Ein lautes Technikbecken oder ein Filter direkt neben Cora Max kann verhindern, dass es das Weckwort hört. Stell es woanders hin oder sprich etwas näher daran.
 
 Zeigt Cora Max eine Meldung, statt zuzuhören:

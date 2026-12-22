@@ -1,52 +1,71 @@
 ---
 title: Popolazione
-description: Aggiungi i coralli, i pesci e gli invertebrati della tua vasca e registra perdite, frag, vendite e trasferimenti, così in seguito puoi notare degli schemi.
+description: Aggiungi coralli, pesci e invertebrati della vasca, conserva foto e dati di acquisto, e registra perdite, frag, vendite e trasferimenti.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Popolazione è l'elenco dei coralli, dei pesci e degli invertebrati della tua vasca. Per ognuno tiene la data in cui l'hai aggiunto e quello che gli è successo da allora.
+Popolazione è l'elenco dei coralli, dei pesci e degli invertebrati della tua vasca. Ogni voce ha una sua pagina con foto, dettagli e storia.
 
-Tocca **Popolazione** nella fila di pulsanti sotto la dashboard. Lo trovi anche in Impostazioni → la tua vasca → **Popolazione**.
+Sulla dashboard, trova **Altro per questa vasca** e tocca **Popolazione** sotto **Cura**.
 
-![L'inventario della popolazione](img/mobile-livestock.webp "Riepilogo dell'inventario e perdite recenti, con le voci raggruppate per tipo.")
+![L'inventario della popolazione](img/mobile-livestock.webp "Il tuo elenco della popolazione.")
 
 ## Il riepilogo {#summary}
 
-In alto vedi il **Riepilogo inventario**, con i totali di coralli, pesci e invertebrati e quante perdite hai registrato negli ultimi 90 giorni.
+La scheda in alto mostra quanti animali sono vivi e di quanti tipi. Se hai inserito dei prezzi, mostra anche quanto hai speso (**spesi**). **in vita, 6 mesi** è la quota dei tuoi animali che hai ancora, rispetto a quelli persi negli ultimi sei mesi. Sotto vedi le perdite degli ultimi 90 giorni.
 
-Sotto, le voci sono raggruppate per tipo, come Corallo SPS, Corallo LPS, Corallo molle e Pesce. Ognuna mostra la quantità e la data in cui l'hai aggiunta.
+## Trovare una voce {#list}
 
-Tocca **Mostra persi** in alto per vedere quello che non è più in vasca. **Mostra vivi** ti riporta indietro.
+L'elenco è raggruppato in **Pesci**, **Coralli** e **Invertebrati**. Gli anemoni stanno con i coralli, e **Altro** con gli invertebrati.
+
+- Scrivi in **Cerca nome o specie** per trovare una voce.
+- Tocca **Tutti**, **Pesci**, **Coralli** o **Invertebrati** per mostrare un solo tipo.
+- Tocca **Vivi**, **Passati** o **Tutti**. **Passati** contiene quello che non è più in vasca.
+
+Ogni riga mostra immagine, nome, quantità e da quanto tempo è in vasca. Tocca una riga per aprire la sua pagina. Tieni premuta una riga per vedere le azioni.
+
+Se l'elenco è molto lungo, Cora mostra prima le voci più recenti. Tocca **Mostra gli animali e i coralli più vecchi** per vederne altre.
+
 
 ## Aggiungere qualcosa {#adding-something}
 
-Tocca **Aggiungi popolazione** in fondo allo schermo e compila:
+Tocca **Aggiungi popolazione**. È obbligatorio solo **Nome \***.
 
-- **Nome \***, come lo chiami tu. È l'unico campo obbligatorio.
-- **Tipo**: Corallo SPS, Corallo LPS, Corallo molle, Pesce, Invertebrato, Anemone o Altro.
-- **Specie (opzionale)**, se la conosci.
-- **Quantità**, per i gruppi come un branco o un lotto di frag.
-- **Note (opzionale)**, per tutto il resto, come fornitore, posizione o prezzo.
+- **Foto**, fino a 12 per ogni voce. Scattane una con la fotocamera del telefono o scegli dalla **Libreria foto**.
+- **Dati di base**: **Nome \***, **Specie (opzionale)**, **Tipo** (Corallo SPS, Corallo LPS, Corallo molle, Pesce, Invertebrato, Anemone o Altro), **Quantità** e **Aggiunto in vasca**. La data parte da oggi, e puoi cambiarla.
+- **Posizione**, per i coralli: **Altezza in vasca**, **Roccia o isola** e **Nota sulla posizione**.
+- **Acquisto**: **Prezzo** con la sua **Valuta**, se vale per **Cadauno** o per il **Totale**, **Acquistato da**, **Data di acquisto**, **Origine** (**Selvatico**, **Allevato in cattività**, **Acquacoltura** o **Talea o scambio**) e **Taglia all'acquisto**.
+- **Note (opzionale)**.
 
-Quando salvi, la data di aggiunta viene impostata a oggi.
+Poi salva. Se Cora dice che non è riuscita ad aggiungere o salvare la voce, controlla la connessione e riprova.
+
+
+## La pagina della voce {#item}
+
+In cima alla pagina ci sono stato, quantità e tempo in vasca. Sotto ci sono queste schede.
+
+- **Panoramica** mostra il prezzo pagato, i giorni in vasca, le note del diario, **Dettagli**, **Ultima nota del diario** e le tue **Note**.
+- **Foto** contiene le immagini della voce. Qui puoi aggiungerle o eliminarle.
+- **Cronologia** elenca cosa è successo, per esempio quando è stato aggiunto, foto, note del diario e cambi di stato. Usa le etichette per mostrare un solo tipo.
+
+
+I pulsanti in basso sono **Nota**, **Foto**, **Chiedi a Cora** e **Altro**. **Chiedi a Cora** apre Cora Assistant con una domanda su questo animale già scritta. Non viene inviato nulla finché non la invii tu. Per una voce passata vedi **Ripristina** e **Aggiungi di nuovo** invece di **Nota** e **Foto**. La matita in alto modifica la voce.
 
 ## Quando qualcosa cambia {#status}
 
-Tocca una voce per vedere cosa puoi farci:
+Tocca **Altro**, oppure tieni premuta la riga nell'elenco. Trovi **Modifica**, **Aggiungi foto**, **Nota nel diario**, **Chiedi a Cora** e queste scelte.
 
-- **Segna come perso** quando qualcosa muore. Se la voce ha una quantità maggiore di uno, Cora chiede **Quanti persi?**, così puoi registrare solo una parte del gruppo. Imposta la data della perdita e scegli un **Motivo**, come sbiancamento, RTN, aggressione o sconosciuto.
-- **Fraggato** quando l'hai tagliato e la colonia continua a vivere.
-- **Venduto** quando è passato a qualcun altro.
-- **Trasferito** quando ora è in un'altra delle tue vasche.
-- Su una voce non più viva, **Ripristina come vivo** annulla la modifica, per esempio se l'avevi segnata per errore.
-- **Modifica** cambia i dettagli. **Elimina** rimuove del tutto la voce.
-- **Vedi cronologia** apre la storia dell'animale: quando è stato aggiunto e quando è stato perso o ha lasciato la vasca.
+- **Segna come perso** quando qualcosa muore. Se la quantità è maggiore di uno, Cora chiede **Quanti persi?**, così puoi registrare solo una parte del gruppo. Imposta la data e scegli un **Motivo**, come sconosciuto, sbiancamento, rtn, aggressione o malattia.
+- **Fraggato**, **Venduto** o **Trasferito**. La voce va in **Passati**. Se ne hai ancora un pezzo, o è andato in un'altra delle tue vasche, aggiungilo lì come voce a sé.
+- Su una voce passata, **Ripristina come vivo** annulla la modifica. **Aggiungi di nuovo** crea una nuova voce con lo stesso nome, specie e negozio.
+- **Elimina** rimuove per sempre la voce e le sue foto. Le voci del diario restano.
 
-Se registri ogni perdita, col tempo emergono degli schemi. Magari le perdite si concentrano in un angolo della vasca, oppure seguono un certo evento.
+
+Se registri ogni perdita, col tempo possono emergere degli schemi, come perdite che seguono un certo evento.
 
 :::note Anche "sconosciuto" va bene come motivo
 Registra la data anche quando non conosci la causa. È la data che confronterai più avanti.
@@ -54,8 +73,7 @@ Registra la data anche quando non conosci la causa. È la data che confronterai 
 
 ## La popolazione e il resto di Cora {#livestock-and-cora}
 
-Cora valuta i tuoi parametri anche in base a quanto è popolata la vasca. Un impianto SPS molto popolato e una vasca di coralli molli con pochi animali non vengono giudicati con lo stesso metro.
+Cora Assistant legge questo elenco, quindi puoi chiedergli cose come *"Quando ho aggiunto il corallo martello?"* o *"Cosa ho perso quest'anno?"*
 
-Puoi anche fare domande. Cora Assistant risponde a domande come *"Quando ho aggiunto il corallo martello?"* o *"Cosa ho perso quest'anno?"* partendo da questo elenco.
+Perdite e cambi di stato finiscono anche nel [diario](/help/mobile-journal), e le modifiche alla popolazione compaiono nella [cronologia della vasca](/help/mobile-activity#tank-timeline).
 
-Le modifiche alla popolazione compaiono anche nella [cronologia della vasca](/help/mobile-activity#tank-timeline). Scrivi la storia dietro una perdita o un nuovo arrivo nel [diario](/help/mobile-journal).

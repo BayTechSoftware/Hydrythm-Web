@@ -2,7 +2,7 @@
 title: Compartir tu acuario
 description: Comparte una imagen con las lecturas de tu acuario en redes sociales o con un amigo, con una tarjeta de instantánea del acuario.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 10
 group: Your dashboard
 ---
@@ -11,7 +11,7 @@ Cora puede crear una **instantánea del acuario**: una imagen con los parámetro
 
 ## Crear una instantánea {#creating-one}
 
-En el panel, toca el icono de compartir en la cabecera del acuario. También puedes tocar el icono de la cámara en la parte superior de un informe de salud. **Instantánea del acuario** se abre con una vista previa de la tarjeta, y no se envía nada hasta que eliges un destino.
+En el panel, toca **Compartir instantánea** en **Más para este acuario → Acuario**. También puedes tocar el icono de la cámara en la parte superior de un informe de salud. **Instantánea del acuario** se abre con una vista previa de la tarjeta, y no se envía nada hasta que eliges un destino.
 
 ![La hoja de instantánea del acuario](img/mobile-sharing.webp "Elige qué parámetros aparecen, y la forma de la tarjeta.")
 

@@ -2,7 +2,7 @@
 title: Zarządzanie akwariami
 description: Dodaj kolejne akwarium, przełączaj się między akwariami, zmieniaj ich kolejność i to, które dostają Reef Buddy, oraz usuwaj i przywracaj akwaria.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -39,19 +39,19 @@ Na Cora Max Reef Room pokazuje wszystkie akwaria obok siebie. Zobacz [Reef Room]
 
 ## Zmiana kolejności {#changing-the-order}
 
-Przejdź do **Ustawień** i dotknij **Zmień kolejność akwariów**, a potem przeciągnij akwaria w wybranej kolejności. Możesz też przeciągnąć akwarium za uchwyt na liście na ekranie Ustawień. **Zmień kolejność akwariów** działa dopiero, gdy masz co najmniej dwa akwaria.
+Przejdź do **Ustawień**, dotknij **Zarządzaj akwariami**, potem **Zmień kolejność akwariów**, i przeciągnij akwaria w wybranej kolejności. **Zmień kolejność akwariów** działa dopiero, gdy masz co najmniej dwa akwaria.
 
 W tej kolejności przesuwasz akwaria na panelu.
 
 ### Kolejność decyduje, które akwaria dostają Reef Buddy {#reef-buddy-and-tank-order}
 
-Twój plan obejmuje określoną liczbę akwariów, które dostają codzienne podsumowanie Reef Buddy. Cora daje je pierwszym akwariom w kolejności z **Zmień kolejność akwariów**. W planie Essential i w czasie 30-dniowego okresu próbnego to tylko pierwsze akwarium. Advanced obejmuje 5 akwariów, a Expert 20. Więcej w [Planach i subskrypcjach](/help/mobile-plans).
+Twój plan obejmuje określoną liczbę akwariów, które dostają codzienne podsumowanie Reef Buddy. Cora daje je pierwszym akwariom w kolejności z **Ustawienia → Zarządzaj akwariami → Zmień kolejność akwariów**. W planie Essential i w czasie 30-dniowego okresu próbnego to tylko pierwsze akwarium. Advanced obejmuje 5 akwariów, a Expert 20. Więcej w [Planach i subskrypcjach](/help/mobile-plans).
 
 Jeśli akwarium nie dostaje podsumowania, przesuń je na początek listy. Usunięte akwaria się nie liczą. Akwarium, które wciąż cyklujesz (tryb nowego akwarium), jest zawsze objęte i nie zajmuje miejsca.
 
 ## Usuwanie akwarium {#removing-a-tank}
 
-1. Otwórz profil akwarium: dotknij ołówka w nagłówku akwarium albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Edytuj akwarium**.
+1. Otwórz profil akwarium: dotknij nazwy akwarium na panelu i wybierz **Edytuj akwarium** albo przejdź do **Ustawień**, dotknij akwarium i wybierz **Edytuj akwarium**.
 2. Przewiń na dół i dotknij **Usuń akwarium**.
 3. Cora zapyta **Usunąć to akwarium?** Dotknij **Usuń**.
 
@@ -69,6 +69,6 @@ Gdy usuwasz akwarium, odpersonalizowana kopia jego historii parametrów trafia d
 
 ## Przywracanie usuniętego akwarium {#restoring-a-removed-tank}
 
-Przejdź do **Ustawień** i dotknij **Usunięte akwaria**. Ten wiersz pokazuje się tylko wtedy, gdy masz usunięte akwarium. Dotknij **Przywróć** obok akwarium. Jego odczyty, dziennik i urządzenia wrócą dokładnie takie, jakie były.
+Przejdź do **Ustawień**, dotknij **Zarządzaj akwariami**, potem **Usunięte akwaria**. Wiersz **Usunięte akwaria** pokazuje się tylko wtedy, gdy masz usunięte akwarium. Dotknij **Przywróć** obok akwarium. Jego odczyty, dziennik i urządzenia wrócą dokładnie takie, jakie były.
 
 Cora Mobile nie ma możliwości trwałego usunięcia pojedynczego akwarium. Jedyny sposób na usunięcie danych akwarium to usunięcie konta. Zobacz [Twoje dane](/help/mobile-data-export).

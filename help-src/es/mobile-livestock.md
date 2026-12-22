@@ -1,52 +1,71 @@
 ---
 title: Fauna
-description: Añade los corales, peces e invertebrados de tu acuario y registra pérdidas, esquejes, ventas y traslados para ver patrones más adelante.
+description: Añade corales, peces e invertebrados, guarda sus fotos y datos de compra, y registra pérdidas, esquejes, ventas y traslados.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Fauna es tu lista de los corales, peces e invertebrados de tu acuario. De cada uno guarda la fecha en que lo añadiste y lo que le ha pasado desde entonces.
+Fauna es tu lista de los corales, peces e invertebrados de tu acuario. Cada ejemplar tiene su propia página con fotos, datos e historial.
 
-Toca **Fauna** en la fila de botones que hay debajo del panel. También está en Ajustes → tu acuario → **Fauna**.
+En el panel, busca **Más para este acuario** y toca **Fauna** en **Cuidado**.
 
-![El inventario de fauna](img/mobile-livestock.webp "El resumen del inventario y las pérdidas recientes, con los ejemplares agrupados por tipo.")
+![El inventario de fauna](img/mobile-livestock.webp "Tu lista de fauna.")
 
 ## El resumen {#summary}
 
-Arriba verás el **Resumen del inventario**, con los totales de corales, peces e invertebrados, y cuántas pérdidas has registrado en los últimos 90 días.
+La tarjeta de arriba muestra cuántos animales están vivos y cuántas especies son. Si has apuntado precios, también muestra lo que llevas **gastados**. **con vida, 6 meses** es la parte de tus animales que sigues teniendo, contada frente a los que perdiste en los últimos seis meses. Debajo verás tus pérdidas de los últimos 90 días.
 
-Debajo, los ejemplares se agrupan por tipo, como coral SPS, coral LPS, coral blando y peces. Cada uno muestra su cantidad y la fecha en que lo añadiste.
+## Encontrar un ejemplar {#list}
 
-Toca **Mostrar perdidos** arriba para ver lo que ya no está en el acuario. **Mostrar vivos** te devuelve a la lista.
+La lista se agrupa en **Peces**, **Corales** e **Invertebrados**. Las anémonas van con los corales, y **Otros** con los invertebrados.
+
+- Escribe en **Buscar nombre o especie** para encontrar un ejemplar.
+- Toca **Todos**, **Peces**, **Corales** o **Invertebrados** para ver un solo tipo.
+- Toca **Vivos**, **Pasados** o **Todos**. En **Pasados** está lo que ya no está en el acuario.
+
+Cada fila muestra la imagen, el nombre, la cantidad y el tiempo en el acuario. Toca una fila para abrir su página. Mantén pulsada una fila para ver sus acciones.
+
+Si tu lista es muy larga, Cora muestra primero las entradas más recientes. Toca **Mostrar animales y corales más antiguos** para ver más.
+
 
 ## Añadir un ejemplar {#adding-something}
 
-Toca **Agregar animal o coral** en la parte de abajo de la pantalla y rellena:
+Toca **Agregar animal o coral**. Solo **Nombre \*** es obligatorio.
 
-- **Nombre \***, el que tú le des. Es el único campo obligatorio.
-- **Tipo**: coral SPS, coral LPS, coral blando, pez, invertebrado, anémona u otro.
-- **Especie (opcional)**, si la conoces.
-- **Cantidad**, para grupos como un banco de peces o un lote de esquejes.
-- **Notas (opcional)**, para cualquier otra cosa, como la tienda, la ubicación o el precio.
+- **Fotos**, hasta 12 por ejemplar. Haz una con la cámara del teléfono o elígela de tu **Fototeca**.
+- **Datos básicos**: **Nombre \***, **Especie (opcional)**, **Tipo** (coral SPS, coral LPS, coral blando, pez, invertebrado, anémona u otro), **Cantidad** y **Añadido al acuario**. La fecha empieza en hoy y puedes cambiarla.
+- **Ubicación**, para corales: **Altura en el acuario**, **Roca o isla** y **Nota de ubicación**.
+- **Compra**: **Precio** con su **Moneda**, si vale para **Cada uno** o el **Total**, **Comprado en**, **Fecha de compra**, **Origen** (**Salvaje**, **Criado en cautividad**, **Acuicultura** o **Esqueje o intercambio**) y **Tamaño al comprar**.
+- **Notas (opcional)**.
 
-Al guardar, la fecha en que lo añadiste queda como hoy.
+Después guarda. Si Cora dice que no pudo añadir o guardar el ejemplar, revisa tu conexión y vuelve a intentarlo.
+
+
+## La página del ejemplar {#item}
+
+Arriba de la página se ve el estado, la cantidad y el tiempo en el acuario. Debajo están estas pestañas.
+
+- **Resumen** muestra el precio pagado, los días en el acuario, las notas del diario, **Detalles**, **Última nota del diario** y tus **Notas**.
+- **Fotos** guarda las imágenes del ejemplar. Aquí puedes añadirlas o borrarlas.
+- **Historial** enumera lo que ha pasado, como cuándo se añadió, las fotos, las notas del diario y los cambios de estado. Usa las etiquetas para ver un solo tipo.
+
+
+Los botones de abajo son **Nota**, **Foto**, **Preguntar a Cora** y **Más**. **Preguntar a Cora** abre Cora Assistant con una pregunta sobre este animal ya escrita. No se envía nada hasta que tú lo envías. En un ejemplar pasado verás **Restaurar** y **Añadir de nuevo** en lugar de **Nota** y **Foto**. El lápiz de arriba edita el ejemplar.
 
 ## Cuando algo cambia {#status}
 
-Toca un ejemplar para ver qué puedes hacer con él:
+Toca **Más**, o mantén pulsada la fila en la lista. Encontrarás **Editar**, **Añadir foto**, **Nota en el diario**, **Preguntar a Cora** y estas opciones.
 
-- **Marcar como perdido** cuando algo muere. Si el ejemplar tiene una cantidad mayor que uno, Cora pregunta **¿Cuántos se perdieron?**, para que puedas registrar solo una parte del grupo. Pon la fecha de la pérdida y elige un **Motivo**, como blanqueamiento, RTN, agresión o desconocido.
-- **Fragmentado** cuando lo has cortado en esquejes y la colonia sigue viva.
-- **Vendido** cuando pasó a otra persona.
-- **Trasladado** cuando ahora está en otro de tus acuarios.
-- En un ejemplar que ya no está vivo, **Restaurar a vivo** deshace el cambio, por ejemplo si lo marcaste por error.
-- **Editar** cambia los datos. **Eliminar** borra el ejemplar por completo.
-- **Ver historial** abre la historia del ejemplar: cuándo se añadió y cuándo se perdió o salió del acuario.
+- **Marcar como perdido** cuando algo muere. Si la cantidad es mayor que uno, Cora pregunta **¿Cuántos se perdieron?**, para que puedas registrar solo una parte del grupo. Pon la fecha y elige un **Motivo**, como desconocido, blanqueamiento, rtn, agresión o enfermedad.
+- **Fragmentado**, **Vendido** o **Trasladado**. El ejemplar pasa a **Pasados**. Si aún tienes un trozo, o se fue a otro de tus acuarios, añádelo allí como un ejemplar aparte.
+- En un ejemplar pasado, **Restaurar a vivo** deshace el cambio. **Añadir de nuevo** crea un ejemplar nuevo con el mismo nombre, especie y tienda.
+- **Eliminar** borra el ejemplar y sus fotos para siempre. Tus entradas del diario se quedan.
 
-Si registras todas las pérdidas, más adelante aparecen patrones. Quizá las pérdidas se concentran en una zona del acuario, o llegan después de algo concreto.
+
+Si registras todas las pérdidas, más adelante pueden aparecer patrones, como pérdidas que llegan después de algo concreto.
 
 :::note "Desconocido" también vale como motivo
 Apunta la fecha aunque no sepas la causa. La fecha es lo que compararás más adelante.
@@ -54,8 +73,7 @@ Apunta la fecha aunque no sepas la causa. La fecha es lo que compararás más ad
 
 ## La fauna y el resto de Cora {#livestock-and-cora}
 
-Cora evalúa tus parámetros teniendo en cuenta, en parte, cuánta fauna tiene el acuario. Un sistema SPS muy poblado y un acuario de corales blandos con poca carga no se juzgan igual.
+Cora Assistant lee esta lista, así que puedes preguntarle cosas como *"¿Cuándo añadí el coral martillo?"* o *"¿Qué he perdido este año?"*
 
-También puedes preguntar por ella. Cora Assistant responde a preguntas como *"¿Cuándo añadí el coral martillo?"* o *"¿Qué he perdido este año?"* con esta lista.
+Las pérdidas y los cambios de estado también se escriben en el [diario](/help/mobile-journal), y los cambios en tu fauna aparecen en la [línea de tiempo del acuario](/help/mobile-activity#tank-timeline).
 
-Los cambios en tu fauna también aparecen en la [línea de tiempo del acuario](/help/mobile-activity#tank-timeline). Escribe la historia de una pérdida o de una nueva llegada en el [diario](/help/mobile-journal).

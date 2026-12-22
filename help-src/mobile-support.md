@@ -2,7 +2,7 @@
 title: Reporting a problem
 description: Report a bug or send feedback from inside Cora Mobile, see what gets sent with it, turn on crash reports, or email support.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ When you're looking at someone else's tank through a shared link, you can't atta
 
 ## Automatic crash reports
 
-**Send crash reports**, in **Help & Support** under the report row, does the same job without you having to notice something broke and write it up. If Cora Mobile stops or a screen fails to load, it sends the technical details. No tank data, photos or account details are included. See [Cora Mobile settings](/help/mobile-settings#getting-help).
+**Send crash reports**, in Settings under **Privacy and data**, does the same job without you having to notice something broke and write it up. If Cora Mobile stops or a screen fails to load, it sends the technical details. No tank data, photos or account details are included. See [Cora Mobile settings](/help/mobile-settings#your-data-and-privacy).
 
 ## Emailing support
 

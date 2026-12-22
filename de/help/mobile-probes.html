@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#mapping">Eine Liste aller Geräte</a></li><li><a href="#shows-as">Festlegen, als was ein Messwert angezeigt wird</a></li><li><a href="#tests-and-lab-results">Tests und Laborergebnisse</a></li><li><a href="#multiple-probes">Mehrere Sonden für einen Parameter</a></li><li><a href="#recording-probe-care">Sondenpflege erfassen</a></li></ul></nav>
 <p>Mit der <strong>Parameterzuordnung</strong> legst du fest, als welcher Parameter jeder Messwert angezeigt wird und, wenn zwei Geräte dasselbe melden, welchem du vertraust. Geh zu <strong>Einstellungen</strong>, öffne das Becken und tippe auf <strong>Parameterzuordnung</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner"><img src="/help/img/mobile-tank-settings.webp" alt="Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Einstellungen, dann dein Becken: Die Parameterzuordnung ist die zweite Zeile.</figcaption></figure>
-<p>Sie steht zwischen <strong>Becken bearbeiten</strong> und <strong>Warnschwellen</strong>. Der Stift oben auf dem Dashboard öffnet <strong>Becken bearbeiten</strong>, wo es sie nicht gibt. Du erreichst sie auch über die Geräteseiten von Neptune™ Apex.</p>
+<p>Sie steht zwischen <strong>Becken bearbeiten</strong> und <strong>Warnschwellen</strong>. <strong>Becken bearbeiten</strong> im Beckenmenü auf dem Dashboard hat sie nicht. Du erreichst sie auch über die Geräteseite von Neptune™ Apex.</p>
 <p>Der Bildschirm ist eine einzige Liste von Geräten, darüber ein Suchfeld (<strong>Parameter suchen</strong>). Die Suche durchsucht Namen von Parametern, Namen von Messwerten, Geräte und Marken. Dasselbe Suchfeld gibt es in jeder Parameterauswahl.</p>
 <h2 id="mapping">Eine Liste aller Geräte</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Parameterzuordnung in Cora Mobile, mit einem geöffneten Gerät"><img src="/help/img/mobile-probe-mapping.webp" alt="Parameterzuordnung in Cora Mobile, mit einem geöffneten Gerät" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Eine Liste aller Geräte. Öffne ein Gerät, um seine Messwerte zu sehen und als was jeder angezeigt wird.</figcaption></figure>
@@ -221,7 +221,7 @@
 <p>Die Wasserwert-Ansicht zeigt dann, wie lange es her ist, dass diese Sonde kalibriert wurde. Sondenpflege eignet sich auch gut als wiederkehrende <a href="/de/help/mobile-maintenance">Wartungsaufgabe</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Kalibrierdaten erklären Abweichungen</p><p>Widersprechen sich eine Sonde und ein Testkit, prüf, wann du die Sonde zuletzt kalibriert hast. Das ist meist die Antwort.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-schedules"><span>Zurück</span><b>Ausrüstung planen</b></a><a class="pn-n" href="/de/help/mobile-consumables"><span>Weiter</span><b>Verbrauchsmaterial und Nachfüllwarnungen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -2,7 +2,7 @@
 title: Warnungen und Schwellenwerte
 description: Den gesunden Bereich für jeden Messwert festlegen, bestimmen, wie oft eine Warnung dich benachrichtigen darf, und herausfinden, warum ein Gerät "sich nicht mehr meldet".
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 23
 group: Alerts and automation
 twin: max-alerts
@@ -10,11 +10,11 @@ twin: max-alerts
 
 Du bekommst eine Warnung, wenn ein Messwert den Bereich verlässt, den du dafür festgelegt hast. Auf dieser Seite geht es darum, diese Bereiche festzulegen, was passiert, wenn eine Warnung ausgelöst wird, und wie lange Cora wartet, bevor es sagt, dass ein Gerät sich nicht mehr meldet.
 
-Um die **Warnzentrale** zu öffnen, tippe in der Reihe von Tasten unter dem Dashboard auf **Warnungen**. Du findest sie auch unter Einstellungen → dein Becken → **Warnschwellen**.
+Um die Seite **Warnschwellen** zu öffnen, tippe auf dem Dashboard unter **Mehr für dieses Becken → Aufzeichnungen** auf **Warnschwellen**. Die Warnbereiche findest du auch unter Einstellungen → dein Becken → **Warnschwellen**.
 
-![Der Tab Aktiv der Warnzentrale in Cora Mobile](img/mobile-alerts.webp "Aktive Warnungen, jede mit ihrem Schweregrad, was sie ausgelöst hat und wann, dazu Regel ansehen und Diese Warnung erklären.")
+![Der Tab Aktiv der Seite Warnschwellen in Cora Mobile](img/mobile-alerts.webp "Aktive Warnungen, jede mit ihrem Schweregrad, was sie ausgelöst hat und wann, dazu Regel ansehen und Diese Warnung erklären.")
 
-## Die Warnzentrale {#alert-center}
+## Die Seite Warnschwellen {#alert-center}
 
 Sie hat zwei Tabs. **Aktiv** listet die Warnungen auf, die gerade bestehen, mit einer Zahl daneben. **Regeln** enthält die Regeln, die sie auslösen.
 
@@ -92,10 +92,14 @@ Ein AquaWiz KH Controller löst dieselbe Art Warnung aus, bei jedem AquaWiz und 
 - seine Dosierpumpe einen Fehler meldet;
 - seine pH-Sonde ausgefallen ist oder bald am Ende ihrer Lebensdauer ist.
 
-Geht der Alkalinitäts-Zusatz zur Neige, nutzt die Warnung die Warnstufe, die du am Controller eingestellt hast. Du kannst sie weiterhin in der Warnzentrale ändern. Bleibt der Füllstand der Wasserbox länger als eine Stunde zu niedrig oder zu hoch, gibt es ebenfalls eine Warnung, dafür braucht es aber das stündliche Auslesen durch das Cora Max (siehe [Ausrüstung mit Cora Max steuern](/help/max-device-control#aquawiz-hourly)): Die 12-Stunden-Messung aus der AquaWiz-Cloud enthält ihn nicht.
+Geht der Alkalinitäts-Zusatz zur Neige, nutzt die Warnung die Warnstufe, die du am Controller eingestellt hast. Du kannst sie weiterhin auf der Seite **Warnschwellen** ändern. Bleibt der Füllstand der Wasserbox länger als eine Stunde zu niedrig oder zu hoch, gibt es ebenfalls eine Warnung, dafür braucht es aber das stündliche Auslesen durch das Cora Max (siehe [Ausrüstung mit Cora Max steuern](/help/max-device-control#aquawiz-hourly)): Die 12-Stunden-Messung aus der AquaWiz-Cloud enthält ihn nicht.
 
 Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, bekommst du einmal eine kritische Benachrichtigung, *„[Kopf]: dosiert möglicherweise noch“*. Ein roter Banner auf der Seite dieses Kopfes, auf dem Handy und auf Cora Max, sagt dir, dass du Apex Fusion öffnen und den Kopf wieder auf Auto setzen sollst, und Cora versucht weiter, ihn zu stoppen. Hast du den Kopf in Apex Fusion geprüft, tippe im Banner auf **Ich habe den Kopf in Fusion geprüft** und bestätige. Auf dem Handy läuft die Anfrage über das Cora Max des Beckens, und das Handy meldet *„Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.“*
 
+
+## Dein Antwortgerät hört nicht mehr zu {#not-listening}
+
+Ein Cora Max bei dir zu Hause, das **Antwortgerät**, hört auf „Hey Cora“. Ist es online, hat aber seit mehr als 15 Minuten nicht zugehört, bekommst du *"[Name]: hört nicht auf „Hey Cora“"*. Starte dieses Cora Max neu oder wähl ein anderes unter **Einstellungen → Cora Assistant**. Sobald es wieder zuhört, bekommst du *"[Name]: hört wieder zu"*. Diese Warnung bekommst du nicht, wenn der Schalter **Weckwort** aus ist. Sie fällt unter **Gerätefehler** in **Einstellungen → Benachrichtigungen**. Für ein Cora Max, das offline ist, gibt es eine eigene Warnung.
 
 ## Ein Gerät meldet sich nicht mehr {#stopped-reporting}
 

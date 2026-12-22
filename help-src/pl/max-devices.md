@@ -2,7 +2,7 @@
 title: Urządzenia i ich stan
 description: Przeczytaj stronę Urządzenia, od wiersza stanu i filtrów po sekcje i wiersze, zmień nazwę urządzenia, dodaj sprzęt i napraw akwarium, które ucichło.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 7
 group: Equipment
 twin: mobile-devices
@@ -86,7 +86,7 @@ Jeśli lista pisze **Wciąż wczytywanie części urządzeń: ta lista może by�
 
 ### Zmiana nazwy urządzenia {#renaming-a-device}
 
-Stuknij wiersz urządzenia, potem **Zmień nazwę** w jego arkuszu i wpisz nową nazwę. Własna strona urządzenia ma obok nazwy ołówek, który robi to samo. Zostaw nazwę pustą, żeby wrócić do własnej nazwy urządzenia. Nazwa jest wspólna z Twoim telefonem, więc tam też się zmieni.
+Stuknij wiersz urządzenia, potem **Zmień nazwę** w jego arkuszu i wpisz nową nazwę. Na własnej stronie urządzenia to samo robi **Zmień nazwę** w menu z trzema kropkami. Zostaw nazwę pustą, żeby wrócić do własnej nazwy urządzenia. Nazwa jest wspólna z Twoim telefonem, więc tam też się zmieni.
 
 ### Dodawanie i usuwanie urządzeń {#adding-and-removing-devices}
 
@@ -114,8 +114,8 @@ Jeśli odczyty jednego akwarium przestały napływać, a inne akwarium na tym sa
 
 1. Otwórz **Ustawienia → [to akwarium] → Główne Cora Max**. Sprawdź, czy przypisano urządzenie i czy jest online.
 2. Jeśli inny Cora Max tego akwarium pokazuje na górnym pasku **Główne Cora offline**, główne urządzenie straciło połączenie. Co oznacza etykieta stanu, wyjaśnia [Ekran główny Cora Max](/help/max-tour#what-the-status-pill-means).
-3. **Ustawienia → Ustawienia Cora Max → SIEĆ I AKTUALIZACJE → Odpytywanie urządzeń** pokazuje, jak często ten Cora Max odczytuje Twoje urządzenia. Tutaj możesz to tylko podejrzeć. Ustawia się to w Cora Mobile.
-4. Sprawdź sekcję **Stan** w **Ustawienia → Ustawienia Cora Max**. Pokazuje dla każdego akwarium stan odpytywania, czas ostatniego odpytania i ostatni zapis do chmury, niczego nie zmieniając.
+3. **Ustawienia → Ten ekran → Wi-Fi i aktualizacje → Odpytywanie urządzeń** pokazuje, jak często ten Cora Max odczytuje Twoje urządzenia. Tutaj możesz to tylko podejrzeć. Ustawia się to w Cora Mobile.
+4. Sprawdź **Ustawienia → Ten ekran → Stan**. Pokazuje dla każdego akwarium stan odpytywania, czas ostatniego odpytania i ostatni zapis do chmury, niczego nie zmieniając.
 
 Jeśli to nie pomoże, zajrzyj do [Rozwiązywania problemów](/help/troubleshooting).
 
@@ -136,4 +136,4 @@ Te ustawienia dotyczą tylko **tego jednego ekranu**, tak jakby zmienić je przy
 
 W **Akwaria** każde akwarium, które pokazuje ten Cora Max, ma kartę z **Układ panelu**, **Edytuj akwarium** i urządzeniem odpytującym. **Dodaj akwarium** i ikona usuwania zmieniają, które akwaria pokazuje, a te zmiany dotyczą całego konta. Możesz je wprowadzić tylko w telefonie. Kroki opisuje [Konfiguracja Cora Max](/help/max-setup#changing-which-tanks-it-shows). To, które urządzenie jest Głównym Cora Max akwarium, możesz zmienić w telefonie albo na Cora Max.
 
-W **Reset** przycisk **Zresetuj wyświetlacz** przywraca ekran do ekranu parowania. Zostaje on w Twojej sieci Wi-Fi, więc możesz sparować go ponownie przez Bluetooth, a dane akwarium zostają zachowane. **Usuń urządzenie** usuwa go z Twojego konta. Odczyty akwarium zostają zachowane, a później możesz go sparować ponownie.
+W **Reset** przycisk **Zresetuj wyświetlacz** przywraca ekran do ekranu parowania. Zostaje on w Twojej sieci Wi-Fi, więc możesz sparować go ponownie przez Bluetooth, a dane akwarium zostają zachowane. **Usuń urządzenie**, w menu z trzema kropkami na stronie, usuwa go z Twojego konta. Odczyty akwarium zostają zachowane, a później możesz go sparować ponownie.

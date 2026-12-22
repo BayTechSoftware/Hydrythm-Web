@@ -2,7 +2,7 @@
 title: Controllare l'attrezzatura da Cora Max
 description: Le pagine dispositivo su Cora Max per Neptune Apex, Trident e DŌS, Red Sea ReefBeat, Jecod e AquaWiz, marca per marca.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ Questa pagina spiega cosa puoi vedere e fare nella pagina di ogni dispositivo su
 ![La pagina di un Apex su Cora Max con i pulsanti di alimentazione e le prese](img/max-device-control.webp "Da Feed A a Feed D e Annulla, poi le prese, disposte per uno schermo a parete.")
 
 :::warning Questi comandi agiscono sull'attrezzatura in funzione
-Non c'è anteprima e non c'è annulla. Un comando parte appena tocchi, ma inviarlo non vuol dire che sia fatto. Torna come **Confermato**, **Non confermato**, **Rifiutato** o **Nessun cambiamento**, e puoi vedere quale in [Attività](/help/max-activity).
+Non c'è anteprima e non c'è annulla. Un comando parte appena tocchi, ma inviarlo non vuol dire che sia fatto. Torna come **Confermato**, **Non confermato**, **Rifiutato** o **Nessun cambiamento**, e puoi vedere quale nel [Registro attività](/help/max-activity).
 :::
 
 L'attrezzatura si aggiunge da Cora Max (**Aggiungi dispositivo** in **Impostazioni → Dispositivi**) o dal telefono. Spostarla su un'altra vasca e rimuoverla si fa dal telefono. Cora Max la mostra quando il tuo account ce l'ha. Vedi [Aggiungere e rimuovere dispositivi](/help/max-devices#adding-and-removing-devices) e [Collegare la tua attrezzatura](/help/mobile-connections).
@@ -29,7 +29,11 @@ L'attrezzatura si aggiunge da Cora Max (**Aggiungi dispositivo** in **Impostazio
 | **Jecod** | Modalità e intensità della pompa, e la sua programmazione giornaliera |
 | **AquaWiz** | Le sue letture e la pompa, **Leggi ora** e l'interruttore **Leggi anche il pH** |
 
-La maggior parte delle pagine dispositivo ha una matita per rinominare il dispositivo. Il nuovo nome compare anche sul telefono. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices).
+La maggior parte delle pagine dispositivo ha in alto a destra un menu a tre puntini con **Rinomina**, **Avvisi**, **Impostazioni**, **Sposta in un’altra vasca** e **Rimuovi**, e mostra solo ciò che il dispositivo supporta. La pagina dell'Apex non ne ha. Per le plafoniere, scegli una plafoniera o un gruppo prima di **Rinomina**. Il nuovo nome compare anche sul telefono. Di più in [Dispositivi e salute dei dispositivi](/help/max-devices).
+
+## Quando internet non funziona {#internet-down}
+
+Questo Cora Max commuta una parte dell'attrezzatura direttamente sulla tua rete di casa, per esempio le prese del tuo Neptune Apex sul Cora Max nella vasca. Un tocco lì può funzionare anche mentre internet è giù. I comandi dal telefono, le scene, le automazioni e i comandi da un secondo Cora Max passano da Cora Cloud, quindi hanno bisogno di internet.
 
 ## In corso {#running-now}
 
@@ -39,7 +43,7 @@ Finché qualcosa è in corso, nell'intestazione compare una pillola **In corso**
 
 La pagina dell'Apex elenca sonde e prese, con i cicli di alimentazione in alto. Ogni presa passa tra **Auto**, **Off** e **On**, e le prese con il lucchetto ti chiedono di confermare. Come funzionano i tre stati e la modalità alimentazione è spiegato in [Prese e comandi](/help/max-controls).
 
-Puoi raggiungere le prese anche dal pannello **Prese e alimentazione** in fondo alla dashboard. Elenca le prese attivate per questa dashboard (o tutte, se non ne hai scelte).
+Puoi raggiungere le prese anche dal pannello **Alimentazione e prese**, che apri scorrendo verso l'alto dal fondo della dashboard. Elenca le prese attivate per questa dashboard (o tutte, se non ne hai scelte).
 
 Un Apex grande con più moduli mostra tutte le sue prese e sonde. Le teste DŌS non compaiono mai nell'elenco delle prese, quindi non puoi accenderne una lì e lasciarla andare. Dosa dalla pagina della testa.
 
@@ -49,7 +53,7 @@ Se all'indirizzo della tua vasca risponde un altro Neptune Apex, con un numero d
 
 ### Trident {#trident}
 
-La pagina del Trident mostra lo stato del test e i livelli di reagente e rifiuti. Da qui puoi avviare un test, e impostare un avviso di rifornimento con **Impostazioni avvisi**.
+La pagina del Trident mostra lo stato del test e i livelli di reagente e rifiuti. Da qui puoi avviare un test, e impostare un avviso di rifornimento con **Avvisi** nel menu a tre puntini della pagina.
 
 ## Teste DŌS {#dos-heads}
 
@@ -57,7 +61,7 @@ Devi misurare una testa DŌS una volta prima che Cora la usi per dosare a mano. 
 
 Dopo una dose manuale, una testa che avevi impostato su Off in Apex Fusion resta su Off. Qualsiasi altra testa torna su Auto.
 
-Un DŌS non ha un sensore di livello e continua a dosare da un contenitore vuoto. Imposta un avviso di rifornimento con **Impostazioni avvisi** nella pagina del DŌS. Di più in [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
+Un DŌS non ha un sensore di livello e continua a dosare da un contenitore vuoto. Imposta un avviso di rifornimento con **Avvisi** nel menu a tre puntini della pagina del DŌS. Di più in [Avvisi della pompa dosometrica](/help/mobile-device-control#doser-alerts).
 
 Il pulsante **Consumo** in alto nella pagina del DŌS apre **Usa la pompa dosometrica per il consumo**, un solo interruttore per tutto il DŌS, e il prodotto **Conta come** di ogni testina, come sul telefono. Vedi [Consumo](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ Dopo un dosaggio manuale, Cora Max ferma la testa e controlla che si sia fermata
 
 ### A cosa serve una testa {#what-a-head-is-used-for}
 
-Nel pannello delle impostazioni di una testa puoi impostarne il tipo di uso in **Usata per**. Le opzioni sono **Integratore**, **Cambio d'acqua: nuova acqua salata in entrata**, **Cambio d'acqua: acqua vecchia in uscita**, **Kalkwasser**, **Reattore di calcio**, **Cibo** o **Rabbocco**, e **Altro**. Il tipo di uso cambia due cose.
+Nel pannello delle impostazioni di una testa (**Impostazioni** nel menu a tre puntini) puoi impostarne il tipo di uso in **Usata per**. Le opzioni sono **Integratore**, **Cambio d’acqua: nuova acqua salata in entrata**, **Cambio d’acqua: acqua vecchia in uscita**, **Kalkwasser**, **Reattore di calcio**, **Cibo** o **Rabbocco**, e **Altro**. Il tipo di uso cambia due cose.
 
 - Quanto può essere grande il contenitore che segue. Ogni tipo di uso può seguire un contenitore fino a 1.000 litri. Oltre il contatore dell'Apex da 150 litri, Cora segue il volume da sé, e azzera il contatore dell'Apex ogni 100 litri.
 - Se può fare una dose grande a mano. Le teste Integratore e Cibo mantengono l'attuale limite piccolo e prudente. Ogni altro tipo di uso può avere il suo limite di **Dose massima manuale**, fino a un tetto fisso di 10 litri, e il suo **Limite giornaliero per automazioni e Assistant**.
@@ -77,7 +81,7 @@ Puoi collegare una coppia per il cambio d'acqua (nuova acqua salata in entrata, 
 
 ## Red Sea ReefBeat {#red-sea}
 
-Ogni unità Red Sea ha una pagina adatta a quello che fa: teste e contenitori del ReefDose, il serbatoio del ReefATO+, i giorni del rotolo del ReefMat e le velocità delle pompe ReefRun. Gli avvisi sulle scorte per le teste ReefDose, il serbatoio del ReefATO+ e il rotolo del ReefMat si impostano con **Impostazioni avvisi** nella pagina dell'unità.
+Ogni unità Red Sea ha una pagina adatta a quello che fa: teste e contenitori del ReefDose, il serbatoio del ReefATO+, i giorni del rotolo del ReefMat e le velocità delle pompe ReefRun. Gli avvisi sulle scorte per le teste ReefDose, il serbatoio del ReefATO+ e il rotolo del ReefMat si impostano con **Avvisi** nel menu a tre puntini della pagina dell'unità. Nella pagina di un ReefDose, il pulsante **Dosaggio** contiene **Coda di dosaggio**.
 
 Nella pagina di un ReefDose puoi impostare anche qui **Usa la pompa dosometrica per il consumo** e il prodotto **Conta come** di ogni testina, come sul telefono. Cora Max elenca i prodotti integrati; un prodotto personalizzato creato sul telefono compare come **Prodotto personalizzato**. Vedi [Consumo](/help/mobile-dosing#consumption).
 
@@ -162,4 +166,4 @@ Alcune cose funzionano solo sul Cora Max nella vasca.
 
 ## Cosa è stato cambiato, e da cosa {#what-was-changed-and-by-what}
 
-Ogni azione viene registrata insieme a cosa l'ha causata. Di più in [Attività su Cora Max](/help/max-activity).
+Ogni azione viene registrata insieme a cosa l'ha causata. Di più in [Registro attività su Cora Max](/help/max-activity).

@@ -81,7 +81,7 @@ La página de un dispositivo dice si puedes controlarlo a distancia, a través d
 
 ## Añadir equipos {#adding-equipment}
 
-1. En la pestaña **Dispositivos**, toca **Agregar dispositivo**.
+1. En la pestaña **Dispositivos**, toca **+** (**Agregar dispositivo**) arriba. Cuando todavía no hay nada en la lista, la página tiene además un botón **Agregar dispositivo**.
 2. Elige **Productos Cora** para los dispositivos de Cora, u **Otras marcas** para el resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
 3. Sigue los pasos de la marca. Según la marca, es un escaneo de red, una dirección IP, un inicio de sesión o una clave de dispositivo. [Conectar tus equipos](/help/mobile-connections) tiene los pasos de cada marca.
 4. Elige el acuario al que pertenece.
@@ -113,12 +113,12 @@ Cora comprueba el Cora Max principal del acuario o, si no hay ninguno elegido, e
 
 ## La página de un dispositivo {#a-devices-page}
 
-Toca cualquier dispositivo de la lista para abrir su página. Primero están sus controles, y después secciones que funcionan igual para todas las marcas.
+Toca cualquier dispositivo de la lista para abrir su página. Sus controles están en la página. Un menú de tres puntos arriba a la derecha tiene **Renombrar**, **Alertas**, **Ajustes** y **Quitar dispositivo**, y muestra solo lo que admite el dispositivo.
 
 - **Estado** muestra su estado, el **Modelo** y el **Firmware** y, cuando el dispositivo no funciona con normalidad, cuándo supo Cora de él por última vez (**Visto por última vez**). El número de serie y otros identificadores (ID del dispositivo, ID de hardware, dirección MAC) quedan ocultos hasta que tocas **Mostrar detalles**. Toca **Ocultar detalles** para cerrarlos de nuevo.
-- **Acuarios** muestra a qué acuario (o acuarios) está asignado, o **Ningún acuario asignado**. Toca **Cambiar** para reasignarlo.
-- **Conexión** es donde editas su dirección IP, su inicio de sesión o su clave de dispositivo.
-- **Quitar dispositivo**, al final.
+- **Acuarios**, en **Ajustes** del menú, muestra a qué acuario (o acuarios) está asignado, o **Ningún acuario asignado**. Toca **Cambiar** para reasignarlo.
+- **Conexión**, también en **Ajustes**, es donde editas su dirección IP, su inicio de sesión o su clave de dispositivo.
+- **Quitar dispositivo** está en el menú.
 
 Cora Max y Neptune Apex pueden servir a más de un acuario, así que su selector de acuario es una lista de casillas. Cora Max se puede asignar hasta a cuatro. Consulta [Más de un dispositivo Cora](/help/mobile-multi-device). Todo lo demás sirve a un solo acuario a la vez. Elegir uno distinto mueve el dispositivo ahí y lo quita del anterior.
 
@@ -130,7 +130,7 @@ Lo que hacen los controles de cada marca está en [Controlar tus equipos](/help/
 
 ## Cambiar el nombre {#renaming}
 
-Abre el dispositivo y toca el lápiz junto a su nombre. Ponle el que usas en el día a día, como "Retorno", "Gyre izquierdo" o "Calentador del sump". El nombre sale en los widgets, en las alertas y en todo lo que le preguntes a Cora.
+Abre el dispositivo y toca **Renombrar** en su menú de tres puntos. Ponle el que usas en el día a día, como "Retorno", "Gyre izquierdo" o "Calentador del sump". El nombre sale en los widgets, en las alertas y en todo lo que le preguntes a Cora.
 
 Los nombres pueden tener hasta 40 caracteres. Deja el nombre vacío para volver al nombre propio del dispositivo. Si dos dispositivos del mismo tipo no tienen nombre, Cora los distingue con un código corto después del nombre. Cora nunca usa un número de serie como nombre. Allí donde se lista un dispositivo, por ejemplo en Asignación de parámetros o en el editor del panel de Cora Max, aparece con el nombre que le diste; su número de serie o ID solo están tras **Mostrar detalles** en su página.
 
@@ -162,7 +162,7 @@ Cuando un dispositivo deja de informar, Cora puede avisarte. Los tiempos están 
 
 ## Quitar un dispositivo {#removing-a-device}
 
-Abre el dispositivo y toca **Quitar dispositivo**, o desliza su fila hacia la izquierda en la pestaña Dispositivos. Cora te pide que confirmes: *"{name} se quitará de Cora. El dispositivo en sí no se restablece ni se modifica."*
+Abre el dispositivo y toca **Quitar dispositivo** en su menú de tres puntos, o desliza su fila hacia la izquierda en la pestaña Dispositivos. Cora te pide que confirmes: *"{name} se quitará de Cora. El dispositivo en sí no se restablece ni se modifica."*
 
 **Tus lecturas se conservan.** Al quitar un dispositivo, Cora deja de recoger datos nuevos de él. El historial que ya había reunido se queda en el acuario, y los widgets que lo usaban conservan sus lecturas pasadas.
 

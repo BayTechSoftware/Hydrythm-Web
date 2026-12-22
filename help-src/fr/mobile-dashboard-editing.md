@@ -1,8 +1,8 @@
 ---
 title: Modifier votre tableau de bord
-description: Ajoutez, déplacez, redimensionnez et retirez des widgets sur le tableau de bord du téléphone, réglez les colonnes et modifiez un tableau de bord Cora Max à distance.
+description: Ajoutez, déplacez, redimensionnez et retirez des widgets, choisissez les styles de tuile et les modèles de départ, et modifiez un tableau de bord Cora Max.
 section: Cora Mobile
-reviewed: 2026-10-18
+reviewed: 2026-12-22
 order: 8
 group: Your dashboard
 twin: max-dashboard-editing
@@ -12,11 +12,7 @@ L’éditeur de tableau de bord définit quels widgets apparaissent sur le table
 
 ## Ouvrir l’éditeur {#opening-the-editor}
 
-Faites défiler le tableau de bord et touchez **Modifier le tableau de bord**, juste sous les widgets. L’éditeur s’ouvre sous le nom **Modifier le tableau de bord**, avec l’indication **Appuyez longuement sur une tuile pour la déplacer. Appuyez pour la configurer.**
-
-:::note Le crayon de l’en-tête de l’aquarium ouvre autre chose
-Il ouvre **Modifier l’aquarium**, le profil de l’aquarium avec le volume, la population, le dosage, l’éclairage et le brassage. C’est expliqué dans [Le profil de votre aquarium](/help/mobile-tank-profile).
-:::
+Touchez **Modifier le tableau de bord**, à côté du titre **Paramètres**. Si vous avez masqué **Paramètres**, le bouton est en bas du tableau de bord. L’éditeur s’ouvre sous le nom **Modifier le tableau de bord**, avec l’indication **Appuyez longuement sur une tuile pour la déplacer. Appuyez pour la configurer.**
 
 ![L’écran Modifier le tableau de bord dans Cora Mobile](img/mobile-edit.webp "Les colonnes en haut, puis chaque tuile avec son nom et son type. Touchez une croix rouge pour la retirer.")
 
@@ -33,9 +29,20 @@ Choisissez **2**, **3** ou **4** à côté de **COLONNES** en haut de l’édite
 ## Ajouter un widget {#adding-a-widget}
 
 1. Touchez **Ajouter une tuile** sous la grille, ou touchez une case vide.
-2. Dans **Ajouter une tuile**, choisissez son genre. **Paramètre** couvre une valeur, une jauge, un graphique ou un état pour un paramètre. **Prise** commande une prise Apex. Les autres lignes concernent l’équipement, comme **ReefBeat**, **Trident**, **DŌS** ou **Jecod**. La plupart n’apparaissent que si l’aquarium a cet équipement. **Éclairage**, **Pompe de brassage** et **Pompe** listent tous les éclairages, pompes de brassage et pompes de l’aquarium, quelle que soit la marque, et chacun n’apparaît que si l’aquarium en a un. **ReefBeat** et **Jecod** gardent le reste de leurs appareils, comme une ReefDose ou un doseur Jecod.
+2. Dans **Ajouter une tuile**, choisissez son genre. Le tableau ci-dessous les liste.
 3. Choisissez le paramètre, la prise ou l’appareil.
-4. Pour un paramètre, choisissez le type. La [Référence des widgets](/help/mobile-widgets) décrit chacun d’eux.
+4. Pour un paramètre, choisissez son apparence : **Essentiel**, **Plage**, **Tendance**, **Variation**, **Détaillé**, **Jauge**, **Graphique** ou **État**. La [Référence des widgets](/help/mobile-widgets) décrit chacune.
+
+| Dans **Ajouter une tuile** | Ce que vous obtenez |
+|---|---|
+| **Paramètre** | Un seul paramètre |
+| **Combiné** | Plusieurs mesures dans une tuile |
+| **Dosage** | Vos têtes de dosage dans une tuile, quand l’aquarium en a |
+| **Prise** | Une prise, comme une prise Apex |
+| **ReefBeat**, **Trident**, **DŌS**, **Jecod** | Une tuile pour cet équipement |
+| **Éclairage**, **Pompe de brassage**, **Pompe**, **Écumeur**, **Doseur** | Tous les appareils de ce genre sur l’aquarium, quelle que soit la marque. Une ReefDose ou un doseur Jecod est sous **Doseur** |
+
+La plupart des lignes d’équipement n’apparaissent que si l’aquarium a cet équipement.
 
 Vous ne voyez que les paramètres de l’aquarium. Un paramètre sans source apparaît dès que vous connectez un équipement qui le mesure, ou que vous notez une mesure à la main.
 
@@ -47,7 +54,7 @@ Quand vous retirez un appareil d’un aquarium, ses tuiles quittent le tableau d
 ## Disposer les widgets {#arranging-widgets}
 
 - Pour déplacer un widget, gardez le doigt dessus, puis faites-le glisser. Les autres se réorganisent autour.
-- Pour retirer un widget, touchez la croix rouge dans son coin, ou touchez le widget puis **Retirer**.
+- Pour retirer un widget, touchez la croix rouge dans son coin, ou touchez le widget puis **Retirer**. Touchez **Annuler** dans le message pour le récupérer.
 - Pour changer les réglages d’un widget, touchez-le.
 
 ## Réglages du widget {#widget-settings}
@@ -56,11 +63,13 @@ Touchez un widget dans l’éditeur pour ouvrir ses réglages. Selon le widget, 
 
 | Réglage | Concerne |
 |---|---|
-| **Type** | Widgets de paramètre : Valeur, Jauge, Graphique ou État |
+| **Type** | Widgets de paramètre : l’un des cinq styles de nombre, **Jauge**, **Graphique** ou **État**. Tuiles **Combiné** : les mesures affichées |
+| **Chauffage et refroidissement** | La tuile combinée **Température** : ce qu’est chaque prise, ou **Masqué** |
+| Têtes de dosage | La tuile **Dosage** : faites glisser pour les ordonner, désactivez une tête pour la masquer |
 | **Paramètre** | Widgets de paramètre : le paramètre affiché |
 | La prise ou l’appareil | Tuiles de prise et d’équipement : celle ou celui qui est affiché |
 | **Afficher le reste en** | Tuiles de doseur : **Jours** ou **Millilitres (mL)** |
-| **Largeur** | Tous les widgets : **1×** ou **2×**. Un graphique fait toujours au moins 2 de large |
+| **Largeur** | **1×** ou **2×**. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord. Les tuiles graphique et combinées font au moins 2 de large |
 | **Hauteur** | Tous les widgets : **1×** ou **2×** |
 | **Plage de temps** | Graphique : 1 h, 6 h, 24 h, 7 j, 30 j ou 1 an |
 
@@ -68,15 +77,26 @@ Touchez **Terminé** pour garder les réglages, ou **Retirer** pour enlever le w
 
 Un widget n’a pas d’étiquette, de source ni de plage à lui. Sa plage d’alerte vient des seuils d’alerte de l’aquarium : faites un appui long sur le widget dans le tableau de bord, ou voyez [Alertes et seuils](/help/mobile-alerts). La source suivie par un paramètre se règle par aquarium dans l’[Association des paramètres](/help/mobile-probes).
 
+## Modèles de départ {#starter-layouts}
+
+Touchez **Modèles de départ** sous la grille, choisissez **Vue d’ensemble**, **Chimie** ou **Minimal**, puis touchez **Utiliser ce modèle**.
+
+Il remplace vos tuiles de mesure et passe le tableau de bord à 2 colonnes. Vos tuiles d’appareils et de prises restent, sous les nouvelles. Rien n’est conservé tant que vous n’avez pas touché **Enregistrer**.
+
+## Sections {#dashboard-sections}
+
+Sous **Sections**, en haut de l’éditeur, vous pouvez faire glisser **Aujourd’hui**, **Paramètres** et **Plus pour cet aquarium** dans un autre ordre, et désactiver une partie pour la masquer. **Plus pour cet aquarium** peut être déplacé, mais pas désactivé. C’est le chemin vers votre journal, votre population, l’entretien et plus encore.
+
 ## Enregistrer {#saving}
 
 Touchez **Enregistrer** pour garder la disposition. Pour abandonner vos changements, touchez l’icône de fermeture. Si vous avez changé quelque chose, Cora demande **Abandonner les modifications ?** Touchez **Abandonner**, ou **Continuer à modifier** pour revenir.
 
-L’éditeur du téléphone n’a ni annulation ni designs enregistrés. Les mesures, l’historique et les entrées du journal sont stockés à part de la disposition : modifier un tableau de bord ne peut donc jamais les effacer.
+Un tableau de bord a besoin d’au moins une tuile pour être enregistré. L’éditeur du téléphone n’a pas de designs enregistrés. Les mesures, l’historique et les entrées du journal sont stockés à part de la disposition : modifier un tableau de bord ne peut donc jamais les effacer.
 
 ## Modifier le tableau de bord Cora Max {#editing-the-cora-max-dashboard}
 
 Vous modifiez le tableau de bord Cora Max à part, depuis **Appareils →** votre Cora Max **→ Disposition du tableau de bord**, sur la carte de l’aquarium. Il utilise une grille fixe qui ne défile pas, et rien n’arrive sur Cora Max tant que vous ne touchez pas **Enregistrer et publier**.
+
 
 Cet éditeur a trois atouts que le tableau de bord du téléphone n’a pas :
 

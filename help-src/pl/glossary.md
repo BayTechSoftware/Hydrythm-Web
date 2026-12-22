@@ -2,7 +2,7 @@
 title: Słownik
 description: Co Cora rozumie przez akwarium, źródło, widżet, próg, Główne Cora Max, tryb karmienia, scenę i inne słowa, które zobaczysz w Cora Mobile i na Cora Max.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -113,7 +113,7 @@ Coś, co możesz zmierzyć w wodzie, na przykład alkaliczność, wapń, azotany
 
 ## PIN odzyskiwania {#recovery-pin}
 
-Sześciocyfrowa liczba, którą Cora Max pokazuje na końcu konfiguracji. To jedyny sposób na wejście w odzyskiwanie na tym Cora Max. Znajdziesz ją też w szczegółach Cora Max w Cora Mobile. Zobacz [Aktualizacje i odzyskiwanie](/help/max-updates).
+Sześciocyfrowa liczba, którą Cora Max pokazuje na końcu konfiguracji. Otwiera odzyskiwanie na tym Cora Max, a Cora Max prosi o nią przed przywróceniem ustawień fabrycznych i ponownym parowaniem. Znajdziesz ją też w szczegółach Cora Max w Cora Mobile. Zobacz [Aktualizacje i odzyskiwanie](/help/max-updates).
 
 ## Plan karmienia {#feeding-routine}
 
@@ -165,7 +165,7 @@ Tester Neptune do alkaliczności, wapnia i magnezu. Działa z Neptune Apex. Zoba
 
 ## Tryb karmienia {#feed-mode}
 
-Przerwa na karmienie. W Neptune Apex **Karmienie** uruchamia jeden z cykli karmienia, od **A** do **D**, zaprogramowanych w Apex, a Apex decyduje, co się wstrzymuje i kiedy wraca. Pompa Jecod może wstrzymać się na karmienie ze swojej strony. Niektóre pompy Jecod nie potrafią same zakończyć przerwy: trzymaj stronę pompy otwartą w telefonie, dopóki przerwa się nie skończy, bo inaczej pompa zostanie zatrzymana. Zobacz [Gniazda i sterowanie](/help/max-controls) oraz [Sterowanie sprzętem](/help/mobile-device-control).
+Przerwa na karmienie. **Karmienie** otwiera Twoje sceny oznaczone jako **Start karmienia** i **Stop karmienia**, a przy akwarium z Neptune Apex także cykle karmienia od **A** do **D** zaprogramowane w Apex. W przypadku tych cykli to Apex decyduje, co się wstrzymuje i kiedy wraca. Pompa Jecod może wstrzymać się na karmienie ze swojej strony. Niektóre pompy Jecod nie potrafią same zakończyć przerwy: trzymaj stronę pompy otwartą w telefonie, dopóki przerwa się nie skończy, bo inaczej pompa zostanie zatrzymana. Zobacz [Gniazda i sterowanie](/help/max-controls) oraz [Sterowanie sprzętem](/help/mobile-device-control).
 
 ## Tryb wakacyjny {#vacation-mode}
 
@@ -177,7 +177,7 @@ Urządzenie Cora, które odpowiada, gdy mówisz „Hey Cora”. Wybierasz je w *
 
 ## Usunięte akwarium {#removed-tank}
 
-Akwarium, które usunięto. Jego dane są zachowane, a przywrócisz je z **Ustawienia → Usunięte akwaria**. Zobacz [Zarządzanie akwariami](/help/mobile-tanks). Nigdy nie jest pokazywane, nie wysyła alertów ani przypomnień, a jego automatyzacje się zatrzymują.
+Akwarium, które usunięto. Jego dane są zachowane, a przywrócisz je z **Ustawienia → Zarządzaj akwariami → Usunięte akwaria**. Zobacz [Zarządzanie akwariami](/help/mobile-tanks). Nigdy nie jest pokazywane, nie wysyła alertów ani przypomnień, a jego automatyzacje się zatrzymują.
 
 ## Uśpienie {#snooze}
 

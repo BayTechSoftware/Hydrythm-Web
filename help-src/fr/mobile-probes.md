@@ -2,7 +2,7 @@
 title: Association des paramètres et sondes
 description: Voyez les mesures de chaque appareil dans une seule liste, choisissez le paramètre affiché et l’appareil qui l’alimente, et notez l’étalonnage et le nettoyage des sondes.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Utilisez **Association des paramètres** pour dire à Cora sous quel paramètre 
 
 ![Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés](img/mobile-tank-settings.webp "Paramètres, puis votre aquarium : Association des paramètres est la deuxième ligne.")
 
-Elle se trouve entre **Modifier l’aquarium** et **Seuils d’alerte**. Le crayon en haut du tableau de bord ouvre **Modifier l’aquarium**, qui ne la contient pas. Vous pouvez aussi y accéder depuis les pages d’appareil Neptune Apex.
+Elle se trouve entre **Modifier l’aquarium** et **Seuils d’alerte**. **Modifier l’aquarium**, dans le menu de l’aquarium sur le tableau de bord, ne la contient pas. Vous pouvez aussi y accéder depuis la page d’appareil Neptune Apex.
 
 L’écran est une seule liste d’appareils, avec un champ de recherche (**Rechercher un paramètre**) au-dessus. La recherche porte sur les noms de paramètres, les noms de mesures, les appareils et les marques. Le même champ de recherche se trouve dans chaque sélecteur de paramètre.
 

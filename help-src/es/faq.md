@@ -2,7 +2,7 @@
 title: Preguntas frecuentes
 description: Respuestas breves sobre lo que necesitas, Cora Max, usar Cora fuera de casa, los equipos, las alertas, Reef Buddy, los idiomas, los planes y tus datos.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max y Cora Mobile siguen mostrando los últimos datos que tienen y siguen f
 
 ### ¿Puedo cambiar Cora Max a una red Wi-Fi o un router nuevos? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Sí. En Cora Max, conéctate a la red nueva en **Ajustes → Ajustes de Cora Max → Wi-Fi**. Tus acuarios, dispositivos y cuenta siguen igual. Los equipos de la red antigua quedan fuera de alcance hasta que se conecten a la nueva, así que vuelve a conectar cada dispositivo como lo añadiste la primera vez. Más información en [Configurar Cora Max](/help/max-setup).
+Sí. En Cora Max, conéctate a la red nueva en **Ajustes → Esta pantalla → Wi-Fi y actualizaciones**. Tus acuarios, dispositivos y cuenta siguen igual. Los equipos de la red antigua quedan fuera de alcance hasta que se conecten a la nueva, así que vuelve a conectar cada dispositivo como lo añadiste la primera vez. Más información en [Configurar Cora Max](/help/max-setup).
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ En Cora Mobile, abre **Ajustes** y toca **Agregar acuario**. Después pasa a él
 
 ### He quitado un acuario por error. ¿Puedo recuperarlo? {#can-i-get-a-removed-tank-back}
 
-Sí. Quitar un acuario solo lo oculta. Abre **Ajustes → Acuarios eliminados** y toca **Restaurar**. Sus lecturas, su diario y sus dispositivos vuelven tal como estaban. Si un acuario eliminado sigue enviando alertas, consulta [Solución de problemas](/help/troubleshooting#alerts-from-a-removed-tank).
+Sí. Quitar un acuario solo lo oculta. Abre **Ajustes → Gestionar acuarios → Acuarios eliminados** y toca **Restaurar**. Sus lecturas, su diario y sus dispositivos vuelven tal como estaban. Si un acuario eliminado sigue enviando alertas, consulta [Solución de problemas](/help/troubleshooting#alerts-from-a-removed-tank).
 
 ## Equipos
 
@@ -136,7 +136,7 @@ Cora no lo está valorando: su alerta está desactivada, no tiene rango o la lec
 
 ### ¿Puedo silenciar las notificaciones por la noche? {#can-i-stop-notifications-at-night}
 
-Cora Mobile no tiene horas de silencio propias. Usa el modo Concentración o No molestar de tu teléfono, y deja pasar a Cora si aún quieres las alertas urgentes. En Cora Max, **Atenuación nocturna** atenúa la pantalla por la noche, y puedes desactivar **Sonido de alerta** en **SONIDO Y VOZ**, en **Ajustes → Ajustes de Cora Max**. Más información en [Notificaciones](/help/mobile-notifications#quiet-at-night).
+Cora Mobile no tiene horas de silencio propias. Usa el modo Concentración o No molestar de tu teléfono, y deja pasar a Cora si aún quieres las alertas urgentes. En Cora Max, **Atenuación nocturna** atenúa la pantalla por la noche, y puedes desactivar **Sonido de alerta** en **Ajustes → Esta pantalla → Sonido y voz**. Más información en [Notificaciones](/help/mobile-notifications#quiet-at-night).
 
 ### ¿Por qué no recibí una alerta por una sola lectura rara? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy es tu resumen diario, escrito para ti sin que lo pidas. Tiene un titu
 
 ### ¿Por qué se detuvo mi resumen, o por qué mi segundo acuario no recibe uno? {#why-did-my-briefing-stop}
 
-Reef Buddy forma parte de los planes de pago y de la prueba gratuita de 30 días. Cada plan cubre un número fijo de acuarios, contados en el orden de **Ajustes → Reordenar acuarios**. Un día en que no cambia nada, el resumen no dice nada. Más información en [Solución de problemas](/help/troubleshooting#my-daily-briefing-stopped).
+Reef Buddy forma parte de los planes de pago y de la prueba gratuita de 30 días. Cada plan cubre un número fijo de acuarios, contados en el orden de **Ajustes → Gestionar acuarios → Reordenar acuarios**. Un día en que no cambia nada, el resumen no dice nada. Más información en [Solución de problemas](/help/troubleshooting#my-daily-briefing-stopped).
 
 ### ¿Qué le puedo preguntar a Cora, y qué puede hacer? {#what-can-i-ask-cora}
 

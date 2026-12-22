@@ -2,7 +2,7 @@
 title: Akvaryumlarınızı yönetme
 description: Başka bir akvaryum ekleyin, akvaryumlar arasında geçin, sıralarını ve hangi akvaryumların Reef Buddy alacağını değiştirin, bir akvaryumu kaldırın ya da geri getirin.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -20,7 +20,7 @@ Her planda istediğiniz kadar akvaryumunuz olabilir. Planınız yalnızca bunlar
 
 Sonra akvaryuma ekipmanını verin:
 
-- Akvaryum için yeni ekipman eklemek üzere **Cihazlar → Cihaz Ekle** yoluna gidin, markayı seçin ve bu akvaryumu seçin. [Ekipmanınızı bağlama](/help/mobile-connections) sayfasına bakın.
+- Akvaryum için yeni ekipman eklemek üzere **Cihazlar → Cihaz ekle** yoluna gidin, markayı seçin ve bu akvaryumu seçin. [Ekipmanınızı bağlama](/help/mobile-connections) sayfasına bakın.
 - Zaten sahip olduğunuz ekipmanı taşımak için cihazı **Cihazlar** sekmesinde açın ve akvaryumunu değiştirin. [Cihaz ekleme, düzenleme ve kaldırma](/help/mobile-devices) sayfasına bakın.
 - Akvaryumu Cora Max'te göstermek için **Cihazlar**'a gidin, Cora Max'inizi açın ve **Atanmış Akvaryumlar** altında **Akvaryum Ekle**'ye dokunun. Bir Cora Max en fazla 4 akvaryum gösterir.
 
@@ -39,19 +39,19 @@ Cora Max'te Reef Room tüm akvaryumları yan yana gösterir. [Reef Room](/help/m
 
 ## Sırayı değiştirme {#changing-the-order}
 
-**Ayarlar**'a gidin, **Akvaryumları yeniden sırala**'ya dokunun ve akvaryumları istediğiniz sıraya sürükleyin. Bir akvaryumu Ayarlar ekranındaki listede tutamacından da sürükleyebilirsiniz. **Akvaryumları yeniden sırala** ancak iki ya da daha fazla akvaryumunuz olduğunda çalışır.
+**Ayarlar**'a gidin, **Akvaryumları yönet**'e, ardından **Akvaryumları yeniden sırala**'ya dokunun ve akvaryumları istediğiniz sıraya sürükleyin. **Akvaryumları yeniden sırala** ancak iki ya da daha fazla akvaryumunuz olduğunda çalışır.
 
 Panoda kaydırırken akvaryumlar bu sırayla gelir.
 
 ### Hangi akvaryumların Reef Buddy alacağını sıra belirler {#reef-buddy-and-tank-order}
 
-Planınız, Reef Buddy'nin günlük özeti için belli sayıda akvaryumu kapsar. Cora özeti **Akvaryumları yeniden sırala** sıranızdaki ilk akvaryumlara verir. Essential'da ve 30 günlük deneme süresinde bu yalnızca ilk akvaryumunuzdur. Advanced 5 akvaryumu, Expert 20 akvaryumu kapsar. Ayrıntılar [Planlar ve abonelikler](/help/mobile-plans) sayfasında.
+Planınız, Reef Buddy'nin günlük özeti için belli sayıda akvaryumu kapsar. Cora özeti **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** sıranızdaki ilk akvaryumlara verir. Essential'da ve 30 günlük deneme süresinde bu yalnızca ilk akvaryumunuzdur. Advanced 5 akvaryumu, Expert 20 akvaryumu kapsar. Ayrıntılar [Planlar ve abonelikler](/help/mobile-plans) sayfasında.
 
 Bir akvaryum özet almıyorsa onu listenin en üstüne taşıyın. Kaldırılan akvaryumlar sayılmaz. Hâlâ döngüsünü yaptığınız bir akvaryum (Yeni Akvaryum Modu) her zaman kapsanır ve yer kaplamaz.
 
 ## Akvaryumu kaldırma {#removing-a-tank}
 
-1. Akvaryum profilini açın: akvaryum başlığındaki kaleme dokunun ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Akvaryumu düzenle**'yi seçin.
+1. Akvaryum profilini açın: panoda akvaryum adına dokunup **Akvaryumu düzenle**'yi seçin ya da **Ayarlar**'a gidin, akvaryuma dokunun ve **Akvaryumu düzenle**'yi seçin.
 2. En alta kaydırın ve **Akvaryumu Kaldır**'a dokunun.
 3. Cora **Bu akvaryum kaldırılsın mı?** diye sorar. **Kaldır**'a dokunun.
 
@@ -69,6 +69,6 @@ Bir akvaryumu kaldırdığınızda parametre geçmişinin kimliksizleştirilmiş
 
 ## Kaldırılan bir akvaryumu geri getirme {#restoring-a-removed-tank}
 
-**Ayarlar**'a gidin ve **Kaldırılan akvaryumlar**'a dokunun. Bu satır yalnızca kaldırılmış bir akvaryumunuz olduğunda görünür. Akvaryumun yanındaki **Geri Yükle**'ye dokunun. Ölçümleri, günlüğü ve cihazları tam olarak eskisi gibi geri gelir.
+**Ayarlar**'a gidin, **Akvaryumları yönet**'e, ardından **Kaldırılan akvaryumlar**'a dokunun. **Kaldırılan akvaryumlar** satırı yalnızca kaldırılmış bir akvaryumunuz olduğunda görünür. Akvaryumun yanındaki **Geri Yükle**'ye dokunun. Ölçümleri, günlüğü ve cihazları tam olarak eskisi gibi geri gelir.
 
 Cora Mobile'da tek bir akvaryumu kalıcı olarak silmenin bir yolu yoktur. Bir akvaryumun verilerini silmenin tek yolu hesabınızı silmektir. [Verileriniz](/help/mobile-data-export) sayfasına bakın.

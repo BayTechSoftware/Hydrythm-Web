@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Canlılar | Cora Yardım</title>
-  <meta name="description" content="Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin; kayıpları, fragları, satışları ve taşımaları kaydedin, böylece ileride örüntüleri fark edin.">
+  <meta name="description" content="Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin, fotoğraf ve satın alma bilgilerini tutun, kayıp, frag, satış ve taşımaları kaydedin.">
   <meta name="theme-color" content="#F7FAFD">
   <link rel="canonical" href="https://coraiq.tech/tr/help/mobile-livestock">
   <link rel="alternate" hreflang="en" href="https://coraiq.tech/help/mobile-livestock">
@@ -17,7 +17,7 @@
   <link rel="alternate" hreflang="x-default" href="https://coraiq.tech/help/mobile-livestock">
   <meta property="og:site_name" content="Cora">
   <meta property="og:title" content="Canlılar | Cora Yardım">
-  <meta property="og:description" content="Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin; kayıpları, fragları, satışları ve taşımaları kaydedin, böylece ileride örüntüleri fark edin.">
+  <meta property="og:description" content="Akvaryumunuzdaki mercanları, balıkları ve omurgasızları ekleyin, fotoğraf ve satın alma bilgilerini tutun, kayıp, frag, satış ve taşımaları kaydedin.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://coraiq.tech/tr/help/mobile-livestock">
   <meta property="og:image" content="https://coraiq.tech/og-image.png">
@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock" class="cur" aria-current="page">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -173,29 +173,35 @@
       <nav class="crumbs" aria-label="Gezinme yolu"><ol><li><a href="/tr/help/">Yardım</a></li><li><a href="/tr/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/tr/help/mobile-journal">Kayıtlar</a></li></ol></nav>
       <h1>Canlılar</h1>
       <p class="twin">Cora Max'te: <a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></p>
-      <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#summary">Özet</a></li><li><a href="#adding-something">Kayıt ekleme</a></li><li><a href="#status">Bir şey değiştiğinde</a></li><li><a href="#livestock-and-cora">Canlılar ve Cora&#x27;nın geri kalanı</a></li></ul></nav>
-<p>Canlılar, akvaryumunuzdaki mercanların, balıkların ve omurgasızların listesidir. Her biri için eklendiği tarihi ve o günden beri başına gelenleri saklar.</p>
-<p>Panonun altındaki düğme satırında <strong>Canlılar</strong>'a dokunun. Aynı ekran Ayarlar → akvaryumunuz → <strong>Canlılar</strong> yolunda da var.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Canlı envanteri"><img src="/help/img/mobile-livestock.webp" alt="Canlı envanteri" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Envanter özeti ve son kayıplar. Kayıtlar türe göre gruplanır.</figcaption></figure>
+      <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#summary">Özet</a></li><li><a href="#list">Bir kaydı bulma</a></li><li><a href="#adding-something">Canlı ekleme</a></li><li><a href="#item">Kayıt sayfası</a></li><li><a href="#status">Bir şey değiştiğinde</a></li><li><a href="#livestock-and-cora">Canlılar ve Cora&#x27;nın geri kalanı</a></li></ul></nav>
+<p>Canlılar, akvaryumunuzdaki mercanların, balıkların ve omurgasızların listesidir. Her kaydın fotoğrafları, ayrıntıları ve geçmişi olan kendi sayfası vardır.</p>
+<p>Panoda <strong>Bu akvaryum için daha fazlası</strong> bölümünü bulun ve <strong>Bakım</strong> altında <strong>Canlılar</strong>'a dokunun.</p>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Canlı envanteri"><img src="/help/img/mobile-livestock.webp" alt="Canlı envanteri" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Canlı listeniz.</figcaption></figure>
 <h2 id="summary">Özet</h2>
-<p>En üstte <strong>Envanter Özeti</strong> yer alır: mercan, balık ve omurgasız toplamları ile son 90 günde kaydettiğiniz kayıp sayısı.</p>
-<p>Altında kayıtlar SPS mercan, LPS mercan, yumuşak mercan ve balık gibi türlere göre gruplanır. Her kayıtta miktar ve eklenme tarihi görünür.</p>
-<p>Artık akvaryumda olmayanları görmek için üstteki <strong>Kayıpları Göster</strong>'e dokunun. <strong>Canlıları Göster</strong> sizi geri götürür.</p>
-<h2 id="adding-something">Kayıt ekleme</h2>
-<p>Ekranın altındaki <strong>Canlı Ekle</strong>'ye dokunun ve şunları doldurun:</p>
-<ul><li><strong>Ad \</strong>*: canlıya verdiğiniz ad. Doldurmanız gereken tek alan budur.</li><li><strong>Tür</strong>: SPS mercan, LPS mercan, yumuşak mercan, balık, omurgasız, anemon ya da diğer.</li><li><strong>Tür adı (isteğe bağlı)</strong>: biliyorsanız.</li><li><strong>Miktar</strong>: sürü ya da frag paketi gibi gruplar için.</li><li><strong>Notlar (isteğe bağlı)</strong>: tedarikçi, yerleşim ya da fiyat gibi başka her şey için.</li></ul>
-<p>Kaydettiğinizde eklenme tarihi bugün olarak ayarlanır.</p>
+<p>En üstteki kart kaç canlının hayatta olduğunu ve bunların kaç çeşit olduğunu gösterir. Fiyat girdiyseniz ne kadar <strong>harcandı</strong> olduğunu da gösterir. <strong>hayatta, 6 ay</strong>, son altı ayda kaybettiklerinize göre hâlâ sizde olan canlıların oranıdır. Altında son 90 gündeki kayıplarınızı görürsünüz.</p>
+<h2 id="list">Bir kaydı bulma</h2>
+<p>Liste <strong>Balıklar</strong>, <strong>Mercanlar</strong> ve <strong>Omurgasızlar</strong> olarak gruplanır. Anemonlar mercanlarla, <strong>Diğer</strong> omurgasızlarla listelenir.</p>
+<ul><li>Tek bir kaydı bulmak için <strong>Ad veya tür ara</strong> alanına yazın.</li><li>Tek bir grubu görmek için <strong>Tümü</strong>, <strong>Balıklar</strong>, <strong>Mercanlar</strong> ya da <strong>Omurgasızlar</strong>'a dokunun.</li><li><strong>Canlı</strong>, <strong>Geçmiş</strong> ya da <strong>Tümü</strong>'ne dokunun. <strong>Geçmiş</strong>, artık akvaryumda olmayanları tutar.</li></ul>
+<p>Her satırda resim, ad, miktar ve akvaryumda geçen süre görünür. Sayfasını açmak için bir satıra dokunun. İşlemlerini görmek için satıra basılı tutun.</p>
+<p>Listeniz çok uzunsa Cora önce en yeni kayıtları gösterir. Daha fazlası için <strong>Daha eski hayvanları ve mercanları göster</strong>'e dokunun.</p>
+<h2 id="adding-something">Canlı ekleme</h2>
+<p><strong>Canlı Ekle</strong>'ye dokunun. Yalnızca <strong>Ad \</strong>* zorunludur.</p>
+<ul><li><strong>Fotoğraflar</strong>, her kayıt için en fazla 12. Telefonun kamerası ile çekin ya da <strong>Fotoğraf arşivi</strong>'nizden seçin.</li><li><strong>Temel bilgiler</strong>: <strong>Ad \</strong>*, <strong>Tür adı (isteğe bağlı)</strong>, <strong>Tür</strong> (SPS mercan, LPS mercan, yumuşak mercan, balık, omurgasız, anemon ya da diğer), <strong>Miktar</strong> ve <strong>Akvaryuma eklendiği tarih</strong>. Tarih bugün olarak başlar, değiştirebilirsiniz.</li><li><strong>Yerleşim</strong>, mercanlar için: <strong>Akvaryumdaki yükseklik</strong>, <strong>Kaya veya ada</strong> ve <strong>Yerleşim notu</strong>.</li><li><strong>Satın alma</strong>: <strong>Fiyat</strong> ve <strong>Para birimi</strong>, fiyatın <strong>Tanesi</strong> mi <strong>Toplam</strong> mı olduğu, <strong>Alındığı yer</strong>, <strong>Alış tarihi</strong>, <strong>Köken</strong> (<strong>Doğadan</strong>, <strong>Üretim</strong>, <strong>Akuakültür</strong> ya da <strong>Frag veya takas</strong>) ve <strong>Alındığındaki boyut</strong>.</li><li><strong>Notlar (isteğe bağlı)</strong>.</li></ul>
+<p>Sonra kaydedin. Cora kaydı ekleyemediğini ya da kaydedemediğini söylerse bağlantınızı kontrol edip tekrar deneyin.</p>
+<h2 id="item">Kayıt sayfası</h2>
+<p>Sayfanın üstünde durum, miktar ve akvaryumda geçen süre görünür. Altında şu sekmeler vardır.</p>
+<ul><li><strong>Genel</strong> ödenen fiyatı, akvaryumdaki gün sayısını, günlük notlarını, <strong>Ayrıntılar</strong>'ı, <strong>Son günlük kaydı</strong>'nı ve <strong>Notlar</strong>'ınızı gösterir.</li><li><strong>Fotoğraflar</strong> kaydın resimlerini tutar. Buradan ekleyebilir ya da silebilirsiniz.</li><li><strong>Geçmiş</strong> ne olduğunu listeler: ne zaman eklendiği, fotoğraflar, günlük notları ve durum değişiklikleri. Tek bir türü görmek için etiketleri kullanın.</li></ul>
+<p>Alttaki düğmeler <strong>Not</strong>, <strong>Fotoğraf</strong>, <strong>Cora'ya sor</strong> ve <strong>Daha fazla</strong>'dır. <strong>Cora'ya sor</strong>, bu canlıyla ilgili bir soru yazılmış hâlde Cora Assistant'ı açar. Siz göndermeden hiçbir şey gönderilmez. Geçmişteki bir kayıtta <strong>Not</strong> ve <strong>Fotoğraf</strong> yerine <strong>Geri al</strong> ve <strong>Yeniden ekle</strong> görünür. Üstteki kalem kaydı düzenler.</p>
 <h2 id="status">Bir şey değiştiğinde</h2>
-<p>Yapabileceklerinizi görmek için bir kayda dokunun:</p>
-<ul><li><strong>Kayıp Olarak İşaretle</strong>: bir canlı öldüğünde. Kaydın miktarı birden fazlaysa Cora <strong>Kaç tane kayboldu?</strong> diye sorar, böylece grubun yalnızca bir kısmını kaydedebilirsiniz. Kaybın tarihini ayarlayın ve ağarma, RTN, saldırganlık ya da bilinmiyor gibi bir <strong>Neden</strong> seçin.</li><li><strong>Frag alındı</strong>: canlıyı kestiyseniz ve koloni yaşamaya devam ediyorsa.</li><li><strong>Satıldı</strong>: başka birine gittiyse.</li><li><strong>Taşındı</strong>: artık başka bir akvaryumunuzdaysa.</li><li>Artık canlı olmayan bir kayıtta <strong>Canlıya geri döndür</strong> değişikliği geri alır, örneğin yanlışlıkla işaretlediyseniz.</li><li><strong>Düzenle</strong> ayrıntıları değiştirir. <strong>Sil</strong> kaydı tamamen kaldırır.</li><li><strong>Geçmişi görüntüle</strong> kaydın hikayesini açar: ne zaman eklendiği, ne zaman kaybolduğu ya da akvaryumdan ayrıldığı.</li></ul>
-<p>Her kaybı kaydederseniz ileride örüntüler ortaya çıkar. Belki kayıplar akvaryumun bir köşesinde toplanıyordur ya da belli bir olayın ardından geliyordur.</p>
-<aside class="cal cal-note"><p class="cal-t">"Bilinmiyor" da geçerli bir neden</p><p>Nedenini bilmeseniz de tarihi kaydedin. İleride karşılaştıracağınız şey tarihtir.</p></aside>
+<p><strong>Daha fazla</strong>'ya dokunun ya da listedeki satıra basılı tutun. <strong>Düzenle</strong>, <strong>Fotoğraf ekle</strong>, <strong>Günlük notu</strong>, <strong>Cora'ya sor</strong> ve şu seçenekler çıkar.</p>
+<ul><li>Bir canlı öldüğünde <strong>Kayıp Olarak İşaretle</strong>. Miktar birden fazlaysa Cora <strong>Kaç tane kayboldu?</strong> diye sorar, böylece grubun bir kısmını kaydedebilirsiniz. Tarihi ayarlayın ve bilinmiyor, ağarma, rtn, saldırganlık ya da hastalık gibi bir <strong>Neden</strong> seçin.</li><li><strong>Frag alındı</strong>, <strong>Satıldı</strong> ya da <strong>Taşındı</strong>. Kayıt <strong>Geçmiş</strong>'e geçer. Elinizde hâlâ bir parça varsa ya da başka bir akvaryumunuza taşındıysa onu orada kendi kaydı olarak ekleyin.</li><li>Geçmişteki bir kayıtta <strong>Canlıya geri döndür</strong> değişikliği geri alır. <strong>Yeniden ekle</strong> aynı ad, tür ve mağazayla yeni bir kayıt başlatır.</li><li><strong>Sil</strong> kaydı ve fotoğraflarını kalıcı olarak kaldırır. Günlük kayıtlarınız kalır.</li></ul>
+<p>Her kaybı kaydederseniz ileride örüntüler ortaya çıkabilir, örneğin belli bir olayın ardından gelen kayıplar.</p>
+<aside class="cal cal-note"><p class="cal-t">"bilinmiyor" da geçerli bir nedendir</p><p>Nedenini bilmeseniz de tarihi kaydedin. İleride karşılaştıracağınız şey tarihtir.</p></aside>
 <h2 id="livestock-and-cora">Canlılar ve Cora'nın geri kalanı</h2>
-<p>Cora parametrelerinizi değerlendirirken akvaryumun ne kadar kalabalık olduğunu da hesaba katar. Kalabalık bir SPS sistemiyle az canlılı bir yumuşak mercan akvaryumu aynı ölçüte göre değerlendirilmez.</p>
-<p>Canlılarınızla ilgili soru da sorabilirsiniz. Cora Assistant, <em>"Çekiç mercanını ne zaman ekledim?"</em> ya da <em>"Bu yıl neleri kaybettim?"</em> gibi soruları bu listeye bakarak yanıtlar.</p>
-<p>Canlılarınızdaki değişiklikler <a href="/tr/help/mobile-activity#tank-timeline">akvaryum zaman çizelgesinde</a> de görünür. Bir kaybın ya da yeni gelen bir canlının hikayesini <a href="/tr/help/mobile-journal">günlüğe</a> yazın.</p>
-      <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-maintenance"><span>Önceki</span><b>Bakım</b></a><a class="pn-n" href="/tr/help/mobile-activity"><span>Sonraki</span><b>Etkinlik ve zaman çizelgesi</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-10-13.</p>
+<p>Cora Assistant bu listeyi okur, bu yüzden ona <em>"Çekiç mercanını ne zaman ekledim?"</em> ya da <em>"Bu yıl neleri kaybettim?"</em> gibi sorular sorabilirsiniz.</p>
+<p>Kayıplar ve durum değişiklikleri <a href="/tr/help/mobile-journal">günlüğe</a> de yazılır, canlı değişiklikleri <a href="/tr/help/mobile-activity#tank-timeline">akvaryum zaman çizelgesinde</a> görünür.</p>
+      <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-maintenance"><span>Önceki</span><b>Bakım</b></a><a class="pn-n" href="/tr/help/mobile-activity"><span>Sonraki</span><b>Etkinlik günlüğü ve zaman çizelgesi</b></a></nav>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -586,7 +592,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

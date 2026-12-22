@@ -1,61 +1,79 @@
 ---
 title: Livestock
-description: Add the corals, fish and invertebrates in your tank, and record losses, frags, sales and moves so you can spot patterns later.
+description: Add the corals, fish and invertebrates in your tank, keep their photos and purchase details, and record losses, frags, sales and moves.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Livestock is your list of the corals, fish and invertebrates in your tank. For each one, it keeps the date you added it and what has happened to it since.
+Livestock is your list of the corals, fish and invertebrates in your tank. Each entry has its own page with photos, details and history.
 
-Tap **Livestock** in the row of buttons under the dashboard. It's also in Settings → your tank → **Livestock**.
+On the dashboard, find **More for this tank** and tap **Livestock** under **Care**.
 
-![The livestock inventory](img/mobile-livestock.webp "Inventory summary and recent losses, with entries grouped by type.")
+![The livestock inventory](img/mobile-livestock.webp "Your livestock list.")
 
 ## The summary {#summary}
 
-At the top you'll see the **Inventory Summary**, with totals for corals, fish and inverts, and how many losses you've recorded in the last 90 days.
+The card at the top shows how many animals are alive and how many kinds that is. If you've entered prices, it also shows what you've **spent**. **kept alive, 6 mo** is the share of your animals you still have, counted against the ones you lost in the last six months. Under it you'll see your losses in the last 90 days.
 
-Below that, entries are grouped by type, such as SPS Coral, LPS Coral, Soft Coral and Fish. Each one shows its quantity and the date you added it.
+## Finding an entry {#list}
 
-Tap **Show Lost** at the top to see what's no longer in the tank. **Show Alive** takes you back.
+The list is grouped into **Fish**, **Corals** and **Inverts**. Anemones are listed with corals, and **Other** with inverts.
+
+- Type in **Search name or species** to find one entry.
+- Tap **All**, **Fish**, **Corals** or **Inverts** to show one kind.
+- Tap **Alive**, **Past** or **All**. **Past** holds what's no longer in the tank.
+
+Each row shows the picture, name, quantity and time in the tank. Tap a row to open its page. Press and hold a row to see its actions.
+
+If your list is very long, Cora shows the newest entries first. Tap **Show older animals and corals** to see more.
+
 
 ## Adding something {#adding-something}
 
-Tap **Add Livestock** at the bottom of the screen and fill in:
+Tap **Add Livestock**. Only **Name \*** is required.
 
-- **Name \***, whatever you call it. It's the only field you must fill in.
-- **Type**: SPS Coral, LPS Coral, Soft Coral, Fish, Invertebrate, Anemone or Other.
-- **Species (optional)**, if you know it.
-- **Quantity**, for groups like a shoal or a frag pack.
-- **Notes (optional)**, for anything else, such as supplier, placement or cost.
+- **Photos**, up to 12 for each entry. Take one with your phone's camera or pick from your **Photo library**.
+- **Basics**: **Name \***, **Species (optional)**, **Type** (SPS Coral, LPS Coral, Soft Coral, Fish, Invertebrate, Anemone or Other), **Quantity** and **Added to tank**. The date starts as today, and you can change it.
+- **Placement**, for corals: **Height in the tank**, **Rock or island** and **Placement note**.
+- **Purchase**: **Price** with its **Currency**, whether it applies to **Each** or the **Total**, **Bought from**, **Date bought**, **Origin** (**Wild**, **Captive bred**, **Aquacultured** or **Frag or swap**) and **Size at purchase**.
+- **Notes (optional)**.
 
-The date added is set to today when you save.
+Then save. If Cora says it couldn't add or save the entry, check your connection and try again.
+
+
+## The item page {#item}
+
+The top of the page shows the status, quantity and time in the tank. Below it are these tabs.
+
+- **Overview** shows the price paid, days in the tank, journal notes, **Details**, **Latest journal** and your **Notes**.
+- **Photos** holds the entry's pictures. You can add or delete them here.
+- **History** lists what happened, such as when it was added, photos, journal notes and status changes. Use the chips to show one sort only.
+
+
+The buttons at the bottom are **Note**, **Photo**, **Ask Cora** and **More**. **Ask Cora** opens Cora Assistant with a question about this animal typed in. Nothing is sent until you send it. For a past entry you'll see **Restore** and **Add again** instead of **Note** and **Photo**. The pencil at the top edits the entry.
 
 ## When something changes {#status}
 
-Tap an entry to see what you can do with it:
+Tap **More**, or press and hold the row in the list. You'll find **Edit**, **Add photo**, **Journal note**, **Ask Cora** and these choices.
 
-- **Mark as Lost** when something dies. If the entry has a quantity above one, Cora asks **How many lost?**, so you can record part of a group. Set the date it was lost and pick a **Reason**, such as bleaching, RTN, aggression or unknown.
-- **Fragged** when you've cut it up and the colony lives on.
-- **Sold** when it went to someone else.
-- **Moved** when it's now in another of your tanks.
-- On an entry that's no longer alive, **Restore to alive** undoes the change, for example if you marked it by mistake.
-- **Edit** changes the details. **Delete** removes the entry altogether.
-- **View history** opens the item's story: when it was added, and when it was lost or left the tank.
+- **Mark as Lost** when something dies. For a quantity above one, Cora asks **How many lost?**, so you can record part of a group. Set the date and pick a **Reason**, such as unknown, bleaching, rtn, aggression or disease.
+- **Fragged**, **Sold** or **Moved**. The entry goes to **Past**. If you still have a piece, or it moved to another of your tanks, add it there as its own entry.
+- On a past entry, **Restore to alive** undoes the change. **Add again** starts a new entry with the same name, species and shop.
+- **Delete** removes the entry and its photos for good. Your journal entries stay.
 
-If you log every loss, patterns show up later. Maybe the losses cluster in one corner of the tank, or they follow a particular event.
+
+If you log every loss, patterns can show up later, such as losses that follow a particular event.
 
 :::note "unknown" is a fine reason
-Log the date even when you don't know the cause. The date is what you'll compare against later.
+Record the date even when you don't know the cause. The date is what you'll compare against later.
 :::
 
 ## Livestock and the rest of Cora {#livestock-and-cora}
 
-Cora judges your parameters partly by how stocked the tank is. A packed SPS system and a lightly stocked softie tank aren't held to the same standard.
+Cora Assistant reads this list, so you can ask it things like *"When did I add the hammer coral?"* or *"What have I lost this year?"*
 
-You can also ask about it. Cora Assistant answers questions like *"When did I add the hammer coral?"* or *"What have I lost this year?"* from this list.
+Losses and status changes are also written to the [journal](/help/mobile-journal), and livestock changes show on the [tank timeline](/help/mobile-activity#tank-timeline).
 
-Changes to your livestock also show up on the [tank timeline](/help/mobile-activity#tank-timeline). Write the story behind a loss or a new arrival in the [journal](/help/mobile-journal).

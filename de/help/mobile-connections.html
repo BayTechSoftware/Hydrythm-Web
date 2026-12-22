@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -206,7 +206,7 @@
 <ol><li>Geh zu <strong>Geräte → Gerät hinzufügen → AquaWiz</strong>.</li><li>Melde dich mit dem AquaWiz-Konto an, das du auch in der AquaWiz-App nutzt, und tippe auf <strong>Verbinden</strong>.</li><li>Wähl das Becken, prüf <strong>Auch pH-Wert lesen</strong> (es ist bei einem Gerät, das den pH-Wert meldet, zuerst eingeschaltet), und tippe auf <strong>Mit Cora verknüpfen</strong>.</li></ol>
 <p>Du meldest dich nur einmal an, damit Cora deine Controller findet. Danach behält Cora nur deinen AquaWiz-Benutzernamen: kein Passwort und kein Anmelde-Token. Es gibt nichts zu erneuern, deshalb bittet dich Cora nie, dich erneut anzumelden, und es gibt keinen Schalter <strong>Automatisch verbunden bleiben</strong>. Meldet AquaWiz später, dass der Benutzername den Controller nicht mehr besitzt, wird seine Karte orange und sagt dir, dass du ihn erneut verknüpfen sollst: Öffne <strong>AquaWiz hinzufügen</strong> und melde dich noch einmal an.</p>
 <p>Du bekommst die Alkalinität als Quelle, und auch den pH-Wert, wenn dein Gerät ihn meldet und <strong>Auch pH-Wert lesen</strong> an ist. Dein erster Messwert kommt, sobald du verknüpfst, zusammen mit den letzten 6 Stunden Verlauf. Danach schickt der Cora-Dienst von AquaWiz alle 12 Stunden einen Messwert, das ist das Limit von AquaWiz. Ein Messwert von dort kann also bis zu etwa einen halben Tag alt sein. Ein Cora Max am Becken kann den Controller auch selbst jede Stunde auslesen, wenn er ihn erreicht. Öffne die Seite des Geräts, um zu sehen, wann jeder Messwert gemessen wurde und woher er kam, und tippe auf <strong>Jetzt auslesen</strong> für einen frischen (höchstens alle 15 Minuten). Was die AquaWiz-Karte zeigt und welche Warnungen es gibt, steht unter <a href="/de/help/mobile-device-control#aquawiz">Deine Ausrüstung steuern</a>.</p>
-<p>Um den Controller einem anderen Becken zuzuordnen, öffne seine Seite unter <strong>Geräte</strong> und tippe unter <strong>Becken</strong> auf <strong>Ändern</strong>. Du musst dich dafür nicht erneut bei AquaWiz anmelden.</p>
+<p>Um den Controller einem anderen Becken zuzuordnen, öffne seine Seite unter <strong>Geräte</strong> tippe im Drei-Punkte-Menü auf <strong>Einstellungen</strong> und dann unter <strong>Becken</strong> auf <strong>Ändern</strong>. Du musst dich dafür nicht erneut bei AquaWiz anmelden.</p>
 <aside class="cal cal-note"><p class="cal-t">Cora behält nur deinen Benutzernamen</p><p>Cora braucht dein Passwort nur einmal beim Verknüpfen und speichert es nicht. Ein geändertes AquaWiz-Passwort trennt Cora nicht. Das Trennen der Verknüpfung beendet das Lesen des Controllers, und Cora vergisst deinen Benutzernamen; du wirst dadurch nicht in der AquaWiz-App abgemeldet. Deine bisherigen Messwerte bleiben erhalten.</p></aside>
 <h3 id="how-cora-reads-aquawiz">Wie Cora deinen AquaWiz liest</h3>
 <p>Cora erreicht einen AquaWiz auf bis zu drei Wegen, und sie arbeiten zusammen.</p>
@@ -215,12 +215,12 @@
 <p>Die Gerätekarte zeigt, woher jeder Messwert kam: <strong>Stündlich von deinem Cora Max</strong> oder <strong>Aus der AquaWiz-Cloud, alle 12 Stunden</strong>.</p>
 <p>Cora behält den vollständigen stündlichen Verlauf deines Controllers. Beim Verknüpfen füllt Cora bis zu 30 Tage rückwirkend auf, deine Diagramme beginnen also nicht leer.</p>
 <h2 id="logging-by-hand">Von Hand eintragen</h2>
-<p>Manche Wasserwerte kommen von einem Testkit, nicht von Ausrüstung. Um ein Ergebnis einzutragen, scroll ganz nach unten auf dem Dashboard und tippe auf <strong>Wasserwerte protokollieren</strong>.</p>
+<p>Manche Wasserwerte kommen von einem Testkit, nicht von Ausrüstung. Um ein Ergebnis einzutragen, tippe auf dem Dashboard unter dem Beckennamen auf <strong>Test eintragen</strong>.</p>
 <p>Von Hand eingetragene Messwerte zählen genauso viel wie alle anderen. Sie erscheinen auf Widgets mit ihrer eigenen Quelle und ihrem eigenen Alter und fließen in Reef Buddy ein. Cora prüft auch deine Sonden gegen sie, wenn es dir sagt, dass sich zwei Quellen widersprechen.</p>
 <h2 id="if-a-connection-stops-working">Wenn eine Verbindung nicht mehr funktioniert</h2>
 <p>Die Gerätezeile sagt dir, welche Art von Problem es ist. Schlag es in der Tabelle unter <a href="/de/help/mobile-devices#health">Geräte hinzufügen, bearbeiten und entfernen</a> nach. Für alles, was dort nicht steht, siehe <a href="/de/help/troubleshooting">Problembehebung</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-devices"><span>Zurück</span><b>Geräte hinzufügen, bearbeiten und entfernen</b></a><a class="pn-n" href="/de/help/mobile-device-control"><span>Weiter</span><b>Deine Ausrüstung steuern</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -611,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

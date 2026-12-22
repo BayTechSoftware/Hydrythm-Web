@@ -2,14 +2,14 @@
 title: Connecting your equipment
 description: Connect a Neptune Apex, Red Sea ReefBeat, Jecod or AquaWiz unit to Cora, use it without a Cora Max, and fix a connection that stops working.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 12
 group: Equipment
 ---
 
-This page shows how to connect each brand of equipment to Cora and what each connection needs. They all start the same way: **Devices → Add Device**, then pick **Cora products** or **Other brands**, and then the brand.
+This page shows how to connect each brand of equipment to Cora and what each connection needs. They all start the same way: **Devices → Add device**, then pick **Cora products** or **Other brands**, and then the brand.
 
-![The Add Device brand list](img/mobile-add-device-brands.webp "The brand list.")
+![The Add device brand list](img/mobile-add-device-brands.webp "The brand list.")
 
 
 | Brand | Opens | Without a Cora Max |
@@ -33,7 +33,7 @@ A Cora Max at the tank reads this equipment around the clock and passes on your 
 
 Cora reads your Apex over your local network, including probes, outlets and any expansion modules you've fitted.
 
-1. Go to **Devices → Add Device → Neptune Apex**.
+1. Go to **Devices → Add device → Neptune Apex**.
 2. Tap **Scan Network for APEX** and pick your Apex, or type its address under **Or enter IP manually:**.
 3. Fill in **Apex login (only if you set one on the Apex):**. Leave the password blank if you haven't set one.
 4. Tap **Load metrics from APEX** and tick the ones you want under **Metrics to track**.
@@ -51,16 +51,17 @@ Once it's connected, every probe your Apex reports becomes a source you can put 
 Cora talks to ReefBeat equipment on your local network. It supports **ReefDose**, **ReefATO+**, **ReefMat** and **ReefRun**.
 
 1. Set the unit up in Red Sea's ReefBeat app first, and check it's on the same network as your phone.
-2. Go to **Devices → Add Device → Red Sea**. Cora scans your network.
+2. Go to **Devices → Add device → Red Sea**. Cora scans your network.
 3. Pick which tank each unit belongs to.
 
 A Red Sea unit serves one tank. Picking a different one moves it there.
 
 Each unit gets its own device page, and its readings become sources. ReefDose reports its heads and containers, ReefATO+ its reservoir and fills, ReefMat the days it has left, and ReefRun its pump state. What each page lets you do is in [Controlling your equipment](/help/mobile-device-control#red-sea).
 
+
 ## Jecod / Jebao {#jecod}
 
-Cora connects to Jecod pumps and can read and control them. Add one from **Devices → Add Device → Jecod**. A Jecod pump reaches Cora in one of two ways, and that decides what you can do with it.
+Cora connects to Jecod pumps and can read and control them. Add one from **Devices → Add device → Jecod**. A Jecod pump reaches Cora in one of two ways, and that decides what you can do with it.
 
 ![The Add a pump screen in Cora Mobile, with no pumps found yet](img/mobile-connections.webp "None seen yet: the scan explains what it needs and why a pump can miss a sweep.")
 
@@ -84,7 +85,7 @@ With either connection you get live state, mode and intensity, a feeding pause a
 
 Cora reads alkalinity from an AquaWiz KH controller through AquaWiz's cloud, so it works away from home and doesn't need a Cora Max. A Cora Max adds hourly readings: see [How Cora reads your AquaWiz](#how-cora-reads-aquawiz).
 
-1. Go to **Devices → Add Device → AquaWiz**.
+1. Go to **Devices → Add device → AquaWiz**.
 2. Sign in with the AquaWiz account you use in the AquaWiz app and tap **Connect**.
 3. Pick the tank, check **Also read its pH** (it starts on for a unit that reports pH), and tap **Link to Cora**.
 
@@ -92,7 +93,7 @@ You sign in once, so Cora can find your controllers. After that Cora keeps only 
 
 You get alkalinity as a source, and pH too if your unit reports it and **Also read its pH** is on. Your first reading arrives as soon as you link, together with the last 6 hours of history. After that AquaWiz's Cora service sends a reading every 12 hours, which is AquaWiz's limit, so a reading from there can be up to about half a day old. A Cora Max at the tank can also read the controller itself every hour when it can reach it. Open the device's page to see when each reading was measured and where it came from, and tap **Read now** for a fresh one (at most once every 15 minutes). What the AquaWiz card shows, and its alerts, are in [Controlling your equipment](/help/mobile-device-control#aquawiz).
 
-To move the controller to another tank, open its page in **Devices** and tap **Change** under **Tanks**. You don't have to sign in to AquaWiz again.
+To move the controller to another tank, open its page in **Devices**, tap **Settings** in the three-dot menu, then **Change** under **Tanks**. You don't have to sign in to AquaWiz again.
 
 :::note Cora keeps only your username
 Cora uses your password once, while you link, and does not store it. Changing your AquaWiz password doesn't disconnect Cora. Unlinking stops Cora reading the controller and makes it forget your username; it doesn't sign you out of the AquaWiz app. Your existing readings are kept.
@@ -117,7 +118,7 @@ Cora keeps the full hourly history of your controller. When you link, it back-fi
 
 ## Logging by hand {#logging-by-hand}
 
-Some parameters come from a test kit, not from equipment. To enter a result, scroll to the bottom of the dashboard and tap **Log Parameters**.
+Some parameters come from a test kit, not from equipment. To enter a result, tap **Log test**, under the tank name on the dashboard.
 
 Readings you log by hand count as much as any other. They show on widgets with their own source and age, and they feed Reef Buddy. Cora also checks your probes against them when it tells you two sources disagree.
 

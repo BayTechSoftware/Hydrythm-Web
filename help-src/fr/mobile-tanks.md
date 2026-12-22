@@ -2,7 +2,7 @@
 title: Gérer vos aquariums
 description: Ajoutez un autre aquarium, passez d’un aquarium à l’autre, changez leur ordre et les aquariums qui ont Reef Buddy, et supprimez ou restaurez un aquarium.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 4
 group: Getting started
 ---
@@ -39,19 +39,19 @@ Sur Cora Max, la Salle du récif montre tous les aquariums côte à côte. Voir 
 
 ## Changer l’ordre {#changing-the-order}
 
-Allez dans **Paramètres** et touchez **Réorganiser les aquariums**, puis faites glisser les aquariums dans l’ordre voulu. Vous pouvez aussi faire glisser un aquarium par sa poignée dans la liste de l’écran Paramètres. **Réorganiser les aquariums** ne fonctionne qu’à partir de deux aquariums.
+Allez dans **Paramètres**, touchez **Gérer les aquariums**, puis **Réorganiser les aquariums**, et faites glisser les aquariums dans l’ordre voulu. **Réorganiser les aquariums** ne fonctionne qu’à partir de deux aquariums.
 
 L’ordre est celui dans lequel vous les faites défiler sur le tableau de bord.
 
 ### L’ordre décide quels aquariums ont Reef Buddy {#reef-buddy-and-tank-order}
 
-Votre forfait couvre un nombre fixe d’aquariums pour le briefing quotidien de Reef Buddy. Cora le donne aux premiers dans votre ordre **Réorganiser les aquariums**. Avec Essential, et pendant l’essai de 30 jours, c’est uniquement votre premier aquarium. Advanced couvre 5 aquariums et Expert en couvre 20. Plus de détails dans [Forfaits et abonnements](/help/mobile-plans).
+Votre forfait couvre un nombre fixe d’aquariums pour le briefing quotidien de Reef Buddy. Cora le donne aux premiers dans votre ordre **Paramètres → Gérer les aquariums → Réorganiser les aquariums**. Avec Essential, et pendant l’essai de 30 jours, c’est uniquement votre premier aquarium. Advanced couvre 5 aquariums et Expert en couvre 20. Plus de détails dans [Forfaits et abonnements](/help/mobile-plans).
 
 Si un aquarium n’a pas de briefing, placez-le en haut de la liste. Les aquariums supprimés ne comptent pas. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.
 
 ## Supprimer un aquarium {#removing-a-tank}
 
-1. Ouvrez le profil de l’aquarium : touchez le crayon dans l’en-tête de l’aquarium, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Modifier l’aquarium**.
+1. Ouvrez le profil de l’aquarium : touchez le nom de l’aquarium sur le tableau de bord et choisissez **Modifier l’aquarium**, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Modifier l’aquarium**.
 2. Faites défiler jusqu’en bas et touchez **Retirer l’aquarium**.
 3. Cora demande **Retirer cet aquarium ?** Touchez **Retirer**.
 
@@ -69,6 +69,6 @@ Quand vous retirez un aquarium, une copie anonymisée de l’historique de ses p
 
 ## Restaurer un aquarium retiré {#restoring-a-removed-tank}
 
-Allez dans **Paramètres** et touchez **Aquariums supprimés**. La ligne n’apparaît que si vous avez un aquarium retiré. Touchez **Restaurer** à côté de l’aquarium. Ses mesures, son journal et ses appareils reviennent exactement comme avant.
+Allez dans **Paramètres**, touchez **Gérer les aquariums**, puis **Aquariums supprimés**. La ligne **Aquariums supprimés** n’apparaît que si vous avez un aquarium retiré. Touchez **Restaurer** à côté de l’aquarium. Ses mesures, son journal et ses appareils reviennent exactement comme avant.
 
 Cora Mobile ne permet pas de supprimer définitivement un seul aquarium. Le seul moyen d’effacer les données d’un aquarium est de supprimer votre compte. Voir [Vos données](/help/mobile-data-export).

@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Ustaw alerty uzupełnienia, żeby Cora ostrzegła Cię, zanim skończy się odczynnik, płyn do dozowania, woda do dolewki albo rolka filtracyjna. Otwórz urządzenie w zakładce **Urządzenia** (albo dotknij jego kafelka na panelu), a potem dotknij **dzwonka** na górnym pasku.
+Ustaw alerty uzupełnienia, żeby Cora ostrzegła Cię, zanim skończy się odczynnik, płyn do dozowania, woda do dolewki albo rolka filtracyjna. Otwórz urządzenie w zakładce **Urządzenia** (albo dotknij jego kafelka na panelu), a potem dotknij **Alerty** w menu z trzema kropkami w prawym górnym rogu.
 
 ## Ustawianie alertu uzupełnienia {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ Arkusz nazywa się **Alerty:**, a po tym następuje nazwa urządzenia. Jeśli sp
 
 Gdzie to ustawić:
 
-- **Większość urządzeń**: dzwonek na górnym pasku strony urządzenia.
-- **DŌS**: karta **Alerty** na stronie DŌS albo dzwonek. Zobacz [Alerty dozownika](/help/mobile-device-control#doser-alerts).
-- **AquaWiz**: reguła w zakładce **Reguły** w [Centrum alertów](/help/mobile-alerts).
+- **Większość urządzeń**: **Alerty** w menu z trzema kropkami na stronie urządzenia.
+- **DŌS**: **Alerty** w menu z trzema kropkami na stronie DŌS. Zobacz [Alerty dozownika](/help/mobile-device-control#doser-alerts).
+- **AquaWiz**: reguła w zakładce **Reguły** w [Progach alertów](/help/mobile-alerts).
 
 Większość progów ustawia się w dniach, a nie w objętości. Cora liczy, na jak długo wystarczy to, co zostało, przy Twoim tempie zużycia. Z „wapnia zostało na cztery dni” od razu wiesz, co zrobić. Z „zostało 180 mL” już nie.
 
@@ -39,7 +39,7 @@ Większość progów ustawia się w dniach, a nie w objętości. Cora liczy, na 
 | AquaWiz | Ile zostało suplementu alkaliczności | Poziom ostrzegawczy ustawiony na kontrolerze (100 mL, jeśli kontroler go nie zgłasza) |
 
 
-Alert materiału eksploatacyjnego działa jak każdy inny alert. Pojawia się w [Centrum alertów](/help/mobile-alerts) i może wysłać powiadomienie na telefon. Po przekroczeniu poziomu dostajesz **jedno** powiadomienie, a alert znika, gdy poziom znów będzie powyżej progu.
+Alert materiału eksploatacyjnego działa jak każdy inny alert. Pojawia się w [Progach alertów](/help/mobile-alerts) i może wysłać powiadomienie na telefon. Po przekroczeniu poziomu dostajesz **jedno** powiadomienie, a alert znika, gdy poziom znów będzie powyżej progu.
 
 ## Jaki próg wybrać {#choosing-a-threshold}
 

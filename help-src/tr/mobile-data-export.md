@@ -2,18 +2,18 @@
 title: Verilerinizi dışa aktarma ve hesabınızı silme
 description: Ölçümlerinizi, günlüğünüzü ve uyarılarınızı tablo dosyası olarak dışa aktarın, çıkış yapın ya da Cora hesabınızı silin ve bunun neleri kaldırdığını öğrenin.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 39
 group: Settings and account
 ---
 
 Akvaryum kayıtlarınız size aittir. Bu sayfa onları nasıl dışa aktaracağınızı ve isterseniz hesabınızı nasıl sileceğinizi gösterir.
 
-![Cora Mobile'da Verilerimi Dışa Aktar ve Hesabı Sil](img/mobile-data.webp "Ayarlar, ardından hesabınız: Verilerimi Dışa Aktar ve Hesabı Sil, Çıkış Yap'ın altında durur.")
+![Cora Mobile'da Verilerimi Dışa Aktar ve Hesabı Sil](img/mobile-data.webp "Verilerimi Dışa Aktar ve Hesabı Sil.")
 
 ## Dışa aktarma {#exporting}
 
-1. **Ayarlar**'ı açın ve en üstteki hesap kartına dokunun. **Hesap ve Abonelik** açılır.
+1. **Ayarlar**'ı açın ve **Gizlilik ve veriler**'e kaydırın.
 2. **Verilerimi Dışa Aktar**'a dokunun.
 
 Dışa aktarma, ücretsiz plan dahil **her planda ücretsizdir**.
@@ -52,7 +52,7 @@ App Store ya da Google Play aboneliği **mağazaya** aittir. Hesabınızı silme
 :::
 
 1. Saklamak istediğiniz bir şey varsa önce [dışa aktarın](#exporting).
-2. **Ayarlar**'ı açın, hesap kartına ve ardından **Hesabı Sil**'e dokunun.
+2. **Ayarlar**'ı açın, **Gizlilik ve veriler**'e kaydırın ve **Hesabı Sil**'e dokunun.
 3. Onay metnini okuyun. Mağaza aboneliğiniz varsa önce iptal edebilmeniz için bir **Aboneliği yönet** düğmesi bulunur.
 4. **Sil**'e dokunun.
 
@@ -62,7 +62,7 @@ Giriş yapalı uzun zaman olduysa Cora bir şey silmeden önce sizin olduğunuzu
 
 ## Anonimleştirilmiş veriye katkı {#contributing-anonymised-data}
 
-**Ayarlar → Cora Assistant → Anonimleştirilmiş akvaryum verisine katkıda bulun.**
+**Ayarlar → Veri paylaşımı → Anonimleştirilmiş akvaryum verisine katkıda bulun.**
 
 Bu ayar açıkken akvaryumunuzun parametre geçmişi resif araştırmaları için **sizinle hiçbir bağlantısı olmadan** saklanır. Bu, bir akvaryumu kaldırdığınızda ve hesabınızı sildiğinizde olur. Ayarı kapatırsanız bu geçmiş de diğer her şeyle birlikte silinir.
 

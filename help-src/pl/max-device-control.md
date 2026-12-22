@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem z Cora Max
 description: Strony urządzeń na Cora Max dla Neptune Apex, Trident i DŌS, Red Sea ReefBeat, Jecod i AquaWiz, według marki.
 section: Cora Max
-reviewed: 2026-12-06
+reviewed: 2026-12-22
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -13,7 +13,7 @@ Ta strona opisuje, co możesz zobaczyć i zrobić na stronie każdego urządzeni
 ![Strona Apex na Cora Max z przyciskami karmienia i gniazdami](img/max-device-control.webp "Feed A do D i Anuluj, a pod nimi gniazda, ułożone pod ekran na ścianie.")
 
 :::warning Te przyciski działają na pracujący sprzęt
-Nie ma podglądu ani cofania. Polecenie wychodzi w chwili dotknięcia, ale wysłanie nie oznacza wykonania. Wraca jako **Potwierdzono**, **Niepotwierdzone**, **Odmówiono** albo **Bez zmian**, a który wynik, zobaczysz w [Aktywności](/help/max-activity).
+Nie ma podglądu ani cofania. Polecenie wychodzi w chwili dotknięcia, ale wysłanie nie oznacza wykonania. Wraca jako **Potwierdzono**, **Niepotwierdzone**, **Odmówiono** albo **Bez zmian**, a który wynik, zobaczysz w [Dzienniku aktywności](/help/max-activity).
 :::
 
 Sprzęt dodajesz na Cora Max (**Dodaj urządzenie** w **Ustawienia → Urządzenia**) albo w telefonie. Przeniesienie do innego akwarium i usunięcie robisz w telefonie. Cora Max pokazuje go, gdy Twoje konto go ma. Zobacz [Dodawanie i usuwanie urządzeń](/help/max-devices#adding-and-removing-devices) i [Podłączanie sprzętu](/help/mobile-connections).
@@ -29,7 +29,11 @@ Sprzęt dodajesz na Cora Max (**Dodaj urządzenie** w **Ustawienia → Urządzen
 | **Jecod** | Tryb i intensywność pompy oraz jej harmonogram |
 | **AquaWiz** | Jego odczyty i pompa, **Odczytaj teraz** oraz przełącznik **Odczytuj też jego pH** |
 
-Większość stron urządzeń ma ołówek do zmiany nazwy urządzenia. Nowa nazwa pojawia się też w telefonie. Więcej w [Urządzeniach i ich stanie](/help/max-devices).
+Większość stron urządzeń ma w prawym górnym rogu menu z trzema kropkami z pozycjami **Zmień nazwę**, **Alerty**, **Ustawienia**, **Przenieś do innego akwarium** i **Usuń**, pokazując tylko to, co urządzenie obsługuje. Strona Apex go nie ma. Przy lampach przed **Zmień nazwę** wybierz jedną lampę lub grupę. Nowa nazwa pojawia się też w telefonie. Więcej w [Urządzeniach i ich stanie](/help/max-devices).
+
+## Gdy nie działa internet {#internet-down}
+
+Ten Cora Max przełącza część sprzętu bezpośrednio przez Twoją sieć domową, na przykład gniazda Neptune Apex na Cora Max przy akwarium. Dotknięcie na nim może więc działać, gdy nie masz internetu. Polecenia z telefonu, sceny, automatyzacje i polecenia z drugiego Cora Max idą przez Cora Cloud, więc potrzebują internetu.
 
 ## Trwa teraz {#running-now}
 
@@ -39,7 +43,7 @@ Dopóki coś trwa, w nagłówku widać plakietkę **Trwa teraz**: tryb karmienia
 
 Strona Apex wymienia sondy i gniazda, z cyklami karmienia na górze. Każde gniazdo przełączasz między **AUTO**, **WYŁ.** i **WŁ.**, a gniazda z kłódką proszą o potwierdzenie. Jak działają trzy stany i tryb karmienia, opisują [Gniazda i sterowanie](/help/max-controls).
 
-Do gniazd dotrzesz też z szuflady **Gniazda i karmienie** na dole panelu. Wymienia gniazda włączone dla tego panelu (albo wszystkie, jeśli żadnych nie wybrano).
+Do gniazd dotrzesz też z szuflady **Karmienie i gniazda**, którą wysuwasz z dołu panelu. Wymienia gniazda włączone dla tego panelu (albo wszystkie, jeśli żadnych nie wybrano).
 
 Duży Apex z kilkoma modułami pokazuje wszystkie swoje gniazda i sondy. Głowice DŌS nigdy nie pojawiają się na liście gniazd, więc nie włączysz tam żadnej i nie zostawisz jej pracującej. Dozuj ze strony samej głowicy.
 
@@ -49,7 +53,7 @@ Jeśli pod adresem Twojego akwarium odpowiada inny Neptune Apex, z innym numerem
 
 ### Trident {#trident}
 
-Strona Trident pokazuje stan testu oraz poziom odczynników i odpadów. Możesz stąd uruchomić test i ustawić alert uzupełnienia przyciskiem **Ustawienia alertów**.
+Strona Trident pokazuje stan testu oraz poziom odczynników i odpadów. Możesz stąd uruchomić test i ustawić alert uzupełnienia pozycją **Alerty** w menu z trzema kropkami na stronie.
 
 ## Głowice DŌS {#dos-heads}
 
@@ -57,7 +61,7 @@ Głowicę DŌS trzeba raz zmierzyć, zanim Cora zacznie nią dozować ręcznie. 
 
 Po ręcznej dawce głowica ustawiona w Apex Fusion na Off zostaje na Off. Każda inna wraca do Auto.
 
-DŌS nie ma czujnika poziomu i dozuje dalej z pustego pojemnika. Ustaw alert uzupełnienia przyciskiem **Ustawienia alertów** na stronie DŌS. Więcej w [Alertach dozownika](/help/mobile-device-control#doser-alerts).
+DŌS nie ma czujnika poziomu i dozuje dalej z pustego pojemnika. Ustaw alert uzupełnienia pozycją **Alerty** w menu z trzema kropkami na stronie DŌS. Więcej w [Alertach dozownika](/help/mobile-device-control#doser-alerts).
 
 Przycisk **Zużycie** u góry strony DŌS otwiera **Użyj dozownika do śledzenia zużycia**, jeden przełącznik dla całego DŌS, oraz produkt **Liczy się jako** każdej głowicy, tak jak na telefonie. Zobacz [Zużycie](/help/mobile-dosing#consumption).
 
@@ -67,7 +71,7 @@ Po ręcznym dozowaniu Cora Max zatrzymuje głowicę i sprawdza, czy się zatrzym
 
 ### Do czego służy głowica {#what-a-head-is-used-for}
 
-W arkuszu ustawień głowicy możesz ustawić jej przeznaczenie w polu **Używana do**. Możliwości to **Suplement**, **Podmiana wody: nowa słona woda wchodzi**, **Podmiana wody: stara woda wychodzi**, **Kalkwasser**, **Reaktor wapniowy**, **Pokarm** albo **Dolewka** oraz **Inne**. Przeznaczenie zmienia dwie rzeczy.
+W arkuszu ustawień głowicy (**Ustawienia** w menu z trzema kropkami) możesz ustawić jej przeznaczenie w polu **Używana do**. Możliwości to **Suplement**, **Podmiana wody: nowa słona woda wchodzi**, **Podmiana wody: stara woda wychodzi**, **Kalkwasser**, **Reaktor wapniowy**, **Pokarm** albo **Dolewka** oraz **Inne**. Przeznaczenie zmienia dwie rzeczy.
 
 - Jak duży pojemnik głowica może śledzić. Przy każdym przeznaczeniu głowica może śledzić pojemnik do 1000 litrów. Powyżej własnego licznika Apex, który liczy do 150 litrów, Cora sama śledzi objętość i co 100 litrów zeruje licznik Apex.
 - Czy głowica może podać ręcznie dużą dawkę. Głowice Suplement i Pokarm zachowują dotychczasowy mały, ostrożny limit. Każde inne przeznaczenie może mieć własny limit **Największa dawka ręczna**, do twardej granicy 10 litrów, i własny **Dzienny limit dla automatyzacji i Asystenta**.
@@ -77,7 +81,7 @@ Parę głowic do podmiany wody (nowa słona woda wchodzi, stara wychodzi) możes
 
 ## Red Sea ReefBeat {#red-sea}
 
-Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi: głowice i pojemniki ReefDose, zbiornik ReefATO+, dni rolki ReefMat i prędkości pomp ReefRun. Alerty zasobów dla głowic ReefDose, zbiornika ReefATO+ i rolki ReefMat ustawiasz przyciskiem **Ustawienia alertów** na stronie urządzenia.
+Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi: głowice i pojemniki ReefDose, zbiornik ReefATO+, dni rolki ReefMat i prędkości pomp ReefRun. Alerty zasobów dla głowic ReefDose, zbiornika ReefATO+ i rolki ReefMat ustawiasz pozycją **Alerty** w menu z trzema kropkami na stronie urządzenia. Na stronie ReefDose przycisk **Dozowanie** zawiera **Kolejka dozowania**.
 
 Na stronie ReefDose możesz tu też ustawić **Użyj dozownika do śledzenia zużycia** i produkt **Liczy się jako** każdej głowicy, tak jak na telefonie. Cora Max wyświetla produkty wbudowane; własny produkt utworzony na telefonie pojawia się jako **Własny produkt**. Zobacz [Zużycie](/help/mobile-dosing#consumption).
 
@@ -89,7 +93,7 @@ Każda głowica ma **Maksymalną dawkę dzienną**, na początku 300 mL na dobę
 
 ### Dolewka czasowa {#reefato-timed}
 
-Obok **Uruchom dolewkę** i **Zatrzymaj dolewkę** jest dolewka czasowa. Ustaw od 1 do 60 sekund (na początku 10) i stuknij **Dolej przez 10 s**. Cora pyta **Uruchomić dolewkę czasową?**: *Woda RO/DI płynie do zbiornika przez 10 s, potem Cora Max zatrzymuje pompę.* Potem mówi *Dolewka przez 10 s. Cora Max zatrzyma pompę, gdy czas minie.* Dolewka czasowa zawsze idzie przez Cora Max akwarium i internet, więc jeden musi być online. Jeśli żadnego nie ma, Cora mówi *Dolewka czasowa działa przez internet, a Cora nie mogła się połączyć. Nic nie uruchomiono.* Gdy jedna trwa, druga mówi *Na tym ReefATO+ trwa już dolewka czasowa. Nic nowego nie uruchomiono.* Aktywność pokazuje **Dolewka czasowa**.
+Obok **Uruchom dolewkę** i **Zatrzymaj dolewkę** jest dolewka czasowa. Ustaw od 1 do 60 sekund (na początku 10) i stuknij **Dolej przez 10 s**. Cora pyta **Uruchomić dolewkę czasową?**: *Woda RO/DI płynie do zbiornika przez 10 s, potem Cora Max zatrzymuje pompę.* Potem mówi *Dolewka przez 10 s. Cora Max zatrzyma pompę, gdy czas minie.* Dolewka czasowa zawsze idzie przez Cora Max akwarium i internet, więc jeden musi być online. Jeśli żadnego nie ma, Cora mówi *Dolewka czasowa działa przez internet, a Cora nie mogła się połączyć. Nic nie uruchomiono.* Gdy jedna trwa, druga mówi *Na tym ReefATO+ trwa już dolewka czasowa. Nic nowego nie uruchomiono.* Dziennik aktywności pokazuje **Dolewka czasowa**.
 
 Strona wymienia też każdy odczyt, który podaje urządzenie, a każdy można użyć w regule. Surowy odczyt wycieku nazywa się **Surowy odczyt czujnika wycieku ATO** i nie jest traktowany jak czujnik wycieku.
 
@@ -162,4 +166,4 @@ Kilka rzeczy działa tylko na Cora Max przy akwarium.
 
 ## Co zostało zmienione i przez co {#what-was-changed-and-by-what}
 
-Każda akcja jest zapisywana razem z tym, co ją spowodowało. Więcej w [Aktywności na Cora Max](/help/max-activity).
+Każda akcja jest zapisywana razem z tym, co ją spowodowało. Więcej w [Dzienniku aktywności na Cora Max](/help/max-activity).

@@ -2,7 +2,7 @@
 title: Automatisations sur Cora Max
 description: Créez, activez, modifiez et supprimez des automatisations sur Cora Max : déclencheurs, conditions, branches Si et À tout moment, étapes, heures et historique.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 10
 group: Alerts and automation
 twin: mobile-automation
@@ -18,7 +18,7 @@ Si une automatisation commande une pompe, la pompe change d’état même quand 
 
 ## Où les trouver {#where-to-find-them}
 
-Ouvrez **Paramètres** et, dans le groupe **CORA**, touchez **Automatisations**. La ligne juste au-dessus, **Scènes**, est la liste distincte des scènes.
+Ouvrez **Paramètres** et touchez la tuile **Automatisations**. La tuile **Scènes**, à côté, est la liste distincte des scènes.
 
 La liste affiche toutes les automatisations de tous les aquariums de votre compte. Si vous avez plusieurs aquariums, il y a une puce de filtre pour chacun, plus **Tous les aquariums**.
 
@@ -31,7 +31,7 @@ Chaque ligne affiche :
 
 Touchez une ligne pour la modifier. Tant qu’il n’y en a aucune, la liste dit *Aucune automatisation pour l’instant. Une automatisation exécute ses étapes d’elle-même quand un de ses déclencheurs se produit.*
 
-Touchez **Nouvelle automatisation** pour en créer une. Si vous avez plusieurs aquariums et qu’aucun filtre n’est choisi, Cora Max demande d’abord **Pour quel aquarium sont les étapes ?** Choisissez l’aquarium dont les étapes commanderont l’équipement.
+Touchez **Nouvelle automatisation** pour en créer une. Si vous avez plusieurs aquariums et qu’aucun filtre n’est choisi, Cora Max demande d’abord **Pour quel aquarium sont les étapes ?** Une étape qui concerne un appareil suit toujours l’aquarium de cet appareil : vous pouvez donc utiliser des appareils de tous les aquariums de ce Cora Max.
 
 ## Créer une automatisation {#building}
 
@@ -55,7 +55,10 @@ Touchez **Ajouter un déclencheur**. Choisissez un **Type**, remplissez ses cham
 | **Quand une alerte se déclenche** | Une alerte est **Déclenchée**, **Levée**, ou l’un ou l’autre, réglé dans **Quand elle est**. Choisissez laquelle dans **Alerte**, comme le montre le tableau suivant |
 | **À une heure précise** | Une **Heure** de la journée, les **Jours** que vous choisissez (aucun choisi signifie tous les jours). Elle s’exécute dans votre propre fuseau horaire |
 | **Quand un appareil Cora se déconnecte ou se reconnecte** | Un appareil Cora (choisissez-le dans **Appareil**) passe **Hors ligne**, revient **En ligne**, ou l’un ou l’autre, réglé dans **Quand il passe** |
+| **Quand une prise s’allume ou s’éteint** | Une prise est commutée, quelle que soit la cause. Choisissez la **Prise** (parmi tous les aquariums de ce Cora Max) et le **Changement** : **S’allume**, **S’éteint** ou **S’allume ou s’éteint** |
 | **Quand un nourrissage commence** | Un nourrissage démarre sur l’aquarium. Choisissez **Nourrissage de** : **N'importe quel nourrissage**, **Cycle de nourrissage Neptune Apex**, **Nourrissage pompe Jecod** ou **Un nourrissage lancé par Cora** (depuis Cora Mobile, une automatisation ou Cora Assistant). Utilisez-le pour couper une pompe ou un écumeur à chaque nourrissage |
+
+**Quand une prise s’allume ou s’éteint** se déclenche quand Cora voit la prise changer : il peut donc suivre la commutation avec un peu de retard. Une prise qui passe entre auto et manuel sans être commutée ne compte pas. Une automatisation qui commute la prise même qu’elle surveille attend au moins 2 minutes avant de pouvoir s’exécuter à nouveau. Quand il n’y a rien à choisir, il est indiqué *Aucune prise à surveiller pour l’instant.*
 
 :::tip Soyez prévenu quand un appareil Cora décroche
 Une automatisation avec **Quand un appareil Cora se déconnecte ou se reconnecte** et l’étape **M’envoyer une notification** vous prévient quand le Cora Max qui lit votre équipement perd l’alimentation ou le Wi-Fi. Pour l’équipement d’une autre marque (Neptune Apex, Red Sea, etc.), choisissez **Quand une alerte se déclenche** puis **Un appareil ne répond plus**.
@@ -87,7 +90,7 @@ Les problèmes d’appareil que vous pouvez choisir :
 
 ## Conditions {#conditions}
 
-Les conditions décident si les étapes d’un bloc s’exécutent. Sous **Si** (ou **Sinon si**), touchez **Ajouter une condition**, choisissez un **Type** et remplissez-le.
+Les conditions décident si les étapes d’un bloc s’exécutent. Sous **Si** (ou **Sinon si**), touchez **Ajouter une condition**, choisissez un **Type** et remplissez-le. Pour un appareil ou une prise, vous choisissez l’appareil lui-même, parmi tous les aquariums de ce Cora Max, listés sous le nom de chacun. Si un aquarium ne peut pas être lu, Cora Max indique *Impossible de vérifier <aquarium>.* et affiche **Réessayer**.
 
 | Condition | Vérifie |
 |---|---|
@@ -117,7 +120,7 @@ Quand une automatisation n’a qu’un seul bloc, **Si** affiche une puce **À t
 
 ## Étapes {#steps}
 
-Sous **Alors**, touchez **Ajouter une étape** pour choisir ce que fait l’automatisation. Une étape fait une seule chose, et elles s’exécutent dans l’ordre. Les étapes sont les mêmes que dans une scène, et seuls les types d’équipement de cet aquarium sont proposés. Elles sont toutes listées dans [Scènes sur Cora Max](/help/max-automation#building-a-scene).
+Sous **Alors**, touchez **Ajouter une étape** pour choisir ce que fait l’automatisation. Une étape fait une seule chose, et elles s’exécutent dans l’ordre. Les étapes sont les mêmes que dans une scène, et seuls les types d’équipement présents sur vos aquariums de ce Cora Max sont proposés. Elles sont toutes listées dans [Scènes sur Cora Max](/help/max-automation#building-a-scene).
 
 Sur chaque étape :
 
@@ -148,7 +151,7 @@ Ouvrez une automatisation et touchez l’icône d’horloge dans la barre du hau
 
 Une exécution retenue affiche **Non exécutée : Cora l’a retenue**. Tant qu’il n’y en a aucune, il est écrit **Aucune exécution pour l’instant.** Si le chargement échoue, vous voyez **Impossible de charger l’historique.** et **Réessayer**.
 
-Une étape qui échoue ou doit attendre ne reste pas en attente. Elle expire aussitôt, l’exécution est enregistrée comme échouée, et vous recevez une notification qui nomme l’automatisation, l’étape et la raison. Une étape échoue par exemple quand son appareil est hors ligne, qu’aucun Cora Max ne peut l’exécuter, que l’appareil la refuse ou ne répond pas, ou qu’un chauffage ou un groupe froid vient d’être commuté. Chaque action d’une automatisation est enregistrée dans [Activité](/help/max-activity) avec **Règle d’automatisation** comme cause.
+Une étape qui échoue ou doit attendre ne reste pas en attente. Elle expire aussitôt, l’exécution est enregistrée comme échouée, et vous recevez une notification qui nomme l’automatisation, l’étape et la raison. Une étape échoue par exemple quand son appareil est hors ligne, qu’aucun Cora Max ne peut l’exécuter, que l’appareil la refuse ou ne répond pas, ou qu’un chauffage ou un groupe froid vient d’être commuté. Chaque action d’une automatisation est enregistrée dans le [Journal d’activité](/help/max-activity) avec **Règle d’automatisation** comme cause.
 
 ## Désactiver ou supprimer une automatisation {#turning-off-or-deleting}
 

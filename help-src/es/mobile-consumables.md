@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Usa las alertas de reposición para que Cora te avise antes de que se acabe el reactivo, el líquido de dosificación, el agua de reposición o el rollo de filtro. Abre el dispositivo desde **Dispositivos** (o toca su tarjeta en el panel) y después toca la **campana** de la barra superior.
+Usa las alertas de reposición para que Cora te avise antes de que se acabe el reactivo, el líquido de dosificación, el agua de reposición o el rollo de filtro. Abre el dispositivo desde **Dispositivos** (o toca su tarjeta en el panel) y después toca **Alertas** en el menú de tres puntos arriba a la derecha.
 
 ## Configurar una alerta de reposición {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ La hoja se llama **Alertas:** seguido del nombre del dispositivo. Si el equipo t
 
 Dónde se configura:
 
-- **La mayoría de los dispositivos**: la campana de la barra superior de la página del dispositivo.
-- **DŌS**: la tarjeta **Alertas** de la página del DŌS, o la campana. Consulta [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
-- **Dosificadoras AquaWiz**: su regla en la pestaña **Reglas** del [Centro de alertas](/help/mobile-alerts).
+- **La mayoría de los dispositivos**: **Alertas** en el menú de tres puntos de la página del dispositivo.
+- **DŌS**: **Alertas** en el menú de tres puntos de la página del DŌS. Consulta [Alertas de dosificadoras](/help/mobile-device-control#doser-alerts).
+- **Dosificadoras AquaWiz**: su regla en la pestaña **Reglas** de [Umbrales de alerta](/help/mobile-alerts).
 
 La mayoría de los umbrales van en días, no en volumen. Cora calcula cuánto te durará lo que queda según lo que estás gastando. "Quedan cuatro días de calcio" es algo con lo que puedes actuar. "Quedan 180 mL", no.
 
@@ -39,7 +39,7 @@ La mayoría de los umbrales van en días, no en volumen. Cora calcula cuánto te
 | AquaWiz | Suplemento de alcalinidad que queda | El nivel de aviso fijado en el controlador (100 mL si no informa de ninguno) |
 
 
-Una alerta de consumible funciona como cualquier otra alerta. Aparece en el [Centro de alertas](/help/mobile-alerts) y puede llegarte como notificación al teléfono. Recibes **una** sola notificación cuando se cruza un nivel, y la alerta desaparece cuando el nivel vuelve a estar por encima del umbral.
+Una alerta de consumible funciona como cualquier otra alerta. Aparece en [Umbrales de alerta](/help/mobile-alerts) y puede llegarte como notificación al teléfono. Recibes **una** sola notificación cuando se cruza un nivel, y la alerta desaparece cuando el nivel vuelve a estar por encima del umbral.
 
 ## Elegir un umbral {#choosing-a-threshold}
 

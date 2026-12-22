@@ -2,7 +2,7 @@
 title: Guida di Cora
 description: Configura e usa Cora Mobile e Cora Max: aggiungi la tua vasca, collega l'attrezzatura, imposta gli avvisi, leggi Reef Buddy e i risultati ICP e risolvi i problemi.
 section: -
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 0
 ---
 
@@ -66,7 +66,7 @@ Ogni lettura mostra la sua fonte e la sua età. Se due fonti non concordano, com
 | La tua dashboard | [Leggere la dashboard](/help/mobile-dashboard) · [Approfondire un parametro](/help/mobile-metric-detail) · [Modificare la dashboard](/help/mobile-dashboard-editing) · [Guida ai widget](/help/mobile-widgets) · [Condividere la tua vasca](/help/mobile-sharing) |
 | Attrezzatura | [Aggiungere, modificare e rimuovere dispositivi](/help/mobile-devices) · [Collegare la tua attrezzatura](/help/mobile-connections) · [Controllare la tua attrezzatura](/help/mobile-device-control) · [Programmare l'attrezzatura](/help/mobile-schedules) · [Mappatura parametri e sonde](/help/mobile-probes) · [Materiali di consumo e avvisi di rifornimento](/help/mobile-consumables) |
 | Avvisi e automazione | [Avvisi e soglie](/help/mobile-alerts) · [Notifiche](/help/mobile-notifications) · [Automazioni e scene](/help/mobile-automation) · [Andare in vacanza](/help/mobile-vacation) |
-| Registri | [Il diario](/help/mobile-journal) · [Dosaggio](/help/mobile-dosing) · [Manutenzione](/help/mobile-maintenance) · [Popolazione](/help/mobile-livestock) · [Attività e cronologia](/help/mobile-activity) |
+| Registri | [Il diario](/help/mobile-journal) · [Dosaggio](/help/mobile-dosing) · [Manutenzione](/help/mobile-maintenance) · [Popolazione](/help/mobile-livestock) · [Registro attività e cronologia](/help/mobile-activity) |
 | Intelligence | [Reef Buddy](/help/mobile-reef-buddy) · [Fare domande a Cora](/help/mobile-assistant) · [ICP e report di salute](/help/mobile-icp-health) · [Percorsi guidati](/help/mobile-journeys) |
 | Impostazioni e account | [Impostazioni di Cora Mobile](/help/mobile-settings) · [Più di un dispositivo Cora](/help/mobile-multi-device) · [Piani e abbonamenti](/help/mobile-plans) · [Esportare i tuoi dati ed eliminare l'account](/help/mobile-data-export) · [Segnalare un problema](/help/mobile-support) |
 
@@ -78,7 +78,7 @@ Ogni lettura mostra la sua fonte e la sua età. Se due fonti non concordano, com
 | La tua dashboard | [Modificare la dashboard di Cora Max](/help/max-dashboard-editing) |
 | Attrezzatura | [Prese e comandi](/help/max-controls) · [Controllare l'attrezzatura da Cora Max](/help/max-device-control) · [Dispositivi e salute dei dispositivi](/help/max-devices) |
 | Avvisi e automazione | [Avvisi su Cora Max](/help/max-alerts) · [Scene su Cora Max](/help/max-automation) · [Automazioni su Cora Max](/help/max-rules) |
-| Registri | [Diario, popolazione e manutenzione](/help/max-records) · [Attività su Cora Max](/help/max-activity) |
+| Registri | [Diario, popolazione e manutenzione](/help/max-records) · [Registro attività su Cora Max](/help/max-activity) |
 | Intelligence | [Reef Buddy e report](/help/max-intelligence) · [Parlare con Cora](/help/max-voice) |
 | Impostazioni e account | [Impostazioni di Cora Max](/help/max-settings) · [Aggiornamenti e ripristino](/help/max-updates) |
 

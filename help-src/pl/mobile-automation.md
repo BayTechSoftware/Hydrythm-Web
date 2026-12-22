@@ -2,7 +2,7 @@
 title: Automatyzacje i sceny
 description: Spraw, żeby Cora działała sama po zmianie odczytu, alercie, karmieniu, o ustalonej godzinie albo gdy urządzenie przejdzie offline, i łącz akcje w sceny.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -10,11 +10,11 @@ twin: max-automation
 
 Automatyzacja to reguła, którą Cora wykonuje za Ciebie: *gdy stanie się to, sprawdź tamto, a potem zrób to.* Scena łączy kilka akcji w jedną całość, którą uruchamiasz, kiedy chcesz.
 
-Przejdź do **Ustawienia → Automatyzacje**.
+Przejdź do **Ustawień** i dotknij kafelka **Automatyzacje**. Sceny mają własną stronę: dotknij kafelka **Sceny**. Obie są też na pulpicie, w **Więcej dla tego akwarium → Sterowanie**.
 
-![Ekran Automatyzacje w Cora Mobile, z zakładkami Automatyzacje i Sceny](img/mobile-automation.webp "Automatyzacje i Sceny to osobne zakładki. Każda reguła ma własny przełącznik.")
+![Ekran Automatyzacje w Cora Mobile](img/mobile-automation.webp "Każda reguła ma własny przełącznik.")
 
-Ekran ma dwie zakładki, **Automatyzacje** i **Sceny**, z przyciskiem **Nowa automatyzacja** albo **Nowa scena**. Każda reguła pokazuje jednolinijkowe podsumowanie, przełącznik i menu z **Edytuj** albo **Usuń**. Reguła, która jeszcze nie zadziałała, mówi o tym.
+**Automatyzacje** i **Sceny** to dwie osobne strony, z przyciskiem **Nowa automatyzacja** albo **Nowa scena**. Każda reguła pokazuje jednolinijkowe podsumowanie, przełącznik i menu z **Edytuj** albo **Usuń**. Reguła, która jeszcze nie zadziałała, mówi o tym.
 
 :::warning Reguły działają na prawdziwy sprzęt
 Jeśli reguła przełącza pompę, pompa przełączy się także wtedy, gdy nie patrzysz. Twórz reguły po jednej i sprawdź, czy każda robi to, czego się spodziewasz, zanim dodasz następną.
@@ -40,7 +40,10 @@ Dodaj jeden albo więcej wyzwalaczy w **Gdy: dowolny wyzwalacz**. Każdy z nich 
 | **Gdy alert się aktywuje** | Alert zostaje **Zgłoszony**, **Usunięty** albo jedno i drugie. Wybierz, który alert, w **Typ alertu**, jak pokazuje następna lista |
 | **O określonej godzinie** | O godzinie dnia, w Twojej strefie czasowej |
 | **Gdy urządzenie traci połączenie** | Urządzenie Cora (na przykład Twój Cora Max) przechodzi w tryb **Offline**, wraca **Online** albo jedno i drugie |
+| **Gdy gniazdo się włączy lub wyłączy** | Gniazdo się przełącza, niezależnie od tego, co je przełączyło. Wybierz **Gniazdo** (wymienione są gniazda wszystkich Twoich akwariów) i **Gdy**: **włączy się**, **wyłączy się** albo **włączy lub wyłączy się** |
 | **Gdy zaczyna się karmienie** | Na akwarium zaczyna się karmienie. Wybierz **Karmienie z**: **Dowolne karmienie**, **Cykl karmienia Neptune Apex**, **Karmienie pompy Jecod** albo **Karmienie uruchomione przez Cora** (z Cora Mobile, automatyzacji albo Cora Assistant). Użyj tego, żeby przy każdym karmieniu wyłączyć pompę albo odpieniacz |
+
+**Gdy gniazdo się włączy lub wyłączy** działa, gdy Cora zobaczy zmianę gniazda, więc może nastąpić chwilę po przełączeniu. Przejście gniazda między trybem automatycznym a ręcznym bez przełączenia się nie liczy. Reguła, która przełącza to samo gniazdo, które obserwuje, czeka co najmniej 2 minuty, zanim może zadziałać ponownie. Gdy nie ma czego wybrać, pojawia się *Nie znaleziono jeszcze gniazda w Twoich zbiornikach.*
 
 Przy **Gdy alert się aktywuje** **Typ alertu** oferuje:
 
@@ -63,7 +66,11 @@ Reguła z **Gdy urządzenie traci połączenie** i **Wyślij mi powiadomienie** 
 
 ## Warunki {#conditions}
 
-Warunki decydują, czy akcje się wykonają. Dotknij **Dodaj warunek** i wybierz:
+Warunki decydują, czy akcje się wykonają. Dotknij **Dodaj warunek** i wybierz typ. W warunku dla urządzenia lub gniazda wybierasz samo urządzenie, ze wszystkich akwariów, pogrupowane pod nazwą każdego z nich. Nie wybierasz najpierw akwarium. Odczyty, alerty i pora dnia nadal pytają o **Akwarium** tam, gdzie ma to znaczenie.
+
+Jeśli Cora nie może odczytać urządzeń któregoś akwarium, mówi *Nie udało się sprawdzić: <akwarium>.* i pokazuje **Spróbuj ponownie**. Urządzenia pozostałych akwariów nadal są na liście.
+
+Typy to:
 
 - **Porównanie parametru**, czyli odczyt powyżej, poniżej albo równy wartości
 - **Parametr w / poza zakresem**
@@ -94,7 +101,7 @@ Możesz też uzależnić pojedynczą akcję. Dotknij **Tylko jeśli…** przy ty
 
 **Jak uruchomić Cora Assistant z automatyzacji?** Dodaj do reguły lub sceny akcję **Uruchom Cora Assistant**: uruchamia ona sesję głosową na Twoim Cora Max.
 
-Akcja, która wymaga sprzętu, pojawia się tylko przy akwarium, które ma ten sprzęt.
+Akcja, która wymaga sprzętu, pojawia się, gdy któreś z Twoich akwariów go ma. Wybierasz urządzenie, a Cora bierze akwarium od niego. Jedna scena lub automatyzacja może używać urządzeń z kilku akwariów. Jeśli do wyboru jest coś, co nie jest urządzeniem, na przykład cykl karmienia albo zadanie konserwacji, Cora pyta o **Akwarium**, gdy pasuje więcej niż jedno.
 
 | Akcja | Co robi |
 |---|---|
@@ -103,7 +110,7 @@ Akcja, która wymaga sprzętu, pojawia się tylko przy akwarium, które ma ten s
 | **Uruchom test Trident** | Zaczyna test. Każde uruchomienie zużywa odczynnik |
 | **Dozuj z głowicy DŌS** | Podaje odmierzoną dawkę z głowicy DŌS, wstrzymuje lub wznawia jej harmonogram albo ustawia objętość pojemnika |
 | **Steruj sprzętem Red Sea** | Steruje urządzeniem ReefBeat. Zobacz listę niżej |
-| **Steruj pompą cyrkulacyjną** | Ustawia przepływ, tryb fali albo zasilanie pompy Jecod albo **Wstrzymaj na czas karmienia**. Cora Max przy akwarium przywraca pompę, gdy karmienie się skończy |
+| **Steruj pompą Jecod lub cyrkulacyjną** | Ustawia przepływ, tryb fali albo zasilanie pompy Jecod albo **Wstrzymaj na czas karmienia**. Cora Max przy akwarium przywraca pompę, gdy karmienie się skończy. Pompy, która łączy się tylko przez Bluetooth, nie można użyć: *Tylko Bluetooth: Cora nie może jej obsłużyć z automatyzacji* |
 | **Odczytaj AquaWiz teraz** | Prosi AquaWiz KH Controller o świeży odczyt. Najwyżej raz na 15 minut na AquaWiz. Reguła uruchomiona wcześniej pomija odczyt |
 | **Uruchom Cora Assistant** | Uruchamia sesję głosową na każdym Cora Max w tym akwarium albo na jednym z nich. Dostępne tylko w akwarium, które ma Cora Max. Cora Max uruchamia ją tylko wtedy, gdy żądanie ma mniej niż 2 minuty |
 | **Wyślij mi powiadomienie** | Wysyła Ci powiadomienie z własnym **Tytułem** i **Wiadomością** |
@@ -118,6 +125,7 @@ Akcja, która wymaga sprzętu, pojawia się tylko przy akwarium, które ma ten s
 - **ReefRun:** **pompa wł./wył.**, **ustaw prędkość pompy** (5 do 100 %), **kontrola czujnika**, **nadmierne odpienianie i pełny kubek**, **zresetuj pompę po usterce** oraz **anuluj zatrzymanie awaryjne** (to ponownie uruchamia pompę, a reguła robi to najwyżej raz na 30 minut).
 - **ReefMat:** **przewiń rolkę**, **automatyczne przewijanie**, **wznów po zacięciu**, **czujnik wyczyszczony**, **zaplanowane przewijanie**. Reguła wznawia ReefMat najwyżej raz na 30 minut.
 - **ReefATO+:** **ATO: zacznij ręczne napełnianie**, **zatrzymaj napełnianie**, **automatyczne napełnianie**, **ustaw objętość zbiornika**, **usuń awarię / wznów** oraz **dolewka przez wybrany czas** (od 1 do 60 sekund, a Cora Max zatrzymuje pompę, gdy czas minie).
+
 
 
 
@@ -136,7 +144,7 @@ Wybierz akwarium, a potem **Istniejące zadanie** (istniejące zadanie dostaje t
 
 ## Sceny {#scenes}
 
-Scena to nazwana grupa akcji, na przykład „Podmiana wody”, „Tryb zdjęć” albo „Noc”. Dotknij **Nowa automatyzacja** albo **Nowa scena** i wybierz **Scena** na górze. Scena nie ma wyzwalacza. Uruchamiasz ją przyciskiem **Uruchom teraz** na liście, z wnętrza reguły przez **Uruchom scenę** albo według harmonogramu przez regułę z **O określonej godzinie**.
+Scena to nazwana grupa akcji, na przykład „Podmiana wody”, „Tryb zdjęć” albo „Noc”. Otwórz stronę **Sceny** i dotknij **Nowa scena**. Scena nie ma wyzwalacza. Uruchamiasz ją przyciskiem **Uruchom teraz** na liście, z wnętrza reguły przez **Uruchom scenę** albo według harmonogramu przez regułę z **O określonej godzinie**.
 
 **Działaj przez** ustala, jak długo trwa scena: liczbę minut albo godzin albo **Aż to zmienię**. Gdy czas minie, Cora przełącza gniazda sceny z powrotem do stanu sprzed sceny. Pozostały sprzęt zostaje taki, jakim zostawiła go scena. Gdy działa scena czasowa, lista pokazuje odliczanie i przycisk **Zatrzymaj**, który kończy ją wcześniej.
 
@@ -145,6 +153,22 @@ Jeśli scena przełącza ważne gniazdo, na przykład grzałkę, chłodziarkę, 
 Scena może wywołać inną scenę, do 3 poziomów w głąb. Cora nie uruchomi sceny, która wywołuje samą siebie, bo mogłaby się zapętlić i ciągle działać na akwarium.
 
 Po uruchomieniu sceny zobaczysz krok po kroku, co się stało, w tym wszystko, co się nie udało albo nie wykonało.
+
+### Wstrzymanie wszystkiego na karmienie {#pause-for-feeding}
+
+**Jak wstrzymać wszystko na czas karmienia?** Utwórz dwie sceny i przypisz je do karmienia.
+
+1. Utwórz scenę na początek karmienia. Ustaw **Czas działania** na kilka minut więcej, niż zwykle potrzebujesz.
+2. Dodaj kroki: przełącz pompy w tryb karmienia, ustaw odpieniacz i inne gniazda, które nie mają wtedy pracować, na **Wył.** i uruchom cykl karmienia Apex, jeśli masz Apex.
+3. W **Pokaż w menu Karmienie** wybierz **Start karmienia**.
+4. Utwórz drugą scenę, która włącza wszystko z powrotem, i wybierz dla niej **Stop karmienia**.
+5. Dotknij **Karmienie** na pulpicie, a potem sceny startowej. Po karmieniu dotknij sceny kończącej.
+
+Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. Karmienie Jecod kończy się samo po ustawionym czasie.
+
+:::warning Włącz z powrotem pompę powrotną i grzałkę
+Jeśli **Start karmienia** wyłącza pompę powrotną lub grzałkę, **Stop karmienia** musi włączyć je z powrotem. Gniazdo Apex ustaw z powrotem na **Auto**. Ustaw też **Czas działania** w scenie **Start karmienia**: gdy minie, Cora sama przywraca gniazda. Pozostały sprzęt zostaje tak, jak zostawiła go scena, więc **Stop karmienia** i tak musi go ponownie uruchomić.
+:::
 
 ## Sceny i automatyzacje utworzone na Cora Max {#scenes-on-cora-max}
 
@@ -156,6 +180,6 @@ Każda reguła ma przełącznik. Wyłączenie reguły zachowuje jej ustawienia, 
 
 ## Co zrobiła reguła {#seeing-what-a-rule-did}
 
-Każda akcja wykonana przez regułę jest zapisywana z przyczyną **Reguła automatyzacji**. Znajdziesz ją w [Aktywności](/help/mobile-activity). Na Cora Max **Historia uruchomień** każdej automatyzacji wymienia jej uruchomienia i ile kroków się udało, nie udało albo zostało pominiętych. Zobacz [Automatyzacje na Cora Max](/help/max-rules#run-history).
+Każda akcja wykonana przez regułę jest zapisywana z przyczyną **Reguła automatyzacji**. Znajdziesz go w [Dzienniku aktywności](/help/mobile-activity). Na Cora Max **Historia uruchomień** każdej automatyzacji wymienia jej uruchomienia i ile kroków się udało, nie udało albo zostało pominiętych. Zobacz [Automatyzacje na Cora Max](/help/max-rules#run-history).
 
 Krok, który się nie powiódł albo musiałby czekać, nie zostaje w zawieszeniu. Wygasa od razu, przebieg jest zapisany jako nieudany, a Ty dostajesz powiadomienie z nazwą automatyzacji, krokiem i przyczyną. Krok nie udaje się na przykład wtedy, gdy jego urządzenie jest offline, żaden Cora Max nie może go wykonać, urządzenie go odrzuca albo nie odpowiada, albo grzałka lub chłodziarka została przełączona chwilę temu. Dla kroku na usuniętym akwarium nie dostajesz powiadomienia.

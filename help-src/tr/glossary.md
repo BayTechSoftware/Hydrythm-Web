@@ -2,7 +2,7 @@
 title: Sözlük
 description: Cora'nın akvaryum, kaynak, widget, eşik, Birincil Cora Max, besleme modu, sahne ve Cora Mobile ve Cora Max'te göreceğiniz diğer sözcüklerle ne kastettiği.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -23,7 +23,7 @@ Cora'nın aynı uyarıyı yeniden göndermeden önce beklediği en kısa süre, 
 
 ## Besleme modu {#feed-mode}
 
-Besleme için bir duraklatma. Bir Neptune Apex'te **Besle**, Apex'te programlanmış besleme döngülerinden birini, **A**'dan **D**'ye, başlatır ve neyin duracağına ve ne zaman geri döneceğine Apex karar verir. Bir Jecod pompası kendi sayfasından besleme için duraklayabilir. Bazı Jecod pompaları duraklatmayı kendileri bitiremez: duraklatma bitene kadar pompanın sayfasını telefonunuzda açık tutun, yoksa pompa durmuş kalır. [Prizler ve kontroller](/help/max-controls) ve [Ekipmanınızı kontrol etme](/help/mobile-device-control) sayfalarına bakın.
+Besleme için bir duraklatma. **Besle**, **Beslemeyi başlat** ve **Beslemeyi bitir** olarak bağlanmış sahnelerinizi, Neptune Apex'i olan bir akvaryumda da Apex'te programlanmış **A**'dan **D**'ye besleme döngülerini açar. Bu döngülerde neyin duracağına ve ne zaman geri döneceğine Apex karar verir. Bir Jecod pompası kendi sayfasından besleme için duraklayabilir. Bazı Jecod pompaları duraklatmayı kendileri bitiremez: duraklatma bitene kadar pompanın sayfasını telefonunuzda açık tutun, yoksa pompa durmuş kalır. [Prizler ve kontroller](/help/max-controls) ve [Ekipmanınızı kontrol etme](/help/mobile-device-control) sayfalarına bakın.
 
 ## Besleme rutini {#feeding-routine}
 
@@ -109,7 +109,7 @@ Jecod ve Jebao pompaları. Cora onları ağınız ya da Bluetooth üzerinden oku
 
 ## Kaldırılan akvaryum {#removed-tank}
 
-Kaldırdığınız bir akvaryum. Verileri saklanır ve onu **Ayarlar → Kaldırılan akvaryumlar** yolundan geri getirebilirsiniz. [Akvaryumlarınızı yönetme](/help/mobile-tanks) sayfasına bakın. Asla gösterilmez, uyarı ya da hatırlatıcı göndermez ve otomasyonları durur.
+Kaldırdığınız bir akvaryum. Verileri saklanır ve onu **Ayarlar → Akvaryumları yönet → Kaldırılan akvaryumlar** yolundan geri getirebilirsiniz. [Akvaryumlarınızı yönetme](/help/mobile-tanks) sayfasına bakın. Asla gösterilmez, uyarı ya da hatırlatıcı göndermez ve otomasyonları durur.
 
 ## Kalibrasyon {#calibration}
 
@@ -133,7 +133,7 @@ Bir [otomasyona](#automation) eklenen ek bir kontrol, örneğin bir ölçümün 
 
 ## Kurtarma PIN'i {#recovery-pin}
 
-Cora Max'in kurulumun sonunda gösterdiği altı haneli bir sayı. O Cora Max'te kurtarmaya girmenin tek yoludur. Onu Cora Mobile'da Cora Max'in ayrıntılarında da bulabilirsiniz. [Güncellemeler ve kurtarma](/help/max-updates) sayfasına bakın.
+Cora Max'in kurulumun sonunda gösterdiği altı haneli bir sayı. O Cora Max'te kurtarmayı açar; Cora Max fabrika ayarlarına sıfırlamadan ya da yeniden eşleştirmeden önce de bu sayıyı ister. Onu Cora Mobile'da Cora Max'in ayrıntılarında da bulabilirsiniz. [Güncellemeler ve kurtarma](/help/max-updates) sayfasına bakın.
 
 ## Neptune Apex
 

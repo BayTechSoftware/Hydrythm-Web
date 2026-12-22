@@ -2,7 +2,7 @@
 title: Más de un dispositivo Cora
 description: Con más de un dispositivo Cora, elige cuál responde a tu voz y cuál consulta cada acuario, y mira qué funciona cuando estás fuera de casa.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 37
 group: Settings and account
 twin: max-reef-room
@@ -80,4 +80,4 @@ Si alguno de estos mensajes aparece una y otra vez, comprueba que haya un Cora M
 
 ## Dónde se ve el estado de cada dispositivo
 
-Cora Max muestra el estado de consulta de cada acuario en **Ajustes → Ajustes de Cora Max → Estado**. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices).
+Cora Max muestra el estado de consulta de cada acuario en **Ajustes → Esta pantalla → Estado**. Más información en [Dispositivos y estado de los dispositivos](/help/max-devices).

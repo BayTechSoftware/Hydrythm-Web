@@ -2,7 +2,7 @@
 title: Cora Max'te uyarılar
 description: Cora Max'te bir uyarı çıktığında ne yapacağınız, onu nasıl erteleyeceğiniz ya da kapatacağınız, uyarı eşiklerini duvardaki ekrandan değiştirme ve uyarı sesini ayarlama.
 section: Cora Max
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 8
 group: Alerts and automation
 twin: mobile-alerts
@@ -27,6 +27,8 @@ Ertele ya da Kapat bir hata gösterirse bir kez daha deneyin. Başarısız olmay
 Bir uyarı ertelenmiş ya da kapatılmışken bu Cora Max onu açmayı, ses çıkarmayı ve sesli okumayı bırakır, uyarı üst çubuktan da çıkar. Telefonunuz bildirimlerini almaya devam eder, diğer Cora Max ekranları uyarıyı göstermeye devam eder, uyarı **Bildirim geçmişi**'nde kalır ve uyarı ayarlarınız değişmez.
 :::
 
+**Yanıtlayan cihaz** çevrimiçi olduğu hâlde 15 dakikadan uzun süredir "Hey Cora" için dinlemiyorsa bir uyarı da alırsınız. [Yanıtlayan cihazınız dinlemeyi bırakırsa](/help/mobile-alerts#not-listening) bölümüne bakın.
+
 ## Üst çubuktaki uyarılar
 
 Her etkin uyarı üst çubukta odanın öbür ucundan fark edilecek büyüklükte küçük bir etiket olarak da görünür. Sığandan fazlası varsa **+2** (ya da kaç tane varsa) görürsünüz.
@@ -36,7 +38,7 @@ Her etkin uyarı üst çubukta odanın öbür ucundan fark edilecek büyüklükt
 
 ## Bildirim gelen kutusu
 
-**Ayarlar → Cora Max Ayarları → Bildirim geçmişi**, tüm hesabınızın gelen kutusudur. Sisteminizin her özetini, alarmını ve hesap bildirimini tutar. Bu ekranın vermedikleri ve telefonunuzun kaçırdıkları da buna dahildir. Bir ölçüm aralık dışına çıkıp geri döndüğünde ikisini de görürsünüz.
+**Ayarlar → Uyarılar ve brifing → Bildirim geçmişi**, tüm hesabınızın gelen kutusudur. Sisteminizin her özetini, alarmını ve hesap bildirimini tutar. Bu ekranın vermedikleri ve telefonunuzun kaçırdıkları da buna dahildir. Bir ölçüm aralık dışına çıkıp geri döndüğünde ikisini de görürsünüz.
 
 ## Eşikleri düzenleme {#editing-thresholds}
 
@@ -54,7 +56,7 @@ Eşik sayfasının üstünde, **Uyarı açık** ya da **Uyarı kapalı** yazıs�
 
 ## Cihaz ve sarf malzemesi uyarıları {#doser-alerts}
 
-Bir şeyi tükenen ekipmanın Cora Max'teki sayfasında bir **Uyarı ayarları** düğmesi bulunur. Bunlar şunlardır: Trident (reaktifler ve atık), DŌS kafaları, Red Sea ReefDose, ReefATO+ ve ReefMat. Haber almak istediğiniz seviyeyi seçin, seviye aşıldığında tek bir bildirim alırsınız. Bir DŌS kafasında **Kaçırılan dozaj uyarıları**, kafa zamanlanmış dozlarını kaçırdığında da size haber verir.
+Bir şeyi tükenen ekipmanın Cora Max'teki sayfasında, sağ üstteki üç nokta menüsünde **Uyarılar** bulunur. Bunlar şunlardır: Trident (reaktifler ve atık), DŌS kafaları, Red Sea ReefDose, ReefATO+ ve ReefMat. Haber almak istediğiniz seviyeyi seçin, seviye aşıldığında tek bir bildirim alırsınız. Bir DŌS kafasında **Kaçırılan dozaj uyarıları**, kafa zamanlanmış dozlarını kaçırdığında da size haber verir.
 
 Her dozaj pompası uyarısının ne anlama geldiği [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümünde.
 
@@ -63,11 +65,11 @@ Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazs
 
 ## Uyarı sesi, sesli uyarılar ve ekranı uyandırma
 
-Bunlar yalnızca bu ekrana aittir. Onları **Ayarlar → Cora Max Ayarları** içinde bulun.
+Bunlar yalnızca bu ekrana aittir. Onları **Ayarlar → Bu ekran** içinde bulun.
 
-- **Uyarı sesi** (**SES VE KONUŞMA** altında), yeni bir uyarı geldiğinde bir ses çalar. Kaydırıcısı ses seviyesini ayarlar.
-- **Sesli uyarılar** (**SES VE KONUŞMA** altında), Cora'nın uyarıyı yüksek sesle söylemesini sağlar.
-- **Alarmda ekranı uyandır** (**EKRAN** altında), bir uyarı geldiğinde kararmış ekranı aydınlatır. Kritik uyarılar ekranı her zaman uyandırır.
+- **Uyarı sesi** (**Ses ve konuşma** sekmesinde), yeni bir uyarı geldiğinde bir ses çalar. Kaydırıcısı ses seviyesini ayarlar.
+- **Sesli uyarılar** (**Ses ve konuşma** sekmesinde), Cora'nın uyarıyı yüksek sesle söylemesini sağlar.
+- **Alarmda ekranı uyandır** (**Ekran** sekmesinde), bir uyarı geldiğinde kararmış ekranı aydınlatır. Kritik uyarılar ekranı her zaman uyandırır.
 
 Bir Cora Max'in uyarıları ekranında hiç göstermemesi için Cora Mobile'ı açın, **Cihazlar →** Cora Max'iniz yoluna gidin ve **Uyarılar**'ı kapatın. Bildirim geçmişi ve telefonunuzun bildirimleri değişmez.
 

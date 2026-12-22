@@ -75,6 +75,8 @@ Pick the task you want to do. Each link opens the steps for it. If something isn
 - [Clear a "may still be dosing" warning](/help/troubleshooting#head-may-still-be-dosing)
 - [Turn a pump off for a few minutes](/help/mobile-assistant#what-cora-can-change)
 - [Make an automation](/help/mobile-automation)
+- [Run something when an outlet turns on or off](/help/mobile-automation#triggers)
+- [See what was switched outside Cora](/help/mobile-activity#outside-changes)
 - [Get told when my Cora Max goes offline](/help/troubleshooting#my-cora-max-is-offline)
 
 ## Records

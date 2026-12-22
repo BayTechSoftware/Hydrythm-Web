@@ -2,14 +2,14 @@
 title: Le profil de votre aquarium
 description: Renseignez le volume, le type, la population, l’éclairage, le dosage et l’équipement de votre aquarium, que Cora utilise pour juger les mesures et calculer les doses.
 section: Cora Mobile
-reviewed: 2026-11-03
+reviewed: 2026-12-22
 order: 3
 group: Getting started
 ---
 
 Le profil de l’aquarium décrit votre système. Cora s’en sert pour juger les mesures, calculer les doses et décider de ce qui est normal pour votre aquarium en particulier.
 
-Pour l’ouvrir, touchez le **crayon à droite de l’en-tête de l’aquarium**, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Modifier l’aquarium**. Toucher le nom de l’aquarium dans l’en-tête permet de le renommer rapidement. Cela n’ouvre pas le profil.
+Pour l’ouvrir, touchez le nom de l’aquarium sur le tableau de bord et choisissez **Modifier l’aquarium**, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Modifier l’aquarium**. **Renommer**, dans le même menu de l’aquarium, ne change que le nom.
 
 ## Configuration guidée {#guided-setup}
 
@@ -62,12 +62,12 @@ Quand vous ajoutez un chauffage, une pompe, une lampe ou un écumeur sous **Cont
 ![La moitié inférieure d’un profil d’aquarium dans Cora Mobile](img/mobile-tank-profile-devices.webp "Sources des paramètres et Nuisibles et traitement, puis Retirer l’aquarium en bas.")
 
 :::note Les appareils sont dans l’onglet Appareils
-Votre Apex, vos appareils Red Sea et tous les autres appareils s’ajoutent, s’attribuent et se retirent depuis l’onglet **Appareils**, pas depuis le profil. Voir [Ajouter, modifier et retirer des appareils](/help/mobile-devices). La page de l’aquarium dans **Paramètres** affiche une liste **Appareils sur cet aquarium** en lecture seule si vous voulez simplement vérifier ce qui est attribué.
+Votre Apex, vos appareils Red Sea et tous les autres appareils s’ajoutent, s’attribuent et se retirent depuis l’onglet **Appareils**, pas depuis le profil. Voir [Ajouter, modifier et retirer des appareils](/help/mobile-devices). La page de l’aquarium dans **Paramètres** a une ligne **Appareils**. Elle indique combien d’appareils sont attribués et ouvre la liste, si vous voulez simplement vérifier.
 :::
 
 ## Unités {#units}
 
-Chaque aquarium a ses propres unités d’affichage. Touchez l’icône de règle dans l’en-tête de l’aquarium, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Unités**. Vous pouvez régler comment cet aquarium affiche la salinité, la température, l’alcalinité, le volume, les phosphates et les nitrates. Le volume peut être en litres, en gallons US ou en gallons UK.
+Chaque aquarium a ses propres unités d’affichage. Touchez **Unités** sous **Plus pour cet aquarium → Aquarium** sur le tableau de bord, ou allez dans **Paramètres**, touchez l’aquarium et choisissez **Unités**. Vous pouvez régler comment cet aquarium affiche la salinité, la température, l’alcalinité, le volume, les phosphates et les nitrates. Le volume peut être en litres, en gallons US ou en gallons UK.
 
 Les unités s’appliquent à cet aquarium sur chaque téléphone et chaque Cora Max qui l’ouvre. Vos mesures ne sont pas modifiées, seulement leur affichage. Les jauges, les tuiles, l’historique, les rapports et ce que dit Cora Assistant suivent tous ce choix. Sur Cora Max, ouvrez le menu de l’aquarium et touchez **Unités**.
 

@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Zeka</summary><ul>
@@ -178,7 +178,7 @@
 <h2 id="sabah-ozeti">Sabah özeti</h2>
 <p>Her gün <strong>Özet saati</strong>'nizde, bugünün özeti hazır olduğunda Reef Buddy panonun üstünde açılır. <strong>Reef Buddy özeti</strong> açıksa Cora onu yüksek sesle okur. Kimse dokunmazsa on dakika sonra kendiliğinden kapanır ya da onu kendiniz kapatabilirsiniz.</p>
 <p>Yeniden okumak için üst çubuktaki <strong>Reef Buddy</strong> simgesine dokunun. Simgedeki nokta, bugünün özetini henüz açmadığınızı gösterir. Tam Reef Buddy ekranı akvaryum menüsündedir. Kaplamada <strong>Tüm ayrıntıları gör</strong> tam Reef Buddy sayfasını açar.</p>
-<p>Saati ve sesli okuma anahtarını <strong>Ayarlar → Cora Max Ayarları → REEF BUDDY</strong> içinde ayarlayın. <strong>Özet saati</strong> hesabınızdaki her cihazda aynıdır.</p>
+<p>Bunlar iki yerde ayarlanır. Sesli okuma anahtarı olan <strong>Reef Buddy özeti</strong>, <strong>Ayarlar → Bu ekran → Ses ve konuşma</strong> altındadır. <strong>Özet saati</strong>, <strong>Ayarlar → Uyarılar ve brifing</strong> altındadır ve hesabınızdaki her cihazda aynıdır.</p>
 <h2 id="reef-buddy">Reef Buddy</h2>
 <figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Reef Buddy ekranı: bugünün günlük sağlık puanı, içgörüler ve Son ICP&#x27;nizden beri"><img src="/help/img/max-intelligence.webp" alt="Cora Max&#x27;te Reef Buddy ekranı: bugünün günlük sağlık puanı, içgörüler ve Son ICP&#x27;nizden beri" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Bugünün puanı ve özeti, içgörüler ve son ICP'nizden beri değişenler.</figcaption></figure>
 <p>Reef Buddy sayfası telefonunuzdakiyle aynıdır: bir başlık ve özet, <strong>Bugün bir bakışta</strong>, sonra her bulgu (içgörüler, değişen ölçümler ve günlük gözlem) Cora'nın ne gördüğünü, sayıları ve küçük bir grafiği içeren bir kart olarak gelir. Liste solda, seçilen kart sağdadır. Puanların ne anlama geldiği <a href="/tr/help/mobile-reef-buddy">Reef Buddy</a> sayfasında anlatılır.</p>
@@ -208,8 +208,8 @@
 <p>Etkin bir yolculuk, akvaryumun panosunun üstünde ince bir şerit olarak görünür. Adımları ve ne kadar ilerlediğinizi görmek için ona dokunun.</p>
 <p>Döngüdeki yeni bir akvaryumda ölçümleri burada alabilirsiniz. Döngü ekranındaki <strong>Bir test kaydet</strong>, telefonunuza uzanmadan amonyak, nitrit ve nitratı kaydeder.</p>
 <p>Bir <strong>sorun</strong> yolculuğu duvardaki ekranda yalnızca görüntülenir. Birini başlatmak, bir adımı tamamlamak, bir sonuç kaydetmek ve onu çözmek ya da kapatmak telefonunuzda yapılır. Ayrıntılar <a href="/tr/help/mobile-journeys">Rehberli yolculuklar</a> sayfasında.</p>
-      <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/max-activity"><span>Önceki</span><b>Cora Max&#x27;te etkinlik</b></a><a class="pn-n" href="/tr/help/max-voice"><span>Sonraki</span><b>Cora ile konuşma</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-11-29.</p>
+      <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/max-activity"><span>Önceki</span><b>Cora Max&#x27;te etkinlik günlüğü</b></a><a class="pn-n" href="/tr/help/max-voice"><span>Sonraki</span><b>Cora ile konuşma</b></a></nav>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

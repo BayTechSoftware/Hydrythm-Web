@@ -7,7 +7,7 @@ order: 16
 group: Equipment
 ---
 
-Reaktif, dozaj sıvısı, su tamamlama suyu ya da filtre rulosu bitmeden Cora'nın sizi uyarması için dolum uyarılarını kullanın. Cihazı **Cihazlar** sekmesinden açın (ya da panodaki kutucuğuna dokunun), sonra üst çubuktaki **zile** dokunun.
+Reaktif, dozaj sıvısı, su tamamlama suyu ya da filtre rulosu bitmeden Cora'nın sizi uyarması için dolum uyarılarını kullanın. Cihazı **Cihazlar** sekmesinden açın (ya da panodaki kutucuğuna dokunun), sonra sağ üstteki üç nokta menüsünde **Uyarılar**'a dokunun.
 
 ## Dolum uyarısı kurma {#setting-a-refill-alert}
 
@@ -17,9 +17,9 @@ Sayfanın adı **Uyarılar:** ve ardından cihazın adıdır. Ekipmanda birden f
 
 Nereden ayarlanır:
 
-- **Çoğu cihaz**: cihaz sayfasının üst çubuğundaki zil.
-- **DŌS**: DŌS sayfasındaki **Uyarılar** kartı ya da zil. [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümüne bakın.
-- **AquaWiz**: [Uyarı Merkezi](/help/mobile-alerts)'nin **Kurallar** sekmesindeki kuralları.
+- **Çoğu cihaz**: cihaz sayfasının üç nokta menüsündeki **Uyarılar**.
+- **DŌS**: DŌS sayfasının üç nokta menüsündeki **Uyarılar**. [Dozaj pompası uyarıları](/help/mobile-device-control#doser-alerts) bölümüne bakın.
+- **AquaWiz**: [Uyarı eşikleri](/help/mobile-alerts) sayfasının **Kurallar** sekmesindeki kuralları.
 
 Eşiklerin çoğu hacim olarak değil gün olarak girilir. Cora, kalan miktarın sizin kullanım hızınızla ne kadar yeteceğini hesaplar. "Dört günlük kalsiyum kaldı" bilgisiyle bir şey yapabilirsiniz. "180 mL kaldı" bilgisiyle yapamazsınız.
 
@@ -39,7 +39,7 @@ Eşiklerin çoğu hacim olarak değil gün olarak girilir. Cora, kalan miktarın
 | AquaWiz | Kalan alkalinite takviyesi | Kontrolörde belirlenen uyarı seviyesi (kontrolör bildirmiyorsa 100 mL) |
 
 
-Sarf malzemesi uyarısı diğer uyarılar gibi çalışır. [Uyarı Merkezi](/help/mobile-alerts)'nde görünür ve telefonunuza bildirim gönderebilir. Bir seviye aşıldığında **tek** bildirim alırsınız. Seviye yeniden eşiğin üstüne çıkınca uyarı kapanır.
+Sarf malzemesi uyarısı diğer uyarılar gibi çalışır. [Uyarı eşikleri](/help/mobile-alerts) sayfasında görünür ve telefonunuza bildirim gönderebilir. Bir seviye aşıldığında **tek** bildirim alırsınız. Seviye yeniden eşiğin üstüne çıkınca uyarı kapanır.
 
 ## Eşik seçme {#choosing-a-threshold}
 

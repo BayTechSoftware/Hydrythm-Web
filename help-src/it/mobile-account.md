@@ -2,7 +2,7 @@
 title: Accesso e recupero dell'account
 description: Non riesci ad accedere? Reimposta una password dimenticata, verifica o correggi il tuo indirizzo email, cambia il tuo nome ed esci da Cora Mobile.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 group: Getting started
 ---
@@ -82,4 +82,4 @@ I laboratori e i risultati ICP inviati per email trovano il tuo account dall'ind
 
 ## Uscire {#signing-out}
 
-**Impostazioni → Il tuo account → Esci** scollega questo dispositivo. Non viene eliminato nulla, e quando accedi di nuovo vasche, letture e dispositivi sono tutti lì. [I tuoi dati](/help/mobile-data-export) spiega la differenza tra uscire ed eliminare l'account.
+**Impostazioni → la scheda del tuo account → Esci** scollega questo dispositivo. Non viene eliminato nulla, e quando accedi di nuovo vasche, letture e dispositivi sono tutti lì. [I tuoi dati](/help/mobile-data-export) spiega la differenza tra uscire ed eliminare l'account.

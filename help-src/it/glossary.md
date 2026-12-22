@@ -2,7 +2,7 @@
 title: Glossario
 description: Cosa intende Cora con vasca, fonte, widget, soglia, Cora Max principale, modalità alimentazione, scena e le altre parole che vedi in Cora Mobile e su Cora Max.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 5
 ---
 
@@ -117,7 +117,7 @@ Un unico elenco delle letture di ogni dispositivo, dove scegli con quale paramet
 
 ## Modalità alimentazione {#feed-mode}
 
-Una pausa per l'alimentazione. Su un Neptune Apex, **Alimenta** avvia uno dei cicli di alimentazione, da **A** a **D**, programmati sull'Apex, e l'Apex decide cosa si mette in pausa e quando riparte. Una pompa Jecod può mettersi in pausa per l'alimentazione dalla sua pagina. Alcune pompe Jecod non riescono a terminare la pausa da sole: tieni aperta la pagina della pompa sul telefono finché la pausa non finisce, altrimenti la pompa resta ferma. Vedi [Prese e comandi](/help/max-controls) e [Controllare la tua attrezzatura](/help/mobile-device-control).
+Una pausa per l'alimentazione. **Alimenta** apre le tue scene collegate come **Inizio pasto** e **Fine pasto** e, su una vasca con un Neptune Apex, i cicli di alimentazione da **A** a **D** programmati sull'Apex. Per questi, è l'Apex a decidere cosa si mette in pausa e quando riparte. Una pompa Jecod può mettersi in pausa per l'alimentazione dalla sua pagina. Alcune pompe Jecod non riescono a terminare la pausa da sole: tieni aperta la pagina della pompa sul telefono finché la pausa non finisce, altrimenti la pompa resta ferma. Vedi [Prese e comandi](/help/max-controls) e [Controllare la tua attrezzatura](/help/mobile-device-control).
 
 ## Modalità vacanza {#vacation-mode}
 
@@ -149,7 +149,7 @@ Un piano passo per passo in cui Cora ti accompagna, come il ciclaggio di una vas
 
 ## PIN di ripristino {#recovery-pin}
 
-Un numero di sei cifre che Cora Max mostra alla fine della configurazione. È l'unico modo per entrare nel ripristino su quel Cora Max. Lo trovi anche tra i dettagli del Cora Max in Cora Mobile. Vedi [Aggiornamenti e ripristino](/help/max-updates).
+Un numero di sei cifre che Cora Max mostra alla fine della configurazione. Apre il ripristino su quel Cora Max, e Cora Max lo chiede prima di un ripristino di fabbrica o di una nuova associazione. Lo trovi anche tra i dettagli del Cora Max in Cora Mobile. Vedi [Aggiornamenti e ripristino](/help/max-updates).
 
 ## Presa {#outlet}
 
@@ -210,7 +210,7 @@ Un volume d'acqua che segui. Un impianto per i frag o una vasca di quarantena co
 
 ## Vasca rimossa {#removed-tank}
 
-Una vasca che hai rimosso. I suoi dati vengono conservati, e puoi ripristinarla da **Impostazioni → Vasche rimosse**. Vedi [Gestire le tue vasche](/help/mobile-tanks). Non viene mai mostrata, non invia avvisi né promemoria e le sue automazioni si fermano.
+Una vasca che hai rimosso. I suoi dati vengono conservati, e puoi ripristinarla da **Impostazioni → Gestisci vasche → Vasche rimosse**. Vedi [Gestire le tue vasche](/help/mobile-tanks). Non viene mai mostrata, non invia avvisi né promemoria e le sue automazioni si fermano.
 
 ## Widget
 

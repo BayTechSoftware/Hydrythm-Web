@@ -2,7 +2,7 @@
 title: Automatizaciones y escenas
 description: Haz que Cora actúe sola ante una lectura, una alerta, una alimentación, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -10,11 +10,11 @@ twin: max-automation
 
 Una automatización es una regla que Cora ejecuta por ti: *cuando pase esto, comprueba aquello y luego haz esto otro.* Una escena reúne varias acciones en una sola cosa que ejecutas cuando quieres.
 
-Ve a **Ajustes → Automatizaciones**.
+Ve a **Ajustes** y toca el mosaico **Automatizaciones**. Las escenas tienen su propia página: toca el mosaico **Escenas**. Las dos están también en el panel, en **Más para este acuario → Control**.
 
-![La pantalla Automatización en Cora Mobile, con las pestañas Automatizaciones y Escenas](img/mobile-automation.webp "Automatizaciones y Escenas son pestañas distintas. Cada regla tiene su propio interruptor.")
+![La pantalla Automatización en Cora Mobile](img/mobile-automation.webp "Cada regla tiene su propio interruptor.")
 
-La pantalla tiene dos pestañas, **Automatizaciones** y **Escenas**, con un botón **Nueva automatización** o **Nueva escena**. Cada regla muestra un resumen de una línea, un interruptor para activarla y un menú para **Editar** o **Eliminar**. Una regla que todavía no se ha ejecutado lo indica.
+**Automatizaciones** y **Escenas** son dos páginas distintas, con un botón **Nueva automatización** o **Nueva escena**. Cada regla muestra un resumen de una línea, un interruptor para activarla y un menú para **Editar** o **Eliminar**. Una regla que todavía no se ha ejecutado lo indica.
 
 :::warning Las reglas actúan sobre equipos reales
 Si una regla apaga una bomba, la bomba se apaga aunque no estés mirando. Crea las reglas de una en una y comprueba que cada una hace lo que esperas antes de añadir la siguiente.
@@ -40,7 +40,10 @@ Añade uno o más disparadores en **Cuando: cualquier detonante**. Cualquiera de
 | **Cuando se activa una alerta** | Una alerta queda **Activada**, **Resuelta**, o cualquiera de las dos. Elige qué alerta en **Tipo de alerta**, como muestra la lista siguiente |
 | **A una hora del día** | Una hora del día, en tu propia zona horaria |
 | **Cuando un dispositivo se desconecta** | Un dispositivo Cora (por ejemplo tu Cora Max) queda **Sin conexión**, vuelve a estar **En línea**, o cualquiera de las dos |
+| **Cuando una toma se enciende o se apaga** | Una toma se conmuta, la conmute lo que la conmute. Elige la **Toma** (salen las tomas de todos tus acuarios) y **Cuando**: **se enciende**, **se apaga** o **se enciende o se apaga** |
 | **Cuando empieza una alimentación** | Empieza una alimentación en el acuario. Elige **Alimentación de**: **Cualquier alimentación**, **Ciclo de alimentación Neptune Apex**, **Alimentación de bomba Jecod** o **Una alimentación iniciada por Cora** (desde Cora Mobile, una automatización o Cora Assistant). Úsalo para apagar una bomba o un skimmer en cada alimentación |
+
+**Cuando una toma se enciende o se apaga** se ejecuta cuando Cora ve cambiar la toma, así que puede ir un poco por detrás del cambio. Que una toma pase de auto a manual sin conmutarse no cuenta. Una regla que conmuta la misma toma que vigila espera al menos 2 minutos antes de volver a ejecutarse. Si no hay nada que elegir, dice *Aún no se encontró ninguna toma en tus acuarios.*
 
 Con **Cuando se activa una alerta**, **Tipo de alerta** ofrece:
 
@@ -63,7 +66,11 @@ Una regla con **Cuando un dispositivo se desconecta** y **Enviarme una notificac
 
 ## Condiciones {#conditions}
 
-Las condiciones deciden si se ejecutan las acciones. Toca **Agregar condición** y elige:
+Las condiciones deciden si se ejecutan las acciones. Toca **Agregar condición** y elige un tipo. Para un dispositivo o una toma eliges el propio dispositivo, entre todos tus acuarios, agrupados bajo el nombre de cada acuario. No eliges primero el acuario. Las lecturas, las alertas y la hora del día siguen pidiendo el **Acuario** donde importa.
+
+Si Cora no puede leer los dispositivos de un acuario, dice *No se pudo comprobar <tank>.* y muestra **Reintentar**. Los dispositivos de los demás acuarios se siguen mostrando.
+
+Los tipos son:
 
 - **Comparación de parámetro**, una lectura por encima, por debajo o igual a un valor
 - **Parámetro dentro / fuera de un rango**
@@ -94,7 +101,7 @@ También puedes condicionar una sola acción. Toca **Solo si…** en ese paso y 
 
 **¿Cómo inicio Cora Assistant desde una automatización?** Añade a la regla o a la escena la acción **Iniciar Cora Assistant**: inicia una sesión de voz en tu Cora Max.
 
-Una acción que necesita un equipo solo aparece en un acuario que tiene ese equipo.
+Una acción que necesita un equipo aparece cuando alguno de tus acuarios lo tiene. Eliges el dispositivo y Cora toma de él el acuario. Una escena o automatización puede usar dispositivos de varios acuarios. Si hay una sola cosa que elegir que no es un dispositivo, como un ciclo de alimentación o una tarea de mantenimiento, Cora pide el **Acuario** cuando hay más de uno posible.
 
 | Acción | Qué hace |
 |---|---|
@@ -103,7 +110,7 @@ Una acción que necesita un equipo solo aparece en un acuario que tiene ese equi
 | **Iniciar una prueba Trident** | Lanza una prueba. Cada ejecución gasta reactivo |
 | **Dosificar con un cabezal DŌS** | Da una dosis medida con un cabezal DŌS, pausa o reanuda su horario, o fija el volumen de su recipiente |
 | **Controlar un equipo Red Sea** | Maneja una unidad ReefBeat. Mira la lista de más abajo |
-| **Controlar una bomba de circulación** | Ajusta el caudal, el modo de olas o la potencia de una bomba Jecod, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación |
+| **Controlar una bomba Jecod o de circulación** | Ajusta el caudal, el modo de olas o la potencia de una bomba Jecod, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación. Una bomba que solo se comunica por Bluetooth no se puede usar: *Solo Bluetooth: Cora no puede alcanzarla desde las automatizaciones* |
 | **Leer el AquaWiz ahora** | Pide una lectura nueva al AquaWiz KH Controller. Como máximo una vez cada 15 minutos por AquaWiz. Una regla que se ejecuta antes se salta la lectura |
 | **Iniciar Cora Assistant** | Inicia una sesión de voz en cada Cora Max de este acuario, o en uno. Solo se ofrece en un acuario que tiene un Cora Max. El Cora Max la inicia solo si la petición tiene menos de 2 minutos |
 | **Enviarme una notificación** | Te envía una notificación push con tu propio **Título** y **Mensaje** |
@@ -118,6 +125,7 @@ Una acción que necesita un equipo solo aparece en un acuario que tiene ese equi
 - **ReefRun:** **bomba encendida/apagada**, **configurar velocidad de la bomba** (del 5 al 100 %), **control por sensor**, **sobreespumado y vaso lleno**, **restablecer la bomba tras un fallo** y **anular la parada de emergencia** (reinicia la bomba, y una regla la anula como máximo una vez cada 30 minutos).
 - **ReefMat:** **avanzar el rollo**, **avance automático**, **reanudar tras un atasco**, **sensor limpiado**, **avance programado**. Una regla reanuda el ReefMat como máximo una vez cada 30 minutos.
 - **ReefATO+:** **ATO: iniciar un llenado manual**, **detener el llenado**, **llenado automático**, **configurar volumen del depósito**, **borrar fallo / reanudar** y **rellenar durante un tiempo elegido** (de 1 a 60 segundos; Cora Max detiene la bomba al terminar el tiempo).
+
 
 
 
@@ -136,7 +144,7 @@ Elige el acuario y después **Tarea existente** (una tarea que ya existe pasa a 
 
 ## Escenas {#scenes}
 
-Una escena es un grupo de acciones con nombre, como "Cambio de agua", "Modo foto" o "Noche". Toca **Nueva automatización** o **Nueva escena** y elige **Escena** arriba. Una escena no tiene disparador. La ejecutas con **Ejecutar ahora** en la lista, desde dentro de una regla con **Ejecutar una escena**, o con un horario mediante una regla con **A una hora del día**.
+Una escena es un grupo de acciones con nombre, como "Cambio de agua", "Modo foto" o "Noche". Abre la página **Escenas** y toca **Nueva escena**. Una escena no tiene disparador. La ejecutas con **Ejecutar ahora** en la lista, desde dentro de una regla con **Ejecutar una escena**, o con un horario mediante una regla con **A una hora del día**.
 
 **Ejecutar durante** fija cuánto dura una escena: un número de minutos u horas, o **Hasta que yo lo cambie**. Cuando se acaba el tiempo, Cora devuelve las tomas de la escena a como estaban. Los demás equipos se quedan como los dejó la escena. Mientras una escena con tiempo está en marcha, la lista muestra una cuenta atrás y un botón **Detener** que la termina antes.
 
@@ -145,6 +153,22 @@ Si una escena enciende o apaga una toma importante, como un calentador, un enfri
 Una escena puede llamar a otra escena, hasta 3 niveles. Cora no ejecuta una escena que se llama a sí misma, porque podría entrar en un bucle y seguir actuando sobre el acuario.
 
 Después de que una escena se ejecuta, ves qué ha pasado paso a paso, incluido lo que haya fallado o no se haya ejecutado.
+
+### Pausar todo para dar de comer {#pause-for-feeding}
+
+**¿Cómo pauso todo mientras doy de comer?** Crea dos escenas y vincúlalas a Alimentar.
+
+1. Crea una escena para el inicio de la comida. Pon en **Duración** unos minutos más de lo que sueles necesitar.
+2. Añade los pasos: pon las bombas en modo alimentación, pon en **Apagado** el skimmer y las demás tomas que no quieres en marcha, y empieza un ciclo de alimentación del Apex si tienes un Apex.
+3. En **Mostrar en el menú Alimentar**, elige **Iniciar comida**.
+4. Crea una segunda escena que lo vuelva a encender todo, y elige **Terminar comida** para ella.
+5. Toca **Alimentar** en el panel y después tu escena de inicio. Cuando termines, toca tu escena de fin.
+
+Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Una alimentación de Jecod termina sola cuando pasa su tiempo.
+
+:::warning Vuelve a encender la bomba de retorno y el calentador
+Si **Iniciar comida** apaga la bomba de retorno o el calentador, **Terminar comida** debe volver a encenderlos. En una toma del Apex, vuelve a ponerla en **Auto**. Pon también **Duración** en la escena **Iniciar comida**: cuando se acaba, Cora restaura solo las tomas. El resto de equipos se queda como lo dejó la escena, así que **Terminar comida** todavía tiene que volver a arrancarlo.
+:::
 
 ## Escenas y automatizaciones creadas en Cora Max {#scenes-on-cora-max}
 
@@ -156,6 +180,6 @@ Cada regla tiene un interruptor para activarla. Desactivar una regla conserva su
 
 ## Ver qué hizo una regla {#seeing-what-a-rule-did}
 
-Cada acción que hace una regla queda registrada con **Regla de automatización** como origen. La encontrarás en [Actividad](/help/mobile-activity). En Cora Max, el **Historial de ejecuciones** de cada automatización lista sus ejecuciones y cuántos pasos funcionaron, fallaron o se omitieron. Consulta [Automatizaciones en Cora Max](/help/max-rules#run-history).
+Cada acción que hace una regla queda registrada con **Regla de automatización** como origen. La encontrarás en el [Registro de actividad](/help/mobile-activity). En Cora Max, el **Historial de ejecuciones** de cada automatización lista sus ejecuciones y cuántos pasos funcionaron, fallaron o se omitieron. Consulta [Automatizaciones en Cora Max](/help/max-rules#run-history).
 
 Un paso que falla o que tendría que esperar no se queda pendiente. Caduca al instante, la ejecución se registra como fallida y recibes una notificación que nombra la automatización, el paso y el motivo. Un paso falla, por ejemplo, si su dispositivo está sin conexión, si ningún Cora Max puede ejecutarlo, si el dispositivo lo rechaza o no responde, o si un calentador o enfriador se acaba de conmutar. Por un paso en un acuario eliminado no recibes notificaciones.

@@ -2,7 +2,7 @@
 title: Signaler un problème
 description: Signalez un bug ou envoyez un retour depuis Cora Mobile, voyez ce qui est envoyé avec, activez les rapports de plantage ou écrivez à l’assistance.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 40
 group: Settings and account
 ---
@@ -45,7 +45,7 @@ Quand vous consultez l’aquarium de quelqu’un d’autre par un lien partagé,
 
 ## Rapports de plantage automatiques
 
-**Envoyer les rapports de plantage**, dans **Aide et assistance** sous la ligne de signalement, fait le même travail sans que vous ayez à remarquer le problème et à le décrire. Si Cora Mobile s’arrête ou qu’un écran ne se charge pas, il envoie les détails techniques. Aucune donnée d’aquarium, aucune photo ni aucun détail de compte n’est inclus. Voir [Paramètres de Cora Mobile](/help/mobile-settings#getting-help).
+**Envoyer les rapports de plantage**, dans les Paramètres sous **Confidentialité et données**, fait le même travail sans que vous ayez à remarquer le problème et à le décrire. Si Cora Mobile s’arrête ou qu’un écran ne se charge pas, il envoie les détails techniques. Aucune donnée d’aquarium, aucune photo ni aucun détail de compte n’est inclus. Voir [Paramètres de Cora Mobile](/help/mobile-settings#your-data-and-privacy).
 
 ## Écrire à l’assistance
 

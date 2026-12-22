@@ -1,52 +1,71 @@
 ---
 title: Obsada
-description: Dodaj korale, ryby i bezkręgowce z akwarium i zapisuj straty, fragi, sprzedaże i przeniesienia, żeby później zauważyć wzorce.
+description: Dodaj korale, ryby i bezkręgowce z akwarium, przechowuj ich zdjęcia i dane zakupu oraz zapisuj straty, fragi, sprzedaże i przeniesienia.
 section: Cora Mobile
-reviewed: 2026-10-13
+reviewed: 2026-12-22
 order: 30
 group: Records
 twin: max-records
 ---
 
-Obsada to lista korali, ryb i bezkręgowców w Twoim akwarium. Przy każdej pozycji zapisana jest data dodania i to, co się z nią od tego czasu działo.
+Obsada to lista korali, ryb i bezkręgowców w Twoim akwarium. Każda pozycja ma własną stronę ze zdjęciami, szczegółami i historią.
 
-Dotknij **Obsada** w rzędzie przycisków pod panelem. Znajdziesz ją też w Ustawieniach → Twoje akwarium → **Obsada**.
+Na panelu znajdź **Więcej dla tego akwarium** i dotknij **Obsada** w grupie **Opieka**.
 
-![Spis obsady](img/mobile-livestock.webp "Podsumowanie obsady i ostatnie straty, z pozycjami pogrupowanymi według typu.")
+![Spis obsady](img/mobile-livestock.webp "Twoja lista obsady.")
 
 ## Podsumowanie {#summary}
 
-Na górze zobaczysz **Podsumowanie obsady** z liczbą korali, ryb i bezkręgowców oraz z liczbą strat zapisanych w ostatnich 90 dniach.
+Karta na górze pokazuje, ile zwierząt żyje i ile to rodzajów. Jeśli masz wpisane ceny, pokazuje też, ile **wydano**. **przeżyło, 6 mies.** to udział zwierząt, które nadal masz, w porównaniu z tymi utraconymi w ostatnich sześciu miesiącach. Pod nią zobaczysz straty z ostatnich 90 dni.
 
-Pod nim pozycje są pogrupowane według typu, na przykład koral SPS, koral LPS, koral miękki i ryba. Przy każdej widać liczbę sztuk i datę dodania.
+## Jak znaleźć pozycję {#list}
 
-Dotknij **Pokaż utracone** na górze, żeby zobaczyć to, czego nie ma już w akwarium. **Pokaż żywe** wraca do listy.
+Lista jest podzielona na grupy **Ryby**, **Koralowce** i **Bezkręgowce**. Ukwiały są razem z koralowcami, a **Inne** z bezkręgowcami.
+
+- Wpisz coś w **Szukaj nazwy lub gatunku**, żeby znaleźć pozycję.
+- Dotknij **Wszystkie**, **Ryby**, **Koralowce** albo **Bezkręgowce**, żeby zobaczyć jeden rodzaj.
+- Dotknij **Żywe**, **Dawne** albo **Wszystkie**. **Dawne** to to, czego nie ma już w akwarium.
+
+Każdy wiersz pokazuje zdjęcie, nazwę, liczbę i czas w akwarium. Dotknij wiersza, żeby otworzyć stronę pozycji. Przytrzymaj wiersz, żeby zobaczyć dostępne akcje.
+
+Jeśli lista jest bardzo długa, Cora pokazuje najpierw najnowsze pozycje. Dotknij **Pokaż starsze zwierzęta i koralowce**, żeby zobaczyć więcej.
+
 
 ## Dodawanie pozycji {#adding-something}
 
-Dotknij **Dodaj do obsady** na dole ekranu i wypełnij:
+Dotknij **Dodaj do obsady**. Wymagane jest tylko pole **Nazwa \***.
 
-- **Nazwa \***, czyli jak to nazywasz. To jedyne pole, które musisz wypełnić.
-- **Typ**: koral SPS, koral LPS, koral miękki, ryba, bezkręgowiec, ukwiał albo inne.
-- **Gatunek (opcjonalnie)**, jeśli go znasz.
-- **Liczba**, dla grup, takich jak ławica albo zestaw fragów.
-- **Notatki (opcjonalnie)** na wszystko inne, na przykład sprzedawcę, miejsce w akwarium albo cenę.
+- **Zdjęcia**, do 12 na pozycję. Zrób je przez **Aparat** albo wybierz z **Biblioteka zdjęć**.
+- **Podstawowe dane**: **Nazwa \***, **Gatunek (opcjonalnie)**, **Typ** (Koralowiec SPS, Koralowiec LPS, Koralowiec miękki, Ryba, Bezkręgowiec, Anemon albo Inne), **Liczba** i **Dodano do akwarium**. Data domyślnie jest dzisiejsza i możesz ją zmienić.
+- **Umiejscowienie**, dla koralowców: **Wysokość w zbiorniku**, **Skała lub wyspa** i **Notatka o umieszczeniu**.
+- **Zakup**: **Cena** z polem **Waluta**, czy dotyczy opcji **Za sztukę** czy **Łącznie**, **Kupiono w**, **Data zakupu**, **Pochodzenie** (**Dziki**, **Hodowlany**, **Z akwakultury** albo **Szczepka lub wymiana**) i **Rozmiar przy zakupie**.
+- **Notatki (opcjonalnie)**.
 
-Data dodania ustawia się na dzisiejszą w chwili zapisu.
+Potem zapisz. Jeśli Cora mówi, że nie udało się dodać albo zapisać pozycji, sprawdź połączenie i spróbuj ponownie.
+
+
+## Strona pozycji {#item}
+
+Na górze strony są stan, liczba i czas w akwarium. Niżej są te zakładki.
+
+- **Przegląd** pokazuje zapłaconą cenę, dni w akwarium, notatki w dzienniku, **Szczegóły**, **Najnowszy wpis w dzienniku** i Twoje **Notatki**.
+- **Zdjęcia** przechowuje zdjęcia pozycji. Możesz je tu dodawać i usuwać.
+- **Historia** wymienia, co się działo, na przykład dodanie, zdjęcia, notatki w dzienniku i zmiany stanu. Etykietami pokażesz tylko jeden rodzaj.
+
+
+Przyciski na dole to **Notatka**, **Zdjęcie**, **Zapytaj Corę** i **Więcej**. **Zapytaj Corę** otwiera Cora Assistant z wpisanym pytaniem o to zwierzę. Nic nie zostanie wysłane, dopóki tego nie wyślesz. Przy dawnej pozycji zamiast **Notatka** i **Zdjęcie** zobaczysz **Przywróć** i **Dodaj ponownie**. Ołówek na górze otwiera edycję pozycji.
 
 ## Gdy coś się zmienia {#status}
 
-Dotknij pozycji, żeby zobaczyć, co możesz z nią zrobić:
+Dotknij **Więcej** albo przytrzymaj wiersz na liście. Znajdziesz tam **Edytuj**, **Dodaj zdjęcie**, **Notatka w dzienniku**, **Zapytaj Corę** i te opcje.
 
-- **Oznacz jako utracone**, gdy coś padnie. Jeśli pozycja ma liczbę większą niż jeden, Cora zapyta **Ile utracono?**, więc możesz zapisać stratę części grupy. Ustaw datę straty i wybierz **Przyczynę**, na przykład blaknięcie, RTN, agresję albo nieznaną.
-- **Odfragowano**, gdy koral podzielono na fragi, a kolonia żyje dalej.
-- **Sprzedano**, gdy trafiło do kogoś innego.
-- **Przeniesiono**, gdy jest teraz w innym Twoim akwarium.
-- Przy pozycji, która już nie żyje, **Przywróć jako żywe** cofa zmianę, na przykład gdy oznaczysz coś przez pomyłkę.
-- **Edytuj** zmienia szczegóły. **Usuń** całkowicie usuwa pozycję.
-- **Zobacz historię** otwiera historię pozycji: kiedy ją dodano i kiedy przepadła albo opuściła akwarium.
+- **Oznacz jako utracone**, gdy coś padnie. Jeśli liczba jest większa niż jeden, Cora zapyta **Ile utracono?**, więc możesz zapisać stratę części grupy. Ustaw datę i wybierz **Przyczynę**, na przykład nieznane, wybielenie, rtn, agresję albo chorobę.
+- **Odfragowano**, **Sprzedano** albo **Przeniesiono**. Pozycja trafia do **Dawne**. Jeśli nadal masz kawałek albo trafiła do innego Twojego akwarium, dodaj ją tam jako osobną pozycję.
+- Przy dawnej pozycji **Przywróć jako żywe** cofa zmianę. **Dodaj ponownie** zaczyna nową pozycję z tą samą nazwą, gatunkiem i sklepem.
+- **Usuń** usuwa pozycję i jej zdjęcia na zawsze. Twoje wpisy w dzienniku zostają.
 
-Jeśli zapisujesz każdą stratę, później pojawią się wzorce. Może straty skupiają się w jednym rogu akwarium albo następują po konkretnym zdarzeniu.
+
+Jeśli zapisujesz każdą stratę, z czasem mogą się pojawić wzorce, na przykład straty po konkretnym zdarzeniu.
 
 :::note „Nieznana” to też dobra przyczyna
 Zapisz datę, nawet jeśli nie znasz przyczyny. To z datą będziesz później porównywać.
@@ -54,8 +73,7 @@ Zapisz datę, nawet jeśli nie znasz przyczyny. To z datą będziesz później p
 
 ## Obsada a reszta Cory {#livestock-and-cora}
 
-Cora ocenia Twoje parametry częściowo według tego, jak gęsto obsadzone jest akwarium. Gęsto obsadzony system SPS i lekko obsadzone akwarium z koralami miękkimi nie są oceniane tą samą miarą.
+Cora Assistant czyta tę listę, więc możesz pytać go o rzeczy w rodzaju *„Kiedy dodano Euphyllię młotkową?”* albo *„Co padło w tym roku?”*.
 
-Możesz też o nią pytać. Cora Assistant odpowiada na pytania w rodzaju *„Kiedy dodano Euphyllię młotkową?”* albo *„Co padło w tym roku?”* na podstawie tej listy.
+Straty i zmiany stanu trafiają też do [dziennika](/help/mobile-journal), a zmiany w obsadzie widać na [osi czasu akwarium](/help/mobile-activity#tank-timeline).
 
-Zmiany w obsadzie pojawiają się też na [osi czasu akwarium](/help/mobile-activity#tank-timeline). Historię straty albo nowej obsady opisz w [dzienniku](/help/mobile-journal).

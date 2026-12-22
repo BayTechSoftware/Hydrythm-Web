@@ -2,7 +2,7 @@
 title: Cora Help
 description: Set up and use Cora Mobile and Cora Max: add your tank, connect your equipment, set alerts, read Reef Buddy and ICP results, pair Cora Max and fix problems.
 section: -
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 0
 ---
 
@@ -22,7 +22,7 @@ Everything you need to run your reef with Cora. Pick a task, or search at the to
 ## Quick start
 
 1. Install Cora Mobile, sign up and add your first tank. See [Setting up Cora Mobile](/help/mobile-setup).
-2. Connect your equipment from **Devices → Add Device**, or log a water test by hand. See [Connecting your equipment](/help/mobile-connections).
+2. Connect your equipment from **Devices → Add device**, or log a water test by hand. See [Connecting your equipment](/help/mobile-connections).
 3. Check the alert range for each parameter. See [Alerts and thresholds](/help/mobile-alerts).
 4. Let Cora Mobile send notifications, and pick which ones. See [Notifications](/help/mobile-notifications).
 5. If you have a Cora Max, pair it from your phone. See [Setting up Cora Max](/help/max-setup).
@@ -66,7 +66,7 @@ Every reading shows its source and age. If two sources disagree, such as a probe
 | Your dashboard | [Reading your dashboard](/help/mobile-dashboard) · [Looking into a parameter](/help/mobile-metric-detail) · [Editing your dashboard](/help/mobile-dashboard-editing) · [Widget reference](/help/mobile-widgets) · [Sharing your tank](/help/mobile-sharing) |
 | Equipment | [Adding, editing and removing devices](/help/mobile-devices) · [Connecting your equipment](/help/mobile-connections) · [Controlling your equipment](/help/mobile-device-control) · [Scheduling equipment](/help/mobile-schedules) · [Parameter Mapping and probes](/help/mobile-probes) · [Consumables and refill alerts](/help/mobile-consumables) |
 | Alerts and automation | [Alerts and thresholds](/help/mobile-alerts) · [Notifications](/help/mobile-notifications) · [Automations and scenes](/help/mobile-automation) · [Going away](/help/mobile-vacation) |
-| Records | [The journal](/help/mobile-journal) · [Dosing](/help/mobile-dosing) · [Maintenance](/help/mobile-maintenance) · [Livestock](/help/mobile-livestock) · [Activity and timeline](/help/mobile-activity) |
+| Records | [The journal](/help/mobile-journal) · [Dosing](/help/mobile-dosing) · [Maintenance](/help/mobile-maintenance) · [Livestock](/help/mobile-livestock) · [Activity Log and timeline](/help/mobile-activity) |
 | Intelligence | [Reef Buddy](/help/mobile-reef-buddy) · [Asking Cora](/help/mobile-assistant) · [ICP and health reports](/help/mobile-icp-health) · [Guided journeys](/help/mobile-journeys) |
 | Settings and account | [Cora Mobile settings](/help/mobile-settings) · [More than one Cora device](/help/mobile-multi-device) · [Plans and subscriptions](/help/mobile-plans) · [Exporting your data and deleting your account](/help/mobile-data-export) · [Reporting a problem](/help/mobile-support) |
 
@@ -78,7 +78,7 @@ Every reading shows its source and age. If two sources disagree, such as a probe
 | Your dashboard | [Editing the Cora Max dashboard](/help/max-dashboard-editing) |
 | Equipment | [Outlets and controls](/help/max-controls) · [Controlling equipment from Cora Max](/help/max-device-control) · [Devices and device health](/help/max-devices) |
 | Alerts and automation | [Alerts on Cora Max](/help/max-alerts) · [Scenes on Cora Max](/help/max-automation) · [Automations on Cora Max](/help/max-rules) |
-| Records | [Journal, livestock and maintenance](/help/max-records) · [Activity on Cora Max](/help/max-activity) |
+| Records | [Journal, livestock and maintenance](/help/max-records) · [Activity Log on Cora Max](/help/max-activity) |
 | Intelligence | [Reef Buddy and reports](/help/max-intelligence) · [Talking to Cora](/help/max-voice) |
 | Settings and account | [Cora Max settings](/help/max-settings) · [Updates and recovery](/help/max-updates) |
 

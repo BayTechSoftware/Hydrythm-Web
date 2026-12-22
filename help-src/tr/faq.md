@@ -2,7 +2,7 @@
 title: Sıkça sorulan sorular
 description: Neye ihtiyacınız olduğu, Cora Max, Cora'yı evden uzaktayken kullanma, ekipman, uyarılar, Reef Buddy, diller, planlar ve verileriniz hakkında kısa yanıtlar.
 section: Help
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 4
 ---
 
@@ -72,7 +72,7 @@ Cora Max ve Cora Mobile ellerindeki son veriyi göstermeye ve kendi ağlarındak
 
 ### Cora Max'i yeni bir Wi-Fi ağına ya da modeme taşıyabilir miyim? {#can-i-move-cora-max-to-a-new-wi-fi}
 
-Evet. Cora Max'te **Ayarlar → Cora Max Ayarları → Wi-Fi** altından yeni ağa katılın. Akvaryumlarınız, cihazlarınız ve hesabınız aynı kalır. Eski ağdaki ekipman yeni ağa katılana kadar erişim dışına çıkar, bu yüzden her cihazı ilk eklediğiniz şekilde yeniden bağlayın. Ayrıntılar [Cora Max'i kurma](/help/max-setup) sayfasında.
+Evet. Cora Max'te **Ayarlar → Bu ekran → Wi-Fi ve güncellemeler** altından yeni ağa katılın. Akvaryumlarınız, cihazlarınız ve hesabınız aynı kalır. Eski ağdaki ekipman yeni ağa katılana kadar erişim dışına çıkar, bu yüzden her cihazı ilk eklediğiniz şekilde yeniden bağlayın. Ayrıntılar [Cora Max'i kurma](/help/max-setup) sayfasında.
 
 ## Cora Mobile
 
@@ -98,7 +98,7 @@ Cora Mobile'da **Ayarlar**'ı açın ve **Akvaryum ekle**'ye dokunun. Sonra ciha
 
 ### Bir akvaryumu yanlışlıkla kaldırdım. Geri getirebilir miyim? {#can-i-get-a-removed-tank-back}
 
-Evet. Bir akvaryumu kaldırmak onu yalnızca gizler. **Ayarlar → Kaldırılan akvaryumlar**'ı açın ve **Geri Yükle**'ye dokunun. Ölçümleri, günlüğü ve cihazları eskisi gibi geri gelir. Kaldırılan bir akvaryum hâlâ uyarı gönderiyorsa [Sorun giderme](/help/troubleshooting#alerts-from-a-removed-tank) sayfasına bakın.
+Evet. Bir akvaryumu kaldırmak onu yalnızca gizler. **Ayarlar → Akvaryumları yönet → Kaldırılan akvaryumlar**'ı açın ve **Geri Yükle**'ye dokunun. Ölçümleri, günlüğü ve cihazları eskisi gibi geri gelir. Kaldırılan bir akvaryum hâlâ uyarı gönderiyorsa [Sorun giderme](/help/troubleshooting#alerts-from-a-removed-tank) sayfasına bakın.
 
 ## Ekipman
 
@@ -136,7 +136,7 @@ Cora onu değerlendirmiyor: onun için uyarı kapalı, aralığı yok ya da öl�
 
 ### Geceleri bildirimleri durdurabilir miyim? {#can-i-stop-notifications-at-night}
 
-Cora Mobile'ın kendine ait sessiz saatleri yoktur. Telefonunuzun Odak ya da Rahatsız Etmeyin modunu kullanın ve acil uyarıları yine de istiyorsanız Cora'ya izin verin. Cora Max'te **Gece karartması** ekranı geceleri karartır ve **Ayarlar → Cora Max Ayarları** içinde **SES VE KONUŞMA** altından **Uyarı sesi**'ni kapatabilirsiniz. Ayrıntılar [Bildirimler](/help/mobile-notifications#quiet-at-night) sayfasında.
+Cora Mobile'ın kendine ait sessiz saatleri yoktur. Telefonunuzun Odak ya da Rahatsız Etmeyin modunu kullanın ve acil uyarıları yine de istiyorsanız Cora'ya izin verin. Cora Max'te **Gece karartması** ekranı geceleri karartır ve **Ayarlar → Bu ekran → Ses ve konuşma** altından **Uyarı sesi**'ni kapatabilirsiniz. Ayrıntılar [Bildirimler](/help/mobile-notifications#quiet-at-night) sayfasında.
 
 ### Tek bir tuhaf ölçüm için neden uyarı almadım? {#why-no-alert-for-one-reading}
 
@@ -162,7 +162,7 @@ Reef Buddy, siz istemeden sizin için yazılan günlük özetinizdir. Bir başl�
 
 ### Özetim neden durdu ya da ikinci akvaryumum neden özet almıyor? {#why-did-my-briefing-stop}
 
-Reef Buddy ücretli planların ve 30 günlük denemenin bir parçasıdır. Her plan, **Ayarlar → Akvaryumları yeniden sırala** sırasına göre sayılan belli sayıda akvaryumu kapsar. Hiçbir şeyin değişmediği bir günde özet sessiz kalır. Ayrıntılar [Sorun giderme](/help/troubleshooting#my-daily-briefing-stopped) sayfasında.
+Reef Buddy ücretli planların ve 30 günlük denemenin bir parçasıdır. Her plan, **Ayarlar → Akvaryumları yönet → Akvaryumları yeniden sırala** sırasına göre sayılan belli sayıda akvaryumu kapsar. Hiçbir şeyin değişmediği bir günde özet sessiz kalır. Ayrıntılar [Sorun giderme](/help/troubleshooting#my-daily-briefing-stopped) sayfasında.
 
 ### Cora'ya ne sorabilirim ve o neler yapabilir? {#what-can-i-ask-cora}
 

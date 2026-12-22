@@ -2,7 +2,7 @@
 title: Sceny na Cora Max
 description: Twórz, uruchamiaj, edytuj i usuwaj sceny na Cora Max, z Ustawienia, Sceny albo z kafelka sceny na panelu, ze wszystkimi rodzajami kroków, jakie scena może mieć.
 section: Cora Max
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 9
 group: Alerts and automation
 twin: mobile-automation
@@ -16,7 +16,7 @@ Scena nie ma wyzwalacza: uruchamiasz ją sam albo uruchamia ją automatyzacja. R
 
 ## Gdzie są sceny {#where-to-find-scenes}
 
-**Ustawienia → Sceny** otwiera listę wszystkich scen ze wszystkich akwariów. Jeśli masz więcej niż jedno akwarium, jest chip filtra dla każdego z nich, a także **Wszystkie akwaria**. Tuż pod nim jest **Ustawienia → Automatyzacje**, czyli lista automatyzacji, a nie scen.
+**Ustawienia → Sceny** otwiera listę wszystkich scen ze wszystkich akwariów. Jeśli masz więcej niż jedno akwarium, jest chip filtra dla każdego z nich, a także **Wszystkie akwaria**. Obok jest kafelek **Automatyzacje**, czyli lista automatyzacji, a nie scen.
 
 Dotknij sceny, żeby ją edytować, albo dotknij **Nowa scena**, żeby utworzyć nową. Jeśli masz więcej niż jedno akwarium i nie wybrano filtra, Cora Max zapyta **Dla którego akwarium jest ta scena?**
 
@@ -27,10 +27,10 @@ Dotknij sceny, żeby ją edytować, albo dotknij **Nowa scena**, żeby utworzyć
 ![Pusty formularz Nowa scena na Cora Max](img/max-scene-builder.webp "Nowa scena: nazwa, Stałe albo Czasowe, Pytaj przed uruchomieniem, a potem Dodaj krok.")
 
 1. Wpisz **Nazwę sceny**.
-2. Dotknij **Dodaj krok** i wybierz, co robi ten krok. Widzisz tylko rodzaje sprzętu, które ma to akwarium:
+2. Dotknij **Dodaj krok** i wybierz, co robi ten krok. Widzisz rodzaje sprzętu, które ma którekolwiek akwarium na tym Cora Max. W kroku dla urządzenia wybierasz urządzenie ze wszystkich tych akwariów, wymienione pod nazwą każdego z nich, więc jedna scena może używać kilku akwariów. Jeśli któregoś akwarium nie da się odczytać, Cora Max mówi *Nie udało się sprawdzić: <akwarium>.* i pokazuje **Spróbuj ponownie**. Rodzaje kroków to:
    - **Steruj sprzętem Apex**: przełącz gniazdo Neptune Apex na **WŁ.**, **WYŁ.** albo **AUTO**.
    - **Steruj sprzętem Red Sea**: wybierz **Urządzenie Red Sea** i co **Wykonaj**. Zobacz listę niżej.
-   - **Steruj pompą cyrkulacyjną**: ustaw przepływ, tryb fali albo częstotliwość pompy Jecod, włącz ją lub wyłącz albo **Wstrzymaj na czas karmienia**. Cora Max przy akwarium przywraca pompę, gdy karmienie się skończy.
+   - **Steruj pompą Jecod lub cyrkulacyjną**: ustaw przepływ, tryb fali albo częstotliwość pompy Jecod, włącz ją lub wyłącz albo **Wstrzymaj na czas karmienia**. Cora Max przy akwarium przywraca pompę, gdy karmienie się skończy. Pompy, która łączy się tylko przez Bluetooth, nie można użyć w scenie ani w automatyzacji.
    - **Rozpocznij lub zakończ cykl karmienia Apex**: wybierz **Cykl** (Karmienie A, B i tak dalej) i **Rozpocznij cykl karmienia** albo **Zakończ teraz cykl karmienia**. Timer karmienia prowadzi Apex i sam wznawia pracę.
    - **Uruchom test Trident**: alkaliczność, test łączony lub biogeny. Każde uruchomienie zużywa odczynnik.
    - **Dozuj z głowicy DŌS**: wybierz **Głowica DŌS** i **Co zrobić**: **Dozuj teraz** (z ilością), **Wstrzymaj harmonogram głowicy**, **Wznów harmonogram głowicy** albo **Ustaw objętość pojemnika** (objętość w pojemniku teraz i opcjonalnie jego rozmiar).
@@ -53,12 +53,29 @@ Dotknij sceny, żeby ją edytować, albo dotknij **Nowa scena**, żeby utworzyć
 - **ReefMat:** **przewiń rolkę**, **automatyczne przewijanie**, **wznów po zacięciu**, **czujnik wyczyszczony**, **zaplanowane przewijanie**. Reguła wznawia ReefMat najwyżej raz na 30 minut.
 - **ReefATO+:** **ATO: zacznij ręczne napełnianie**, **zatrzymaj napełnianie**, **automatyczne napełnianie**, **ustaw objętość zbiornika**, **usuń awarię / wznów** oraz **dolewka przez wybrany czas** (od 1 do 60 sekund, a Cora Max zatrzymuje pompę, gdy czas minie).
 
+
 :::note Dawki w scenie
 Głowica Neptune DŌS jest krokiem sceny: użyj **Dozuj z głowicy DŌS**. Krokiem jest też **ReefDose: dozuj teraz**, który ma własne pole **Maks. na dawkę (ml)**. Zostaw je puste, a limit wyniesie 10 mL. Dawka powyżej tego limitu jest odrzucana, nigdy zmniejszana.
 
 Każda głowica dozująca ma też własny dzienny limit dla scen, automatyzacji i Cora Assistant, stosowany podczas uruchamiania sceny: **Dzienny limit dla automatyzacji i Asystenta** w głowicy DŌS (10 mL dziennie, chyba że zmienisz to w ustawieniach głowicy) oraz **Maksymalna dawka dzienna** w głowicy ReefDose. Krok, który przekroczyłby limit swojej głowicy, jest odrzucany. W każdej scenie, która dozuje, zostaw **Pytaj przed uruchomieniem** włączone.
 :::
 
+
+### Wstrzymanie wszystkiego na karmienie {#pause-for-feeding}
+
+**Jak wstrzymać wszystko na czas karmienia?** Utwórz dwie sceny i przypisz je do karmienia.
+
+1. Utwórz scenę na początek karmienia. Ustaw ją jako **Czasowe**, na kilka minut dłużej, niż zwykle potrzebujesz.
+2. Dodaj kroki: przełącz pompy w tryb karmienia, ustaw odpieniacz i inne gniazda, które nie mają wtedy pracować, na **Wył.** i uruchom cykl karmienia Apex, jeśli masz Apex.
+3. W **Pokaż w menu karmienia** wybierz **Start karmienia**.
+4. Utwórz drugą scenę, która włącza wszystko z powrotem, i wybierz dla niej **Stop karmienia**.
+5. Przesuń palcem w górę na panelu i dotknij sceny startowej. Po karmieniu dotknij sceny kończącej.
+
+Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. Karmienie Jecod kończy się samo po ustawionym czasie.
+
+:::warning Włącz z powrotem pompę powrotną i grzałkę
+Jeśli **Start karmienia** wyłącza pompę powrotną lub grzałkę, **Stop karmienia** musi włączyć je z powrotem. Gniazdo Apex ustaw z powrotem na **Auto**. Scenę **Start karmienia** zostaw jako **Czasowe**: gdy czas minie, Cora sama przywraca gniazda. Pozostały sprzęt zostaje tak, jak zostawiła go scena, więc **Stop karmienia** i tak musi go ponownie uruchomić.
+:::
 
 ## Uruchamianie sceny {#running-a-scene}
 
@@ -68,7 +85,7 @@ Jeśli scena pyta przed uruchomieniem, Cora Max najpierw wymienia, co zamierza z
 
 Gdy działa scena czasowa, jej kafelek odlicza czas do końca i pokazuje **Zatrzymaj**, jeśli chcesz ją zakończyć wcześniej. Kafelek sceny stałej pokazuje, że działa, dopóki nie dotkniesz **Zatrzymaj**. Gdy scena się kończy albo ją zatrzymasz, kafelek pokazuje **Przywracanie…**, a Cora w tym czasie przywraca sprzęt.
 
-Uruchomienie i zatrzymanie sceny idzie przez Cora Cloud, jak każde inne polecenie. Wynik znajdziesz w [Aktywności](/help/max-activity).
+Uruchomienie i zatrzymanie sceny idzie przez Cora Cloud, jak każde inne polecenie. Wynik znajdziesz w [Dzienniku aktywności](/help/max-activity).
 
 Scenę możesz też uruchomić głosem: *"Uruchom scenę podmiana wody."* Blokada rodzicielska blokuje to jak każde inne sterowanie. Inaczej użyj kafelka, **Ustawienia → Sceny** albo telefonu.
 

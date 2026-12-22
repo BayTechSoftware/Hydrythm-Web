@@ -2,7 +2,7 @@
 title: Configurar Cora Mobile
 description: Instala Cora Mobile, crea tu cuenta, añade tu primer acuario y consigue tus primeras lecturas en pantalla, paso a paso.
 section: Cora Mobile
-reviewed: 2026-10-24
+reviewed: 2026-12-22
 order: 1
 group: Getting started
 twin: max-setup
@@ -88,13 +88,13 @@ La primera vez que abres el panel pasan dos cosas.
 
 ## Conecta tus equipos {#connect-your-equipment}
 
-Ve a la pestaña **Dispositivos**, toca **Agregar dispositivo** y elige la marca. Cora funciona con el equipo que ya tienes. [Conectar tus equipos](/help/mobile-connections) indica qué es compatible y qué necesita cada equipo.
+Ve a la pestaña **Dispositivos**, toca **+** (**Agregar dispositivo**) y elige la marca. Cora funciona con el equipo que ya tienes. [Conectar tus equipos](/help/mobile-connections) indica qué es compatible y qué necesita cada equipo.
 
 Puedes saltarte este paso y volver más tarde. Un acuario funciona perfectamente sin dispositivos. Simplemente registras las lecturas a mano.
 
 ## Registra tus primeras lecturas {#log-your-first-readings}
 
-Algunos parámetros solo salen de un kit de pruebas. Baja por el panel y toca **Registrar parámetros**, en la fila de botones bajo los widgets.
+Algunos parámetros solo salen de un kit de pruebas. En el panel, toca **Registrar test**, debajo del nombre del acuario.
 
 ![El formulario Registrar parámetros en Cora Mobile](img/mobile-logparams.webp "Elige la fecha y la hora, y escribe los resultados del kit de pruebas en Básicos, Elementos y Nutrientes.")
 
@@ -102,7 +102,8 @@ Cora guarda cada lectura con su fuente y su hora. Así puede avisarte cuando una
 
 ### La tarjeta de la primera prueba {#the-first-test-card}
 
-Un acuario sin lecturas y sin equipos vinculados muestra una tarjeta bajo los widgets, justo encima de **Registrar parámetros**. Dice **Registra tu primera prueba de agua**. Con una sola lectura, Reef Buddy, las alertas y los análisis empiezan a funcionar. Toca la tarjeta y elige una de estas opciones.
+Un acuario sin lecturas y sin equipos vinculados muestra una tarjeta bajo los cuatro botones del panel. Dice **Registra tu primera prueba de agua**. Con una sola lectura, Reef Buddy, las alertas y los análisis empiezan a funcionar. Toca la tarjeta y elige una de estas opciones.
+
 
 - **Registrar los resultados ahora** abre el formulario **Registrar parámetros**.
 - **Vincular un dispositivo (Apex o Red Sea)** abre la pantalla de emparejamiento de un Cora Max. Para vincular un Apex o una unidad Red Sea, ve a **Dispositivos → Agregar dispositivo** y elige la marca. Si el perfil de tu acuario ya incluye un dispositivo que Cora puede vincular, la tarjeta lo nombra, por ejemplo *Conecta tu Neptune Apex*.
@@ -115,6 +116,6 @@ Si un acuario sigue sin lecturas tres días después de crearlo, Cora envía un 
 
 ## Cómo saber que todo está listo {#what-good-looks-like}
 
-Ya está todo listo cuando el Panel muestra el nombre de tu acuario arriba y unos cuantos widgets con números. Una tarjeta de **Reef Buddy** aparece cuando se genera el primer resumen durante la noche.
+Ya está todo listo cuando el Panel muestra el nombre de tu acuario arriba y unos cuantos widgets con números. Una línea de **Reef Buddy** aparece en **Hoy** cuando se genera el primer resumen durante la noche.
 
 Después, echa un vistazo a [Moverte por Cora Mobile](/help/mobile-tour). Para añadir un segundo acuario, consulta [Gestionar tus acuarios](/help/mobile-tanks).

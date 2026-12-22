@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance" class="cur" aria-current="page">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -175,7 +175,7 @@
       <p class="twin">Cora Max'te: <a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></p>
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#summary">Özet</a></li><li><a href="#adding-a-task">Görev ekleme</a></li><li><a href="#reminders">Hatırlatmalar</a></li><li><a href="#marking-done">Görevi tamamlandı olarak işaretleme</a></li><li><a href="#done-earlier">Görevi daha önce yapıldı olarak işaretleme</a></li><li><a href="#editing">Görevi düzenleme</a></li><li><a href="#snoozing">Erteleme</a></li></ul></nav>
 <p>Bakım, akvaryumunuzun düzenli olarak ihtiyaç duyduğu işleri her biri için bir hatırlatmayla birlikte tutar.</p>
-<p>Panonun altındaki düğme satırında <strong>Bakım</strong>'a dokunun. Aynı ekran Ayarlar → akvaryumunuz → <strong>Bakım</strong> yolunda da var.</p>
+<p>Panonun üstündeki düğmelerden <strong>Bakım</strong>'a dokunun. <strong>Bu akvaryum için daha fazlası</strong> altında da bulunur.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Bakım listesi"><img src="/help/img/mobile-maintenance.webp" alt="Bakım listesi" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Uyum oranı, gecikmiş görev sayısı ve her görevin son tamamlanma ve bir sonraki tarihi.</figcaption></figure>
 <h2 id="summary">Özet</h2>
 <p>En üstte <strong>Bakım Uyumu</strong> (şu anda zamanında olan görevlerin oranı) ve kaç görevin geciktiği yer alır.</p>
@@ -212,7 +212,7 @@
 <aside class="cal cal-warning"><p class="cal-t">Görevi yalnızca yaptığınızda tamamlandı olarak işaretleyin</p><p>Bir sonraki tarih, görevi yaptığınız andan sayılır. Bekleyen bir görevi tamamlandı olarak işaretlerseniz sonraki tüm tarihler kayar. Daha önce yaptıysanız <strong>Daha önce yapıldı…</strong>'yı kullanıp gerçek zamanı seçin. Yapmadıysanız onun yerine erteleyin.</p></aside>
 <p>Bir görevi duraklatmanın yolu yoktur. Bu mevsim geçerli olmayan bir iş için onu <strong>1 Ay</strong> erteleyin ya da silip daha sonra yeniden ekleyin.</p>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-dosing"><span>Önceki</span><b>Dozaj ürünleri ve dozaj hesaplayıcı</b></a><a class="pn-n" href="/tr/help/mobile-livestock"><span>Sonraki</span><b>Canlılar</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-10-17.</p>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -603,7 +603,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

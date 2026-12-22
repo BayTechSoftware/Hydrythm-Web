@@ -2,7 +2,7 @@
 title: Reef Buddy
 description: Votre briefing quotidien Reef Buddy, ce qu’il couvre, quand il arrive, comment lire les scores, et pourquoi un briefing peut ne pas arriver.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 32
 group: Intelligence
 twin: max-intelligence
@@ -10,7 +10,7 @@ twin: max-intelligence
 
 Reef Buddy est un court bilan quotidien de votre aquarium. Il arrive chaque matin, vous dit ce qui a changé, et signale ce qui demande votre attention avant que vous ne le remarquiez vous-même.
 
-Vous le voyez sous forme de carte en haut de votre tableau de bord, et sous forme d’une seule notification quand il y a quelque chose qui mérite d’agir.
+Vous le voyez sous forme d’une ligne sous **Aujourd’hui** sur votre tableau de bord, et sous forme d’une seule notification quand il y a quelque chose qui mérite d’agir.
 
 ![Un briefing Reef Buddy](img/mobile-reefbuddy.webp "Les scores Stabilité et Données, un résumé, puis les analyses qui les expliquent.")
 
@@ -32,13 +32,13 @@ Vient ensuite **Aujourd’hui en un coup d’œil**, puis chaque constat sous fo
 
 Cora filtre les analyses avant qu’elles ne vous parviennent. Une analyse doit tenir sur plusieurs mesures. Une seule ne suffit pas. Elle doit aussi vous apprendre quelque chose qu’un simple graphique ne montrerait pas déjà.
 
-Touchez la carte du tableau de bord, ou la notification quotidienne, pour ouvrir la page Reef Buddy de cet aquarium.
+Touchez la ligne du tableau de bord, ou la notification quotidienne, pour ouvrir la page Reef Buddy de cet aquarium.
 
 ## Rouvrir le briefing {#dismissing-the-card}
 
-Touchez **×** pour retirer la carte du jour du tableau de bord. Celle de demain arrivera quand même.
+Touchez **×** pour retirer la ligne du jour du tableau de bord. Celle de demain arrivera quand même.
 
-Pour ouvrir le briefing du jour après avoir retiré la carte, touchez le bouton journal en haut du tableau de bord. Un briefing plus ancien s’ouvre depuis sa notification.
+Pour ouvrir le briefing du jour après l’avoir retiré, touchez **Reef Buddy** sous **Plus pour cet aquarium → Historique**. Un briefing plus ancien s’ouvre depuis sa notification.
 
 ## Mettre à jour le briefing avec un nouveau test {#updating-the-briefing-with-a-new-test}
 
@@ -57,7 +57,7 @@ Les briefings s’appuient aussi sur plus que les mesures de paramètres. Ils pe
 
 ## Quand il arrive {#when-it-arrives}
 
-Une fois par jour pour chaque aquarium, à l’heure que vous choisissez. Réglez-la dans **Paramètres → Heure du briefing**, à côté de **Notifications**. Le briefing arrive dans les 15 minutes environ qui suivent cette heure, dans votre fuseau horaire. Si vous ne choisissez jamais, il arrive à 8:00.
+Une fois par jour pour chaque aquarium, à l’heure que vous choisissez. Réglez-la dans **Paramètres → Heure du briefing**, juste sous **Notifications**. Le briefing arrive dans les 15 minutes environ qui suivent cette heure, dans votre fuseau horaire. Si vous ne choisissez jamais, il arrive à 8:00.
 
 Choisissez une heure après votre test habituel du matin, pour que le résultat du jour soit dans le briefing.
 
@@ -68,7 +68,7 @@ Chaque aquarium couvert par votre forfait reçoit son propre briefing, et chacun
 :::
 
 :::note Cora Max a son propre réglage Reef Buddy
-Cora Max a aussi une section **Reef Buddy** dans ses réglages. Son **Heure du briefing** est le même réglage que sur votre téléphone : changez-la sur l’un et les deux suivent. L’interrupteur du briefing à l’écran n’appartient qu’à ce Cora Max. Le désactiver là n’empêche pas le briefing d’arriver sur votre téléphone.
+Cora Max a aussi ces réglages. Son **Heure du briefing**, sous **Paramètres → Alertes et briefing**, est le même réglage que sur votre téléphone : changez-la sur l’un et les deux suivent. L’interrupteur du briefing à l’écran, sous **Paramètres → Cet écran → Son et voix**, n’appartient qu’à ce Cora Max. Le désactiver là n’empêche pas le briefing d’arriver sur votre téléphone.
 :::
 
 ## Lire les scores
@@ -87,15 +87,15 @@ Une sonde muette depuis plus de 24 heures n’est pas présentée comme une vale
 
 Reef Buddy fait partie des forfaits payants. Il est aussi inclus dans l’essai de 30 jours qui commence à la création de votre compte.
 
-Chaque forfait couvre un nombre fixe d’aquariums : 1 pendant l’essai et avec Essential, 5 avec Advanced et 20 avec Expert. Les briefings vont aux premiers aquariums dans l’ordre défini dans **Paramètres → Réorganiser les aquariums**. Pour inclure un aquarium qui n’en reçoit pas, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.
+Chaque forfait couvre un nombre fixe d’aquariums : 1 pendant l’essai et avec Essential, 5 avec Advanced et 20 avec Expert. Les briefings vont aux premiers aquariums dans l’ordre défini dans **Paramètres → Gérer les aquariums → Réorganiser les aquariums**. Pour inclure un aquarium qui n’en reçoit pas, remontez-le dans la liste. Les aquariums supprimés ne prennent pas de place. Un aquarium que vous cyclez encore (mode Nouvel aquarium) est toujours couvert et ne prend pas de place.
 
 Après l’essai, un compte gratuit voit une carte Reef Buddy verrouillée avec **Voir les forfaits** à la place du briefing, et ne reçoit pas de notification de briefing. Plus de détails dans [Forfaits et abonnements](/help/mobile-plans).
 
 ## Si aucun briefing n’est arrivé
 
-- **Rien ne demandait votre attention.** Reef Buddy reste silencieux un bon jour. La carte est quand même sur le tableau de bord.
+- **Rien ne demandait votre attention.** Reef Buddy reste silencieux un bon jour. La ligne est quand même sur le tableau de bord.
 - **Votre essai est terminé.** Un compte gratuit a la carte verrouillée et aucune notification.
-- **L’aquarium dépasse la limite de votre forfait.** Remontez-le dans **Paramètres → Réorganiser les aquariums**.
+- **L’aquarium dépasse la limite de votre forfait.** Remontez-le dans **Paramètres → Gérer les aquariums → Réorganiser les aquariums**.
 - **Les notifications sont désactivées.** Vérifiez [Notifications](/help/mobile-notifications).
 
 Si vous avez désactivé **Autoriser Cora Assistant à utiliser les données d’aquarium enregistrées**, le briefing arrive quand même, mais son résumé est un texte fixe simple et l’observation rédigée par l’IA est omise. Voir [Interroger Cora](/help/mobile-assistant#consent).

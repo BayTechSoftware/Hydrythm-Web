@@ -2,7 +2,7 @@
 title: Automazioni e scene
 description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, inizia un'alimentazione, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene.
 section: Cora Mobile
-reviewed: 2026-12-02
+reviewed: 2026-12-22
 order: 25
 group: Alerts and automation
 twin: max-automation
@@ -10,11 +10,11 @@ twin: max-automation
 
 Un'automazione è una regola che Cora esegue per te: *quando succede questo, controlla quello, poi fai quest'altro.* Una scena raggruppa più azioni in un'unica cosa che avvii quando vuoi.
 
-Vai in **Impostazioni → Automazioni**.
+Vai in **Impostazioni** e tocca il riquadro **Automazioni**. Le scene hanno una pagina propria: tocca il riquadro **Scene**. Entrambe sono anche sulla dashboard, sotto **Altro per questa vasca → Controllo**.
 
-![La schermata Automazioni in Cora Mobile, con le schede Automazioni e Scene](img/mobile-automation.webp "Automazioni e Scene sono schede separate. Ogni regola ha il suo interruttore.")
+![La schermata Automazioni in Cora Mobile](img/mobile-automation.webp "Ogni regola ha il suo interruttore.")
 
-La schermata ha due schede, **Automazioni** e **Scene**, con un pulsante **Nuova automazione** o **Nuova scena**. Ogni regola mostra un riassunto di una riga, un interruttore di attivazione e un menu per **Modifica** o **Elimina**. Una regola che non è ancora stata eseguita lo dice.
+**Automazioni** e **Scene** sono due pagine separate, con un pulsante **Nuova automazione** o **Nuova scena**. Ogni regola mostra un riassunto di una riga, un interruttore di attivazione e un menu per **Modifica** o **Elimina**. Una regola che non è ancora stata eseguita lo dice.
 
 :::warning Le regole agiscono sull'attrezzatura vera
 Se una regola accende o spegne una pompa, la pompa lo fa anche quando non stai guardando. Crea una regola alla volta e controlla che faccia quello che ti aspetti prima di aggiungere la successiva.
@@ -40,7 +40,10 @@ Aggiungi uno o più trigger in **Quando: qualsiasi trigger**. Uno qualsiasi di q
 | **Quando un avviso scatta** | Un avviso è **Generato**, **Risolto**, o entrambi. Scegli quale avviso in **Tipo di avviso**, come mostra l'elenco seguente |
 | **A un’ora del giorno** | Un'ora del giorno, nel tuo fuso orario |
 | **Quando un dispositivo va offline** | Un dispositivo Cora (il tuo Cora Max, per esempio) va **Offline**, torna **Online**, o in entrambi i casi |
+| **Quando una presa si accende o si spegne** | Una presa si commuta, chiunque l'abbia commutata. Scegli la **Presa** (sono elencate le prese di tutte le tue vasche) e **Quando**: **si accende**, **si spegne** o **si accende o si spegne** |
 | **Quando inizia un'alimentazione** | Inizia un'alimentazione sulla vasca. Scegli **Alimentazione da**: **Qualsiasi alimentazione**, **Ciclo di alimentazione Neptune Apex**, **Alimentazione pompa Jecod** o **Un'alimentazione avviata da Cora** (da Cora Mobile, da un'automazione o da Cora Assistant). Usalo per spegnere una pompa o uno schiumatoio a ogni alimentazione |
+
+**Quando una presa si accende o si spegne** parte quando Cora vede la presa cambiare, quindi può arrivare un po' dopo la commutazione. Una presa che passa da auto a manuale senza commutarsi non conta. Una regola che commuta la stessa presa che controlla aspetta almeno 2 minuti prima di poter ripartire. Se non c'è nulla da scegliere, dice *Nessuna presa trovata sulle tue vasche.*
 
 Con **Quando un avviso scatta**, **Tipo di avviso** offre:
 
@@ -63,7 +66,11 @@ Una regola con **Quando un dispositivo va offline** e **Inviami una notifica** t
 
 ## Condizioni {#conditions}
 
-Le condizioni decidono se le azioni vengono eseguite. Tocca **Aggiungi condizione** e scegli:
+Le condizioni decidono se le azioni vengono eseguite. Tocca **Aggiungi condizione** e scegli un tipo. Per un dispositivo o una presa scegli il dispositivo stesso, tra tutte le tue vasche, raggruppato sotto il nome di ciascuna vasca. Non scegli prima la vasca. Letture, avvisi e ora del giorno chiedono ancora la **Vasca** dove serve.
+
+Se Cora non riesce a leggere i dispositivi di una vasca, dice *Impossibile controllare <vasca>.* e mostra **Riprova**. I dispositivi delle altre vasche restano elencati.
+
+I tipi sono:
 
 - **Confronto parametro**, una lettura sopra, sotto o uguale a un valore
 - **Parametro dentro / fuori un intervallo**
@@ -94,7 +101,7 @@ Puoi anche condizionare una singola azione. Tocca **Solo se…** su quel passo e
 
 **Come avvio Cora Assistant da un’automazione?** Aggiungi alla regola o alla scena l’azione **Avvia Cora Assistant**: avvia una sessione vocale sul tuo Cora Max.
 
-Un'azione che richiede un'attrezzatura compare solo su una vasca che ha quell'attrezzatura.
+Un'azione che richiede un'attrezzatura compare quando una delle tue vasche ce l'ha. Scegli il dispositivo, e Cora prende da lì la vasca. Una scena o un'automazione può usare dispositivi di più vasche. Se c'è una sola cosa da scegliere che non è un dispositivo, come un ciclo di alimentazione o un'attività di manutenzione, Cora chiede la **Vasca** quando ce n'è più di una adatta.
 
 | Azione | Cosa fa |
 |---|---|
@@ -103,7 +110,7 @@ Un'azione che richiede un'attrezzatura compare solo su una vasca che ha quell'at
 | **Avvia un test Trident** | Avvia un test. Ogni esecuzione consuma reagente |
 | **Dosa con una testa DŌS** | Esegue una dose misurata su una testa DŌS, mette in pausa o riprende il suo programma, oppure imposta il volume del suo contenitore |
 | **Controlla un’apparecchiatura Red Sea** | Comanda un'unità ReefBeat. Vedi l'elenco qui sotto |
-| **Controlla una pompa di movimento** | Imposta flusso, modalità onda o potenza di una pompa Jecod, oppure **Pausa per l'alimentazione**. Il Cora Max nella vasca rimette la pompa com'era quando l'alimentazione finisce |
+| **Controlla una pompa Jecod o di movimento** | Imposta flusso, modalità onda o potenza di una pompa Jecod, oppure **Pausa per l’alimentazione**. Il Cora Max nella vasca rimette la pompa com'era quando l'alimentazione finisce. Una pompa che comunica solo via Bluetooth non si può usare: *Solo Bluetooth: Cora non può raggiungerla dalle automazioni* |
 | **Leggi l'AquaWiz ora** | Chiede all'AquaWiz KH Controller una lettura nuova. Al massimo una volta ogni 15 minuti per AquaWiz. Una regola eseguita prima salta la lettura |
 | **Avvia Cora Assistant** | Avvia una sessione vocale su ogni Cora Max di questa vasca, o su uno solo. Viene proposta solo su una vasca che ha un Cora Max. Il Cora Max la avvia solo se la richiesta ha meno di 2 minuti |
 | **Inviami una notifica** | Ti invia una notifica push con il tuo **Titolo** e **Messaggio** |
@@ -118,6 +125,7 @@ Un'azione che richiede un'attrezzatura compare solo su una vasca che ha quell'at
 - **ReefRun:** **pompa accesa/spenta**, **imposta velocità pompa** (dal 5 al 100 %), **controllo sensore**, **Over-Skim e bicchiere pieno**, **ripristina la pompa dopo un guasto**, e **annulla l’arresto di emergenza** (riavvia la pompa, e una regola lo fa al massimo una volta ogni 30 minuti).
 - **ReefMat:** **avanza il rotolo**, **avanzamento automatico**, **riprendi dopo un inceppamento**, **sensore pulito**, **avanzamento programmato**. Una regola riprende il ReefMat al massimo una volta ogni 30 minuti.
 - **ReefATO+:** **ATO: avvia un riempimento manuale**, **interrompi il riempimento**, **riempimento automatico**, **imposta volume del serbatoio**, **elimina guasto / riprendi**, e **rabbocco per un tempo scelto** (da 1 a 60 secondi, e Cora Max ferma la pompa quando il tempo scade).
+
 
 
 
@@ -136,7 +144,7 @@ Scegli la vasca, poi **Attività esistente** (un'attività esistente diventa sub
 
 ## Scene {#scenes}
 
-Una scena è un gruppo di azioni con un nome, come "Cambio d'acqua", "Modalità foto" o "Notte". Tocca **Nuova automazione** o **Nuova scena** e scegli **Scena** in alto. Una scena non ha trigger. La avvii con **Esegui ora** nell'elenco, dall'interno di una regola con **Avvia una scena**, oppure secondo un orario tramite una regola con **A un'ora del giorno**.
+Una scena è un gruppo di azioni con un nome, come "Cambio d'acqua", "Modalità foto" o "Notte". Apri la pagina **Scene** e tocca **Nuova scena**. Una scena non ha trigger. La avvii con **Esegui ora** nell'elenco, dall'interno di una regola con **Avvia una scena**, oppure secondo un orario tramite una regola con **A un’ora del giorno**.
 
 **Esegui per** imposta quanto dura una scena: un numero di minuti o di ore, oppure **Finché non lo cambio**. Allo scadere del tempo, Cora rimette le prese della scena com'erano. L'altra attrezzatura resta come l'ha lasciata la scena. Mentre una scena a tempo è in corso, l'elenco mostra un conto alla rovescia e un pulsante **Ferma** che la termina prima.
 
@@ -145,6 +153,22 @@ Se una scena accende o spegne una presa importante, come un riscaldatore, un ref
 Una scena può richiamarne un'altra, fino a 3 livelli. Cora non esegue una scena che richiama se stessa, perché potrebbe andare in loop e continuare ad agire sulla vasca.
 
 Dopo che una scena è stata eseguita, vedi cosa è successo passo per passo, compreso quello che non è riuscito o non è stato eseguito.
+
+### Mettere tutto in pausa per l'alimentazione {#pause-for-feeding}
+
+**Come metto tutto in pausa mentre do da mangiare?** Crea due scene e collegale ad Alimenta.
+
+1. Crea una scena per l'inizio del pasto. Imposta **Durata** su qualche minuto in più di quanto ti serve di solito.
+2. Aggiungi i passi: metti le pompe in modalità alimentazione, imposta su **Spento** lo schiumatoio e le altre prese che non vuoi in funzione, e avvia un ciclo di alimentazione Apex se hai un Apex.
+3. In **Mostra nel menu Alimenta**, scegli **Inizio pasto**.
+4. Crea una seconda scena che riaccende tutto, e per quella scegli **Fine pasto**.
+5. Tocca **Alimenta** sulla dashboard, poi la scena di inizio. Quando hai finito, tocca la scena di fine.
+
+Una scena può avviare e terminare una pausa ReefRun (pompa spenta e accesa) e un ciclo di alimentazione Apex. Un'alimentazione Jecod termina da sola dopo il tempo impostato.
+
+:::warning Riaccendi la pompa di risalita e il riscaldatore
+Se **Inizio pasto** spegne la pompa di risalita o il riscaldatore, **Fine pasto** deve riaccenderli. Per una presa Apex, rimettila su **Auto**. Imposta anche **Durata** nella scena **Inizio pasto**: quando scade, Cora ripristina da sola le prese. Il resto dell'attrezzatura resta come l'ha lasciato la scena, quindi **Fine pasto** deve comunque riavviarlo.
+:::
 
 ## Scene e automazioni create su Cora Max {#scenes-on-cora-max}
 
@@ -156,6 +180,6 @@ Ogni regola ha un interruttore di attivazione. Disattivare una regola ne conserv
 
 ## Vedere cosa ha fatto una regola {#seeing-what-a-rule-did}
 
-Ogni azione eseguita da una regola viene registrata con **Regola di automazione** come origine. La trovi in [Attività](/help/mobile-activity). Su Cora Max, la **Cronologia esecuzioni** di ogni automazione elenca le sue esecuzioni e quanti passaggi sono riusciti, non riusciti o saltati. Vedi [Automazioni su Cora Max](/help/max-rules#run-history).
+Ogni azione eseguita da una regola viene registrata con **Regola di automazione** come origine. La trovi nel [Registro attività](/help/mobile-activity). Su Cora Max, la **Cronologia esecuzioni** di ogni automazione elenca le sue esecuzioni e quanti passaggi sono riusciti, non riusciti o saltati. Vedi [Automazioni su Cora Max](/help/max-rules#run-history).
 
 Un passaggio che fallisce o che dovrebbe aspettare non resta in sospeso. Scade subito, l'esecuzione viene registrata come non riuscita e ricevi una notifica che indica l'automazione, il passaggio e il motivo. Un passaggio fallisce, per esempio, se il suo dispositivo è offline, se nessun Cora Max può eseguirlo, se il dispositivo lo rifiuta o non risponde, oppure se un riscaldatore o un refrigeratore è stato commutato un attimo fa. Per un passaggio su una vasca rimossa non ricevi notifiche.

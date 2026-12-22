@@ -2,7 +2,7 @@
 title: Parameterzuordnung und Sonden
 description: Alle Messwerte der Geräte in einer Liste, wählen, als welcher Parameter jeder erscheint und welches Gerät ihn liefert, und Sondenkalibrierung und -reinigung festhalten.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 15
 group: Equipment
 ---
@@ -11,7 +11,7 @@ Mit der **Parameterzuordnung** legst du fest, als welcher Parameter jeder Messwe
 
 ![Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner](img/mobile-tank-settings.webp "Einstellungen, dann dein Becken: Die Parameterzuordnung ist die zweite Zeile.")
 
-Sie steht zwischen **Becken bearbeiten** und **Warnschwellen**. Der Stift oben auf dem Dashboard öffnet **Becken bearbeiten**, wo es sie nicht gibt. Du erreichst sie auch über die Geräteseiten von Neptune Apex.
+Sie steht zwischen **Becken bearbeiten** und **Warnschwellen**. **Becken bearbeiten** im Beckenmenü auf dem Dashboard hat sie nicht. Du erreichst sie auch über die Geräteseite von Neptune Apex.
 
 Der Bildschirm ist eine einzige Liste von Geräten, darüber ein Suchfeld (**Parameter suchen**). Die Suche durchsucht Namen von Parametern, Namen von Messwerten, Geräte und Marken. Dasselbe Suchfeld gibt es in jeder Parameterauswahl.
 

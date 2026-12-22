@@ -2,7 +2,7 @@
 title: Entretien
 description: Ajoutez des tâches régulières comme le nettoyage de l’écumeur ou le changement des chaussettes filtrantes, recevez un rappel, et marquez-les comme faites ou reportez-les.
 section: Cora Mobile
-reviewed: 2026-10-17
+reviewed: 2026-12-22
 order: 29
 group: Records
 twin: max-records
@@ -10,7 +10,7 @@ twin: max-records
 
 Entretien garde les tâches régulières dont votre aquarium a besoin, avec un rappel pour chacune.
 
-Touchez **Entretien** dans la rangée de boutons sous le tableau de bord. Vous le trouvez aussi dans Paramètres → votre aquarium → **Entretien**.
+Touchez **Entretien** dans les boutons en haut du tableau de bord. Vous le trouvez aussi sous **Plus pour cet aquarium**.
 
 ![La liste d’entretien](img/mobile-maintenance.webp "Le taux de conformité, le nombre de tâches en retard, et chaque tâche avec sa dernière réalisation et sa prochaine échéance.")
 

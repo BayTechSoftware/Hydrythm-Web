@@ -109,7 +109,7 @@
 <li><a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a></li>
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
-<li><a href="/de/help/mobile-activity">Aktivität und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Aufzeichnungen</summary><ul>
 <li><a href="/de/help/max-records">Tagebuch, Besatz und Wartung</a></li>
-<li><a href="/de/help/max-activity">Aktivität auf Cora Max</a></li>
+<li><a href="/de/help/max-activity">Aktivitätsprotokoll auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -205,9 +205,9 @@
 <h2 id="lab-and-icp-emails">Labor- und ICP-E-Mails</h2>
 <p>Labore und per E-Mail geschickte ICP-Ergebnisse finden dein Konto über die E-Mail-Adresse. Kennt dein Labor eine andere Adresse als die, mit der du dich anmeldest, oder hast du dich mit einer verborgenen Apple-E-Mail-Adresse angemeldet, füg sie unter <strong>Einstellungen → deine Kontokarte → Labor- &amp; ICP-E-Mails</strong> hinzu. Tippe auf <strong>Labor-E-Mail hinzufügen</strong>, dann auf <strong>Code senden</strong>, gib den 6-stelligen Code aus der E-Mail ein und tippe auf <strong>Bestätigen</strong>. Du kannst bis zu 3 hinzufügen. Die Schritte stehen unter <a href="/de/help/mobile-icp-health">ICP und Gesundheitsberichte</a>.</p>
 <h2 id="signing-out">Abmelden</h2>
-<p><strong>Einstellungen → dein Konto → Abmelden</strong> meldet dieses Gerät ab. Es wird nichts gelöscht, und wenn du dich wieder anmeldest, sind deine Becken, Messwerte und Geräte alle da. <a href="/de/help/mobile-data-export">Deine Daten</a> erklärt, wie sich Abmelden vom Löschen deines Kontos unterscheidet.</p>
+<p><strong>Einstellungen → deine Kontokarte → Abmelden</strong> meldet dieses Gerät ab. Es wird nichts gelöscht, und wenn du dich wieder anmeldest, sind deine Becken, Messwerte und Geräte alle da. <a href="/de/help/mobile-data-export">Deine Daten</a> erklärt, wie sich Abmelden vom Löschen deines Kontos unterscheidet.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-tanks"><span>Zurück</span><b>Deine Becken verwalten</b></a><a class="pn-n" href="/de/help/mobile-dashboard"><span>Weiter</span><b>Dein Dashboard lesen</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.395 und Cora Mobile 1.4.57. Zuletzt geprüft am 2026-11-29.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.423 und Cora Mobile 1.4.74. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -598,7 +598,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=dc88dd9ae0').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

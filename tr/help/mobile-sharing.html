@@ -109,7 +109,7 @@
 <li><a href="/tr/help/mobile-dosing">Dozaj ürünleri ve dozaj hesaplayıcı</a></li>
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
-<li><a href="/tr/help/mobile-activity">Etkinlik ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -153,7 +153,7 @@
 <details class="nav-g">
 <summary>Kayıtlar</summary><ul>
 <li><a href="/tr/help/max-records">Günlük, canlılar ve bakım</a></li>
-<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik</a></li>
+<li><a href="/tr/help/max-activity">Cora Max&#x27;te etkinlik günlüğü</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#creating-one">Kartı hazırlama</a></li><li><a href="#what-it-contains">Kartta neler var</a></li><li><a href="#choosing-what-appears">Neyin görüneceğini seçme</a></li><li><a href="#shape">Biçim</a></li><li><a href="#sending-it">Gönderme</a></li></ul></nav>
 <p>Cora bir <strong>akvaryum anlık görüntüsü</strong> hazırlayabilir: akvaryumunuzun güncel parametrelerini tek bir resimde toplayan, sosyal medyaya ya da bir arkadaşınıza mesaj olarak göndermeye uygun bir kart.</p>
 <h2 id="creating-one">Kartı hazırlama</h2>
-<p>Panoda akvaryum başlığındaki paylaş simgesine dokunun. Bir Sağlık Raporunun üstündeki kamera simgesine de dokunabilirsiniz. <strong>Akvaryum Anlık Görüntüsü</strong> kartın önizlemesiyle açılır. Siz nereye gideceğini seçene kadar hiçbir şey gönderilmez.</p>
+<p>Panoda <strong>Bu akvaryum için daha fazlası → Akvaryum</strong> altında <strong>Anlık görüntü paylaş</strong>'a dokunun. Bir Sağlık Raporunun üstündeki kamera simgesine de dokunabilirsiniz. <strong>Akvaryum Anlık Görüntüsü</strong> kartın önizlemesiyle açılır. Siz nereye gideceğini seçene kadar hiçbir şey gönderilmez.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Akvaryum anlık görüntüsü sayfası"><img src="/help/img/mobile-sharing.webp" alt="Akvaryum anlık görüntüsü sayfası" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Hangi parametrelerin görüneceğini ve kartın biçimini seçin.</figcaption></figure>
 <h2 id="what-it-contains">Kartta neler var</h2>
 <p>Kartta akvaryumunuzun adı, yaşı, türü ve canlı sayısı yer alır. Yakın tarihli bir sağlık puanı varsa o da görünür. Altında seçtiğiniz parametreler, her biri güncel değeri ve son eğilimiyle birlikte listelenir.</p>
@@ -190,7 +190,7 @@
 <p><strong>Paylaş</strong>, telefonunuzun her zamanki paylaşım menüsünü açar. Kartı, telefonunuzun resim gönderebildiği her yere yollayabilirsiniz. Siz nereye gideceğini seçene kadar hiçbir şey hesabınızdan dışarı çıkmaz.</p>
 <aside class="cal cal-note"><p class="cal-t">Anlık görüntü erişim vermez</p><p>Anlık görüntü yalnızca bir resimdir. Kimseye hesabınıza, geçmişinize ya da ekipmanınıza erişim vermez. Siz yokken akvaryuma biri bakacaksa <a href="/tr/help/mobile-vacation">Tatile çıkarken</a> sayfasındaki özelliği kullanın. Bu özellik bakıcı için salt okunur bir sayfa hazırlar. Akvaryumunuza bir bakım şirketi bakıyorsa, <a href="/tr/help/mobile-partners">Bağlı iş ortakları</a> ona verdiğiniz bir kodla akvaryumu görme imkânı tanır.</p></aside>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-widgets"><span>Önceki</span><b>Widget rehberi</b></a><a class="pn-n" href="/tr/help/mobile-devices"><span>Sonraki</span><b>Cihaz ekleme, düzenleme ve kaldırma</b></a></nav>
-      <p class="stamp">Cora Max 0.28.395 ve Cora Mobile 1.4.57 için yazılmıştır. Son kontrol: 2026-11-03.</p>
+      <p class="stamp">Cora Max 0.28.423 ve Cora Mobile 1.4.74 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -581,7 +581,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=01bf8b2f6d').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

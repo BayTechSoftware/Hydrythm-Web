@@ -2,7 +2,7 @@
 title: Bildirimler
 description: Telefonunuza hangi bildirimlerin geleceğini seçin, geceleri sessiz tutun, kaçırdıklarınızı zilin altında okuyun ve gelmeyen bildirimleri düzeltin.
 section: Cora Mobile
-reviewed: 2026-11-29
+reviewed: 2026-12-22
 order: 24
 group: Alerts and automation
 ---
@@ -51,7 +51,7 @@ Cora Mobile'da sessiz saatler ayarı yoktur. Bir parametre uyarısı, gece ya da
 - Bir kuralın bekleme süresini uzatın. Zaten bildiğiniz bir sorun hakkında bir uyarı sizi uyandırıp duruyorsa **Uyarılar arası bekleme süresi**'ni artırın. [Bekleme süreleri](/help/mobile-alerts#cooldowns) bölümüne bakın.
 - Hatırlatmaların ne zaman geleceğini seçin. Her bakım görevinin bir **Bana şu saatte hatırlat** saati vardır, Reef Buddy de **Özet saati**'nizi kullanır (siz değiştirmedikçe 8:00).
 
-Cora Max'te **Gece karartması** ekranı gece boyunca karartır, SES VE KONUŞMA bölümünde de **Uyarı sesi** ve **Sesli uyarılar**'ı kapatabilirsiniz. Bu ikisi siz yeniden açana kadar kapalı kalır. [Cora Max ayarları](/help/max-settings) sayfasına bakın.
+Cora Max'te **Gece karartması** ekranı gece boyunca karartır, **Ses ve konuşma** sekmesinde de **Uyarı sesi** ve **Sesli uyarılar**'ı kapatabilirsiniz. Bu ikisi siz yeniden açana kadar kapalı kalır. [Cora Max ayarları](/help/max-settings) sayfasına bakın.
 
 :::warning Duymak isteyeceğiniz şeyi susturmayın
 Gece 3'te açık kalan bir ısıtıcı tam da almak istediğiniz uyarıdır. Telefonunuzu geceleri susturuyorsanız, böyle bir uyarı size yine ulaşabilsin diye Odak ya da Rahatsız Etmeyin modunda Cora'ya izin verin.
