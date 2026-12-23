@@ -182,7 +182,7 @@
 <p>Ya da üst çubuktaki <strong>Cora Assistant</strong> simgesine dokunun. Cora hemen dinlemeye başlar ve yüksek sesle yanıt verir. Onay adımı yoktur, bu yüzden yanlışlıkla dokunduysanız <strong>İptal</strong>'e dokunun. Hiçbir şey kaybolmaz.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Kararmış panonun üstünde, İptal düğmesiyle dinleyen Cora Assistant"><img src="/help/img/max-voice-session.webp" alt="Kararmış panonun üstünde, İptal düğmesiyle dinleyen Cora Assistant" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Dinleyen Cora Assistant, altında İptal.</figcaption></figure>
 <h2 id="sound-and-wake-word-settings">Ses ve uyandırma sözcüğü ayarları</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı"><img src="/help/img/max-voice.webp" alt="Cora Max&#x27;te Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü, altlarında Reef Buddy.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı"><img src="/help/img/max-voice.webp" alt="Cora Max&#x27;te Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü, altlarında Reef Buddy.</figcaption></figure>
 <p>Bunlar <strong>Ayarlar → Bu ekran → Ses ve konuşma</strong> içindedir ve yalnızca bu ekran için geçerlidir.</p>
 <ul><li><strong>Uyandırma sözcüğü</strong> arka planda dinlemeyi açar ya da kapatır. Kapalıyken <strong>Cora Assistant</strong> simgesine dokunmak yine çalışır, bu yüzden ekranın sürekli dinlemesini istemiyorsanız bunu kullanın.</li><li><strong>Hoparlör</strong> sesin nereden çıkacağını seçer: <strong>Dahili</strong>, <strong>3.5 mm</strong> ya da <strong>BT</strong> (Bluetooth). Ses için dahili hoparlör üçü arasında en zayıfıdır. <strong>BT</strong>, hoparlörünüzü eşleştirme moduna alıp listeden seçtiğiniz <strong>Bir Bluetooth hoparlörü eşleştir</strong>'i açar.</li></ul>
 <h2 id="hey-coraya-hangi-cihaz-yanit-verir">"Hey Cora"ya hangi cihaz yanıt verir</h2>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

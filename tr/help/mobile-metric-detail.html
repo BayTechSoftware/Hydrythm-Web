@@ -177,7 +177,7 @@
 <p>Widget size bir sayı gösterir. O sayının arkasındaki hikayeyi görmek için ona dokunun.</p>
 <p>İki yoldan girebilirsiniz. Panoda bir widget'a dokunun ya da <strong>Bu akvaryum için daha fazlası → Kayıtlar</strong> altında <strong>Geçmiş</strong>'e dokunup bir parametre seçin. <strong>Geçmiş</strong>, panoda widget'ı olmasa bile verisi olan her parametreyi listeler.</p>
 <h2 id="what-you-get">Neler görürsünüz</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Bir parametreyi inceleme"><img src="/help/img/mobile-metric-detail.webp" alt="Bir parametreyi inceleme" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Üstte açılır listeler, ardından uyarı bandınız gölgelenmiş grafik.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Bir parametreyi inceleme"><img src="/help/img/mobile-metric-detail.webp" alt="Bir parametreyi inceleme" width="620" height="1149" loading="lazy" decoding="async"></button><figcaption>Üstte açılır listeler, ardından uyarı bandınız gölgelenmiş grafik.</figcaption></figure>
 <ul><li>Bir geçmiş grafiği. Üstündeki satır neyi göstereceğini belirler. <strong>Parametre</strong>, verisi olan başka herhangi bir parametreye geçer ve zaman aralığınızı korur. <strong>Zaman aralığı</strong> 1 sa'ten başlayıp 6 sa, 12 sa, 24 sa, 3 g, 7 g, 15 g, 30 g, 90 g, 180 g ve 360 g üzerinden Tümü'ne kadar gider. <strong>Kaynak</strong>, <strong>Tüm kaynaklar</strong> ile başlar ve bu akvaryumda bu parametreyi bildiren <em>Apex</em>, <em>Cora</em>, <em>Red Sea™</em> ya da <em>Manuel</em> gibi kaynakları listeler. Yalnızca onun ölçümlerini görmek için birini seçin.</li><li>Aynı satırın sonundaki <strong>Karşılaştır</strong>, grafiğe ikinci bir parametre çizer, örneğin alkaliniteyle kalsiyumu ya da pH ile sıcaklığı. Düğme bu durumda diğer parametrenin adını ve <strong>ile</strong> yazısını gösterir (örneğin <em>Kalsiyum ile</em>). İkinci çizgiyi kaldırmak için ona yeniden dokunun.</li><li>Ekrandaki zaman aralığı için <strong>En son</strong>, <strong>Min</strong>, <strong>Ort</strong> ve <strong>Maks</strong> değerlerini içeren bir satır.</li><li>Üst çubukta simgeler: <strong>Ölçümler</strong> ham ölçüm listesini açar, <strong>Prob bakımını kaydet</strong> bir kalibrasyonu ya da temizliği kaydeder. Alkalinite, kalsiyum ve magnezyum için ayrıca <a href="/tr/help/mobile-tank-profile">akvaryum profilinizdeki</a> akvaryum hacmini ve <a href="/tr/help/mobile-dosing">Dozaj</a> sayfasındaki yoğunlukları kullanan dozaj hesaplayıcısı vardır.</li></ul>
 <p>Ekran her zaman 24 sa ve <strong>Tüm kaynaklar</strong> ile açılır. Son seferki seçiminizi hatırlamaz.</p>
 <p>Özgül ağırlık (SG) her zaman üç ya da dört ondalıkla gösterilir, yani 1,022 değeri 1,02 olmaz. Bu, Cora Mobile ve Cora Max'te aynıdır: panoda, grafikte ve ölçüm listesinde.</p>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

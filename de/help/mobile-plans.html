@@ -201,7 +201,7 @@
 <p><strong>Konto &amp; Abo</strong> zeigt deinen aktuellen Plan und wann er sich verlängert oder endet. Darunter stehen diese Steuerungen.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Steuerung</th><th>Tut</th></tr></thead><tbody><tr><td data-th="Steuerung"><strong>Code einlösen</strong></td><td data-th="Tut">Löst einen Aktions- oder Partnercode ein. Nur Android: Auf dem iPhone erscheint es nicht</td></tr><tr><td data-th="Steuerung"><strong>Abo verwalten</strong></td><td data-th="Tut">Öffnet die Abo-Seite deines Stores. Es erscheint, wenn Cora weiß, wo du den Plan gekauft hast</td></tr><tr><td data-th="Steuerung"><strong>Käufe wiederherstellen</strong></td><td data-th="Tut">Holt einen Kauf zurück, den du auf einem anderen Gerät oder vor einer Neuinstallation gemacht hast</td></tr></tbody></table></div>
 <h2 id="sehen-was-du-verbraucht-hast">Sehen, was du verbraucht hast</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Nutzung &amp;amp; Limits in Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Nutzung &amp;amp; Limits in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Jede gezählte Funktion neben ihrem monatlichen Kontingent.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Nutzung &amp;amp; Limits in Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Nutzung &amp;amp; Limits in Cora Mobile" width="620" height="404" loading="lazy" decoding="async"></button><figcaption>Jede gezählte Funktion neben ihrem monatlichen Kontingent.</figcaption></figure>
 <p><strong>Einstellungen → Cora Assistant → Nutzung &amp; Limits</strong> zeigt jede gezählte Funktion neben ihrem monatlichen Kontingent, alles auf einem Bildschirm. Das sind Nachrichten an den Assistenten, ICP-Analysen und Gesundheitsberichte.</p>
 <p>Du siehst die Nutzung auch dort, wo du jede Funktion nutzt.</p>
 <ul><li>Im <strong>Assistent</strong> stehen die Nachrichten dieses Monats über dem Nachrichtenfeld.</li><li>In <strong>Intelligenz</strong> stehen die ICP-Analysen und Gesundheitsberichte dieses Monats unter den Tasten.</li></ul>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

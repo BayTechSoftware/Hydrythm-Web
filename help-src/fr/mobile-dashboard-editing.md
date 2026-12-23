@@ -14,7 +14,7 @@ L’éditeur de tableau de bord définit quels widgets apparaissent sur le table
 
 Touchez **Modifier le tableau de bord**, à côté du titre **Paramètres**. Si vous avez masqué **Paramètres**, le bouton est en bas du tableau de bord. L’éditeur s’ouvre sous le nom **Modifier le tableau de bord**, avec l’indication **Appuyez longuement sur une tuile pour la déplacer. Appuyez pour la configurer.**
 
-![L’écran Modifier le tableau de bord dans Cora Mobile](img/mobile-edit.webp "Les colonnes en haut, puis chaque tuile avec son nom et son type. Touchez une croix rouge pour la retirer.")
+![L’écran Modifier le tableau de bord dans Cora Mobile](img/mobile-edit.webp "Les colonnes en haut, puis les sections, puis chaque tuile avec son nom et son type. Touchez une croix rouge pour la retirer.")
 
 ## Choisir le nombre de colonnes {#setting-the-column-count}
 

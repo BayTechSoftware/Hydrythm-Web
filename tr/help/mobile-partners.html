@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Bağlanmadan önce, bir şirketin neler yapıp neler yapamayacağını listeleyen sayfa"><img src="/help/img/mobile-partners-consent.webp" alt="Bağlanmadan önce, bir şirketin neler yapıp neler yapamayacağını listeleyen sayfa" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Bağlanmadan önce: şirketin neleri göreceği ve hiçbir şeyi kontrol edemeyeceği.</figcaption></figure>
 <p>Kod <strong>bir kez</strong> ve 15 dakika boyunca geçerlidir. Süresi dolarsa üstü çizilir ve <strong>Yeni kod al</strong> yenisini oluşturur. Kimse kullanmadan sayfayı kapatırsanız kod çalışmaz olur. Yeni bir kod, o akvaryum için kullanılmamış kodun yerini alır. Cora ayrıca saatte oluşturabileceğiniz kod sayısını sınırlar, bu yüzden toplu kod üretmeyin.</p>
 <p>Aynı şirket akvaryuma yeniden bağlanırsa yeni bağlantı eskisinin yerini alır.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da bağlı bir şirketin kartı"><img src="/help/img/mobile-partners.webp" alt="Cora Mobile&#x27;da bağlı bir şirketin kartı" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Bir şirketin kartı: iki anahtarı ve Bağlantıyı kes düğmesi. Şirketin adı burada bulanıklaştırılmıştır.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da bağlı bir şirketin kartı"><img src="/help/img/mobile-partners.webp" alt="Cora Mobile&#x27;da bağlı bir şirketin kartı" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Bir şirketin kartı: üç anahtarı ve Bağlantıyı kes düğmesi. Şirketin adı burada bulanıklaştırılmıştır.</figcaption></figure>
 <p>Bağlı her şirketin bir kartı vardır: adı, bağlandığı tarih ve son kullanımı ya da "Henüz kullanılmadı". Yenilemek için listeyi aşağı çekin.</p>
 <h2 id="what-they-see">Şirketin neleri görebileceği</h2>
 <p>Bağlandıktan sonra şirket yalnızca bu tek akvaryumu okuyabilir:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

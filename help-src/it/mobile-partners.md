@@ -30,7 +30,7 @@ Il codice vale **una sola volta** e per 15 minuti. Se scade, appare barrato e **
 
 Se la stessa azienda si ricollega alla vasca, il nuovo collegamento sostituisce il precedente.
 
-![La scheda di un'azienda collegata in Cora Mobile](img/mobile-partners.webp "La scheda di un'azienda, con i suoi due interruttori e Scollega. Qui il nome dell'azienda è sfocato.")
+![La scheda di un'azienda collegata in Cora Mobile](img/mobile-partners.webp "La scheda di un'azienda, con i suoi tre interruttori e Scollega. Qui il nome dell'azienda è sfocato.")
 
 Ogni azienda collegata ha una scheda con il suo nome, la data del collegamento e l'ultimo utilizzo, oppure "Non ancora utilizzato". Tira giù l'elenco per aggiornarlo.
 

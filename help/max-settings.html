@@ -197,7 +197,7 @@
 <p>It applies to this screen only, and it takes effect at once.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Sound and voice settings on Cora Max, with the Tap sounds switch"><img src="/help/img/max-sound-voice.webp" alt="Sound and voice settings on Cora Max, with the Tap sounds switch" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Sound and voice: Speaker, Alert sound, Spoken alerts, Tap sounds and Wake word.</figcaption></figure>
 <p><strong>To see which devices are reporting:</strong> go to <strong>Settings → This screen → Status</strong>. Each tank has a card. <strong>Devices</strong> shows how many of its devices are reporting, and <strong>Not reporting</strong> names the ones that have gone quiet, so you know which device to check. On a tank with an Apex, <strong>Apex polling</strong> says <em>Another device is polling this tank</em> when a different Cora Max reads that Apex; <strong>Last poll</strong> and <strong>Last cloud write</strong> then stay empty on this screen.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: A tank&#x27;s card under Status on Cora Max"><img src="/help/img/max-status-card.webp" alt="A tank&#x27;s card under Status on Cora Max" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>A tank's Status card. The names under Not reporting are blurred here.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: A tank&#x27;s card under Status on Cora Max"><img src="/help/img/max-status-card.webp" alt="A tank&#x27;s card under Status on Cora Max" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>A tank's Status card. The names under Not reporting are blurred here.</figcaption></figure>
 <p><strong>Help &amp; Support</strong> also shows a QR code. Scan it with your phone to open this guide in your language.</p>
 <p>When the screen has dimmed, your first tap only wakes it. It doesn't press anything.</p>
 <aside class="cal cal-note"><p class="cal-t">Language applies to your whole account</p><p>When you change <strong>Language</strong>, every phone and every Cora Max on your account switches with it. New reports, alerts and briefings come in the new language. Reports and alerts you already have stay in the language they were written in and aren't translated again.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

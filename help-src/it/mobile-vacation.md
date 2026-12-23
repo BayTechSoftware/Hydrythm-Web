@@ -11,7 +11,7 @@ La modalità vacanza aiuta un'altra persona a occuparsi della tua vasca mentre s
 
 Vai in Impostazioni → la tua vasca → **Modalità vacanza**, sotto **Condivisione**. Se hai più di una vasca, scegli la vasca in alto. Ogni vasca ha il suo piano.
 
-![La modalità vacanza in Cora Mobile](img/mobile-vacation.webp "La vasca, un promemoria che gli avvisi arrivano comunque a te, le date del viaggio e poi la lista di controllo per chi si occupa della vasca.")
+![La modalità vacanza in Cora Mobile](img/mobile-vacation.webp "La vasca, le date del viaggio e poi la lista di controllo per chi si occupa della vasca.")
 
 ## Prepararla {#setting-it-up}
 

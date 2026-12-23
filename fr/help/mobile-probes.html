@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#mapping">Une seule liste d’appareils</a></li><li><a href="#shows-as">Choisir sous quel paramètre s’affiche une mesure</a></li><li><a href="#tests-and-lab-results">Tests et résultats de laboratoire</a></li><li><a href="#multiple-probes">Plusieurs sondes pour un même paramètre</a></li><li><a href="#recording-probe-care">Noter l’entretien des sondes</a></li></ul></nav>
 <p>Utilisez <strong>Association des paramètres</strong> pour dire à Cora sous quel paramètre s’affiche chaque mesure et, quand deux appareils mesurent la même chose, auquel faire confiance. Allez dans <strong>Paramètres</strong>, ouvrez l’aquarium et touchez <strong>Association des paramètres</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés"><img src="/help/img/mobile-tank-settings.webp" alt="Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Paramètres, puis votre aquarium : Association des paramètres est la deuxième ligne.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés"><img src="/help/img/mobile-tank-settings.webp" alt="Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Paramètres, puis votre aquarium : Association des paramètres se trouve sous Mesures et alertes.</figcaption></figure>
 <p>Elle se trouve entre <strong>Modifier l’aquarium</strong> et <strong>Seuils d’alerte</strong>. <strong>Modifier l’aquarium</strong>, dans le menu de l’aquarium sur le tableau de bord, ne la contient pas. Vous pouvez aussi y accéder depuis la page d’appareil Neptune™ Apex.</p>
 <p>L’écran est une seule liste d’appareils, avec un champ de recherche (<strong>Rechercher un paramètre</strong>) au-dessus. La recherche porte sur les noms de paramètres, les noms de mesures, les appareils et les marques. Le même champ de recherche se trouve dans chaque sélecteur de paramètre.</p>
 <h2 id="mapping">Une seule liste d’appareils</h2>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

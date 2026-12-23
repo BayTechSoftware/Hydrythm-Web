@@ -25,7 +25,7 @@ O toca el icono de **Cora Assistant** de la barra superior. Cora empieza a escuc
 
 ## Ajustes de sonido y de la palabra de activación {#sound-and-wake-word-settings}
 
-![Los interruptores Sonido de alerta, Alertas habladas y Palabra de activación en Cora Max, con el interruptor del resumen de Reef Buddy debajo](img/max-voice.webp "Sonido de alerta, Alertas habladas y Palabra de activación, con Reef Buddy debajo.")
+![Los interruptores Alertas habladas, Sonidos al tocar y Palabra de activación en Cora Max, con el interruptor del resumen de Reef Buddy debajo](img/max-voice.webp "Alertas habladas, Sonidos al tocar y Palabra de activación, con Reef Buddy debajo.")
 
 Están en **Ajustes → Esta pantalla → Sonido y voz**, y se aplican solo a esta pantalla.
 

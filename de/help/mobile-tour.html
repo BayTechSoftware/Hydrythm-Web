@@ -175,7 +175,7 @@
       <p class="twin">Auf Cora Max: <a href="/de/help/max-tour">Der Cora Max-Startbildschirm</a></p>
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#dashboard">Dashboard</a></li><li><a href="#devices">Geräte</a></li><li><a href="#assistant">Assistent</a></li><li><a href="#knowledge">Wissen</a></li><li><a href="#intelligence">Intelligenz</a></li><li><a href="#settings">Einstellungen</a></li><li><a href="#the-first-run-tour">Die Tour beim ersten Start</a></li><li><a href="#two-controls-outside-the-tabs">Bedienelemente außerhalb der Tabs</a></li></ul></nav>
 <p>Cora Mobile hat unten fünf Tabs: <strong>Dashboard</strong>, <strong>Geräte</strong>, <strong>Wissen</strong>, <strong>Assistent</strong> und <strong>Intelligenz</strong>. Fast alles, was du tust, passiert in einem davon. <strong>Einstellungen</strong> ist das Zahnrad oben rechts auf jedem Tab, neben der Glocke.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die fünf Tabs von Cora Mobile"><img src="/help/img/mobile-tabs.webp" alt="Die fünf Tabs von Cora Mobile" width="1100" height="182" loading="lazy" decoding="async"></button><figcaption>Dashboard, Geräte, Wissen, Assistent, Intelligenz.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die fünf Tabs von Cora Mobile"><img src="/help/img/mobile-tabs.webp" alt="Die fünf Tabs von Cora Mobile" width="1100" height="164" loading="lazy" decoding="async"></button><figcaption>Dashboard, Geräte, Wissen, Assistent, Intelligenz.</figcaption></figure>
 <h2 id="dashboard">Dashboard</h2>
 <p>Das ist der Hauptbildschirm von Cora Mobile. Er zeigt die Live-Messwerte für ein Becken.</p>
 <p>Hast du mehr als ein Becken, wisch nach links oder rechts, um zwischen ihnen zu wechseln. Die Punkte oben zeigen, auf welchem du bist. Siehe <a href="/de/help/mobile-tanks">Deine Becken verwalten</a>.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

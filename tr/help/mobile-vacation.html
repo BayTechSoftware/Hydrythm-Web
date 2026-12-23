@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#setting-it-up">Kurulum</a></li><li><a href="#sharing">Bakıcınızla paylaşma</a></li><li><a href="#while-away">Siz yokken</a></li><li><a href="#coming-back">Döndüğünüzde</a></li></ul></nav>
 <p>Tatil modu, siz yokken akvaryumunuza başka birinin bakmasına yardım eder. Tarihleri ve işleri siz seçersiniz, Cora da bakıcınıza göndereceğiniz bir web sayfası hazırlar.</p>
 <p>Ayarlar → akvaryumunuz → <strong>Paylaşım</strong> altındaki <strong>Tatil modu</strong> yoluna gidin. Birden fazla akvaryumunuz varsa en üstte akvaryumu seçin. Her akvaryumun kendi planı vardır.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da tatil modu"><img src="/help/img/mobile-vacation.webp" alt="Cora Mobile&#x27;da tatil modu" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Akvaryum, uyarıların size gelmeye devam ettiğine dair bir hatırlatma, seyahat tarihleri ve bakıcı kontrol listesi.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da tatil modu"><img src="/help/img/mobile-vacation.webp" alt="Cora Mobile&#x27;da tatil modu" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Akvaryum, seyahat tarihleri ve bakıcı kontrol listesi.</figcaption></figure>
 <h2 id="setting-it-up">Kurulum</h2>
 <ol><li><strong>Ne zaman uzaktasınız?</strong> altında <strong>Seyahat tarihlerinizi seçin</strong>'e dokunun.</li><li><strong>Bakıcı kontrol listesi</strong>'ni hazırlayın. Siz yokken zamanı gelecek bakım görevleri, her biri ne sıklıkla gerektiğiyle birlikte size önerilir. Eklemek için bir öneriye dokunun, örneğin <strong>Akvaryumu besle</strong>, <strong>ATO deposunu kontrol et</strong>, <strong>Skimmer kabını boşalt</strong> ya da <strong>Bir şey ters giderse beni ara</strong>. Kendi işinizi eklemek için <strong>Kendi görevinizi ekleyin…</strong> alanına yazın ve <strong>Görev ekle</strong>'ye dokunun.</li><li><strong>Notlar ve iletişim</strong> altında <strong>Bakıcı için notlar</strong>'ı yazın, <strong>Bir şey ters giderse</strong> altına da size nasıl ulaşılacağını yazın.</li><li><strong>Tatil modunu başlat</strong>'a dokunun.</li></ol>
 <p>Her iş ne sıklıkla yapılacağını gösterir, örneğin <strong>Günlük</strong>, <strong>Her 3 günde bir</strong>, <strong>Bir kez</strong> ya da <strong>Her zaman</strong> (kalıcı bir talimat). Cora bunu bakım görevinden ya da öneriden çıkarır. Kendi yazdığınız işin etiketi olmaz, bu yüzden zamanlamayı işin metnine yazın.</p>
@@ -584,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#the-product-library">The product library</a></li><li><a href="#adding-your-own">Adding your own</a></li><li><a href="#the-dose-calculator">The dose calculator</a></li><li><a href="#consumption">Consumption</a></li><li><a href="#dosing-equipment">Dosing equipment</a></li></ul></nav>
 <p>Cora can only do dosing maths if it knows how strong your products are. This page covers the product list and the dose calculator that uses it.</p>
 <p>Go to the <strong>Knowledge</strong> tab, then <strong>Supplement Library</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Supplement Library"><img src="/help/img/mobile-dosing.webp" alt="Supplement Library" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Products carry the strength Cora uses for dose and consumption calculations.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Supplement Library"><img src="/help/img/mobile-dosing.webp" alt="Supplement Library" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Products carry the strength Cora uses for dose and consumption calculations.</figcaption></figure>
 <h2 id="the-product-library">The product library</h2>
 <p>The <strong>Supplement Library</strong> already lists common products, grouped under <strong>Alkalinity (dKH)</strong>, <strong>Calcium (ppm)</strong> and <strong>Magnesium (ppm)</strong>. Find yours and tap it to check its strength.</p>
 <p>Each strength is how much 1 ml (or 1 g of a dry product) raises the parameter in a set volume of water. That's the number that turns "5 ml" into "+0.2 dKH in your tank". Switch between <strong>per 100 L</strong> and <strong>per 100 gal</strong> at the top.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

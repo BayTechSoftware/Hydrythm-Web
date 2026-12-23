@@ -182,7 +182,7 @@
 <p>Ou touchez l’icône <strong>Cora Assistant</strong> dans la barre du haut. Cora commence à écouter tout de suite et répond à voix haute. Il n’y a pas d’étape de confirmation : si vous l’avez touchée par erreur, touchez <strong>Annuler</strong>. Rien n’est perdu.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Cora Assistant à l’écoute sur Cora Max, avec un bouton Annuler, par-dessus le tableau de bord atténué"><img src="/help/img/max-voice-session.webp" alt="Cora Assistant à l’écoute sur Cora Max, avec un bouton Annuler, par-dessus le tableau de bord atténué" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Cora Assistant à l’écoute, avec Annuler en dessous.</figcaption></figure>
 <h2 id="sound-and-wake-word-settings">Réglages du son et du mot d’activation</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Les interrupteurs Son d’alerte, Alertes vocales et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous"><img src="/help/img/max-voice.webp" alt="Les interrupteurs Son d’alerte, Alertes vocales et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Son d’alerte, Alertes vocales et Mot d’activation, avec Reef Buddy en dessous.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Les interrupteurs Alertes vocales, Sons au toucher et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous"><img src="/help/img/max-voice.webp" alt="Les interrupteurs Alertes vocales, Sons au toucher et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Alertes vocales, Sons au toucher et Mot d’activation, avec Reef Buddy en dessous.</figcaption></figure>
 <p>Ils se trouvent dans <strong>Paramètres → Cet écran → Son et voix</strong>, et ne concernent que cet écran.</p>
 <ul><li><strong>Mot d’activation</strong> active ou désactive l’écoute en arrière-plan. Quand il est désactivé, toucher l’icône <strong>Cora Assistant</strong> fonctionne toujours : utilisez-le si vous préférez que l’écran n’écoute pas en permanence.</li><li><strong>Haut-parleur</strong> choisit d’où sort le son : <strong>Interne</strong>, <strong>3.5 mm</strong> ou <strong>BT</strong> (Bluetooth). Pour la voix, le haut-parleur interne est le plus faible des trois. <strong>BT</strong> ouvre <strong>Associer une enceinte Bluetooth</strong>, où vous mettez votre enceinte en mode association et la choisissez dans la liste.</li></ul>
 <h2 id="quel-appareil-repond-a-hey-cora">Quel appareil répond à "Hey Cora"</h2>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

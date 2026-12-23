@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-product-library">La bibliothèque de produits</a></li><li><a href="#adding-your-own">Ajouter votre propre produit</a></li><li><a href="#the-dose-calculator">Le calculateur de dose</a></li><li><a href="#consumption">Consommation</a></li><li><a href="#dosing-equipment">Équipement de dosage</a></li></ul></nav>
 <p>Cora ne peut faire les calculs de dosage que s’il connaît la concentration de vos produits. Cette page explique la liste des produits et le calculateur de dose qui s’en sert.</p>
 <p>Allez dans l’onglet <strong>Savoir</strong>, puis dans <strong>Bibliothèque des suppléments</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Bibliothèque des suppléments"><img src="/help/img/mobile-dosing.webp" alt="Bibliothèque des suppléments" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Les produits portent la concentration que Cora utilise pour les calculs de dose et de consommation.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Bibliothèque des suppléments"><img src="/help/img/mobile-dosing.webp" alt="Bibliothèque des suppléments" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Les produits portent la concentration que Cora utilise pour les calculs de dose et de consommation.</figcaption></figure>
 <h2 id="the-product-library">La bibliothèque de produits</h2>
 <p>La <strong>Bibliothèque des suppléments</strong> liste déjà des produits courants, regroupés sous <strong>Alcalinité (dKH)</strong>, <strong>Calcium (ppm)</strong> et <strong>Magnésium (ppm)</strong>. Trouvez le vôtre et touchez-le pour vérifier sa concentration.</p>
 <p>Chaque concentration indique de combien 1 ml (ou 1 g d’un produit sec) fait monter le paramètre dans un volume d’eau donné. C’est ce chiffre qui transforme « 5 ml » en « +0,2 dKH dans votre aquarium ». Passez de <strong>pour 100 L</strong> à <strong>pour 100 gal</strong> en haut de l’écran.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

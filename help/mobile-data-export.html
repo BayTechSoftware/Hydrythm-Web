@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#exporting">Exporting</a></li><li><a href="#signing-out-versus-deleting">Signing out versus deleting</a></li><li><a href="#deleting-your-account">Deleting your account</a></li><li><a href="#contributing-anonymised-data">Contributing anonymised data</a></li><li><a href="#what-cora-stores">What Cora stores</a></li></ul></nav>
 <p>Your tank records belong to you. This page shows how to export them, and how to delete your account if you want to.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Export My Data and Delete Account in Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Export My Data and Delete Account in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Export My Data and Delete Account.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Export My Data and Delete Account in Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Export My Data and Delete Account in Cora Mobile" width="620" height="438" loading="lazy" decoding="async"></button><figcaption>Export My Data and Delete Account.</figcaption></figure>
 <h2 id="exporting">Exporting</h2>
 <ol><li>Open <strong>Settings</strong> and scroll to <strong>Privacy and data</strong>.</li><li>Tap <strong>Export My Data</strong>.</li></ol>
 <p>Exporting is <strong>free on every plan</strong>, including the free one.</p>
@@ -594,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

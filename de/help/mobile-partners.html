@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Vor dem Verbinden: eine Liste, was eine Firma darf und was nicht"><img src="/help/img/mobile-partners-consent.webp" alt="Vor dem Verbinden: eine Liste, was eine Firma darf und was nicht" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Bevor du verbindest: was die Firma sehen wird und dass sie nichts steuern kann.</figcaption></figure>
 <p>Der Code gilt <strong>einmal</strong> und 15 Minuten lang. Läuft er ab, ist er durchgestrichen, und <strong>Neuen Code anfordern</strong> erzeugt einen neuen. Schließt du das Fenster, bevor ihn jemand benutzt hat, wird der Code ungültig. Ein neuer Code ersetzt einen unbenutzten für dasselbe Becken. Cora begrenzt auch, wie viele Codes du pro Stunde erzeugen kannst, also erzeuge nicht massenhaft welche.</p>
 <p>Verbindet sich dieselbe Firma erneut mit dem Becken, ersetzt die neue Verbindung ihre frühere.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Die Karte einer verbundenen Firma in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="Die Karte einer verbundenen Firma in Cora Mobile" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Die Karte einer Firma, mit ihren zwei Schaltern und Trennen. Der Name der Firma ist hier unkenntlich gemacht.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Die Karte einer verbundenen Firma in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="Die Karte einer verbundenen Firma in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Die Karte einer Firma, mit ihren drei Schaltern und Trennen. Der Name der Firma ist hier unkenntlich gemacht.</figcaption></figure>
 <p>Jede verbundene Firma bekommt eine Karte mit ihrem Namen, dem Verbindungsdatum und der letzten Nutzung oder „Noch nicht genutzt“. Zieh die Liste nach unten, um sie zu aktualisieren.</p>
 <h2 id="what-they-see">Was die Firma sehen kann</h2>
 <p>Nach der Verbindung kann die Firma dieses eine Becken einsehen:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

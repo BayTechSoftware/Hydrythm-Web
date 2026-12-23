@@ -11,7 +11,7 @@ Der Urlaubsmodus hilft jemand anderem, sich um dein Becken zu kümmern, während
 
 Geh zu Einstellungen → dein Becken → **Urlaubsmodus**, unter **Freigabe**. Hast du mehr als ein Becken, wähl oben das Becken. Jedes Becken hat seinen eigenen Plan.
 
-![Urlaubsmodus in Cora Mobile](img/mobile-vacation.webp "Das Becken, ein Hinweis, dass Warnungen weiter zu dir kommen, die Reisedaten, dann die Checkliste für den Sitter.")
+![Urlaubsmodus in Cora Mobile](img/mobile-vacation.webp "Das Becken, die Reisedaten, dann die Checkliste für den Sitter.")
 
 ## Einrichten {#setting-it-up}
 

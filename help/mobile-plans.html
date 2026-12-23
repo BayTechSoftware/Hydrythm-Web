@@ -201,7 +201,7 @@
 <p><strong>Account &amp; Subscription</strong> shows your current plan and when it renews or ends. Below that are these controls.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Control</th><th>Does</th></tr></thead><tbody><tr><td data-th="Control"><strong>Redeem code</strong></td><td data-th="Does">Applies a promotional or partner code. Android only: iPhone doesn't show it</td></tr><tr><td data-th="Control"><strong>Manage Subscription</strong></td><td data-th="Does">Opens your store's subscription page. It shows when Cora knows where you bought the plan</td></tr><tr><td data-th="Control"><strong>Restore Purchases</strong></td><td data-th="Does">Brings back a purchase made on another device, or before you reinstalled</td></tr></tbody></table></div>
 <h2 id="seeing-what-you-have-used">Seeing what you have used</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Usage &amp;amp; Limits in Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Usage &amp;amp; Limits in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Each metered feature against its monthly allowance.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Usage &amp;amp; Limits in Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Usage &amp;amp; Limits in Cora Mobile" width="620" height="404" loading="lazy" decoding="async"></button><figcaption>Each metered feature against its monthly allowance.</figcaption></figure>
 <p><strong>Settings → Cora Assistant → Usage &amp; Limits</strong> shows each metered feature next to its monthly allowance, all on one screen. That's Assistant messages, ICP analyses and health reports.</p>
 <p>You can also see usage where you use each feature.</p>
 <ul><li>In <strong>Assistant</strong>, this month's messages are shown above the message box.</li><li>In <strong>Intelligence</strong>, this month's ICP analyses and health reports are shown under the buttons.</li></ul>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

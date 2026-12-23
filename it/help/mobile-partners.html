@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: Prima di collegare, con l&#x27;elenco di cosa può e non può fare un&#x27;azienda"><img src="/help/img/mobile-partners-consent.webp" alt="Prima di collegare, con l&#x27;elenco di cosa può e non può fare un&#x27;azienda" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Prima di collegare: cosa vedrà l'azienda e che non può controllare nulla.</figcaption></figure>
 <p>Il codice vale <strong>una sola volta</strong> e per 15 minuti. Se scade, appare barrato e <strong>Ottieni un nuovo codice</strong> ne crea un altro. Se chiudi il foglio prima che qualcuno lo usi, il codice smette di funzionare. Un nuovo codice sostituisce quello non usato per quella vasca. Cora limita anche quanti codici puoi creare in un'ora, quindi non crearne a raffica.</p>
 <p>Se la stessa azienda si ricollega alla vasca, il nuovo collegamento sostituisce il precedente.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: La scheda di un&#x27;azienda collegata in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="La scheda di un&#x27;azienda collegata in Cora Mobile" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>La scheda di un'azienda, con i suoi due interruttori e Scollega. Qui il nome dell'azienda è sfocato.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ingrandisci: La scheda di un&#x27;azienda collegata in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="La scheda di un&#x27;azienda collegata in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La scheda di un'azienda, con i suoi tre interruttori e Scollega. Qui il nome dell'azienda è sfocato.</figcaption></figure>
 <p>Ogni azienda collegata ha una scheda con il suo nome, la data del collegamento e l'ultimo utilizzo, oppure "Non ancora utilizzato". Tira giù l'elenco per aggiornarlo.</p>
 <h2 id="what-they-see">Cosa può vedere l'azienda</h2>
 <p>Una volta collegata, l'azienda può leggere questa vasca, e solo questa:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=943fee79fe').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

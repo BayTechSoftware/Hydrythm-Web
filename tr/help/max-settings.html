@@ -197,7 +197,7 @@
 <p>Ayar yalnızca bu ekran için geçerlidir ve hemen uygulanır.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te ses ve konuşma ayarları, Dokunma sesleri anahtarıyla"><img src="/help/img/max-sound-voice.webp" alt="Cora Max&#x27;te ses ve konuşma ayarları, Dokunma sesleri anahtarıyla" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Ses ve konuşma: Hoparlör, Uyarı sesi, Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü.</figcaption></figure>
 <p><strong>Hangi cihazların veri gönderdiğini görmek için:</strong> <strong>Ayarlar → Bu ekran → Durum</strong>'a gidin. Her akvaryumun bir kartı vardır. <strong>Cihazlar</strong> kaç cihazının veri gönderdiğini gösterir, <strong>Veri göndermeyenler</strong> ise susanların adını verir; böylece hangi cihazı kontrol edeceğinizi bilirsiniz. Apex olan bir akvaryumda, o Apex'i başka bir Cora Max okuyorsa <strong>Apex yoklaması</strong> <em>Bu akvaryumu başka bir cihaz yokluyor</em> der; <strong>Son yoklama</strong> ve <strong>Son bulut yazımı</strong> bu ekranda boş kalır.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Durum altında bir akvaryumun kartı"><img src="/help/img/max-status-card.webp" alt="Cora Max&#x27;te Durum altında bir akvaryumun kartı" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>Bir akvaryumun Durum kartı. Veri göndermeyenler altındaki adlar burada bulanıklaştırıldı.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Max&#x27;te Durum altında bir akvaryumun kartı"><img src="/help/img/max-status-card.webp" alt="Cora Max&#x27;te Durum altında bir akvaryumun kartı" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>Bir akvaryumun Durum kartı. Veri göndermeyenler altındaki adlar burada bulanıklaştırıldı.</figcaption></figure>
 <p><strong>Yardım ve Destek</strong> ayrıca bir QR kodu gösterir. Bu kılavuzu kendi dilinizde açmak için telefonunuzla tarayın.</p>
 <p>Ekran karardığında ilk dokunuşunuz yalnızca onu uyandırır. Hiçbir şeye basmaz.</p>
 <aside class="cal cal-note"><p class="cal-t">Dil tüm hesabınız için geçerlidir</p><p><strong>Dil</strong>'i değiştirdiğinizde hesabınızdaki her telefon ve her Cora Max onunla birlikte değişir. Yeni raporlar, uyarılar ve özetler yeni dilde gelir. Zaten elinizde olan raporlar ve uyarılar yazıldıkları dilde kalır ve yeniden çevrilmez.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

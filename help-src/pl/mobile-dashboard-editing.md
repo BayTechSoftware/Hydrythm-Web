@@ -14,7 +14,7 @@ Edytor panelu ustala, które widżety są na panelu akwarium i jak są ułożone
 
 Dotknij **Edytuj panel** obok nagłówka **Parametry**. Jeśli sekcja **Parametry** jest ukryta, przycisk jest na dole panelu. Edytor otwiera się jako **Edytuj panel**, z podpowiedzią **Przytrzymaj kafelek, aby go przenieść. Dotknij, aby skonfigurować.**
 
-![Ekran Edytuj panel w Cora Mobile](img/mobile-edit.webp "Kolumny na górze, a pod nimi każdy kafelek z nazwą i typem. Dotknij czerwonego krzyżyka, żeby go usunąć.")
+![Ekran Edytuj panel w Cora Mobile](img/mobile-edit.webp "Kolumny na górze, potem sekcje, a pod nimi każdy kafelek z nazwą i typem. Dotknij czerwonego krzyżyka, żeby go usunąć.")
 
 ## Liczba kolumn {#setting-the-column-count}
 

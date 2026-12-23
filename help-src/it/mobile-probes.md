@@ -9,7 +9,7 @@ group: Equipment
 
 Usa **Mappatura parametri** per dire a Cora con quale parametro appare ogni lettura e, quando due dispositivi riportano la stessa cosa, di quale fidarsi. Vai in **Impostazioni**, apri la vasca e tocca **Mappatura parametri**.
 
-![Le impostazioni della vasca in Cora Mobile, con Mappatura parametri e Partner collegati](img/mobile-tank-settings.webp "Impostazioni, poi la tua vasca: Mappatura parametri è la seconda riga.")
+![Le impostazioni della vasca in Cora Mobile, con Mappatura parametri e Partner collegati](img/mobile-tank-settings.webp "Impostazioni, poi la tua vasca: Mappatura parametri è sotto Letture e avvisi.")
 
 Si trova tra **Modifica vasca** e **Soglie di avviso**. **Modifica vasca**, nel menu della vasca sulla dashboard, non la contiene. La raggiungi anche dalla pagina del dispositivo Neptune Apex.
 

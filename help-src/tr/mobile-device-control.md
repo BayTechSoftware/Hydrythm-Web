@@ -10,7 +10,7 @@ twin: max-device-control
 
 Canlı durumunu görmek ve yaptığı şeyi değiştirmek için bir cihazın kendi sayfasını kullanın. Onu **Cihazlar** sekmesinde cihaza dokunarak ya da panodaki kutucuğuna dokunarak açın.
 
-![Cora Mobile'da bir ReefATO+ sayfası](img/mobile-device-detail.webp "Durum, bugünün ölçümleri ve su seviyesi, ardından sızıntı, dolumlar ve prob kalibrasyonu.")
+![Cora Mobile'da bir ReefATO+ sayfası](img/mobile-device-detail.webp "Durum, bugünün ölçümleri ve su seviyesi, ardından sızıntı, dolumlar ve pompa.")
 
 Her cihaz sayfası aynı şekilde düzenlenmiştir. Ad ve ayrıntılar en üstte, ardından bir sıra canlı ölçüm, cihazın bildirdiği her durum ve kontrolleri gelir. Sağ üstteki üç nokta menüsünde **Yeniden adlandır**, **Uyarılar**, **Ayarlar** ve **Cihazı kaldır** bulunur; yalnızca cihazın desteklediği seçenekler gösterilir. **Uyarılar**, [Sarf malzemeleri](/help/mobile-consumables) sayfasında anlatıldığı gibi o cihazın uyarı eşiklerini ayarlar. Ait olduğu akvaryum ve bağlantısı **Ayarlar** altındadır. Bir cihazı ilk başta nasıl ekleyeceğiniz [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 
@@ -41,7 +41,7 @@ Bir şey çalışırken panonun üst kısmında **Şu an çalışıyor** rozeti 
 
 ## Neptune Apex {#neptune-apex}
 
-![Cora Mobile'da durumunu, Trident ve DŌS modüllerini, Parametre Eşlemesi'ni ve hizmet ettiği akvaryumu gösteren bir Apex sayfası](img/mobile-apex.webp "Apex sayfası: Durum, Modüller, Parametre Eşlemesi ve Akvaryumlar.")
+![Cora Mobile'da durumunu, Trident modüllerini ve Parametre Eşlemesi'ni gösteren bir Apex sayfası](img/mobile-apex.webp "Apex sayfası: Durum, Modüller ve Parametre Eşlemesi.")
 
 Apex sayfası kontrolörün durumunu, ardından **Modüller** ve **Parametre Eşlemesi**'ni gösterir. Üç nokta menüsünde **Yeniden adlandır**, **Ayarlar** ve **Cihazı kaldır** bulunur.
 
@@ -61,7 +61,7 @@ Ayrıca kalan testler ve atık şişesi için bir uyarı kurabilirsiniz, böylec
 
 ## DŌS {#dos}
 
-![AquaBus'ta yanıt vermeyen bir DŌS'u, son kalan süresi, bugünkü dozu ve günlük planıyla, ardından Uyarılar satırıyla gösteren bir DŌS sayfası](img/mobile-dos.webp "AquaBus'tan düşmüş bir DŌS: sayfa son bilinen değerlerini, bir Dikkat gerekiyor kartını ve Uyarılar satırını gösterir.")
+![AquaBus'ta yanıt vermeyen bir DŌS'u, son kalan süresi, bugünkü dozu ve günlük planıyla gösteren bir DŌS sayfası](img/mobile-dos.webp "AquaBus'tan düşmüş bir DŌS: sayfa son bilinen değerlerini ve bir Dikkat gerekiyor kartını gösterir.")
 
 Bir DŌS QD tam olarak bir DŌS gibi çalışır ve buradaki her şey ikisi için de geçerlidir. Bir Cora Max Apex'inizi okuduğunda dozaj kafaları DŌS sayfasında görünür. Priz listesinde hiçbir zaman görünmezler.
 

@@ -14,7 +14,7 @@ L'editor della dashboard decide quali widget compaiono sulla dashboard di una va
 
 Tocca **Modifica dashboard**, accanto al titolo **Parametri**. Se hai nascosto **Parametri**, il pulsante è in fondo alla dashboard. L'editor si apre come **Modifica dashboard**, con il suggerimento **Tocca a lungo un riquadro per spostarlo. Tocca per configurarlo.**
 
-![La schermata Modifica dashboard in Cora Mobile](img/mobile-edit.webp "Le colonne in alto, poi ogni riquadro con il suo nome e tipo. Tocca una croce rossa per rimuoverlo.")
+![La schermata Modifica dashboard in Cora Mobile](img/mobile-edit.webp "Le colonne in alto, poi le sezioni, poi ogni riquadro con il suo nome e tipo. Tocca una croce rossa per rimuoverlo.")
 
 ## Impostare il numero di colonne {#setting-the-column-count}
 

@@ -30,7 +30,7 @@ Kod działa **tylko raz** i przez 15 minut. Jeśli wygaśnie, jest przekreślony
 
 Jeśli ta sama firma połączy się z akwarium ponownie, nowe połączenie zastępuje jej poprzednie.
 
-![Karta połączonej firmy w Cora Mobile](img/mobile-partners.webp "Karta firmy z jej dwoma przełącznikami i przyciskiem Odłącz. Nazwa firmy jest tu rozmyta.")
+![Karta połączonej firmy w Cora Mobile](img/mobile-partners.webp "Karta firmy z jej trzema przełącznikami i przyciskiem Odłącz. Nazwa firmy jest tu rozmyta.")
 
 Każda połączona firma ma kartę z nazwą, datą połączenia i ostatnim użyciem albo „Jeszcze nie używano”. Pociągnij listę w dół, żeby ją odświeżyć.
 

@@ -201,7 +201,7 @@
 <p><strong>Compte et abonnement</strong> affiche votre forfait actuel et sa date de renouvellement ou de fin. En dessous se trouvent ces commandes.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Commande</th><th>Rôle</th></tr></thead><tbody><tr><td data-th="Commande"><strong>Utiliser un code</strong></td><td data-th="Rôle">Applique un code promotionnel ou partenaire. Android uniquement : l’iPhone ne l’affiche pas</td></tr><tr><td data-th="Commande"><strong>Gérer l’abonnement</strong></td><td data-th="Rôle">Ouvre la page d’abonnement de votre boutique. Elle apparaît quand Cora sait où vous avez acheté le forfait</td></tr><tr><td data-th="Commande"><strong>Restaurer les achats</strong></td><td data-th="Rôle">Récupère un achat fait sur un autre appareil, ou avant une réinstallation</td></tr></tbody></table></div>
 <h2 id="voir-ce-que-vous-avez-utilise">Voir ce que vous avez utilisé</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Utilisation et limites dans Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Utilisation et limites dans Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Chaque fonction décomptée face à son quota mensuel.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Utilisation et limites dans Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Utilisation et limites dans Cora Mobile" width="620" height="404" loading="lazy" decoding="async"></button><figcaption>Chaque fonction décomptée face à son quota mensuel.</figcaption></figure>
 <p><strong>Paramètres → Cora Assistant → Utilisation et limites</strong> affiche chaque fonction décomptée à côté de son quota mensuel, sur un seul écran. Cela concerne les messages à l’Assistant, les analyses ICP et les rapports de santé.</p>
 <p>Vous voyez aussi la consommation là où vous utilisez chaque fonction.</p>
 <ul><li>Dans <strong>Assistant</strong>, les messages du mois sont affichés au-dessus de la zone de saisie.</li><li>Dans <strong>Intelligence</strong>, les analyses ICP et les rapports de santé du mois sont affichés sous les boutons.</li></ul>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

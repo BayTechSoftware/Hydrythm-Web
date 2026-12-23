@@ -9,7 +9,7 @@ group: Equipment
 
 W **Mapowaniu parametrów** mówisz Corze, jako jaki parametr ma się pokazywać każdy odczyt, a gdy dwa urządzenia zgłaszają to samo, któremu ufać. Przejdź do **Ustawień**, otwórz akwarium i dotknij **Mapowanie parametrów**.
 
-![Ustawienia akwarium w Cora Mobile, z Mapowaniem parametrów i Połączonymi partnerami](img/mobile-tank-settings.webp "Ustawienia, potem akwarium: Mapowanie parametrów to drugi wiersz.")
+![Ustawienia akwarium w Cora Mobile, z Mapowaniem parametrów i Połączonymi partnerami](img/mobile-tank-settings.webp "Ustawienia, potem akwarium: Mapowanie parametrów jest pod Odczyty i alerty.")
 
 Jest ono między **Edytuj akwarium** a **Progi alertów**. **Edytuj akwarium**, w menu akwarium na panelu, go nie ma. Trafisz tu też ze stron urządzeń Neptune Apex.
 

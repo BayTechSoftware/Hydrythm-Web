@@ -177,7 +177,7 @@
 <p>Der Dashboard-Editor legt fest, welche Widgets auf dem Dashboard eines Beckens erscheinen und wie sie angeordnet sind. Jedes Becken hat sein eigenes Layout, und es folgt deinem Konto auf jedes Handy, auf dem du dich anmeldest.</p>
 <h2 id="opening-the-editor">Den Editor öffnen</h2>
 <p>Tippe auf <strong>Dashboard bearbeiten</strong> neben der Überschrift <strong>Wasserwerte</strong>. Hast du <strong>Wasserwerte</strong> ausgeblendet, sitzt die Taste unten auf dem Dashboard. Der Editor öffnet sich als <strong>Dashboard bearbeiten</strong>, mit dem Hinweis <strong>Lange auf eine Kachel drücken, um sie zu verschieben. Tippen zum Konfigurieren.</strong></p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Der Bildschirm Dashboard bearbeiten in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="Der Bildschirm Dashboard bearbeiten in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Oben die Spalten, dann jede Kachel mit ihrem Namen und Typ. Tippe auf ein rotes Kreuz, um sie zu entfernen.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Der Bildschirm Dashboard bearbeiten in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="Der Bildschirm Dashboard bearbeiten in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Oben die Spalten, dann die Abschnitte, dann jede Kachel mit ihrem Namen und Typ. Tippe auf ein rotes Kreuz, um sie zu entfernen.</figcaption></figure>
 <h2 id="setting-the-column-count">Die Spaltenzahl festlegen</h2>
 <p>Wähl oben im Editor neben <strong>SPALTEN</strong> <strong>2</strong>, <strong>3</strong> oder <strong>4</strong>. Das Raster wächst nach unten, wenn du Widgets hinzufügst, und das Dashboard scrollt.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Spalten</th><th>Nimm sie, wenn</th></tr></thead><tbody><tr><td data-th="Spalten">2</td><td data-th="Nimm sie, wenn">Du wenige Wasserwerte beobachtest und große Kacheln willst</td></tr><tr><td data-th="Spalten">3</td><td data-th="Nimm sie, wenn">Der Standard. Passt für die meisten Becken</td></tr><tr><td data-th="Spalten">4</td><td data-th="Nimm sie, wenn">Du eine dichte Ansicht willst oder ein großes Handy hast</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -11,7 +11,7 @@ Usa questa pagina per dare a una pompa Jecod una **programmazione giornaliera**:
 
 Le luci e le pompe di altre marche tengono le loro programmazioni nelle loro pagine: ReefDose di Red Sea in [Controllare la tua attrezzatura](/help/mobile-device-control#red-sea).
 
-![La pagina di una pompa Jecod in Cora Mobile con Programmazione selezionata](img/mobile-schedules.webp "Programmazione selezionata in alto, la pausa per l'alimentazione, poi il grafico della giornata.")
+![La pagina di una pompa Jecod in Cora Mobile con la sua programmazione](img/mobile-schedules.webp "Modalità alimentazione e Modalità manuale, cosa fa la pompa in questo momento, poi la sua programmazione con il grafico della giornata.")
 
 ## Manuale o Programmazione {#same-all-day-or-schedule}
 

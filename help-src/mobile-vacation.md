@@ -11,7 +11,7 @@ Vacation mode helps someone else look after your tank while you're away. You pic
 
 Go to Settings → your tank → **Vacation mode**, under **Sharing**. If you have more than one tank, pick the tank at the top. Each tank has its own plan.
 
-![Vacation mode in Cora Mobile](img/mobile-vacation.webp "The tank, a reminder that alerts still come to you, the trip dates, then the sitter checklist.")
+![Vacation mode in Cora Mobile](img/mobile-vacation.webp "The tank, the trip dates, then the sitter checklist.")
 
 ## Setting it up {#setting-it-up}
 

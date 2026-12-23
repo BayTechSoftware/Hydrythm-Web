@@ -175,7 +175,7 @@
       <p class="twin">En Cora Max: <a href="/es/help/max-tour">La pantalla de inicio de Cora Max</a></p>
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#dashboard">Panel</a></li><li><a href="#devices">Dispositivos</a></li><li><a href="#assistant">Asistente</a></li><li><a href="#knowledge">Saber</a></li><li><a href="#intelligence">Inteligencia</a></li><li><a href="#settings">Ajustes</a></li><li><a href="#the-first-run-tour">El recorrido inicial</a></li><li><a href="#two-controls-outside-the-tabs">Controles fuera de las pestañas</a></li></ul></nav>
 <p>Cora Mobile tiene cinco pestañas en la parte de abajo: <strong>Panel</strong>, <strong>Dispositivos</strong>, <strong>Saber</strong>, <strong>Asistente</strong> e <strong>Inteligencia</strong>. Casi todo lo que haces pasa en una de ellas. <strong>Ajustes</strong> es el engranaje de arriba a la derecha de cada pestaña, junto a la campana.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: Las cinco pestañas de Cora Mobile"><img src="/help/img/mobile-tabs.webp" alt="Las cinco pestañas de Cora Mobile" width="1100" height="182" loading="lazy" decoding="async"></button><figcaption>Panel, Dispositivos, Saber, Asistente, Inteligencia.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: Las cinco pestañas de Cora Mobile"><img src="/help/img/mobile-tabs.webp" alt="Las cinco pestañas de Cora Mobile" width="1100" height="164" loading="lazy" decoding="async"></button><figcaption>Panel, Dispositivos, Saber, Asistente, Inteligencia.</figcaption></figure>
 <h2 id="dashboard">Panel</h2>
 <p>Es la pantalla principal de Cora Mobile. Muestra las lecturas en directo de un acuario.</p>
 <p>Si tienes más de un acuario, desliza a la izquierda o a la derecha para pasar de uno a otro. Los puntos de arriba te indican en cuál estás. Consulta <a href="/es/help/mobile-tanks">Gestionar tus acuarios</a>.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

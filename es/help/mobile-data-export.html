@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#exporting">Exportar</a></li><li><a href="#cerrar-sesion-o-eliminar-la-cuenta">Cerrar sesión o eliminar la cuenta</a></li><li><a href="#deleting-your-account">Eliminar tu cuenta</a></li><li><a href="#contributing-anonymised-data">Contribuir con datos anonimizados</a></li><li><a href="#que-guarda-cora">Qué guarda Cora</a></li></ul></nav>
 <p>Los registros de tu acuario son tuyos. Esta página explica cómo exportarlos y cómo eliminar tu cuenta si quieres.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Exportar mis datos y Eliminar cuenta en Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Exportar mis datos y Eliminar cuenta en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Exportar mis datos y Eliminar cuenta.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: Exportar mis datos y Eliminar cuenta en Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Exportar mis datos y Eliminar cuenta en Cora Mobile" width="620" height="438" loading="lazy" decoding="async"></button><figcaption>Exportar mis datos y Eliminar cuenta.</figcaption></figure>
 <h2 id="exporting">Exportar</h2>
 <ol><li>Abre <strong>Ajustes</strong> y baja hasta <strong>Privacidad y datos</strong>.</li><li>Toca <strong>Exportar mis datos</strong>.</li></ol>
 <p>Exportar es <strong>gratis en todos los planes</strong>, también en el gratuito.</p>
@@ -594,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

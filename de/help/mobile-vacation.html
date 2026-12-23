@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#setting-it-up">Einrichten</a></li><li><a href="#sharing">Mit deiner Vertretung teilen</a></li><li><a href="#while-away">Während du weg bist</a></li><li><a href="#coming-back">Wieder zu Hause</a></li></ul></nav>
 <p>Der Urlaubsmodus hilft jemand anderem, sich um dein Becken zu kümmern, während du weg bist. Du wählst die Daten und die Aufgaben, und Cora macht eine Webseite, die du deiner Urlaubsvertretung schickst.</p>
 <p>Geh zu Einstellungen → dein Becken → <strong>Urlaubsmodus</strong>, unter <strong>Freigabe</strong>. Hast du mehr als ein Becken, wähl oben das Becken. Jedes Becken hat seinen eigenen Plan.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Urlaubsmodus in Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Urlaubsmodus in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Das Becken, ein Hinweis, dass Warnungen weiter zu dir kommen, die Reisedaten, dann die Checkliste für den Sitter.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Urlaubsmodus in Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Urlaubsmodus in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Das Becken, die Reisedaten, dann die Checkliste für den Sitter.</figcaption></figure>
 <h2 id="setting-it-up">Einrichten</h2>
 <ol><li>Tippe unter <strong>Wann bist du weg?</strong> auf <strong>Wähle deine Reisedaten</strong>.</li><li>Stell die <strong>Checkliste für den Sitter</strong> zusammen. Wartungsaufgaben, die fällig werden, während du weg bist, werden dir angeboten, jeweils mit Angabe, wie oft sie nötig sind. Tippe auf einen Vorschlag, um ihn hinzuzufügen, etwa <strong>Das Becken füttern</strong>, <strong>Den ATO-Behälter überprüfen</strong>, <strong>Den Abschäumerbecher leeren</strong> oder <strong>Mich anrufen, falls etwas nicht stimmt</strong>. Um eine eigene Aufgabe hinzuzufügen, tipp sie unter <strong>Eigene Aufgabe hinzufügen …</strong> ein und tippe auf <strong>Aufgabe hinzufügen</strong>.</li><li>Schreib unter <strong>Notizen &amp; Kontakt</strong> die <strong>Notizen für den Sitter</strong> und unter <strong>Falls etwas nicht stimmt</strong>, wie man dich erreicht.</li><li>Tippe auf <strong>Urlaubsmodus starten</strong>.</li></ol>
 <p>Jede Aufgabe zeigt, wie oft sie zu erledigen ist, zum Beispiel <strong>Täglich</strong>, <strong>Alle 3 Tage</strong>, <strong>Einmal</strong> oder <strong>Immer</strong> (eine dauerhafte Anweisung). Cora ermittelt das aus der Wartungsaufgabe oder dem Vorschlag. Eine Aufgabe, die du selbst eintippst, hat kein Etikett, schreib die Häufigkeit also in den Text.</p>
@@ -584,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

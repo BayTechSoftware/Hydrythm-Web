@@ -14,7 +14,7 @@ Pano düzenleyici, bir akvaryumun panosunda hangi widget'ların görüneceğini 
 
 **Parametreler** başlığının yanındaki **Panoyu düzenle**'ye dokunun. **Parametreler**'i gizlediyseniz düğme panonun en altındadır. Düzenleyici **Panoyu Düzenle** başlığıyla ve **Taşımak için bir kutucuğa uzun basın. Yapılandırmak için dokunun.** ipucuyla açılır.
 
-![Cora Mobile'da Panoyu Düzenle ekranı](img/mobile-edit.webp "Üstte sütunlar, ardından adı ve türüyle her kutucuk. Kaldırmak için kırmızı çarpıya dokunun.")
+![Cora Mobile'da Panoyu Düzenle ekranı](img/mobile-edit.webp "Üstte sütunlar, sonra bölümler, ardından adı ve türüyle her kutucuk. Kaldırmak için kırmızı çarpıya dokunun.")
 
 ## Sütun sayısını ayarlama {#setting-the-column-count}
 

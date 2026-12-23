@@ -30,7 +30,7 @@ Kod **bir kez** ve 15 dakika boyunca geçerlidir. Süresi dolarsa üstü çizili
 
 Aynı şirket akvaryuma yeniden bağlanırsa yeni bağlantı eskisinin yerini alır.
 
-![Cora Mobile'da bağlı bir şirketin kartı](img/mobile-partners.webp "Bir şirketin kartı: iki anahtarı ve Bağlantıyı kes düğmesi. Şirketin adı burada bulanıklaştırılmıştır.")
+![Cora Mobile'da bağlı bir şirketin kartı](img/mobile-partners.webp "Bir şirketin kartı: üç anahtarı ve Bağlantıyı kes düğmesi. Şirketin adı burada bulanıklaştırılmıştır.")
 
 Bağlı her şirketin bir kartı vardır: adı, bağlandığı tarih ve son kullanımı ya da "Henüz kullanılmadı". Yenilemek için listeyi aşağı çekin.
 

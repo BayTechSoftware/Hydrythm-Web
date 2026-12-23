@@ -11,7 +11,7 @@ Tryb wakacyjny pomaga komuś innemu zająć się akwarium pod Twoją nieobecnoś
 
 Przejdź do Ustawienia → Twoje akwarium → **Tryb wakacyjny**, w części **Udostępnianie**. Jeśli masz więcej niż jedno akwarium, wybierz je na górze. Każde akwarium ma własny plan.
 
-![Tryb wakacyjny w Cora Mobile](img/mobile-vacation.webp "Akwarium, przypomnienie, że alerty nadal trafiają do Ciebie, daty wyjazdu, a pod nimi lista zadań dla opiekuna.")
+![Tryb wakacyjny w Cora Mobile](img/mobile-vacation.webp "Akwarium, daty wyjazdu, a pod nimi lista zadań dla opiekuna.")
 
 ## Przygotowanie planu {#setting-it-up}
 

@@ -201,7 +201,7 @@
 <p><strong>Hesap ve Abonelik</strong>, şu anki planınızı ve ne zaman yenileneceğini ya da biteceğini gösterir. Altında şu kontroller vardır.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Kontrol</th><th>Ne yapar</th></tr></thead><tbody><tr><td data-th="Kontrol"><strong>Kodu kullan</strong></td><td data-th="Ne yapar">Bir promosyon ya da iş ortağı kodunu uygular. Yalnızca Android: iPhone bunu göstermez</td></tr><tr><td data-th="Kontrol"><strong>Aboneliği Yönet</strong></td><td data-th="Ne yapar">Mağazanızın abonelik sayfasını açar. Cora planı nereden aldığınızı bildiğinde görünür</td></tr><tr><td data-th="Kontrol"><strong>Satın Alımları Geri Yükle</strong></td><td data-th="Ne yapar">Başka bir cihazda ya da yeniden yüklemeden önce yapılan bir satın alımı geri getirir</td></tr></tbody></table></div>
 <h2 id="ne-kadar-kullandiginizi-gorme">Ne kadar kullandığınızı görme</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Kullanım ve Sınırlar"><img src="/help/img/mobile-usage.webp" alt="Cora Mobile&#x27;da Kullanım ve Sınırlar" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Kullanımı sayılan her özellik, aylık hakkıyla birlikte.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Kullanım ve Sınırlar"><img src="/help/img/mobile-usage.webp" alt="Cora Mobile&#x27;da Kullanım ve Sınırlar" width="620" height="404" loading="lazy" decoding="async"></button><figcaption>Kullanımı sayılan her özellik, aylık hakkıyla birlikte.</figcaption></figure>
 <p><strong>Ayarlar → Cora Assistant → Kullanım ve Sınırlar</strong>, kullanımı sayılan her özelliği aylık hakkının yanında, hepsi tek bir ekranda gösterir. Bunlar asistan mesajları, ICP analizleri ve sağlık raporlarıdır.</p>
 <p>Kullanımı her özelliği kullandığınız yerde de görebilirsiniz.</p>
 <ul><li><strong>Asistan</strong>'da bu ayın mesajları mesaj kutusunun üstünde gösterilir.</li><li><strong>Zeka</strong>'da bu ayın ICP analizleri ve sağlık raporları düğmelerin altında gösterilir.</li></ul>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

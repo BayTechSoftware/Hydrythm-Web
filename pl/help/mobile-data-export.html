@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#exporting">Eksport</a></li><li><a href="#wylogowanie-a-usuniecie-konta">Wylogowanie a usunięcie konta</a></li><li><a href="#deleting-your-account">Usuwanie konta</a></li><li><a href="#contributing-anonymised-data">Udostępnianie zanonimizowanych danych</a></li><li><a href="#co-przechowuje-cora">Co przechowuje Cora</a></li></ul></nav>
 <p>Zapisy z Twojego akwarium należą do Ciebie. Ta strona pokazuje, jak je wyeksportować i jak usunąć konto, jeśli chcesz.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Eksportuj moje dane i Usuń konto w Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Eksportuj moje dane i Usuń konto w Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Eksportuj moje dane i Usuń konto.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Powiększ: Eksportuj moje dane i Usuń konto w Cora Mobile"><img src="/help/img/mobile-data.webp" alt="Eksportuj moje dane i Usuń konto w Cora Mobile" width="620" height="438" loading="lazy" decoding="async"></button><figcaption>Eksportuj moje dane i Usuń konto.</figcaption></figure>
 <h2 id="exporting">Eksport</h2>
 <ol><li>Otwórz <strong>Ustawienia</strong> i przewiń do <strong>Prywatność i dane</strong>.</li><li>Dotknij <strong>Eksportuj moje dane</strong>.</li></ol>
 <p>Eksport jest <strong>bezpłatny w każdym planie</strong>, także w darmowym.</p>
@@ -594,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=74cd44b8e5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

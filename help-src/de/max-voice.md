@@ -25,7 +25,7 @@ Oder tippe in der oberen Leiste auf das Symbol **Cora Assistant**. Cora hört so
 
 ## Einstellungen für Ton und Weckwort {#sound-and-wake-word-settings}
 
-![Die Schalter Warnton, Gesprochene Warnungen und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing](img/max-voice.webp "Warnton, Gesprochene Warnungen und Weckwort, darunter Reef Buddy.")
+![Die Schalter Gesprochene Warnungen, Tippgeräusche und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing](img/max-voice.webp "Gesprochene Warnungen, Tippgeräusche und Weckwort, darunter Reef Buddy.")
 
 Diese stehen unter **Einstellungen → Dieser Bildschirm → Ton und Sprache** und gelten nur für diesen Bildschirm.
 

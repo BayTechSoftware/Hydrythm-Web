@@ -9,7 +9,7 @@ group: Equipment
 
 Utilisez **Association des paramètres** pour dire à Cora sous quel paramètre s’affiche chaque mesure et, quand deux appareils mesurent la même chose, auquel faire confiance. Allez dans **Paramètres**, ouvrez l’aquarium et touchez **Association des paramètres**.
 
-![Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés](img/mobile-tank-settings.webp "Paramètres, puis votre aquarium : Association des paramètres est la deuxième ligne.")
+![Réglages de l’aquarium dans Cora Mobile, avec Association des paramètres et Partenaires connectés](img/mobile-tank-settings.webp "Paramètres, puis votre aquarium : Association des paramètres se trouve sous Mesures et alertes.")
 
 Elle se trouve entre **Modifier l’aquarium** et **Seuils d’alerte**. **Modifier l’aquarium**, dans le menu de l’aquarium sur le tableau de bord, ne la contient pas. Vous pouvez aussi y accéder depuis la page d’appareil Neptune Apex.
 

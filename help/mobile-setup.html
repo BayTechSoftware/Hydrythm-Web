@@ -211,7 +211,7 @@
 <p>You can skip this and come back later. A tank works fine without devices. You just log readings by hand.</p>
 <h2 id="log-your-first-readings">Log your first readings</h2>
 <p>Some parameters only come from a test kit. On the dashboard, tap <strong>Log test</strong>, under the tank name.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Log Parameters form in Cora Mobile"><img src="/help/img/mobile-logparams.webp" alt="The Log Parameters form in Cora Mobile" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Pick the date and time, then enter test-kit results under Core, Elements and Nutrients.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Log Parameters form in Cora Mobile"><img src="/help/img/mobile-logparams.webp" alt="The Log Parameters form in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Pick the date and time, then enter test-kit results under Core, Elements and Nutrients.</figcaption></figure>
 <p>Cora saves each reading with its source and time. That's how it can tell you when a probe and a test kit disagree.</p>
 <h3 id="the-first-test-card">The first-test card</h3>
 <p>A tank with no readings and no linked equipment shows a card under the four buttons on the dashboard. It says <strong>Log your first water test</strong>. One reading is enough for Reef Buddy, alerts and insights to start working. Tap the card and choose one of these.</p>
@@ -613,7 +613,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

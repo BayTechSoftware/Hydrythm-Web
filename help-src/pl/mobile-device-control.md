@@ -10,7 +10,7 @@ twin: max-device-control
 
 Na własnej stronie urządzenia zobaczysz jego stan na żywo i zmienisz to, co robi. Otworzysz ją z **Urządzenia** → dotknij urządzenia albo dotknij jego kafelka na panelu.
 
-![Strona ReefATO+ w Cora Mobile](img/mobile-device-detail.webp "Stan, dzisiejsze odczyty i poziom wody, a pod nimi wyciek, dolewki i kalibracja sondy.")
+![Strona ReefATO+ w Cora Mobile](img/mobile-device-detail.webp "Stan, dzisiejsze odczyty i poziom wody, a pod nimi wyciek, dolewki i pompa.")
 
 Każda strona urządzenia jest ułożona tak samo. Na górze są nazwa i szczegóły, potem rząd odczytów na żywo, stan, który zgłasza urządzenie, i jego elementy sterowania. Menu z trzema kropkami w prawym górnym rogu ma **Zmień nazwę**, **Alerty**, **Ustawienia** i **Usuń urządzenie**, pokazując tylko to, co urządzenie obsługuje. **Alerty** ustawiają progi alertów tego urządzenia, tak jak opisują [Materiały eksploatacyjne](/help/mobile-consumables). Akwarium, do którego należy, i jego połączenie są w **Ustawienia**. Jak w ogóle dodać urządzenie, opisuje [Podłączanie sprzętu](/help/mobile-connections).
 
@@ -41,7 +41,7 @@ Dopóki coś trwa, w nagłówku pulpitu widać plakietkę **Trwa teraz**: tryb k
 
 ## Neptune Apex {#neptune-apex}
 
-![Strona Apex w Cora Mobile z jego stanem, modułami Trident i DŌS, Mapowaniem parametrów i akwarium, które obsługuje](img/mobile-apex.webp "Strona Apex: Stan, Moduły, Mapowanie parametrów i Akwaria.")
+![Strona Apex w Cora Mobile z jego stanem, modułami Trident i Mapowaniem parametrów](img/mobile-apex.webp "Strona Apex: Stan, Moduły i Mapowanie parametrów.")
 
 Strona Apex pokazuje stan kontrolera, a potem **Moduły** i **Mapowanie parametrów**. Menu z trzema kropkami ma **Zmień nazwę**, **Ustawienia** i **Usuń urządzenie**.
 
@@ -61,7 +61,7 @@ Możesz też ustawić alert dla pozostałych testów i dla butelki odpadów, że
 
 ## DŌS {#dos}
 
-![Strona DŌS z informacją, że DŌS nie odpowiada na AquaBus, z ostatnim zapasem, dzisiejszą dawką i planem dziennym, a pod nimi wiersz Alerty](img/mobile-dos.webp "DŌS poza AquaBus: strona pokazuje ostatnie znane wartości, kartę Wymaga uwagi i wiersz Alerty.")
+![Strona DŌS z informacją, że DŌS nie odpowiada na AquaBus, z ostatnim zapasem, dzisiejszą dawką i planem dziennym](img/mobile-dos.webp "DŌS poza AquaBus: strona pokazuje ostatnie znane wartości i kartę Wymaga uwagi.")
 
 DŌS QD działa dokładnie tak jak DŌS i wszystko tutaj dotyczy obu. Gdy Cora Max odczytuje Twój Apex, głowice dozujące pojawiają się na stronie DŌS. Nigdy nie pojawiają się na liście gniazd.
 

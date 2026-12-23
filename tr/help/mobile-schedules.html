@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#same-all-day-or-schedule">Manuel ya da Zamanlama</a></li><li><a href="#zamanlama-duzenleyici">Zamanlama düzenleyici</a></li><li><a href="#copying-a-program-between-pumps">Programı pompalar arasında kopyalama</a></li><li><a href="#zamanlamayi-saklama-ve-paylasma">Zamanlamayı saklama ve paylaşma</a></li><li><a href="#pompanin-agindan-uzaktayken">Pompanın ağından uzaktayken</a></li><li><a href="#program-uygulama">Program uygulama</a></li><li><a href="#uygulandigini-kontrol-etme">Uygulandığını kontrol etme</a></li></ul></nav>
 <p>Bir Jecod™ pompasına <strong>günlük zamanlama</strong> vermek için bu sayfayı kullanın: her birinin kendi yoğunluğu olan ve her gün tekrarlanan bir dizi periyot. <strong>Cihazlar</strong> sekmesinden pompaya dokunarak açın.</p>
 <p>Diğer markaların ışıkları ve pompaları zamanlamalarını kendi sayfalarında tutar: Red Sea™'nin ReefDose'u <a href="/tr/help/mobile-device-control#red-sea">Ekipmanınızı kontrol etme</a> sayfasında.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Zamanlama seçili bir Jecod pompası sayfası"><img src="/help/img/mobile-schedules.webp" alt="Cora Mobile&#x27;da Zamanlama seçili bir Jecod pompası sayfası" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Üstte Zamanlama seçili, ardından besleme duraklatması ve gün grafiği.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da zamanlamasıyla bir Jecod pompası sayfası"><img src="/help/img/mobile-schedules.webp" alt="Cora Mobile&#x27;da zamanlamasıyla bir Jecod pompası sayfası" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Besleme Modu ve Manuel Mod, pompanın şu anda ne yaptığı, ardından gün grafiğiyle zamanlaması.</figcaption></figure>
 <h2 id="same-all-day-or-schedule">Manuel ya da Zamanlama</h2>
 <p>Bir pompa iki moddan birinde çalışır. Birini sayfasındaki anahtarla seçin. Çalışan <em>· çalışıyor</em> ile işaretlenir ve sayfa onda açılır.</p>
 <ul><li><strong>Manuel</strong>, bütün gün tek bir yoğunlukta çalışır.</li><li><strong>Zamanlama</strong>, periyotlardan oluşan bir günlük zamanlamayı izler.</li></ul>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

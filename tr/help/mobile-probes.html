@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#mapping">Tek bir cihaz listesi</a></li><li><a href="#shows-as">Bir ölçümün neyi göstereceğini seçme</a></li><li><a href="#tests-and-lab-results">Testler ve laboratuvar sonuçları</a></li><li><a href="#multiple-probes">Bir parametre için birden fazla prob</a></li><li><a href="#recording-probe-care">Prob bakımını kaydetme</a></li></ul></nav>
 <p>Her ölçümün hangi parametre olarak görüneceğini ve iki cihaz aynı şeyi bildirdiğinde hangisine güveneceğini Cora'ya söylemek için <strong>Parametre Eşlemesi</strong>'ni kullanın. <strong>Ayarlar</strong>'a gidin, akvaryumu açın ve <strong>Parametre Eşlemesi</strong>'ne dokunun.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla"><img src="/help/img/mobile-tank-settings.webp" alt="Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi ikinci satırdır.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla"><img src="/help/img/mobile-tank-settings.webp" alt="Cora Mobile&#x27;da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi, Ölçümler ve uyarılar altındadır.</figcaption></figure>
 <p><strong>Akvaryumu düzenle</strong> ile <strong>Uyarı eşikleri</strong> arasında yer alır. Panodaki akvaryum menüsünde bulunan <strong>Akvaryumu düzenle</strong> içinde bu seçenek yoktur. Ona Neptune™ Apex cihaz sayfalarından da ulaşabilirsiniz.</p>
 <p>Ekran tek bir cihaz listesidir ve üstünde bir arama alanı (<strong>Parametre ara</strong>) vardır. Arama parametre adlarına, ölçüm adlarına, cihazlara ve markalara bakar. Aynı arama alanı her parametre seçicisinde bulunur.</p>
 <h2 id="mapping">Tek bir cihaz listesi</h2>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

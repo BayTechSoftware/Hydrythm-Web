@@ -197,7 +197,7 @@
 <p>Solo afecta a esta pantalla y se aplica al momento.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: Ajustes de sonido y voz en Cora Max, con el interruptor Sonidos al tocar"><img src="/help/img/max-sound-voice.webp" alt="Ajustes de sonido y voz en Cora Max, con el interruptor Sonidos al tocar" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Sonido y voz: Altavoz, Sonido de alerta, Alertas habladas, Sonidos al tocar y Palabra de activación.</figcaption></figure>
 <p><strong>Para ver qué dispositivos informan:</strong> ve a <strong>Ajustes → Esta pantalla → Estado</strong>. Cada acuario tiene una tarjeta. <strong>Dispositivos</strong> muestra cuántos de sus dispositivos informan y <strong>No informan</strong> nombra los que han dejado de hacerlo, para que sepas cuál revisar. En un acuario con un Apex, <strong>Sondeo del Apex</strong> dice <em>Otro dispositivo está sondeando este acuario</em> cuando otro Cora Max lee ese Apex; <strong>Último sondeo</strong> y <strong>Última escritura en la nube</strong> quedan entonces vacíos en esta pantalla.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: La tarjeta de un acuario en Estado en Cora Max"><img src="/help/img/max-status-card.webp" alt="La tarjeta de un acuario en Estado en Cora Max" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>La tarjeta Estado de un acuario. Los nombres bajo No informan están difuminados aquí.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: La tarjeta de un acuario en Estado en Cora Max"><img src="/help/img/max-status-card.webp" alt="La tarjeta de un acuario en Estado en Cora Max" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>La tarjeta Estado de un acuario. Los nombres bajo No informan están difuminados aquí.</figcaption></figure>
 <p><strong>Ayuda y soporte</strong> también muestra un código QR. Escanéalo con tu teléfono para abrir esta guía en tu idioma.</p>
 <p>Cuando la pantalla se ha atenuado, tu primer toque solo la despierta. No pulsa nada.</p>
 <aside class="cal cal-note"><p class="cal-t">El idioma se aplica a toda tu cuenta</p><p>Cuando cambias el <strong>Idioma</strong>, todos los teléfonos y todos los Cora Max de tu cuenta cambian con él. Los informes, las alertas y los resúmenes nuevos llegan en el idioma nuevo. Los informes y las alertas que ya tienes se quedan en el idioma en que se escribieron y no se vuelven a traducir.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

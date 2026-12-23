@@ -30,7 +30,7 @@ Le code ne fonctionne qu’**une fois**, pendant 15 minutes. S’il expire, il e
 
 Si la même société se reconnecte à l’aquarium, la nouvelle connexion remplace la précédente.
 
-![La carte d’une société connectée dans Cora Mobile](img/mobile-partners.webp "La carte d’une société, avec ses deux interrupteurs et Déconnecter. Le nom de la société est flouté ici.")
+![La carte d’une société connectée dans Cora Mobile](img/mobile-partners.webp "La carte d’une société, avec ses trois interrupteurs et Déconnecter. Le nom de la société est flouté ici.")
 
 Chaque société connectée a une carte avec son nom, la date de connexion et son dernier accès, ou « Pas encore utilisé ». Tirez la liste vers le bas pour l’actualiser.
 

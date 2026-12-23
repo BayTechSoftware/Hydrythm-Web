@@ -25,7 +25,7 @@ Or tap the **Cora Assistant** icon in the top bar. Cora starts listening right a
 
 ## Sound and wake word settings {#sound-and-wake-word-settings}
 
-![Alert sound, Spoken alerts and Wake word switches on Cora Max, with the Reef Buddy briefing switch below](img/max-voice.webp "Alert sound, Spoken alerts and Wake word, with Reef Buddy below them.")
+![Spoken alerts, Tap sounds and Wake word switches on Cora Max, with the Reef Buddy briefing switch below](img/max-voice.webp "Spoken alerts, Tap sounds and Wake word, with Reef Buddy below them.")
 
 These are in **Settings → This screen → Sound and voice**, and apply to this screen only.
 

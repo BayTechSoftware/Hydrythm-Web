@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#same-all-day-or-schedule">Manuel, ou Programme</a></li><li><a href="#lediteur-de-programme">L’éditeur de programme</a></li><li><a href="#copying-a-program-between-pumps">Copier un programme d’une pompe à l’autre</a></li><li><a href="#garder-et-partager-un-programme">Garder et partager un programme</a></li><li><a href="#loin-du-reseau-de-la-pompe">Loin du réseau de la pompe</a></li><li><a href="#appliquer-un-programme">Appliquer un programme</a></li><li><a href="#verifier-que-cest-passe">Vérifier que c’est passé</a></li></ul></nav>
 <p>Cette page explique comment donner à une pompe Jecod™ un <strong>programme journalier</strong> : un ensemble de périodes, chacune avec sa propre intensité, qui se répète tous les jours. Ouvrez-le depuis <strong>Appareils</strong> → touchez la pompe.</p>
 <p>Les lampes et pompes d’autres marques gardent leurs programmes sur leurs propres pages : les ReefDose de Red Sea™ dans <a href="/fr/help/mobile-device-control#red-sea">Contrôler votre équipement</a>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La page d’une pompe Jecod dans Cora Mobile avec Programme choisi"><img src="/help/img/mobile-schedules.webp" alt="La page d’une pompe Jecod dans Cora Mobile avec Programme choisi" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Programme choisi en haut, la pause nourrissage, puis le graphique de la journée.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : La page d’une pompe Jecod dans Cora Mobile avec son programme"><img src="/help/img/mobile-schedules.webp" alt="La page d’une pompe Jecod dans Cora Mobile avec son programme" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Mode nourrissage et Mode manuel, ce que fait la pompe en ce moment, puis son programme avec le graphique de la journée.</figcaption></figure>
 <h2 id="same-all-day-or-schedule">Manuel, ou Programme</h2>
 <p>Une pompe fonctionne dans l’un de ces deux modes. Choisissez-en un avec le sélecteur de sa page. Celui qui fonctionne est marqué <em>· en cours</em>, et la page s’ouvre dessus.</p>
 <ul><li><strong>Manuel</strong> tourne à une seule intensité en continu.</li><li><strong>Programme</strong> suit un programme journalier fait de périodes.</li></ul>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

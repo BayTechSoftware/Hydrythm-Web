@@ -197,7 +197,7 @@
 <p>Das gilt nur für diesen Bildschirm und wirkt sofort.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Ton- und Spracheinstellungen auf Cora Max mit dem Schalter Tippgeräusche"><img src="/help/img/max-sound-voice.webp" alt="Ton- und Spracheinstellungen auf Cora Max mit dem Schalter Tippgeräusche" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Ton und Sprache: Lautsprecher, Warnton, Gesprochene Warnungen, Tippgeräusche und Weckwort.</figcaption></figure>
 <p><strong>So siehst du, welche Geräte sich melden:</strong> Geh zu <strong>Einstellungen → Dieser Bildschirm → Status</strong>. Jedes Becken hat eine Karte. <strong>Geräte</strong> zeigt, wie viele seiner Geräte sich melden, und <strong>Melden sich nicht</strong> nennt die verstummten, damit du weißt, welches Gerät du prüfen musst. Bei einem Becken mit Apex steht unter <strong>Apex-Abfrage</strong> <em>Ein anderes Gerät fragt dieses Becken ab</em>, wenn ein anderer Cora Max diesen Apex abfragt; <strong>Letzte Abfrage</strong> und <strong>Letzter Cloud-Schreibvorgang</strong> bleiben dann auf diesem Bildschirm leer.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Karte eines Beckens unter Status auf Cora Max"><img src="/help/img/max-status-card.webp" alt="Die Karte eines Beckens unter Status auf Cora Max" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>Die Status-Karte eines Beckens. Die Namen unter Melden sich nicht sind hier unscharf gemacht.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Karte eines Beckens unter Status auf Cora Max"><img src="/help/img/max-status-card.webp" alt="Die Karte eines Beckens unter Status auf Cora Max" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>Die Status-Karte eines Beckens. Die Namen unter Melden sich nicht sind hier unscharf gemacht.</figcaption></figure>
 <p><strong>Hilfe &amp; Support</strong> zeigt außerdem einen QR-Code. Scanne ihn mit deinem Telefon, um diese Anleitung in deiner Sprache zu öffnen.</p>
 <p>Hat sich der Bildschirm gedimmt, weckt ihn dein erstes Tippen nur. Es drückt nichts.</p>
 <aside class="cal cal-note"><p class="cal-t">Die Sprache gilt für dein ganzes Konto</p><p>Wenn du die <strong>Sprache</strong> änderst, wechseln jedes Handy und jedes Cora Max in deinem Konto mit. Neue Berichte, Alarme und Briefings kommen in der neuen Sprache. Berichte und Warnungen, die du schon hast, bleiben in der Sprache, in der sie geschrieben wurden, und werden nicht neu übersetzt.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

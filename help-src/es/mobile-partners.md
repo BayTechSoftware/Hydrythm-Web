@@ -30,7 +30,7 @@ El código funciona **una sola vez** y durante 15 minutos. Si caduca, aparece ta
 
 Si la misma empresa vuelve a conectarse al acuario, la nueva conexión sustituye a la anterior.
 
-![La tarjeta de una empresa conectada en Cora Mobile](img/mobile-partners.webp "La tarjeta de una empresa, con sus dos interruptores y Desconectar. Aquí el nombre de la empresa está difuminado.")
+![La tarjeta de una empresa conectada en Cora Mobile](img/mobile-partners.webp "La tarjeta de una empresa, con sus tres interruptores y Desconectar. Aquí el nombre de la empresa está difuminado.")
 
 Cada empresa conectada tiene una tarjeta con su nombre, la fecha de conexión y su último uso, o «Aún no se ha usado». Desliza la lista hacia abajo para actualizarla.
 

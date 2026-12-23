@@ -25,7 +25,7 @@ Ya da üst çubuktaki **Cora Assistant** simgesine dokunun. Cora hemen dinlemeye
 
 ## Ses ve uyandırma sözcüğü ayarları {#sound-and-wake-word-settings}
 
-![Cora Max'te Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı](img/max-voice.webp "Uyarı sesi, Sesli uyarılar ve Uyandırma sözcüğü, altlarında Reef Buddy.")
+![Cora Max'te Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü anahtarları, altında Reef Buddy özeti anahtarı](img/max-voice.webp "Sesli uyarılar, Dokunma sesleri ve Uyandırma sözcüğü, altlarında Reef Buddy.")
 
 Bunlar **Ayarlar → Bu ekran → Ses ve konuşma** içindedir ve yalnızca bu ekran için geçerlidir.
 

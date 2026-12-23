@@ -177,7 +177,7 @@
 <p>A widget shows you a number. Tap it to see the story behind that number.</p>
 <p>There are two ways in. Tap a widget on the dashboard, or tap <strong>History</strong> under <strong>More for this tank → Records</strong> and choose a parameter. <strong>History</strong> lists every parameter that has data, even one with no widget on the dashboard.</p>
 <h2 id="what-you-get">What you get</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Looking into a parameter"><img src="/help/img/mobile-metric-detail.webp" alt="Looking into a parameter" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The dropdowns along the top, then the chart with your alert band shaded.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Looking into a parameter"><img src="/help/img/mobile-metric-detail.webp" alt="Looking into a parameter" width="620" height="1149" loading="lazy" decoding="async"></button><figcaption>The dropdowns along the top, then the chart with your alert band shaded.</figcaption></figure>
 <ul><li>A history chart. The row above it sets what it shows. <strong>Parameter</strong> switches to any other parameter that has data, and keeps your timeframe. <strong>Timeframe</strong> goes from 1h through 6h, 12h, 24h, 3d, 7d, 15d, 30d, 90d, 180d and 360d to All. <strong>Source</strong> starts on <strong>All sources</strong> and lists the sources that report this parameter on this tank, such as <em>Apex</em>, <em>Cora</em>, <em>Red Sea™</em> or <em>Manual</em>. Pick one to see only its readings.</li><li><strong>Compare</strong>, at the end of the same row, draws a second parameter on the chart, like alkalinity with calcium or pH with temperature. The button then reads <strong>vs</strong> and the other parameter's name. Tap it again to take the second line off.</li><li>A row with <strong>Latest</strong>, <strong>Min</strong>, <strong>Avg</strong> and <strong>Max</strong> for the time window on screen.</li><li>Icons in the top bar: <strong>Readings</strong> opens the raw readings list, and <strong>Record probe care</strong> logs a calibration or cleaning. For alkalinity, calcium and magnesium there's also the dose calculator, which uses the tank volume from your <a href="/help/mobile-tank-profile">tank profile</a> and the strengths from <a href="/help/mobile-dosing">Dosing</a>.</li></ul>
 <p>The screen always opens on 24h and <strong>All sources</strong>. It doesn't remember what you picked last time.</p>
 <p>Specific gravity always shows three or four decimals, so 1.022 doesn't turn into 1.02. That's the same in Cora Mobile and Cora Max, on the dashboard, in the chart and in the readings list.</p>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

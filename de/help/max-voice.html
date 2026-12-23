@@ -182,7 +182,7 @@
 <p>Oder tippe in der oberen Leiste auf das Symbol <strong>Cora Assistant</strong>. Cora hört sofort zu und antwortet laut. Es gibt keinen Bestätigungsschritt. Hast du aus Versehen getippt, tippe auf <strong>Abbrechen</strong>. Es geht nichts verloren.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Cora Assistant hört auf Cora Max zu, mit einer Taste Abbrechen, über dem gedimmten Dashboard"><img src="/help/img/max-voice-session.webp" alt="Cora Assistant hört auf Cora Max zu, mit einer Taste Abbrechen, über dem gedimmten Dashboard" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Cora Assistant hört zu, darunter Abbrechen.</figcaption></figure>
 <h2 id="sound-and-wake-word-settings">Einstellungen für Ton und Weckwort</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Schalter Warnton, Gesprochene Warnungen und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing"><img src="/help/img/max-voice.webp" alt="Die Schalter Warnton, Gesprochene Warnungen und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Warnton, Gesprochene Warnungen und Weckwort, darunter Reef Buddy.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Vergrößern: Die Schalter Gesprochene Warnungen, Tippgeräusche und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing"><img src="/help/img/max-voice.webp" alt="Die Schalter Gesprochene Warnungen, Tippgeräusche und Weckwort auf Cora Max, darunter der Schalter für das Reef Buddy-Briefing" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Gesprochene Warnungen, Tippgeräusche und Weckwort, darunter Reef Buddy.</figcaption></figure>
 <p>Diese stehen unter <strong>Einstellungen → Dieser Bildschirm → Ton und Sprache</strong> und gelten nur für diesen Bildschirm.</p>
 <ul><li><strong>Weckwort</strong> schaltet das Zuhören im Hintergrund ein oder aus. Ist es aus, funktioniert ein Tippen auf das Symbol <strong>Cora Assistant</strong> trotzdem. Nutze das, wenn der Bildschirm nicht ständig zuhören soll.</li><li><strong>Lautsprecher</strong> wählt, wo der Ton herauskommt: <strong>Intern</strong>, <strong>3.5 mm</strong> oder <strong>BT</strong> (Bluetooth). Für Sprache ist der interne Lautsprecher der schwächste der drei. <strong>BT</strong> öffnet <strong>Bluetooth-Lautsprecher koppeln</strong>, wo du deinen Lautsprecher in den Kopplungsmodus versetzt und ihn aus der Liste wählst.</li></ul>
 <h2 id="welches-gerat-auf-hey-cora-antwortet">Welches Gerät auf "Hey Cora" antwortet</h2>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#same-all-day-or-schedule">Manual, u Horario</a></li><li><a href="#el-editor-de-horarios">El editor de horarios</a></li><li><a href="#copying-a-program-between-pumps">Copiar un programa a otras bombas</a></li><li><a href="#guardar-y-compartir-un-horario">Guardar y compartir un horario</a></li><li><a href="#lejos-de-la-red-de-la-bomba">Lejos de la red de la bomba</a></li><li><a href="#aplicar-un-programa">Aplicar un programa</a></li><li><a href="#comprobar-que-se-ha-aplicado">Comprobar que se ha aplicado</a></li></ul></nav>
 <p>Usa esta página para darle a una bomba Jecod™ un <strong>programa diario</strong>: un conjunto de periodos, cada uno con su intensidad, que se repite todos los días. Ábrela desde <strong>Dispositivos</strong> → toca la bomba.</p>
 <p>Las luces y bombas de otras marcas tienen sus horarios en sus propias páginas: ReefDose de Red Sea™ en <a href="/es/help/mobile-device-control#red-sea">Controlar tus equipos</a>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La página de una bomba Jecod en Cora Mobile con Horario elegido"><img src="/help/img/mobile-schedules.webp" alt="La página de una bomba Jecod en Cora Mobile con Horario elegido" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Horario elegido arriba, la pausa de alimentación y después el gráfico del día.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La página de una bomba Jecod en Cora Mobile con su horario"><img src="/help/img/mobile-schedules.webp" alt="La página de una bomba Jecod en Cora Mobile con su horario" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Modo alimentación y Modo manual, lo que hace la bomba ahora mismo y después su horario con el gráfico del día.</figcaption></figure>
 <h2 id="same-all-day-or-schedule">Manual, u Horario</h2>
 <p>Una bomba funciona en uno de dos modos. Elige uno con el selector de su página. El que está en marcha lleva <em>· en marcha</em>, y la página se abre en él:</p>
 <ul><li><strong>Manual</strong>, con una sola intensidad constante</li><li><strong>Horario</strong>, con un horario diario dividido en periodos</li></ul>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

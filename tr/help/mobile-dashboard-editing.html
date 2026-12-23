@@ -177,7 +177,7 @@
 <p>Pano düzenleyici, bir akvaryumun panosunda hangi widget'ların görüneceğini ve nasıl yerleşeceğini belirler. Her akvaryumun kendi düzeni vardır ve bu düzen, giriş yaptığınız her telefona hesabınızla birlikte gelir.</p>
 <h2 id="opening-the-editor">Düzenleyiciyi açma</h2>
 <p><strong>Parametreler</strong> başlığının yanındaki <strong>Panoyu düzenle</strong>'ye dokunun. <strong>Parametreler</strong>'i gizlediyseniz düğme panonun en altındadır. Düzenleyici <strong>Panoyu Düzenle</strong> başlığıyla ve <strong>Taşımak için bir kutucuğa uzun basın. Yapılandırmak için dokunun.</strong> ipucuyla açılır.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Panoyu Düzenle ekranı"><img src="/help/img/mobile-edit.webp" alt="Cora Mobile&#x27;da Panoyu Düzenle ekranı" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Üstte sütunlar, ardından adı ve türüyle her kutucuk. Kaldırmak için kırmızı çarpıya dokunun.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Panoyu Düzenle ekranı"><img src="/help/img/mobile-edit.webp" alt="Cora Mobile&#x27;da Panoyu Düzenle ekranı" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Üstte sütunlar, sonra bölümler, ardından adı ve türüyle her kutucuk. Kaldırmak için kırmızı çarpıya dokunun.</figcaption></figure>
 <h2 id="setting-the-column-count">Sütun sayısını ayarlama</h2>
 <p>Düzenleyicinin üstünde <strong>SÜTUNLAR</strong>'ın yanından <strong>2</strong>, <strong>3</strong> ya da <strong>4</strong>'ü seçin. Widget ekledikçe ızgara aşağı doğru uzar ve pano kaydırılır.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Sütun</th><th>Ne zaman kullanılır</th></tr></thead><tbody><tr><td data-th="Sütun">2</td><td data-th="Ne zaman kullanılır">Az sayıda parametre izliyorsanız ve büyük kutucuklar istiyorsanız</td></tr><tr><td data-th="Sütun">3</td><td data-th="Ne zaman kullanılır">Varsayılan. Çoğu akvaryum için uygun</td></tr><tr><td data-th="Sütun">4</td><td data-th="Ne zaman kullanılır">Sık bir görünüm istiyorsanız ya da telefonunuz büyükse</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

@@ -201,7 +201,7 @@
 <p><strong>Cuenta y suscripción</strong> muestra tu plan actual y cuándo se renueva o termina. Debajo están estos controles.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Control</th><th>Qué hace</th></tr></thead><tbody><tr><td data-th="Control"><strong>Canjear código</strong></td><td data-th="Qué hace">Aplica un código promocional o de un socio. Solo en Android: en iPhone no aparece</td></tr><tr><td data-th="Control"><strong>Gestionar suscripción</strong></td><td data-th="Qué hace">Abre la página de suscripciones de tu tienda. Aparece cuando Cora sabe dónde compraste el plan</td></tr><tr><td data-th="Control"><strong>Restaurar compras</strong></td><td data-th="Qué hace">Recupera una compra hecha en otro dispositivo, o antes de reinstalar</td></tr></tbody></table></div>
 <h2 id="ver-cuanto-has-usado">Ver cuánto has usado</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Uso y límites en Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Uso y límites en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Cada función con límite, comparada con su cuota mensual.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ampliar: Uso y límites en Cora Mobile"><img src="/help/img/mobile-usage.webp" alt="Uso y límites en Cora Mobile" width="620" height="404" loading="lazy" decoding="async"></button><figcaption>Cada función con límite, comparada con su cuota mensual.</figcaption></figure>
 <p><strong>Ajustes → Cora Assistant → Uso y límites</strong> muestra cada función con límite junto a su cuota mensual, todo en una pantalla. Son los mensajes al Asistente, los análisis de ICP y los informes de salud.</p>
 <p>También ves el uso allí donde usas cada función.</p>
 <ul><li>En <strong>Asistente</strong>, los mensajes de este mes aparecen encima del cuadro de mensaje.</li><li>En <strong>Inteligencia</strong>, los análisis de ICP y los informes de salud de este mes aparecen debajo de los botones.</li></ul>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

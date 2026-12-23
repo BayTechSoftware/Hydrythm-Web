@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#the-product-library">Ürün kütüphanesi</a></li><li><a href="#adding-your-own">Kendi ürününüzü ekleme</a></li><li><a href="#the-dose-calculator">Dozaj hesaplayıcı</a></li><li><a href="#consumption">Tüketim</a></li><li><a href="#dosing-equipment">Dozaj ekipmanı</a></li></ul></nav>
 <p>Cora dozaj hesabını ancak ürünlerinizin ne kadar güçlü olduğunu biliyorsa yapabilir. Bu sayfa ürün listesini ve onu kullanan dozaj hesaplayıcısını anlatır.</p>
 <p><strong>Bilgi</strong> sekmesine, ardından <strong>Takviye Kütüphanesi</strong>'ne gidin.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Takviye Kütüphanesi"><img src="/help/img/mobile-dosing.webp" alt="Takviye Kütüphanesi" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Ürünler, Cora'nın dozaj ve tüketim hesaplarında kullandığı yoğunluğu taşır.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Takviye Kütüphanesi"><img src="/help/img/mobile-dosing.webp" alt="Takviye Kütüphanesi" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Ürünler, Cora'nın dozaj ve tüketim hesaplarında kullandığı yoğunluğu taşır.</figcaption></figure>
 <h2 id="the-product-library">Ürün kütüphanesi</h2>
 <p><strong>Takviye Kütüphanesi</strong> yaygın ürünleri <strong>Alkalinite (dKH)</strong>, <strong>Kalsiyum (ppm)</strong> ve <strong>Magnezyum (ppm)</strong> başlıkları altında gruplanmış olarak zaten listeler. Kendi ürününüzü bulun ve yoğunluğunu kontrol etmek için dokunun.</p>
 <p>Her yoğunluk, 1 ml'nin (kuru üründe 1 g'ın) belli bir su hacminde parametreyi ne kadar yükselttiğidir. "5 ml"yi "akvaryumunuzda +0,2 dKH"ye çeviren sayı budur. Üstten <strong>100 L başına</strong> ile <strong>100 gal başına</strong> arasında geçiş yapın.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

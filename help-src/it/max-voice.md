@@ -25,7 +25,7 @@ Oppure tocca l'icona di **Cora Assistant** nella barra in alto. Cora comincia su
 
 ## Impostazioni di suono e parola di attivazione {#sound-and-wake-word-settings}
 
-![Gli interruttori Suono degli avvisi, Avvisi parlati e Parola di attivazione su Cora Max, con l'interruttore del briefing di Reef Buddy sotto](img/max-voice.webp "Suono degli avvisi, Avvisi parlati e Parola di attivazione, con Reef Buddy sotto.")
+![Gli interruttori Avvisi parlati, Suoni al tocco e Parola di attivazione su Cora Max, con l'interruttore del briefing di Reef Buddy sotto](img/max-voice.webp "Avvisi parlati, Suoni al tocco e Parola di attivazione, con Reef Buddy sotto.")
 
 Sono in **Impostazioni → Questo schermo → Audio e voce**, e valgono solo per questo schermo.
 

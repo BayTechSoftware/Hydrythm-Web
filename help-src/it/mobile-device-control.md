@@ -10,7 +10,7 @@ twin: max-device-control
 
 Usa la pagina di un dispositivo per vederne lo stato in tempo reale e cambiare quello che sta facendo. Aprila da **Dispositivi** → tocca il dispositivo, oppure tocca il suo riquadro sulla dashboard.
 
-![La pagina di un ReefATO+ in Cora Mobile](img/mobile-device-detail.webp "Lo stato, le letture di oggi e il livello dell'acqua, poi perdite, rabbocchi e calibrazione della sonda.")
+![La pagina di un ReefATO+ in Cora Mobile](img/mobile-device-detail.webp "Lo stato, le letture di oggi e il livello dell'acqua, poi perdite, rabbocchi e pompa.")
 
 Ogni pagina dispositivo è organizzata allo stesso modo. Nome e dettagli sono in alto, poi una fila di letture in tempo reale, gli stati che il dispositivo riporta e i suoi comandi. Il menu a tre puntini in alto a destra ha **Rinomina**, **Avvisi**, **Impostazioni** e **Rimuovi dispositivo**, e mostra solo ciò che il dispositivo supporta. **Avvisi** imposta le soglie di avviso di quel dispositivo, come descritto in [Materiali di consumo](/help/mobile-consumables). La vasca a cui appartiene e la sua connessione sono in **Impostazioni**. Come aggiungere un dispositivo all'inizio è spiegato in [Collegare la tua attrezzatura](/help/mobile-connections).
 
@@ -41,7 +41,7 @@ Finché qualcosa è in corso, nell'intestazione della dashboard compare una pill
 
 ## Neptune Apex {#neptune-apex}
 
-![La pagina di un Apex in Cora Mobile, con lo stato, i moduli Trident e DŌS, Mappatura parametri e la vasca che serve](img/mobile-apex.webp "La pagina dell'Apex: Stato, Moduli, Mappatura parametri e Vasche.")
+![La pagina di un Apex in Cora Mobile, con lo stato, i moduli Trident e Mappatura parametri](img/mobile-apex.webp "La pagina dell'Apex: Stato, Moduli e Mappatura parametri.")
 
 La pagina dell'Apex mostra lo stato del controller, poi **Moduli** e **Mappatura parametri**. Il suo menu a tre puntini ha **Rinomina**, **Impostazioni** e **Rimuovi dispositivo**.
 
@@ -61,7 +61,7 @@ Puoi anche impostare un avviso per i test rimanenti e per il flacone dei rifiuti
 
 ## DŌS {#dos}
 
-![La pagina di un DŌS che dice che il DŌS non risponde sull'AquaBus, con l'ultima autonomia, la dose di oggi e il piano giornaliero, poi la riga Avvisi](img/mobile-dos.webp "Un DŌS fuori dall'AquaBus: la pagina mostra gli ultimi valori noti, una scheda Richiede attenzione e la riga Avvisi.")
+![La pagina di un DŌS che dice che il DŌS non risponde sull'AquaBus, con l'ultima autonomia, la dose di oggi e il piano giornaliero](img/mobile-dos.webp "Un DŌS fuori dall'AquaBus: la pagina mostra gli ultimi valori noti e una scheda Richiede attenzione.")
 
 Un DŌS QD funziona esattamente come un DŌS, e tutto quello che c'è qui vale per entrambi. Quando un Cora Max legge il tuo Apex, le teste di dosaggio compaiono nella pagina del DŌS. Non compaiono mai nell'elenco delle prese.
 

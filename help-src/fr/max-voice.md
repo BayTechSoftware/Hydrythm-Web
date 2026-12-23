@@ -25,7 +25,7 @@ Ou touchez l’icône **Cora Assistant** dans la barre du haut. Cora commence à
 
 ## Réglages du son et du mot d’activation {#sound-and-wake-word-settings}
 
-![Les interrupteurs Son d’alerte, Alertes vocales et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous](img/max-voice.webp "Son d’alerte, Alertes vocales et Mot d’activation, avec Reef Buddy en dessous.")
+![Les interrupteurs Alertes vocales, Sons au toucher et Mot d’activation sur Cora Max, avec l’interrupteur du briefing Reef Buddy en dessous](img/max-voice.webp "Alertes vocales, Sons au toucher et Mot d’activation, avec Reef Buddy en dessous.")
 
 Ils se trouvent dans **Paramètres → Cet écran → Son et voix**, et ne concernent que cet écran.
 

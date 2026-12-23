@@ -10,7 +10,7 @@ twin: max-device-control
 
 Use a device's own page to see its live state and change what it's doing. Open it from **Devices** → tap the device, or tap its tile on the dashboard.
 
-![A ReefATO+ page in Cora Mobile](img/mobile-device-detail.webp "Status, today's readings and the water level, then leak, fills and probe calibration.")
+![A ReefATO+ page in Cora Mobile](img/mobile-device-detail.webp "Status, today's readings and the water level, then leak, fills and the pump.")
 
 Every device page is laid out the same way. The name and details are at the top, then a row of live readings, any state the device reports, and its controls. The three-dot menu at the top right has **Rename**, **Alerts**, **Settings** and **Remove device**, showing only what the device supports. **Alerts** sets that device's alert thresholds, as described in [Consumables](/help/mobile-consumables). The tank it belongs to and its connection are under **Settings**. How to add a device in the first place is in [Connecting your equipment](/help/mobile-connections).
 
@@ -41,7 +41,7 @@ While something is running, a **Running now** pill sits in the dashboard header:
 
 ## Neptune Apex {#neptune-apex}
 
-![An Apex page in Cora Mobile, showing its status, its Trident and DŌS modules, Parameter Mapping and the tank it serves](img/mobile-apex.webp "The Apex page: Status, Modules, Parameter Mapping and Tanks.")
+![An Apex page in Cora Mobile, showing its status, its Trident modules and Parameter Mapping](img/mobile-apex.webp "The Apex page: Status, Modules and Parameter Mapping.")
 
 The Apex page shows the controller's status, then **Modules** and **Parameter Mapping**. Its three-dot menu has **Rename**, **Settings** and **Remove device**.
 
@@ -61,7 +61,7 @@ You can also set an alert for remaining tests and for the waste bottle, so Cora 
 
 ## DŌS {#dos}
 
-![A DŌS page that says the DŌS is not answering on the AquaBus, with its last runway, today's dose and daily plan, then the Alerts row](img/mobile-dos.webp "A DŌS that is off the AquaBus: the page shows its last known figures, a Needs attention card and the Alerts row.")
+![A DŌS page that says the DŌS is not answering on the AquaBus, with its last runway, today's dose and daily plan](img/mobile-dos.webp "A DŌS that is off the AquaBus: the page shows its last known figures and a Needs attention card.")
 
 A DŌS QD works exactly like a DŌS, and everything here applies to both. When a Cora Max reads your Apex, dosing heads show up on the DŌS page. They never appear in the outlet list.
 

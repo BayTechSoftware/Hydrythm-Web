@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Przed połączeniem, z listą tego, co firma może, a czego nie może robić"><img src="/help/img/mobile-partners-consent.webp" alt="Przed połączeniem, z listą tego, co firma może, a czego nie może robić" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Przed połączeniem: co firma zobaczy i że nie może niczym sterować.</figcaption></figure>
 <p>Kod działa <strong>tylko raz</strong> i przez 15 minut. Jeśli wygaśnie, jest przekreślony, a <strong>Utwórz nowy kod</strong> tworzy kolejny. Jeśli zamkniesz arkusz, zanim ktoś go użyje, kod przestaje działać. Nowy kod zastępuje niewykorzystany kod dla tego akwarium. Cora ogranicza też liczbę kodów, które możesz utworzyć w ciągu godziny, więc nie twórz ich seryjnie.</p>
 <p>Jeśli ta sama firma połączy się z akwarium ponownie, nowe połączenie zastępuje jej poprzednie.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Karta połączonej firmy w Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="Karta połączonej firmy w Cora Mobile" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Karta firmy z jej dwoma przełącznikami i przyciskiem Odłącz. Nazwa firmy jest tu rozmyta.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Karta połączonej firmy w Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="Karta połączonej firmy w Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Karta firmy z jej trzema przełącznikami i przyciskiem Odłącz. Nazwa firmy jest tu rozmyta.</figcaption></figure>
 <p>Każda połączona firma ma kartę z nazwą, datą połączenia i ostatnim użyciem albo „Jeszcze nie używano”. Pociągnij listę w dół, żeby ją odświeżyć.</p>
 <h2 id="what-they-see">Co firma może zobaczyć</h2>
 <p>Po połączeniu firma może odczytać to jedno akwarium:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=74cd44b8e5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

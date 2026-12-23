@@ -9,7 +9,7 @@ group: Equipment
 
 Her ölçümün hangi parametre olarak görüneceğini ve iki cihaz aynı şeyi bildirdiğinde hangisine güveneceğini Cora'ya söylemek için **Parametre Eşlemesi**'ni kullanın. **Ayarlar**'a gidin, akvaryumu açın ve **Parametre Eşlemesi**'ne dokunun.
 
-![Cora Mobile'da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla](img/mobile-tank-settings.webp "Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi ikinci satırdır.")
+![Cora Mobile'da akvaryum ayarları, Parametre Eşlemesi ve Bağlı iş ortaklarıyla](img/mobile-tank-settings.webp "Ayarlar, sonra akvaryumunuz: Parametre Eşlemesi, Ölçümler ve uyarılar altındadır.")
 
 **Akvaryumu düzenle** ile **Uyarı eşikleri** arasında yer alır. Panodaki akvaryum menüsünde bulunan **Akvaryumu düzenle** içinde bu seçenek yoktur. Ona Neptune Apex cihaz sayfalarından da ulaşabilirsiniz.
 

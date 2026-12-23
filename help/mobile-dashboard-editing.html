@@ -177,7 +177,7 @@
 <p>The dashboard editor sets which widgets appear on a tank's dashboard and how they're arranged. Each tank has its own layout, and it follows your account to any phone you sign in on.</p>
 <h2 id="opening-the-editor">Opening the editor</h2>
 <p>Tap <strong>Edit dashboard</strong>, beside the <strong>Parameters</strong> heading. If you've hidden <strong>Parameters</strong>, the button is at the foot of the dashboard. The editor opens as <strong>Edit Dashboard</strong>, with the hint <strong>Long-press a tile to move it. Tap to configure.</strong></p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Edit Dashboard screen in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="The Edit Dashboard screen in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Columns at the top, then each tile with its name and type. Tap a red cross to remove it.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Edit Dashboard screen in Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="The Edit Dashboard screen in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Columns at the top, then the sections, then each tile with its name and type. Tap a red cross to remove it.</figcaption></figure>
 <h2 id="setting-the-column-count">Setting the column count</h2>
 <p>Pick <strong>2</strong>, <strong>3</strong> or <strong>4</strong> next to <strong>COLUMNS</strong> at the top of the editor. The grid grows downward as you add widgets, and the dashboard scrolls.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Columns</th><th>Use when</th></tr></thead><tbody><tr><td data-th="Columns">2</td><td data-th="Use when">You watch a few parameters and want big tiles</td></tr><tr><td data-th="Columns">3</td><td data-th="Use when">The default. Works for most tanks</td></tr><tr><td data-th="Columns">4</td><td data-th="Use when">You want a dense view, or you have a big phone</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

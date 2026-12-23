@@ -11,7 +11,7 @@ Usa esta página para darle a una bomba Jecod un **programa diario**: un conjunt
 
 Las luces y bombas de otras marcas tienen sus horarios en sus propias páginas: ReefDose de Red Sea en [Controlar tus equipos](/help/mobile-device-control#red-sea).
 
-![La página de una bomba Jecod en Cora Mobile con Horario elegido](img/mobile-schedules.webp "Horario elegido arriba, la pausa de alimentación y después el gráfico del día.")
+![La página de una bomba Jecod en Cora Mobile con su horario](img/mobile-schedules.webp "Modo alimentación y Modo manual, lo que hace la bomba ahora mismo y después su horario con el gráfico del día.")
 
 ## Manual, u Horario {#same-all-day-or-schedule}
 

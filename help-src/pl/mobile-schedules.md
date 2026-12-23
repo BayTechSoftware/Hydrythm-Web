@@ -11,7 +11,7 @@ Na tej stronie nadasz pompie Jecod **harmonogram**: zestaw okresów, każdy z w�
 
 Lampy i pompy innych marek mają harmonogramy na własnych stronach: ReefDose od Red Sea w [Sterowaniu sprzętem](/help/mobile-device-control#red-sea).
 
-![Strona pompy Jecod w Cora Mobile z wybranym Harmonogramem](img/mobile-schedules.webp "Harmonogram wybrany na górze, przerwa na karmienie, a pod nimi wykres dnia.")
+![Strona pompy Jecod w Cora Mobile z jej harmonogramem](img/mobile-schedules.webp "Tryb karmienia i Tryb ręczny, co pompa robi w tej chwili, a pod nimi jej harmonogram z wykresem dnia.")
 
 ## Ręcznie albo Harmonogram {#same-all-day-or-schedule}
 

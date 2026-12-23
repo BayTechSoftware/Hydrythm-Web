@@ -10,7 +10,7 @@ twin: max-device-control
 
 Auf der eigenen Seite eines Geräts siehst du seinen Live-Zustand und änderst, was es tut. Öffne sie über **Geräte** → auf das Gerät tippen, oder tippe auf seine Kachel auf dem Dashboard.
 
-![Eine ReefATO+-Seite in Cora Mobile](img/mobile-device-detail.webp "Status, die heutigen Messwerte und der Wasserstand, dann Leck, Befüllungen und Sondenkalibrierung.")
+![Eine ReefATO+-Seite in Cora Mobile](img/mobile-device-detail.webp "Status, die heutigen Messwerte und der Wasserstand, dann Leck, Befüllungen und die Pumpe.")
 
 Jede Geräteseite ist gleich aufgebaut. Name und Details stehen oben, dann eine Reihe von Live-Messwerten, jeder Zustand, den das Gerät meldet, und seine Steuerungen. Das Drei-Punkte-Menü oben rechts hat **Umbenennen**, **Warnungen**, **Einstellungen** und **Gerät entfernen**, jeweils nur, was das Gerät unterstützt. **Warnungen** legt die Warnschwellen dieses Geräts fest, wie unter [Verbrauchsmaterial und Nachfüllwarnungen](/help/mobile-consumables) beschrieben. Sein Becken und seine Verbindung stehen unter **Einstellungen**. Wie du ein Gerät überhaupt hinzufügst, steht unter [Deine Ausrüstung verbinden](/help/mobile-connections).
 
@@ -41,7 +41,7 @@ Solange etwas läuft, sitzt im Kopf des Dashboards eine Anzeige **Läuft gerade*
 
 ## Neptune Apex {#neptune-apex}
 
-![Eine Apex-Seite in Cora Mobile, mit Status, Trident- und DŌS-Modulen, Parameterzuordnung und dem Becken, das er versorgt](img/mobile-apex.webp "Die Apex-Seite: Status, Module, Parameterzuordnung und Becken.")
+![Eine Apex-Seite in Cora Mobile, mit Status, Trident-Modulen und Parameterzuordnung](img/mobile-apex.webp "Die Apex-Seite: Status, Module und Parameterzuordnung.")
 
 Die Apex-Seite zeigt den Status des Controllers und dann **Module** und **Parameterzuordnung**. Ihr Drei-Punkte-Menü hat **Umbenennen**, **Einstellungen** und **Gerät entfernen**.
 
@@ -61,7 +61,7 @@ Du kannst auch eine Warnung für die verbleibenden Tests und für die Abfallflas
 
 ## DŌS {#dos}
 
-![Eine DŌS-Seite, die meldet, dass der DŌS am AquaBus nicht antwortet, mit seiner letzten Reichweite, der heutigen Dosierung und dem Tagesplan, dann die Zeile Warnungen](img/mobile-dos.webp "Ein DŌS, der nicht am AquaBus ist: Die Seite zeigt seine letzten bekannten Zahlen, eine Karte Braucht Aufmerksamkeit und die Zeile Warnungen.")
+![Eine DŌS-Seite, die meldet, dass der DŌS am AquaBus nicht antwortet, mit seiner letzten Reichweite, der heutigen Dosierung und dem Tagesplan](img/mobile-dos.webp "Ein DŌS, der nicht am AquaBus ist: Die Seite zeigt seine letzten bekannten Zahlen und eine Karte Braucht Aufmerksamkeit.")
 
 Ein DŌS QD funktioniert genau wie ein DŌS, und alles hier gilt für beide. Wenn ein Cora Max deinen Apex abfragt, erscheinen Dosierköpfe auf der DŌS-Seite. In der Steckdosenliste erscheinen sie nie.
 

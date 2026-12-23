@@ -30,7 +30,7 @@ The code works **once** and for 15 minutes. If it runs out, the code is struck t
 
 If the same company connects to the tank again, the new connection replaces its earlier one.
 
-![A connected company's card in Cora Mobile](img/mobile-partners.webp "A company's card, with its two switches and Disconnect. The company name is blurred here.")
+![A connected company's card in Cora Mobile](img/mobile-partners.webp "A company's card, with its three switches and Disconnect. The company name is blurred here.")
 
 Each connected company gets a card with its name, the date it was connected and when it was last used, or "Not used yet". Pull down on the list to refresh it.
 

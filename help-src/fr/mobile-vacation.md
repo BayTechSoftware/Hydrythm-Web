@@ -11,7 +11,7 @@ Le mode vacances aide quelqu’un d’autre à s’occuper de votre aquarium pen
 
 Allez dans Paramètres → votre aquarium → **Mode vacances**, sous **Partage**. Si vous avez plusieurs aquariums, choisissez l’aquarium en haut. Chaque aquarium a son propre plan.
 
-![Le mode vacances dans Cora Mobile](img/mobile-vacation.webp "L’aquarium, un rappel que les alertes vous parviennent toujours, les dates du voyage, puis la liste pour le gardien.")
+![Le mode vacances dans Cora Mobile](img/mobile-vacation.webp "L’aquarium, les dates du voyage, puis la liste pour le gardien.")
 
 ## Le configurer {#setting-it-up}
 

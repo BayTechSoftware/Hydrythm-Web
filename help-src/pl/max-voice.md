@@ -25,7 +25,7 @@ Albo dotknij ikony **Cora Assistant** na górnym pasku. Cora od razu zaczyna sł
 
 ## Ustawienia dźwięku i słowa aktywującego {#sound-and-wake-word-settings}
 
-![Przełączniki Dźwięk alertu, Alerty głosowe i Słowo aktywujące na Cora Max, z przełącznikiem podsumowania Reef Buddy pod nimi](img/max-voice.webp "Dźwięk alertu, Alerty głosowe i Słowo aktywujące, a pod nimi Reef Buddy.")
+![Przełączniki Alerty głosowe, Dźwięki dotyku i Słowo aktywujące na Cora Max, z przełącznikiem podsumowania Reef Buddy pod nimi](img/max-voice.webp "Alerty głosowe, Dźwięki dotyku i Słowo aktywujące, a pod nimi Reef Buddy.")
 
 Są w **Ustawienia → Ten ekran → Dźwięk i głos** i dotyczą tylko tego ekranu.
 

@@ -14,7 +14,7 @@ El editor del panel decide qué widgets aparecen en el panel de un acuario y có
 
 Toca **Editar panel**, junto al encabezado **Parámetros**. Si has ocultado **Parámetros**, el botón está al final del panel. El editor se abre como **Editar panel**, con la indicación **Mantén presionada una tarjeta para moverla. Tócala para configurarla.**
 
-![La pantalla Editar panel en Cora Mobile](img/mobile-edit.webp "Las columnas arriba y después cada tarjeta con su nombre y su tipo. Toca una cruz roja para quitarla.")
+![La pantalla Editar panel en Cora Mobile](img/mobile-edit.webp "Las columnas arriba, luego las secciones y después cada tarjeta con su nombre y su tipo. Toca una cruz roja para quitarla.")
 
 ## Elegir el número de columnas {#setting-the-column-count}
 

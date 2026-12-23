@@ -10,7 +10,7 @@ twin: max-device-control
 
 Utilisez la page d’un appareil pour voir son état en direct et changer ce qu’il fait. Ouvrez-la depuis **Appareils** → touchez l’appareil, ou touchez sa tuile sur le tableau de bord.
 
-![La page d’un ReefATO+ dans Cora Mobile](img/mobile-device-detail.webp "L’état, les mesures du jour et le niveau d’eau, puis les fuites, les remplissages et l’étalonnage de la sonde.")
+![La page d’un ReefATO+ dans Cora Mobile](img/mobile-device-detail.webp "L’état, les mesures du jour et le niveau d’eau, puis les fuites, les remplissages et la pompe.")
 
 Toutes les pages d’appareils sont organisées de la même façon. Le nom et les détails sont en haut, puis une rangée de mesures en direct, l’état que l’appareil signale, et ses commandes. Le menu à trois points en haut à droite propose **Renommer**, **Alertes**, **Paramètres** et **Retirer l’appareil**, et n’affiche que ce que l’appareil prend en charge. **Alertes** règle les seuils d’alerte de cet appareil, comme décrit dans [Consommables](/help/mobile-consumables). Son aquarium et sa connexion sont sous **Paramètres**. La façon d’ajouter un appareil au départ est dans [Connecter votre équipement](/help/mobile-connections).
 
@@ -41,7 +41,7 @@ Tant que quelque chose tourne, une pastille **En cours** apparaît dans l’en-t
 
 ## Neptune Apex {#neptune-apex}
 
-![La page d’un Apex dans Cora Mobile, avec son état, ses modules Trident et DŌS, l’association des paramètres et l’aquarium qu’il dessert](img/mobile-apex.webp "La page de l’Apex : État, Modules, Association des paramètres et Aquariums.")
+![La page d’un Apex dans Cora Mobile, avec son état, ses modules Trident et l’association des paramètres](img/mobile-apex.webp "La page de l’Apex : État, Modules et Association des paramètres.")
 
 La page de l’Apex affiche l’état du contrôleur, puis **Modules** et **Association des paramètres**. Son menu à trois points propose **Renommer**, **Paramètres** et **Retirer l’appareil**.
 
@@ -61,7 +61,7 @@ Vous pouvez aussi régler une alerte pour les tests restants et pour le flacon d
 
 ## DŌS {#dos}
 
-![La page d’un DŌS qui indique que le DŌS ne répond pas sur l’AquaBus, avec sa dernière autonomie, la dose du jour et le plan quotidien, puis la ligne Alertes](img/mobile-dos.webp "Un DŌS hors de l’AquaBus : la page affiche ses derniers chiffres connus, une carte Attention requise et la ligne Alertes.")
+![La page d’un DŌS qui indique que le DŌS ne répond pas sur l’AquaBus, avec sa dernière autonomie, la dose du jour et le plan quotidien](img/mobile-dos.webp "Un DŌS hors de l’AquaBus : la page affiche ses derniers chiffres connus et une carte Attention requise.")
 
 Un DŌS QD fonctionne exactement comme un DŌS, et tout ce qui suit s’applique aux deux. Quand un Cora Max lit votre Apex, les têtes de dosage apparaissent sur la page du DŌS. Elles n’apparaissent jamais dans la liste des prises.
 

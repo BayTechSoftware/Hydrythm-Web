@@ -11,7 +11,7 @@ Use this page to give a Jecod pump a **schedule**: a set of periods, each with i
 
 Lights and pumps from other brands keep their schedules in their own pages: Red Sea's ReefDose in [Controlling your equipment](/help/mobile-device-control#red-sea).
 
-![A Jecod pump page in Cora Mobile with Schedule picked](img/mobile-schedules.webp "Schedule picked at the top, the feeding pause, then the day graph.")
+![A Jecod pump page in Cora Mobile with its schedule](img/mobile-schedules.webp "Feed Mode and Manual Mode, what the pump does right now, then its schedule with the day graph.")
 
 ## Manual, or Schedule {#same-all-day-or-schedule}
 

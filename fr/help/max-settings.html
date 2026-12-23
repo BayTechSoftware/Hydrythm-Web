@@ -197,7 +197,7 @@
 <p>Le réglage ne vaut que pour cet écran et s’applique tout de suite.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Réglages du son et de la voix sur Cora Max, avec l’interrupteur Sons au toucher"><img src="/help/img/max-sound-voice.webp" alt="Réglages du son et de la voix sur Cora Max, avec l’interrupteur Sons au toucher" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Son et voix : Haut-parleur, Son d’alerte, Alertes vocales, Sons au toucher et Mot d’activation.</figcaption></figure>
 <p><strong>Pour voir quels appareils transmettent :</strong> allez dans <strong>Paramètres → Cet écran → État</strong>. Chaque aquarium a une carte. <strong>Appareils</strong> indique combien de ses appareils transmettent, et <strong>Ne transmettent pas</strong> nomme ceux qui se sont tus, pour savoir lequel vérifier. Sur un aquarium avec un Apex, <strong>Interrogation de l’Apex</strong> indique <em>Un autre appareil interroge cet aquarium</em> quand un autre Cora Max lit cet Apex ; <strong>Dernière interrogation</strong> et <strong>Dernière écriture cloud</strong> restent alors vides sur cet écran.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : La carte d’un aquarium sous État sur Cora Max"><img src="/help/img/max-status-card.webp" alt="La carte d’un aquarium sous État sur Cora Max" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>La carte État d’un aquarium. Les noms sous Ne transmettent pas sont floutés ici.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : La carte d’un aquarium sous État sur Cora Max"><img src="/help/img/max-status-card.webp" alt="La carte d’un aquarium sous État sur Cora Max" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>La carte État d’un aquarium. Les noms sous Ne transmettent pas sont floutés ici.</figcaption></figure>
 <p><strong>Aide et assistance</strong> affiche aussi un code QR. Scannez-le avec votre téléphone pour ouvrir ce guide dans votre langue.</p>
 <p>Quand l’écran est atténué, votre premier appui ne fait que le réveiller. Il n’actionne rien.</p>
 <aside class="cal cal-note"><p class="cal-t">La langue s’applique à tout votre compte</p><p>Quand vous changez la <strong>Langue</strong>, tous les téléphones et tous les Cora Max de votre compte changent avec elle. Les nouveaux rapports, alertes et briefings arrivent dans la nouvelle langue. Les rapports et alertes que vous avez déjà restent dans la langue où ils ont été écrits et ne sont pas retraduits.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

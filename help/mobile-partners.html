@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Before you connect, listing what a company can and can&#x27;t do"><img src="/help/img/mobile-partners-consent.webp" alt="Before you connect, listing what a company can and can&#x27;t do" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Before you connect: what the company will see, and that it can't control anything.</figcaption></figure>
 <p>The code works <strong>once</strong> and for 15 minutes. If it runs out, the code is struck through and <strong>Get a new code</strong> makes another. If you close the sheet before anyone uses it, the code stops working. A new code replaces any unused one for that tank. Cora also limits how many codes you can make in an hour, so don't make them in bulk.</p>
 <p>If the same company connects to the tank again, the new connection replaces its earlier one.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: A connected company&#x27;s card in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="A connected company&#x27;s card in Cora Mobile" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>A company's card, with its two switches and Disconnect. The company name is blurred here.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: A connected company&#x27;s card in Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="A connected company&#x27;s card in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>A company's card, with its three switches and Disconnect. The company name is blurred here.</figcaption></figure>
 <p>Each connected company gets a card with its name, the date it was connected and when it was last used, or "Not used yet". Pull down on the list to refresh it.</p>
 <h2 id="what-they-see">What the company can see</h2>
 <p>Once connected, the company can read this one tank:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

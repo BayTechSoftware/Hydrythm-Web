@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#setting-it-up">Setting it up</a></li><li><a href="#sharing">Sharing it with your sitter</a></li><li><a href="#while-away">While you are away</a></li><li><a href="#coming-back">Coming back</a></li></ul></nav>
 <p>Vacation mode helps someone else look after your tank while you're away. You pick the dates and the jobs, and Cora makes a web page you send to your sitter.</p>
 <p>Go to Settings → your tank → <strong>Vacation mode</strong>, under <strong>Sharing</strong>. If you have more than one tank, pick the tank at the top. Each tank has its own plan.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Vacation mode in Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Vacation mode in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The tank, a reminder that alerts still come to you, the trip dates, then the sitter checklist.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: Vacation mode in Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Vacation mode in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>The tank, the trip dates, then the sitter checklist.</figcaption></figure>
 <h2 id="setting-it-up">Setting it up</h2>
 <ol><li>Under <strong>When are you away?</strong>, tap <strong>Pick your travel dates</strong>.</li><li>Build the <strong>Sitter checklist</strong>. Maintenance tasks that come due while you're gone are offered for you, each with how often it's needed. Tap a suggestion to add it, such as <strong>Feed the tank</strong>, <strong>Check the ATO reservoir</strong>, <strong>Empty the skimmer cup</strong> or <strong>Call me if anything looks wrong</strong>. To add your own job, type it under <strong>Add your own task…</strong> and tap <strong>Add task</strong>.</li><li>Under <strong>Notes &amp; contact</strong>, write <strong>Notes for the sitter</strong> and, under <strong>If anything looks wrong</strong>, how to reach you.</li><li>Tap <strong>Start vacation mode</strong>.</li></ol>
 <p>Each job shows how often to do it, for example <strong>Daily</strong>, <strong>Every 3 days</strong>, <strong>Once</strong> or <strong>Always</strong> (a standing instruction). Cora works this out from the maintenance task or the suggestion. A job you type yourself has no tag, so put the timing in its wording.</p>
@@ -584,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#mapping">Eine Liste aller Geräte</a></li><li><a href="#shows-as">Festlegen, als was ein Messwert angezeigt wird</a></li><li><a href="#tests-and-lab-results">Tests und Laborergebnisse</a></li><li><a href="#multiple-probes">Mehrere Sonden für einen Parameter</a></li><li><a href="#recording-probe-care">Sondenpflege erfassen</a></li></ul></nav>
 <p>Mit der <strong>Parameterzuordnung</strong> legst du fest, als welcher Parameter jeder Messwert angezeigt wird und, wenn zwei Geräte dasselbe melden, welchem du vertraust. Geh zu <strong>Einstellungen</strong>, öffne das Becken und tippe auf <strong>Parameterzuordnung</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner"><img src="/help/img/mobile-tank-settings.webp" alt="Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Einstellungen, dann dein Becken: Die Parameterzuordnung ist die zweite Zeile.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner"><img src="/help/img/mobile-tank-settings.webp" alt="Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Einstellungen, dann dein Becken: Die Parameterzuordnung steht unter Messwerte und Warnungen.</figcaption></figure>
 <p>Sie steht zwischen <strong>Becken bearbeiten</strong> und <strong>Warnschwellen</strong>. <strong>Becken bearbeiten</strong> im Beckenmenü auf dem Dashboard hat sie nicht. Du erreichst sie auch über die Geräteseite von Neptune™ Apex.</p>
 <p>Der Bildschirm ist eine einzige Liste von Geräten, darüber ein Suchfeld (<strong>Parameter suchen</strong>). Die Suche durchsucht Namen von Parametern, Namen von Messwerten, Geräte und Marken. Dasselbe Suchfeld gibt es in jeder Parameterauswahl.</p>
 <h2 id="mapping">Eine Liste aller Geräte</h2>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -182,7 +182,7 @@
 <p>Oppure tocca l'icona di <strong>Cora Assistant</strong> nella barra in alto. Cora comincia subito ad ascoltare e risponde ad alta voce. Non c'è un passaggio di conferma, quindi se l'hai toccata per sbaglio, tocca <strong>Annulla</strong>. Non si perde niente.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Cora Assistant in ascolto su Cora Max, con un pulsante Annulla, sopra la dashboard attenuata"><img src="/help/img/max-voice-session.webp" alt="Cora Assistant in ascolto su Cora Max, con un pulsante Annulla, sopra la dashboard attenuata" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Cora Assistant in ascolto, con Annulla sotto.</figcaption></figure>
 <h2 id="sound-and-wake-word-settings">Impostazioni di suono e parola di attivazione</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Gli interruttori Suono degli avvisi, Avvisi parlati e Parola di attivazione su Cora Max, con l&#x27;interruttore del briefing di Reef Buddy sotto"><img src="/help/img/max-voice.webp" alt="Gli interruttori Suono degli avvisi, Avvisi parlati e Parola di attivazione su Cora Max, con l&#x27;interruttore del briefing di Reef Buddy sotto" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Suono degli avvisi, Avvisi parlati e Parola di attivazione, con Reef Buddy sotto.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Gli interruttori Avvisi parlati, Suoni al tocco e Parola di attivazione su Cora Max, con l&#x27;interruttore del briefing di Reef Buddy sotto"><img src="/help/img/max-voice.webp" alt="Gli interruttori Avvisi parlati, Suoni al tocco e Parola di attivazione su Cora Max, con l&#x27;interruttore del briefing di Reef Buddy sotto" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Avvisi parlati, Suoni al tocco e Parola di attivazione, con Reef Buddy sotto.</figcaption></figure>
 <p>Sono in <strong>Impostazioni → Questo schermo → Audio e voce</strong>, e valgono solo per questo schermo.</p>
 <ul><li><strong>Parola di attivazione</strong> accende o spegne l'ascolto in sottofondo. Se è spenta, toccare l'icona di <strong>Cora Assistant</strong> funziona comunque, quindi usala se preferisci che lo schermo non ascolti sempre.</li><li><strong>Altoparlante</strong> sceglie da dove esce il suono: <strong>Interna</strong>, <strong>3,5 mm</strong> o <strong>BT</strong> (Bluetooth). Per la voce, l'altoparlante interno è il più debole dei tre. <strong>BT</strong> apre <strong>Associa un altoparlante Bluetooth</strong>, dove metti l'altoparlante in modalità di associazione e lo scegli dall'elenco.</li></ul>
 <h2 id="quale-dispositivo-risponde-a-hey-cora">Quale dispositivo risponde a "Hey Cora"</h2>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=943fee79fe').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#same-all-day-or-schedule">Manuell oder Zeitplan</a></li><li><a href="#der-zeitplan-editor">Der Zeitplan-Editor</a></li><li><a href="#copying-a-program-between-pumps">Ein Programm zwischen Pumpen kopieren</a></li><li><a href="#einen-zeitplan-behalten-und-teilen">Einen Zeitplan behalten und teilen</a></li><li><a href="#ausserhalb-des-netzwerks-der-pumpe">Außerhalb des Netzwerks der Pumpe</a></li><li><a href="#ein-programm-anwenden">Ein Programm anwenden</a></li><li><a href="#prufen-ob-es-angekommen-ist">Prüfen, ob es angekommen ist</a></li></ul></nav>
 <p>Auf dieser Seite gibst du einer Jecod™-Pumpe einen <strong>Zeitplan</strong>: eine Folge von Zeiträumen mit jeweils eigener Intensität, die sich jeden Tag wiederholt. Öffne ihn über <strong>Geräte</strong> → auf die Pumpe tippen.</p>
 <p>Leuchten und Pumpen anderer Marken haben ihre Zeitpläne auf ihren eigenen Seiten: ReefDose von Red Sea™ unter <a href="/de/help/mobile-device-control#red-sea">Deine Ausrüstung steuern</a>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Eine Jecod-Pumpenseite in Cora Mobile mit gewähltem Zeitplan"><img src="/help/img/mobile-schedules.webp" alt="Eine Jecod-Pumpenseite in Cora Mobile mit gewähltem Zeitplan" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Oben Zeitplan gewählt, dann die Futterpause und der Tagesgraph.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Vergrößern: Eine Jecod-Pumpenseite in Cora Mobile mit ihrem Zeitplan"><img src="/help/img/mobile-schedules.webp" alt="Eine Jecod-Pumpenseite in Cora Mobile mit ihrem Zeitplan" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Fütterungsmodus und Manueller Modus, was die Pumpe gerade tut, dann ihr Zeitplan mit dem Tagesgraphen.</figcaption></figure>
 <h2 id="same-all-day-or-schedule">Manuell oder Zeitplan</h2>
 <p>Eine Pumpe läuft in einem von zwei Modi. Wähl einen mit dem Schalter auf ihrer Seite. Der laufende ist mit <em>· läuft</em> markiert, und die Seite öffnet sich auf ihm.</p>
 <ul><li><strong>Manuell</strong> läuft die ganze Zeit mit einer Intensität.</li><li><strong>Zeitplan</strong> folgt einer Folge von Zeiträumen.</li></ul>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=d78c92a66b').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=525a958d01').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

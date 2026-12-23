@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="En esta página"><p>En esta página</p><ul><li><a href="#setting-it-up">Prepararlo</a></li><li><a href="#sharing">Compartirlo con quien cuida el acuario</a></li><li><a href="#while-away">Mientras estás fuera</a></li><li><a href="#coming-back">Al volver</a></li></ul></nav>
 <p>El modo vacaciones ayuda a otra persona a cuidar tu acuario mientras no estás. Eliges las fechas y las tareas, y Cora crea una página web que envías a quien lo cuida.</p>
 <p>Ve a Ajustes → tu acuario → <strong>Modo vacaciones</strong>, en <strong>Compartir</strong>. Si tienes más de un acuario, elige el acuario arriba. Cada acuario tiene su propio plan.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Modo vacaciones en Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Modo vacaciones en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>El acuario, un recordatorio de que las alertas te siguen llegando a ti, las fechas del viaje y la lista para el cuidador.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Modo vacaciones en Cora Mobile"><img src="/help/img/mobile-vacation.webp" alt="Modo vacaciones en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>El acuario, las fechas del viaje y la lista para el cuidador.</figcaption></figure>
 <h2 id="setting-it-up">Prepararlo</h2>
 <ol><li>En <strong>¿Cuándo estarás fuera?</strong>, toca <strong>Elige tus fechas de viaje</strong>.</li><li>Prepara la <strong>Lista para el cuidador</strong>. Se te ofrecen las tareas de mantenimiento que vencen mientras estás fuera, cada una con la frecuencia con que hay que hacerla. Toca una sugerencia para añadirla, como <strong>Alimentar el acuario</strong>, <strong>Comprobar el depósito del ATO</strong>, <strong>Vaciar el vaso del skimmer</strong> o <strong>Llámame si algo parece ir mal</strong>. Para añadir una tarea tuya, escríbela en <strong>Añade tu propia tarea…</strong> y toca <strong>Añadir tarea</strong>.</li><li>En <strong>Notas y contacto</strong>, escribe las <strong>Notas para el cuidador</strong> y, en <strong>Si algo parece ir mal</strong>, cómo localizarte.</li><li>Toca <strong>Activar modo vacaciones</strong>.</li></ol>
 <p>Cada tarea muestra cada cuánto hay que hacerla, por ejemplo <strong>Diaria</strong>, <strong>Cada 3 días</strong>, <strong>Una vez</strong> o <strong>Siempre</strong> (una instrucción fija). Cora lo calcula a partir de la tarea de mantenimiento o de la sugerencia. Una tarea que escribes tú no lleva etiqueta, así que pon la frecuencia en el propio texto.</p>
@@ -584,7 +584,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

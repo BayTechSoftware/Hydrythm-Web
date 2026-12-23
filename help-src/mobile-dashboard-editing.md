@@ -14,7 +14,7 @@ The dashboard editor sets which widgets appear on a tank's dashboard and how the
 
 Tap **Edit dashboard**, beside the **Parameters** heading. If you've hidden **Parameters**, the button is at the foot of the dashboard. The editor opens as **Edit Dashboard**, with the hint **Long-press a tile to move it. Tap to configure.**
 
-![The Edit Dashboard screen in Cora Mobile](img/mobile-edit.webp "Columns at the top, then each tile with its name and type. Tap a red cross to remove it.")
+![The Edit Dashboard screen in Cora Mobile](img/mobile-edit.webp "Columns at the top, then the sections, then each tile with its name and type. Tap a red cross to remove it.")
 
 ## Setting the column count {#setting-the-column-count}
 

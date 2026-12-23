@@ -177,7 +177,7 @@
 <p>Edytor panelu ustala, które widżety są na panelu akwarium i jak są ułożone. Każde akwarium ma własny układ, który idzie za Twoim kontem na każdy telefon, na którym się zalogujesz.</p>
 <h2 id="opening-the-editor">Jak otworzyć edytor</h2>
 <p>Dotknij <strong>Edytuj panel</strong> obok nagłówka <strong>Parametry</strong>. Jeśli sekcja <strong>Parametry</strong> jest ukryta, przycisk jest na dole panelu. Edytor otwiera się jako <strong>Edytuj panel</strong>, z podpowiedzią <strong>Przytrzymaj kafelek, aby go przenieść. Dotknij, aby skonfigurować.</strong></p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Ekran Edytuj panel w Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="Ekran Edytuj panel w Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Kolumny na górze, a pod nimi każdy kafelek z nazwą i typem. Dotknij czerwonego krzyżyka, żeby go usunąć.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Ekran Edytuj panel w Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="Ekran Edytuj panel w Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Kolumny na górze, potem sekcje, a pod nimi każdy kafelek z nazwą i typem. Dotknij czerwonego krzyżyka, żeby go usunąć.</figcaption></figure>
 <h2 id="setting-the-column-count">Liczba kolumn</h2>
 <p>Wybierz <strong>2</strong>, <strong>3</strong> albo <strong>4</strong> obok <strong>KOLUMNY</strong> na górze edytora. Siatka rośnie w dół, gdy dodajesz widżety, a panel się przewija.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Kolumny</th><th>Kiedy wybrać</th></tr></thead><tbody><tr><td data-th="Kolumny">2</td><td data-th="Kiedy wybrać">Śledzisz kilka parametrów i chcesz dużych kafelków</td></tr><tr><td data-th="Kolumny">3</td><td data-th="Kiedy wybrać">Ustawienie domyślne. Pasuje do większości akwariów</td></tr><tr><td data-th="Kolumny">4</td><td data-th="Kiedy wybrać">Chcesz gęstszego widoku albo masz duży telefon</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=74cd44b8e5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

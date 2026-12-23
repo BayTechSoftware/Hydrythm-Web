@@ -177,7 +177,7 @@
 <p>L’éditeur de tableau de bord définit quels widgets apparaissent sur le tableau de bord d’un aquarium et comment ils sont disposés. Chaque aquarium a sa propre disposition, et elle suit votre compte sur tout téléphone où vous vous connectez.</p>
 <h2 id="opening-the-editor">Ouvrir l’éditeur</h2>
 <p>Touchez <strong>Modifier le tableau de bord</strong>, à côté du titre <strong>Paramètres</strong>. Si vous avez masqué <strong>Paramètres</strong>, le bouton est en bas du tableau de bord. L’éditeur s’ouvre sous le nom <strong>Modifier le tableau de bord</strong>, avec l’indication <strong>Appuyez longuement sur une tuile pour la déplacer. Appuyez pour la configurer.</strong></p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : L’écran Modifier le tableau de bord dans Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="L’écran Modifier le tableau de bord dans Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Les colonnes en haut, puis chaque tuile avec son nom et son type. Touchez une croix rouge pour la retirer.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : L’écran Modifier le tableau de bord dans Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="L’écran Modifier le tableau de bord dans Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Les colonnes en haut, puis les sections, puis chaque tuile avec son nom et son type. Touchez une croix rouge pour la retirer.</figcaption></figure>
 <h2 id="setting-the-column-count">Choisir le nombre de colonnes</h2>
 <p>Choisissez <strong>2</strong>, <strong>3</strong> ou <strong>4</strong> à côté de <strong>COLONNES</strong> en haut de l’éditeur. La grille s’allonge vers le bas à mesure que vous ajoutez des widgets, et le tableau de bord défile.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Colonnes</th><th>À utiliser quand</th></tr></thead><tbody><tr><td data-th="Colonnes">2</td><td data-th="À utiliser quand">Vous suivez peu de paramètres et voulez de grandes tuiles</td></tr><tr><td data-th="Colonnes">3</td><td data-th="À utiliser quand">Le réglage par défaut. Convient à la plupart des aquariums</td></tr><tr><td data-th="Colonnes">4</td><td data-th="À utiliser quand">Vous voulez une vue serrée, ou vous avez un grand téléphone</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=c5efe0c218').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=fe0772771a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

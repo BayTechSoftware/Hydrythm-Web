@@ -11,7 +11,7 @@ Tatil modu, siz yokken akvaryumunuza başka birinin bakmasına yardım eder. Tar
 
 Ayarlar → akvaryumunuz → **Paylaşım** altındaki **Tatil modu** yoluna gidin. Birden fazla akvaryumunuz varsa en üstte akvaryumu seçin. Her akvaryumun kendi planı vardır.
 
-![Cora Mobile'da tatil modu](img/mobile-vacation.webp "Akvaryum, uyarıların size gelmeye devam ettiğine dair bir hatırlatma, seyahat tarihleri ve bakıcı kontrol listesi.")
+![Cora Mobile'da tatil modu](img/mobile-vacation.webp "Akvaryum, seyahat tarihleri ve bakıcı kontrol listesi.")
 
 ## Kurulum {#setting-it-up}
 

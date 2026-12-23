@@ -9,7 +9,7 @@ group: Equipment
 
 Usa **Asignación de parámetros** para decirle a Cora con qué parámetro se muestra cada lectura y, cuando dos dispositivos informan de lo mismo, en cuál confiar. Ve a **Ajustes**, abre el acuario y toca **Asignación de parámetros**.
 
-![Los ajustes del acuario en Cora Mobile, con Asignación de parámetros y Socios conectados](img/mobile-tank-settings.webp "Ajustes y después tu acuario: Asignación de parámetros es la segunda fila.")
+![Los ajustes del acuario en Cora Mobile, con Asignación de parámetros y Socios conectados](img/mobile-tank-settings.webp "Ajustes y después tu acuario: Asignación de parámetros está en Lecturas y alertas.")
 
 Está entre **Editar acuario** y **Umbrales de alerta**. **Editar acuario**, en el menú del acuario del panel, no la tiene. También puedes llegar desde la página de dispositivo de Neptune Apex.
 

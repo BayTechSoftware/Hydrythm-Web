@@ -9,7 +9,7 @@ group: Equipment
 
 Use **Parameter Mapping** to tell Cora which parameter each reading shows as and, when two devices report the same thing, which one to trust. Go to **Settings**, open the tank, and tap **Parameter Mapping**.
 
-![Tank settings in Cora Mobile, with Parameter Mapping and Connected partners](img/mobile-tank-settings.webp "Settings, then your tank: Parameter Mapping is the second row.")
+![Tank settings in Cora Mobile, with Parameter Mapping and Connected partners](img/mobile-tank-settings.webp "Settings, then your tank: Parameter Mapping is under Readings and alerts.")
 
 It sits between **Edit tank** and **Alert thresholds**. **Edit tank**, in the tank menu on the dashboard, doesn't have it. You can also reach it from the Neptune Apex device page.
 

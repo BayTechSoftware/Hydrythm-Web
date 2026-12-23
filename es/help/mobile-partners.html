@@ -182,7 +182,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Antes de conectar, con la lista de lo que una empresa puede y no puede hacer"><img src="/help/img/mobile-partners-consent.webp" alt="Antes de conectar, con la lista de lo que una empresa puede y no puede hacer" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>Antes de conectar: qué verá la empresa y que no puede controlar nada.</figcaption></figure>
 <p>El código funciona <strong>una sola vez</strong> y durante 15 minutos. Si caduca, aparece tachado y <strong>Obtener un código nuevo</strong> crea otro. Si cierras la hoja antes de que alguien lo use, el código deja de funcionar. Un código nuevo sustituye al que no se haya usado para ese acuario. Cora también limita cuántos códigos puedes crear por hora, así que no los crees en serie.</p>
 <p>Si la misma empresa vuelve a conectarse al acuario, la nueva conexión sustituye a la anterior.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La tarjeta de una empresa conectada en Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="La tarjeta de una empresa conectada en Cora Mobile" width="620" height="1348" loading="lazy" decoding="async"></button><figcaption>La tarjeta de una empresa, con sus dos interruptores y Desconectar. Aquí el nombre de la empresa está difuminado.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La tarjeta de una empresa conectada en Cora Mobile"><img src="/help/img/mobile-partners.webp" alt="La tarjeta de una empresa conectada en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>La tarjeta de una empresa, con sus tres interruptores y Desconectar. Aquí el nombre de la empresa está difuminado.</figcaption></figure>
 <p>Cada empresa conectada tiene una tarjeta con su nombre, la fecha de conexión y su último uso, o «Aún no se ha usado». Desliza la lista hacia abajo para actualizarla.</p>
 <h2 id="what-they-see">Qué puede ver la empresa</h2>
 <p>Una vez conectada, la empresa puede leer este acuario, y solo este:</p>
@@ -606,7 +606,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

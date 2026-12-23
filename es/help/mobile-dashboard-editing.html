@@ -177,7 +177,7 @@
 <p>El editor del panel decide qué widgets aparecen en el panel de un acuario y cómo se colocan. Cada acuario tiene su propio diseño, y ese diseño sigue a tu cuenta en cualquier teléfono en el que inicies sesión.</p>
 <h2 id="opening-the-editor">Abrir el editor</h2>
 <p>Toca <strong>Editar panel</strong>, junto al encabezado <strong>Parámetros</strong>. Si has ocultado <strong>Parámetros</strong>, el botón está al final del panel. El editor se abre como <strong>Editar panel</strong>, con la indicación <strong>Mantén presionada una tarjeta para moverla. Tócala para configurarla.</strong></p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La pantalla Editar panel en Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="La pantalla Editar panel en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Las columnas arriba y después cada tarjeta con su nombre y su tipo. Toca una cruz roja para quitarla.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: La pantalla Editar panel en Cora Mobile"><img src="/help/img/mobile-edit.webp" alt="La pantalla Editar panel en Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Las columnas arriba, luego las secciones y después cada tarjeta con su nombre y su tipo. Toca una cruz roja para quitarla.</figcaption></figure>
 <h2 id="setting-the-column-count">Elegir el número de columnas</h2>
 <p>Elige <strong>2</strong>, <strong>3</strong> o <strong>4</strong> junto a <strong>COLUMNAS</strong>, arriba del editor. La cuadrícula crece hacia abajo cuando añades widgets, y el panel se desplaza.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Columnas</th><th>Cuándo usarlas</th></tr></thead><tbody><tr><td data-th="Columnas">2</td><td data-th="Cuándo usarlas">Sigues pocos parámetros y quieres tarjetas grandes</td></tr><tr><td data-th="Columnas">3</td><td data-th="Cuándo usarlas">La opción predeterminada. Va bien en la mayoría de acuarios</td></tr><tr><td data-th="Columnas">4</td><td data-th="Cuándo usarlas">Quieres una vista densa o tienes un teléfono grande</td></tr></tbody></table></div>
@@ -600,7 +600,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

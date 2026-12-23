@@ -11,7 +11,7 @@ Auf dieser Seite gibst du einer Jecod-Pumpe einen **Zeitplan**: eine Folge von Z
 
 Leuchten und Pumpen anderer Marken haben ihre Zeitpläne auf ihren eigenen Seiten: ReefDose von Red Sea unter [Deine Ausrüstung steuern](/help/mobile-device-control#red-sea).
 
-![Eine Jecod-Pumpenseite in Cora Mobile mit gewähltem Zeitplan](img/mobile-schedules.webp "Oben Zeitplan gewählt, dann die Futterpause und der Tagesgraph.")
+![Eine Jecod-Pumpenseite in Cora Mobile mit ihrem Zeitplan](img/mobile-schedules.webp "Fütterungsmodus und Manueller Modus, was die Pumpe gerade tut, dann ihr Zeitplan mit dem Tagesgraphen.")
 
 ## Manuell oder Zeitplan {#same-all-day-or-schedule}
 

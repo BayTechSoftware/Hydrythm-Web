@@ -197,7 +197,7 @@
 <p>Vale solo per questo schermo e si applica subito.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: Impostazioni audio e voce su Cora Max, con l’interruttore Suoni al tocco"><img src="/help/img/max-sound-voice.webp" alt="Impostazioni audio e voce su Cora Max, con l’interruttore Suoni al tocco" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Audio e voce: Altoparlante, Suono degli avvisi, Avvisi parlati, Suoni al tocco e Parola di attivazione.</figcaption></figure>
 <p><strong>Per vedere quali dispositivi rispondono:</strong> vai in <strong>Impostazioni → Questo schermo → Stato</strong>. Ogni vasca ha una scheda. <strong>Dispositivi</strong> mostra quanti dei suoi dispositivi rispondono e <strong>Non rispondono</strong> nomina quelli che tacciono, così sai quale controllare. In una vasca con un Apex, <strong>Polling dell’Apex</strong> dice <em>Un altro dispositivo sta facendo il polling di questa vasca</em> quando un altro Cora Max legge quell’Apex; <strong>Ultimo polling</strong> e <strong>Ultima scrittura cloud</strong> restano allora vuoti su questo schermo.</p>
-<figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: La scheda di una vasca in Stato su Cora Max"><img src="/help/img/max-status-card.webp" alt="La scheda di una vasca in Stato su Cora Max" width="1280" height="394" loading="lazy" decoding="async"></button><figcaption>La scheda Stato di una vasca. I nomi sotto Non rispondono sono sfocati qui.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Ingrandisci: La scheda di una vasca in Stato su Cora Max"><img src="/help/img/max-status-card.webp" alt="La scheda di una vasca in Stato su Cora Max" width="1280" height="345" loading="lazy" decoding="async"></button><figcaption>La scheda Stato di una vasca. I nomi sotto Non rispondono sono sfocati qui.</figcaption></figure>
 <p><strong>Aiuto e assistenza</strong> mostra anche un codice QR. Inquadralo con il telefono per aprire questa guida nella tua lingua.</p>
 <p>Quando lo schermo è attenuato, il primo tocco lo risveglia soltanto. Non preme niente.</p>
 <aside class="cal cal-note"><p class="cal-t">La lingua vale per tutto il tuo account</p><p>Quando cambi <strong>Lingua</strong>, ogni telefono e ogni Cora Max del tuo account cambiano insieme alla lingua. I nuovi report, avvisi e briefing arrivano nella nuova lingua. I report e gli avvisi che hai già restano nella lingua in cui sono stati scritti e non vengono tradotti di nuovo.</p></aside>
@@ -623,7 +623,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=5bdf47ecc0').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=943fee79fe').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -30,7 +30,7 @@ Der Code gilt **einmal** und 15 Minuten lang. Läuft er ab, ist er durchgestrich
 
 Verbindet sich dieselbe Firma erneut mit dem Becken, ersetzt die neue Verbindung ihre frühere.
 
-![Die Karte einer verbundenen Firma in Cora Mobile](img/mobile-partners.webp "Die Karte einer Firma, mit ihren zwei Schaltern und Trennen. Der Name der Firma ist hier unkenntlich gemacht.")
+![Die Karte einer verbundenen Firma in Cora Mobile](img/mobile-partners.webp "Die Karte einer Firma, mit ihren drei Schaltern und Trennen. Der Name der Firma ist hier unkenntlich gemacht.")
 
 Jede verbundene Firma bekommt eine Karte mit ihrem Namen, dem Verbindungsdatum und der letzten Nutzung oder „Noch nicht genutzt“. Zieh die Liste nach unten, um sie zu aktualisieren.
 

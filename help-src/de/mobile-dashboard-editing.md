@@ -14,7 +14,7 @@ Der Dashboard-Editor legt fest, welche Widgets auf dem Dashboard eines Beckens e
 
 Tippe auf **Dashboard bearbeiten** neben der Überschrift **Wasserwerte**. Hast du **Wasserwerte** ausgeblendet, sitzt die Taste unten auf dem Dashboard. Der Editor öffnet sich als **Dashboard bearbeiten**, mit dem Hinweis **Lange auf eine Kachel drücken, um sie zu verschieben. Tippen zum Konfigurieren.**
 
-![Der Bildschirm Dashboard bearbeiten in Cora Mobile](img/mobile-edit.webp "Oben die Spalten, dann jede Kachel mit ihrem Namen und Typ. Tippe auf ein rotes Kreuz, um sie zu entfernen.")
+![Der Bildschirm Dashboard bearbeiten in Cora Mobile](img/mobile-edit.webp "Oben die Spalten, dann die Abschnitte, dann jede Kachel mit ihrem Namen und Typ. Tippe auf ein rotes Kreuz, um sie zu entfernen.")
 
 ## Die Spaltenzahl festlegen {#setting-the-column-count}
 

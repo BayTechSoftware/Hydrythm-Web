@@ -11,7 +11,7 @@ El modo vacaciones ayuda a otra persona a cuidar tu acuario mientras no estás. 
 
 Ve a Ajustes → tu acuario → **Modo vacaciones**, en **Compartir**. Si tienes más de un acuario, elige el acuario arriba. Cada acuario tiene su propio plan.
 
-![Modo vacaciones en Cora Mobile](img/mobile-vacation.webp "El acuario, un recordatorio de que las alertas te siguen llegando a ti, las fechas del viaje y la lista para el cuidador.")
+![Modo vacaciones en Cora Mobile](img/mobile-vacation.webp "El acuario, las fechas del viaje y la lista para el cuidador.")
 
 ## Prepararlo {#setting-it-up}
 

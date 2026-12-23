@@ -182,7 +182,7 @@
 <p>Or tap the <strong>Cora Assistant</strong> icon in the top bar. Cora starts listening right away and answers out loud. There's no confirmation step, so if you tapped it by mistake, tap <strong>Cancel</strong>. Nothing is lost.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Cora Assistant listening on Cora Max, with a Cancel button, over the dimmed dashboard"><img src="/help/img/max-voice-session.webp" alt="Cora Assistant listening on Cora Max, with a Cancel button, over the dimmed dashboard" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Cora Assistant listening, with Cancel underneath.</figcaption></figure>
 <h2 id="sound-and-wake-word-settings">Sound and wake word settings</h2>
-<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Alert sound, Spoken alerts and Wake word switches on Cora Max, with the Reef Buddy briefing switch below"><img src="/help/img/max-voice.webp" alt="Alert sound, Spoken alerts and Wake word switches on Cora Max, with the Reef Buddy briefing switch below" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Alert sound, Spoken alerts and Wake word, with Reef Buddy below them.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: Spoken alerts, Tap sounds and Wake word switches on Cora Max, with the Reef Buddy briefing switch below"><img src="/help/img/max-voice.webp" alt="Spoken alerts, Tap sounds and Wake word switches on Cora Max, with the Reef Buddy briefing switch below" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Spoken alerts, Tap sounds and Wake word, with Reef Buddy below them.</figcaption></figure>
 <p>These are in <strong>Settings → This screen → Sound and voice</strong>, and apply to this screen only.</p>
 <ul><li><strong>Wake word</strong> turns background listening on or off. With it off, tapping the <strong>Cora Assistant</strong> icon still works, so use this if you'd rather the screen wasn't listening all the time.</li><li><strong>Speaker</strong> picks where sound comes out: <strong>Internal</strong>, <strong>3.5 mm</strong> or <strong>BT</strong> (Bluetooth). For voice, the internal speaker is the weakest of the three. <strong>BT</strong> opens <strong>Pair a Bluetooth speaker</strong>, where you put your speaker in pairing mode and pick it from the list.</li></ul>
 <h2 id="which-device-answers-hey-cora">Which device answers "Hey Cora"</h2>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=d4910f8358').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=fa59bd21e9').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

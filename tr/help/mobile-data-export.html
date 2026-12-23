@@ -175,7 +175,7 @@
       
       <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#exporting">Dışa aktarma</a></li><li><a href="#cikis-yapmak-ile-silmek-arasindaki-fark">Çıkış yapmak ile silmek arasındaki fark</a></li><li><a href="#deleting-your-account">Hesabınızı silme</a></li><li><a href="#contributing-anonymised-data">Anonimleştirilmiş veriye katkı</a></li><li><a href="#cora-neleri-saklar">Cora neleri saklar</a></li></ul></nav>
 <p>Akvaryum kayıtlarınız size aittir. Bu sayfa onları nasıl dışa aktaracağınızı ve isterseniz hesabınızı nasıl sileceğinizi gösterir.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Verilerimi Dışa Aktar ve Hesabı Sil"><img src="/help/img/mobile-data.webp" alt="Cora Mobile&#x27;da Verilerimi Dışa Aktar ve Hesabı Sil" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Verilerimi Dışa Aktar ve Hesabı Sil.</figcaption></figure>
+<figure class="shot"><button type="button" class="zoom" aria-label="Büyüt: Cora Mobile&#x27;da Verilerimi Dışa Aktar ve Hesabı Sil"><img src="/help/img/mobile-data.webp" alt="Cora Mobile&#x27;da Verilerimi Dışa Aktar ve Hesabı Sil" width="620" height="438" loading="lazy" decoding="async"></button><figcaption>Verilerimi Dışa Aktar ve Hesabı Sil.</figcaption></figure>
 <h2 id="exporting">Dışa aktarma</h2>
 <ol><li><strong>Ayarlar</strong>'ı açın ve <strong>Gizlilik ve veriler</strong>'e kaydırın.</li><li><strong>Verilerimi Dışa Aktar</strong>'a dokunun.</li></ol>
 <p>Dışa aktarma, ücretsiz plan dahil <strong>her planda ücretsizdir</strong>.</p>
@@ -594,7 +594,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=35460de34e').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=0fd4ba662a').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

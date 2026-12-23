@@ -176,7 +176,7 @@
       <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#the-product-library">Biblioteka produktów</a></li><li><a href="#adding-your-own">Własny produkt</a></li><li><a href="#the-dose-calculator">Kalkulator dawek</a></li><li><a href="#consumption">Zużycie</a></li><li><a href="#dosing-equipment">Sprzęt dozujący</a></li></ul></nav>
 <p>Cora policzy dawki tylko wtedy, gdy wie, jak mocne są Twoje produkty. Ta strona opisuje listę produktów i korzystający z niej kalkulator dawek.</p>
 <p>Przejdź do zakładki <strong>Wiedza</strong>, a potem do <strong>Biblioteka suplementów</strong>.</p>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Biblioteka suplementów"><img src="/help/img/mobile-dosing.webp" alt="Biblioteka suplementów" width="620" height="1323" loading="lazy" decoding="async"></button><figcaption>Każdy produkt ma stężenie, z którego Cora liczy dawki i zużycie.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Biblioteka suplementów"><img src="/help/img/mobile-dosing.webp" alt="Biblioteka suplementów" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Każdy produkt ma stężenie, z którego Cora liczy dawki i zużycie.</figcaption></figure>
 <h2 id="the-product-library">Biblioteka produktów</h2>
 <p><strong>Biblioteka suplementów</strong> ma już na liście popularne produkty, pogrupowane w <strong>Alkaliczność (dKH)</strong>, <strong>Wapń (ppm)</strong> i <strong>Magnez (ppm)</strong>. Znajdź swój i dotknij go, żeby sprawdzić stężenie.</p>
 <p>Każde stężenie mówi, o ile 1 ml (albo 1 g produktu sypkiego) podnosi parametr w określonej objętości wody. To ta liczba zamienia „5 ml” w „+0,2 dKH w Twoim akwarium”. Na górze przełączasz między <strong>na 100 l</strong> a <strong>na 100 gal</strong>.</p>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=42677f0ecb').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=74cd44b8e5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

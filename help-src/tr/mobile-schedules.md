@@ -11,7 +11,7 @@ Bir Jecod pompasına **günlük zamanlama** vermek için bu sayfayı kullanın: 
 
 Diğer markaların ışıkları ve pompaları zamanlamalarını kendi sayfalarında tutar: Red Sea'nin ReefDose'u [Ekipmanınızı kontrol etme](/help/mobile-device-control#red-sea) sayfasında.
 
-![Cora Mobile'da Zamanlama seçili bir Jecod pompası sayfası](img/mobile-schedules.webp "Üstte Zamanlama seçili, ardından besleme duraklatması ve gün grafiği.")
+![Cora Mobile'da zamanlamasıyla bir Jecod pompası sayfası](img/mobile-schedules.webp "Besleme Modu ve Manuel Mod, pompanın şu anda ne yaptığı, ardından gün grafiğiyle zamanlaması.")
 
 ## Manuel ya da Zamanlama {#same-all-day-or-schedule}
 

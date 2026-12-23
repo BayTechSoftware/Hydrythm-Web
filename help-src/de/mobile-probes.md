@@ -9,7 +9,7 @@ group: Equipment
 
 Mit der **Parameterzuordnung** legst du fest, als welcher Parameter jeder Messwert angezeigt wird und, wenn zwei Geräte dasselbe melden, welchem du vertraust. Geh zu **Einstellungen**, öffne das Becken und tippe auf **Parameterzuordnung**.
 
-![Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner](img/mobile-tank-settings.webp "Einstellungen, dann dein Becken: Die Parameterzuordnung ist die zweite Zeile.")
+![Beckeneinstellungen in Cora Mobile, mit Parameterzuordnung und Verbundene Partner](img/mobile-tank-settings.webp "Einstellungen, dann dein Becken: Die Parameterzuordnung steht unter Messwerte und Warnungen.")
 
 Sie steht zwischen **Becken bearbeiten** und **Warnschwellen**. **Becken bearbeiten** im Beckenmenü auf dem Dashboard hat sie nicht. Du erreichst sie auch über die Geräteseite von Neptune Apex.
 

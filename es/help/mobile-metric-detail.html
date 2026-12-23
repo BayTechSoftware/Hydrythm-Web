@@ -177,7 +177,7 @@
 <p>Un widget te da un número. Tócalo para ver la historia que hay detrás de ese número.</p>
 <p>Hay dos formas de entrar. Toca un widget del panel, o toca <strong>Historial</strong> en <strong>Más para este acuario → Registros</strong> y elige un parámetro. <strong>Historial</strong> lista todos los parámetros que tienen datos, aunque no tengan widget en el panel.</p>
 <h2 id="what-you-get">Qué encuentras</h2>
-<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Ver un parámetro a fondo"><img src="/help/img/mobile-metric-detail.webp" alt="Ver un parámetro a fondo" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Arriba los desplegables y luego el gráfico con tu franja de alerta sombreada.</figcaption></figure>
+<figure class="shot phone"><button type="button" class="zoom" aria-label="Ampliar: Ver un parámetro a fondo"><img src="/help/img/mobile-metric-detail.webp" alt="Ver un parámetro a fondo" width="620" height="1149" loading="lazy" decoding="async"></button><figcaption>Arriba los desplegables y luego el gráfico con tu franja de alerta sombreada.</figcaption></figure>
 <ul><li>Un gráfico de historial. La fila de encima fija lo que muestra. <strong>Parámetro</strong> pasa a cualquier otro parámetro que tenga datos y conserva tu periodo. <strong>Periodo</strong> va de 1h, pasando por 6h, 12h, 24h, 3d, 7d, 15d, 30d, 90d, 180d y 360d, hasta Todo. <strong>Fuente</strong> empieza en <strong>Todas las fuentes</strong> y lista las fuentes que informan de este parámetro en este acuario, como <em>Apex</em>, <em>Cora</em>, <em>Red Sea™</em> o <em>Manual</em>. Elige una para ver solo sus lecturas.</li><li><strong>Comparar</strong>, al final de la misma fila, dibuja un segundo parámetro en el gráfico, como alcalinidad con calcio o pH con temperatura. El botón pasa a decir <strong>vs</strong> y el nombre del otro parámetro. Vuelve a tocarlo para quitar la segunda línea.</li><li>Una fila con <strong>Más reciente</strong>, <strong>Mín</strong>, <strong>Prom</strong> y <strong>Máx</strong> del periodo que tienes en pantalla.</li><li>Iconos en la barra superior: <strong>Lecturas</strong> abre la lista de lecturas sin procesar, y <strong>Registrar cuidado de sonda</strong> anota una calibración o una limpieza. Para la alcalinidad, el calcio y el magnesio también está la calculadora de dosis, que usa el volumen del acuario de tu <a href="/es/help/mobile-tank-profile">perfil del acuario</a> y las concentraciones de <a href="/es/help/mobile-dosing">Dosificación</a>.</li></ul>
 <p>La pantalla siempre se abre en 24h y <strong>Todas las fuentes</strong>. No recuerda lo que elegiste la última vez.</p>
 <p>La gravedad específica (SG) siempre muestra tres o cuatro decimales, así que 1,022 no se convierte en 1,02. Es igual en Cora Mobile y Cora Max, en el panel, en el gráfico y en la lista de lecturas.</p>
@@ -597,7 +597,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f4e88308a5').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';
