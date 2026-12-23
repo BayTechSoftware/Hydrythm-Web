@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem
 description: Otwórz stronę urządzenia, żeby zobaczyć jego stan na żywo i przełączać gniazda, pompy, głowice dozujące i testery, marka po marce.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ Wartości domyślne i inne materiały eksploatacyjne opisują [Materiały eksplo
 
 Strona pompy pokazuje bieżący wzór fali (tryb) i intensywność, a Ty możesz zmienić oba. Każda strona pompy cyrkulacyjnej w Cora Mobile (Jecod) ma ten sam układ: stan w wierszu tytułu, obok nazwy pompy, potem górna karta z przełącznikiem zasilania i **Karmienie**, a potem przełącznik z **Ręcznie** i **Harmonogram** oraz karta dla każdego z nich. Przełącznik oznacza działający tryb napisem *· działa*, a strona otwiera się na nim.
 
-Każda zmiana harmonogramu przechodzi przez edytor harmonogramu i nic nie jest wysyłane, dopóki nie dotkniesz tam **Zapisz w pompie**. Układanie programu dnia, jego kopiowanie z innych pomp lub na inne pompy, zapisywanie i udostępnianie opisują [Harmonogramy sprzętu](/help/mobile-schedules).
+Każda zmiana harmonogramu przechodzi przez edytor harmonogramu i nic nie jest wysyłane, dopóki nie dotkniesz tam **Zastosuj**. Układanie programu dnia, jego kopiowanie z innych pomp lub na inne pompy, zapisywanie i udostępnianie opisują [Harmonogramy sprzętu](/help/mobile-schedules).
 
 Jeśli pompa należy do grupy, strona pokazuje jej rolę, na przykład **Prowadzi grupę**, **Podąża: zgodnie** albo **Podąża: przemiennie**.
 
@@ -210,7 +210,7 @@ Pompa Bluetooth musi być w zasięgu telefonu, żeby uruchomić karmienie, a pom
 
 ### Praca w przeciwfazie do innej pompy {#jecod-anti-sync}
 
-W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zapisz w pompie**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
+W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zastosuj**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
 
 
 ## AquaWiz {#aquawiz}

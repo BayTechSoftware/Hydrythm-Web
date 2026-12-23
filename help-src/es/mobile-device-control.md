@@ -2,7 +2,7 @@
 title: Controlar tus equipos
 description: Abre la página de un dispositivo para ver su estado en directo y manejar tomas, bombas, cabezales de dosificación y analizadores, marca a marca.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ Los valores predeterminados y otros consumibles están en [Consumibles](/help/mo
 
 La página de la bomba muestra el patrón de olas (modo) y la intensidad actuales, y puedes cambiar los dos. Todas las páginas de bombas de circulación en Cora Mobile (Jecod) tienen la misma organización: el estado en la fila del título, junto al nombre de la bomba, luego la tarjeta superior con el interruptor y **Alimentación**, y luego un selector con **Manual** y **Horario** y una tarjeta para cada uno. El selector marca el que está en marcha con *· en marcha*, y la página se abre en él.
 
-Todo cambio en el horario pasa por el editor del horario, y no se envía nada hasta que tocas **Guardar en la bomba** allí. Crear un horario diario, y copiarlo desde otras bombas o a ellas, guardarlo o compartirlo, se explica en [Programar equipos](/help/mobile-schedules).
+Todo cambio en el horario pasa por el editor del horario, y no se envía nada hasta que tocas **Aplicar** allí. Crear un horario diario, y copiarlo desde otras bombas o a ellas, guardarlo o compartirlo, se explica en [Programar equipos](/help/mobile-schedules).
 
 Si la bomba forma parte de un grupo, la página muestra su papel, como **Lidera el grupo**, **Sigue: en sincronía** o **Sigue: alternando**.
 
@@ -210,7 +210,7 @@ Una bomba Bluetooth tiene que estar al alcance de tu teléfono para empezar una 
 
 ### Funcionar en oposición a otra bomba {#jecod-anti-sync}
 
-En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Guardar en la bomba**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
+En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Aplicar**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
 
 
 ## AquaWiz {#aquawiz}

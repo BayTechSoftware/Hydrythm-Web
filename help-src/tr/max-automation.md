@@ -2,7 +2,7 @@
 title: Cora Max'te sahneler
 description: Cora Max'te sahneleri oluşturun, çalıştırın, düzenleyin ve silin: Ayarlar, Sahneler ya da panodaki bir sahne kutucuğundan, bir sahnenin içerebileceği her adım türüyle.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 9
 group: Alerts and automation
 twin: mobile-automation

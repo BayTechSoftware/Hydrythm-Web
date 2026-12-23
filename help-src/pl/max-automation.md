@@ -2,7 +2,7 @@
 title: Sceny na Cora Max
 description: Twórz, uruchamiaj, edytuj i usuwaj sceny na Cora Max, z Ustawienia, Sceny albo z kafelka sceny na panelu, ze wszystkimi rodzajami kroków, jakie scena może mieć.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 9
 group: Alerts and automation
 twin: mobile-automation

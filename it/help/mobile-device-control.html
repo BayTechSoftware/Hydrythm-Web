@@ -244,7 +244,7 @@
 <p>I valori predefiniti e gli altri materiali di consumo sono in <a href="/it/help/mobile-consumables">Materiali di consumo</a>.</p>
 <h2 id="jecod">Pompe Jecod / Jebao™</h2>
 <p>La pagina della pompa mostra lo schema d'onda attuale (modalità) e l'intensità, e puoi cambiarli entrambi. Ogni pagina di pompa di movimento in Cora Mobile (Jecod) ha la stessa struttura: lo stato nella riga del titolo, accanto al nome della pompa, poi la scheda in alto con l'interruttore e <strong>Alimentazione</strong>, poi un selettore con <strong>Manuale</strong> e <strong>Programmazione</strong> e una scheda per ciascuno. Il selettore segna quello in corso con <em>· in corso</em>, e la pagina si apre su di esso.</p>
-<p>Ogni modifica alla programmazione passa dall'editor della programmazione, e non viene inviato nulla finché non tocchi <strong>Salva sulla pompa</strong> lì. Creare una programmazione giornaliera, e copiarla da altre pompe o su altre pompe, salvarla o condividerla, è spiegato in <a href="/it/help/mobile-schedules">Programmare l'attrezzatura</a>.</p>
+<p>Ogni modifica alla programmazione passa dall'editor della programmazione, e non viene inviato nulla finché non tocchi <strong>Applica</strong> lì. Creare una programmazione giornaliera, e copiarla da altre pompe o su altre pompe, salvarla o condividerla, è spiegato in <a href="/it/help/mobile-schedules">Programmare l'attrezzatura</a>.</p>
 <p>Se la pompa fa parte di un gruppo, la pagina mostra il suo ruolo, come <strong>Guida il gruppo</strong>, <strong>Segue: in sincrono</strong> o <strong>Segue: alternata</strong>.</p>
 <h3 id="jecod-feeding">Pausa per l'alimentazione</h3>
 <p>Avvia una pausa per l'alimentazione da <strong>Alimentazione</strong> nella pagina della pompa: tocca <strong>5</strong>, <strong>10</strong>, <strong>15</strong> o <strong>30</strong> min. Alcune pompe terminano la pausa da sole, e la pagina dice <em>La pompa termina questa fase da sola.</em></p>
@@ -254,7 +254,7 @@
 <h3 id="jecod-fault-checks">Controlli guasti</h3>
 <p><strong>Controlli guasti</strong> imposta ogni quanto Cora rilegge la pompa per poterti avvisare di un guasto, come una pompa bloccata o una che gira a secco. Se lo spegni, quegli avvisi si fermano per quella pompa. I controlli guasti richiedono un Cora Max nella vasca. La tua scelta viene salvata e i controlli partono quando ne aggiungi uno. <strong>Usa questo per ogni pompa su questa vasca</strong> copia l'impostazione su tutte.</p>
 <h3 id="jecod-anti-sync">Far andare in opposizione a un'altra pompa</h3>
-<p>Nell'editor del programma, <strong>Anti-sync da</strong> carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in <strong>In opposizione a quale pompa?</strong> A questa pompa non viene inviato nulla finché non tocchi <strong>Salva sulla pompa</strong>. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice <em>Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.</em></p>
+<p>Nell'editor del programma, <strong>Anti-sync da</strong> carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in <strong>In opposizione a quale pompa?</strong> A questa pompa non viene inviato nulla finché non tocchi <strong>Applica</strong>. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice <em>Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.</em></p>
 <h2 id="aquawiz">AquaWiz</h2>
 <p>La scheda AquaWiz mostra le tue letture di alcalinità, e il pH se la tua unità lo riporta. Cora non può comandare un AquaWiz, quindi cambia le sue impostazioni nell'app AquaWiz.</p>
 <p>Sotto <strong>Controller</strong> nella pagina del dispositivo, Cora mostra ciò che il controller riporta, ogni riga solo se la riporta:</p>
@@ -266,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Cosa succede dopo che hai cambiato qualcosa</h2>
 <p>Ogni modifica viene registrata nel <a href="/it/help/mobile-activity">Registro attività</a>, con la superficie da cui è arrivata. Se un dispositivo non accetta una modifica, anche questo viene registrato lì.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-connections"><span>Precedente</span><b>Collegare la tua attrezzatura</b></a><a class="pn-n" href="/it/help/mobile-schedules"><span>Successivo</span><b>Programmare l&#x27;attrezzatura</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.423 e Cora Mobile 1.4.74. Ultimo controllo il 2026-12-22.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.426 e Cora Mobile 1.4.75. Ultimo controllo il 2026-12-23.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -657,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=943fee79fe').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=9e17e8dd18').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -2,7 +2,7 @@
 title: Automatisations et scènes
 description: Faites agir Cora tout seul selon une mesure, une alerte, un nourrissage, une heure ou un appareil qui se déconnecte, et regroupez des actions en scènes lancées d’un appui.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

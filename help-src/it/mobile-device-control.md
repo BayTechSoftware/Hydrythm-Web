@@ -2,7 +2,7 @@
 title: Controllare la tua attrezzatura
 description: Apri la pagina di un dispositivo per vederne lo stato in tempo reale e comandare prese, pompe, teste di dosaggio e tester, marca per marca.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ I valori predefiniti e gli altri materiali di consumo sono in [Materiali di cons
 
 La pagina della pompa mostra lo schema d'onda attuale (modalità) e l'intensità, e puoi cambiarli entrambi. Ogni pagina di pompa di movimento in Cora Mobile (Jecod) ha la stessa struttura: lo stato nella riga del titolo, accanto al nome della pompa, poi la scheda in alto con l'interruttore e **Alimentazione**, poi un selettore con **Manuale** e **Programmazione** e una scheda per ciascuno. Il selettore segna quello in corso con *· in corso*, e la pagina si apre su di esso.
 
-Ogni modifica alla programmazione passa dall'editor della programmazione, e non viene inviato nulla finché non tocchi **Salva sulla pompa** lì. Creare una programmazione giornaliera, e copiarla da altre pompe o su altre pompe, salvarla o condividerla, è spiegato in [Programmare l'attrezzatura](/help/mobile-schedules).
+Ogni modifica alla programmazione passa dall'editor della programmazione, e non viene inviato nulla finché non tocchi **Applica** lì. Creare una programmazione giornaliera, e copiarla da altre pompe o su altre pompe, salvarla o condividerla, è spiegato in [Programmare l'attrezzatura](/help/mobile-schedules).
 
 Se la pompa fa parte di un gruppo, la pagina mostra il suo ruolo, come **Guida il gruppo**, **Segue: in sincrono** o **Segue: alternata**.
 
@@ -210,7 +210,7 @@ Una pompa Bluetooth deve essere a portata del telefono per avviare un'alimentazi
 
 ### Far andare in opposizione a un'altra pompa {#jecod-anti-sync}
 
-Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Salva sulla pompa**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
+Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Applica**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
 
 
 ## AquaWiz {#aquawiz}

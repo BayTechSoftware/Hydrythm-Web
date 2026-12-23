@@ -2,7 +2,7 @@
 title: Automatizaciones y escenas
 description: Haz que Cora actúe sola ante una lectura, una alerta, una alimentación, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

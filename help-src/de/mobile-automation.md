@@ -2,7 +2,7 @@
 title: Automationen und Szenen
 description: Cora von selbst handeln lassen, wenn ein Messwert, eine Warnung, eine Fütterung, eine Uhrzeit oder ein Gerät offline geht, und Aktionen zu Ein-Tipp-Szenen bündeln.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

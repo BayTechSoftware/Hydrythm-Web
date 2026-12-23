@@ -244,7 +244,7 @@
 <p>Los valores predeterminados y otros consumibles están en <a href="/es/help/mobile-consumables">Consumibles</a>.</p>
 <h2 id="jecod">Bombas Jecod / Jebao™</h2>
 <p>La página de la bomba muestra el patrón de olas (modo) y la intensidad actuales, y puedes cambiar los dos. Todas las páginas de bombas de circulación en Cora Mobile (Jecod) tienen la misma organización: el estado en la fila del título, junto al nombre de la bomba, luego la tarjeta superior con el interruptor y <strong>Alimentación</strong>, y luego un selector con <strong>Manual</strong> y <strong>Horario</strong> y una tarjeta para cada uno. El selector marca el que está en marcha con <em>· en marcha</em>, y la página se abre en él.</p>
-<p>Todo cambio en el horario pasa por el editor del horario, y no se envía nada hasta que tocas <strong>Guardar en la bomba</strong> allí. Crear un horario diario, y copiarlo desde otras bombas o a ellas, guardarlo o compartirlo, se explica en <a href="/es/help/mobile-schedules">Programar equipos</a>.</p>
+<p>Todo cambio en el horario pasa por el editor del horario, y no se envía nada hasta que tocas <strong>Aplicar</strong> allí. Crear un horario diario, y copiarlo desde otras bombas o a ellas, guardarlo o compartirlo, se explica en <a href="/es/help/mobile-schedules">Programar equipos</a>.</p>
 <p>Si la bomba forma parte de un grupo, la página muestra su papel, como <strong>Lidera el grupo</strong>, <strong>Sigue: en sincronía</strong> o <strong>Sigue: alternando</strong>.</p>
 <h3 id="jecod-feeding">Pausa de alimentación</h3>
 <p>Empieza una pausa de alimentación desde <strong>Alimentación</strong> en la página de la bomba: toca <strong>5</strong>, <strong>10</strong>, <strong>15</strong> o <strong>30</strong> min. Algunas bombas terminan la pausa por sí mismas, y la página dice <em>La bomba termina esto por sí misma.</em></p>
@@ -254,7 +254,7 @@
 <h3 id="jecod-fault-checks">Comprobaciones de fallos</h3>
 <p><strong>Comprobaciones de fallos</strong> fija cada cuánto vuelve a leer Cora la bomba para poder avisarte de un fallo, como una bomba atascada o una que funciona en seco. Si lo pones en desactivado, esos avisos se detienen para esa bomba. Las comprobaciones de fallos necesitan un Cora Max en el acuario. Tu elección se guarda y las comprobaciones empiezan cuando se añade uno. <strong>Usar esto para todas las bombas de este acuario</strong> copia el ajuste a todas ellas.</p>
 <h3 id="jecod-anti-sync">Funcionar en oposición a otra bomba</h3>
-<p>En el editor del horario, <strong>Anti-sync desde</strong> carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en <strong>¿En oposición a qué bomba?</strong> No se envía nada a esta bomba hasta que toques <strong>Guardar en la bomba</strong>. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice <em>Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.</em></p>
+<p>En el editor del horario, <strong>Anti-sync desde</strong> carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en <strong>¿En oposición a qué bomba?</strong> No se envía nada a esta bomba hasta que toques <strong>Aplicar</strong>. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice <em>Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.</em></p>
 <h2 id="aquawiz">AquaWiz</h2>
 <p>La tarjeta de AquaWiz muestra tus lecturas de alcalinidad, y el pH si tu unidad lo informa. Cora no puede controlar un AquaWiz, así que cambia sus ajustes en la app de AquaWiz.</p>
 <p>En <strong>Controlador</strong>, en la página del dispositivo, Cora muestra lo que informa el controlador, cada línea solo si la informa:</p>
@@ -266,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Qué pasa después de cambiar algo</h2>
 <p>Cada cambio queda registrado en el <a href="/es/help/mobile-activity">Registro de actividad</a>, con la superficie desde la que se hizo. Si un dispositivo no acepta un cambio, también queda registrado ahí.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-connections"><span>Anterior</span><b>Conectar tus equipos</b></a><a class="pn-n" href="/es/help/mobile-schedules"><span>Siguiente</span><b>Programar equipos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.423 y Cora Mobile 1.4.74. Última revisión el 2026-12-22.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.426 y Cora Mobile 1.4.75. Última revisión el 2026-12-23.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -657,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=f6f39e21ec').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=0f63a96b64').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

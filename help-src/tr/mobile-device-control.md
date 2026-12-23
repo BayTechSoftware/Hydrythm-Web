@@ -2,7 +2,7 @@
 title: Ekipmanınızı kontrol etme
 description: Canlı durumunu görmek ve prizleri, pompaları, dozaj kafalarını ve test cihazlarını marka marka değiştirmek için bir cihazın sayfasını açın.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ Varsayılanlar ve diğer sarf malzemeleri [Sarf malzemeleri](/help/mobile-consum
 
 Pompa sayfası mevcut dalga desenini (mod) ve yoğunluğu gösterir ve ikisini de değiştirebilirsiniz. Cora Mobile'daki her dalga pompası sayfası (Jecod) aynı düzene sahiptir: durum başlık satırında, pompanın adının yanında, ardından güç anahtarı ve **Besleme** bulunan üst kart, ardından **Manuel** ve **Zamanlama** seçenekli bir anahtar ve her biri için bir kart. Anahtar çalışanı *· çalışıyor* ile işaretler ve sayfa onda açılır.
 
-Zamanlamadaki her değişiklik zamanlama düzenleyicisinden geçer ve orada **Pompaya kaydet**'e dokunana kadar hiçbir şey gönderilmez. Günlük zamanlama hazırlamak, onu başka pompalardan ya da başka pompalara kopyalamak, kaydetmek ya da paylaşmak [Ekipman zamanlamaları](/help/mobile-schedules) sayfasında.
+Zamanlamadaki her değişiklik zamanlama düzenleyicisinden geçer ve orada **Uygula**'ya dokunana kadar hiçbir şey gönderilmez. Günlük zamanlama hazırlamak, onu başka pompalardan ya da başka pompalara kopyalamak, kaydetmek ya da paylaşmak [Ekipman zamanlamaları](/help/mobile-schedules) sayfasında.
 
 Pompa bir grubun parçasıysa sayfa onun rolünü gösterir, örneğin **Grubu yönetir**, **Takip eder: eş zamanlı** ya da **Takip eder: dönüşümlü**.
 
@@ -210,7 +210,7 @@ Bir besleme başlatmak için Bluetooth bir pompanın telefonunuzun menzilinde, b
 
 ### Başka bir pompanın tersine çalıştırma {#jecod-anti-sync}
 
-Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Pompaya kaydet**'e dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
+Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Uygula**'ya dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
 
 
 ## AquaWiz {#aquawiz}

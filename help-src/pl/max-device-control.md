@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem z Cora Max
 description: Strony urządzeń na Cora Max dla Neptune Apex, Trident i DŌS, Red Sea ReefBeat, Jecod i AquaWiz, według marki.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -110,17 +110,17 @@ W pompie Jecod górny pasek ma przełącznik, wzór działający teraz i **Karmi
 
 Działająca karta ma obwódkę i znacznik **Działa**. Pompa Jecod nie ma przycisku **Zakończ karmienie**. Każda pompa Jecod, która może się wstrzymać na czas karmienia, pokazuje przyciski **5**, **10**, **15** i **30** min. W Jecod Pro robi to samo kafelek Karmienie we wzorach fal, na 10 minut. Przez Cora Max oddalony od akwarium pompa Jecod karmi tylko przez 10 minut. Pompa, która teraz nie może karmić, pokazuje powód w jednym krótkim wierszu pod przyciskami, a długie dotknięcie pokazuje całe zdanie. Karmienie rozpoczęte z telefonu kończy też Cora Max: po upływie czasu pompa wraca do swojego programu.
 
-Programy dnia pomp Jecod możesz pisać przy ścianie tak samo jak w telefonie. Edytor jest taki sam, z wykresem dnia, listą okresów i rzędem akcji. Plany na karcie Harmonogram są tylko do odczytu: każda zmiana harmonogramu przechodzi przez edytor i nic nie jest wysyłane, dopóki nie dotkniesz tam **Zapisz w pompie**. Harmonogram wybrany w **Zapisane harmonogramy…** albo **Kopiuj z…** otwiera się w edytorze tak samo. Jeśli zamykasz edytor z niezapisanymi zmianami, najpierw pyta. Więcej w [Harmonogramach sprzętu](/help/mobile-schedules).
+Programy dnia pomp Jecod możesz pisać przy ścianie tak samo jak w telefonie. Edytor jest taki sam, z wykresem dnia, wybranym blokiem i rzędem przycisków. Plany na karcie Harmonogram są tylko do odczytu: każda zmiana harmonogramu przechodzi przez edytor i nic nie jest wysyłane, dopóki nie dotkniesz tam **Zastosuj**. Harmonogram wybrany w **Zapisane harmonogramy…** albo **Kopiuj z…** otwiera się w edytorze tak samo. Jeśli zamykasz edytor z niezapisanymi zmianami, najpierw pyta. Więcej w [Harmonogramach sprzętu](/help/mobile-schedules).
 
 ### Kopiowanie harmonogramu {#copying-a-schedule}
 
-**Kopiuj z…** pobiera harmonogram innej pompy cyrkulacyjnej z dowolnego akwarium obsługiwanego przez ten Cora Max. Każdy plan dostaje najbliższy tryb, jaki ma ta pompa, prędkości są ograniczane do tego, co może ona uruchomić, a **Co zmieni się w tej pompie** wymienia każdą zmianę. **Wczytaj do edytora** umieszcza kopię w edytorze tej pompy. Nic nie jest wysyłane, dopóki nie dotkniesz tam **Zapisz w pompie**. Pompa, której harmonogramu Cora jeszcze nie odczytała, jest wyszarzona, z podanym powodem.
+**Kopiuj z…** pobiera harmonogram innej pompy cyrkulacyjnej z dowolnego akwarium obsługiwanego przez ten Cora Max. Każdy plan dostaje najbliższy tryb, jaki ma ta pompa, prędkości są ograniczane do tego, co może ona uruchomić, a **Co zmieni się w tej pompie** wymienia każdą zmianę. **Wczytaj do edytora** umieszcza kopię w edytorze tej pompy. Nic nie jest wysyłane, dopóki nie dotkniesz tam **Zastosuj**. Pompa, której harmonogramu Cora jeszcze nie odczytała, jest wyszarzona, z podanym powodem.
 
 **Skopiuj harmonogram do…** przekazuje tę dobę innym pompom w każdym akwarium obsługiwanym przez ten Cora Max, każda wymieniona jako *Akwarium · Pompa*. Zaznacz pompy i dotknij **Przejrzyj**. Nic nie jest jeszcze wysyłane. **Przejrzyj kopie** wymienia każdą pompę z jej stanem, **Nie zapisano**, **Zapisano na pompie** albo **Niepowodzenie** z powodem, oraz z liczbą zmian, które dostaje. **Otwórz edytor** otwiera własny edytor tej pompy ze skopiowaną dobą, a dopiero jego zapis wysyła ją, tylko do tej pompy. Jeśli zapis się nie uda, wersja robocza zostaje, więc możesz spróbować ponownie. Jeśli wychodzisz, gdy część pomp nie jest zapisana, Cora najpierw pyta: *Odrzucić niezapisane kopie?*
 
 ### Praca w przeciwfazie do innej pompy {#jecod-anti-sync}
 
-W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zapisz w pompie**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
+W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zastosuj**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
 
 
 ## AquaWiz {#aquawiz}
@@ -162,7 +162,7 @@ Gdy akwarium pokazuje więcej niż jeden Cora Max, jeden z nich odczytuje sprzę
 Kilka rzeczy działa tylko na Cora Max przy akwarium.
 
 - **Zmierz, aby dozować** i **Zmierz ponownie** pojawiają się tylko tam. Gdy głowica jest już zmierzona, **Dozuj teraz** działa z każdego Cora Max.
-- Harmonogram Jecod zmienisz z innego Cora Max tylko wtedy, gdy Cora Max przy akwarium odczytał pompę w ciągu ostatniej godziny, i nigdy dla pompy, która łączy się tylko przez Bluetooth. Jedno **Zapisz w pompie** z innego Cora Max wysyła najwyżej 12 zmian, więc większą edycję wyślij w częściach.
+- Harmonogram Jecod zmienisz z innego Cora Max tylko wtedy, gdy Cora Max przy akwarium odczytał pompę w ciągu ostatniej godziny, i nigdy dla pompy, która łączy się tylko przez Bluetooth. Jedno **Zastosuj** z innego Cora Max wysyła najwyżej 12 zmian, więc większą edycję wyślij w częściach.
 
 ## Co zostało zmienione i przez co {#what-was-changed-and-by-what}
 

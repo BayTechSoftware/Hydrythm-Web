@@ -2,7 +2,7 @@
 title: Ausrüstung mit Cora Max steuern
 description: Geräteseiten auf Cora Max für Neptune Apex, Trident und DŌS, Red Sea ReefBeat, Jecod und AquaWiz, nach Marke sortiert.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 6
 group: Equipment
 twin: mobile-device-control
@@ -110,17 +110,17 @@ Bei einer Jecod-Pumpe enthält die obere Leiste den Ein/Aus-Schalter, das Muster
 
 Die Karte, die läuft, hat einen Rahmen und einen Chip **Läuft**. Eine Jecod-Pumpe hat keine Schaltfläche **Fütterung beenden**. Jede Jecod-Pumpe, die für die Fütterung pausieren kann, zeigt die Chips **5**, **10**, **15** und **30** Min. Bei einer Jecod Pro tut die Kachel Füttern in den Wellenmustern dasselbe, für 10 Minuten. Über ein Cora Max, das nicht am Becken ist, füttert eine Jecod-Pumpe nur 10 Minuten lang. Kann eine Pumpe gerade nicht füttern, steht der Grund in einer kurzen Zeile unter den Chips, und ein langer Druck zeigt den ganzen Satz. Eine vom Telefon gestartete Fütterung beendet auch das Cora Max: Läuft die Zeit ab, kehrt die Pumpe zu ihrem Programm zurück.
 
-Zeitpläne für Jecod-Pumpen kannst du an der Wand genauso schreiben wie auf dem Handy. Der Editor ist derselbe, mit einer Tagesgrafik, einer Liste der Zeiträume und einer Reihe von Aktionen. Die Pläne auf der Karte Zeitplan sind nur zum Lesen: Jede Änderung am Zeitplan läuft über den Editor, und nichts wird gesendet, bis du dort auf **Auf Pumpe speichern** tippst. Ein Zeitplan, den du unter **Gespeicherte Zeitpläne…** oder **Kopieren von…** auswählst, öffnet sich genauso im Editor. Schließt du den Editor mit ungespeicherten Änderungen, fragt er zuerst nach. Mehr dazu unter [Ausrüstung planen](/help/mobile-schedules).
+Zeitpläne für Jecod-Pumpen kannst du an der Wand genauso schreiben wie auf dem Handy. Der Editor ist derselbe, mit einer Tagesgrafik, dem gewählten Block und einer Reihe von Tasten. Die Pläne auf der Karte Zeitplan sind nur zum Lesen: Jede Änderung am Zeitplan läuft über den Editor, und nichts wird gesendet, bis du dort auf **Anwenden** tippst. Ein Zeitplan, den du unter **Gespeicherte Zeitpläne…** oder **Kopieren von…** auswählst, öffnet sich genauso im Editor. Schließt du den Editor mit ungespeicherten Änderungen, fragt er zuerst nach. Mehr dazu unter [Ausrüstung planen](/help/mobile-schedules).
 
 ### Einen Zeitplan kopieren {#copying-a-schedule}
 
-**Kopieren von…** übernimmt den Zeitplan einer anderen Strömungspumpe an einem beliebigen Becken, das dieses Cora Max betreut. Jeder Plan bekommt den ähnlichsten Modus, den diese Pumpe hat, die Geschwindigkeiten bleiben in dem Bereich, den sie fahren kann, und **Was sich an dieser Pumpe ändert** listet jede Änderung auf. **In den Editor laden** legt die Kopie in den Editor dieser Pumpe. Nichts wird gesendet, bis du dort auf **Auf Pumpe speichern** tippst. Eine Pumpe, deren Zeitplan Cora noch nicht gelesen hat, ist ausgegraut, und der Grund steht dabei.
+**Kopieren von…** übernimmt den Zeitplan einer anderen Strömungspumpe an einem beliebigen Becken, das dieses Cora Max betreut. Jeder Plan bekommt den ähnlichsten Modus, den diese Pumpe hat, die Geschwindigkeiten bleiben in dem Bereich, den sie fahren kann, und **Was sich an dieser Pumpe ändert** listet jede Änderung auf. **In den Editor laden** legt die Kopie in den Editor dieser Pumpe. Nichts wird gesendet, bis du dort auf **Anwenden** tippst. Eine Pumpe, deren Zeitplan Cora noch nicht gelesen hat, ist ausgegraut, und der Grund steht dabei.
 
 **Zeitplan kopieren nach…** gibt diesen Tag an andere Pumpen an jedem Becken weiter, das dieses Cora Max versorgt, jede als *Becken · Pumpe* aufgeführt. Hake die Pumpen an und tippe auf **Prüfen**. Noch wird nichts gesendet. **Kopien prüfen** listet jede Pumpe mit ihrem Zustand, **Nicht gespeichert**, **Auf Pumpe gespeichert** oder **Fehlgeschlagen** mit dem Grund, und wie viele Änderungen sie bekommt. **Editor öffnen** öffnet den eigenen Editor dieser Pumpe mit dem kopierten Tag, und erst dort sendet das Speichern ihn, nur an diese Pumpe. Schlägt ein Speichern fehl, bleibt der Entwurf erhalten, damit du es noch einmal versuchen kannst. Verlässt du die Seite, solange einige Pumpen nicht gespeichert sind, fragt Cora zuerst *Nicht gespeicherte Kopien verwerfen?*
 
 ### Gegenläufig zu einer anderen Pumpe laufen {#jecod-anti-sync}
 
-Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Auf Pumpe speichern** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
+Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Anwenden** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
 
 
 ## AquaWiz {#aquawiz}
@@ -162,7 +162,7 @@ Zeigt mehr als ein Cora Max ein Becken, fragt eins davon die Ausrüstung dieses 
 Ein paar Dinge funktionieren nur am Cora Max am Becken.
 
 - **Zum Dosieren messen** und **Erneut messen** erscheinen nur dort. Ist ein Kopf gemessen, funktioniert **Jetzt dosieren** auf jedem Cora Max.
-- Einen Jecod-Zeitplan kannst du von einem anderen Cora Max nur ändern, wenn das Cora Max am Becken die Pumpe in der letzten Stunde gelesen hat, und nie bei einer Pumpe, die nur über Bluetooth spricht. Ein **Auf Pumpe speichern** von dort schickt höchstens 12 Änderungen, schick eine größere Änderung also in Teilen.
+- Einen Jecod-Zeitplan kannst du von einem anderen Cora Max nur ändern, wenn das Cora Max am Becken die Pumpe in der letzten Stunde gelesen hat, und nie bei einer Pumpe, die nur über Bluetooth spricht. Ein **Anwenden** von dort schickt höchstens 12 Änderungen, schick eine größere Änderung also in Teilen.
 
 ## Was geändert wurde, und wodurch {#what-was-changed-and-by-what}
 

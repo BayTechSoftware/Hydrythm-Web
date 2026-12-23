@@ -2,7 +2,7 @@
 title: Controlling your equipment
 description: Open a device's page to see its live state and switch outlets, pumps, dosing heads and testers, brand by brand.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ Defaults and other consumables are in [Consumables](/help/mobile-consumables).
 
 The pump page shows the current wave pattern (mode) and intensity, and you can change both. Every wavemaker page in Cora Mobile (Jecod) has the same layout: the status in the title row, next to the pump's name, then the top card with the power switch and **Feeding**, then a switch with **Manual** and **Schedule** and a card for each. The switch marks the one that is running with *· running*, and the page opens on it.
 
-Every change to the schedule goes through the schedule editor, and nothing is sent until you tap **Save to pump** there. Building a schedule, and copying it from or to other pumps, saving or sharing it, is in [Scheduling equipment](/help/mobile-schedules).
+Every change to the schedule goes through the schedule editor, and nothing is sent until you tap **Apply** there. Building a schedule, and copying it from or to other pumps, saving or sharing it, is in [Scheduling equipment](/help/mobile-schedules).
 
 If the pump is part of a group, the page shows its role, such as **Leads the group**, **Follows: in step** or **Follows: alternating**.
 
@@ -210,7 +210,7 @@ A Bluetooth pump has to be in range of your phone to start a feed, and a network
 
 ### Run opposite to another pump {#jecod-anti-sync}
 
-In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Save to pump**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
+In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Apply**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
 
 
 ## AquaWiz {#aquawiz}

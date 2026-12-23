@@ -2,7 +2,7 @@
 title: Scenes on Cora Max
 description: Build, run, edit and delete scenes on Cora Max, from Settings, Scenes or a scene tile on the dashboard, with every kind of step a scene can hold.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 9
 group: Alerts and automation
 twin: mobile-automation

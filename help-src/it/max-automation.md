@@ -2,7 +2,7 @@
 title: Scene su Cora Max
 description: Crea, avvia, modifica ed elimina scene su Cora Max, da Impostazioni, Scene o da un riquadro scena sulla dashboard, con tutti i tipi di passo che una scena può contenere.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 9
 group: Alerts and automation
 twin: mobile-automation

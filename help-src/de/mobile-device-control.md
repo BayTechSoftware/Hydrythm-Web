@@ -2,7 +2,7 @@
 title: Deine Ausrüstung steuern
 description: Die Seite eines Geräts öffnen, um seinen Live-Zustand zu sehen und Steckdosen, Pumpen, Dosierköpfe und Tester zu schalten, Marke für Marke.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 13
 group: Equipment
 twin: max-device-control
@@ -188,7 +188,7 @@ Standardwerte und anderes Verbrauchsmaterial stehen unter [Verbrauchsmaterial un
 
 Die Pumpenseite zeigt das aktuelle Wellenmuster (Modus) und die Intensität, und du kannst beides ändern. Jede Strömungspumpen-Seite in Cora Mobile (Jecod) hat denselben Aufbau: der Status in der Titelzeile neben dem Namen der Pumpe, dann die obere Karte mit dem Ein/Aus-Schalter und **Füttern**, dann ein Schalter mit **Manuell** und **Zeitplan** und je eine Karte dafür. Der Schalter markiert den laufenden Modus mit *· läuft*, und die Seite öffnet sich auf ihm.
 
-Jede Änderung am Zeitplan läuft über den Zeitplan-Editor, und nichts wird gesendet, bis du dort auf **Auf Pumpe speichern** tippst. Wie du einen Zeitplan baust, ihn von anderen Pumpen oder auf andere Pumpen kopierst, speicherst oder teilst, steht unter [Ausrüstung planen](/help/mobile-schedules).
+Jede Änderung am Zeitplan läuft über den Zeitplan-Editor, und nichts wird gesendet, bis du dort auf **Anwenden** tippst. Wie du einen Zeitplan baust, ihn von anderen Pumpen oder auf andere Pumpen kopierst, speicherst oder teilst, steht unter [Ausrüstung planen](/help/mobile-schedules).
 
 Gehört die Pumpe zu einer Gruppe, zeigt die Seite ihre Rolle, etwa **Führt die Gruppe an**, **Folgt: im Gleichschritt** oder **Folgt: wechselnd**.
 
@@ -210,7 +210,7 @@ Eine Bluetooth-Pumpe muss in Reichweite deines Handys sein, um eine Fütterung z
 
 ### Gegenläufig zu einer anderen Pumpe laufen {#jecod-anti-sync}
 
-Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Auf Pumpe speichern** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
+Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Anwenden** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
 
 
 ## AquaWiz {#aquawiz}

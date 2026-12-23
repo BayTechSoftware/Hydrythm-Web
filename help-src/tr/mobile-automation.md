@@ -2,7 +2,7 @@
 title: Otomasyonlar ve sahneler
 description: Cora'nın bir ölçüm, uyarı, besleme, saat ya da çevrimdışı kalan cihaz karşısında kendi başına harekete geçmesini sağlayın ve eylemleri tek dokunuşluk sahnelerde toplayın.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

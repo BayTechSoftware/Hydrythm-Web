@@ -244,7 +244,7 @@
 <p>Wartości domyślne i inne materiały eksploatacyjne opisują <a href="/pl/help/mobile-consumables">Materiały eksploatacyjne</a>.</p>
 <h2 id="jecod">Pompy Jecod / Jebao™</h2>
 <p>Strona pompy pokazuje bieżący wzór fali (tryb) i intensywność, a Ty możesz zmienić oba. Każda strona pompy cyrkulacyjnej w Cora Mobile (Jecod) ma ten sam układ: stan w wierszu tytułu, obok nazwy pompy, potem górna karta z przełącznikiem zasilania i <strong>Karmienie</strong>, a potem przełącznik z <strong>Ręcznie</strong> i <strong>Harmonogram</strong> oraz karta dla każdego z nich. Przełącznik oznacza działający tryb napisem <em>· działa</em>, a strona otwiera się na nim.</p>
-<p>Każda zmiana harmonogramu przechodzi przez edytor harmonogramu i nic nie jest wysyłane, dopóki nie dotkniesz tam <strong>Zapisz w pompie</strong>. Układanie programu dnia, jego kopiowanie z innych pomp lub na inne pompy, zapisywanie i udostępnianie opisują <a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a>.</p>
+<p>Każda zmiana harmonogramu przechodzi przez edytor harmonogramu i nic nie jest wysyłane, dopóki nie dotkniesz tam <strong>Zastosuj</strong>. Układanie programu dnia, jego kopiowanie z innych pomp lub na inne pompy, zapisywanie i udostępnianie opisują <a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a>.</p>
 <p>Jeśli pompa należy do grupy, strona pokazuje jej rolę, na przykład <strong>Prowadzi grupę</strong>, <strong>Podąża: zgodnie</strong> albo <strong>Podąża: przemiennie</strong>.</p>
 <h3 id="jecod-feeding">Przerwa na karmienie</h3>
 <p>Przerwę na karmienie uruchomisz w <strong>Karmienie</strong> na stronie pompy: dotknij <strong>5</strong>, <strong>10</strong>, <strong>15</strong> lub <strong>30</strong> min. Niektóre pompy same kończą przerwę, a strona pokazuje wtedy <em>Pompa zakończy to sama.</em></p>
@@ -254,7 +254,7 @@
 <h3 id="jecod-fault-checks">Sprawdzanie awarii</h3>
 <p><strong>Sprawdzanie awarii</strong> ustala, jak często Cora ponownie odczytuje pompę, żeby ostrzec Cię o awarii, na przykład zablokowanej pompie albo pracy na sucho. Jeśli to wyłączysz, te ostrzeżenia dla tej pompy przestaną przychodzić. Sprawdzanie awarii wymaga Cora Max przy akwarium. Twój wybór zostaje zapisany, a sprawdzanie zaczyna się, gdy taki Cora Max zostanie dodany. <strong>Użyj tego dla każdej pompy w tym akwarium</strong> kopiuje to ustawienie do wszystkich.</p>
 <h3 id="jecod-anti-sync">Praca w przeciwfazie do innej pompy</h3>
-<p>W edytorze harmonogramu <strong>Przeciwfaza z</strong> wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w <strong>Przeciwnie do której pompy?</strong> Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz <strong>Zapisz w pompie</strong>. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi <em>Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.</em></p>
+<p>W edytorze harmonogramu <strong>Przeciwfaza z</strong> wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w <strong>Przeciwnie do której pompy?</strong> Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz <strong>Zastosuj</strong>. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi <em>Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.</em></p>
 <h2 id="aquawiz">AquaWiz</h2>
 <p>Karta AquaWiz pokazuje odczyty alkaliczności, a także pH, jeśli Twoje urządzenie je zgłasza. Cora nie może sterować AquaWiz, więc zmieniaj jego ustawienia w aplikacji AquaWiz.</p>
 <p>W sekcji <strong>Kontroler</strong> na stronie urządzenia Cora pokazuje to, co zgłasza kontroler, każdy wiersz tylko wtedy, gdy kontroler go zgłasza:</p>
@@ -266,7 +266,7 @@
 <h2 id="what-happens-after-you-change-something">Co się dzieje po zmianie</h2>
 <p>Każda zmiana jest zapisywana w <a href="/pl/help/mobile-activity">Dzienniku aktywności</a>, razem z miejscem, z którego przyszła. Jeśli urządzenie nie przyjmie zmiany, to też jest tam zapisane.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-connections"><span>Poprzedni</span><b>Podłączanie sprzętu</b></a><a class="pn-n" href="/pl/help/mobile-schedules"><span>Następny</span><b>Harmonogramy sprzętu</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.423 i Cora Mobile 1.4.74. Ostatnio sprawdzono 2026-12-22.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.426 i Cora Mobile 1.4.75. Ostatnio sprawdzono 2026-12-23.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -657,7 +657,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=74cd44b8e5').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=c531e11dc5').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

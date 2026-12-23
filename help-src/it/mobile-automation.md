@@ -2,7 +2,7 @@
 title: Automazioni e scene
 description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, inizia un'alimentazione, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

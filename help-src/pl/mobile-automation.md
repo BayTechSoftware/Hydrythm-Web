@@ -2,7 +2,7 @@
 title: Automatyzacje i sceny
 description: Spraw, żeby Cora działała sama po zmianie odczytu, alercie, karmieniu, o ustalonej godzinie albo gdy urządzenie przejdzie offline, i łącz akcje w sceny.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation

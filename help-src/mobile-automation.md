@@ -2,7 +2,7 @@
 title: Automations and scenes
 description: Make Cora act on its own when a reading, an alert, a feed, a time or a device goes offline, and group actions into scenes you run with one tap.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 25
 group: Alerts and automation
 twin: max-automation
