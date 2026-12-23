@@ -2,7 +2,7 @@
 title: Il profilo della tua vasca
 description: Compila o cambia volume, tipo, popolazione, illuminazione, dosaggio e attrezzatura della vasca, che Cora usa per valutare le letture e calcolare le dosi.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ Nel profilo le sezioni sono elencate così. Toccane una per aprirla. L'icona del
 | **Flusso e filtrazione** | Pompe, schiumatoio, materiali filtranti e marca e modello del tuo controller |
 | **Fonti dei parametri** | Da quale fonte viene letto ogni parametro |
 | **Parassiti e trattamento** | I parassiti che hai affrontato, il loro stato e cosa hai provato |
+
+ In una vasca senza fondo lo spessore della sabbia non viene chiesto. **Quanto è grossa la sabbia?** è una risposta a parte e facoltativa: **Tutta fine**, **Fine con pezzi più grossi** o **Solo grossa**. Alcuni animali hanno bisogno di sabbia fine o di un misto. Non viene chiesto in una vasca senza fondo né con corallo frantumato.
 
 Quando aggiungi un riscaldatore, una pompa, una luce o uno schiumatoio in **Controllo della temperatura**, **Flusso e filtrazione** o **Illuminazione**, Cora ti suggerisce marche e modelli mentre scrivi. Se il tuo non è nell'elenco, scrivilo lo stesso. Cora tiene quello che inserisci.
 

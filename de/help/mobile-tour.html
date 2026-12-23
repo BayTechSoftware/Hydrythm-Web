@@ -205,7 +205,7 @@
 <p><strong>Das Zahnrad</strong> neben der Glocke öffnet die Einstellungen. Der Pfeil oben links bringt dich zurück.</p>
 <p><strong>Die Taste Tagebuch</strong> schwebt unten rechts auf dem Dashboard. Tippe darauf und sag, was du gerade gemacht hast, etwa einen Wasserwechsel, eine neue Koralle oder eine geänderte Dosierung. Tippe auf die Stopptaste, wenn du fertig bist, und Cora schreibt es ins Tagebuch. Siehe <a href="/de/help/mobile-journal">Das Tagebuch</a>.</p>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-setup"><span>Zurück</span><b>Cora Mobile einrichten</b></a><a class="pn-n" href="/de/help/mobile-tank-profile"><span>Weiter</span><b>Dein Beckenprofil</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.426 und Cora Mobile 1.4.75. Zuletzt geprüft am 2026-12-22.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.427 und Cora Mobile 1.4.76. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=eb320fee23').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=3fe2a50e6e').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

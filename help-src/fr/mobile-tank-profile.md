@@ -2,7 +2,7 @@
 title: Le profil de votre aquarium
 description: Renseignez le volume, le type, la population, l’éclairage, le dosage et l’équipement de votre aquarium, que Cora utilise pour juger les mesures et calculer les doses.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ Dans le profil, les sections sont listées ainsi. Touchez-en une pour l’ouvrir
 | **Brassage et filtration** | Pompes, écumage, médias, et marque et modèle de votre contrôleur |
 | **Sources des paramètres** | La source d’où chaque paramètre est lu |
 | **Nuisibles et traitement** | Les nuisibles que vous avez combattus, leur état et ce que vous avez essayé |
+
+ L’épaisseur du sable n’est pas demandée pour un aquarium sans substrat. **Le sable est-il fin ou grossier ?** est une réponse à part et facultative : **Entièrement fin**, **Fin avec des morceaux plus grossiers** ou **Uniquement grossier**. Quelques animaux ont besoin de sable fin ou d’un mélange. La question n’est pas posée sans substrat ni avec du corail concassé.
 
 Quand vous ajoutez un chauffage, une pompe, une lampe ou un écumeur sous **Contrôle de la température**, **Brassage et filtration** ou **Éclairage**, Cora suggère des marques et des modèles pendant que vous tapez. Si le vôtre n’est pas dans la liste, tapez-le quand même. Cora garde ce que vous saisissez.
 

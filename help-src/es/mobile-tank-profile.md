@@ -2,7 +2,7 @@
 title: El perfil de tu acuario
 description: Rellena o cambia el volumen, el tipo, la fauna, la iluminación, la dosificación y el equipo de tu acuario, que Cora usa para valorar las lecturas y calcular dosis.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ En el perfil, las secciones aparecen así. Toca una para abrirla. El icono de in
 | **Flujo y filtración** | Bombas, skimmer, materiales filtrantes y la marca y el modelo de tu controlador |
 | **Fuentes de parámetros** | De qué fuente se lee cada parámetro |
 | **Plagas y tratamiento** | Las plagas que has tenido, su estado y lo que probaste |
+
+ En un acuario sin sustrato no se pide la profundidad de la arena. **¿Qué tan gruesa es la arena?** es un dato aparte y opcional: **Toda fina**, **Fina con trozos más gruesos** o **Solo gruesa**. Algunos animales necesitan arena fina o una mezcla. No se pregunta en un acuario sin sustrato ni con coral triturado.
 
 Cuando añades un calentador, una bomba, una luz o un skimmer en **Control de temperatura**, **Flujo y filtración** o **Iluminación**, Cora te sugiere marcas y modelos mientras escribes. Si el tuyo no está en la lista, escríbelo igual. Cora guarda lo que pongas.
 

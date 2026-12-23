@@ -2,7 +2,7 @@
 title: Akvaryum profiliniz
 description: Cora'nın ölçümleri değerlendirmek ve dozları hesaplamak için kullandığı akvaryum hacmini, türünü, canlıları, aydınlatmayı, dozajı ve ekipmanı doldurun ya da değiştirin.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ Profilde bölümler şöyle listelenir. Açmak için birine dokunun. Her birinin
 | **Akış ve Filtrasyon** | Pompalar, skimmer, medya ve kontrolörünüzün markası ve modeli |
 | **Parametre Kaynakları** | Her parametrenin hangi kaynaktan okunduğu |
 | **Zararlı ve Tedavi** | Uğraştığınız zararlılar, durumları ve neler denediğiniz |
+
+**Su Yönetimi** bölümünde **Kum derinliği** de girebilir ve **Akvaryumda kapak veya örtü ağı var mı?** ile **Pompa ve taşma girişlerinde koruyucu var mı?** sorularını yanıtlayabilirsiniz. Tabanı çıplak bir akvaryumda kum derinliği sorulmaz. **Kum ne kadar iri?** ayrı ve isteğe bağlı bir yanıttır: **Tamamen ince**, **İnce, daha iri parçalarla karışık** ya da **Yalnızca iri**. Bazı canlılar ince kum ya da karışım ister. Tabanı çıplak ya da kırık mercanlı akvaryumda sorulmaz.
 
 **Sıcaklık Kontrolü**, **Akış ve Filtrasyon** ya da **Aydınlatma** altında bir ısıtıcı, pompa, ışık ya da skimmer eklediğinizde Cora siz yazarken marka ve model önerir. Sizinki listede yoksa yine de yazın. Cora ne girerseniz onu saklar.
 

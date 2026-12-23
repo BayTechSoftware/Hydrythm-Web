@@ -2,7 +2,7 @@
 title: Your tank profile
 description: Fill in or change your tank's volume, type, livestock, lighting, dosing and equipment, which Cora uses to judge readings and work out doses.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ In the profile, the sections are listed like this. Tap one to open it. The info 
 | **Flow & Filtration** | Pumps, skimming, media and your controller's brand and model |
 | **Parameter Sources** | Which source each parameter is read from |
 | **Pest & Treatment** | Pests you've dealt with, their status and what you tried |
+
+ Sand depth isn't asked for a bare bottom tank. **How coarse is the sand?** is a separate, optional answer: **All fine**, **Fine with coarser pieces** or **Coarse only**. A few animals need fine sand or a mixture. It isn't asked for a bare bottom or crushed coral.
 
 When you add a heater, pump, light or skimmer under **Temperature Control**, **Flow & Filtration** or **Lighting**, Cora suggests brands and models as you type. If yours isn't on the list, type it in anyway. Cora keeps whatever you enter.
 

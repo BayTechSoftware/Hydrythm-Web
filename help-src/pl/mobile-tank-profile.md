@@ -2,7 +2,7 @@
 title: Profil akwarium
 description: Uzupełnij albo zmień objętość, typ, obsadę, oświetlenie, dozowanie i sprzęt akwarium, na podstawie których Cora ocenia odczyty i liczy dawki.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-23
 order: 3
 group: Getting started
 ---
@@ -54,6 +54,8 @@ W profilu sekcje są wymienione tak. Dotknij jednej, żeby ją otworzyć. Ikona 
 | **Przepływ i filtracja** | Pompy, odpienianie, media oraz markę i model Twojego kontrolera |
 | **Źródła parametrów** | Z którego źródła odczytywany jest każdy parametr |
 | **Szkodniki i leczenie** | Szkodniki, z którymi się zmagano, ich stan i to, czego próbowano |
+
+ Przy akwarium bez podłoża głębokość piasku nie jest potrzebna. **Jak gruby jest piasek?** to osobna, nieobowiązkowa odpowiedź: **W całości drobny**, **Drobny z grubszymi kawałkami** albo **Tylko gruby**. Niektóre zwierzęta potrzebują drobnego piasku albo mieszanki. To pytanie nie pojawia się przy akwarium bez podłoża ani z kruszonym koralem.
 
 Gdy dodajesz grzałkę, pompę, lampę albo odpieniacz w **Kontrola temperatury**, **Przepływ i filtracja** albo **Oświetlenie**, Cora podpowiada marki i modele podczas pisania. Jeśli Twojego nie ma na liście, i tak go wpisz. Cora zachowa to, co wpiszesz.
 
