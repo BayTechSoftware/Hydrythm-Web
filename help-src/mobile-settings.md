@@ -3,7 +3,7 @@ title: Cora Mobile settings
 description: Where everything is in Cora Mobile's Settings, from your account and plan to tanks, Cora Assistant, language, dark mode, notifications and support.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 36
+order: 42
 group: Settings and account
 twin: max-settings
 ---

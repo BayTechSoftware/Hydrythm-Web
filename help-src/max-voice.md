@@ -3,7 +3,7 @@ title: Talking to Cora
 description: Use voice and "Hey Cora" on Cora Max, what it can and can't do by voice, AI data sharing and your monthly allowance, and what to do when Cora doesn't answer.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ You don't need to repeat yourself for follow-ups. After a question about the dis
 - Switch an Apex outlet, a Jecod pump or a Red Sea pump off for a set time: *"Turn the return pump off for 20 minutes."* It comes back on by itself after 1 to 120 minutes.
 - Top off a ReefATO+ for 1 to 60 seconds: *"Top off for 20 seconds."* Cora Max stops the pump when the time is up.
 - Run an automation or scene by name, like Cora Assistant on your phone: *"Run the water change scene."*
+- Set a Hydor pump's mode and flow, turn it off, run its saved program or pause it for feeding.
+- Start or stop a storm on a GNC light: *"Start a storm on the reef light for 10 minutes."* *"Stop the storm."* This needs Cora Max 0.28.192 or newer.
+- Control an ATI Straton X light: read it and, after you confirm, start or stop **Dim**, **Photo** or **Fish**, switch to a built-in schedule or set the brightness.
+- Set an ATI Straton X light's clock to this Cora Max's time.
 
 ## What Cora can't do by voice on Cora Max
 
-- Dose from a Neptune DŌS head. Use the device's page on Cora Max.
+- Dose from a Neptune DŌS head, or dose an EcoTech Versa. Use the device's page on Cora Max.
+- Control an EcoTech Radion. Use the device's page. A GNC light's colours and programs also need its page.
+- Change a Hydor pump's schedule. Use the pump's page.
 - Turn an automation or scene on or off, read an AquaWiz now, or say a DŌS container was refilled. Ask Cora Assistant on your phone.
 - Change Cora Max's own settings, add devices or edit the dashboard.
 

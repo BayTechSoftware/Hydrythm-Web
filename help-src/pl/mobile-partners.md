@@ -3,7 +3,7 @@ title: Połączeni partnerzy
 description: Pozwól firmie serwisowej odczytać akwarium jednorazowym kodem, wybierz, czy widzi analizę Cora i czy zapisuje usługi w dzienniku, i odłącz ją w dowolnej chwili.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

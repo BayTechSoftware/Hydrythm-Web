@@ -3,7 +3,7 @@ title: Eksport danych i usuwanie konta
 description: Wyeksportuj odczyty, dziennik i alerty do plików arkusza kalkulacyjnego, wyloguj się albo usuń konto Cora i zobacz, co to usuwa.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 39
+order: 45
 group: Settings and account
 ---
 

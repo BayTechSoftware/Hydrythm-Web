@@ -53,10 +53,15 @@ On a **Value**, **Gauge**, **Graph** or **Status** tile, the line under the name
 
 The gestures are listed along the top of the editor: **tap a tile to edit**, **long-press to move it**, and **✕ to remove it**. **Clear all** empties the grid so you can start over.
 
-The tile types are Value, Gauge, Graph, Status, Outlet, Scene, ReefBeat, Apex module and Jecod. **Light**, **Wavemaker** and **Pump** list every light, wavemaker or pump on the tank, whatever the brand, and each appears only when the tank has one. You'll find the tiles in the [Widget reference](/help/mobile-widgets). The **Scene** tile only exists on Cora Max. It runs a [scene](/help/max-automation) with one tap.
+The tile types are Value, Gauge, Graph, Status, Outlet, Scene, ReefBeat, Apex module, Versa, Camera and Jecod. **Light**, **Wavemaker** and **Pump** list every light, wavemaker or pump on the tank, whatever the brand, and each appears only when the tank has one. You'll find the tiles in the [Widget reference](/help/mobile-widgets). The **Scene** tile only exists on Cora Max. It runs a [scene](/help/max-automation) with one tap.
 
+A Versa base with more than one head, such as a VX-4, can be one tile that shows every head, like a ReefDose tile. Pick the entry with the base's name and its number of heads, for example *Versa base (4 heads)*. Each single head is still offered too.
 
+Lights, wavemakers and pumps, including GNC, ATI, EcoTech and Hydor, are under **Light**, **Wavemaker** and **Pump**.
 
+### Meross socket tiles {#meross-tile}
+
+To put a Meross socket on the grid, pick **Meross** under **TYPE** in **Add widget**, then the socket. The **Outlet** tile's list doesn't include Meross sockets. A socket added earlier as an outlet tile shows as a Meross tile. The tile shows the socket's name, **On** or **Off** and its next schedule. See [Meross power strips on Cora Max](/help/max-meross#switching).
 
 ## Feed and outlets {#outlets-feed}
 
@@ -73,6 +78,7 @@ It opens **Dashboard templates**, a few ready-made layouts built from what this 
 - **Overview**: few, large tiles, with the core parameters as gauges and your main devices
 - **Equipment**: one tile per device first, then outlets and the core parameters
 - **Parameters**: charts and readings first, with devices and outlets last
+- **Camera**: a large live view top-left with the core parameters beside it. It only appears when the tank has a camera.
 
 Each one shows a preview and how many tiles it has on which grid. Tap **Use this**. Cora asks **Replace your dashboard?** first. Tap **Save current as preset first** if you want to keep the layout you have, or **Replace**. Nothing is saved until you press **Save**.
 

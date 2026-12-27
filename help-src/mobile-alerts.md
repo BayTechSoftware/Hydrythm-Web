@@ -3,7 +3,7 @@ title: Alerts and thresholds
 description: Set the healthy range for each reading, choose how often an alert can notify you, and find out why a device "stopped reporting".
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 23
+order: 24
 group: Alerts and automation
 twin: max-alerts
 ---
@@ -97,6 +97,9 @@ When the alkalinity supplement runs low, the alert uses the warning level you se
 If Cora Max can't confirm that a DŌS head stopped after a manual dose, you get a critical notification once, *"[Head]: may still be dosing"*. A red banner on that head's page, on your phone and on Cora Max, tells you to open Apex Fusion and set the head back to Auto, and Cora keeps trying to stop it. Once you've checked the head in Apex Fusion, tap **I checked the head in Fusion** on the banner and confirm. On your phone the request goes through the tank's Cora Max, and the phone says *"Asked Cora Max to clear the warning. It goes away here once Cora Max has done it."*
 
 
+An EcoTech Radion light can raise the same kind of alert: a fault (heat, fan or LED), a clock more than 5 minutes off, or a hot LED. Pick which ones under **Alerts** in **Radion settings** (see [EcoTech](/help/mobile-ecotech#radion)). A Versa doser's refill alerts are in [Consumables](/help/mobile-consumables).
+
+
 ## Your answering device stops listening {#not-listening}
 
 One Cora Max in your home, the **Answering device**, listens for "Hey Cora". If it's online but hasn't been listening for over 15 minutes, you get *"[Name]: not listening for "Hey Cora""*. Restart that Cora Max, or choose another one in **Settings → Cora Assistant**. When it listens again, you get *"[Name]: listening again"*. You don't get this alert if the **Wake word** switch is off. It falls under **Equipment Faults** in **Settings → Notifications**. An offline Cora Max has its own alert.
@@ -113,10 +116,19 @@ How long Cora waits depends on the device:
 | Red Sea ReefBeat | About 30 minutes |
 | AquaWiz | About 25 hours, because AquaWiz lets Cora read its cloud only every 12 hours |
 | Jecod pumps | Three missed readings in a row, on the pump's reading interval (90 minutes at the default 30) |
+| Hydor | Three missed checks in a row, on the pump's check interval (90 minutes at the default 30) |
+| EcoTech Radion and Versa | Three missed readings in a row, on the network's reading interval (90 minutes at the default 30). If you set a longer time under **Light stops answering**, Cora waits that long |
+| GNC | Three missed readings in a row, on the light's reading interval, and never less than an hour (90 minutes at the default 30). Either the Cora Max or your linked GNC account hearing from the light counts |
+| ATI Straton X | **Light stops answering**: three missed readings in a row, on the light's reading interval, and never less than an hour. The light's settings also have the **Over-temperature alert** (LED 1, LED 2 or the controller at 60 °C; it clears once all are below 57 °C) and the clock alert (**Clock off by more than 5 min**; you set the minutes). All three are on by default |
+| Camera | Cora Max checks each camera on your network every 5 minutes. No answer for 15 minutes raises the alert, with the camera's name, and it clears by itself when the camera answers again. A camera is only watched once Cora Max has reached it at least once |
+| Inkbird room air monitor | Three missed readings in a row, on the monitor's own interval (15 minutes at the default 5) |
 
 What to check depends on how Cora reads the device.
 
-- Apex, ReefBeat and Jecod are read by a Cora Max over Wi-Fi. Check the device's power and Wi-Fi, and that the Cora Max that reads it is switched on and online.
+- Apex, ReefBeat, Hydor and Jecod are read by a Cora Max over Wi-Fi. Check the device's power and Wi-Fi, and that the Cora Max that reads it is switched on and online.
+
+- EcoTech, GNC, ATI and Inkbird are read by a Cora Max over Bluetooth. Check the power, that the device is within Bluetooth range of the Cora Max, and that the Cora Max is on.
+
 - AquaWiz is read through your account with the maker. Check the account connection on the device's page in Cora Mobile.
 
 

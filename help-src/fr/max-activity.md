@@ -3,12 +3,12 @@ title: Journal d’activité sur Cora Max
 description: Vérifiez sur Cora Max si une commande a vraiment atteint votre équipement, qui ou quoi l’a demandée, et pourquoi une commande a été refusée.
 section: Cora Max
 reviewed: 2026-12-22
-order: 12
+order: 14
 group: Records
 twin: mobile-activity
 ---
 
-Le Journal d’activité est le journal des tentatives de changer quelque chose sur votre équipement, comme les prises, les dosages, les réglages des pompes et des éclairages, les programmes et les plans de dosage, et de ce que chacune est devenue. C’est le même journal que celui de votre téléphone. Regardez ici en premier quand quelque chose que vous avez demandé ne semble pas avoir eu lieu.
+Le Journal d’activité est le journal des tentatives de changer quelque chose sur votre équipement, comme les prises, les dosages, les réglages des pompes et des éclairages, les programmes, et de ce que chacune est devenue. C’est le même journal que celui de votre téléphone. Regardez ici en premier quand quelque chose que vous avez demandé ne semble pas avoir eu lieu.
 
 Ouvrez-la depuis le **menu de l’aquarium** (touchez le nom de l’aquarium dans la barre du haut), ou allez dans **Paramètres → [votre aquarium] → Journal d’activité**. La tuile **Journal d’activité** de l’écran des réglages affiche le même journal pour tous les aquariums, avec un filtre **Tout**, **Maison** et chaque aquarium.
 
@@ -17,6 +17,11 @@ Ouvrez-la depuis le **menu de l’aquarium** (touchez le nom de l’aquarium dan
 ## Ce que dit chaque ligne {#what-each-entry-tells-you}
 
 Chaque ligne indique l’équipement et ce qui a été demandé, par exemple *Retour : Éteint*, ainsi que l’heure. Quand il y a une valeur, une tête ou un port, la ligne l’affiche. Elle vous dit aussi deux autres choses.
+
+Les commandes Hydor apparaissent dans le Journal d’activité, sur le téléphone et sur Cora Max, sous forme de lignes **Pompe de brassage** : par exemple *Éteint*, *Réglé sur Doux 35-45%*, *Programme lancé*, *Programme modifié*, *Mis en pause pour le nourrissage (10 min)*, *Nourrissage terminé*. Chaque ligne indique aussi ce qui l’a demandée.
+
+Les actions sur une lampe GNC apparaissent aussi dans le Journal d’activité, sur le téléphone et sur Cora Max : lancement ou arrêt d’un orage (avec sa durée), début et fin des couleurs manuelles. Chaque ligne indique aussi ce qui l’a demandée, par exemple vous, une automatisation ou Cora à la voix.
+Les actions de la lampe ATI Straton X apparaissent aussi dans le Journal d’activité, sous **ATI**, sur votre téléphone et sur le Cora Max. Chaque ligne indique aussi ce qui les a demandées.
 
 
 Pour voir ce qu’une scène ou une automatisation a fait, touchez **Maison** (ou **Tout**).
@@ -31,6 +36,7 @@ Pour voir ce qu’une scène ou une automatisation a fait, touchez **Maison** (o
 ## Changements faits en dehors de Cora {#outside-changes}
 
 Une prise Neptune Apex ou une pompe Red Sea ReefRun commutée sur l’appareil ou dans l’application de son fabricant apparaît comme **Modifié sur l’appareil**. Une prise Apex compte quand elle est mise à la main sur On ou Off. Ce que fait le programme Apex en Auto n’est pas noté.
+C’est pareil pour les prises Meross.
 
 Seuls les allumages et les extinctions sont notés, pas les vitesses ni les modes. Cora remarque le changement à sa lecture suivante : l’heure de la ligne peut donc avoir quelques minutes de retard. Les pompes Jecod sont notées aussi. Elles sont lues moins souvent, toutes les 30 minutes sauf réglage différent : leur ligne peut donc avoir ce retard. Rien n’est noté pour une commutation faite pendant que Cora ne lisait pas l’appareil, par exemple pendant que ce Cora Max était éteint. Quand Cora ne peut pas dire qui l’a commuté, la ligne n’est pas ajoutée.
 

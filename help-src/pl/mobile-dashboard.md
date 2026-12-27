@@ -87,6 +87,7 @@ Niektóre karty pojawiają się tylko wtedy, gdy jest coś do powiedzenia. Więk
 
 | Karta | Kiedy się pojawia | Co dotknąć |
 |---|---|---|
+| **Nowa wersja** | W App Store lub Google Play jest nowsza wersja aplikacji Cora. Wiersz znajduje się pod logo, przy każdym akwarium | **Zaktualizuj**. Na iPhonie otwiera się App Store. Na Androidzie aktualizacja pobiera się w tle, potem dotknij **Uruchom ponownie**. **X** ukrywa wiersz na tydzień |
 | **Zapisz pierwszy test wody** | Brak odczytów i podłączonego sprzętu | Kartę. Zobacz [Konfiguracja Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **Zaczynasz nowe akwarium?** | Przy akwarium bez żadnych odczytów. Po rozpoczęciu zmienia się w **Kontynuuj cyklowanie** | Kartę, żeby zacząć cyklowanie z przewodnikiem. Zobacz [Ścieżki z przewodnikiem](/help/mobile-journeys) |
 | **Wynik laboratoryjny od {lab} czeka na Ciebie.** | Laboratorium przysłało wynik, a Cora musi wiedzieć, do którego akwarium należy | **Wybierz akwarium**. Zobacz [ICP i raporty zdrowia](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Niektóre karty pojawiają się tylko wtedy, gdy jest coś do powiedzenia. Więk
 | *Jeszcze brak odczytów* (pod **Parametry**) | Akwarium nie ma jeszcze odczytów | **Skonfiguruj akwarium** |
 | *Nie udało się połączyć z Twoimi odczytami: wyświetlanie danych z pamięci podręcznej.* (pod **Parametry**) | Cora nie może wczytać najnowszych odczytów, często z braku połączenia | **Spróbuj ponownie** |
 
+Akwarium z kamerą ma też sekcję **Kamery**. Dotknij **Oglądaj na żywo**, żeby zobaczyć obraz.
 
 ## Więcej dla tego akwarium {#below-the-widgets}
 

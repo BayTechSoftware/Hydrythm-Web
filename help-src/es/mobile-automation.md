@@ -3,7 +3,7 @@ title: Automatizaciones y escenas
 description: Haz que Cora actúe sola ante una lectura, una alerta, una alimentación, una hora o un dispositivo que se desconecta, y agrupa acciones en escenas que ejecutas con un toque.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Añade uno o más disparadores en **Cuando: cualquier detonante**. Cualquiera de
 | **Cuando empieza una alimentación** | Empieza una alimentación en el acuario. Elige **Alimentación de**: **Cualquier alimentación**, **Ciclo de alimentación Neptune Apex**, **Alimentación de bomba Jecod** o **Una alimentación iniciada por Cora** (desde Cora Mobile, una automatización o Cora Assistant). Úsalo para apagar una bomba o un skimmer en cada alimentación |
 
 **Cuando una toma se enciende o se apaga** se ejecuta cuando Cora ve cambiar la toma, así que puede ir un poco por detrás del cambio. Que una toma pase de auto a manual sin conmutarse no cuenta. Una regla que conmuta la misma toma que vigila espera al menos 2 minutos antes de volver a ejecutarse. Si no hay nada que elegir, dice *Aún no se encontró ninguna toma en tus acuarios.*
+También funciona con tomas Meross. Las tomas del Apex están abiertas a todos.
 
 Con **Cuando se activa una alerta**, **Tipo de alerta** ofrece:
 
@@ -51,6 +52,7 @@ Con **Cuando se activa una alerta**, **Tipo de alerta** ofrece:
 - **Un dispositivo deja de informar**: un dispositivo se quedó callado. Elige el tipo de dispositivo, por ejemplo Neptune Apex, Red Sea o AquaWiz. Usa la misma alerta de *dejó de informar* que en [Alertas](/help/mobile-alerts#stopped-reporting), así que la espera antes de que salte es tu propio ajuste de alertas
 - **Cualquier problema de un dispositivo**, o **Un problema concreto de un dispositivo** y después el que quieras, de la lista de más abajo
 - **Una alerta sobre una lectura**, para una sola lectura que eliges
+- **Vaso del skimmer lleno** y **Producción del skimmer cambiada** (vigilancia del skimmer). Para **Un dispositivo deja de informar**, ves además EcoTech (red, luz, dosificador), Cámara, Inkbird, Hydor, GNC y ATI.
 
 Los problemas de dispositivo que puedes elegir:
 
@@ -59,6 +61,10 @@ Los problemas de dispositivo que puedes elegir:
 - Un fallo de una bomba de circulación Jecod
 - **Fallo de la bomba AquaWiz**, **Nivel de agua AquaWiz**, **Sonda de pH AquaWiz averiada** y **Sonda de pH AquaWiz al final de su vida útil**
 - **Fallo del ReefATO+**, **Fallo del ReefMat**, **Fallo del ReefDose** y **Fallo del ReefRun**
+- **Fallo de un dispositivo EcoTech**, **Luz EcoTech demasiado caliente** y **El reloj EcoTech va desfasado**
+- **Luz GNC demasiado caliente**
+- **ATI Straton demasiado caliente** y **Reloj del ATI Straton desfasado**
+- **Versa sigue en pausa después de una alimentación**
 
 :::tip Entérate cuando tu Cora Max se desconecta
 Una regla con **Cuando un dispositivo se desconecta** y **Enviarme una notificación** te avisa cuando el Cora Max que lee tus equipos se queda sin corriente o sin Wi-Fi. Para los equipos de otra marca, usa **Cuando se activa una alerta** y después **Un dispositivo deja de informar**.
@@ -76,10 +82,15 @@ Los tipos son:
 - **Parámetro dentro / fuera de un rango**
 - **Alerta activa**
 - **La toma está encendida / apagada**, para una toma del Apex
+- **Una toma Meross está encendida o apagada**
 - **El dispositivo está en línea / sin conexión**: elige el **Tipo de dispositivo**, **Dispositivo Cora** u **Otra marca en un acuario**, y después el dispositivo
 - **El dispositivo funciona, rellena, está en alimentación, en pausa o en un modo**: elige un **Dispositivo y estado** y después si está o no en ese estado. Los estados son **En marcha**, **Rellenando**, **Modo alimentación activo** y **En pausa**, cada uno con su contrario. Un dispositivo que no ha informado hace poco cuenta como desconocido, y entonces la condición no se cumple. Si ningún dispositivo del acuario informa de lo que hace, la lista dice *Ningún dispositivo de este acuario informa todavía de lo que está haciendo.*
 - **Hora del día**, una franja como de 22:00 a 06:00
 - **Cómo fue un paso anterior**, que comprueba si un paso anterior salió **Correcto** u **Omitido**. Úsala para "prueba esto y, si no funciona, haz esto otro"
+- **Luz del sensor de presencia**: **Oscuro** o **Luminoso**. El sensor actualiza su luz solo mientras ve a alguien, así que hasta que tenga una lectura la condición no se cumple
+- **Alguien ante un sensor de presencia**: **Ahora mismo**, el sensor ve a alguien o no ve a nadie
+- **El electrodoméstico está encendido / apagado**, para un dispositivo IR, con un **Modo**. Cora comprueba la última orden que envió, no el aparato en sí
+- La lista de estados también incluye un controlador ATI Straton en un modo temporizado (**En un modo temporizado**, o **En modo Atenuación**, **En modo Foto** y así)
 
 Con varias condiciones, pon **Coincidir** en **Todas (Y)** o **Cualquiera (O)**.
 
@@ -113,6 +124,9 @@ Una acción que necesita un equipo aparece cuando alguno de tus acuarios lo tien
 | **Controlar una bomba Jecod o de circulación** | Ajusta el caudal, el modo de olas o la potencia de una bomba Jecod, o usa **Pausar para alimentar**. El Cora Max del acuario vuelve a poner la bomba como estaba cuando termina la alimentación. Una bomba que solo se comunica por Bluetooth no se puede usar: *Solo Bluetooth: Cora no puede alcanzarla desde las automatizaciones* |
 | **Leer el AquaWiz ahora** | Pide una lectura nueva al AquaWiz KH Controller. Como máximo una vez cada 15 minutos por AquaWiz. Una regla que se ejecuta antes se salta la lectura |
 | **Iniciar Cora Assistant** | Inicia una sesión de voz en cada Cora Max de este acuario, o en uno. Solo se ofrece en un acuario que tiene un Cora Max. El Cora Max la inicia solo si la petición tiene menos de 2 minutos |
+| **Controlar una toma Meross** | Pone una toma de una regleta Meross en **Encendido** o **Apagado**. No tiene modo automático |
+| **Controlar una bomba de circulación Hydor** | Ajusta el modo y el flujo de una bomba Hydor, la apaga, ejecuta su programa guardado o la pausa para alimentar. Consulta [Hydor](/help/mobile-hydor#automations) |
+| **Controlar un dispositivo EcoTech, GNC o ATI** | Fija la intensidad o la escena de una Radion, o **luz de luna encendida o apagada**. Dosifica con una Versa, marca su **recipiente rellenado** (fija la cantidad restante al recipiente lleno y no dosifica nada, así que úsalo el día que lo rellenes), o **fija el tamaño del recipiente**. Devuelve cualquiera de ellas a su horario. Para una luz GNC: **Iniciar una tormenta** (de 1 a 60 minutos) o **Detener la tormenta**. Para una luz ATI Straton X, elige la luz en el paso: cambia a un horario integrado o guardado, inicia **Atenuación**, **Foto** o **Peces** de 1 a 60 minutos o termínalo, ajusta el brillo como % del horario, o **Ajustar su reloj**. Mira [Luces ATI Straton X](/help/mobile-straton#automations-voice-activity) |
 | **Enviarme una notificación** | Te envía una notificación push con tu propio **Título** y **Mensaje** |
 | **Esperar antes del siguiente paso** | Hace una pausa antes de seguir |
 | **Ejecutar una escena** | Ejecuta una escena desde dentro de esta regla |
@@ -164,7 +178,7 @@ Después de que una escena se ejecuta, ves qué ha pasado paso a paso, incluido 
 4. Crea una segunda escena que lo vuelva a encender todo, y elige **Terminar comida** para ella.
 5. Toca **Alimentar** en el panel y después tu escena de inicio. Cuando termines, toca tu escena de fin.
 
-Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Una alimentación de Jecod termina sola cuando pasa su tiempo.
+Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Puede hacer lo mismo con EcoTech y Hydor. Una alimentación de Jecod termina sola cuando pasa su tiempo.
 
 :::warning Vuelve a encender la bomba de retorno y el calentador
 Si **Iniciar comida** apaga la bomba de retorno o el calentador, **Terminar comida** debe volver a encenderlos. En una toma del Apex, vuelve a ponerla en **Auto**. Pon también **Duración** en la escena **Iniciar comida**: cuando se acaba, Cora restaura solo las tomas. El resto de equipos se queda como lo dejó la escena, así que **Terminar comida** todavía tiene que volver a arrancarlo.

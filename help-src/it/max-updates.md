@@ -3,7 +3,7 @@ title: Aggiornamenti e ripristino
 description: Come si aggiorna da solo Cora Max, finestra di installazione e canale di aggiornamento, controllo della versione, PIN di ripristino e cosa fare se Cora Max non si avvia.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ In **Impostazioni aggiornamento** nella stessa schermata:
 Per vedere se questo schermo sta leggendo i tuoi dispositivi e salvando in Cora Cloud, vai in **Impostazioni → Questo schermo → Stato**. Per ogni vasca mostra quanti dispositivi rispondono e quando è arrivata l’ultima lettura; una vasca con un Apex mostra anche **Polling dell’Apex**, **Ultimo polling** e **Ultima scrittura cloud**, e **Salvataggio cloud** compare quando un salvataggio viene rifiutato.
 
 Se un aggiornamento si scarica lentamente, controlla la connessione con il **Test di velocità della rete** nella stessa schermata. **Avvia test** scarica fino a 16 MB del file di aggiornamento da Cora Cloud, per al massimo 20 secondi, e mostra la velocità in MB/s.
+
+I riquadri e le pagine delle telecamere vanno in pausa mentre un aggiornamento si scarica e mostrano **In pausa durante l'aggiornamento**. **Confronta con le telecamere in pausa** esegue il test due volte, con le telecamere attive e poi in pausa, e mostra entrambe le velocità.
+
 
 ## Quando c'è un aggiornamento disponibile
 

@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -173,7 +186,7 @@
       <nav class="crumbs" aria-label="Ścieżka nawigacji"><ol><li><a href="/pl/help/">Pomoc</a></li><li><a href="/pl/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/pl/help/mobile-journal">Zapisy</a></li></ol></nav>
       <h1>Produkty dozujące i kalkulator dawek</h1>
       
-      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#the-product-library">Biblioteka produktów</a></li><li><a href="#adding-your-own">Własny produkt</a></li><li><a href="#the-dose-calculator">Kalkulator dawek</a></li><li><a href="#consumption">Zużycie</a></li><li><a href="#dosing-equipment">Sprzęt dozujący</a></li></ul></nav>
+      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#the-product-library">Biblioteka produktów</a></li><li><a href="#adding-your-own">Własny produkt</a></li><li><a href="#the-dose-calculator">Kalkulator dawek</a></li><li><a href="#consumption">Zużycie</a></li><li><a href="#dosing-equipment">Sprzęt dozujący</a></li><li><a href="#check-products">Sprawdź swoje produkty razem</a></li></ul></nav>
 <p>Cora policzy dawki tylko wtedy, gdy wie, jak mocne są Twoje produkty. Ta strona opisuje listę produktów i korzystający z niej kalkulator dawek.</p>
 <p>Przejdź do zakładki <strong>Wiedza</strong>, a potem do <strong>Biblioteka suplementów</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Biblioteka suplementów"><img src="/help/img/mobile-dosing.webp" alt="Biblioteka suplementów" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Każdy produkt ma stężenie, z którego Cora liczy dawki i zużycie.</figcaption></figure>
@@ -198,14 +211,22 @@
 <p>Objętość ma tu znaczenie. Jeśli różni się o 20%, dawki też będą o 20% nietrafione.</p>
 <h2 id="consumption">Zużycie</h2>
 <p>Gdy Cora widzi i dawki, i odczyty, potrafi policzyć, co zużywa Twoje akwarium, i dać znać, gdy to się zmienia.</p>
-<p>Twój dozownik też może liczyć. Na stronie ReefDose włącz <strong>Użyj dozownika do śledzenia zużycia</strong> i ustaw <strong>Liczy się jako</strong> dla każdej głowicy: dotknij <strong>Wybierz produkt…</strong> i wybierz produkt, który zawiera ta głowica. Reef Buddy używa wtedy dziennej objętości, jaką dozownik ma zaprogramowaną do podania, zamiast szacunku z Twojego harmonogramu dozowania, tak samo jak porada dozowania ICP i Assistant. Zatrzymana głowica jest pomijana; głowica wstrzymana do północy nadal się liczy. <a href="/pl/help/mobile-dosing#the-dose-calculator">Kalkulator dawek</a> otwiera się też na produkcie głowicy, która dozuje dany parametr, nawet przy wyłączonym przełączniku.</p>
+<p>Twój dozownik też może liczyć. Na stronie ReefDose lub Versy włącz <strong>Użyj dozownika do śledzenia zużycia</strong> i ustaw <strong>Liczy się jako</strong> dla każdej głowicy: dotknij <strong>Wybierz produkt…</strong> i wybierz produkt, który zawiera ta głowica. Reef Buddy używa wtedy dziennej objętości, jaką dozownik ma zaprogramowaną do podania, zamiast szacunku z Twojego harmonogramu dozowania, tak samo jak porada dozowania ICP i Assistant. Zatrzymana głowica jest pomijana; głowica wstrzymana do północy nadal się liczy. <a href="/pl/help/mobile-dosing#the-dose-calculator">Kalkulator dawek</a> otwiera się też na produkcie głowicy, która dozuje dany parametr, nawet przy wyłączonym przełączniku.</p>
+<p>Ten sam przełącznik jest na stronie Neptune™ DŌS, dozownika Jebao™ lub Jecod™ i EcoTech™ Versa.</p>
 <p>Gdy zmienia się zapotrzebowanie, przyjrzyj się temu, zanim wyciągniesz wniosek. Rosnące zapotrzebowanie na alkaliczność często oznacza wzrost, ale nagła zmiana w którąkolwiek stronę może też wynikać z pominiętej dawki, błędu testu, wytrącania, podmiany wody albo zmiany sprzętu. Sprawdź, co jeszcze zmieniło się w okolicach tej daty.</p>
 <h2 id="dosing-equipment">Sprzęt dozujący</h2>
-<p>Jeśli masz podłączony dozownik, na przykład Neptune™ DŌS albo Red Sea™ ReefDose, jego głowice pojawiają się z własnymi odczytami, w tym z tym, ile zostało w każdej głowicy i co dozowała. Jak je uruchamiać i uzupełniać, opisuje <a href="/pl/help/mobile-device-control">Sterowanie sprzętem</a>, a ich alerty o niskim poziomie w pojemniku i pominiętej dawce są w <a href="/pl/help/mobile-device-control#doser-alerts">Alertach dozownika</a>.</p>
+<p>Jeśli masz podłączony dozownik, na przykład Neptune DŌS albo Red Sea™ ReefDose, jego głowice pojawiają się z własnymi odczytami, w tym z tym, ile zostało w każdej głowicy i co dozowała. Jak je uruchamiać i uzupełniać, opisuje <a href="/pl/help/mobile-device-control">Sterowanie sprzętem</a>, a ich alerty o niskim poziomie w pojemniku i pominiętej dawce są w <a href="/pl/help/mobile-device-control#doser-alerts">Alertach dozownika</a>.</p>
 <p>Automatyzacja też może dozować z głowicy DŌS, z limitem 10 mL na głowicę dziennie, chyba że ustawisz dla niej własny limit dzienny w jej ustawieniach. Zobacz <a href="/pl/help/mobile-automation#actions">Automatyzacje i sceny</a>.</p>
 <p>Głowica ReefDose ma własną <strong>Maksymalną dawkę dzienną</strong>, na początku 300 mL na dobę. Ogranicza ona, ile mogą dozować automatyzacje, Asystent i głos, a zmieniasz ją w ustawieniach głowicy. Zobacz <a href="/pl/help/mobile-device-control#reefdose">ReefDose</a>.</p>
+<h2 id="check-products">Sprawdź swoje produkty razem</h2>
+<p>Cora może porównać produkty ustawione dla akwarium z instrukcjami producentów i z ostrzeżeniami dotyczącymi bezpieczeństwa.</p>
+<p>Otwórz <a href="/pl/help/mobile-tank-profile">profil</a> akwarium, przejdź do <strong>Dozowanie</strong> i dotknij <strong>Sprawdź moje produkty do dozowania</strong>. Obejmuje to też produkty przypisane głowicom dozowników za pomocą <strong>Liczy się jako</strong>. Harmonogramy w Twoich dozownikach nie są sprawdzane.</p>
+<p>Linijka na górze liczy Twoje produkty, na przykład <strong>Rozpoznane produkty: 3 z 4. Skład w pełni znany: 2. Za mało informacji: 2.</strong> Rozpoznany znaczy, że Cora zna produkt po nazwie. Skład w pełni znany znaczy, że producent podaje wszystko, co w nim jest. Za mało informacji liczy pozostałe: Cora nie może sprawdzić wszystkich ich par. Ta linijka nie mówi, że Twoje produkty są razem bezpieczne.</p>
+<ul><li><strong>Niebezpieczeństwo</strong> jest na początku: zagrożenie dla ludzi lub zwierząt.</li><li><strong>Nie stosować razem</strong> i <strong>Trzymać osobno</strong> podają produkty i to, co mówią instrukcje.</li><li><strong>To samo działanie</strong> pokazuje produkty, które podnoszą lub obniżają to samo. Licz je razem.</li><li><strong>Zbadaj wodę</strong> pokazuje, jakich testów wymagają producenci.</li><li><strong>Cora nie może sprawdzić</strong> pokazuje produkty, których Cora nie zna albo do których nie ma instrukcji.</li></ul>
+<aside class="cal cal-warning"><p class="cal-t">Brak ostrzeżenia to nie zgoda</p><p>Cora ostrzega o tym, co wie. Brak ostrzeżenia nie znaczy, że dwa produkty są razem bezpieczne. Przeczytaj każdą etykietę.</p></aside>
+<p>Sprawdzenie nigdy nie proponuje dawki, nie sprawdza ilości ani godzin i nie zmienia Twojego harmonogramu.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-journal"><span>Poprzedni</span><b>Dziennik</b></a><a class="pn-n" href="/pl/help/mobile-maintenance"><span>Następny</span><b>Konserwacja</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-23.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-23.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -596,7 +617,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

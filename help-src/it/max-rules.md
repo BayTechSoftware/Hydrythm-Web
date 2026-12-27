@@ -3,7 +3,7 @@ title: Automazioni su Cora Max
 description: Crea, attiva, modifica ed elimina automazioni su Cora Max in Impostazioni, Automazioni: attivatori, condizioni, rami Se e Sempre, passaggi, orari e Cronologia esecuzioni.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Tocca **Aggiungi attivatore**. Scegli un **Tipo**, compila i suoi campi e tocca 
 | **Quando inizia un'alimentazione** | Inizia un'alimentazione sulla vasca. Scegli **Alimentazione da**: **Qualsiasi alimentazione**, **Ciclo di alimentazione Neptune Apex**, **Alimentazione pompa Jecod** o **Un'alimentazione avviata da Cora** (da Cora Mobile, da un'automazione o da Cora Assistant). Usalo per spegnere una pompa o uno schiumatoio a ogni alimentazione |
 
 **Quando una presa si accende o si spegne** parte quando Cora vede la presa cambiare, quindi può arrivare un po' dopo la commutazione. Una presa che passa da auto a manuale senza commutarsi non conta. Un'automazione che commuta la stessa presa che controlla aspetta almeno 2 minuti prima di poter ripartire. Se non c'è nulla da scegliere, dice *Ancora nessuna presa da controllare.*
+Funziona anche con le prese Meross. Le prese Apex sono aperte a tutti.
 
 :::tip Fatti avvisare quando un dispositivo Cora si scollega
 Un'automazione con **Quando un dispositivo Cora va offline o online** e il passaggio **Inviami una notifica** ti dice quando il Cora Max che legge la tua attrezzatura perde la corrente o il Wi-Fi. Per l'attrezzatura di un altro marchio (Neptune Apex, Red Sea e così via), scegli **Quando scatta un avviso** e poi **Un dispositivo smette di inviare dati**.
@@ -79,6 +80,7 @@ Con **Quando scatta un avviso**, l'elenco **Avviso** offre:
 | **Un problema specifico di un dispositivo** | Un problema che scegli dall'elenco seguente |
 | **Un avviso su una lettura** | Un avviso su una singola lettura che scegli |
 
+Il Controllo schiumatoio aggiunge due scelte: **Bicchiere dello schiumatoio pieno** e **Resa dello schiumatoio cambiata**. Per **Un dispositivo smette di inviare dati**, vedi anche EcoTech (rete, luce, dosatore), Telecamera, Inkbird, Hydor, GNC e ATI.
 
 I problemi di un dispositivo che puoi scegliere:
 
@@ -87,6 +89,10 @@ I problemi di un dispositivo che puoi scegliere:
 - Un guasto di una pompa di movimento Jecod
 - **Guasto della pompa AquaWiz**, **Livello dell'acqua AquaWiz**, **Sonda pH AquaWiz guasta** e **Sonda pH AquaWiz a fine vita**
 - **Guasto ReefATO+**, **Guasto ReefMat**, **Guasto ReefDose** e **Guasto ReefRun**
+- **Guasto di un dispositivo EcoTech**, **Luce EcoTech troppo calda** e **L'orologio EcoTech è sfasato**
+- **Luce GNC troppo calda**
+- **ATI Straton troppo caldo** e **Orologio dell'ATI Straton sbagliato**
+- **Versa ancora in pausa dopo un pasto**
 
 ## Condizioni {#conditions}
 
@@ -98,12 +104,14 @@ Le condizioni decidono se i passaggi di un blocco vengono eseguiti. In **Se** (o
 | **Misura dentro o fuori un intervallo** | Una **Misura** rispetto a un **Min** e un **Max**. Attiva **Dentro l'intervallo** per "tra", disattivalo per "fuori". Il minimo deve essere inferiore al massimo |
 | **Avviso attivo o risolto** | Se un **Avviso** è attivo in questo momento (**È attivo**) oppure no |
 | **Presa Apex accesa o spenta** | Una **Presa** Apex, **È acceso** o spento |
+| **Una presa Meross è accesa o spenta** | Quella presa, accesa o spenta |
 | **Dispositivo Cora online o offline** | Un **Dispositivo**, **È online** o offline |
 | **Il dispositivo è in funzione, rabbocca, è in alimentazione, in pausa o in una modalità** | Scegli **Dispositivo e stato**, poi se è in quello stato oppure no. Gli stati sono **In funzione**, **Sta rabboccando**, **Modalità alimentazione attiva** e **In pausa**, ciascuno con il suo contrario. Un dispositivo che non ha segnalato di recente conta come sconosciuto, e la condizione allora non è soddisfatta. Se nessun dispositivo della vasca segnala cosa sta facendo, l'elenco dice *Nessun dispositivo di questa vasca segnala ancora cosa sta facendo.* |
 | **Ora del giorno** | Una fascia, **Dalle** e **Alle**. I due orari devono essere diversi |
 
 Quando un blocco ha più di una condizione, scegli come si combinano: **Tutte queste** o **Almeno una**.
 
+Una condizione di stato del dispositivo copre anche un controller ATI Straton in una modalità a tempo (**In una modalità a tempo**, oppure **In modalità Dim**, **In modalità Photo** e così via).
 
 ## Se, Altrimenti se e Sempre {#branches}
 

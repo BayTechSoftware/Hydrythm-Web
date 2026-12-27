@@ -19,6 +19,12 @@ Bu sayfa her ekipman markasını Cora'ya nasıl bağlayacağınızı ve her bağ
 | Red Sea | Ağınızda bir tarama, ardından her ünitenin hangi akvaryuma ait olduğu | Yalnızca yerel |
 | Jecod / Jebao | Ağınızda bir tarama ya da Bluetooth | Yalnızca yerel |
 | AquaWiz | AquaWiz girişiniz | Çalışır |
+| EcoTech | Radion ışıkları ve Versa dozaj pompaları için bir Bluetooth taraması. [EcoTech ışıkları ve dozaj pompaları](/help/mobile-ecotech) sayfasına bakın | **Cora Max Gerektirir** |
+| GNC | Işık için bir Bluetooth taraması, sonra isteğe bağlı olarak bir GNC hesabı seçimi. Bkz. [GNC ışıkları](/help/mobile-gnc) | **Cora Max Gerektirir** |
+| ATI | Işık için bir Bluetooth taraması, Reef Pilot uygulaması kapalıyken. Bkz. [ATI Straton X ışıkları](/help/mobile-straton) | **Cora Max Gerektirir** |
+| Inkbird | Oda havası monitörünüz için bir Bluetooth taraması | **Cora Max Gerektirir** |
+| Hydor | Hydor girişiniz ya da pompanın adresi, sonra Cora Max'in Wi-Fi'sinde bir tarama. Bkz. [Hydor Koralia Wi-Fi pompaları](/help/mobile-hydor) | **Cora Max Gerektirir** |
+| Kamera | Wyze, Tapo, Sonoff ya da başka bir RTSP kamera. [Kameralar ve Skimmer Gözcüsü](/help/mobile-cameras) sayfasına bakın | **Cora Max Gerektirir** |
 
 ## Cora Max olmadan: yalnızca yerel {#local-only}
 
@@ -27,7 +33,7 @@ Neptune Apex, Red Sea ve Jecod ekipmanı ev ağınızdadır (ya da Bluetooth'ta)
 - Telefonunuz, Cora Mobile aynı ağda açıkken ya da Bluetooth menzilindeyken ekipmanı okur ve kontrol eder.
 - Evden uzaktayken telefonunuzun kaydettiği son ölçümleri görürsünüz ve onu kontrol edemezsiniz.
 
-Akvaryumdaki bir Cora Max bu ekipmanı gece gündüz okur ve siz uzaktayken komutlarınızı iletir. AquaWiz'e üreticinin kendi hizmeti üzerinden ulaşılır, bu yüzden Cora Max olmadan her yerden çalışır. Ayrıntılar [Birden fazla Cora cihazı](/help/mobile-multi-device) sayfasında.
+Akvaryumdaki bir Cora Max bu ekipmanı gece gündüz okur ve siz uzaktayken komutlarınızı iletir. AquaWiz'e üreticinin kendi hizmeti üzerinden ulaşılır, bu yüzden Cora Max olmadan her yerden çalışır. **Cora Max Gerektirir** işaretli satırlar, akvaryumda bir Cora Max olana kadar soluk görünür. Ayrıntılar [Birden fazla Cora cihazı](/help/mobile-multi-device) sayfasında.
 
 ## Neptune Apex {#neptune-apex}
 
@@ -57,6 +63,11 @@ Cora, yerel ağınızdaki ReefBeat ekipmanıyla konuşur. **ReefDose**, **ReefAT
 Bir Red Sea ünitesi tek bir akvaryuma hizmet eder. Farklı birini seçmek onu oraya taşır.
 
 Her ünite kendi cihaz sayfasını alır ve ölçümleri kaynak olur. ReefDose kafalarını ve kaplarını, ReefATO+ deposunu ve dolumlarını, ReefMat kalan günlerini, ReefRun da pompa durumunu bildirir. Her sayfanın neler yapmanızı sağladığı [Ekipmanınızı kontrol etme](/help/mobile-device-control#red-sea) sayfasında.
+
+
+## Meross uzatma prizleri {#meross}
+
+Cora, bir Meross uzatma prizinin prizlerini Cora Max'iniz üzerinden açıp kapatabilir. Önce uzatma prizini Meross uygulamasında kurun, sonra **Cihazlar → Cihaz ekle → Diğer markalar → Meross** yolunu izleyip Meross hesabınızla giriş yapın. Bkz. [Meross uzatma prizleri](/help/mobile-meross). Cora, Meross ile bağlantılı değildir.
 
 
 ## Jecod / Jebao {#jecod}
@@ -115,6 +126,15 @@ Cihaz kartı her ölçümün nereden geldiğini gösterir: **Cora Max cihazını
 
 Cora kontrolörünüzün saatlik geçmişinin tamamını saklar. Bağladığınızda 30 güne kadar geriye dönük doldurur, böylece grafikleriniz boş başlamaz.
 
+
+## Inkbird oda havası monitörü {#inkbird-room-air-monitor}
+
+Cora bir Inkbird IAM-T1 ya da IAM-T2 oda havası monitörünü okur. Akvaryumdaki bir Cora Max onu Bluetooth üzerinden okur ve Cora monitöre asla bir şey yazmaz. Akvaryumda bir Cora Max olana kadar satırda **Cora Max Gerektirir** görünür.
+
+1. **Cihazlar → Cihaz ekle → Inkbird** yoluna gidin. Cora yakındaki monitörleri tarar. Bluetooth açık olmalı ve Cora için izin verilmiş olmalıdır.
+2. Sizinkini seçin ve **Akvaryuma bağla**'ya dokunun. Hiçbiri görünmezse yaklaşın ve **Yeniden tara**'ya dokunun.
+
+Monitörün sayfası son ölçümünü gösterir. **Örnekleme aralığı**, bir Cora Max'in onu ne sıklıkla okuyacağını ayarlar. Bir Cora Max onu okuyana kadar sayfada **Cora Max bekleniyor** yazar. Sessizleşirse **Veri göndermiyor** gösterir ve Cora sizi uyarır. Oda ölçümleri [Reef Buddy](/help/mobile-reef-buddy)'yi de besler. Durdurmak için üç nokta menüsünden **Cihazı kaldır**'a dokunun. Cora Max onu okumayı bırakır ve geçmiş kalır.
 
 ## Elle kaydetme {#logging-by-hand}
 

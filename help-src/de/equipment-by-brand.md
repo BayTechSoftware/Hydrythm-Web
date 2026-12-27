@@ -12,6 +12,7 @@ Such deine Marke, um alle Seiten dazu zu sehen: wie du sie hinzufügst, wie du s
 - [Red Sea ReefBeat](#red-sea)
 - [Jecod und Jebao](#jecod)
 - [AquaWiz KH Controller](#aquawiz)
+- [EcoTech](#ecotech) · [GNC](#gnc) · [ATI](#ati) · [Inkbird](#inkbird) · [Hydor](#hydor) · [Kameras](#cameras) · [Meross](#meross)
 
 Jede Marke fügst du auf dem Handy hinzu, über **Geräte → Gerät hinzufügen**, oder am Cora Max, über **Gerät hinzufügen** (siehe [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices)). Neptune Apex, Red Sea und Jecod werden in deinem Heimnetz abgefragt: Ohne Cora Max liest dein Handy sie nur, solange Cora Mobile im selben WLAN geöffnet ist. Mehr dazu unter [Deine Ausrüstung verbinden](/help/mobile-connections#local-only).
 
@@ -56,6 +57,73 @@ Cora liest ihn alle 12 Stunden über die eigene Cloud von AquaWiz und immer, wen
 - Warnungen: [meldet keine Daten mehr](/help/mobile-alerts#stopped-reporting)
 - Lösungen: [ein Messwert ist veraltet](/help/troubleshooting#a-reading-is-stale), [Anmeldung abgelehnt](/help/troubleshooting#a-device-says-the-sign-in-was-refused)
 
+
+EcoTech, GNC, ATI, Inkbird, Hydor und Kameras werden von einem Cora Max abgefragt. Deshalb zeigen sie **Erfordert Cora Max**, bis das Becken eins hat.
+
+## EcoTech {#ecotech}
+
+Radion-Leuchten und Versa-Dosierpumpen, abgefragt von einem Cora Max über Bluetooth.
+
+- Hinzufügen und auf dem Handy steuern: [EcoTech-Leuchten und -Dosierpumpen](/help/mobile-ecotech), [auf der Geräteseite](/help/mobile-device-control#ecotech-inkbird-cameras)
+- Am Cora Max hinzufügen: [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices)
+- Auf Cora Max: [EcoTech](/help/max-device-control#ecotech)
+- Warnungen: [meldet keine Daten mehr](/help/mobile-alerts#stopped-reporting)
+
+## GNC {#gnc}
+
+GNC BluRay X Leuchten, abgefragt von einem Cora Max neben der Leuchte über Bluetooth. Dein GNC-Konto liefert den Zeitplan. Starte ein Gewitter oder stelle Farben vom Handy oder Cora Max aus, und automatisiere oder steuere ein Gewitter per Sprache.
+
+- Hinzufügen und auf dem Handy steuern: [GNC-Leuchten](/help/mobile-gnc)
+- Am Cora Max hinzufügen: [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices)
+- Auf Cora Max: [GNC](/help/max-device-control#gnc)
+- Warnungen: [Übertemperatur und meldet keine Daten mehr](/help/mobile-gnc#alerts)
+- Lösungen: [GNC-Fehlerbehebung](/help/mobile-gnc#troubleshooting), [Bluetooth-Limit erreicht](/help/mobile-devices#bluetooth-capacity)
+
+## ATI Straton X {#ati}
+
+ATI-Straton-X-Riffleuchten, nur per Bluetooth, gelesen und gesteuert von einem Cora Max in der Nähe der Leuchte. Füge sie am Handy oder am Cora Max hinzu (schließe zuerst die App Reef Pilot), sieh dann den heutigen Zeitplan, starte Dimmen, Foto oder Fisch, stelle Farben ein und wechsle Zeitpläne am Handy oder Cora Max, und automatisiere sie oder nutze Cora Assistant.
+
+- Hinzufügen und auf dem Handy steuern: [ATI-Straton-X-Leuchten](/help/mobile-straton)
+- Am Cora Max hinzufügen: [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices)
+- Auf Cora Max: [ATI Straton X](/help/max-device-control#ati-straton-x)
+- Warnungen: [Einstellungen und Warnungen](/help/mobile-straton#settings-and-alerts)
+- Lösungen: [Fehlerbehebung](/help/mobile-straton#troubleshooting)
+
+## Inkbird {#inkbird}
+
+Der Inkbird-Raumluftmonitor, abgefragt von einem Cora Max.
+
+- Hinzufügen: [Deine Ausrüstung verbinden](/help/mobile-connections#inkbird-room-air-monitor)
+- Auf dem Handy: [Inkbird](/help/mobile-device-control#ecotech-inkbird-cameras)
+- Auf Cora Max: [Inkbird](/help/max-device-control#inkbird)
+- Warnungen: [meldet keine Daten mehr](/help/mobile-alerts#stopped-reporting)
+
+## Hydor {#hydor}
+
+Hydor Koralia Wi-Fi Strömungspumpen, gesteuert über ein Cora Max im selben WLAN.
+
+- Hinzufügen und auf dem Handy steuern: [Hydor Koralia Wi-Fi Pumpen](/help/mobile-hydor)
+- Am Cora Max hinzufügen: [Geräte hinzufügen und entfernen](/help/max-devices#adding-and-removing-devices)
+- Auf Cora Max: [Hydor](/help/max-device-control#hydor)
+- Automationen: [Eine Hydor-Strömungspumpe steuern](/help/mobile-hydor#automations)
+- Warnungen: [meldet keine Daten mehr](/help/mobile-hydor#alerts)
+- Lösungen: [Hydor-Fehlerbehebung](/help/mobile-hydor#troubleshooting)
+
+## Kameras und Skimmer-Wächter {#cameras}
+
+Sieh dir das Becken live an und lass dich vom Skimmer-Wächter warnen, bevor der Abschäumerbecher überläuft. Der Skimmer-Wächter braucht ein bezahltes Abo oder die kostenlose Testphase.
+
+- Eine Kamera hinzufügen und den Skimmer-Wächter einrichten: [Kameras und Skimmer-Wächter](/help/mobile-cameras)
+- Auf Cora Max: [Kameras und Skimmer-Wächter](/help/max-device-control#cameras)
+- Lösungen: [Meldungen des Skimmer-Wächters](/help/troubleshooting#skimmer-watch-messages)
+
+
+## Meross-Steckdosenleisten {#meross}
+
+WLAN-Steckdosenleisten, gesteuert von einem Cora Max im selben Netzwerk. Jede Steckdose ist ein eigener Ausgang.
+
+- Hinzufügen und auf dem Handy steuern: [Meross-Steckdosenleisten](/help/mobile-meross)
+- Auf Cora Max: [Meross auf Cora Max](/help/max-meross)
 
 ## Alles andere {#anything-else}
 

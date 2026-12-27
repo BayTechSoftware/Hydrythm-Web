@@ -3,7 +3,7 @@ title: Forfaits et abonnements
 description: Ce que comprennent les forfaits Free, essai, Essential, Advanced et Expert, comment s’abonner ou changer de forfait, où voir votre consommation et comment résilier.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Il y a trois forfaits, **Essential**, **Advanced** et **Expert**, chacun mensuel
 
 Les sessions vocales ont leur propre compteur, et chaque réponse parlée consomme aussi votre quota de messages. Tous les forfaits payants comprennent Reef Buddy, l’import et l’analyse ICP pour les laboratoires que Cora lit, la comparaison avec votre propre historique, et **Concevoir avec l’IA** pour les tableaux de bord (jusqu’à 5 designs réussis par jour pour chaque aquarium ; la journée redémarre à minuit UTC).
 
+La surveillance de l’écumeur pour une caméra sur votre décantation demande un forfait payant ou l’essai gratuit. Plus de détails dans [Caméras](/help/mobile-cameras).
 
 :::note Le forfait Expert n’est pas l’écran Cora Max
 Le **forfait Expert** est un abonnement. **Cora Max** est l’écran installé près de votre aquarium. Vous n’avez pas besoin de l’un pour avoir l’autre.

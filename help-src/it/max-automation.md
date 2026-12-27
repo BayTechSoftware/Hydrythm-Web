@@ -3,7 +3,7 @@ title: Scene su Cora Max
 description: Crea, avvia, modifica ed elimina scene su Cora Max, da Impostazioni, Scene o da un riquadro scena sulla dashboard, con tutti i tipi di passo che una scena può contenere.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Tocca una scena per modificarla, oppure tocca **Nuova scena** per crearne una. S
    - **Avvia una scena**: avvia un'altra scena dall'interno di questa.
    - **Attiva o disattiva un'automazione o una scena**: accende o spegne un'altra automazione o scena.
    - **Crea un'attività di manutenzione**: mette un lavoro nell'elenco della manutenzione della vasca. Dagli un **Nome dell'attività**, oppure imposta come da fare un'attività esistente.
+   - **Controlla una presa Meross**: scegli la **Presa** e impostala su **Accesa** o **Spenta**. Non ha una modalità automatica.
+   - **Controlla una pompa di movimento Hydor**: imposta una modalità e un flusso, spegni, esegui il programma salvato o metti in pausa per l'alimentazione.
+   - **Controlla un dispositivo EcoTech**: intensità o scena di una Radion, **Radion: luce lunare accesa o spenta**, dose Versa, **Versa: contenitore riempito** (porta la quantità rimasta al contenitore pieno e non dosa nulla, quindi usalo il giorno in cui lo riempi), **Versa: imposta la capacità del contenitore**, o ritorno alla programmazione.
+   - **Controlla una plafoniera GNC**: **GNC: avvia un temporale** (da 1 a 60 minuti) o **GNC: ferma il temporale**.
+   - **Controlla una plafoniera ATI Straton X**: scegli la plafoniera, poi **ATI: avvia Attenua, Foto o Pesci** (da 1 a 60 minuti), **ATI: torna alla programmazione**, **ATI: usa una programmazione** (una integrata o salvata), **ATI: imposta la luminosità** o **ATI: imposta l'orologio** (Cora Max porta la plafoniera sulla propria ora e fuso).
 3. Aggiungi altri passi allo stesso modo. Puoi riordinarli o toglierli. Un passo che questa schermata non può modificare dice **Non modificabile qui**. Modificalo dal telefono.
 4. Scegli quanto dura. **A tempo** dura i minuti che imposti in **Durata (minuti)**, da 1 a 1440. **Permanente** dura finché non la fermi. Quando una scena a tempo finisce, Cora rimette le sue prese com'erano. *Solo i passi di presa vengono ripristinati alla fine.*
 5. Lascia attivo **Chiedi prima di eseguire** a meno che tu non sia sicuro che la scena non tocchi mai niente che meriti un secondo controllo.
@@ -71,7 +76,7 @@ Ogni testa di dosaggio ha anche un limite giornaliero proprio per scene, automaz
 4. Crea una seconda scena che riaccende tutto, e per quella scegli **Fine pasto**.
 5. Scorri verso l'alto sulla dashboard e tocca la scena di inizio. Quando hai finito, tocca la scena di fine.
 
-Una scena può avviare e terminare una pausa ReefRun (pompa spenta e accesa) e un ciclo di alimentazione Apex. Un'alimentazione Jecod termina da sola dopo il tempo impostato.
+Una scena può avviare e terminare una pausa ReefRun (pompa spenta e accesa) e un ciclo di alimentazione Apex. Può fare lo stesso con EcoTech e Hydor. Un'alimentazione Jecod termina da sola dopo il tempo impostato.
 
 :::warning Riaccendi la pompa di risalita e il riscaldatore
 Se **Inizio pasto** spegne la pompa di risalita o il riscaldatore, **Fine pasto** deve riaccenderli. Per una presa Apex, rimettila su **Auto**. Tieni la scena **Inizio pasto** **A tempo**: quando il tempo scade, Cora ripristina da sola le prese. Il resto dell'attrezzatura resta come l'ha lasciato la scena, quindi **Fine pasto** deve comunque riavviarlo.

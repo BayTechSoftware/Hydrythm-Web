@@ -42,6 +42,7 @@ More in [Asking Cora](/help/mobile-assistant).
 
 Reference you use while you run the tank. The **Supplement Library** holds the strength of what you dose, which the dose calculator and the Assistant both use. More in [Dosing](/help/mobile-dosing).
 
+The tab also has the **Fish Library**, **Coral Library** and **Invertebrate Library**, with [cards, search and your own photos](/help/mobile-library). You can also [check an animal before you buy it](/help/mobile-stocking).
 
 ## Intelligence {#intelligence}
 

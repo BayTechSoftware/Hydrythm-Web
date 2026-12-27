@@ -3,7 +3,7 @@ title: Verreisen: ein Plan für deine Urlaubsvertretung
 description: Den Urlaubsmodus einschalten, eine Checkliste für deine Urlaubsvertretung erstellen und sie als Seite nur zum Lesen mit Live-Messwerten teilen, die ohne Konto geöffnet wird.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 26
+order: 27
 group: Alerts and automation
 ---
 

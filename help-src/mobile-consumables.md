@@ -37,6 +37,7 @@ Most thresholds are in days, not volume. Cora works out how long what's left wil
 | ReefATO+ | **Reservoir runway**, estimated from recent top-off use | 2 days |
 | ReefMat | **Roll remaining**, estimated from how fast the roller advances | 3 days |
 | AquaWiz | Alkalinity supplement left | The warning level set on the controller (100 mL if it reports none) |
+| EcoTech Versa | Days of supplement left, and how full the container is | 7 days, 10% |
 
 
 A consumable alert works like any other alert. It shows in [Alert thresholds](/help/mobile-alerts) and can push to your phone. You get **one** notification when a level is crossed, and it clears when the level is back above the threshold.
@@ -58,5 +59,6 @@ Tell Cora on the device's page, so the alert clears and the next warning is work
 | DŌS head | **Fill**, then **Full**, or set **Volume Remaining** |
 | DŌS waste container | Reset its free space to full after you empty it |
 | ReefDose head | **Remaining in bottle** |
+| EcoTech Versa | **Mark as refilled** |
 
 Trident, ReefATO+ and AquaWiz report their own levels, so there's nothing to reset in Cora.

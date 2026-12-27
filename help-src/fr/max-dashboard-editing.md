@@ -53,10 +53,15 @@ Sur une tuile **Valeur**, **Jauge**, **Graphique** ou **État**, la ligne sous l
 
 Les gestes sont rappelés en haut de l’éditeur : **Touchez une tuile pour modifier**, **appui long pour déplacer** et **✕ pour retirer**. **Tout effacer** vide la grille pour repartir de zéro.
 
-Les types de tuiles sont Valeur, Jauge, Graphique, État, Prise, Scène, ReefBeat, Module Apex et Jecod. **Éclairage**, **Pompe de brassage** et **Pompe** listent tous les éclairages, pompes de brassage et pompes de l’aquarium, quelle que soit la marque, et chacun n’apparaît que si l’aquarium en a un. Vous trouverez les tuiles dans la [Référence des widgets](/help/mobile-widgets). La tuile **Scène** n’existe que sur Cora Max. Elle lance une [scène](/help/max-automation) d’un seul appui.
+Les types de tuiles sont Valeur, Jauge, Graphique, État, Prise, Scène, ReefBeat, Module Apex, Versa, Caméra et Jecod. **Éclairage**, **Pompe de brassage** et **Pompe** listent tous les éclairages, pompes de brassage et pompes de l’aquarium, quelle que soit la marque, et chacun n’apparaît que si l’aquarium en a un. Vous trouverez les tuiles dans la [Référence des widgets](/help/mobile-widgets). La tuile **Scène** n’existe que sur Cora Max. Elle lance une [scène](/help/max-automation) d’un seul appui.
 
+Une base Versa avec plus d'une tête, comme une VX-4, peut être une seule tuile qui affiche chaque tête, comme une tuile ReefDose. Choisissez l'entrée qui porte le nom de la base et son nombre de têtes, par exemple *Base Versa (4 têtes)*. Chaque tête seule reste proposée aussi.
 
+Les éclairages, pompes de brassage et pompes, y compris GNC, ATI, EcoTech et Hydor, sont sous **Éclairage**, **Pompe de brassage** et **Pompe**.
 
+### Tuiles de prises Meross {#meross-tile}
+
+Pour placer une prise Meross sur la grille, choisissez **Meross** sous **TYPE** dans **Ajouter un widget**, puis la prise. La liste de la tuile **Prise** ne contient pas les prises Meross. Une prise ajoutée auparavant comme tuile Prise s’affiche comme une tuile Meross. La tuile montre le nom de la prise, **Allumée** ou **Éteinte** et son prochain horaire. Voir [Multiprises Meross sur Cora Max](/help/max-meross#switching).
 
 ## Nourrissage et prises {#outlets-feed}
 
@@ -73,6 +78,7 @@ Cela ouvre **Modèles de tableau de bord**, quelques dispositions toutes prêtes
 - **Vue d'ensemble** : peu de tuiles, en grand, avec les paramètres clés en jauges et vos appareils principaux
 - **Équipement** : d’abord une tuile par appareil, puis les prises et les paramètres clés
 - **Paramètres** : graphiques et mesures d’abord, appareils et prises en dernier
+- **Caméra** : une grande vue en direct en haut à gauche, avec les paramètres clés à côté. Il n’apparaît que si l’aquarium a une caméra.
 
 Chacun affiche un aperçu et indique combien de tuiles il contient et sur quelle grille. Touchez **Utiliser**. Cora demande d’abord **Remplacer votre tableau de bord ?** Touchez **Enregistrer l'actuel comme préréglage d'abord** si vous voulez garder votre disposition actuelle, ou **Remplacer**. Rien n’est enregistré tant que vous n’appuyez pas sur **Enregistrer**.
 

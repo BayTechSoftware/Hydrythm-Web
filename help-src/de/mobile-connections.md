@@ -19,6 +19,12 @@ Diese Seite zeigt, wie du jede Marke mit Cora verbindest und was jede Verbindung
 | Red Sea | Einen Scan in deinem Netzwerk, dann das Becken, zu dem jedes Gerät gehört | Nur lokal |
 | Jecod / Jebao | Einen Scan in deinem Netzwerk oder Bluetooth | Nur lokal |
 | AquaWiz | Deine AquaWiz-Anmeldung | Funktioniert |
+| EcoTech | Einen Bluetooth-Scan nach Radion-Leuchten und Versa-Dosierpumpen. Siehe [EcoTech-Leuchten und -Dosierpumpen](/help/mobile-ecotech) | **Erfordert Cora Max** |
+| GNC | Einen Bluetooth-Scan nach der Leuchte, dann die Wahl eines GNC-Kontos (optional). Siehe [GNC-Leuchten](/help/mobile-gnc) | **Erfordert Cora Max** |
+| ATI | Ein Bluetooth-Scan nach der Leuchte, bei geschlossener App Reef Pilot. Siehe [ATI-Straton-X-Leuchten](/help/mobile-straton) | **Erfordert Cora Max** |
+| Inkbird | Einen Bluetooth-Scan nach deinem Raumluftmonitor | **Erfordert Cora Max** |
+| Hydor | Deine Hydor-Anmeldung oder die Adresse der Pumpe, dann ein Scan durch das Cora Max in seinem WLAN. Siehe [Hydor Koralia Wi-Fi Pumpen](/help/mobile-hydor) | **Erfordert Cora Max** |
+| Kamera | Wyze, Tapo, Sonoff oder eine andere RTSP-Kamera. Siehe [Kameras und Skimmer-Wächter](/help/mobile-cameras) | **Erfordert Cora Max** |
 
 ## Ohne Cora Max: nur lokal {#local-only}
 
@@ -27,7 +33,7 @@ Neptune Apex-, Red Sea- und Jecod-Ausrüstung ist in deinem Heimnetz (oder über
 - Dein Handy liest und steuert die Ausrüstung, solange Cora Mobile im selben Netzwerk geöffnet ist oder in Bluetooth-Reichweite.
 - Unterwegs siehst du die letzten Messwerte, die dein Handy gespeichert hat, und kannst sie nicht steuern.
 
-Ein Cora Max am Becken fragt diese Ausrüstung rund um die Uhr ab und leitet deine Befehle weiter, wenn du unterwegs bist. AquaWiz wird über den eigenen Dienst des Herstellers erreicht und funktioniert also überall ohne Cora Max. Mehr dazu unter [Mehr als ein Cora-Gerät](/help/mobile-multi-device).
+Ein Cora Max am Becken fragt diese Ausrüstung rund um die Uhr ab und leitet deine Befehle weiter, wenn du unterwegs bist. AquaWiz wird über den eigenen Dienst des Herstellers erreicht und funktioniert also überall ohne Cora Max. Zeilen mit **Erfordert Cora Max** sind ausgegraut, bis das Becken eins hat. Mehr dazu unter [Mehr als ein Cora-Gerät](/help/mobile-multi-device).
 
 ## Neptune Apex {#neptune-apex}
 
@@ -57,6 +63,11 @@ Cora spricht mit ReefBeat-Ausrüstung in deinem lokalen Netzwerk. Unterstützt w
 Ein Red Sea-Gerät versorgt ein Becken. Wählst du ein anderes, wandert es dorthin.
 
 Jedes Gerät bekommt seine eigene Geräteseite, und seine Messwerte werden zu Quellen. ReefDose meldet seine Köpfe und Behälter, ReefATO+ seinen Nachfüllbehälter und seine Befüllungen, ReefMat die Tage, die es noch hat, und ReefRun den Zustand seiner Pumpe. Was jede Seite dich tun lässt, steht unter [Deine Ausrüstung steuern](/help/mobile-device-control#red-sea).
+
+
+## Meross-Steckdosenleisten {#meross}
+
+Cora kann die Steckdosen einer Meross-Steckdosenleiste über deinen Cora Max schalten. Richte die Leiste zuerst in der Meross-App ein, gehe dann zu **Geräte → Gerät hinzufügen → Andere Marken → Meross** und melde dich mit deinem Meross-Konto an. Siehe [Meross-Steckdosenleisten](/help/mobile-meross). Cora ist nicht mit Meross verbunden.
 
 
 ## Jecod / Jebao {#jecod}
@@ -115,6 +126,15 @@ Die Gerätekarte zeigt, woher jeder Messwert kam: **Stündlich von deinem Cora M
 
 Cora behält den vollständigen stündlichen Verlauf deines Controllers. Beim Verknüpfen füllt Cora bis zu 30 Tage rückwirkend auf, deine Diagramme beginnen also nicht leer.
 
+
+## Inkbird-Raumluftmonitor {#inkbird-room-air-monitor}
+
+Cora liest einen Inkbird-Raumluftmonitor IAM-T1 oder IAM-T2. Ein Cora Max am Becken liest ihn über Bluetooth, und Cora schreibt nie etwas auf den Monitor. Die Zeile zeigt **Erfordert Cora Max**, bis das Becken eins hat.
+
+1. Geh zu **Geräte → Gerät hinzufügen → Inkbird**. Cora sucht nach Monitoren in der Nähe. Bluetooth muss eingeschaltet sein, mit Berechtigung für Cora.
+2. Wähl deinen und tippe auf **Mit Becken verknüpfen**. Erscheint keiner, geh näher heran und tippe auf **Erneut suchen**.
+
+Die Seite des Monitors zeigt seinen letzten Messwert. **Messintervall** legt fest, wie oft ein Cora Max ihn liest. Bis ein Cora Max ihn gelesen hat, steht auf der Seite **Warte auf Cora Max**. Wird er still, zeigt sie **Meldet sich nicht**, und Cora warnt dich. Raumwerte fließen auch in [Reef Buddy](/help/mobile-reef-buddy) ein. Um aufzuhören, tippe im Drei-Punkte-Menü auf **Gerät entfernen**. Cora Max liest ihn dann nicht mehr, und der Verlauf bleibt.
 
 ## Von Hand eintragen {#logging-by-hand}
 

@@ -80,7 +80,7 @@ How much the screen moves is a setting. Open **Settings → This screen → Disp
 
 ![The tank menu open over the dashboard, listing Log parameters, Journal, Reef Buddy and the other screens for the tank](img/max-menu.webp "The tank menu, opened from the tank name in the top bar.")
 
-Tap the tank name to open the menu for the tank on screen. It has four groups: **Care**, **Records**, **Reports** and **Tank settings**.
+Tap the tank name to open the menu for the tank on screen. It has four groups: **Care**, **Records**, **Reports** and **Tank settings**. With a camera, **Tank settings** also has **Camera alerts**.
 
 | Item | Opens |
 |---|---|

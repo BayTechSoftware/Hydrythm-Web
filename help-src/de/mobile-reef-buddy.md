@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Dein tägliches Reef Buddy-Briefing, was es abdeckt, wann es kommt, wie du die Bewertungen liest und warum ein Briefing vielleicht nicht kommt.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Danach kommt eine Zusammenfassung, ein kurzer Absatz, der die Schlagzeile mit de
 Danach kommt **Heute im Überblick** und darunter jeder Befund als eine Karte: ein Insight, ein Messwert, der sich bewegt hat, oder die tägliche Beobachtung. Jede Karte sagt, was Cora gesehen hat, zeigt die Zahlen und ein kleines Diagramm. Ein Befund, der sich wiederholt, zeigt *Weiterhin: ..., seit 12. Okt.* Ein Chip neben der Überschrift **Heutige Erkenntnisse** zeigt die Beckenart und wie vollständig ihr Profil ist. Beides beeinflusst, was Cora schlussfolgern kann.
 
 
+Wenn du den Skimmer-Wächter nutzt, schaut das Briefing neben Nitrat, Phosphat und Fütterung auch auf die Abschäumatmenge: deine Becher pro Tag in den letzten 7 Tagen im Vergleich zum Üblichen. **Heute auf einen Blick** zeigt sie als Zeile wie *Abschäumatmenge: 2,4 Becher/Tag (7-Tage-Durchschnitt).*
+
+
 Cora filtert Insights, bevor sie dich erreichen. Ein Insight muss sich über mehrere Messwerte halten. Einer reicht nicht. Es muss dir außerdem etwas sagen, das ein einzelnes Diagramm nicht schon zeigen würde.
 
 Tippe auf die Zeile auf dem Dashboard oder auf die tägliche Benachrichtigung, um die Reef Buddy-Seite für dieses Becken zu öffnen.
@@ -52,8 +55,7 @@ Messwerte von Sonden und Controllern lösen dieses Angebot nicht aus, weil sie d
 
 Tippe unter einem Insight auf **Warum sehe ich das?** Das Fenster **Darum siehst du das** listet die **Verwendete Messwerte** auf, den **Verglichener Zielwert** (dein eigener Zielwert oder ein Referenzbereich), alles **Aus deinem Tagebuch**, was berücksichtigt wurde, und das Zeitfenster in Tagen, das betrachtet wurde. Passt die Begründung nicht zu deinem Becken, antworte auf das Insight, wie unter [Ein Insight korrigieren](#correcting-an-insight) beschrieben.
 
-Briefings stützen sich auch auf mehr als Wasserwerte. Sie können die Lichtzeitpläne deiner Leuchten nutzen, die Geschwindigkeit einer ReefMat-Rolle, deine von Hand eingetragene Alkalinität neben der eines Geräts und die Summen deiner DŌS-Köpfe.
-
+Briefings stützen sich auch auf mehr als Wasserwerte. Sie können die Lichtzeitpläne deiner Leuchten nutzen, die Geschwindigkeit einer ReefMat-Rolle, deine von Hand eingetragene Alkalinität neben der eines Geräts, Temperatur und Luftfeuchtigkeit im Raum, wenn du einen Inkbird-Raumluftmonitor hast, und die Summen deiner DŌS-Köpfe.
 
 ## Wann es kommt {#when-it-arrives}
 

@@ -42,6 +42,7 @@ Más información en [Preguntar a Cora](/help/mobile-assistant).
 
 Material de consulta para usar mientras llevas el acuario. La **Biblioteca de suplementos** guarda la concentración de lo que dosificas, y la usan tanto la calculadora de dosis como el Asistente. Más información en [Dosificación](/help/mobile-dosing).
 
+La pestaña también tiene la **Biblioteca de peces**, la **Biblioteca de corales** y la **Biblioteca de invertebrados**, con [fichas, búsqueda y tus propias fotos](/help/mobile-library). También puedes [comprobar un animal antes de comprarlo](/help/mobile-stocking).
 
 ## Inteligencia {#intelligence}
 

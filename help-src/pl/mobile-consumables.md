@@ -37,6 +37,7 @@ Większość progów ustawia się w dniach, a nie w objętości. Cora liczy, na 
 | ReefATO+ | **Zapas w zbiorniku**, szacowany na podstawie ostatniego zużycia na dolewkę | 2 dni |
 | ReefMat | **Pozostała rolka**, szacowana na podstawie tego, jak szybko przesuwa się rolka | 3 dni |
 | AquaWiz | Ile zostało suplementu alkaliczności | Poziom ostrzegawczy ustawiony na kontrolerze (100 mL, jeśli kontroler go nie zgłasza) |
+| EcoTech Versa | Na ile dni wystarczy suplementu i jak pełny jest pojemnik | 7 dni, 10% |
 
 
 Alert materiału eksploatacyjnego działa jak każdy inny alert. Pojawia się w [Progach alertów](/help/mobile-alerts) i może wysłać powiadomienie na telefon. Po przekroczeniu poziomu dostajesz **jedno** powiadomienie, a alert znika, gdy poziom znów będzie powyżej progu.
@@ -58,5 +59,6 @@ Daj znać Corze na stronie urządzenia, żeby alert zniknął, a kolejne ostrze�
 | Głowica DŌS | **Napełnij**, a potem **Pełny**, albo ustaw **Pozostała objętość** |
 | Zbiornik odpadów DŌS | Po opróżnieniu przywróć jego wolne miejsce do pełnego |
 | Głowica ReefDose | **Pozostało w butelce** |
+| EcoTech Versa | **Oznacz jako uzupełniony** |
 
 Trident, ReefATO+ i AquaWiz same podają swoje poziomy, więc w Corze nie trzeba niczego resetować.

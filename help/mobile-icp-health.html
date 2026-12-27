@@ -95,6 +95,13 @@
 <li><a href="/help/mobile-schedules">Scheduling equipment</a></li>
 <li><a href="/help/mobile-probes">Parameter Mapping and probes</a></li>
 <li><a href="/help/mobile-consumables">Consumables and refill alerts</a></li>
+<li><a href="/help/mobile-cameras">Cameras and Skimmer Watch</a></li>
+<li><a href="/help/mobile-ecotech">EcoTech lights and dosers</a></li>
+<li><a href="/help/mobile-gnc">GNC lights</a></li>
+<li><a href="/help/mobile-straton">ATI Straton X lights</a></li>
+<li><a href="/help/mobile-hydor">Hydor Koralia Wi-Fi pumps</a></li>
+<li><a href="/help/mobile-meross">Meross power strips</a></li>
+<li><a href="/help/mobile-lights">Light groups, light map and layout</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
 <li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
+<li><a href="/help/mobile-stocking">Before you buy an animal</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/help/mobile-assistant">Asking Cora</a></li>
 <li><a href="/help/mobile-icp-health" class="cur" aria-current="page">ICP and health reports</a></li>
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
+<li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
+<li><a href="/help/mobile-supplements">The Supplement Library</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/help/max-controls">Outlets and controls</a></li>
 <li><a href="/help/max-device-control">Controlling equipment from Cora Max</a></li>
 <li><a href="/help/max-devices">Devices and device health</a></li>
+<li><a href="/help/max-meross">Meross power strips on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/help/max-intelligence">Reef Buddy and reports</a></li>
 <li><a href="/help/max-voice">Talking to Cora</a></li>
+<li><a href="/help/max-knowledge">Cora Knowledge on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -178,7 +191,7 @@
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: The Intelligence tab"><img src="/help/img/mobile-intelligence.webp" alt="The Intelligence tab" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Upload ICP, run a health report, and see what moved since the last one.</figcaption></figure>
 <h2 id="uploading-an-icp-test">Uploading an ICP test</h2>
 <p>Cora reads the PDF report your lab sends you. Download it from your lab's email or website first. Photos, scans and screenshots can't be read.</p>
-<ol><li>Tap <strong>Upload ICP</strong>.</li><li>Pick your lab, or leave it on <strong>Auto: detect the lab</strong>. Cora has tips for ATI, Fauna Marin, Modern Reef, Oceamo, Reef Zlements and Triton.</li><li>Say what the sample is: <strong>Aquarium water</strong>, <strong>RO/DI water</strong>, <strong>Salt mix</strong> or <strong>Other</strong>. Only aquarium water updates your dashboard and alerts.</li><li>Check the date the sample was taken. Labs print the date they analysed it, so Cora asks for yours and charts the results against it.</li><li>Tap <strong>Choose PDF</strong> and pick the file.</li></ol>
+<ol><li>Tap <strong>Upload ICP</strong>.</li><li>Pick your lab, or leave it on <strong>Auto: detect the lab</strong>. Cora has tips for ATI™, Fauna Marin, Modern Reef, Oceamo, Reef Zlements and Triton.</li><li>Say what the sample is: <strong>Aquarium water</strong>, <strong>RO/DI water</strong>, <strong>Salt mix</strong> or <strong>Other</strong>. Only aquarium water updates your dashboard and alerts.</li><li>Check the date the sample was taken. Labs print the date they analysed it, so Cora asks for yours and charts the results against it.</li><li>Tap <strong>Choose PDF</strong> and pick the file.</li></ol>
 <p>It usually takes one to two minutes. Keep the screen open and the report opens as soon as it's ready. You don't have to type anything.</p>
 <p>You can also email the PDF to <strong>icp@in.coraiq.tech</strong>. Send it from your sign-in email or a verified lab email (see below), and it arrives like a result from a lab.</p>
 <p>If you upload the same report twice, Cora shows you the one you already have and doesn't charge you again.</p>
@@ -209,14 +222,14 @@
 <p>On each element row you'll see the range the lab printed, shown as <em>Lab range</em>, next to Cora's own range for that element. An element Cora has no reference range for carries the tag <strong>No Cora range</strong>. The report says how many elements have a Cora range and assesses the rest from general reef knowledge. Cora Assistant comments on every element that was tested, and its comment stands even when there's no Cora range.</p>
 <p>If the lab prints <em>n.d.</em>, or <em>not detected</em>, for an element, Cora records it as 0 and says it wasn't detected.</p>
 <p>If a lab reports <strong>specific gravity</strong> (or relative density) instead of salinity, Cora stores it as salinity, still shown in SG, and grades it against your salinity range.</p>
-<aside class="cal cal-note"><p class="cal-t">Dissolved CO2 is not room CO2</p><p><strong>Dissolved CO₂</strong> in an ICP report is the CO2 in the water, in mg/L. It is a different reading from the CO2 of the air in your room. The two have different ranges and are never mixed.</p></aside>
+<aside class="cal cal-note"><p class="cal-t">Dissolved CO2 is not room CO2</p><p><strong>Dissolved CO₂</strong> in an ICP report is the CO2 in the water, in mg/L. It is a different reading from the CO2 of the air in your room, which an Inkbird™ room air monitor measures. The two have different ranges and are never mixed.</p></aside>
 <p>The <strong>Since your last ICP</strong> card shows what changed most since last time. It's usually the quickest way into a new report.</p>
 <p>Tap <strong>Trends</strong> to see any element across every test you've uploaded. This is where ICP becomes really useful.</p>
 <aside class="cal cal-tip"><p class="cal-t">The second test is where it gets interesting</p><p>One ICP tells you where you are. The second tells you which way you're heading, and that's what you can act on. Test on a regular rhythm, and don't wait for something to go wrong.</p></aside>
 <h2 id="an-rodi-or-source-water-test">An RO/DI or source-water test</h2>
 <p>If you upload RO/DI or other source water, pick <strong>RO/DI water</strong> when you upload. Cora doesn't score it against your tank's targets. It gives a plain verdict on whether the water is clean enough to use, and it keeps those numbers out of your tank readings. It's saved as a separate report. Cora does the same for <strong>Salt mix</strong> or <strong>Other</strong>: it says what the sample looks like and doesn't score it as your tank.</p>
 <h2 id="health-reports">Health reports</h2>
-<p>A <strong>Health Report</strong> is a deeper check of the whole system, done from time to time. It looks at every parameter, every source, your dosing, your history and your recent ICP results together.</p>
+<p>A <strong>Health Report</strong> is a deeper check of the whole system, done from time to time. It looks at every parameter, every source, your dosing, your history and your recent ICP results together. If a Skimmer Watch camera is set up, it also looks at skimmer output, your cups per day over the last 7 days against the usual.</p>
 <p>Tap <strong>Health Report</strong>, then <strong>Generate</strong>. It usually takes about twenty seconds. Like ICP analysis, it needs <strong>Allow Cora Assistant to use saved tank data</strong>.</p>
 <p>Use it when you want a careful look at the tank. Good times are before a big change, after a problem, or every few weeks as a check-in.</p>
 <p>An open report has buttons at the top to export it as a PDF, share a snapshot of the tank, or delete it.</p>
@@ -232,7 +245,7 @@
 <p>The Intelligence screen keeps the two kinds apart. Lab results are under <strong>ICP REPORTS</strong> and generated reviews under <strong>HEALTH REPORTS</strong>. Each list shows the newest first, with its score. Tap one to open it again in full.</p>
 <p>Both lists are on the <strong>Intelligence</strong> tab. Pick the tank at the top.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-assistant"><span>Previous</span><b>Asking Cora</b></a><a class="pn-n" href="/help/mobile-journeys"><span>Next</span><b>Guided journeys</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.428 and Cora Mobile 1.4.77. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -623,7 +636,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=3acb3a9fe0').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -12,6 +12,7 @@ Markanızla ilgili tüm sayfaları görmek için markanızı bulun: nasıl eklen
 - [Red Sea ReefBeat](#red-sea)
 - [Jecod ve Jebao](#jecod)
 - [AquaWiz KH Controller](#aquawiz)
+- [EcoTech](#ecotech) · [GNC](#gnc) · [ATI](#ati) · [Inkbird](#inkbird) · [Hydor](#hydor) · [Kameralar](#cameras) · [Meross](#meross)
 
 Her markayı telefonunuzdan, **Cihazlar → Cihaz ekle** yolundan ya da Cora Max'te **Cihaz ekle** düğmesinden eklersiniz (bkz. [Cihaz ekleme ve kaldırma](/help/max-devices#adding-and-removing-devices)). Neptune Apex, Red Sea ve Jecod ev ağınız üzerinden okunur: Cora Max yoksa telefonunuz onları yalnızca Cora Mobile aynı Wi-Fi'de açıkken okur. Ayrıntılar [Ekipmanınızı bağlama](/help/mobile-connections#local-only) sayfasında.
 
@@ -56,6 +57,73 @@ Cora onu AquaWiz'in kendi bulutu üzerinden 12 saatte bir ve sayfasını açtı�
 - Uyarılar: [bildirmeyi bıraktı](/help/mobile-alerts#stopped-reporting)
 - Çözümler: [bir ölçüm eski](/help/troubleshooting#a-reading-is-stale), [giriş reddedildi](/help/troubleshooting#a-device-says-the-sign-in-was-refused)
 
+
+EcoTech, GNC, ATI, Inkbird, Hydor ve kameralar bir Cora Max tarafından okunur, bu yüzden akvaryumda bir Cora Max olana kadar **Cora Max Gerektirir** gösterirler.
+
+## EcoTech {#ecotech}
+
+Bir Cora Max tarafından Bluetooth üzerinden okunan Radion ışıkları ve Versa dozaj pompaları.
+
+- Telefonunuzda ekleme ve kontrol: [EcoTech ışıkları ve dozaj pompaları](/help/mobile-ecotech), [cihaz sayfasında](/help/mobile-device-control#ecotech-inkbird-cameras)
+- Cora Max'te ekleme: [Cihaz ekleme ve kaldırma](/help/max-devices#adding-and-removing-devices)
+- Cora Max'te: [EcoTech](/help/max-device-control#ecotech)
+- Uyarılar: [bildirmeyi bıraktı](/help/mobile-alerts#stopped-reporting)
+
+## GNC {#gnc}
+
+Işığın yanındaki bir Cora Max tarafından Bluetooth üzerinden okunan GNC BluRay X ışıkları. GNC hesabınız zamanlamayı ekler. Telefondan ya da Cora Max'ten fırtına başlatın ya da renk ayarlayın, fırtınayı otomasyonla ya da sesle kontrol edin.
+
+- Telefonunuzda ekleme ve kontrol: [GNC ışıkları](/help/mobile-gnc)
+- Cora Max'te ekleme: [Cihaz ekleme ve kaldırma](/help/max-devices#adding-and-removing-devices)
+- Cora Max'te: [GNC](/help/max-device-control#gnc)
+- Uyarılar: [aşırı sıcaklık ve bildirmeyi bıraktı](/help/mobile-gnc#alerts)
+- Çözümler: [GNC sorun giderme](/help/mobile-gnc#troubleshooting), [Bluetooth sınırına ulaşıldı](/help/mobile-devices#bluetooth-capacity)
+
+## ATI Straton X {#ati}
+
+ATI Straton X resif ışıkları, yalnızca Bluetooth, ışığın yakınındaki bir Cora Max tarafından okunur ve kontrol edilir. Telefondan veya Cora Max'ten ekleyin (önce Reef Pilot uygulamasını kapatın), sonra bugünün zamanlamasını görün, Kısık, Fotoğraf ya da Balık modunu başlatın, renkleri ayarlayın ve zamanlamaları telefondan veya Cora Max'ten değiştirin, otomasyonla ya da Cora Assistant ile kontrol edin.
+
+- Telefonunuzda ekleme ve kontrol: [ATI Straton X ışıkları](/help/mobile-straton)
+- Cora Max'te ekleme: [Cihaz ekleme ve kaldırma](/help/max-devices#adding-and-removing-devices)
+- Cora Max'te: [ATI Straton X](/help/max-device-control#ati-straton-x)
+- Uyarılar: [Ayarlar ve uyarılar](/help/mobile-straton#settings-and-alerts)
+- Çözümler: [Sorun giderme](/help/mobile-straton#troubleshooting)
+
+## Inkbird {#inkbird}
+
+Bir Cora Max tarafından okunan Inkbird oda havası monitörü.
+
+- Ekleme: [Ekipmanınızı bağlama](/help/mobile-connections#inkbird-room-air-monitor)
+- Telefonunuzda: [Inkbird](/help/mobile-device-control#ecotech-inkbird-cameras)
+- Cora Max'te: [Inkbird](/help/max-device-control#inkbird)
+- Uyarılar: [bildirmeyi bıraktı](/help/mobile-alerts#stopped-reporting)
+
+## Hydor {#hydor}
+
+Aynı Wi-Fi'deki bir Cora Max üzerinden kontrol edilen Hydor Koralia Wi-Fi dalga pompaları.
+
+- Telefonunuzda ekleme ve kontrol: [Hydor Koralia Wi-Fi pompaları](/help/mobile-hydor)
+- Cora Max'te ekleme: [Cihaz ekleme ve kaldırma](/help/max-devices#adding-and-removing-devices)
+- Cora Max'te: [Hydor](/help/max-device-control#hydor)
+- Otomasyonlar: [Hydor dalga pompasını kontrol et](/help/mobile-hydor#automations)
+- Uyarılar: [bildirmeyi bıraktı](/help/mobile-hydor#alerts)
+- Çözümler: [Hydor sorun giderme](/help/mobile-hydor#troubleshooting)
+
+## Kameralar ve Skimmer Gözcüsü {#cameras}
+
+Akvaryumu canlı izleyin ve skimmer kabı taşmadan önce Skimmer Gözcüsü'nün sizi uyarmasına izin verin. Skimmer Gözcüsü ücretli bir plan ya da ücretsiz deneme gerektirir.
+
+- Kamera ekleme ve Skimmer Gözcüsü'nü kurma: [Kameralar ve Skimmer Gözcüsü](/help/mobile-cameras)
+- Cora Max'te: [Kameralar ve Skimmer Gözcüsü](/help/max-device-control#cameras)
+- Çözümler: [Skimmer Gözcüsü mesajları](/help/troubleshooting#skimmer-watch-messages)
+
+
+## Meross priz grupları {#meross}
+
+Aynı ağdaki bir Cora Max'in çalıştırdığı Wi-Fi priz grupları. Her priz ayrı bir çıkıştır.
+
+- Telefonunuzda ekleme ve kontrol: [Meross priz grupları](/help/mobile-meross)
+- Cora Max'te: [Cora Max'te Meross](/help/max-meross)
 
 ## Diğer her şey {#anything-else}
 

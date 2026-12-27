@@ -3,7 +3,7 @@ title: Exporter vos données et supprimer votre compte
 description: Exportez vos mesures, votre journal et vos alertes en fichiers de tableur, déconnectez-vous, ou supprimez votre compte Cora et voyez ce que cela efface.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 39
+order: 45
 group: Settings and account
 ---
 

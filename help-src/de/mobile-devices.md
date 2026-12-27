@@ -36,11 +36,17 @@ Ein Bereich erscheint nur, wenn du ein Gerät dieser Art hast. Die Reihenfolge i
 |---|---|
 | **Hubs & Controller** | Cora Max und Neptune Apex |
 | **Strom & Steckdosen** | Schaltbare Steckdosen |
-| **Sensoren** | Sonden und Sensoren, die einen Messwert melden, etwa Temperatur, pH, Salinität oder TDS |
-| **Pumpen & Strömung** | Wellenpumpen und Rücklaufpumpen, etwa Jecod und ReefRun |
-| **Dosierung** | ReefDose, DŌS und Jecod-Futterautomaten |
+| **Sensoren** | Sonden und Sensoren, die einen Messwert melden, etwa Temperatur, pH, Salinität oder TDS, dazu Inkbird-Raumluftmonitore |
+| **Pumpen & Strömung** | Wellenpumpen und Rücklaufpumpen, etwa Jecod und ReefRun, dazu Hydor-Pumpen |
+
+| **Beleuchtung** | Jede Leuchte, die Cora steuert |
+
+| **Dosierung** | ReefDose, DŌS und Jecod-Futterautomaten, dazu Versa-Dosierer |
 | **Nachfüllung (ATO)** | ReefATO+ |
 | **Tester** | AquaWiz und Trident |
+
+| **Kameras** | Deine Kameras |
+
 
 Jeder Bereich ist eine Karte mit Symbol, Name, Anzahl, einem Statushinweis rechts und einem Pfeil. Tippe auf die Karte, um sie zu öffnen. Eine zugeklappte Karte zeigt eine Vorschauzeile mit Gerätenamen, die ersten drei und dann **+5** für den Rest, zum Beispiel *Rücklaufpumpe, Abschäumer, Heizer +5*.
 
@@ -73,6 +79,9 @@ Ein Gerät, das länger als 7 Tage offline ist, gilt als inaktiv. Es ist abgedun
 
 Ein Gerät braucht Aufmerksamkeit, wenn es ein Leck oder eine Störung meldet, wenn es offline ist oder wenn sein Akku schwach ist. Ein Gerät, das Cora nicht prüfen kann, gilt nie als in Ordnung und nie als Problem.
 
+### Bluetooth-Geräte {#devices-bluetooth}
+
+Ein Cora Max liest EcoTech-, GNC-, ATI-Straton- und Inkbird-Geräte nach einem Zeitplan per Bluetooth, deshalb werden sie nicht wie ein Gerät beurteilt, das ständig verbunden ist. Nach zwei verpassten Abfragen plus 5 Minuten (etwa 65 Minuten bei der üblichen Abfrage alle 30 Minuten) wird die Zeile orange und sagt **Seit 1 Std. nicht gehört**. Sie zählt noch nicht als Gerät, das Aufmerksamkeit braucht. Nach 6 Stunden ist es offline: rot, gezählt, und die Zeile sagt **Offline seit 14:20** (heute) oder **Offline seit 21. Jul.**. Ein Versa-Dosierer ist strenger. Er ist nach einer verpassten Abfrage plus 5 Minuten (etwa 35 Minuten) spät dran und nach 2 Stunden offline. Ist jedes Cora Max, das das Gerät liest, selbst offline, ist die Zeile grau, sagt **Unbekannt, Cora Max ist offline** und wird nicht gezählt. Was los ist, steht in der Zeile dieses Cora Max.
 
 ### Ein Gerät von unterwegs steuern {#remote-control}
 
@@ -82,13 +91,14 @@ Auf der Seite eines Geräts steht, ob du es von unterwegs über das Cora Max des
 ## Ausrüstung hinzufügen {#adding-equipment}
 
 1. Tippe im Tab **Geräte** oben auf **+** (**Gerät hinzufügen**). Ist noch nichts aufgelistet, hat die Seite auch eine Taste **Gerät hinzufügen**.
-2. Wähl **Cora-Produkte** für Cora-eigene Geräte oder **Andere Marken** für den Rest: **Neptune Apex**, **Red Sea**, **Jecod** oder **AquaWiz**.
+2. Wähl **Cora-Produkte** für Cora-eigene Geräte oder **Andere Marken** für den Rest: **Neptune Apex**, **Red Sea**, **Jecod** oder **AquaWiz**. Unter **Andere Marken** stehen auch **Mobius (EcoTech)**, **GNC**, **ATI**, **Inkbird**, **Hydor**, **Meross** und **Kamera**.
 3. Folge den Schritten der Marke. Je nach Marke ist das ein Netzwerkscan, eine IP-Adresse, eine Anmeldung oder ein Geräteschlüssel. [Deine Ausrüstung verbinden](/help/mobile-connections) hat die Schritte für jede Marke.
 4. Wähl das Becken, zu dem es gehört.
 
 ![Die Markenliste unter Gerät hinzufügen](img/mobile-add-device-brands.webp "Wähle die Marke des Geräts, das du hinzufügst.")
 
 
+Eine Zeile, die ein Cora Max am Becken braucht (EcoTech, GNC, ATI, Inkbird, Hydor und Kamera), ist ausgegraut und zeigt **Erfordert Cora Max**, bis das Becken eins hat.
 
 :::note Ohne Cora Max ist manche Ausrüstung nur lokal
 Neptune Apex-, Red Sea- und Jecod-Ausrüstung wird über dein Heimnetz oder Bluetooth erreicht. Ohne Cora Max sagt der Bildschirm zum Hinzufügen *Diese Integration funktioniert ohne Cora Max nur lokal in der Mobile-App.* Dein Handy liest und steuert sie nur, solange es im selben Netzwerk (oder in Bluetooth-Reichweite) ist. Unterwegs siehst du die letzten Messwerte, die dein Handy gespeichert hat, und kannst sie nicht steuern. Ein Cora Max am Becken fragt sie rund um die Uhr ab und leitet deine Befehle weiter. Mehr dazu unter [Deine Ausrüstung verbinden](/help/mobile-connections#local-only).
@@ -98,7 +108,7 @@ Fügst du Ausrüstung aus deinem Netzwerk hinzu, muss dein Handy im selben Netzw
 
 ### Bluetooth-Kapazität {#bluetooth-capacity}
 
-Ein Cora Max teilt sein Bluetooth unter der gesamten Ausrüstung auf, die es liest, und kommt daher nur bis zu einer Grenze mit. Wenn du eine Jecod-Pumpe hinzufügst, die über Bluetooth verbunden ist, prüft Cora zuerst, wie ausgelastet das Cora Max des Beckens ist. Meist siehst du nichts. Sonst erscheint eine von zwei Meldungen:
+Ein Cora Max teilt sein Bluetooth unter der gesamten Ausrüstung auf, die es liest, und kommt daher nur bis zu einer Grenze mit. Wenn du ein EcoTech-Netzwerk, eine GNC-Leuchte, eine ATI-Leuchte, einen Inkbird-Monitor oder eine Jecod-Pumpe hinzufügst, die über Bluetooth verbunden ist, prüft Cora zuerst, wie ausgelastet das Cora Max des Beckens ist. Meist siehst du nichts. Sonst erscheint eine von zwei Meldungen:
 
 - **Bluetooth wird stark ausgelastet**: *Dieses Cora Max nähert sich seinem Bluetooth-Limit. Weitere Geräte werden möglicherweise seltener aktualisiert. Füge ein zweites Cora Max hinzu, wenn du mehr Geräte hinzufügen möchtest.* Tippe auf **Weiter**, um das Gerät trotzdem hinzuzufügen, oder auf **Abbrechen**.
 - **Bluetooth-Limit erreicht**: *Dieses Cora Max hat sein Bluetooth-Limit erreicht. Füge für diese Geräte ein zweites Cora Max hinzu.* Das Gerät wird nicht hinzugefügt. Tippe auf **OK**.
@@ -144,7 +154,7 @@ Fang oben im Tab Geräte an. Die Gesundheitszeile sagt **Alles in Ordnung** oder
 |---|---|
 | Grau | Cora weiß es noch nicht |
 | Grün | Meldet sich normal |
-| Orange | Braucht Aufmerksamkeit, etwa ein schwacher Akku |
+| Orange | Braucht Aufmerksamkeit, etwa ein schwacher Akku oder ein Bluetooth-Gerät, das spät dran ist |
 | Rot | Offline oder ein Alarm wie Wasser oder eine Störung |
 
 Für mehr öffne das Gerät. Sein Bereich **Status** zeigt, wann Cora zuletzt von ihm gehört hat. Du willst eine aktuelle Zeit und keine Warnung.
@@ -155,6 +165,7 @@ Für mehr öffne das Gerät. Sein Bereich **Status** zeigt, wann Cora zuletzt vo
 | "Vor 3 Std. aktualisiert" bei etwas, das nur alle paar Stunden meldet | In Ordnung |
 | "… nicht erreichbar" oder "… konnte nicht erreicht werden" | Ein Netzwerkproblem, oder das Gerät ist aus |
 | "… hat die Anmeldung abgelehnt" | Das Konto beim Hersteller muss neu verbunden werden. Öffne das Gerät und melde dich erneut an |
+| "Wartet auf Cora Max" | Ein Inkbird-Monitor, den du gerade hinzugefügt hast: Er erscheint, sobald ein Cora Max ihn gelesen hat |
 | Ältere Messwerte, während du unterwegs bist | Normal für Apex, Red Sea und Jecod ohne Cora Max am Becken (siehe oben) |
 | Gar nichts | Es hat nie gemeldet. Prüf die Beckenzuweisung und die Verbindung |
 

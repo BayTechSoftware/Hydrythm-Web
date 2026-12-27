@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Your daily Reef Buddy briefing, what it covers, when it arrives, how to read the scores, and why a briefing might not come.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Next is a summary, a short paragraph that explains the headline using your real 
 Then comes **Today at a glance**, and below it every finding as one card: an insight, a reading that moved, or the daily observation. Each card says what Cora saw, shows the numbers and a small chart. A finding that repeats shows *Still: ..., since 12 Oct*. A chip next to the **Today's findings** heading shows the tank type and how complete its profile is. Both affect what Cora can conclude.
 
 
+If you use Skimmer Watch, the briefing also looks at skimmer output next to nitrate, phosphate and feeding: your cups per day over the last 7 days against the usual. **Today at a glance** shows it as a line such as *Skimmer output: 2.4 cups/day (7-day average).*
+
+
 Cora filters insights before they reach you. An insight has to hold up over several readings. One isn't enough. It also has to tell you something a single chart wouldn't already show.
 
 Tap the line on the dashboard, or the daily notification, to open the Reef Buddy page for that tank.
@@ -52,8 +55,7 @@ Probe and controller readings don't trigger this offer, because they come in all
 
 Under an insight, tap **Why am I seeing this?** The sheet **Why you're seeing this** lists the **Readings it used**, the **Target it compared against** (your own target, or a reference range), anything **From your journal** that it took into account, and the time window in days it looked at. If the reasoning doesn't fit your tank, answer the insight as described in [Correcting an insight](#correcting-an-insight).
 
-Briefings also draw on more than parameter readings. They can use the light schedules on your lights, the speed of a ReefMat roll, your hand-logged alkalinity next to a device's and the totals of your DŌS heads.
-
+Briefings also draw on more than parameter readings. They can use the light schedules on your lights, the speed of a ReefMat roll, your hand-logged alkalinity next to a device's, the room's temperature and humidity if you have an Inkbird room air monitor and the totals of your DŌS heads.
 
 ## When it arrives {#when-it-arrives}
 

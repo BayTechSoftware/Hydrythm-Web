@@ -3,7 +3,7 @@ title: Alerty i progi
 description: Ustaw prawidłowy zakres dla każdego odczytu, wybierz, jak często alert może Cię powiadamiać, i sprawdź, dlaczego urządzenie „przestało raportować”.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 23
+order: 24
 group: Alerts and automation
 twin: max-alerts
 ---
@@ -97,6 +97,9 @@ Gdy kończy się suplement alkaliczności, alert używa poziomu ostrzegawczego u
 Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, dostajesz raz krytyczne powiadomienie, *„[Głowica]: może nadal dozować”*. Czerwony baner na stronie tej głowicy, w telefonie i na Cora Max, każe Ci otworzyć Apex Fusion i przestawić głowicę z powrotem na Auto, a Cora próbuje ją dalej zatrzymać. Gdy sprawdzisz głowicę w Apex Fusion, dotknij w banerze **Głowicę sprawdzono w Fusion** i potwierdź. W telefonie prośba idzie przez Cora Max akwarium, a telefon pokazuje *„Poproszono Cora Max o usunięcie ostrzeżenia. Zniknie tutaj, gdy Cora Max to zrobi.”*
 
 
+Lampa EcoTech Radion może wywołać alert tego samego rodzaju: usterkę (ciepło, wentylator lub LED), zegar przestawiony o ponad 5 minut albo gorącą diodę LED. Wybierz, które, w **Alerty** w **Ustawienia Radion** (zobacz [EcoTech](/help/mobile-ecotech#radion)). Alerty o uzupełnieniu dozownika Versa są w [Materiały eksploatacyjne](/help/mobile-consumables).
+
+
 ## Urządzenie odpowiadające przestaje nasłuchiwać {#not-listening}
 
 Jeden Cora Max w Twoim domu, **Urządzenie odpowiadające**, nasłuchuje „Hey Cora”. Jeśli jest online, ale od ponad 15 minut nie nasłuchuje, dostajesz *„[Nazwa]: nie nasłuchuje „Hey Cora””*. Uruchom ten Cora Max ponownie albo wybierz inny w **Ustawienia → Cora Assistant**. Gdy wróci do nasłuchiwania, dostajesz *„[Nazwa]: znów nasłuchuje”*. Nie dostajesz tego alertu, gdy przełącznik **Słowo aktywujące** jest wyłączony. Należy do **Awarie sprzętu** w **Ustawienia → Powiadomienia**. Cora Max offline ma osobny alert.
@@ -113,10 +116,19 @@ Jak długo Cora czeka, zależy od urządzenia:
 | Red Sea ReefBeat | Około 30 minut |
 | AquaWiz | Około 25 godzin, bo AquaWiz pozwala Corze czytać swoją chmurę tylko co 12 godzin |
 | Pompy Jecod | Trzy brakujące odczyty z rzędu, według interwału odczytu pompy (90 minut przy domyślnych 30) |
+| Hydor | Trzy pominięte sprawdzenia z rzędu, według interwału sprawdzania pompy (90 minut przy domyślnych 30) |
+| EcoTech Radion i Versa | Trzy brakujące odczyty z rzędu, według interwału odczytu sieci (90 minut przy domyślnych 30). Jeśli ustawisz dłuższy czas w **Lampa przestaje odpowiadać**, Cora czeka tak długo |
+| GNC | Trzy brakujące odczyty z rzędu, według interwału odczytu lampy, i nigdy mniej niż godzinę (90 minut przy domyślnych 30). Liczy się, jeśli odezwał się o niej Cora Max albo Twoje połączone konto GNC |
+| ATI Straton X | **Lampa przestaje odpowiadać**: trzy pominięte odczyty z rzędu, według interwału odczytu lampy, i nigdy mniej niż godzina. Ustawienia lampy mają też **Alert przegrzania** (LED 1, LED 2 lub kontroler przy 60 °C; znika, gdy wszystkie spadną poniżej 57 °C) i alert zegara (**Zegar przesunięty o ponad 5 min**; minuty ustawiasz sam). Wszystkie trzy są domyślnie włączone |
+| Kamera | Cora Max sprawdza każdą kamerę w Twojej sieci co 5 minut. Brak odpowiedzi przez 15 minut wywołuje alert z nazwą kamery, który znika sam, gdy kamera znów odpowie. Kamera jest obserwowana dopiero wtedy, gdy Cora Max połączył się z nią co najmniej raz |
+| Monitor powietrza w pomieszczeniu Inkbird | Trzy brakujące odczyty z rzędu, według własnego interwału monitora (15 minut przy domyślnych 5) |
 
 Co sprawdzić, zależy od tego, jak Cora odczytuje urządzenie.
 
-- Apex, ReefBeat i Jecod odczytuje Cora Max przez Wi-Fi. Sprawdź zasilanie i Wi-Fi urządzenia oraz to, czy Cora Max, który je odczytuje, jest włączony i online.
+- Apex, ReefBeat, Hydor i Jecod odczytuje Cora Max przez Wi-Fi. Sprawdź zasilanie i Wi-Fi urządzenia oraz to, czy Cora Max, który je odczytuje, jest włączony i online.
+
+- EcoTech, GNC, ATI i Inkbird odczytuje Cora Max przez Bluetooth. Sprawdź zasilanie, to, czy urządzenie jest w zasięgu Bluetooth Cora Max, i czy Cora Max jest włączony.
+
 - AquaWiz jest odczytywany przez Twoje konto u producenta. Sprawdź połączenie z kontem na stronie urządzenia w Cora Mobile.
 
 

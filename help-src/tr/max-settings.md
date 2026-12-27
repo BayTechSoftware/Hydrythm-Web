@@ -3,7 +3,7 @@ title: Cora Max ayarları
 description: Yeniden adlandırma, parlaklık, gece karartması ve uyandırma sözcüğünden çocuk kilidine, dile, Wi-Fi'ye ve fabrika ayarlarına sıfırlamaya kadar her Cora Max ayarı.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Her akvaryumun menüde kendi sayfasını açan bir satırı vardır.
 | **Bakım** | **Parametre kaydet**, **Bakım**, **Canlılar** |
 | **Kayıtlar** | **Günlük**, **Parametre Geçmişi**, **Etkinlik günlüğü** |
 | **Raporlar** | **Reef Buddy**, **Sağlık Raporları**, **ICP Raporları** |
-| **Akvaryum ayarları** | Akvaryum boyutu ve camı, **Birimler**, **Uyarı eşikleri**, **Birincil Cora Max**, **Pano düzeni** |
+| **Akvaryum ayarları** | Akvaryum boyutu ve camı, **Birimler**, **Uyarı eşikleri**, **Birincil Cora Max**, **Kamera uyarıları** (yalnızca kamera varsa), **Pano düzeni** |
 
 - **Uyarı eşikleri** her ölçüm için sağlıklı aralığı ayarlar. Ayrıntılar [Cora Max'te uyarılar](/help/max-alerts#editing-thresholds) sayfasında.
 - **Birimler**, bu akvaryumun tuzluluk, sıcaklık, alkalinite, hacim, fosfat ve nitrat için kullandığı birimleri seçer. **Otomatik** ile her ölçüm, kaynağının kaydettiği birimde görünür. Belirli bir birim seçerseniz bu akvaryumdaki her şey, her ekranda ve asistan konuşurken o birime çevrilir.

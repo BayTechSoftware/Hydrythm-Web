@@ -3,7 +3,7 @@ title: Cora fragen
 description: Cora Assistant per Tippen oder Sprechen nutzen, was Cora sehen kann, was Cora für dich tun kann, der Schalter für das Teilen von Daten und das Gedächtnis.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ Ausrüstung von unterwegs zu steuern, funktioniert nur, wenn ein Cora Max am Bec
 
 Schaltet Cora etwas für eine bestimmte Zeit aus, geht es nach den angegebenen Minuten, von 1 bis 120, von selbst wieder an. Ein zeitgesteuertes Nachfüllen läuft 1 bis 60 Sekunden, und Cora Max stoppt die Pumpe, wenn die Zeit um ist. Cora liest einen AquaWiz höchstens alle 15 Minuten aus. Eine Dosis, um die du bittest, zählt zum Tageslimit dieses Kopfes.
 
+:::note Ausrüstung
+Cora kann das Mondlicht einer Radion ein- oder ausschalten, einer Versa melden, dass ihr Behälter aufgefüllt wurde, oder die Behältergröße setzen und die Uhr einer ATI Straton X auf die Zeit des Cora Max stellen. Sie kann das Bluetooth eines Cora Max neu starten, wenn ein EcoTech-Netzwerk verstummt. Sie erklärt dabei, dass das jede Bluetooth-Verbindung dieses Cora Max trennt, und wartet auf dein Ja.
+
+Cora kann auch EcoTech Radion-Leuchten und Versa-Dosierpumpen und Hydor Koralia Wi-Fi Pumpen (Modus, Strömung, Aus, gespeichertes Programm und Futterpause) steuern. Bei einer GNC-Leuchte kann sie ein Gewitter für 1 bis 60 Minuten starten oder beenden (*"Starte ein Gewitter auf der Riffleuchte für 10 Minuten"*). Farben und Programme bleiben in der App. Bei einer ATI Straton X kann Cora die Leuchte lesen und nach deiner Bestätigung einen Modus starten oder beenden, zu einem eingebauten Zeitplan wechseln oder die Helligkeit einstellen.
+:::
 
 :::warning Cora berät. Du entscheidest
 Prüf alles Wichtige mit deinen eigenen Tests nach. Behandle große Änderungen so, wie du den Rat von jemand anderem behandeln würdest, und prüf kurz, ob sie Sinn ergeben, bevor du handelst. Die Zeile unter dem Nachrichtenfeld sagt dasselbe.
 :::
+
+## Riff-Fragen und Cora Knowledge {#knowledge-answers}
+
+Stellst du eine Frage zum Riff, schaut Cora Assistant in Cora Knowledge nach, bevor er antwortet: Ratgeber, Ausrüstung, Wasserwerte, Probleme, Riffbegriffe und Tierkarten. Hat Cora Knowledge keine Seite dazu, sagt Cora das. Dieselben Seiten findest du im [Knowledge-Tab](/help/mobile-library).
 
 ## Antworten aus der Hilfe {#help-answers}
 

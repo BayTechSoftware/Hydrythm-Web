@@ -3,7 +3,7 @@ title: Bakım
 description: Skimmer temizliği ya da filtre çorabı değişimi gibi tekrarlanan işler ekleyin, zamanı geldiğinde hatırlatma alın ve onları tamamlandı olarak işaretleyin ya da erteleyin.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 29
+order: 30
 group: Records
 twin: max-records
 ---

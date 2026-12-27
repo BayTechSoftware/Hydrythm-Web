@@ -42,6 +42,7 @@ Mehr dazu unter [Cora fragen](/help/mobile-assistant).
 
 Nachschlagewerk für den Betrieb des Beckens. Die **Supplement-Bibliothek** enthält die Stärke dessen, was du dosierst, und sowohl der Dosierrechner als auch der Assistent nutzen sie. Mehr dazu unter [Dosierung](/help/mobile-dosing).
 
+Der Tab hat auch die **Fischbibliothek**, die **Korallenbibliothek** und die **Wirbellosen-Bibliothek**, mit [Karten, Suche und deinen eigenen Fotos](/help/mobile-library). Du kannst dort auch [ein Tier prüfen, bevor du es kaufst](/help/mobile-stocking).
 
 ## Intelligenz {#intelligence}
 

@@ -55,7 +55,7 @@ En el perfil, las secciones aparecen así. Toca una para abrirla. El icono de in
 | **Fuentes de parámetros** | De qué fuente se lee cada parámetro |
 | **Plagas y tratamiento** | Las plagas que has tenido, su estado y lo que probaste |
 
- En un acuario sin sustrato no se pide la profundidad de la arena. **¿Qué tan gruesa es la arena?** es un dato aparte y opcional: **Toda fina**, **Fina con trozos más gruesos** o **Solo gruesa**. Algunos animales necesitan arena fina o una mezcla. No se pregunta en un acuario sin sustrato ni con coral triturado.
+ n **Gestión del agua** también puedes indicar la **Profundidad de la arena** y responder **¿El acuario tiene tapa o red?** y **¿Están cubiertas las entradas de las bombas y del rebosadero?** La Biblioteca usa estos datos cuando [comprueba un animal](/help/mobile-library#for-my-tank) que necesita arena, tapa o entradas protegidas. En un acuario sin sustrato no se pide la profundidad de la arena. **¿Qué tan gruesa es la arena?** es un dato aparte y opcional: **Toda fina**, **Fina con trozos más gruesos** o **Solo gruesa**. Algunos animales necesitan arena fina o una mezcla. No se pregunta en un acuario sin sustrato ni con coral triturado.
 
 Cuando añades un calentador, una bomba, una luz o un skimmer en **Control de temperatura**, **Flujo y filtración** o **Iluminación**, Cora te sugiere marcas y modelos mientras escribes. Si el tuyo no está en la lista, escríbelo igual. Cora guarda lo que pongas.
 

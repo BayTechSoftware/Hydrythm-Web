@@ -9,7 +9,7 @@ group: Equipment
 
 Auf dieser Seite gibst du einer Jecod-Pumpe einen **Zeitplan**: eine Folge von Zeiträumen mit jeweils eigener Intensität, die sich jeden Tag wiederholt. Öffne ihn über **Geräte** → auf die Pumpe tippen.
 
-Leuchten und Pumpen anderer Marken haben ihre Zeitpläne auf ihren eigenen Seiten: ReefDose von Red Sea unter [Deine Ausrüstung steuern](/help/mobile-device-control#red-sea).
+Leuchten und Pumpen anderer Marken haben ihre Zeitpläne auf ihren eigenen Seiten: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor) und ReefDose von Red Sea unter [Deine Ausrüstung steuern](/help/mobile-device-control#red-sea).
 
 ![Eine Jecod-Pumpenseite in Cora Mobile mit ihrem Zeitplan](img/mobile-schedules.webp "Fütterungsmodus und Manueller Modus, was die Pumpe gerade tut, dann ihr Zeitplan mit dem Tagesgraphen.")
 
@@ -49,6 +49,8 @@ Tippe unten auf **Anwenden**, um den Zeitplan an die Pumpe zu senden. Cora schre
 Das ⋮-Menü hat **Von einer anderen Pumpe kopieren**, **Gegenlauf von**, **Auf andere Pumpen kopieren**, **Laden…** und **Speichern unter…**.
 
 
+Eine Hydor-Koralia-Wi-Fi-Pumpe nutzt denselben Editor, mit Plänen zur vollen oder halben Stunde, die sich täglich wiederholen. Die Pumpe empfängt nur Befehle, ihre Seite zeigt also den Zeitplan, den Cora zuletzt gesendet hat, nicht das, was die Pumpe meldet. Siehe [Hydor-Pumpen](/help/mobile-hydor#schedule).
+
 :::warning Anwenden schreibt den Zeitplan aufs Gerät
 Wenn du im Editor oder bei **Leistung einstellen** auf **Anwenden** tippst, schickt Cora das Programm an die Ausrüstung, und die Ausrüstung führt es nach ihrer eigenen Uhr aus. Es läuft weiter, ob Cora sie erreichen kann oder nicht.
 :::
@@ -57,8 +59,8 @@ Wenn du im Editor oder bei **Leistung einstellen** auf **Anwenden** tippst, schi
 
 Hast du mehrere Pumpen, die sich gleich verhalten sollen, bau ein Programm und kopier es. Du kannst in beide Richtungen kopieren, und nichts wird gesendet, bis du auf **Anwenden** tippst.
 
-- **Kopieren von…** (unter **Zeitpläne**; im ⋮-Menü des Editors heißt es **Von einer anderen Pumpe kopieren**) übernimmt den Zeitplan einer anderen Strömungspumpe an einem deiner Becken. Jeder Zeitraum bekommt den ähnlichsten Modus, den diese Pumpe hat, die Geschwindigkeiten bleiben in dem Bereich, den sie fahren kann, und **Was sich an dieser Pumpe ändert** listet jede Änderung auf. **In den Editor laden** legt die Kopie in den Editor dieser Pumpe, wo du sie anpassen und dann auf **Anwenden** tippen kannst. Eine Pumpe, deren Zeitplan Cora noch nicht gelesen hat, ist ausgegraut, und der Grund steht dabei.
-- **Zeitplan kopieren nach…** gibt den Tag dieser Pumpe an andere Pumpen an jedem deiner Becken weiter, jede als *Becken · Pumpe* aufgeführt. Hake die Pumpen an und tippe auf **Prüfen**. Noch wird nichts gesendet. **Kopien prüfen** listet jede Pumpe mit ihrem Zustand, **Nicht gespeichert**, **Auf Pumpe gespeichert** oder **Fehlgeschlagen** mit dem Grund, und wie viele Änderungen sie bekommt. **Editor öffnen** öffnet den eigenen Editor dieser Pumpe mit dem kopierten Tag, mit einer eigenen Taste **Anwenden**, die ihn nur an diese Pumpe sendet. Schlägt ein Speichern fehl, bleibt der Entwurf erhalten, damit du es noch einmal versuchen kannst. Verlässt du die Seite, solange einige Pumpen nicht gespeichert sind, fragt Cora zuerst *Nicht gespeicherte Kopien verwerfen?*
+- **Kopieren von…** (unter **Zeitpläne**; im ⋮-Menü des Editors heißt es **Von einer anderen Pumpe kopieren**) übernimmt den Zeitplan einer anderen Strömungspumpe an einem deiner Becken: einer Jecod- oder Hydor-Pumpe. Jeder Zeitraum bekommt den ähnlichsten Modus, den diese Pumpe hat, die Geschwindigkeiten bleiben in dem Bereich, den sie fahren kann, und **Was sich an dieser Pumpe ändert** listet jede Änderung auf. **In den Editor laden** legt die Kopie in den Editor dieser Pumpe, wo du sie anpassen und dann auf **Anwenden** tippen kannst. Eine Pumpe, deren Zeitplan Cora noch nicht gelesen hat, ist ausgegraut, und der Grund steht dabei.
+- **Zeitplan kopieren nach…** gibt den Tag dieser Pumpe an andere Pumpen an jedem deiner Becken weiter (Jecod oder Hydor), jede als *Becken · Pumpe* aufgeführt. Hake die Pumpen an und tippe auf **Prüfen**. Noch wird nichts gesendet. **Kopien prüfen** listet jede Pumpe mit ihrem Zustand, **Nicht gespeichert**, **Auf Pumpe gespeichert** oder **Fehlgeschlagen** mit dem Grund, und wie viele Änderungen sie bekommt. **Editor öffnen** öffnet den eigenen Editor dieser Pumpe mit dem kopierten Tag, mit einer eigenen Taste **Anwenden**, die ihn nur an diese Pumpe sendet. Schlägt ein Speichern fehl, bleibt der Entwurf erhalten, damit du es noch einmal versuchen kannst. Verlässt du die Seite, solange einige Pumpen nicht gespeichert sind, fragt Cora zuerst *Nicht gespeicherte Kopien verwerfen?*
 
 ## Einen Zeitplan behalten und teilen
 

@@ -37,6 +37,7 @@ Quasi tutte le soglie sono in giorni, non in volume. Cora calcola quanto durerà
 | ReefATO+ | **Autonomia del serbatoio**, stimata dal consumo recente di rabbocco | 2 giorni |
 | ReefMat | **Rotolo rimanente**, stimato dalla velocità con cui avanza il rotolo | 3 giorni |
 | AquaWiz | Integratore di alcalinità rimasto | Il livello di avviso impostato sul controller (100 mL se non ne riporta uno) |
+| EcoTech Versa | Giorni di integratore rimasti, e quanto è pieno il contenitore | 7 giorni, 10% |
 
 
 Un avviso sui materiali di consumo funziona come tutti gli altri avvisi. Compare in [Soglie di avviso](/help/mobile-alerts) e può arrivarti come notifica sul telefono. Ricevi **una** notifica quando il livello supera la soglia, e l'avviso si chiude quando il livello torna sopra la soglia.
@@ -58,5 +59,6 @@ Diglielo nella pagina del dispositivo, così l'avviso si chiude e il prossimo vi
 | Testa DŌS | **Riempi**, poi **Pieno**, oppure imposta **Volume rimanente** |
 | Contenitore dei rifiuti DŌS | Riporta lo spazio libero al massimo dopo averlo svuotato |
 | Testa ReefDose | **Rimanente nella bottiglia** |
+| EcoTech Versa | **Segna come riempito** |
 
 Trident, ReefATO+ e AquaWiz riportano da soli i propri livelli, quindi in Cora non c'è niente da azzerare.

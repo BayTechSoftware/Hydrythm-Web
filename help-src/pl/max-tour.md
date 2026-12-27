@@ -80,7 +80,7 @@ To, jak bardzo rusza się ekran, jest ustawieniem. Otwórz **Ustawienia → Ten 
 
 ![Menu akwarium otwarte nad panelem, z pozycjami Zapisz parametry, Dziennik, Reef Buddy i innymi ekranami akwarium](img/max-menu.webp "Menu akwarium, otwarte z nazwy akwarium na górnym pasku.")
 
-Dotknij nazwy akwarium, żeby otworzyć menu akwarium widocznego na ekranie. Ma cztery grupy: **Pielęgnacja**, **Zapisy**, **Raporty** i **Ustawienia akwarium**.
+Dotknij nazwy akwarium, żeby otworzyć menu akwarium widocznego na ekranie. Ma cztery grupy: **Pielęgnacja**, **Zapisy**, **Raporty** i **Ustawienia akwarium**. Z kamerą w **Ustawienia akwarium** są też **Alerty kamer**.
 
 | Pozycja | Co otwiera |
 |---|---|

@@ -3,7 +3,7 @@ title: Verbundene Partner
 description: Lass eine Wartungsfirma ein Becken mit einem Einmalcode einsehen, bestimme, ob sie Coras Analyse sieht oder Wartungen im Tagebuch einträgt, und trenne sie jederzeit.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

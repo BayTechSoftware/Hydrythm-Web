@@ -3,7 +3,7 @@ title: Updates und Wiederherstellung
 description: Wie sich Cora Max selbst aktualisiert, Installationsfenster und Update-Kanal, Version prüfen, Wiederherstellungs-PIN und was du tust, wenn Cora Max nicht startet.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ Unter **Update-Einstellungen** auf demselben Bildschirm:
 Um zu sehen, ob dieser Bildschirm deine Geräte abfragt und in Cora Cloud speichert, geh zu **Einstellungen → Dieser Bildschirm → Status**. Dort steht für jedes Becken, wie viele Geräte sich melden und wann der letzte Messwert kam; ein Becken mit Apex zeigt zusätzlich **Apex-Abfrage**, **Letzte Abfrage** und **Letzter Cloud-Schreibvorgang**, und **Cloud-Speichern** erscheint, wenn ein Speichern abgelehnt wird.
 
 Lädt ein Update langsam herunter, prüf deine Verbindung mit dem **Netzwerk-Geschwindigkeitstest** auf demselben Bildschirm. **Test starten** lädt bis zu 16 MB der Update-Datei aus Cora Cloud herunter, höchstens 20 Sekunden lang, und zeigt die Geschwindigkeit in MB/s.
+
+Kamerakacheln und Kameraseiten pausieren, während ein Update herunterlädt, und zeigen **Während des Updates pausiert**. **Mit pausierten Kameras vergleichen** führt den Test zweimal aus, mit laufenden und dann mit pausierten Kameras, und zeigt beide Geschwindigkeiten.
+
 
 ## Wenn ein Update bereitsteht
 

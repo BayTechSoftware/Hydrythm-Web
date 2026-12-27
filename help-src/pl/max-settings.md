@@ -3,7 +3,7 @@ title: Ustawienia Cora Max
 description: Wszystkie ustawienia Cora Max, od nazwy, jasności i nocnego przygaszania po blokadę rodzicielską, język, Wi-Fi, ponowne parowanie i ustawienia fabryczne.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Każde akwarium ma w menu wiersz, który otwiera jego własną stronę.
 | **Pielęgnacja** | **Zapisz parametry**, **Konserwacja**, **Obsada** |
 | **Zapisy** | **Dziennik**, **Historia parametrów**, **Dziennik aktywności** |
 | **Raporty** | **Reef Buddy**, **Raporty zdrowia**, **Raporty ICP** |
-| **Ustawienia akwarium** | Rozmiar i szkło akwarium, **Jednostki**, **Progi alertów**, **Główne Cora Max**, **Układ pulpitu** |
+| **Ustawienia akwarium** | Rozmiar i szkło akwarium, **Jednostki**, **Progi alertów**, **Główne Cora Max**, **Alerty z kamery** (tylko z kamerą), **Układ pulpitu** |
 
 - **Progi alertów** ustawiają prawidłowy zakres każdego odczytu. Więcej w [Alertach na Cora Max](/help/max-alerts#editing-thresholds).
 - **Jednostki** wybierają jednostki, w których to akwarium pokazuje zasolenie, temperaturę, alkaliczność, objętość, fosforany i azotany. Przy **Auto** każdy odczyt pokazuje się w jednostce, w której zapisało go źródło. Jeśli wybierzesz konkretną jednostkę, wszystko w tym akwarium zostanie na nią przeliczone, na każdym ekranie i gdy mówi Asystent.

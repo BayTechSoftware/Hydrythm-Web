@@ -80,7 +80,7 @@ Wie stark sich der Bildschirm bewegt, ist eine Einstellung. Öffne **Einstellung
 
 ![Das Beckenmenü über dem Dashboard, mit Werte erfassen, Tagebuch, Reef Buddy und den anderen Bildschirmen für das Becken](img/max-menu.webp "Das Beckenmenü, geöffnet über den Beckennamen in der oberen Leiste.")
 
-Tippe auf den Beckennamen, um das Menü für das angezeigte Becken zu öffnen. Es hat vier Gruppen: **Pflege**, **Aufzeichnungen**, **Berichte** und **Beckeneinstellungen**.
+Tippe auf den Beckennamen, um das Menü für das angezeigte Becken zu öffnen. Es hat vier Gruppen: **Pflege**, **Aufzeichnungen**, **Berichte** und **Beckeneinstellungen**. Mit einer Kamera hat **Beckeneinstellungen** außerdem **Kamera-Warnungen**.
 
 | Eintrag | Öffnet |
 |---|---|

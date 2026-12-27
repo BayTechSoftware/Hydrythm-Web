@@ -3,7 +3,7 @@ title: Cora Max'te sahneler
 description: Cora Max'te sahneleri oluşturun, çalıştırın, düzenleyin ve silin: Ayarlar, Sahneler ya da panodaki bir sahne kutucuğundan, bir sahnenin içerebileceği her adım türüyle.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Düzenlemek için bir sahneye, yeni bir sahne oluşturmak için **Yeni sahne**'y
    - **Bir sahne çalıştır**: bu sahnenin içinden başka bir sahne çalıştırır.
    - **Bir otomasyonu veya sahneyi aç ya da kapat**: başka bir otomasyonu ya da sahneyi açar veya kapatır.
    - **Bir bakım görevi oluştur**: akvaryumun bakım listesine bir iş koyar. Ona bir **Görev adı** verin ya da var olan bir görevin zamanını getirin.
+   - **Bir Meross prizini kontrol et**: **Priz**'i seçin ve **Aç** ya da **Kapat** olarak ayarlayın. Otomatik modu yoktur.
+   - **Bir Hydor dalga pompasını kontrol et**: bir mod ve akış ayarlamak, kapatmak, kayıtlı programı çalıştırmak ya da besleme için duraklatmak.
+   - **Bir EcoTech cihazını kontrol et**: bir Radion'un yoğunluğu ya da sahnesi, **Radion: ay ışığını aç ya da kapat**, bir Versa dozu, **Versa: kap yeniden dolduruldu** (kalan miktarı dolu kaba ayarlar ve dozaj yapmaz, bu yüzden yeniden doldurduğunuz gün kullanın), **Versa: kap boyutunu ayarla** ya da zamanlamaya dönüş.
+   - **Bir GNC ışığını kontrol et**: **GNC: fırtına başlat** (1 ile 60 dakika arası) ya da **GNC: fırtınayı durdur**.
+   - **Bir ATI Straton X ışığını kontrol et**: ışığı seçin, sonra **ATI: Kısık, Fotoğraf veya Balık başlat** (1 ile 60 dakika arası), **ATI: zamanlamasına dön**, **ATI: bir zamanlama kullan** (yerleşik veya kaydedilmiş bir tane), **ATI: parlaklığı ayarla** ya da **ATI: saatini ayarla** (Cora Max ışığı kendi saatine ve saat dilimine ayarlar).
 3. Başka adımları da aynı şekilde ekleyin. Sıralarını değiştirebilir ya da kaldırabilirsiniz. Bu ekranın düzenleyemediği bir adımda **Burada düzenlenemez** yazar. Onu telefonunuzda düzenleyin.
 4. Ne kadar çalışacağını seçin. **Süreli**, **Süre (dakika)** alanına girdiğiniz dakika kadar çalışır, 1 ile 1440 arasında. **Kalıcı**, siz durdurana kadar çalışır. Süreli bir sahne bittiğinde Cora prizlerini eski hallerine getirir. *Sonunda yalnızca priz adımları eski haline döner.*
 5. Sahnenin ikinci kez bakılması gereken hiçbir şeye dokunmadığından emin değilseniz **Çalıştırmadan önce sor**'u açık bırakın.
@@ -71,7 +76,7 @@ Her dozaj kafasının ayrıca sahneler, otomasyonlar ve Cora Assistant için ken
 4. Her şeyi geri açan ikinci bir sahne oluşturun ve onun için **Beslemeyi bitir**'i seçin.
 5. Panoda yukarı kaydırın ve başlangıç sahnenize dokunun. İşiniz bitince bitiş sahnenize dokunun.
 
-Bir sahne bir ReefRun duraklamasını (pompa kapalı ve açık) ve bir Apex besleme döngüsünü başlatıp bitirebilir. Jecod beslemesi ayarlanan süre dolunca kendiliğinden biter.
+Bir sahne bir ReefRun duraklamasını (pompa kapalı ve açık) ve bir Apex besleme döngüsünü başlatıp bitirebilir. Aynısını EcoTech ve Hydor için de yapabilir. Jecod beslemesi ayarlanan süre dolunca kendiliğinden biter.
 
 :::warning Ana pompayı ve ısıtıcıyı yeniden açın
 **Beslemeyi başlat** ana pompayı ya da ısıtıcıyı kapatıyorsa **Beslemeyi bitir** onları yeniden açmalıdır. Bir Apex prizini yeniden **Otomatik** konumuna alın. **Beslemeyi başlat** sahnesini **Süreli** olarak bırakın: süre dolunca Cora prizleri kendiliğinden eski haline getirir. Diğer ekipman sahnenin bıraktığı gibi kalır, bu yüzden onu yine **Beslemeyi bitir**'in yeniden başlatması gerekir.

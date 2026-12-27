@@ -3,7 +3,7 @@ title: ICP ve sağlık raporları
 description: ICP testi PDF'i yükleyin ya da laboratuvarınızın göndermesini sağlayın, puanı okuyun, her elementi zaman içinde izleyin ve Sağlık Raporu çalıştırın.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 34
+order: 36
 group: Intelligence
 twin: max-intelligence
 ---
@@ -89,7 +89,8 @@ Laboratuvar bir element için *n.d.* ya da *not detected* (tespit edilmedi) basa
 Bir laboratuvar tuzluluk yerine **özgül ağırlık** (ya da bağıl yoğunluk) bildirirse Cora onu tuzluluk olarak kaydeder, yine SG olarak gösterir ve tuzluluk aralığınıza göre değerlendirir.
 
 :::note Çözünmüş CO2 oda CO2'si değildir
-Bir ICP raporundaki **Çözünmüş CO₂**, mg/L cinsinden sudaki CO2'dir. Odanızdaki havanın CO2'sinden farklı bir ölçümdür. İkisinin aralıkları farklıdır ve asla karıştırılmazlar.
+Bir ICP raporundaki **Çözünmüş CO₂**, mg/L cinsinden sudaki CO2'dir. Odanızdaki havanın CO2'sinden farklı bir ölçümdür. Bunu bir Inkbird oda havası monitörü ölçer. İkisinin aralıkları farklıdır ve asla karıştırılmazlar.
+
 :::
 
 **Son ICP'nizden bu yana** kartı geçen seferden bu yana en çok neyin değiştiğini gösterir. Genellikle yeni bir rapora girmenin en hızlı yoludur.
@@ -106,7 +107,7 @@ RO/DI ya da başka bir kaynak suyu yüklüyorsanız yüklerken **RO/DI suyu**'nu
 
 ## Sağlık raporları {#health-reports}
 
-**Sağlık Raporu**, zaman zaman yapılan, tüm sistemin daha derin bir kontrolüdür. Her parametreye, her kaynağa, dozajınıza, geçmişinize ve son ICP sonuçlarınıza birlikte bakar.
+**Sağlık Raporu**, zaman zaman yapılan, tüm sistemin daha derin bir kontrolüdür. Her parametreye, her kaynağa, dozajınıza, geçmişinize ve son ICP sonuçlarınıza birlikte bakar. Skimmer Gözcüsü olan bir kamera kuruluysa skimmer çıktısına da bakar: son 7 gündeki günlük kap sayınız, olağan değerle karşılaştırılarak.
 
 **Sağlık Raporu**'na, ardından **Oluştur**'a dokunun. Genellikle yaklaşık yirmi saniye sürer. ICP analizi gibi **Cora Assistant'ın kayıtlı akvaryum verilerini kullanmasına izin ver** gerektirir.
 

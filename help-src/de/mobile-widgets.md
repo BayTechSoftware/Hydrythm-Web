@@ -24,16 +24,22 @@ Widgets fügst du im [Dashboard-Editor](/help/mobile-dashboard-editing) hinzu un
 | **Kombiniert** | Mehrere Messwerte in einer Kachel |
 | **Dosierung** | Deine Dosierköpfe in einer Kachel |
 | **Steckdose** | Eine Steuerung mit drei Stellungen: Auto, Aus, Ein |
+| **Meross** | Eine Meross-Steckdose: Ein oder Aus und ihr nächster Zeitplan |
 | **ReefBeat** | Ein Red Sea-Gerät, mit seiner eigenen Zusammenfassung |
 | **Apex-Modul** | Ein eingebautes Apex-Modul, etwa ein Trident oder DŌS |
 | **Jecod** | Eine Jecod-Pumpe, mit Modus und Intensität |
+| **Hydor** | Eine Hydor-Koralia-Pumpe, mit dem, was Cora zuletzt eingestellt hat |
+| **Radion** | Eine EcoTech Radion-Leuchte, ein verknüpftes Radion-Netz, eine GNC-Leuchte oder eine ATI-Straton-X-Leuchte |
+| **Versa** | Eine EcoTech Versa-Dosierpumpe, mit ihren Köpfen |
+| **Kamera** | Eine Live-Ansicht einer deiner Kameras, bis zu drei Spalten breit und zwei Zeilen hoch |
 
 Die nach **Steckdose** aufgeführten Kacheln sind **Gerätekacheln**. Jede gehört zu einem Stück Ausrüstung statt zu einem Wasserwert und zeigt, was dieses Gerät meldet. Cora Max hat außerdem eine Kachel **Szene**, die du auf Cora Max hinzufügst. Siehe [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing).
 
+Diese Kacheln siehst du erst, wenn du das Gerät hast. Kacheln für Radion, Versa, Hydor, GNC und ATI fügst du im Dashboard-Editor über **Licht**, **Strömungspumpe**, **Pumpe**, **Abschäumer** oder **Dosierpumpe** hinzu. Eine Meross-Steckdose fügst du mit **Steckdose** hinzu.
 
 ## Größe {#sizing}
 
-**Breite** und **Höhe** können jeweils **1×** oder **2×** sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein. Diagramme und kombinierte Kacheln sind mindestens zwei Zellen breit.
+**Breite** und **Höhe** können jeweils **1×** oder **2×** sein, ein Widget ist also eine oder zwei Zellen breit und eine oder zwei Zellen hoch. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein. Eine Kamera kann bis zu **3×** breit sein. Diagramme und kombinierte Kacheln sind mindestens zwei Zellen breit.
 
 ## Was ein Wasserwert-Widget zeigt {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Welche Geräte eine Kachel haben können, hängt davon ab, was du verbunden hast
 
 ## Dosierpumpen-Kacheln {#doser-tiles}
 
-Eine Kachel für eine Dosierpumpe (ein Apex DŌS oder ein ReefDose) zeigt eine Zeile pro Kopf. Ein Kopfname wird nie unter eine lesbare Größe verkleinert. Auf einer hohen Kachel nimmt die Zeile zwei Zeilen ein, mit dem Namen in der ersten und dem, was übrig ist, in der zweiten, zum Beispiel *40d* und *2.8 L*. Auf einer niedrigen Kachel fällt die Detailzeile weg, und der Name bleibt lesbar.
+Eine Kachel für eine Dosierpumpe (ein Apex DŌS, ein EcoTech Versa oder ein ReefDose) zeigt eine Zeile pro Kopf. Ein Kopfname wird nie unter eine lesbare Größe verkleinert. Auf einer hohen Kachel nimmt die Zeile zwei Zeilen ein, mit dem Namen in der ersten und dem, was übrig ist, in der zweiten, zum Beispiel *40d* und *2.8 L*. Auf einer niedrigen Kachel fällt die Detailzeile weg, und der Name bleibt lesbar.
 
 Leg mit **Restmenge anzeigen als** fest, was zuerst kommt: **Tage** oder **Milliliter (mL)**. Ein ReefDose-Kopf ohne eigenen Namen wird als Gerätename, gefolgt von "Kopf" und seiner Nummer, angezeigt. Eine Jecod-Dosierpumpen-Kachel ist nur zum Lesen und zeigt den Tagesplan, weil Jecod nicht meldet, wie viel noch in der Flasche ist.
 
+Eine Versa-Basis mit mehr als einem Kopf, etwa eine VX-4, kann eine einzige Kachel sein, wie ein ReefDose. Wähl im Editor unter **Dosierpumpe** den Eintrag mit dem Namen der Basis und der Zahl ihrer Köpfe, zum Beispiel *Versa-Basis (4 Köpfe)*. Die Kachel zeigt den Namen der Basis und eine Zeile pro Kopf: was übrig ist und was der Kopf heute dosiert hat, gemessen an seinem Ziel, zum Beispiel *5 / 12 mL*. Das Ziel ist der eigene Tagesplan des Kopfes. Ein Abzeichen neben dem Namen zählt die Köpfe, die du dir ansehen solltest. Tipp auf einen Kopf, um seine Seite zu öffnen.

@@ -3,7 +3,7 @@ title: Entretien
 description: Ajoutez des tâches régulières comme le nettoyage de l’écumeur ou le changement des chaussettes filtrantes, recevez un rappel, et marquez-les comme faites ou reportez-les.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 29
+order: 30
 group: Records
 twin: max-records
 ---

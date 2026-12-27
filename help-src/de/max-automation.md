@@ -3,7 +3,7 @@ title: Szenen auf Cora Max
 description: Szenen auf Cora Max anlegen, starten, bearbeiten und löschen, über Einstellungen, Szenen oder eine Szenen-Kachel, mit allen Schrittarten.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Tippe auf eine Szene, um sie zu bearbeiten, oder auf **Neue Szene**, um eine anz
    - **Eine Szene starten**: eine andere Szene aus dieser heraus starten.
    - **Eine Automation oder Szene ein- oder ausschalten**: eine andere Automation oder Szene ein- oder ausschalten.
    - **Eine Wartungsaufgabe anlegen**: eine Aufgabe auf die Wartungsliste des Beckens setzen. Gib ihr einen **Name der Aufgabe**, oder stell eine bestehende Aufgabe fällig.
+   - **Eine Meross-Steckdose steuern**: die **Steckdose** wählen und auf **Ein** oder **Aus** setzen. Es gibt keinen Automatikmodus.
+   - **Eine Hydor-Strömungspumpe steuern**: einen Modus mit Strömung einstellen, ausschalten, das gespeicherte Programm ausführen oder für die Fütterung pausieren.
+   - **Ein EcoTech-Gerät steuern**: die Intensität oder Szene einer Radion, **Radion: Mondlicht an oder aus**, eine Versa-Dosis, **Versa: Behälter aufgefüllt** (setzt die Restmenge auf den vollen Behälter und dosiert nichts, nutze es also an dem Tag, an dem du auffüllst), **Versa: Behältergröße festlegen** oder zurück zum Zeitplan.
+   - **Eine GNC-Leuchte steuern**: **GNC: Gewitter starten** (1 bis 60 Minuten) oder **GNC: Gewitter beenden**.
+   - **Eine ATI-Straton-X-Leuchte steuern**: wähle die Leuchte, dann **ATI: Dimmen, Foto oder Fisch starten** (1 bis 60 Minuten), **ATI: zurück zum Zeitplan**, **ATI: Zeitplan verwenden** (ein eingebauter oder gespeicherter), **ATI: Helligkeit einstellen** oder **ATI: Uhr stellen** (Cora Max stellt die Leuchte auf ihre eigene Zeit und Zone).
 3. Füg auf dieselbe Weise weitere Schritte hinzu. Du kannst sie umsortieren oder entfernen. Ein Schritt, den dieser Bildschirm nicht bearbeiten kann, zeigt **Hier nicht bearbeitbar**. Bearbeite ihn auf dem Handy.
 4. Wähl, wie lange sie läuft. **Zeitgesteuert** läuft so viele Minuten, wie du unter **Laufzeit (Minuten)** festlegst, von 1 bis 1440. **Dauerhaft** läuft, bis du sie stoppst. Wenn eine zeitgesteuerte Szene endet, schaltet Cora ihre Steckdosen zurück, wie sie waren. *Nur Steckdosen-Schritte werden am Ende wiederhergestellt.*
 5. Lass **Vor der Ausführung fragen** eingeschaltet, außer du bist sicher, dass die Szene nie etwas berührt, das einen zweiten Blick braucht.
@@ -71,7 +76,7 @@ Jeder Dosierkopf hat außerdem sein eigenes Tageslimit für Szenen, Automationen
 4. Leg eine zweite Szene an, die alles wieder zurückstellt, und wähl für sie **Fütterung beenden**.
 5. Wisch auf dem Dashboard nach oben und tippe auf deine Startszene. Tippe auf deine Stoppszene, wenn du fertig bist.
 
-Eine Szene kann eine ReefRun-Pause (Pumpe aus und ein) und einen Apex-Fütterungszyklus starten und beenden. Eine Jecod-Fütterung endet nach der eingestellten Zeit von selbst.
+Eine Szene kann eine ReefRun-Pause (Pumpe aus und ein) und einen Apex-Fütterungszyklus starten und beenden. Das geht auch für EcoTech und Hydor. Eine Jecod-Fütterung endet nach der eingestellten Zeit von selbst.
 
 :::warning Schalte Rückförderpumpe und Heizer wieder ein
 Schaltet **Fütterung starten** die Rückförderpumpe oder den Heizer aus, muss **Fütterung beenden** sie wieder einschalten. Eine Apex-Steckdose stellst du zurück auf **Auto**. Lass die Szene **Fütterung starten** **Zeitgesteuert**: Ist die Zeit um, stellt Cora Steckdosen von selbst zurück. Andere Ausrüstung bleibt so, wie die Szene sie hinterlassen hat, deshalb muss **Fütterung beenden** sie trotzdem neu starten.

@@ -2,8 +2,8 @@
 title: Günlük, canlılar ve bakım
 description: Cora Max'te test kaydedin, günlüğe kayıt ekleyin, besleme kaydedin ve bakım görevlerini tamamlayın. Hâlâ telefonunuzda yaptıklarınızı da görün.
 section: Cora Max
-reviewed: 2026-12-22
-order: 11
+reviewed: 2026-12-27
+order: 13
 group: Records
 twin: mobile-journal
 ---
@@ -56,6 +56,8 @@ Görevleri telefonunuzda ekler ve değiştirirsiniz. Ayrıntılar [Bakım](/help
 ## Canlılar
 
 Burada **Akvaryumda** olanlar ve **Artık akvaryumda değil** olanlarla birlikte tüm envanter yer alır. Bu ekranda yalnızca görüntülenir. Canlıları Cora Mobile'da ekler ve düzenlersiniz, orada eklediğiniz şey hemen bu ekranda görünür. Ayrıntılar [Canlılar](/help/mobile-livestock) sayfasında.
+
+Sayfasını açmak için bir canlıya dokunun: fotoğraflarınız, notunuz ve **Geçmişiniz**, en yeni önce. Üstteki **Kütüphane kartı** kartını açar. Sayfa yalnızca görüntülenir; fotoğraf ve notu telefondan eklersiniz.
 
 :::note Tek kayıt seti
 Her akvaryumun tek bir günlüğü, tek bir canlı envanteri ve tek bir bakım listesi vardır. Cora Max ve telefonunuz aynı kayıtları gösterir.

@@ -14,7 +14,7 @@ Risposte brevi, con i link alle pagine complete. Se qualcosa non funziona, vai d
 
 Non devi comprare niente per cominciare. Cora Mobile da sola segue le tue vasche, registra i test, invia avvisi e fa funzionare Cora Assistant.
 
-Un Cora Max nella vasca aggiunge alcune cose. Senza, il telefono legge un dispositivo Neptune Apex, Red Sea o Jecod solo mentre Cora Mobile è aperta sullo stesso Wi-Fi. Un Cora Max li legge giorno e notte, tiene aggiornate le tue letture mentre sei via e passa i comandi che invii da lontano. Di più in [Attrezzatura per marca](/help/equipment-by-brand).
+Un Cora Max nella vasca aggiunge alcune cose. Senza, il telefono legge un dispositivo Neptune Apex, Red Sea o Jecod solo mentre Cora Mobile è aperta sullo stesso Wi-Fi. Un Cora Max li legge giorno e notte, tiene aggiornate le tue letture mentre sei via e passa i comandi che invii da lontano. EcoTech, GNC, ATI, Inkbird, Hydor e le telecamere hanno bisogno di un Cora Max per funzionare. Di più in [Attrezzatura per marca](/help/equipment-by-brand).
 
 ### Come aggiungo la mia prima vasca? {#how-do-i-add-my-first-tank}
 
@@ -104,11 +104,16 @@ Sì. Rimuovere una vasca la nasconde soltanto. Apri **Impostazioni → Gestisci 
 
 ### Con quale attrezzatura funziona Cora? {#what-equipment-does-cora-work-with}
 
-Neptune Apex (con DŌS e Trident), attrezzatura Red Sea ReefBeat, pompe Jecod e Jebao e il controller KH AquaWiz. Per tutto il resto, puoi registrare le letture a mano. Ogni marca, con i link alle sue pagine, è in [Attrezzatura per marca](/help/equipment-by-brand).
+Neptune Apex (con DŌS e Trident), attrezzatura Red Sea ReefBeat, pompe Jecod e Jebao e il controller KH AquaWiz. Anche le luci EcoTech Radion e i dosatori Versa, le luci GNC, le luci ATI Straton X, Inkbird, le pompe Hydor Koralia Wi-Fi, le multiprese Meross e le telecamere. Per tutto il resto, puoi registrare le letture a mano. Ogni marca, con i link alle sue pagine, è in [Attrezzatura per marca](/help/equipment-by-brand).
 
 
 
-### Cora è affiliata a Neptune, Red Sea, Jecod, Jebao o AquaWiz? {#is-cora-affiliated}
+### Perché una marca è disattivata con "Richiede Cora Max"? {#why-requires-cora-max}
+
+Quell'attrezzatura la legge Cora Max, non il telefono. Aggiungi prima un Cora Max alla vasca, e la marca si sblocca. Di più in [Attrezzatura per marca](/help/equipment-by-brand).
+
+
+### Cora è affiliata a Neptune, Red Sea, EcoTech, GNC, ATI, Inkbird, Hydor, Meross, Jecod, Jebao o AquaWiz? {#is-cora-affiliated}
 
 No. Cora non è affiliata, approvata o in partnership con nessun produttore a cui si collega. Cora usa i loro account, i loro servizi cloud o i protocolli di rete locale. Alcuni non sono supportati ufficialmente dal produttore. Un aggiornamento dell'app o del firmware del produttore può cambiare o interrompere quel collegamento in qualsiasi momento, senza preavviso. Di più in [Collegare la tua attrezzatura](/help/mobile-connections).
 

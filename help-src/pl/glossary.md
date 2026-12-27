@@ -20,6 +20,9 @@ Cora mówi Ci, że coś wymaga uwagi. Zwykle to odczyt poza ustawionym zakresem.
 
 AquaWiz KH Controller, tester alkaliczności. Cora odczytuje go przez własną chmurę AquaWiz. Zobacz [Sprzęt według marki](/help/equipment-by-brand).
 
+## ATI
+
+Producent lampy rafowej Straton X. Cora Max w pobliżu lampy odczytuje ją i steruje nią przez Bluetooth. Możesz zobaczyć jej harmonogram, uruchomić Przyciemnienie, Zdjęcie lub Ryby, ustawić kolory i przełączać harmonogramy z telefonu lub Cora Max oraz ją automatyzować. Zobacz [Lampy ATI Straton X](/help/mobile-straton).
 
 ## Automatyzacja {#automation}
 
@@ -51,6 +54,9 @@ Aplikacja na telefon. Ikona na ekranie głównym ma podpis **Cora**. Zobacz [Kon
 
 Najkrótszy czas, jaki Cora czeka przed ponownym wysłaniem tego samego alertu, od 15 minut do tygodnia. Dzięki niemu jeden trwający problem nie powiadamia Cię co kilka minut. Ustawiasz go dla każdej reguły alertu jako **Czas wstrzymania między alertami**. Zobacz [Alerty i progi](/help/mobile-alerts).
 
+## Monitor odpieniacza {#skimmer-watch}
+
+Funkcja kamery, która obserwuje kubek odpieniacza i ostrzega Cię, zanim się przepełni. Cora Max sprawdza kubek co 15 minut. Ostrzega też, gdy odpieniacz staje albo zmienia się jego wydajność. Zobacz [Kamery i Monitor odpieniacza](/help/mobile-cameras).
 
 ## Dawka {#dose}
 
@@ -73,10 +79,17 @@ Jedna pompa dozownika Neptune DŌS. Każdej głowicy możesz nadać przeznaczeni
 
 Cora Max, który odczytuje za Ciebie sprzęt akwarium w Twojej sieci. Ustaw je na jeden Cora Max albo na **Każde aktywne (automatycznie)**, gdy pracą dzieli się każdy Cora Max online dla tego akwarium. Dotyczy odczytu sprzętu, a nie głosu (od tego jest [urządzenie odpowiadające](#answering-device)). Zmienisz je w Cora Mobile: **Ustawienia**, otwórz akwarium, a potem **Główne Cora Max**. Zobacz [Więcej niż jedno urządzenie Cora](/help/mobile-multi-device).
 
+## GNC
+
+Producent lamp do akwarium BluRay X. Cora Max obok lampy odczytuje ją przez Bluetooth, a Twoje konto GNC dodaje jej harmonogram. Burzę możesz uruchomić z telefonu, Cora Max, automatyzacji lub głosem. Zobacz [Lampy GNC](/help/mobile-gnc).
 
 ## Gniazdo {#outlet}
 
 Przełączane gniazdo w kontrolerze. W Corze ma trzy stany: **AUTO**, **WYŁ.** i **WŁ.** Zobacz [Gniazda i sterowanie](/help/max-controls).
+
+## Hydor
+
+Producent pomp cyrkulacyjnych Koralia Wi-Fi. Cora steruje nimi przez Cora Max w tej samej sieci Wi-Fi. Zobacz [Pompy Hydor Koralia Wi-Fi](/help/mobile-hydor).
 
 
 ## ICP
@@ -189,12 +202,15 @@ Dodatkowe sprawdzenie w [automatyzacji](#automation), na przykład czy odczyt je
 
 ## Widżet {#widget}
 
-Jeden kafelek na panelu, który pokazuje jedną rzecz, na przykład wartość, wskaźnik, wykres albo gniazdo. Zobacz [Rodzaje widżetów](/help/mobile-widgets).
+Jeden kafelek na panelu, który pokazuje jedną rzecz, na przykład wartość, wskaźnik, wykres, kamerę albo gniazdo. Zobacz [Rodzaje widżetów](/help/mobile-widgets).
 
 ## Wiek {#age}
 
 Jak dawno wykonano odczyt, pokazane na każdym widżecie parametru jako `teraz`, `1g`, `2d`. To nie jest czas ostatniego odświeżenia ekranu. Duży wiek oznacza, że sam odczyt jest stary.
 
+## Wymaga Cora Max {#requires-cora-max}
+
+Oznaczenie przy marce w **Dodaj urządzenie**. Ten sprzęt odczytuje Cora Max, więc akwarium najpierw musi go mieć. Zobacz [Sprzęt według marki](/help/equipment-by-brand).
 
 ## Wynik polecenia {#command-outcome}
 

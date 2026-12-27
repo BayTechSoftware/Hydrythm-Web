@@ -2,8 +2,8 @@
 title: Obsada
 description: Dodaj korale, ryby i bezkręgowce z akwarium, przechowuj ich zdjęcia i dane zakupu oraz zapisuj straty, fragi, sprzedaże i przeniesienia.
 section: Cora Mobile
-reviewed: 2026-12-22
-order: 30
+reviewed: 2026-12-27
+order: 31
 group: Records
 twin: max-records
 ---
@@ -31,6 +31,11 @@ Każdy wiersz pokazuje zdjęcie, nazwę, liczbę i czas w akwarium. Dotknij wier
 Jeśli lista jest bardzo długa, Cora pokazuje najpierw najnowsze pozycje. Dotknij **Pokaż starsze zwierzęta i koralowce**, żeby zobaczyć więcej.
 
 
+Pozycję można połączyć z kartą w Cora Library. Połączone pozycje pokazują **Biblioteka**. Pozostałe pokazują **Połącz z Biblioteką**. Przy koralowcach **Grupuj według karty** zbiera kolonie z tą samą kartą.
+
+Na górze listy **Zgodność w akwarium** i **Plan obsady** sprawdzają Twoje zwierzęta względem siebie i akwarium. Więcej w [Zanim kupisz zwierzę](/help/mobile-stocking).
+
+
 ## Dodawanie pozycji {#adding-something}
 
 Dotknij **Dodaj do obsady**. Wymagane jest tylko pole **Nazwa \***.
@@ -43,6 +48,9 @@ Dotknij **Dodaj do obsady**. Wymagane jest tylko pole **Nazwa \***.
 
 Potem zapisz. Jeśli Cora mówi, że nie udało się dodać albo zapisać pozycji, sprawdź połączenie i spróbuj ponownie.
 
+Możesz też dotknąć **Wybierz z Biblioteki**, żeby wypełnić pozycję z karty Cora Library. Przy koralowcu można wybrać odmianę barwną, pod którą był sprzedany.
+
+Jeśli masz dodane miejsca w [Rozmieszczeniu koralowców](/help/mobile-stocking#coral-placement), możesz wybrać jedno z nich dla koralowca.
 
 ## Strona pozycji {#item}
 
@@ -50,7 +58,12 @@ Na górze strony są stan, liczba i czas w akwarium. Niżej są te zakładki.
 
 - **Przegląd** pokazuje zapłaconą cenę, dni w akwarium, notatki w dzienniku, **Szczegóły**, **Najnowszy wpis w dzienniku** i Twoje **Notatki**.
 - **Zdjęcia** przechowuje zdjęcia pozycji. Możesz je tu dodawać i usuwać.
-- **Historia** wymienia, co się działo, na przykład dodanie, zdjęcia, notatki w dzienniku i zmiany stanu. Etykietami pokażesz tylko jeden rodzaj.
+- **Historia** wymienia, co się działo, na przykład dodanie, zdjęcia, notatki w dzienniku i zmiany stanu. Etykietami pokażesz tylko jeden rodzaj. **Widziane** pokazuje tylko to, co sam widzisz u siebie: zmiany zapisane z **Zwierzę wygląda inaczej** i odkrycia oznaczone przez **Widać to u mnie**. Pod zmianą **W tamtym tygodniu:** może wymienić nowe zwierzę, produkt lub zmianę zapisane w tych samych dniach. To nie jest przyczyna.
+
+Zwierzę połączone z kartą może pokazać w zakładce **Przegląd** pole **Poszukaj tego w swojej rafie**: coś, na co warto popatrzeć. Dotknij **Widać to u mnie**, aby zachować to w zakładce **Historia**, albo **Dodaj zdjęcie**.
+
+
+Jest też zakładka **Biblioteka**. Gdy pozycja jest połączona, pokazuje kartę i, tam gdzie Cora może to sprawdzić, **Dla mojego akwarium**. Gdy nie jest, możesz ją tu połączyć.
 
 
 Przyciski na dole to **Notatka**, **Zdjęcie**, **Zapytaj Corę** i **Więcej**. **Zapytaj Corę** otwiera Cora Assistant z wpisanym pytaniem o to zwierzę. Nic nie zostanie wysłane, dopóki tego nie wyślesz. Przy dawnej pozycji zamiast **Notatka** i **Zdjęcie** zobaczysz **Przywróć** i **Dodaj ponownie**. Ołówek na górze otwiera edycję pozycji.
@@ -65,6 +78,9 @@ Dotknij **Więcej** albo przytrzymaj wiersz na liście. Znajdziesz tam **Edytuj*
 - **Usuń** usuwa pozycję i jej zdjęcia na zawsze. Twoje wpisy w dzienniku zostają.
 
 
+To samo menu ma **Otwórz kartę Biblioteki**, **Połącz z kartą Biblioteki** albo **Zmień kartę Biblioteki** oraz **Porównaj z innym gatunkiem** (tylko połączone ryby).
+
+
 Jeśli zapisujesz każdą stratę, z czasem mogą się pojawić wzorce, na przykład straty po konkretnym zdarzeniu.
 
 :::note „Nieznana” to też dobra przyczyna
@@ -77,3 +93,7 @@ Cora Assistant czyta tę listę, więc możesz pytać go o rzeczy w rodzaju *„
 
 Straty i zmiany stanu trafiają też do [dziennika](/help/mobile-journal), a zmiany w obsadzie widać na [osi czasu akwarium](/help/mobile-activity#tank-timeline).
 
+
+## Udostępnianie zdjęcia w Bibliotece {#share-photo}
+
+Przy rybach i koralowcach może pojawić się możliwość udostępnienia zdjęcia w Cora Library. Zanim ją włączysz, przeczytaj tekst na ekranie. Udostępnione zdjęcie pokazuje swój status, na przykład **W weryfikacji**, **W bibliotece** albo **Nie przyjęto**.

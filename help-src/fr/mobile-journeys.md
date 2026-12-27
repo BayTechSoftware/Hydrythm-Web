@@ -3,7 +3,7 @@ title: Parcours guidés
 description: Lancez le parcours de cyclage guidé d’un nouvel aquarium, suivez-le jusqu’au bout, et réglez un problème de dinoflagellés étape par étape.
 section: Cora Mobile
 reviewed: 2026-10-22
-order: 35
+order: 37
 group: Intelligence
 ---
 
@@ -29,15 +29,26 @@ Ce parcours concerne un aquarium qui n’est pas encore prêt à recevoir des ha
 
 L’écran du parcours, **Nouvel aquarium : cyclage**, contient **Votre liste de configuration**, avec les étapes pour préparer l’aquarium et l’ensemencer, et un court pourquoi et comment pour chacune. Cochez-les au fur et à mesure.
 
+Cora demande d’abord **Comment démarrez-vous cet aquarium ?** La réponse décide des étapes :
+
+- **Pierre sèche ou sable sec** : vous ajoutez de l’ammoniac pour nourrir les bactéries. L’ammoniac et le nitrite doivent monter puis revenir à zéro.
+- **Pierre vivante avec de la vie dessus** : vous n’ajoutez pas d’ammoniac, car il nuirait à cette vie. L’ammoniac et le nitrite doivent rester à zéro plusieurs jours.
+
+Un peu des deux ? Choisissez pierre vivante. Touchez **Modifier** pour changer la réponse plus tard. Tant que vous n’avez pas répondu, et dès que des animaux sont enregistrés dans l’aquarium, Cora ne vous dit jamais d’ajouter de l’ammoniac.
+
 Touchez **Enregistrer un test** pour ajouter un test d’ammoniac, de nitrite et de nitrate. Saisissez ce que votre kit a indiqué et laissez le reste vide, puis touchez **Enregistrer le test**. Testez tous les deux ou trois jours. Cora déduit votre étape de ces mesures :
 
 | Étape | Ce qui se passe |
 |---|---|
-| **Enregistrez votre premier test** | Rien n’est encore noté. Le parcours a besoin de chiffres pour vous situer |
-| **Prêt à démarrer** | Tout est proche de zéro et il n’y a pas encore de nitrate. L’ammoniac n’a pas été ajouté, ou n’a pas commencé à être converti |
-| **Étape ammoniac** | La première colonie grandit et consomme l’ammoniac |
-| **Étape nitrite : environ à mi-parcours** | La deuxième colonie élimine le nitrite. C’est en général la phase la plus longue, et celle où l’on croit que quelque chose ne va pas parce que les chiffres ne bougent plus |
-| **Semble cyclé** | L’ammoniac et le nitrite ont tous deux disparu et le nitrate est présent. Faites la vérification finale à l’écran avant de marquer l’aquarium comme cyclé |
+| **D’abord une question** | Cora ne sait pas encore comment vous démarrez l’aquarium. Répondez à la question en haut |
+| **Pas encore commencé** | Pas encore de test, ou l’ammoniac n’est jamais monté. Zéro le premier jour ne prouve rien |
+| **Les bactéries se développent encore** | L’ammoniac ou le nitrite est encore présent, ou il n’y a qu’un seul test bas. La partie du nitrite est en général la plus longue |
+| **Zéro jusqu’ici** | Avec de la pierre vivante ou des animaux : les deux sont à zéro et doivent y rester plusieurs jours |
+| **Des déchets apparaissent dans l’eau** | Avec de la pierre vivante : de l’ammoniac ou du nitrite apparaît. Quelque chose meurt peut-être sur la pierre. N’ajoutez ni ammoniac ni animaux |
+| **Prêt à confirmer** | Vos tests le montrent. Faites la dernière vérification indiquée à l’écran, puis confirmez |
+| **Un nouveau test est nécessaire** | Un test manque ou date de plus de 4 jours. Cora le nomme. Vous voyez aussi ceci si vous avez marqué l’aquarium alors que les tests ne le montrent pas |
+| **À vérifier d’abord** | Quelque chose demande votre attention d’abord, comme un pH bas ou de l’ammoniac dans un aquarium avec des animaux |
+| **Prêt pour les tout premiers animaux** | Vous avez confirmé, et les derniers tests sont à zéro. Ajoutez 2 ou 3 petits poissons robustes |
 
 Une rangée de points en haut (**Installer**, **Ensemencer**, **Tester**, **Confirmer**) montre où vous en êtes. Chaque étape de la liste a un court pourquoi et comment, des **À savoir** sur lesquels la plupart des récifalistes s’accordent, et un rappel qu’il s’agit de conseils généraux. Cora ne donne ici aucune dose de produit : suivez l’étiquette du produit bactérien que vous utilisez.
 
@@ -46,27 +57,32 @@ Une rangée de points en haut (**Installer**, **Ensemencer**, **Tester**, **Conf
 Pour un deuxième avis, touchez **Demander à Cora à propos du cyclage**. Cela ouvre [Cora Assistant](/help/mobile-assistant) avec une question sur vos dernières mesures.
 
 :::warning Trois choses peuvent bloquer un cyclage
-**Un ammoniac ou un nitrite au-dessus de 5 ppm** bloque les bactéries que vous essayez de faire croître. Si vous dépassez, un changement d’eau partiel les fait redescendre. **Un pH sous 7** le bloque aussi. Il en va de même pour une **température de l’eau hors de 25 à 30 °C (77 à 86 °F)**, qui peut aussi stresser les animaux. Le parcours vous prévient si l’un d’eux se produit, et Cora envoie une notification quand une valeur sort de la plage et une autre quand elle y revient. Ces alertes de sécurité sont gratuites avec tous les forfaits, et ce sont des conseils, pas des ordres.
+**Un ammoniac ou un nitrite au-dessus de 5 ppm** peut ralentir les bactéries que vous essayez de faire croître. Si vous dépassez, un changement d’eau partiel les fait redescendre. **Un pH sous 7** le bloque aussi. Il en va de même pour une **température de l’eau hors de 25 à 30 °C (77 à 86 °F)**, qui peut aussi stresser les animaux. Le parcours vous prévient si l’un d’eux se produit, et Cora envoie une notification quand une valeur sort de la plage et une autre quand elle y revient. Ces alertes de sécurité sont gratuites avec tous les forfaits, et ce sont des conseils, pas des ordres. S’il y a des animaux dans l’aquarium, Cora prévient dès 0,5 ppm d’ammoniac, car il peut leur nuire. Si l’ammoniac ou le nitrite ne bouge presque pas pendant des semaines, Cora le dit et indique quoi vérifier.
 :::
 
 :::note Notez les trois tests
-Cora n’affiche **Semble cyclé** que si l’ammoniac et le nitrite ont chacun été *mesurés* à zéro ou presque (0,25 ppm ou moins) et que le nitrate est présent. Le nitrate seul ne suffit pas. L’eau de départ en contient souvent, et à lui seul il pourrait ressembler à un cycle terminé et vous pousser à ajouter des habitants trop tôt.
+Pour Cora, l’ammoniac et le nitrite ont disparu seulement quand ils sont *mesurés* sous 0,2 ppm, et jamais d’après un seul test bas. Avec de la pierre sèche, Cora veut en général voir aussi du nitrate. Le nitrate seul ne suffit pas : l’eau de départ en contient souvent.
 :::
 
 :::note L’état de préparation vient de vos mesures
-Le parcours juge l’état de préparation d’après ce que vous avez noté. Le nombre de semaines écoulées ne compte pas. Si vous n’avez pas testé depuis quinze jours, l’aquarium reste là où il en était. C’est pour cela qu’il affiche le temps écoulé depuis votre dernier test.
+Le parcours juge l’état de préparation d’après ce que vous avez noté. Le nombre de semaines écoulées ne compte pas. Une bonne nouvelle ne repose que sur des tests des 4 derniers jours : après une pause, Cora en demande un nouveau.
 :::
 
 ## Votre lecture personnalisée {#your-personal-read}
 
-L’étape, le graphique, les points à savoir, les alertes de sécurité et la célébration sont gratuits avec tous les forfaits. Avec un forfait payant (Essential, Advanced ou Expert, et pendant l’essai gratuit), le parcours affiche aussi **Votre cycle, interprété pour vous** : une lecture en langage clair de vos propres valeurs, par exemple depuis combien de temps le nitrite stagne et ce qui l’explique souvent. Avec le forfait gratuit, cet emplacement affiche **Lecture personnalisée de vos tests**, et le toucher ouvre les forfaits. C’est une estimation à partir de vos valeurs, pas une promesse. Une carte **Bravo, le cycle semble terminé** apparaît aussi en haut dès que les valeurs semblent cyclées. Après avoir marqué l’aquarium, le parcours suggère la suite : noter vos animaux au fur et à mesure, définir des plages d’alerte et associer un contrôleur ou une sonde.
+L’étape, le graphique, les points à savoir, les alertes de sécurité et la célébration sont gratuits avec tous les forfaits. Avec un forfait payant (Essential, Advanced ou Expert, et pendant l’essai gratuit), le parcours affiche aussi **Votre cycle, interprété pour vous** : une lecture en langage clair de vos propres valeurs, par exemple depuis combien de temps le nitrite stagne et ce qui l’explique souvent. Avec le forfait gratuit, cet emplacement affiche **Lecture personnalisée de vos tests**, et le toucher ouvre les forfaits. C’est une estimation à partir de vos valeurs, pas une promesse. L’aquarium n’est considéré comme prêt qu’après votre confirmation. Après avoir marqué l’aquarium, le parcours suggère la suite : noter vos animaux au fur et à mesure, définir des plages d’alerte et associer un contrôleur ou une sonde.
 
 ## Quand le cyclage est terminé
 
-Quand le parcours affiche **Semble cyclé**, faites la vérification finale : ajoutez une dose complète d’ammoniac d’environ 2 ppm et testez à nouveau environ 24 heures plus tard. Si l’ammoniac et le nitrite sont tous deux à zéro avec du nitrate présent, l’aquarium est cyclé.
+Quand le parcours affiche **Prêt à confirmer**, faites la dernière vérification :
+
+- **Pierre sèche, et seulement si aucun animal n’est dans l’aquarium :** ajoutez une dose complète d’ammoniac, environ 2 ppm, et enregistrez un test. Testez de nouveau le lendemain. L’ammoniac et le nitrite doivent être sous 0,2 ppm, avec du nitrate présent.
+- **Pierre vivante, ou animaux dans l’aquarium :** n’ajoutez pas d’ammoniac. Les deux doivent avoir été sous 0,2 ppm dans au moins trois tests sur quatre jours.
 
 1. Touchez **Marquer mon aquarium comme cyclé**.
 2. Cora demande **Marquer votre aquarium comme cyclé ?** Touchez **Oui, cyclé**, ou **Pas encore** pour continuer.
+
+Si vos tests ne le montrent pas encore, Cora vous dit ce qui manque et ce qui peut arriver. Vous décidez : **Retour**, ou **Marquer quand même**, par exemple si vous avez testé sans l’enregistrer. Après **Marquer quand même**, l’aquarium n’est pas affiché comme prêt tant que vos tests ne le montrent pas.
 
 L’aquarium passe en surveillance normale et toute l’intelligence récifale s’active. Ajoutez les habitants lentement, les plus robustes en premier.
 

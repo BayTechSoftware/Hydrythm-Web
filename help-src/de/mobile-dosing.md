@@ -3,7 +3,7 @@ title: Dosierprodukte und Dosierrechner
 description: Die Stärke deiner Alkalinitäts-, Calcium- und Magnesiumprodukte prüfen, eigene hinzufügen und mit dem Dosierrechner ausrechnen, wie viel du zugeben musst.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Das Volumen ist hier wichtig. Liegt es um 20 % daneben, liegen auch die Dosierun
 
 Sobald Cora sowohl deine Dosierungen als auch deine Messwerte sieht, kann es ausrechnen, was dein Becken verbraucht, und dir sagen, wenn sich das ändert.
 
-Deine Dosierpumpe kann auch mitzählen. Schalte auf der Seite eines ReefDose **Dosierpumpe für Verbrauch verwenden** ein und lege für jeden Kopf **Zählt als** fest: Tippe auf **Produkt auswählen …** und wähle das Produkt, das dieser Kopf enthält. Reef Buddy nutzt dann die Tagesmenge, die die Dosierpumpe zu dosieren programmiert ist, statt deiner Schätzung aus dem Dosierplan, ebenso die ICP-Dosierempfehlung und der Assistent. Ein gestoppter Kopf wird nicht berücksichtigt; ein bis Mitternacht pausierter Kopf zählt weiterhin. Der [Dosierrechner](/help/mobile-dosing#the-dose-calculator) öffnet sich außerdem auf dem Produkt eines Kopfes, der den Messwert dosiert, auch bei ausgeschaltetem Schalter.
+Deine Dosierpumpe kann auch mitzählen. Schalte auf der Seite eines ReefDose oder eines Versa **Dosierpumpe für Verbrauch verwenden** ein und lege für jeden Kopf **Zählt als** fest: Tippe auf **Produkt auswählen …** und wähle das Produkt, das dieser Kopf enthält. Reef Buddy nutzt dann die Tagesmenge, die die Dosierpumpe zu dosieren programmiert ist, statt deiner Schätzung aus dem Dosierplan, ebenso die ICP-Dosierempfehlung und der Assistent. Ein gestoppter Kopf wird nicht berücksichtigt; ein bis Mitternacht pausierter Kopf zählt weiterhin. Der [Dosierrechner](/help/mobile-dosing#the-dose-calculator) öffnet sich außerdem auf dem Produkt eines Kopfes, der den Messwert dosiert, auch bei ausgeschaltetem Schalter.
 
+Denselben Schalter gibt es auf der Seite einer Neptune DŌS, einer Jebao- oder Jecod-Dosierpumpe und einer EcoTech Versa.
 
 Ändert sich der Bedarf, schau genauer hin, bevor du Schlüsse ziehst. Steigender Alkalinitätsbedarf heißt oft Wachstum, aber eine plötzliche Änderung in die eine oder andere Richtung kann auch von einer verpassten Dosierung, einem Testfehler, einer Ausfällung, einem Wasserwechsel oder einer Änderung an der Technik kommen. Prüf, was sich um dieses Datum herum noch geändert hat.
 
@@ -77,4 +78,24 @@ Hast du eine verbundene Dosierpumpe, etwa einen Neptune DŌS oder einen Red Sea 
 Eine Automation kann auch aus einem DŌS-Kopf dosieren, begrenzt auf 10 ml pro Kopf und Tag, solange du für diesen Kopf in seinen Einstellungen kein eigenes Tageslimit festlegst. Siehe [Automationen und Szenen](/help/mobile-automation#actions).
 
 Ein ReefDose-Kopf hat eine eigene **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent und Sprache dosieren dürfen, und du änderst sie in den Einstellungen des Kopfes. Siehe [ReefDose](/help/mobile-device-control#reefdose).
+
+## Produkte zusammen prüfen {#check-products}
+
+Cora kann die Produkte, die du für ein Becken eingerichtet hast, mit den Anleitungen der Hersteller und mit Sicherheitswarnungen vergleichen.
+
+Öffne das [Profil](/help/mobile-tank-profile) des Beckens, geh zu **Dosierung** und tippe auf **Meine Dosierprodukte prüfen**. Dabei sind die Produkte, die du deinen Dosierköpfen mit **Zählt als** zugeordnet hast. Die Zeitpläne auf deinen Dosierern werden nicht geprüft.
+
+Die Zeile oben zählt deine Produkte, zum Beispiel **Erkannte Produkte: 3 von 4. Inhalt vollständig bekannt: 2. Nicht genug Informationen: 2.** Erkannt heißt, dass Cora das Produkt am Namen kennt. Inhalt vollständig bekannt heißt, dass der Hersteller alles nennt, was darin ist. Nicht genug Informationen zählt die übrigen; bei ihnen kann Cora nicht alle Paare prüfen. Die Zeile sagt nicht, dass deine Produkte zusammen sicher sind.
+
+- **Gefahr** steht zuerst: ein Risiko für Menschen oder Tiere.
+- **Nicht zusammen verwenden** und **Getrennt halten** nennen die Produkte und was die Anleitung sagt.
+- **Gleiche Aufgabe** listet Produkte, die dasselbe anheben oder senken. Rechne sie zusammen.
+- **Wasser testen** zeigt, welche Tests die Hersteller verlangen.
+- **Cora kann nicht prüfen** listet Produkte, die Cora nicht kennt oder zu denen keine Anleitung vorliegt.
+
+:::warning Keine Warnung ist kein Ja
+Cora warnt vor dem, was sie weiß. Keine Warnung heißt nicht, dass zwei Produkte zusammen sicher sind. Lies jedes Etikett.
+:::
+
+Die Prüfung schlägt nie eine Dosis vor, prüft keine Mengen oder Zeiten und ändert deinen Zeitplan nicht.
 

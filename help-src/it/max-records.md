@@ -2,8 +2,8 @@
 title: Diario, popolazione e manutenzione
 description: Registra un test, aggiungi una voce di diario, annota un pasto e spunta la manutenzione su Cora Max, e scopri cosa fai ancora dal telefono.
 section: Cora Max
-reviewed: 2026-12-22
-order: 11
+reviewed: 2026-12-27
+order: 13
 group: Records
 twin: mobile-journal
 ---
@@ -56,6 +56,8 @@ Le attività si aggiungono e si modificano dal telefono. Di più in [Manutenzion
 ## Popolazione
 
 È l'inventario completo, con quello che è **Nella vasca** e quello che è **Non più nella vasca**. Qui è in sola visualizzazione. La popolazione si aggiunge e si modifica in Cora Mobile, e quello che aggiungi lì compare subito su questa schermata. Di più in [Popolazione](/help/mobile-livestock).
+
+Tocca un animale per aprire la sua pagina: le tue foto, la tua nota e **La tua cronologia**, dalla più recente. **Scheda della biblioteca**, in alto, apre la sua scheda. La pagina è solo da consultare; foto e note si aggiungono dal telefono.
 
 :::note Un solo insieme di registri
 Ogni vasca ha un solo diario, un solo inventario della popolazione e un solo elenco di manutenzione. Cora Max e il telefono mostrano gli stessi registri.

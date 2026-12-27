@@ -42,6 +42,7 @@ Di più in [Fare domande a Cora](/help/mobile-assistant).
 
 Materiale di consultazione da usare mentre gestisci la vasca. La **Biblioteca degli integratori** contiene la concentrazione di quello che dosi, usata sia dal calcolatore di dosaggio sia dall'Assistente. Di più in [Dosaggio](/help/mobile-dosing).
 
+La scheda ha anche la **Biblioteca dei pesci**, la **Biblioteca dei coralli** e la **Libreria degli invertebrati**, con [schede, ricerca e le tue foto](/help/mobile-library). Puoi anche [controllare un animale prima di comprarlo](/help/mobile-stocking).
 
 ## Intelligence {#intelligence}
 

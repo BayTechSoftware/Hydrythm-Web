@@ -48,6 +48,9 @@ Solo ves los parámetros que tiene el acuario. Un parámetro sin fuente aparece 
 
 La cuadrícula admite hasta 20 filas. Cuando está llena, Cora dice **El panel está lleno: quita una tarjeta primero.** Un gráfico necesita dos celdas libres una al lado de la otra.
 
+Una toma Meross se añade con **Toma**. Tiene su propia tarjeta con el nombre de la toma, **Encendido** o **Apagado**, su próxima programación y un botón de encendido. Toca la tarjeta para abrir la página de la toma. El botón de encendido conmuta la toma de verdad, así que comprueba antes cuál es.
+
+Con dos o más luces de la misma marca en el acuario, **Agregar un mosaico** también ofrece mosaicos de grupo: **Todas las luces ATI**, **Todas las luces GNC**. Un mosaico de grupo abre la página de ese grupo.
 
 Cuando quitas un dispositivo de un acuario, sus mosaicos salen solos del panel, en tu teléfono y en cada Cora Max de ese acuario. Un mosaico cuyo dispositivo ya no está dice **Este dispositivo ya no está en este acuario** y no abre nada.
 
@@ -69,7 +72,7 @@ Toca un widget en el editor para abrir sus ajustes. Según el widget, puedes con
 | **Parámetro** | Widgets de parámetro: qué parámetro muestra |
 | La toma o el dispositivo | Tarjetas de toma y de equipo: cuál muestra |
 | **Mostrar lo restante como** | Tarjetas de dosificadora: **Días** o **Mililitros (mL)** |
-| **Ancho** | **1×** o **2×**. Las tarjetas **Combinado** y **Dosificación** pueden ser tan anchas como el panel. Las tarjetas de gráfico y combinadas ocupan al menos 2 de ancho |
+| **Ancho** | **1×** o **2×**. Las tarjetas **Combinado** y **Dosificación** pueden ser tan anchas como el panel, y una cámara hasta **3×**. Las tarjetas de gráfico y combinadas ocupan al menos 2 de ancho |
 | **Alto** | Todos los widgets: **1×** o **2×** |
 | **Rango de tiempo** | Gráfico: 1h, 6h, 24h, 7d, 30d o 1y |
 
@@ -85,7 +88,7 @@ Sustituye tus tarjetas de lecturas y pone el panel en 2 columnas. Tus tarjetas d
 
 ## Secciones {#dashboard-sections}
 
-En **Secciones**, arriba del editor, puedes arrastrar **Hoy**, **Parámetros** y **Más para este acuario** a otro orden y desactivar una parte para ocultarla. **Más para este acuario** se puede mover, pero no desactivar. Es el camino a tu diario, fauna, mantenimiento y más.
+En **Secciones**, arriba del editor, puedes arrastrar **Hoy**, **Parámetros** y **Más para este acuario** a otro orden y desactivar una parte para ocultarla. **Cámaras** también está en la lista. **Más para este acuario** se puede mover, pero no desactivar. Es el camino a tu diario, fauna, mantenimiento y más.
 
 ## Guardar {#saving}
 
@@ -97,11 +100,13 @@ Un panel necesita al menos una tarjeta para guardarse. El editor del teléfono n
 
 El panel de Cora Max se edita aparte, desde **Dispositivos →** tu Cora Max **→ Diseño del panel**, en la tarjeta del acuario. Usa una cuadrícula fija que no se desplaza, y nada llega a Cora Max hasta que tocas **Guardar y publicar**.
 
+Ese editor también lista por su nombre tus tomas Meross. En Cora Max el mosaico muestra el nombre, **Encendido** o **Apagado**, la próxima programación y un botón para los horarios de la toma. Consulta [Editar el panel de Cora Max](/help/max-dashboard-editing).
 
 Ese editor tiene tres extras que el panel del teléfono no tiene:
 
 - **Mis paneles** guarda hasta 30 diseños en tu cuenta. Cualquier Cora Max de la cuenta puede cargar uno. Las tarjetas que el destino no puede rellenar aparecen en **Se quedan fuera:** antes de cargarlo.
-- **Plantillas** abre **Plantillas de panel**: **Resumen**, **Equipo** y **Parámetros**. Está disponible en todos los planes y no usa IA.
+- **Plantillas** abre **Plantillas de panel**: **Resumen**, **Equipo**, **Cámara** (si el acuario tiene una cámara) y **Parámetros**. Está disponible en todos los planes y no usa IA.
+
 - **Diseñar con IA**, con un plan de pago o durante la prueba gratuita, propone un diseño completo a partir de lo que el acuario informa y tiene vinculado. Puedes hacer 5 diseños por acuario al día.
 
 Cómo funciona cada uno se explica en [Editar el panel de Cora Max](/help/max-dashboard-editing).

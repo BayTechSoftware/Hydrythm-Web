@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Ustawienia i konto</summary><ul>
@@ -186,6 +199,7 @@
 <ul><li><strong>Okno instalacji</strong> ustawia godziny, w których mogą instalować się aktualizacje, z godziną <strong>Początek</strong> i <strong>Koniec</strong>, w czasie lokalnym tego ekranu. Strefę czasową ustawiasz w Cora Mobile, w <strong>Urządzenia →</strong> Twój Cora Max <strong>→ Strefa czasowa</strong>.</li></ul>
 <p>Żeby sprawdzić, czy ten ekran odczytuje Twoje urządzenia i zapisuje do Cora Cloud, przejdź do <strong>Ustawienia → Ten ekran → Stan</strong>. Dla każdego akwarium pokazuje, ile urządzeń się zgłasza i kiedy przyszedł ostatni odczyt; akwarium z Apex pokazuje też <strong>Odpytywanie Apex</strong>, <strong>Ostatnie odpytanie</strong> i <strong>Ostatni zapis do chmury</strong>, a <strong>Zapis w chmurze</strong> pojawia się, gdy zapis zostanie odrzucony.</p>
 <p>Jeśli aktualizacja pobiera się wolno, sprawdź połączenie za pomocą <strong>Testu prędkości sieci</strong> na tym samym ekranie. <strong>Uruchom test</strong> pobiera do 16 MB pliku aktualizacji z Cora Cloud, przez najwyżej 20 sekund, i pokazuje prędkość w MB/s.</p>
+<p>Kafelki i strony kamer są wstrzymywane na czas pobierania aktualizacji i pokazują <strong>Wstrzymano na czas aktualizacji</strong>. <strong>Porównaj z wstrzymanymi kamerami</strong> uruchamia test dwa razy, z działającymi, a potem ze wstrzymanymi kamerami, i pokazuje obie prędkości.</p>
 <h2 id="gdy-jest-dostepna-aktualizacja">Gdy jest dostępna aktualizacja</h2>
 <p>Pojawi się okno z opisem nowości i dwoma możliwościami.</p>
 <ul><li><strong>Zaktualizuj teraz</strong> instaluje od razu i uruchamia ponownie. Trwa to około minuty. Nie odłączaj zasilania Cora Max.</li><li><strong>Odłóż na 24 godziny</strong> ukrywa okno i zapyta ponownie za dobę.</li></ul>
@@ -211,7 +225,7 @@
 <h2 id="gdy-urzadzenie-nie-uruchamia-sie-ponownie">Gdy urządzenie nie uruchamia się ponownie</h2>
 <p>Napisz na <strong><a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a></strong> i podaj wersję widoczną na ekranie oraz wyświetlany komunikat. Nie paruj go wcześniej ponownie. Stan parowania często pomaga ustalić, co się stało.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/max-settings"><span>Poprzedni</span><b>Ustawienia Cora Max</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-22.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -602,7 +616,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

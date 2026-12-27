@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Tu resumen diario de Reef Buddy: qué incluye, cuándo llega, cómo leer las puntuaciones y por qué puede no llegar un resumen.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Después viene el resumen, un párrafo corto que explica el titular con tus valo
 Después viene **Hoy de un vistazo** y debajo cada hallazgo como una tarjeta: un análisis, una lectura que se movió o la observación diaria. Cada tarjeta dice qué vio Cora, muestra los números y un pequeño gráfico. Un hallazgo que se repite muestra *Sigue: ..., desde el 12 oct*. Un chip junto al encabezado **Hallazgos de hoy** muestra el tipo de acuario y lo completo que está su perfil. Ambos afectan lo que Cora puede concluir.
 
 
+Si usas la vigilancia del skimmer, el resumen también mira la producción del skimmer junto a nitrato, fosfato y alimentación: tus vasos por día en los últimos 7 días frente a lo habitual. **Hoy de un vistazo** la muestra como una línea del tipo *Producción del skimmer: 2,4 vasos/día (media de 7 días).*
+
+
 Cora filtra los análisis antes de que te lleguen. Un análisis tiene que mantenerse a lo largo de varias lecturas. Con una no basta. También tiene que contarte algo que un solo gráfico no te mostraría ya.
 
 Toca la línea del panel, o la notificación diaria, para abrir la página de Reef Buddy de ese acuario.
@@ -52,8 +55,7 @@ Las lecturas de sondas y controladores no activan esta opción, porque llegan du
 
 Debajo de un análisis, toca **¿Por qué veo esto?** La hoja **Por qué ves esto** lista las **Lecturas que usó**, el **Objetivo de comparación** (tu propio objetivo o un rango de referencia), lo que haya tenido en cuenta de tu diario (**De tu diario**) y el periodo en días que miró. Si el razonamiento no encaja con tu acuario, responde al análisis como se explica en [Corregir un análisis](#correcting-an-insight).
 
-Los resúmenes también usan más que las lecturas de parámetros. Pueden usar los horarios de tus luces, la velocidad de un rollo ReefMat, tu alcalinidad anotada a mano junto a la de un dispositivo y los totales de tus cabezales DŌS.
-
+Los resúmenes también usan más que las lecturas de parámetros. Pueden usar los horarios de tus luces, la velocidad de un rollo ReefMat, tu alcalinidad anotada a mano junto a la de un dispositivo, la temperatura y la humedad de la habitación si tienes un monitor de aire de habitación Inkbird y los totales de tus cabezales DŌS.
 
 ## Cuándo llega {#when-it-arrives}
 

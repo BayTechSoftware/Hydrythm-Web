@@ -95,6 +95,13 @@
 <li><a href="/fr/help/mobile-schedules">Programmer l’équipement</a></li>
 <li><a href="/fr/help/mobile-probes">Association des paramètres et sondes</a></li>
 <li><a href="/fr/help/mobile-consumables">Consommables et alertes de réapprovisionnement</a></li>
+<li><a href="/fr/help/mobile-cameras">Caméras et surveillance de l’écumeur</a></li>
+<li><a href="/fr/help/mobile-ecotech">Lampes et doseurs EcoTech</a></li>
+<li><a href="/fr/help/mobile-gnc">Lampes GNC</a></li>
+<li><a href="/fr/help/mobile-straton">Lampes ATI Straton X</a></li>
+<li><a href="/fr/help/mobile-hydor">Pompes Hydor Koralia Wi-Fi</a></li>
+<li><a href="/fr/help/mobile-meross">Multiprises Meross</a></li>
+<li><a href="/fr/help/mobile-lights">Groupes de lampes, carte de lumière et disposition</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
 <li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-stocking">Avant d’acheter un animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/fr/help/mobile-assistant">Interroger Cora</a></li>
 <li><a href="/fr/help/mobile-icp-health">Rapports ICP et de santé</a></li>
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
+<li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
+<li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/fr/help/max-controls">Prises et commandes</a></li>
 <li><a href="/fr/help/max-device-control">Contrôler l’équipement depuis Cora Max</a></li>
 <li><a href="/fr/help/max-devices">Appareils et état des appareils</a></li>
+<li><a href="/fr/help/max-meross">Multiprises Meross sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/fr/help/max-intelligence">Reef Buddy et rapports</a></li>
 <li><a href="/fr/help/max-voice">Parler à Cora</a></li>
+<li><a href="/fr/help/max-knowledge">Cora Knowledge sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -174,17 +187,19 @@
       <h1>Journal d’activité sur Cora Max</h1>
       <p class="twin">Dans Cora Mobile : <a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></p>
       <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#what-each-entry-tells-you">Ce que dit chaque ligne</a></li><li><a href="#outside-changes">Changements faits en dehors de Cora</a></li><li><a href="#les-quatre-resultats">Les quatre résultats</a></li><li><a href="#quand-quelque-chose-na-pas-eu-lieu">Quand quelque chose n’a pas eu lieu</a></li><li><a href="#a-lire-avec-le-journal">À lire avec le journal</a></li></ul></nav>
-<p>Le Journal d’activité est le journal des tentatives de changer quelque chose sur votre équipement, comme les prises, les dosages, les réglages des pompes et des éclairages, les programmes et les plans de dosage, et de ce que chacune est devenue. C’est le même journal que celui de votre téléphone. Regardez ici en premier quand quelque chose que vous avez demandé ne semble pas avoir eu lieu.</p>
+<p>Le Journal d’activité est le journal des tentatives de changer quelque chose sur votre équipement, comme les prises, les dosages, les réglages des pompes et des éclairages, les programmes, et de ce que chacune est devenue. C’est le même journal que celui de votre téléphone. Regardez ici en premier quand quelque chose que vous avez demandé ne semble pas avoir eu lieu.</p>
 <p>Ouvrez-la depuis le <strong>menu de l’aquarium</strong> (touchez le nom de l’aquarium dans la barre du haut), ou allez dans <strong>Paramètres → [votre aquarium] → Journal d’activité</strong>. La tuile <strong>Journal d’activité</strong> de l’écran des réglages affiche le même journal pour tous les aquariums, avec un filtre <strong>Tout</strong>, <strong>Maison</strong> et chaque aquarium.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Agrandir : Le journal d’activité sur Cora Max"><img src="/help/img/max-activity.webp" alt="Le journal d’activité sur Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>La légende en haut explique chaque résultat.</figcaption></figure>
 <h2 id="what-each-entry-tells-you">Ce que dit chaque ligne</h2>
 <p>Chaque ligne indique l’équipement et ce qui a été demandé, par exemple <em>Retour : Éteint</em>, ainsi que l’heure. Quand il y a une valeur, une tête ou un port, la ligne l’affiche. Elle vous dit aussi deux autres choses.</p>
+<p>Les commandes Hydor™ apparaissent dans le Journal d’activité, sur le téléphone et sur Cora Max, sous forme de lignes <strong>Pompe de brassage</strong> : par exemple <em>Éteint</em>, <em>Réglé sur Doux 35-45%</em>, <em>Programme lancé</em>, <em>Programme modifié</em>, <em>Mis en pause pour le nourrissage (10 min)</em>, <em>Nourrissage terminé</em>. Chaque ligne indique aussi ce qui l’a demandée.</p>
+<p>Les actions sur une lampe GNC™ apparaissent aussi dans le Journal d’activité, sur le téléphone et sur Cora Max : lancement ou arrêt d’un orage (avec sa durée), début et fin des couleurs manuelles. Chaque ligne indique aussi ce qui l’a demandée, par exemple vous, une automatisation ou Cora à la voix. Les actions de la lampe ATI™ Straton X apparaissent aussi dans le Journal d’activité, sous <strong>ATI</strong>, sur votre téléphone et sur le Cora Max. Chaque ligne indique aussi ce qui les a demandées.</p>
 <p>Pour voir ce qu’une scène ou une automatisation a fait, touchez <strong>Maison</strong> (ou <strong>Tout</strong>).</p>
 <p><strong>Aquarium, Maison ou Tout.</strong> Trois puces se trouvent en haut : le nom de votre aquarium, <strong>Maison</strong> et <strong>Tout</strong>. <strong>Maison</strong> liste les actions qui n’appartiennent à aucun aquarium . Une scène ou une automatisation qui ne touche aucun aquarium, ou plusieurs, y dépose sa ligne <strong>Scène</strong> (<em>Scène lancée</em>). <strong>Tout</strong> affiche l’aquarium et Maison ensemble, du plus récent au plus ancien.</p>
 <p><strong>Qui l’a demandé.</strong> Par exemple <strong>Appui sur ce Cora</strong>, <strong>Voix sur ce Cora</strong>, <strong>Application Cora</strong>, <strong>Voix dans l’application Cora</strong>, <strong>Règle d’automatisation</strong>, <strong>Envoyé depuis Cora Cloud</strong> ou <strong>Modifié sur l’appareil</strong>.</p>
 <p><strong>Le chemin suivi.</strong> <strong>LAN</strong> veut dire que la commande est passée par votre propre réseau. <strong>VIA LE CLOUD</strong> veut dire qu’elle est passée par Cora Cloud. Si vous avez plus d’un Cora Max, la ligne indique aussi lequel l’a exécutée.</p>
 <h2 id="outside-changes">Changements faits en dehors de Cora</h2>
-<p>Une prise Neptune™ Apex ou une pompe Red Sea™ ReefRun commutée sur l’appareil ou dans l’application de son fabricant apparaît comme <strong>Modifié sur l’appareil</strong>. Une prise Apex compte quand elle est mise à la main sur On ou Off. Ce que fait le programme Apex en Auto n’est pas noté.</p>
+<p>Une prise Neptune™ Apex ou une pompe Red Sea™ ReefRun commutée sur l’appareil ou dans l’application de son fabricant apparaît comme <strong>Modifié sur l’appareil</strong>. Une prise Apex compte quand elle est mise à la main sur On ou Off. Ce que fait le programme Apex en Auto n’est pas noté. C’est pareil pour les prises Meross™.</p>
 <p>Seuls les allumages et les extinctions sont notés, pas les vitesses ni les modes. Cora remarque le changement à sa lecture suivante : l’heure de la ligne peut donc avoir quelques minutes de retard. Les pompes Jecod™ sont notées aussi. Elles sont lues moins souvent, toutes les 30 minutes sauf réglage différent : leur ligne peut donc avoir ce retard. Rien n’est noté pour une commutation faite pendant que Cora ne lisait pas l’appareil, par exemple pendant que ce Cora Max était éteint. Quand Cora ne peut pas dire qui l’a commuté, la ligne n’est pas ajoutée.</p>
 <h2 id="les-quatre-resultats">Les quatre résultats</h2>
 <p>La légende en haut de l’écran les rappelle.</p>
@@ -198,7 +213,7 @@
 <h2 id="a-lire-avec-le-journal">À lire avec le journal</h2>
 <p>Le Journal d’activité montre ce que le système a fait. Le <a href="/fr/help/max-records#journal">journal</a> montre ce que vous avez fait à la main. À eux deux, ils expliquent la plupart des surprises.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/max-records"><span>Précédent</span><b>Journal, population et entretien</b></a><a class="pn-n" href="/fr/help/max-intelligence"><span>Suivant</span><b>Reef Buddy et rapports</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.428 et Cora Mobile 1.4.77. Vérifié pour la dernière fois le 2026-12-22.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -589,7 +604,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=4b1c8bba45').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

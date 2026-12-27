@@ -3,7 +3,7 @@ title: Automatizaciones en Cora Max
 description: Crea, activa, edita y elimina automatizaciones en Cora Max: disparadores, condiciones, ramas Si y Siempre, pasos, horas y el historial de ejecuciones.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Toca **Añadir disparador**. Elige un **Tipo**, rellena sus campos y toca **Aña
 | **Cuando empieza una alimentación** | Empieza una alimentación en el acuario. Elige **Alimentación de**: **Cualquier alimentación**, **Ciclo de alimentación Neptune Apex**, **Alimentación de bomba Jecod** o **Una alimentación iniciada por Cora** (desde Cora Mobile, una automatización o Cora Assistant). Úsalo para apagar una bomba o un skimmer en cada alimentación |
 
 **Cuando una toma se enciende o se apaga** se ejecuta cuando Cora ve cambiar la toma, así que puede ir un poco por detrás del cambio. Que una toma pase de auto a manual sin conmutarse no cuenta. Una automatización que conmuta la misma toma que vigila espera al menos 2 minutos antes de volver a ejecutarse. Si no hay nada que elegir, dice *Aún no hay ninguna toma que vigilar.*
+También funciona con tomas Meross. Las tomas del Apex están abiertas a todos.
 
 :::tip Entérate cuando un dispositivo Cora se desconecta
 Una automatización con **Cuando un dispositivo Cora se desconecta o se conecta** y el paso **Enviarme una notificación** te avisa cuando el Cora Max que lee tus equipos se queda sin corriente o sin Wi-Fi. Para los equipos de otra marca (Neptune Apex, Red Sea y otros), elige **Cuando salta una alerta** y después **Un dispositivo deja de informar**.
@@ -79,6 +80,7 @@ Con **Cuando salta una alerta**, la lista **Alerta** ofrece:
 | **Un problema concreto de un dispositivo** | Un problema que eliges de la lista siguiente |
 | **Una alerta sobre una lectura** | Una alerta sobre una sola lectura que eliges |
 
+La vigilancia del skimmer añade dos opciones más: **Vaso del skimmer lleno** y **Rendimiento del skimmer cambiado**. Para **Un dispositivo deja de informar**, ves además EcoTech (red, luz, dosificador), Cámara, Inkbird, Hydor, GNC y ATI.
 
 Los problemas de dispositivo que puedes elegir:
 
@@ -87,6 +89,10 @@ Los problemas de dispositivo que puedes elegir:
 - Un fallo de una bomba de circulación Jecod
 - **Fallo de la bomba AquaWiz**, **Nivel de agua AquaWiz**, **Sonda de pH AquaWiz averiada** y **Sonda de pH AquaWiz al final de su vida útil**
 - **Fallo del ReefATO+**, **Fallo del ReefMat**, **Fallo del ReefDose** y **Fallo del ReefRun**
+- **Fallo de un dispositivo EcoTech**, **Luz EcoTech demasiado caliente** y **El reloj EcoTech va desfasado**
+- **Luz GNC demasiado caliente**
+- **ATI Straton demasiado caliente** y **Reloj del ATI Straton desfasado**
+- **Versa sigue en pausa después de una alimentación**
 
 ## Condiciones {#conditions}
 
@@ -98,12 +104,14 @@ Las condiciones deciden si se ejecutan los pasos de un bloque. En **Si** (o **Si
 | **Lectura dentro o fuera de un rango** | Una **Lectura** frente a un **Mín** y un **Máx**. Activa **Dentro del rango** para "entre" y desactívalo para "fuera". Mín debe ser menor que Máx |
 | **Alerta activa o resuelta** | Si una **Alerta** está activa ahora mismo (**Está activa**) o no |
 | **Enchufe Apex encendido o apagado** | Un **Enchufe** del Apex, **Está encendido** o apagado |
+| **Una toma Meross está encendida o apagada** | Esa toma, encendida o apagada |
 | **Dispositivo Cora conectado o desconectado** | Un **Dispositivo**, **Está conectado** o desconectado |
 | **El dispositivo funciona, rellena, está en alimentación, en pausa o en un modo** | Elige un **Dispositivo y estado** y después si está o no en ese estado. Los estados son **En marcha**, **Rellenando**, **Modo alimentación activo** y **En pausa**, cada uno con su contrario. Un dispositivo que no ha informado hace poco cuenta como desconocido, y entonces la condición no se cumple. Si ningún dispositivo del acuario informa de lo que hace, la lista dice *Ningún dispositivo de este acuario informa todavía de lo que está haciendo.* |
 | **Hora del día** | Una franja, **Desde** y **Hasta**. Las dos horas deben ser distintas |
 
 Cuando un bloque tiene más de una condición, elige cómo se combinan: **Todas estas** o **Cualquiera de estas**.
 
+Una condición de estado de dispositivo también cubre un controlador ATI Straton en un modo temporizado (**En un modo temporizado**, o **En modo Atenuación**, **En modo Foto** y así).
 
 ## Si, Si no, si y Siempre {#branches}
 

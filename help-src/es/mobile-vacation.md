@@ -3,7 +3,7 @@ title: Irse de viaje: un plan para quien cuida tu acuario
 description: Activa el modo vacaciones, prepara una lista de tareas para quien cuida tu acuario y compártela como una página de solo lectura con lecturas en directo que se abre sin cuenta.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 26
+order: 27
 group: Alerts and automation
 ---
 

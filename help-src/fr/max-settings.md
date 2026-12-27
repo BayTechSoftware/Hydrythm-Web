@@ -3,7 +3,7 @@ title: Paramètres de Cora Max
 description: Tous les réglages de Cora Max, du nom et de la luminosité au verrouillage enfant, à la langue, au Wi-Fi et à la réinitialisation d’usine.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Chaque aquarium a dans le menu une ligne qui ouvre sa propre page.
 | **Entretien** | **Saisir des paramètres**, **Entretien**, **Population** |
 | **Historique** | **Journal**, **Historique des paramètres**, **Journal d’activité** |
 | **Rapports** | **Reef Buddy**, **Rapports de santé**, **Rapports ICP** |
-| **Paramètres de l’aquarium** | Taille et verre de l’aquarium, **Unités**, **Seuils d’alerte**, **Cora Max principal**, **Disposition du tableau de bord** |
+| **Paramètres de l’aquarium** | Taille et verre de l’aquarium, **Unités**, **Seuils d’alerte**, **Cora Max principal**, **Alertes caméra** (avec une caméra seulement), **Disposition du tableau de bord** |
 
 - **Seuils d’alerte** règle la plage saine de chaque mesure. Plus de détails dans [Alertes sur Cora Max](/help/max-alerts#editing-thresholds).
 - **Unités** choisit les unités de cet aquarium pour la salinité, la température, l’alcalinité, le volume, les phosphates et les nitrates. Avec **Auto**, chaque mesure s’affiche dans l’unité où sa source l’a enregistrée. Si vous choisissez une unité précise, tout sur cet aquarium est converti dans cette unité, sur tous les écrans et quand l’Assistant parle.

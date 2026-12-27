@@ -3,12 +3,17 @@ title: Activity Log and timeline
 description: See every change sent to your equipment, who or what asked for it and whether it worked, and read the tank's timeline around a date.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-The Activity Log lists attempts to change something on your equipment: outlet switches, feed cycles, doses, pump and light settings, schedules, dosing plans, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work. Where there's a value, a head or a port, the row shows it.
+The Activity Log lists attempts to change something on your equipment: outlet switches, feed cycles, doses, pump and light settings, schedules, and anything a scene or automation did. Each row shows what asked for it and what happened next, including the requests that didn't work. Where there's a value, a head or a port, the row shows it.
+
+Hydor commands show in the Activity Log, on your phone and on Cora Max, as **Wavemaker** rows: for example *Switched off*, *Set Smooth 35-45%*, *Ran the schedule*, *Changed the schedule*, *Paused for feeding (10 min)*, *Ended feeding*. Each row also says what asked for it.
+
+GNC light actions show in the Activity Log too, on your phone and on Cora Max: starting or stopping a storm (with its length) and starting or ending manual colours. Each row also says what asked for it, for example you, an automation or Cora by voice.
+ATI Straton X light actions show in the Activity Log too, under **ATI**, on your phone and on Cora Max. Each row also says what asked for it.
 
 
 Go to **Settings** and tap the **Activity Log** tile, or open the dashboard and tap **Activity Log** under **More for this tank → Control**. From the dashboard it opens on that tank. Pick what to show with the chips at the top: **All**, **Home** or one of your tanks (see [All, Home and tanks](#scopes)).
@@ -31,6 +36,7 @@ With no tank at all, Home is the only list and the chips are not shown.
 ## Changes made outside Cora {#outside-changes}
 
 Some equipment can also be switched on the device itself or in its maker's app. For Neptune Apex outlets and Red Sea ReefRun pumps, Cora logs that too, as **Changed at the device**. An Apex outlet counts when it's switched to On or Off by hand. What the Apex program does in Auto isn't logged.
+The same goes for Meross sockets.
 
 Only on and off are logged, not speeds or modes. Cora notices the change at its next reading, so the time on the row can be a few minutes late. Jecod pumps are logged too. They are read less often, every 30 minutes unless you change it, so their row can be that late. Nothing is logged for a switch made while Cora wasn't reading the device, for example while the Cora Max was off. When Cora can't tell who switched it, it leaves the row out.
 
@@ -88,3 +94,10 @@ Use the Activity Log when you want to know *"what did something do?"* Use the ti
 :::note Use the timeline with the journal
 The timeline gathers what Cora recorded. The journal holds what you did and why. Read them side by side to see cause and effect around a date.
 :::
+
+### What happened in [your tank] {#tank-story}
+
+This card is at the top of the timeline. It covers the last 32 days: a curve of a water value, such as alkalinity or calcium, and what was recorded in those days, such as journal entries, equipment commands, animals, dosing and maintenance. Close in time doesn't prove the cause.
+
+On Cora Max, open the **Journal** and tap **What happened in [your tank]** at the top.
+

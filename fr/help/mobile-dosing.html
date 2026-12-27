@@ -95,6 +95,13 @@
 <li><a href="/fr/help/mobile-schedules">Programmer l’équipement</a></li>
 <li><a href="/fr/help/mobile-probes">Association des paramètres et sondes</a></li>
 <li><a href="/fr/help/mobile-consumables">Consommables et alertes de réapprovisionnement</a></li>
+<li><a href="/fr/help/mobile-cameras">Caméras et surveillance de l’écumeur</a></li>
+<li><a href="/fr/help/mobile-ecotech">Lampes et doseurs EcoTech</a></li>
+<li><a href="/fr/help/mobile-gnc">Lampes GNC</a></li>
+<li><a href="/fr/help/mobile-straton">Lampes ATI Straton X</a></li>
+<li><a href="/fr/help/mobile-hydor">Pompes Hydor Koralia Wi-Fi</a></li>
+<li><a href="/fr/help/mobile-meross">Multiprises Meross</a></li>
+<li><a href="/fr/help/mobile-lights">Groupes de lampes, carte de lumière et disposition</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
 <li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-stocking">Avant d’acheter un animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/fr/help/mobile-assistant">Interroger Cora</a></li>
 <li><a href="/fr/help/mobile-icp-health">Rapports ICP et de santé</a></li>
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
+<li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
+<li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/fr/help/max-controls">Prises et commandes</a></li>
 <li><a href="/fr/help/max-device-control">Contrôler l’équipement depuis Cora Max</a></li>
 <li><a href="/fr/help/max-devices">Appareils et état des appareils</a></li>
+<li><a href="/fr/help/max-meross">Multiprises Meross sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/fr/help/max-intelligence">Reef Buddy et rapports</a></li>
 <li><a href="/fr/help/max-voice">Parler à Cora</a></li>
+<li><a href="/fr/help/max-knowledge">Cora Knowledge sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -173,7 +186,7 @@
       <nav class="crumbs" aria-label="Fil d’Ariane"><ol><li><a href="/fr/help/">Aide</a></li><li><a href="/fr/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/fr/help/mobile-journal">Journaux</a></li></ol></nav>
       <h1>Produits de dosage et calculateur de dose</h1>
       
-      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-product-library">La bibliothèque de produits</a></li><li><a href="#adding-your-own">Ajouter votre propre produit</a></li><li><a href="#the-dose-calculator">Le calculateur de dose</a></li><li><a href="#consumption">Consommation</a></li><li><a href="#dosing-equipment">Équipement de dosage</a></li></ul></nav>
+      <nav class="toc" aria-label="Sur cette page"><p>Sur cette page</p><ul><li><a href="#the-product-library">La bibliothèque de produits</a></li><li><a href="#adding-your-own">Ajouter votre propre produit</a></li><li><a href="#the-dose-calculator">Le calculateur de dose</a></li><li><a href="#consumption">Consommation</a></li><li><a href="#dosing-equipment">Équipement de dosage</a></li><li><a href="#check-products">Vérifier vos produits ensemble</a></li></ul></nav>
 <p>Cora ne peut faire les calculs de dosage que s’il connaît la concentration de vos produits. Cette page explique la liste des produits et le calculateur de dose qui s’en sert.</p>
 <p>Allez dans l’onglet <strong>Savoir</strong>, puis dans <strong>Bibliothèque des suppléments</strong>.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Agrandir : Bibliothèque des suppléments"><img src="/help/img/mobile-dosing.webp" alt="Bibliothèque des suppléments" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Les produits portent la concentration que Cora utilise pour les calculs de dose et de consommation.</figcaption></figure>
@@ -198,14 +211,22 @@
 <p>Le volume compte ici. S’il est faux de 20 %, les doses sont fausses de 20 % aussi.</p>
 <h2 id="consumption">Consommation</h2>
 <p>Quand Cora voit à la fois vos doses et vos mesures, il peut calculer ce que votre aquarium consomme et vous prévenir quand cela change.</p>
-<p>Votre doseur peut aussi compter. Sur la page d'un ReefDose, activez <strong>Utiliser ce doseur pour le suivi de consommation</strong> et réglez <strong>Compte comme</strong> pour chaque tête : touchez <strong>Sélectionner un produit…</strong> et choisissez le produit que contient cette tête. Reef Buddy utilise alors le volume quotidien que le doseur est programmé pour doser, au lieu de votre estimation d'après le programme de dosage, tout comme les conseils de dosage ICP et l'Assistant. Une tête arrêtée est écartée ; une tête en pause jusqu'à minuit compte toujours. Le <a href="/fr/help/mobile-dosing#the-dose-calculator">calculateur de dose</a> s'ouvre aussi sur le produit d'une tête qui dose le paramètre, même avec l'interrupteur désactivé.</p>
+<p>Votre doseur peut aussi compter. Sur la page d'un ReefDose ou d'un Versa, activez <strong>Utiliser ce doseur pour le suivi de consommation</strong> et réglez <strong>Compte comme</strong> pour chaque tête : touchez <strong>Sélectionner un produit…</strong> et choisissez le produit que contient cette tête. Reef Buddy utilise alors le volume quotidien que le doseur est programmé pour doser, au lieu de votre estimation d'après le programme de dosage, tout comme les conseils de dosage ICP et l'Assistant. Une tête arrêtée est écartée ; une tête en pause jusqu'à minuit compte toujours. Le <a href="/fr/help/mobile-dosing#the-dose-calculator">calculateur de dose</a> s'ouvre aussi sur le produit d'une tête qui dose le paramètre, même avec l'interrupteur désactivé.</p>
+<p>Le même interrupteur se trouve sur la page d’une Neptune™ DŌS, d’un doseur Jebao™ ou Jecod™ et d’un EcoTech™ Versa.</p>
 <p>Quand la consommation change, regardez de plus près avant de conclure. Une hausse de la consommation d’alcalinité vient souvent de la croissance, mais un mouvement brusque dans un sens ou dans l’autre peut aussi venir d’une dose manquée, d’une erreur de test, d’une précipitation, d’un changement d’eau ou d’une modification de l’équipement. Regardez ce qui a changé d’autre autour de cette date.</p>
 <h2 id="dosing-equipment">Équipement de dosage</h2>
-<p>Si vous avez un doseur connecté, comme un Neptune™ DŌS ou un Red Sea™ ReefDose, ses têtes apparaissent avec leurs propres mesures, dont ce qui reste dans chaque tête et ce qu’elle a dosé. La façon de les faire fonctionner et de les remplir est dans <a href="/fr/help/mobile-device-control">Contrôler votre équipement</a>, et leurs alertes de réservoir bas et de dose manquée sont dans <a href="/fr/help/mobile-device-control#doser-alerts">Alertes des doseurs</a>.</p>
+<p>Si vous avez un doseur connecté, comme un Neptune DŌS ou un Red Sea™ ReefDose, ses têtes apparaissent avec leurs propres mesures, dont ce qui reste dans chaque tête et ce qu’elle a dosé. La façon de les faire fonctionner et de les remplir est dans <a href="/fr/help/mobile-device-control">Contrôler votre équipement</a>, et leurs alertes de réservoir bas et de dose manquée sont dans <a href="/fr/help/mobile-device-control#doser-alerts">Alertes des doseurs</a>.</p>
 <p>Une automatisation peut aussi doser depuis une tête DŌS, avec un plafond de 10 mL par tête et par jour, sauf si vous réglez une limite quotidienne propre à cette tête dans ses paramètres. Voir <a href="/fr/help/mobile-automation#actions">Automatisations et scènes</a>.</p>
 <p>Une tête ReefDose a sa propre <strong>Dose quotidienne maximale</strong>, de 300 mL par jour au départ. Elle limite ce que les automatisations, l’assistant et la voix peuvent doser, et vous la modifiez dans les réglages de la tête. Voir <a href="/fr/help/mobile-device-control#reefdose">ReefDose</a>.</p>
+<h2 id="check-products">Vérifier vos produits ensemble</h2>
+<p>Cora peut comparer les produits que vous avez configurés pour un aquarium avec les instructions de leurs fabricants et avec des avertissements de sécurité.</p>
+<p>Ouvrez le <a href="/fr/help/mobile-tank-profile">profil</a> de l’aquarium, allez dans <strong>Dosage</strong> et touchez <strong>Vérifier mes produits de dosage</strong>. Les produits que vous avez attribués aux têtes de vos pompes doseuses avec <strong>Compte comme</strong> sont inclus. Les programmes de vos pompes doseuses ne sont pas vérifiés.</p>
+<p>La ligne en haut compte vos produits, par exemple <strong>Produits reconnus : 3 sur 4. Contenu entièrement connu : 2. Informations insuffisantes : 2.</strong> Reconnu veut dire que Cora connaît le produit par son nom. Contenu entièrement connu veut dire que le fabricant indique tout ce qu’il contient. Informations insuffisantes compte les autres : Cora ne peut pas vérifier toutes leurs paires. La ligne ne dit pas que vos produits sont sans danger ensemble.</p>
+<ul><li><strong>Danger</strong> vient en premier : un risque pour les personnes ou les animaux.</li><li><strong>À ne pas utiliser ensemble</strong> et <strong>À séparer</strong> nomment les produits et ce que disent les instructions.</li><li><strong>Même rôle</strong> liste les produits qui augmentent ou baissent la même chose. Comptez-les ensemble.</li><li><strong>Testez votre eau</strong> montre les tests que les fabricants demandent.</li><li><strong>Cora ne peut pas vérifier</strong> liste les produits que Cora ne connaît pas ou dont elle n’a pas les instructions.</li></ul>
+<aside class="cal cal-warning"><p class="cal-t">L’absence d’avertissement n’est pas un oui</p><p>Cora avertit de ce qu’elle sait. L’absence d’avertissement ne veut pas dire que deux produits sont sans danger ensemble. Lisez chaque étiquette.</p></aside>
+<p>La vérification ne propose jamais de dose, ne contrôle ni les quantités ni les heures, et ne change pas votre programme.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-journal"><span>Précédent</span><b>Le journal</b></a><a class="pn-n" href="/fr/help/mobile-maintenance"><span>Suivant</span><b>Entretien</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.428 et Cora Mobile 1.4.77. Vérifié pour la dernière fois le 2026-12-23.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-23.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -596,7 +617,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=4b1c8bba45').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

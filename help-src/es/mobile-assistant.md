@@ -3,7 +3,7 @@ title: Preguntar a Cora
 description: Usa Cora Assistant escribiendo o hablando, qué puede ver, qué puede hacer por ti, el interruptor de uso compartido de datos y la memoria.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ El control de equipos funciona fuera de casa solo cuando un Cora Max del acuario
 
 Cuando Cora apaga algo durante un tiempo, se vuelve a encender solo pasadas los minutos que indicaste, de 1 a 120. Un relleno temporizado dura de 1 a 60 segundos, y Cora Max detiene la bomba cuando se acaba el tiempo. Cora lee un AquaWiz como máximo una vez cada 15 minutos. Una dosis que pides cuenta en el límite diario de ese cabezal.
 
+:::note Equipos
+Cora puede encender o apagar la luz de luna de una Radion, decirle a una Versa que su depósito se rellenó o fijar el tamaño del depósito, y poner el reloj de una ATI Straton X en la hora del Cora Max. Puede reiniciar el Bluetooth de un Cora Max cuando una red EcoTech se queda muda. Explica que eso corta todos los enlaces Bluetooth de ese Cora Max y espera tu sí.
+
+Cora también puede controlar las luces EcoTech Radion, los dosificadores Versa y las bombas Hydor Koralia Wi-Fi (modo, flujo, apagado, programa guardado y pausa de alimentación). En una luz GNC puede iniciar una tormenta de 1 a 60 minutos o detenerla (*"Inicia una tormenta en la luz del acuario durante 10 minutos"*); los colores y los programas se quedan en la app. En una luz ATI Straton X puede leer la luz y, después de que confirmes, iniciar o detener un modo, cambiar a un horario integrado o ajustar el brillo.
+:::
 
 :::warning Cora aconseja. Tú decides
 Comprueba lo importante con tus propias pruebas. Trata los cambios grandes como tratarías el consejo de cualquier otra persona, y revísalos con sentido común antes de actuar. La línea bajo el cuadro de mensajes dice lo mismo.
 :::
+
+## Preguntas sobre el arrecife y Cora Knowledge {#knowledge-answers}
+
+Cuando haces una pregunta sobre el arrecife, Cora Assistant busca en Cora Knowledge antes de responder: guías, equipos, valores del agua, problemas, palabras del arrecife y fichas de animales. Si Cora Knowledge no tiene una página sobre ello, Cora lo dice. Las mismas páginas están en la [pestaña Knowledge](/help/mobile-library).
 
 ## Respuestas de la Ayuda {#help-answers}
 

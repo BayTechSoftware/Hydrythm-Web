@@ -3,7 +3,7 @@ title: Wyjazd: plan dla opiekuna akwarium
 description: Włącz tryb wakacyjny, przygotuj listę zadań dla opiekuna akwarium i udostępnij ją jako stronę tylko do odczytu z bieżącymi odczytami, którą otworzy bez konta.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 26
+order: 27
 group: Alerts and automation
 ---
 

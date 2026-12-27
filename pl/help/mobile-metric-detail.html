@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -173,7 +186,7 @@
       <nav class="crumbs" aria-label="Ścieżka nawigacji"><ol><li><a href="/pl/help/">Pomoc</a></li><li><a href="/pl/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/pl/help/mobile-dashboard">Twój panel</a></li></ol></nav>
       <h1>Szczegóły parametru</h1>
       
-      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#what-you-get">Co tu znajdziesz</a></li><li><a href="#reading-the-chart">Jak czytać wykres</a></li><li><a href="#choosing-a-range">Jaki okres wybrać</a></li><li><a href="#comparing-sources">Porównywanie źródeł</a></li><li><a href="#choosing-which-source-a-widget-trusts">Za którym źródłem idzie odczyt</a></li><li><a href="#excluding-a-bad-reading">Wykluczanie błędnego odczytu</a></li><li><a href="#recording-probe-care">Zapisywanie konserwacji sondy</a></li><li><a href="#logging-a-reading-by-hand">Ręczne zapisywanie odczytu</a></li></ul></nav>
+      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#what-you-get">Co tu znajdziesz</a></li><li><a href="#reading-the-chart">Jak czytać wykres</a></li><li><a href="#choosing-a-range">Jaki okres wybrać</a></li><li><a href="#comparing-sources">Porównywanie źródeł</a></li><li><a href="#choosing-which-source-a-widget-trusts">Za którym źródłem idzie odczyt</a></li><li><a href="#excluding-a-bad-reading">Wykluczanie błędnego odczytu</a></li><li><a href="#alkalinity-use">Gdzie znika moja zasadowość?</a></li><li><a href="#recording-probe-care">Zapisywanie konserwacji sondy</a></li><li><a href="#logging-a-reading-by-hand">Ręczne zapisywanie odczytu</a></li></ul></nav>
 <p>Widżet pokazuje liczbę. Dotknij go, żeby zobaczyć historię, która za nią stoi.</p>
 <p>Są dwa sposoby, żeby tu wejść. Dotknij widżetu na panelu albo dotknij <strong>Historia</strong> w <strong>Więcej dla tego akwarium → Zapisy</strong> i wybierz parametr. <strong>Historia</strong> wymienia każdy parametr, który ma dane, nawet taki bez widżetu na panelu.</p>
 <h2 id="what-you-get">Co tu znajdziesz</h2>
@@ -200,13 +213,17 @@
 <p>Dotknij <strong>Odczyty</strong> na górnym pasku, a potem odczytu. Cora zapyta <strong>Wykluczyć ten odczyt?</strong> i wyjaśni, że odczyt zostaje w Twoim dzienniku, ale przestaje się liczyć do średnich, trendów, spostrzeżeń i asystenta. Dotknij <strong>Wyklucz</strong>. Nic nie zostaje usunięte i w ten sam sposób możesz odczyt przywrócić.</p>
 <p>Odczytów starszych niż 90 dni nie da się wykluczyć ani przywrócić.</p>
 <aside class="cal cal-warning"><p class="cal-t">Wykluczaj błędne odczyty, a nie niewygodne</p><p>Wykluczaj tylko odczyt, o którym wiesz, że jest nieprawidłowy. Jeśli odczyt po prostu Ci się nie podoba, ale nie widzisz w nim błędu, to prawdziwe dane. Usunięcie go sprawi, że każde późniejsze porównanie będzie mniej uczciwe.</p></aside>
+<h2 id="alkalinity-use">Gdzie znika moja zasadowość?</h2>
+<p>W płatnym planie albo w darmowym okresie próbnym karta <strong>Dzienne zużycie</strong> zasadowości ma przycisk <strong>Gdzie znika moja zasadowość?</strong>. Prowadzi tam też strona zasadowości w części <a href="/pl/help/mobile-library#elements">Chemia wody</a>.</p>
+<p>Strona pokazuje, o ile zasadowość spada lub rośnie w ciągu dnia, ile oddaje dozowanie i ostatnie dni na wykresie. W części <strong>Gdzie znika</strong> widzisz, gdzie jest zużywana: w szkielety, na grzałkach i pompach oraz przez bakterie. Cora mierzy całość i nie może jej podzielić między te trzy.</p>
+<p>Na Cora Max otwórz ją z karty <strong>Dzienne zużycie</strong> w historii zasadowości.</p>
 <h2 id="recording-probe-care">Zapisywanie konserwacji sondy</h2>
 <p>Dotknij <strong>Zapisz konserwację sondy</strong> (ikona czujnika na górnym pasku) i wybierz, co zrobiono: kalibrację, czyszczenie, wymianę, przestawienie albo porównanie. Cora zapisze datę przy tym źródle, więc świeża kalibracja nie zostanie wzięta za dryf. Później, gdy sonda nie zgodzi się z czymś, zobaczysz, kiedy ostatnio była obsługiwana. Więcej w <a href="/pl/help/mobile-probes">Mapowaniu parametrów</a>.</p>
 <h2 id="logging-a-reading-by-hand">Ręczne zapisywanie odczytu</h2>
 <p>Odczyty zapisujesz z panelu, a nie z tego ekranu. Dotknij <strong>Zapisz test</strong> pod nazwą akwarium i wpisz wynik testu kropelkowego. Lista jest pogrupowana, a grupa <strong>Pierwiastki śladowe</strong> obejmuje jod, żelazo i miedź w µg/L oraz potas w mg/L. Odczyty zapisane ręcznie liczą się tak samo jak inne. Dostają własne źródło i czas, pojawiają się na wykresie i trafiają do Reef Buddy. To też z nimi Cora porównuje Twój sprzęt. Jeśli chcesz, by wynik testu kropelkowego pokazywał się jako własny parametr, osobno od sondy, wybierz go w <strong>Testy i wyniki laboratoryjne</strong> w <a href="/pl/help/mobile-probes#tests-and-lab-results">Mapowaniu parametrów</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Cora sprawdza wpisy, które wyglądają dziwnie</p><p>Jeśli wartość mocno odbiega od tego, gdzie akwarium było dotąd, Cora poprosi o potwierdzenie przed zapisaniem. Tak wyłapie przecinek w złym miejscu albo odczyt wpisany przy złym parametrze. Po potwierdzeniu odczyt zapisuje się normalnie.</p></aside>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-dashboard"><span>Poprzedni</span><b>Jak czytać panel</b></a><a class="pn-n" href="/pl/help/mobile-dashboard-editing"><span>Następny</span><b>Edytowanie panelu</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-22.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -597,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

@@ -3,7 +3,7 @@ title: Le journal
 description: Écrivez ou dictez ce que vous avez fait sur votre aquarium, notez les repas et interrogez Cora sur une entrée, pour retrouver plus tard ce qui a causé quoi.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 27
+order: 28
 group: Records
 twin: max-records
 ---

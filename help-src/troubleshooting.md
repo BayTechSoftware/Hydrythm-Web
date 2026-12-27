@@ -13,6 +13,9 @@ Find the family your problem belongs to, then the message or symptom you see. He
 - [A command didn't go through](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Alerts, notifications and the daily briefing](#alerts-and-notifications)
+
+- [Cameras and Skimmer Watch](#cameras-and-skimmer-watch)
+
 - [Cora Assistant and voice](#cora-assistant-and-voice)
 - [Lab results and health reports](#lab-results-and-health-reports)
 - [Language, units and signing in](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ A card with this title covers the screen: *Cora Max can't reach your Bluetooth d
 3. If nothing restarts when you tap **Restart now**, restart Cora Max by switching its power off and on.
 
 
+When an EcoTech network goes silent, Cora Assistant can restart this Cora Max's Bluetooth for you, the same as **Restart now**. It tells you that this cuts every Bluetooth link of that Cora Max, and it waits for your yes. A plain "look for it" stays a read.
+
+
 ### Renaming a Cora Max on the phone doesn't change what it shows {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 The name you set on your phone is the account's label for that device. The name Cora Max shows on its own pairing screen can be a different one.
@@ -368,6 +374,22 @@ A removed tank is kept for its history, but it sends no alerts or reminders, and
 
 More in [Managing your tanks](/help/mobile-tanks).
 
+## Cameras and Skimmer Watch {#cameras-and-skimmer-watch}
+
+Setting them up is in [Cameras and Skimmer Watch](/help/mobile-cameras).
+
+### Skimmer Watch shows a message instead of a cup level {#skimmer-watch-messages}
+
+- **Mark the cup first**: Skimmer Watch doesn't know where the cup is yet. Tap **Mark the cup** and drag the box over it.
+- **Not calibrated: empty the cup and tap Cup is empty now**: do exactly that, with the cup empty.
+- **Box moved: calibrate again**: you moved the box, so calibrate again with an empty cup.
+- **Not sure (low confidence)**: the picture wasn't clear enough. Read the **Camera tips** on the Skimmer Watch screen, then wait for the next check or tap **Check now**.
+- **Not sure (N%)**: Cora Max sees a second level almost as likely as the first and may keep showing the earlier level. Tap **Set the level** and drag the line to the liquid surface. See [Teach Cora the level](/help/mobile-cameras#skimmer-watch-teach).
+- **Light too bright behind the cup**: turn off the light behind the cup, or set the camera's night vision to always on.
+- **Cora Max could not get a picture of the camera.**: check the camera is powered and online, and that the Cora Max reading it is on.
+- **The last check failed.**: tap **Check now**. If it keeps failing, check the camera and Cora Max.
+- **No reading yet. Cora Max checks every 15 minutes.**: wait for the first check.
+- **Skimmer Watch needs the free trial or a paid plan.**: Skimmer Watch is part of the free trial and the paid plans.
 
 ## Cora Assistant and voice {#cora-assistant-and-voice}
 

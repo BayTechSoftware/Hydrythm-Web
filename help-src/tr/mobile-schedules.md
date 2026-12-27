@@ -9,7 +9,7 @@ group: Equipment
 
 Bir Jecod pompasına **günlük zamanlama** vermek için bu sayfayı kullanın: her birinin kendi yoğunluğu olan ve her gün tekrarlanan bir dizi periyot. **Cihazlar** sekmesinden pompaya dokunarak açın.
 
-Diğer markaların ışıkları ve pompaları zamanlamalarını kendi sayfalarında tutar: Red Sea'nin ReefDose'u [Ekipmanınızı kontrol etme](/help/mobile-device-control#red-sea) sayfasında.
+Diğer markaların ışıkları ve pompaları zamanlamalarını kendi sayfalarında tutar: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor) ile Red Sea'nin ReefDose'u [Ekipmanınızı kontrol etme](/help/mobile-device-control#red-sea) sayfasında.
 
 ![Cora Mobile'da zamanlamasıyla bir Jecod pompası sayfası](img/mobile-schedules.webp "Besleme Modu ve Manuel Mod, pompanın şu anda ne yaptığı, ardından gün grafiğiyle zamanlaması.")
 
@@ -49,6 +49,8 @@ Zamanlamayı pompaya göndermek için alttaki **Uygula** düğmesine dokunun. Co
 ⋮ menüsünde **Başka bir pompadan kopyala**, **Ters senkron al**, **Diğer pompalara kopyala**, **Yükle…** ve **Farklı kaydet…** bulunur.
 
 
+Bir Hydor Koralia Wi-Fi pompası aynı düzenleyiciyi kullanır; planlar tam saatte ya da buçukta başlar ve her gün tekrar eder. Pompa yalnızca komut alır, bu yüzden sayfası pompanın bildirdiğini değil, Cora'nın en son gönderdiği zamanlamayı gösterir. [Hydor pompaları](/help/mobile-hydor#schedule) sayfasına bakın.
+
 :::warning Uygula zamanlamayı cihaza yazar
 Düzenleyicide ya da **Hızı ayarla** içinde **Uygula**'ya dokunduğunuzda Cora programı ekipmana gönderir ve ekipman onu kendi saatine göre çalıştırır. Cora ona ulaşabilse de ulaşamasa da çalışmaya devam eder.
 :::
@@ -57,8 +59,8 @@ Düzenleyicide ya da **Hızı ayarla** içinde **Uygula**'ya dokunduğunuzda Cor
 
 Aynı şekilde davranması gereken birkaç pompanız varsa bir program hazırlayın ve kopyalayın. Her iki yönde de kopyalayabilirsiniz ve **Uygula**'ya dokunana kadar hiçbir şey gönderilmez.
 
-- **Şuradan kopyala…** (**Zamanlamalar** altında; düzenleyicinin ⋮ menüsünde adı **Başka bir pompadan kopyala**) akvaryumlarınızdan herhangi birindeki başka bir dalga pompasının zamanlamasını alır. Her periyot bu pompanın sahip olduğu en yakın modu alır, hızlar pompanın çalıştırabileceği sınırlarda tutulur ve **Bu pompada ne değişir** her değişikliği listeler. **Düzenleyiciye yükle** kopyayı bu pompanın düzenleyicisine koyar; orada onu ayarlayıp **Uygula**'ya dokunabilirsiniz. Zamanlamasını Cora'nın henüz okumadığı bir pompa, nedeniyle birlikte soluk görünür.
-- **Zamanlamayı şuraya kopyala…** bu pompanın gününü herhangi bir akvaryumunuzdaki diğer pompalara verir; her biri *Akvaryum · Pompa* olarak listelenir. Pompaları işaretleyin ve **İncele**'ye dokunun. Henüz hiçbir şey gönderilmez. **Kopyaları incele** her pompayı durumuyla (**Kaydedilmedi**, **Pompaya kaydedildi** ya da nedeniyle birlikte **Başarısız**) ve kaç değişiklik alacağıyla listeler. **Düzenleyiciyi aç** o pompanın kendi düzenleyicisini kopyalanan günle açar; oradaki **Uygula** günü yalnızca o pompaya gönderir. Bir kaydetme başarısız olursa taslak saklanır, böylece yeniden deneyebilirsiniz. Bazı pompalar kaydedilmemişken çıkarsanız Cora önce sorar: *Kaydedilmemiş kopyalar silinsin mi?*
+- **Şuradan kopyala…** (**Zamanlamalar** altında; düzenleyicinin ⋮ menüsünde adı **Başka bir pompadan kopyala**) akvaryumlarınızdan herhangi birindeki başka bir dalga pompasının zamanlamasını alır: bir Jecod ya da Hydor pompası. Her periyot bu pompanın sahip olduğu en yakın modu alır, hızlar pompanın çalıştırabileceği sınırlarda tutulur ve **Bu pompada ne değişir** her değişikliği listeler. **Düzenleyiciye yükle** kopyayı bu pompanın düzenleyicisine koyar; orada onu ayarlayıp **Uygula**'ya dokunabilirsiniz. Zamanlamasını Cora'nın henüz okumadığı bir pompa, nedeniyle birlikte soluk görünür.
+- **Zamanlamayı şuraya kopyala…** bu pompanın gününü herhangi bir akvaryumunuzdaki diğer pompalara verir (Jecod ya da Hydor); her biri *Akvaryum · Pompa* olarak listelenir. Pompaları işaretleyin ve **İncele**'ye dokunun. Henüz hiçbir şey gönderilmez. **Kopyaları incele** her pompayı durumuyla (**Kaydedilmedi**, **Pompaya kaydedildi** ya da nedeniyle birlikte **Başarısız**) ve kaç değişiklik alacağıyla listeler. **Düzenleyiciyi aç** o pompanın kendi düzenleyicisini kopyalanan günle açar; oradaki **Uygula** günü yalnızca o pompaya gönderir. Bir kaydetme başarısız olursa taslak saklanır, böylece yeniden deneyebilirsiniz. Bazı pompalar kaydedilmemişken çıkarsanız Cora önce sorar: *Kaydedilmemiş kopyalar silinsin mi?*
 
 ## Zamanlamayı saklama ve paylaşma
 

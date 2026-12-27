@@ -9,7 +9,7 @@ group: Equipment
 
 Usa questa pagina per dare a una pompa Jecod una **programmazione giornaliera**: una serie di fasce, ognuna con la sua intensità, che si ripete ogni giorno. Aprila da **Dispositivi** → tocca la pompa.
 
-Le luci e le pompe di altre marche tengono le loro programmazioni nelle loro pagine: ReefDose di Red Sea in [Controllare la tua attrezzatura](/help/mobile-device-control#red-sea).
+Le luci e le pompe di altre marche tengono le loro programmazioni nelle loro pagine: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor), e ReefDose di Red Sea in [Controllare la tua attrezzatura](/help/mobile-device-control#red-sea).
 
 ![La pagina di una pompa Jecod in Cora Mobile con la sua programmazione](img/mobile-schedules.webp "Modalità alimentazione e Modalità manuale, cosa fa la pompa in questo momento, poi la sua programmazione con il grafico della giornata.")
 
@@ -49,6 +49,8 @@ Tocca **Applica** in basso per inviare la programmazione alla pompa. Cora scrive
 Il menu ⋮ ha **Copia da un'altra pompa**, **Anti-sync da**, **Copia su altre pompe**, **Carica…** e **Salva con nome…**.
 
 
+Una pompa Hydor Koralia Wi-Fi usa lo stesso editor, con piani all'ora o alla mezz'ora che si ripetono ogni giorno. La pompa riceve solo comandi, quindi la sua pagina mostra la programmazione che Cora ha inviato per ultima, non quello che la pompa riporta. Vedi [Pompe Hydor](/help/mobile-hydor#schedule).
+
 :::warning Applica scrive la programmazione sul dispositivo
 Quando tocchi **Applica** nell’editor o in **Imposta velocità**, Cora invia la programmazione all’attrezzatura, che la segue con il suo orologio. Continua a funzionare che Cora riesca a raggiungerla oppure no.
 :::
@@ -57,8 +59,8 @@ Quando tocchi **Applica** nell’editor o in **Imposta velocità**, Cora invia l
 
 Se hai più pompe che devono comportarsi allo stesso modo, crea una programmazione e copiala. Puoi copiare in entrambe le direzioni, e non viene inviato nulla finché non tocchi **Applica**.
 
-- **Copia da…** (sotto **Programmazioni**; nel menu ⋮ dell’editor è **Copia da un'altra pompa**) prende la programmazione di un'altra pompa di movimento su una qualsiasi delle tue vasche. Ogni fascia riceve la modalità più vicina che ha questa pompa, le velocità restano entro quelle che può usare, e **Cosa cambia su questa pompa** elenca ogni modifica. **Carica nell’editor** mette la copia nell'editor di questa pompa, dove puoi sistemarla e poi toccare **Applica**. Una pompa di cui Cora non ha ancora letto la programmazione è disattivata, con il motivo.
-- **Copia programmazione su…** dà la giornata di questa pompa ad altre pompe di qualsiasi tua vasca, ognuna elencata come *Vasca · Pompa*. Spunta le pompe e tocca **Rivedi**. Non viene ancora inviato nulla. **Rivedi le copie** elenca ogni pompa con il suo stato, **Non salvato**, **Salvato sulla pompa** o **Non riuscito** con il motivo, e quante modifiche riceve. **Apri editor** apre l'editor di quella pompa sulla giornata copiata, con il suo **Applica**, che la invia solo a quella pompa. Se un salvataggio non riesce, la bozza resta così puoi riprovare. Se esci mentre alcune pompe non sono salvate, Cora chiede prima *Scartare le copie non salvate?*
+- **Copia da…** (sotto **Programmazioni**; nel menu ⋮ dell’editor è **Copia da un'altra pompa**) prende la programmazione di un'altra pompa di movimento su una qualsiasi delle tue vasche: una pompa Jecod o Hydor. Ogni fascia riceve la modalità più vicina che ha questa pompa, le velocità restano entro quelle che può usare, e **Cosa cambia su questa pompa** elenca ogni modifica. **Carica nell’editor** mette la copia nell'editor di questa pompa, dove puoi sistemarla e poi toccare **Applica**. Una pompa di cui Cora non ha ancora letto la programmazione è disattivata, con il motivo.
+- **Copia programmazione su…** dà la giornata di questa pompa ad altre pompe di qualsiasi tua vasca (Jecod o Hydor), ognuna elencata come *Vasca · Pompa*. Spunta le pompe e tocca **Rivedi**. Non viene ancora inviato nulla. **Rivedi le copie** elenca ogni pompa con il suo stato, **Non salvato**, **Salvato sulla pompa** o **Non riuscito** con il motivo, e quante modifiche riceve. **Apri editor** apre l'editor di quella pompa sulla giornata copiata, con il suo **Applica**, che la invia solo a quella pompa. Se un salvataggio non riesce, la bozza resta così puoi riprovare. Se esci mentre alcune pompe non sono salvate, Cora chiede prima *Scartare le copie non salvate?*
 
 ## Conservare e condividere una programmazione
 

@@ -3,7 +3,7 @@ title: Parler à Cora
 description: Utilisez la voix et "Hey Cora" sur Cora Max : ce qu’elle permet, le partage de données avec l’IA, votre quota mensuel et que faire si Cora ne répond pas.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ Pas besoin de tout répéter pour une question de suivi. Après une question sur
 - Éteindre une prise Apex, une pompe Jecod ou une pompe Red Sea pour une durée donnée : *« Éteins la pompe de remontée pendant 20 minutes. »* Elle se rallume toute seule après 1 à 120 minutes.
 - Remplir avec un ReefATO+ pendant 1 à 60 secondes : *« Remplis pendant 20 secondes. »* Cora Max arrête la pompe quand le temps est écoulé.
 - Lancer une automatisation ou une scène par son nom, comme Cora Assistant sur votre téléphone : *« Lance la scène changement d’eau. »*
+- Régler le mode et le débit d’une pompe Hydor, l’éteindre, lancer son programme enregistré ou la mettre en pause pour le nourrissage.
+- Lancer ou arrêter un orage sur une lampe GNC : *« Lance un orage sur la lampe du récif pendant 10 minutes. »* *« Arrête l’orage. »* Cela demande Cora Max 0.28.192 ou plus récent.
+- Commander une lampe ATI Straton X : la lire et, après votre confirmation, lancer ou arrêter **Tamisé**, **Photo** ou **Poissons**, passer à un programme intégré ou régler la luminosité.
+- Mettre l’horloge d’un ATI Straton X à l’heure de ce Cora Max.
 
 ## Ce que Cora ne peut pas faire à la voix sur Cora Max
 
-- Doser avec une tête Neptune DŌS. Utilisez la page de l’appareil sur Cora Max.
+- Doser avec une tête Neptune DŌS, ou doser avec un EcoTech Versa. Utilisez la page de l’appareil sur Cora Max.
+- Commander une EcoTech Radion. Utilisez la page de l’appareil. Les couleurs et les programmes d’une lampe GNC demandent aussi sa page.
+- Modifier le programme d’une pompe Hydor. Utilisez la page de la pompe.
 - Activer ou désactiver une automatisation ou une scène, lire un AquaWiz maintenant, ou dire qu’un bidon DŌS a été rempli. Demandez à Cora Assistant sur votre téléphone.
 - Changer les réglages de Cora Max lui-même, ajouter des appareils ou modifier le tableau de bord.
 

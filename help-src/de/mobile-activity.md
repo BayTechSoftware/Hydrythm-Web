@@ -3,12 +3,19 @@ title: Aktivitätsprotokoll und Zeitleiste
 description: Jede Änderung sehen, die an deine Ausrüstung geschickt wurde, wer oder was sie ausgelöst hat und ob sie geklappt hat, und die Zeitleiste des Beckens rund um ein Datum lesen.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-Das Aktivitätsprotokoll listet Versuche auf, etwas an deiner Ausrüstung zu ändern: Steckdosen schalten, Fütterungszyklen, Dosierungen, Einstellungen von Pumpen und Licht, Zeitpläne, Dosierpläne und alles, was eine Szene oder Automation getan hat. Jede Zeile zeigt, was es ausgelöst hat und was danach passiert ist, auch bei den Anfragen, die nicht geklappt haben. Gibt es einen Wert, einen Kopf oder einen Anschluss, zeigt die Zeile ihn.
+Das Aktivitätsprotokoll listet Versuche auf, etwas an deiner Ausrüstung zu ändern: Steckdosen schalten, Fütterungszyklen, Dosierungen, Einstellungen von Pumpen und Licht, Zeitpläne und alles, was eine Szene oder Automation getan hat. Jede Zeile zeigt, was es ausgelöst hat und was danach passiert ist, auch bei den Anfragen, die nicht geklappt haben. Gibt es einen Wert, einen Kopf oder einen Anschluss, zeigt die Zeile ihn.
+
+Hydor-Befehle erscheinen im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max, als **Strömungspumpe**-Zeilen: zum Beispiel *Ausgeschaltet*, *Sanft 35-45% eingestellt*, *Zeitplan gestartet*, *Gesamten Zeitplan geändert*, *Für Fütterung pausiert (10 Min.)*, *Fütterung beendet*. Jede Zeile sagt auch, was sie ausgelöst hat.
+
+GNC-Leuchten-Aktionen erscheinen ebenfalls im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max: ein Gewitter starten oder beenden (mit seiner Dauer) und manuelle Farben starten oder beenden. Jede Zeile sagt auch, was sie ausgelöst hat, zum Beispiel du, eine Automation oder Cora per Sprache.
+Aktionen der ATI Straton X erscheinen ebenfalls im Aktivitätsprotokoll, unter **ATI**, auf deinem Handy und am Cora Max. Jede Zeile sagt auch, was sie ausgelöst hat.
+Aktionen an Reef-Factory-Geräten erscheinen ebenfalls im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max. Jede Zeile sagt auch, was sie ausgelöst hat.
+Cora-Plug-Befehle erscheinen auch im Aktivitätsprotokoll, auf deinem Handy und auf Cora Max. Ebenso Änderungen, die der Stecker selbst vorgenommen hat: **Am Stecker geschaltet**, **Zeitplan des Steckers**, **Sicherheitsabschaltung**, **Timer abgelaufen** und **Nach einem Stromausfall**.
 
 
 Öffne die **Einstellungen** und tippe auf die Kachel **Aktivitätsprotokoll**, oder öffne das Dashboard und tippe unter **Mehr für dieses Becken → Steuerung** auf **Aktivitätsprotokoll**. Vom Dashboard aus öffnet es sich für dieses Becken. Wähl mit den Chips oben, was angezeigt wird: **Alle**, **Zuhause** oder eines deiner Becken (siehe [Alle, Zuhause und Becken](#scopes)).
@@ -31,6 +38,7 @@ Ganz ohne Becken ist Zuhause die einzige Liste, und die Chips werden nicht angez
 ## Änderungen außerhalb von Cora {#outside-changes}
 
 Manche Ausrüstung lässt sich auch am Gerät selbst oder in der App des Herstellers schalten. Bei Neptune Apex-Steckdosen und Red Sea ReefRun-Pumpen protokolliert Cora auch das, als **Am Gerät geändert**. Eine Apex-Steckdose zählt, wenn sie von Hand auf Ein oder Aus geschaltet wird. Was das Apex-Programm in Auto tut, wird nicht protokolliert.
+Dasselbe gilt für Meross-Steckdosen.
 
 Protokolliert werden nur Ein und Aus, keine Geschwindigkeiten oder Modi. Cora bemerkt die Änderung beim nächsten Ablesen, die Uhrzeit in der Zeile kann also ein paar Minuten später liegen. Auch Jecod-Pumpen werden protokolliert. Sie werden seltener gelesen, alle 30 Minuten, wenn du nichts änderst. Ihre Zeile kann also so viel später kommen. Für ein Schalten, während Cora das Gerät nicht gelesen hat, etwa während das Cora Max aus war, wird nichts protokolliert. Kann Cora nicht sagen, wer geschaltet hat, lässt es die Zeile weg.
 
@@ -88,3 +96,10 @@ Nimm das Aktivitätsprotokoll, wenn du wissen willst *"Was hat etwas getan?"* Ni
 :::note Nutze die Zeitleiste zusammen mit dem Tagebuch
 Die Zeitleiste sammelt, was Cora aufgezeichnet hat. Das Tagebuch enthält, was du getan hast und warum. Lies beide nebeneinander, um Ursache und Wirkung rund um ein Datum zu sehen.
 :::
+
+### Was in [dein Becken] passiert ist {#tank-story}
+
+Diese Karte steht oben in der Zeitleiste. Sie zeigt die letzten 32 Tage: eine Kurve eines Wasserwerts, etwa Alkalinität oder Calcium, und was in dieser Zeit erfasst wurde, etwa Tagebucheinträge, Gerätebefehle, Tiere, Dosierung und Wartung. Zeitliche Nähe beweist noch keine Ursache.
+
+Auf Cora Max öffnest du das **Tagebuch** und tippst oben auf **Was in [dein Becken] passiert ist**.
+

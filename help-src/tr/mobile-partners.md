@@ -3,7 +3,7 @@ title: Bağlı iş ortakları
 description: Bir bakım şirketinin tek kullanımlık kodla bir akvaryumu görmesine izin verin, neleri göreceğini ve servis kaydı ekleyip ekleyemeyeceğini seçin, bağlantıyı kesin.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

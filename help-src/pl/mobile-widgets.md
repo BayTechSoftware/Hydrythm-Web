@@ -24,16 +24,22 @@ Widżety dodajesz i układasz w [edytorze panelu](/help/mobile-dashboard-editing
 | **Połączony** | Kilka odczytów w jednym kafelku |
 | **Dozowanie** | Twoje głowice dozujące w jednym kafelku |
 | **Gniazdo** | Przełącznik z trzema pozycjami: Auto, Wył., Wł. |
+| **Meross** | Jedno gniazdko Meross: włączone lub wyłączone i jego najbliższy harmonogram |
 | **ReefBeat** | Jedno urządzenie Red Sea z jego własnym podsumowaniem |
 | **Moduł Apex** | Jeden zamontowany moduł Apex, na przykład Trident albo DŌS |
 | **Jecod** | Jedną pompę Jecod z trybem i intensywnością |
+| **Hydor** | Jedna pompa Hydor Koralia z tym, co Cora ustawiła ostatnio |
+| **Radion** | Jedną lampę EcoTech Radion, połączoną sieć Radion, lampę GNC albo lampę ATI Straton X |
+| **Versa** | Jeden dozownik EcoTech Versa z jego głowicami |
+| **Kamera** | Podgląd na żywo z jednej z Twoich kamer, do trzech kolumn szerokości i dwóch rzędów wysokości |
 
 Kafelki wymienione po **Gniazdo** to kafelki **urządzeń**. Każdy należy do konkretnego sprzętu, a nie do parametru, i pokazuje to, co zgłasza dane urządzenie. Cora Max ma też kafelek **Scena**, który dodajesz na Cora Max. Zobacz [Edytowanie panelu Cora Max](/help/max-dashboard-editing).
 
+Te kafelki widzisz dopiero wtedy, gdy masz to urządzenie. Kafelki Radion, Versa, Hydor, GNC i ATI dodajesz w edytorze panelu z **Oświetlenie**, **Pompa cyrkulacyjna**, **Pompa**, **Odpieniacz** albo **Dozownik**. Gniazdko Meross dodajesz przez **Gniazdo**.
 
 ## Rozmiar {#sizing}
 
-**Szerokość** i **Wysokość** mogą mieć wartość **1×** albo **2×**, więc widżet ma jedną albo dwie komórki szerokości i jedną albo dwie wysokości. Kafelki **Połączony** i **Dozowanie** mogą być tak szerokie jak panel. Wykresy i kafelki **Połączony** mają co najmniej dwie komórki szerokości.
+**Szerokość** i **Wysokość** mogą mieć wartość **1×** albo **2×**, więc widżet ma jedną albo dwie komórki szerokości i jedną albo dwie wysokości. Kafelki **Połączony** i **Dozowanie** mogą być tak szerokie jak panel. Kamera może mieć do **3×** szerokości. Wykresy i kafelki **Połączony** mają co najmniej dwie komórki szerokości.
 
 ## Co pokazuje widżet parametru {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ To, które urządzenia mogą mieć kafelek, zależy od tego, co podłączono. Zo
 
 ## Kafelki dozowników {#doser-tiles}
 
-Kafelek dozownika (Apex DŌS albo ReefDose) pokazuje jeden wiersz na głowicę. Nazwa głowicy nigdy nie jest zmniejszana poniżej czytelnego rozmiaru. Na wysokim kafelku wiersz zajmuje dwie linie, z nazwą w pierwszej i tym, co zostało, w drugiej, na przykład *40d* i *2.8 L*. Na niskim kafelku linia ze szczegółami jest pomijana, a nazwa pozostaje czytelna.
+Kafelek dozownika (Apex DŌS, EcoTech Versa albo ReefDose) pokazuje jeden wiersz na głowicę. Nazwa głowicy nigdy nie jest zmniejszana poniżej czytelnego rozmiaru. Na wysokim kafelku wiersz zajmuje dwie linie, z nazwą w pierwszej i tym, co zostało, w drugiej, na przykład *40d* i *2.8 L*. Na niskim kafelku linia ze szczegółami jest pomijana, a nazwa pozostaje czytelna.
 
 To, co jest pierwsze, ustawiasz w **Pokaż pozostałe jako**: **Dni** albo **Mililitry (mL)**. Głowica ReefDose bez własnej nazwy jest pokazana jako nazwa urządzenia, a po niej „head” i jej numer. Kafelek dozownika Jecod jest tylko do odczytu i pokazuje plan dzienny, bo Jecod nie zgłasza, ile zostało w butelce.
 
+Baza Versa z więcej niż jedną głowicą, na przykład VX-4, może być jednym kafelkiem, tak jak ReefDose. W edytorze, w sekcji **Dozownik**, wybierz pozycję z nazwą bazy i liczbą jej głowic, na przykład *Baza Versa (4 głowice)*. Kafelek pokazuje nazwę bazy i jeden wiersz na głowicę: ile zostało i ile głowica zadozowała dziś względem swojego celu, na przykład *5 / 12 mL*. Celem jest dzienny harmonogram samej głowicy. Plakietka obok nazwy liczy głowice, którym warto się przyjrzeć. Dotknij głowicy, aby otworzyć jej stronę.

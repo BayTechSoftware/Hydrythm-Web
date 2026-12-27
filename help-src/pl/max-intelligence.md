@@ -3,7 +3,7 @@ title: Reef Buddy i raporty
 description: Poranne podsumowanie Reef Buddy na Cora Max, ocenianie spostrzeżeń, zapisywanie konserwacji sond, wyniki ICP, raporty zdrowia i wykresy historii.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Dla alkaliczności, wapnia i magnezu przycisk **Kalkulator dawki** na górze lic
 
 Aktywna ścieżka wyświetla się jako wąski baner na górze panelu akwarium. Dotknij go, żeby zobaczyć kroki i postęp.
 
-Przy nowym akwarium, które się cykluje, możesz tu zapisywać odczyty. **Zapisz test** na ekranie cyklowania zapisuje amoniak, azotyny i azotany bez sięgania po telefon.
+Przy nowym akwarium, które się cykluje, możesz tu zapisywać odczyty. **Zapisz test** na ekranie cyklowania zapisuje amoniak, azotyny i azotany bez sięgania po telefon. Ekran daje tę samą odpowiedź co telefon: czy akwarium jest gotowe na pierwsze zwierzęta. Na pytanie o suchą lub żywą skałę odpowiadasz w telefonie i tam też oznaczasz akwarium jako zacyklowane.
 
 Ścieżkę **problemu** możesz przy ścianie tylko przeglądać. Rozpoczęcie jej, zakończenie kroku, zapisanie wyniku oraz rozwiązanie albo zamknięcie odbywają się w telefonie. Więcej w [Ścieżkach z przewodnikiem](/help/mobile-journeys).

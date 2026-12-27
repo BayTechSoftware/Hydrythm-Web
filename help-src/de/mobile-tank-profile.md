@@ -55,7 +55,7 @@ Im Profil stehen die Abschnitte so. Tippe auf einen, um ihn zu öffnen. Das Info
 | **Wasserwert-Quellen** | Aus welcher Quelle jeder Wasserwert gelesen wird |
 | **Schädlinge & Behandlung** | Schädlinge, mit denen du zu tun hattest, ihr Stand und was du versucht hast |
 
-Unter **Wassermanagement** kannst du auch die **Sandtiefe** eintragen und die Fragen **Hat das Becken eine Abdeckung oder ein Netz?** und **Sind die Ansaugöffnungen von Pumpen und Überlauf abgedeckt?** beantworten. Bei einem Becken ohne Bodengrund wird die Sandtiefe nicht abgefragt. **Wie grob ist der Sand?** ist eine eigene, freiwillige Angabe: **Durchgehend fein**, **Fein mit gröberen Stücken** oder **Nur grob**. Einige Tiere brauchen feinen Sand oder eine Mischung. Ohne Bodengrund und bei Korallenbruch wird nicht gefragt.
+Unter **Wassermanagement** kannst du auch die **Sandtiefe** eintragen und die Fragen **Hat das Becken eine Abdeckung oder ein Netz?** und **Sind die Ansaugöffnungen von Pumpen und Überlauf abgedeckt?** beantworten. Die Library nutzt das, wenn sie [ein Tier prüft](/help/mobile-library#for-my-tank), das Sand, eine Abdeckung oder geschützte Ansaugöffnungen braucht. Bei einem Becken ohne Bodengrund wird die Sandtiefe nicht abgefragt. **Wie grob ist der Sand?** ist eine eigene, freiwillige Angabe: **Durchgehend fein**, **Fein mit gröberen Stücken** oder **Nur grob**. Einige Tiere brauchen feinen Sand oder eine Mischung. Ohne Bodengrund und bei Korallenbruch wird nicht gefragt.
 
 Fügst du unter **Temperaturregelung**, **Strömung & Filterung** oder **Beleuchtung** einen Heizer, eine Pumpe, eine Leuchte oder einen Abschäumer hinzu, schlägt Cora beim Tippen Marken und Modelle vor. Steht deins nicht in der Liste, tipp es trotzdem ein. Cora behält, was du eingibst.
 

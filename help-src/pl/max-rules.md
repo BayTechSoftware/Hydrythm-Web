@@ -3,7 +3,7 @@ title: Automatyzacje na Cora Max
 description: Twórz, włączaj, edytuj i usuwaj automatyzacje na Cora Max w Ustawienia, Automatyzacje: wyzwalacze, warunki, gałęzie, kroki, godziny i Historia uruchomień.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Dotknij **Dodaj wyzwalacz**. Wybierz **Typ**, wypełnij jego pola i dotknij **Do
 | **Gdy zaczyna się karmienie** | Na akwarium zaczyna się karmienie. Wybierz **Karmienie z**: **Dowolne karmienie**, **Cykl karmienia Neptune Apex**, **Karmienie pompy Jecod** albo **Karmienie uruchomione przez Cora** (z Cora Mobile, automatyzacji albo Cora Assistant). Użyj tego, żeby przy każdym karmieniu wyłączyć pompę albo odpieniacz |
 
 **Gdy gniazdo się włączy lub wyłączy** działa, gdy Cora zobaczy zmianę gniazda, więc może nastąpić chwilę po przełączeniu. Przejście gniazda między trybem automatycznym a ręcznym bez przełączenia się nie liczy. Automatyzacja, która przełącza to samo gniazdo, które obserwuje, czeka co najmniej 2 minuty, zanim może zadziałać ponownie. Gdy nie ma czego wybrać, pojawia się *Brak gniazda do obserwowania.*
+Działa też z gniazdkami Meross. Gniazda Apex są dostępne dla wszystkich.
 
 :::tip Dowiedz się, gdy urządzenie Cora zniknie
 Automatyzacja z **Gdy urządzenie Cora przejdzie w tryb offline lub online** i krokiem **Wyślij mi powiadomienie** powie Ci, gdy Cora Max, który odczytuje Twój sprzęt, straci zasilanie albo Wi-Fi. Dla sprzętu innej marki (Neptune Apex, Red Sea i tak dalej) wybierz **Gdy pojawi się alert**, a potem **Urządzenie przestaje raportować**.
@@ -79,6 +80,7 @@ Przy **Gdy pojawi się alert** lista **Alert** oferuje:
 | **Konkretny problem z urządzeniem** | Jeden problem wybrany z następnej listy |
 | **Alert dotyczący jednego odczytu** | Alert dotyczący jednego wybranego odczytu |
 
+Monitor odpieniacza dodaje dwa kolejne wybory: **Kubek odpieniacza pełny** i **Wydajność odpieniacza się zmieniła**. Przy **Urządzenie przestaje raportować** widzisz też EcoTech (sieć, lampa, dozownik), kamery, Inkbird, Hydor, GNC i ATI.
 
 Problemy z urządzeniami, które możesz wybrać:
 
@@ -87,6 +89,10 @@ Problemy z urządzeniami, które możesz wybrać:
 - Usterka pompy cyrkulacyjnej Jecod
 - **Usterka pompy AquaWiz**, **Poziom wody AquaWiz**, **Sonda pH AquaWiz uszkodzona** i **Sonda pH AquaWiz bliska końca żywotności**
 - **Usterka ReefATO+**, **Usterka ReefMat**, **Usterka ReefDose** i **Usterka ReefRun**
+- **Usterka urządzenia EcoTech**, **Lampa EcoTech za gorąca** i **Zegar EcoTech się rozjechał**
+- **Lampa GNC za gorąca**
+- **ATI Straton zbyt gorący** i **Zegar ATI Straton jest niedokładny**
+- **Versa nadal wstrzymana po karmieniu**
 
 ## Warunki {#conditions}
 
@@ -98,12 +104,14 @@ Warunki decydują, czy kroki bloku się wykonają. Pod **Jeśli** (albo **W prze
 | **Odczyt w zakresie lub poza nim** | **Odczyt** względem **Min** i **Maks**. Włącz **W zakresie** dla „pomiędzy”, wyłącz dla „poza”. Min musi być mniejsze niż Maks |
 | **Alert aktywny lub zakończony** | Czy **Alert** jest teraz aktywny (**Jest aktywny**), czy nie |
 | **Gniazdo Apex włączone lub wyłączone** | **Gniazdo** Apex, **Jest włączone** albo wyłączone |
+| **Gniazdo Meross jest włączone lub wyłączone** | To gniazdo, włączone albo wyłączone |
 | **Urządzenie Cora online lub offline** | **Urządzenie**, **Jest online** albo offline |
 | **Urządzenie pracuje, uzupełnia, jest w trybie karmienia, wstrzymane lub w trybie** | Wybierz **Urządzenie i stan**, a potem czy jest w tym stanie, czy nie. Stany to **Pracuje**, **Uzupełnia**, **Tryb karmienia włączony** i **Wstrzymana**, każdy z przeciwieństwem. Urządzenie, które niedawno się nie zgłosiło, liczy się jako nieznane i warunek nie jest wtedy spełniony. Jeśli żadne urządzenie w akwarium nie zgłasza, co robi, lista mówi *Żadne urządzenie w tym akwarium nie zgłasza jeszcze, co robi.* |
 | **Pora dnia** | Okno, **Od** i **Do**. Obie godziny muszą się różnić |
 
 Gdy blok ma więcej niż jeden warunek, wybierz, jak się łączą: **Wszystkie** albo **Którykolwiek**.
 
+Warunek stanu urządzenia obejmuje też kontroler ATI Straton w trybie czasowym (**W trybie czasowym**, albo **W trybie Dim**, **W trybie Photo** i tak dalej).
 
 ## Jeśli, W przeciwnym razie, jeśli i Zawsze {#branches}
 

@@ -3,7 +3,7 @@ title: Interroger Cora
 description: Utilisez Cora Assistant à l’écrit ou à la voix, ce qu’il voit, ce qu’il peut faire pour vous, l’interrupteur de partage de données et la mémoire.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ La commande de l’équipement ne fonctionne loin de chez vous que si un Cora Ma
 
 Quand Cora éteint quelque chose pour une durée donnée, cela se rallume tout seul après les minutes indiquées, de 1 à 120. Un remplissage minuté dure de 1 à 60 secondes, et Cora Max arrête la pompe quand le temps est écoulé. Cora lit un AquaWiz au plus une fois toutes les 15 minutes. Un dosage que vous demandez compte dans la limite quotidienne de cette tête.
 
+:::note Équipement
+Cora peut allumer ou éteindre la lumière lunaire d’un Radion, dire à un Versa que son bidon a été rempli ou régler la taille du bidon, et mettre l’horloge d’un ATI Straton X à l’heure du Cora Max. Elle peut redémarrer le Bluetooth d’un Cora Max quand un réseau EcoTech devient muet. Elle explique que cela coupe toutes les liaisons Bluetooth de ce Cora Max, et attend votre accord.
+
+Cora peut aussi commander les lampes EcoTech Radion, les doseurs Versa et les pompes Hydor Koralia Wi-Fi (mode, débit, arrêt, programme enregistré et pause nourrissage). Sur une lampe GNC, elle peut lancer un orage de 1 à 60 minutes ou l’arrêter (*« Lance un orage sur la lampe du récif pendant 10 minutes »*) ; les couleurs et les programmes restent dans l’application. Sur une lampe ATI Straton X, elle peut lire la lampe et, après votre confirmation, lancer ou arrêter un mode, passer à un programme intégré ou régler la luminosité.
+:::
 
 :::warning Cora conseille. Vous décidez
 Vérifiez tout ce qui est important avec vos propres tests. Traitez les gros changements comme vous traiteriez le conseil de n’importe qui, et vérifiez qu’ils tiennent debout avant d’agir. La ligne sous la zone de saisie dit la même chose.
 :::
+
+## Questions sur le récif et Cora Knowledge {#knowledge-answers}
+
+Quand vous posez une question sur le récif, Cora Assistant cherche dans Cora Knowledge avant de répondre : guides, matériel, paramètres de l’eau, problèmes, vocabulaire du récif et fiches d’animaux. Si Cora Knowledge n’a pas de page sur le sujet, Cora le dit. Les mêmes pages sont dans l’[onglet Knowledge](/help/mobile-library).
 
 ## Réponses tirées de l’aide {#help-answers}
 

@@ -80,7 +80,7 @@ Ekranın ne kadar hareket edeceği bir ayardır. **Ayarlar → Bu ekran → Ekra
 
 ![Pano üzerinde açık akvaryum menüsü: Parametreleri kaydet, Günlük, Reef Buddy ve akvaryumun diğer ekranları](img/max-menu.webp "Üst çubuktaki akvaryum adından açılan akvaryum menüsü.")
 
-Ekrandaki akvaryumun menüsünü açmak için akvaryum adına dokunun. Menüde dört grup vardır: **Bakım**, **Kayıtlar**, **Raporlar** ve **Akvaryum ayarları**.
+Ekrandaki akvaryumun menüsünü açmak için akvaryum adına dokunun. Menüde dört grup vardır: **Bakım**, **Kayıtlar**, **Raporlar** ve **Akvaryum ayarları**. Kamera varsa **Akvaryum ayarları** altında **Kamera uyarıları** da bulunur.
 
 | Öğe | Ne açılır |
 |---|---|

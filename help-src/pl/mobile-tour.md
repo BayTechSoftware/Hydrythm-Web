@@ -42,6 +42,7 @@ Więcej w [Pytaniach do Cory](/help/mobile-assistant).
 
 Materiały, z których korzystasz, prowadząc akwarium. **Biblioteka suplementów** przechowuje stężenia tego, co dozujesz, a korzystają z nich zarówno kalkulator dawek, jak i Asystent. Więcej w [Dozowaniu](/help/mobile-dosing).
 
+W tej zakładce są też **Biblioteka ryb**, **Biblioteka koralowców** i **Biblioteka bezkręgowców**, z [kartami, wyszukiwaniem i Twoimi zdjęciami](/help/mobile-library). Możesz tam też [sprawdzić zwierzę przed zakupem](/help/mobile-stocking).
 
 ## Inteligencja {#intelligence}
 

@@ -3,7 +3,7 @@ title: Automationen und Szenen
 description: Cora von selbst handeln lassen, wenn ein Messwert, eine Warnung, eine Fütterung, eine Uhrzeit oder ein Gerät offline geht, und Aktionen zu Ein-Tipp-Szenen bündeln.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Füg unter **Wenn: ein beliebiger Auslöser** einen oder mehrere Auslöser hinzu
 | **Wenn eine Fütterung startet** | Am Becken eine Fütterung beginnt. Wähl **Fütterung von**: **Jede Fütterung**, **Neptune Apex Fütterungszyklus**, **Jecod Pumpen-Fütterung** oder **Eine von Cora gestartete Fütterung** (aus Cora Mobile, einer Automation oder Cora Assistant). Damit schaltest du bei jeder Fütterung eine Pumpe oder einen Abschäumer aus |
 
 **Wenn eine Steckdose ein- oder ausschaltet** läuft, wenn Cora die Änderung an der Steckdose sieht, es kann also etwas nach dem Schalten kommen. Wechselt eine Steckdose zwischen Auto und manuell, ohne zu schalten, zählt das nicht. Eine Regel, die dieselbe Steckdose schaltet, die sie beobachtet, wartet mindestens 2 Minuten, bevor sie erneut laufen kann. Gibt es nichts zu wählen, steht dort *Noch keine Steckdose an deinen Becken gefunden.*
+Das funktioniert auch für Meross-Steckdosen. Apex-Steckdosen sind für alle offen.
 
 Bei **Wenn eine Warnung ausgelöst wird** bietet **Warnungstyp** an:
 
@@ -51,6 +52,7 @@ Bei **Wenn eine Warnung ausgelöst wird** bietet **Warnungstyp** an:
 - **Ein Gerät meldet sich nicht mehr**: Ein Gerät ist verstummt. Wähl die Geräteart, zum Beispiel Neptune Apex, Red Sea oder AquaWiz. Es nutzt dieselbe Warnung *meldet sich nicht mehr* wie unter [Warnungen](/help/mobile-alerts#stopped-reporting), die Wartezeit davor ist also deine eigene Warnungseinstellung
 - **Irgendein Geräteproblem**, oder **Ein bestimmtes Geräteproblem** und dann das, das du willst, aus der Liste unten
 - **Ein Alarm zu einem Messwert**, für einen einzelnen Messwert, den du wählst
+- **Abschäumerbecher voll** und **Abschäumatmenge geändert** (Skimmer Watch). Bei **Ein Gerät meldet sich nicht mehr** siehst du außerdem EcoTech (Netzwerk, Lampe, Dosierer), Kamera, Inkbird, Hydor, GNC und ATI.
 
 Diese Geräteprobleme kannst du wählen:
 
@@ -59,6 +61,10 @@ Diese Geräteprobleme kannst du wählen:
 - Eine Störung einer Jecod Strömungspumpe
 - **AquaWiz-Pumpenstörung**, **AquaWiz-Wasserstand**, **AquaWiz-pH-Sonde ausgefallen** und **AquaWiz-pH-Sonde bald verbraucht**
 - **ReefATO+-Störung**, **ReefMat-Störung**, **ReefDose-Störung** und **ReefRun-Störung**
+- **EcoTech-Gerätestörung**, **EcoTech-Leuchte zu heiß** und **EcoTech-Uhr geht falsch**
+- **GNC-Leuchte zu heiß**
+- **ATI Straton zu heiß** und **Uhr der ATI Straton geht falsch**
+- **Versa nach einer Fütterung noch pausiert**
 
 :::tip Erfahre es, wenn dein Cora Max wegfällt
 Eine Regel mit **Wenn ein Gerät offline geht** und **Mir eine Benachrichtigung senden** sagt dir, wenn das Cora Max, das deine Ausrüstung abfragt, Strom oder WLAN verliert. Für Ausrüstung einer anderen Marke nimm **Wenn eine Warnung ausgelöst wird** und dann **Ein Gerät meldet sich nicht mehr**.
@@ -76,10 +82,15 @@ Die Arten sind:
 - **Wasserwert innerhalb / außerhalb eines Bereichs**
 - **Warnung aktiv**
 - **Steckdose ist ein / aus**, für eine Apex-Steckdose
+- **Eine Meross-Steckdose ist an oder aus**
 - **Gerät ist online / offline**: wähl die **Geräteart**, **Cora-Gerät** oder **Eine andere Marke an einem Becken**, dann das Gerät
 - **Gerät läuft, füllt nach, füttert, ist pausiert oder in einem Modus**: wähl **Gerät und Zustand**, dann ob es in diesem Zustand ist oder nicht. Die Zustände sind **Läuft**, **Füllt nach**, **Fütterungsmodus an** und **Pausiert**, jeweils mit dem Gegenteil. Ein Gerät, das sich zuletzt nicht gemeldet hat, gilt als unbekannt, und die Bedingung ist dann nicht erfüllt. Meldet kein Gerät am Becken, was es gerade tut, steht in der Liste *Kein Gerät in diesem Becken meldet bisher, was es gerade tut.*
 - **Tageszeit**, ein Zeitfenster wie 22:00 bis 06:00
 - **Wie ein früherer Schritt verlaufen ist**, das prüft, ob ein früherer Schritt **OK** war oder **Übersprungen** wurde. Nutze es für "versuch das, und wenn es nicht geklappt hat, mach stattdessen jenes"
+- **Licht am Anwesenheitssensor**: **Dunkel** oder **Hell**. Der Sensor aktualisiert sein Licht nur, solange er jemanden sieht, bis er eines hat, ist die Bedingung also nicht erfüllt
+- **Jemand am Anwesenheitssensor**: **Gerade jetzt**, der Sensor erkennt jemanden oder erkennt niemanden
+- **Gerät ist ein / aus**, für ein IR-Gerät, mit einem **Modus**. Cora prüft den letzten Befehl, den sie gesendet hat, nicht das Gerät selbst
+- Die Liste der Gerätezustände enthält auch einen ATI-Straton-Controller in einem zeitlichen Modus (**In einem zeitlichen Modus**, oder **Im Modus Dimmen**, **Im Modus Foto** und so weiter)
 
 Bei mehreren Bedingungen stellst du **Übereinstimmung** auf **Alle (UND)** oder **Beliebig (ODER)**.
 
@@ -113,6 +124,9 @@ Eine Aktion, die Ausrüstung braucht, erscheint, wenn eines deiner Becken sie ha
 | **Eine Jecod-Pumpe oder Strömungspumpe steuern** | Strömung, Wellenmodus oder Leistung einer Jecod-Pumpe einstellen oder **Für Fütterung pausieren**. Das Cora Max am Becken stellt die Pumpe zurück, wenn die Fütterung endet. Eine Pumpe, die nur über Bluetooth spricht, lässt sich nicht nutzen: *Nur Bluetooth: Cora erreicht sie aus Automationen nicht* |
 | **AquaWiz jetzt auslesen** | Den AquaWiz KH Controller um einen frischen Messwert bitten. Höchstens einmal alle 15 Minuten pro AquaWiz. Läuft eine Regel früher, wird das Auslesen übersprungen |
 | **Cora Assistant starten** | Eine Sprachsitzung auf jedem Cora Max an diesem Becken oder auf einem davon starten. Das gibt es nur an einem Becken mit einem Cora Max. Das Cora Max startet sie nur, wenn die Anfrage jünger als 2 Minuten ist |
+| **Eine Meross-Steckdose steuern** | Eine Steckdose einer Meross-Leiste auf **Ein** oder **Aus** schalten. Es gibt keinen Automatikmodus |
+| **Eine Hydor-Strömungspumpe steuern** | Modus und Strömung einer Hydor-Pumpe einstellen, sie ausschalten, ihr gespeichertes Programm starten oder sie für die Fütterung pausieren. Siehe [Hydor](/help/mobile-hydor#automations) |
+| **Ein EcoTech-, GNC- oder ATI-Gerät steuern** | Intensität oder Szene einer Radion einstellen oder **Mondlicht an oder aus**. Aus einem Versa dosieren, ihn als **Behälter aufgefüllt** markieren (setzt die Restmenge auf den vollen Behälter und dosiert nichts, nutze es also an dem Tag, an dem du auffüllst) oder die **Behältergröße festlegen**. Jedes davon zum Zeitplan zurückgeben. Bei einer GNC-Leuchte: **Gewitter starten** (1 bis 60 Minuten) oder **Gewitter beenden**. Bei einer ATI-Straton-X-Leuchte wählst du die Leuchte im Schritt: zu einem eingebauten oder gespeicherten Zeitplan wechseln, **Dimmen**, **Foto** oder **Fisch** für 1 bis 60 Minuten starten oder beenden, die Helligkeit als % des Zeitplans einstellen oder **Uhr stellen**. Siehe [ATI-Straton-X-Leuchten](/help/mobile-straton#automations-voice-activity) |
 | **Mir eine Benachrichtigung senden** | Dir eine Push-Nachricht mit deinem eigenen **Titel** und deiner eigenen **Nachricht** schicken |
 | **Vor dem nächsten Schritt warten** | Eine Pause einlegen, bevor es weitergeht |
 | **Eine Szene starten** | Eine Szene aus dieser Regel heraus starten |
@@ -164,7 +178,7 @@ Nachdem eine Szene gelaufen ist, siehst du Schritt für Schritt, was passiert is
 4. Leg eine zweite Szene an, die alles wieder zurückstellt, und wähl für sie **Fütterung beenden**.
 5. Tippe auf dem Dashboard auf **Füttern**, dann auf deine Startszene. Tippe auf deine Stoppszene, wenn du fertig bist.
 
-Eine Szene kann eine ReefRun-Pause (Pumpe aus und ein) und einen Apex-Fütterungszyklus starten und beenden. Eine Jecod-Fütterung endet nach der eingestellten Zeit von selbst.
+Eine Szene kann eine ReefRun-Pause (Pumpe aus und ein) und einen Apex-Fütterungszyklus starten und beenden. Das geht auch für EcoTech und Hydor. Eine Jecod-Fütterung endet nach der eingestellten Zeit von selbst.
 
 :::warning Schalte Rückförderpumpe und Heizer wieder ein
 Schaltet **Fütterung starten** die Rückförderpumpe oder den Heizer aus, muss **Fütterung beenden** sie wieder einschalten. Eine Apex-Steckdose stellst du zurück auf **Auto**. Stell außerdem **Laufzeit** bei der Szene **Fütterung starten** ein: Ist sie um, stellt Cora Steckdosen von selbst zurück. Andere Ausrüstung bleibt so, wie die Szene sie hinterlassen hat, deshalb muss **Fütterung beenden** sie trotzdem neu starten.

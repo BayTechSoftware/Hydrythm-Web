@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Twoje codzienne podsumowanie Reef Buddy: co obejmuje, kiedy przychodzi, jak czytać oceny i dlaczego podsumowanie może nie przyjść.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Dalej jest podsumowanie, krótki akapit, który wyjaśnia nagłówek na podstawi
 Dalej jest **Dziś w skrócie**, a pod spodem każde ustalenie jako jedna karta: spostrzeżenie, odczyt, który się zmienił, albo codzienna obserwacja. Każda karta mówi, co zobaczyła Cora, pokazuje liczby i mały wykres. Ustalenie, które się powtarza, pokazuje *Nadal: ..., od 12 paź*. Chip obok nagłówka **Dzisiejsze ustalenia** pokazuje typ akwarium i kompletność jego profilu. Oba wpływają na to, co Cora może wywnioskować.
 
 
+Jeśli używasz Monitora odpieniacza, podsumowanie patrzy też na wydajność odpieniacza obok azotanów, fosforanów i karmienia: Twoje kubki na dobę z ostatnich 7 dni na tle zwykłych. **Dzień w skrócie** pokazuje ją jako linię w rodzaju *Wydajność odpieniacza: 2,4 kubków/dzień (średnia z 7 dni).*
+
+
 Cora filtruje spostrzeżenia, zanim do Ciebie trafią. Spostrzeżenie musi się utrzymać przez kilka odczytów. Jeden nie wystarczy. Musi też mówić coś, czego nie pokazałby już sam wykres.
 
 Dotknij linijki na panelu albo codziennego powiadomienia, aby otworzyć stronę Reef Buddy tego akwarium.
@@ -52,8 +55,7 @@ Odczyty z sond i kontrolerów nie wywołują tej propozycji, bo napływają prze
 
 Pod spostrzeżeniem dotknij **Dlaczego to widzę?** Arkusz **Dlaczego to widzisz** wymienia **Użyte odczyty**, **Wartość docelową do porównania** (Twoją własną albo zakres odniesienia), wszystko **Z Twojego dziennika**, co wzięto pod uwagę, i okres w dniach, który przeanalizowano. Jeśli rozumowanie nie pasuje do Twojego akwarium, odpowiedz na spostrzeżenie tak, jak opisuje [Ocena spostrzeżenia](#correcting-an-insight).
 
-Podsumowania korzystają też z czegoś więcej niż odczyty parametrów. Mogą użyć harmonogramów Twoich lamp, prędkości rolki ReefMat, ręcznie zapisanej alkaliczności obok tej z urządzenia oraz sum z Twoich głowic DŌS.
-
+Podsumowania korzystają też z czegoś więcej niż odczyty parametrów. Mogą użyć harmonogramów Twoich lamp, prędkości rolki ReefMat, ręcznie zapisanej alkaliczności obok tej z urządzenia, temperatury i wilgotności w pomieszczeniu, jeśli masz monitor powietrza w pomieszczeniu Inkbird, oraz sum z Twoich głowic DŌS.
 
 ## Kiedy przychodzi {#when-it-arrives}
 

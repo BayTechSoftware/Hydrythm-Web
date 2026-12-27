@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -211,14 +224,17 @@
 <ul><li>jego pompa dozująca zgłasza usterkę;</li><li>jego sonda pH uległa awarii lub kończy się jej żywotność.</li></ul>
 <p>Gdy kończy się suplement alkaliczności, alert używa poziomu ostrzegawczego ustawionego na kontrolerze. Nadal możesz go zmienić na stronie <strong>Progi alertów</strong>. Poziom w pojemniku z wodą, który jest niski lub wysoki dłużej niż godzinę, też wywołuje alert, ale wymaga to odczytu co godzinę z Cora Max (zobacz <a href="/pl/help/max-device-control#aquawiz-hourly">Sterowanie sprzętem z Cora Max</a>): odczyt z chmury AquaWiz co 12 godzin go nie niesie.</p>
 <p>Jeśli Cora Max nie może potwierdzić, że głowica DŌS zatrzymała się po ręcznej dawce, dostajesz raz krytyczne powiadomienie, <em>„[Głowica]: może nadal dozować”</em>. Czerwony baner na stronie tej głowicy, w telefonie i na Cora Max, każe Ci otworzyć Apex Fusion i przestawić głowicę z powrotem na Auto, a Cora próbuje ją dalej zatrzymać. Gdy sprawdzisz głowicę w Apex Fusion, dotknij w banerze <strong>Głowicę sprawdzono w Fusion</strong> i potwierdź. W telefonie prośba idzie przez Cora Max akwarium, a telefon pokazuje <em>„Poproszono Cora Max o usunięcie ostrzeżenia. Zniknie tutaj, gdy Cora Max to zrobi.”</em></p>
+<p>Lampa EcoTech™ Radion może wywołać alert tego samego rodzaju: usterkę (ciepło, wentylator lub LED), zegar przestawiony o ponad 5 minut albo gorącą diodę LED. Wybierz, które, w <strong>Alerty</strong> w <strong>Ustawienia Radion</strong> (zobacz <a href="/pl/help/mobile-ecotech#radion">EcoTech</a>). Alerty o uzupełnieniu dozownika Versa są w <a href="/pl/help/mobile-consumables">Materiały eksploatacyjne</a>.</p>
 <h2 id="not-listening">Urządzenie odpowiadające przestaje nasłuchiwać</h2>
 <p>Jeden Cora Max w Twoim domu, <strong>Urządzenie odpowiadające</strong>, nasłuchuje „Hey Cora”. Jeśli jest online, ale od ponad 15 minut nie nasłuchuje, dostajesz <em>„[Nazwa]: nie nasłuchuje „Hey Cora””</em>. Uruchom ten Cora Max ponownie albo wybierz inny w <strong>Ustawienia → Cora Assistant</strong>. Gdy wróci do nasłuchiwania, dostajesz <em>„[Nazwa]: znów nasłuchuje”</em>. Nie dostajesz tego alertu, gdy przełącznik <strong>Słowo aktywujące</strong> jest wyłączony. Należy do <strong>Awarie sprzętu</strong> w <strong>Ustawienia → Powiadomienia</strong>. Cora Max offline ma osobny alert.</p>
 <h2 id="stopped-reporting">Urządzenie przestało raportować</h2>
 <p>Gdy podłączone urządzenie ucichnie, Cora wysyła <em>„[Urządzenie]: przestał raportować”</em>. Nie oznacza to, że urządzenie jest zepsute, tylko że Cora od jakiegoś czasu nic od niego nie dostała. Gdy wróci, dostaniesz drugie powiadomienie, <em>„[Urządzenie]: znów raportuje”</em>.</p>
 <p>Jak długo Cora czeka, zależy od urządzenia:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Urządzenie</th><th>Cora czeka</th></tr></thead><tbody><tr><td data-th="Urządzenie">Neptune™ Apex</td><td data-th="Cora czeka">Około 30 minut bez aktualizacji</td></tr><tr><td data-th="Urządzenie">Red Sea™ ReefBeat</td><td data-th="Cora czeka">Około 30 minut</td></tr><tr><td data-th="Urządzenie">AquaWiz</td><td data-th="Cora czeka">Około 25 godzin, bo AquaWiz pozwala Corze czytać swoją chmurę tylko co 12 godzin</td></tr><tr><td data-th="Urządzenie">Pompy Jecod</td><td data-th="Cora czeka">Trzy brakujące odczyty z rzędu, według interwału odczytu pompy (90 minut przy domyślnych 30)</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Urządzenie</th><th>Cora czeka</th></tr></thead><tbody><tr><td data-th="Urządzenie">Neptune™ Apex</td><td data-th="Cora czeka">Około 30 minut bez aktualizacji</td></tr><tr><td data-th="Urządzenie">Red Sea™ ReefBeat</td><td data-th="Cora czeka">Około 30 minut</td></tr><tr><td data-th="Urządzenie">AquaWiz</td><td data-th="Cora czeka">Około 25 godzin, bo AquaWiz pozwala Corze czytać swoją chmurę tylko co 12 godzin</td></tr><tr><td data-th="Urządzenie">Pompy Jecod</td><td data-th="Cora czeka">Trzy brakujące odczyty z rzędu, według interwału odczytu pompy (90 minut przy domyślnych 30)</td></tr><tr><td data-th="Urządzenie">Hydor™</td><td data-th="Cora czeka">Trzy pominięte sprawdzenia z rzędu, według interwału sprawdzania pompy (90 minut przy domyślnych 30)</td></tr><tr><td data-th="Urządzenie">EcoTech Radion i Versa</td><td data-th="Cora czeka">Trzy brakujące odczyty z rzędu, według interwału odczytu sieci (90 minut przy domyślnych 30). Jeśli ustawisz dłuższy czas w <strong>Lampa przestaje odpowiadać</strong>, Cora czeka tak długo</td></tr><tr><td data-th="Urządzenie">GNC™</td><td data-th="Cora czeka">Trzy brakujące odczyty z rzędu, według interwału odczytu lampy, i nigdy mniej niż godzinę (90 minut przy domyślnych 30). Liczy się, jeśli odezwał się o niej Cora Max albo Twoje połączone konto GNC</td></tr><tr><td data-th="Urządzenie">ATI™ Straton X</td><td data-th="Cora czeka"><strong>Lampa przestaje odpowiadać</strong>: trzy pominięte odczyty z rzędu, według interwału odczytu lampy, i nigdy mniej niż godzina. Ustawienia lampy mają też <strong>Alert przegrzania</strong> (LED 1, LED 2 lub kontroler przy 60 °C; znika, gdy wszystkie spadną poniżej 57 °C) i alert zegara (<strong>Zegar przesunięty o ponad 5 min</strong>; minuty ustawiasz sam). Wszystkie trzy są domyślnie włączone</td></tr><tr><td data-th="Urządzenie">Kamera</td><td data-th="Cora czeka">Cora Max sprawdza każdą kamerę w Twojej sieci co 5 minut. Brak odpowiedzi przez 15 minut wywołuje alert z nazwą kamery, który znika sam, gdy kamera znów odpowie. Kamera jest obserwowana dopiero wtedy, gdy Cora Max połączył się z nią co najmniej raz</td></tr><tr><td data-th="Urządzenie">Monitor powietrza w pomieszczeniu Inkbird™</td><td data-th="Cora czeka">Trzy brakujące odczyty z rzędu, według własnego interwału monitora (15 minut przy domyślnych 5)</td></tr></tbody></table></div>
 <p>Co sprawdzić, zależy od tego, jak Cora odczytuje urządzenie.</p>
-<ul><li>Apex, ReefBeat i Jecod odczytuje Cora Max przez Wi-Fi. Sprawdź zasilanie i Wi-Fi urządzenia oraz to, czy Cora Max, który je odczytuje, jest włączony i online.</li><li>AquaWiz jest odczytywany przez Twoje konto u producenta. Sprawdź połączenie z kontem na stronie urządzenia w Cora Mobile.</li></ul>
+<ul><li>Apex, ReefBeat, Hydor i Jecod odczytuje Cora Max przez Wi-Fi. Sprawdź zasilanie i Wi-Fi urządzenia oraz to, czy Cora Max, który je odczytuje, jest włączony i online.</li></ul>
+<ul><li>EcoTech, GNC, ATI i Inkbird odczytuje Cora Max przez Bluetooth. Sprawdź zasilanie, to, czy urządzenie jest w zasięgu Bluetooth Cora Max, i czy Cora Max jest włączony.</li></ul>
+<ul><li>AquaWiz jest odczytywany przez Twoje konto u producenta. Sprawdź połączenie z kontem na stronie urządzenia w Cora Mobile.</li></ul>
 <p>Te powiadomienia należą do <strong>Awarie sprzętu</strong> w <strong>Ustawienia → Powiadomienia</strong>.</p>
 <p>Akwarium Red Sea może też pokazać baner <em>„Odczyty Red Sea przestały się aktualizować”</em>, gdy żaden telefon ani Cora Max nie odczytuje jego sprzętu ReefBeat. Dotknij go, żeby wybrać <strong>Główne Cora Max</strong>. Pełne rozwiązanie jest w <a href="/pl/help/troubleshooting#red-sea-readings-have-stopped-updating">Rozwiązywaniu problemów</a>.</p>
 <h2 id="choosing-what-reaches-you">Co do Ciebie dociera</h2>
@@ -239,8 +255,8 @@
 <p>Wyłącz przełącznik w wierszu reguły w zakładce <strong>Reguły</strong>. Cora zachowuje regułę i jej zakres, więc możesz ją włączyć ponownie bez ustawiania od nowa.</p>
 <p>Dopóki reguła jest wyłączona, Cora nie ocenia tego odczytu. Jego widżet zostaje neutralnie szary i nigdy nie wywoła alertu.</p>
 <aside class="cal cal-warning"><p class="cal-t">Wyłącz parametr bez usuwania zakresu</p><p>Usunięcie reguły nie zawsze sprawia, że Cora przestaje oceniać ten odczyt. Domyślne zakresy odniesienia nadal kolorują wartość i mogą trafiać do podsumowania. Użyj przełącznika reguły.</p></aside>
-      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-consumables"><span>Poprzedni</span><b>Materiały eksploatacyjne i alerty uzupełnienia</b></a><a class="pn-n" href="/pl/help/mobile-notifications"><span>Następny</span><b>Powiadomienia</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-22.</p>
+      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-lights"><span>Poprzedni</span><b>Grupy lamp, mapa światła i rozmieszczenie</b></a><a class="pn-n" href="/pl/help/mobile-notifications"><span>Następny</span><b>Powiadomienia</b></a></nav>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -631,7 +647,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

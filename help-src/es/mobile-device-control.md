@@ -2,7 +2,7 @@
 title: Controlar tus equipos
 description: Abre la página de un dispositivo para ver su estado en directo y manejar tomas, bombas, cabezales de dosificación y analizadores, marca a marca.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ Cuando estás fuera de la red de la unidad, Cora Mobile envía las órdenes de R
 
 ![La página de una ReefDose 4 en Cora Mobile](img/mobile-reefdose.webp "El estado, los cabezales y el total de hoy, Usar la dosificadora para el consumo, y después cada cabezal de dosificación.")
 
-Para cada cabezal puedes fijar la **Dosis por día** y lo **Restante en la botella**, hacer **Dosificar ahora** y **Activar horario**. Las alertas de reposición se fijan por cabezal con **Alertas** en el menú de tres puntos, como se explica en [Alertas de dosificadoras](#doser-alerts).
+Para cada cabezal puedes fijar la **Dosis por día** y lo **Restante en la botella**, hacer **Dosificar ahora** y **Activar horario**. Las alertas de reposición se fijan por cabezal con **Alertas** en el menú de tres puntos, como se explica en [Alertas de dosificadoras](#doser-alerts). Cuando un cabezal tiene un producto en **Cuenta como**, **Abrir la ficha del producto** en el cabezal lleva a la página de ese producto.
 
-Cada cabezal tiene una **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar en un día las automatizaciones, el Asistente, la voz y la dosis diaria que fijes. Toca la casilla **Dosis diaria máxima**, escribe los mL por día (más de 0, hasta 10.000) y guarda, o toca **Usar el valor predeterminado**. Por encima del límite Cora dice *40 mL supera la dosis diaria máxima de 30 mL de este cabezal. Sube primero la dosis diaria máxima en los ajustes de este cabezal.* Un Neptune DŌS conserva su propio **Límite diario para automatizaciones y el asistente**, de 10 mL para empezar.
+Cada cabezal tiene una **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar en un día las automatizaciones, el Asistente, la voz y la dosis diaria que fijes. Toca la casilla **Dosis diaria máxima**, escribe los mL por día (más de 0, hasta 10.000) y guarda, o toca **Usar el valor predeterminado**. Por encima del límite Cora dice *40 mL supera la dosis diaria máxima de 30 mL de este cabezal. Sube primero la dosis diaria máxima en los ajustes de este cabezal.* Los demás dosificadores comparten este ajuste. Un Versa empieza en 500 mL. Un Neptune DŌS conserva su propio **Límite diario para automatizaciones y el asistente**, de 10 mL para empezar.
 
 La sección **Dosificación** muestra las **Próximas dosis**, lo que ha dosificado hoy cada cabezal (**Dosificado hoy hasta ahora**) y **Dosificado por cabezal** en los **Últimos 7 días** o en **Total**. Cora lo lee mientras un Cora Max o tu teléfono está en tu red doméstica.
 
@@ -186,7 +186,7 @@ Los valores predeterminados y otros consumibles están en [Consumibles](/help/mo
 
 ## Bombas Jecod / Jebao {#jecod}
 
-La página de la bomba muestra el patrón de olas (modo) y la intensidad actuales, y puedes cambiar los dos. Todas las páginas de bombas de circulación en Cora Mobile (Jecod) tienen la misma organización: el estado en la fila del título, junto al nombre de la bomba, luego la tarjeta superior con el interruptor y **Alimentación**, y luego un selector con **Manual** y **Horario** y una tarjeta para cada uno. El selector marca el que está en marcha con *· en marcha*, y la página se abre en él.
+La página de la bomba muestra el patrón de olas (modo) y la intensidad actuales, y puedes cambiar los dos. Todas las páginas de bombas de circulación en Cora Mobile (Jecod y Hydor) tienen la misma organización: el estado en la fila del título, junto al nombre de la bomba, luego la tarjeta superior con el interruptor y **Alimentación**, y luego un selector con **Manual** y **Horario** y una tarjeta para cada uno. El selector marca el que está en marcha con *· en marcha*, y la página se abre en él.
 
 Todo cambio en el horario pasa por el editor del horario, y no se envía nada hasta que tocas **Aplicar** allí. Crear un horario diario, y copiarlo desde otras bombas o a ellas, guardarlo o compartirlo, se explica en [Programar equipos](/help/mobile-schedules).
 
@@ -212,6 +212,7 @@ Una bomba Bluetooth tiene que estar al alcance de tu teléfono para empezar una 
 
 En el editor del horario, **Anti-sync desde** carga el día de otra bomba Jecod del mismo acuario en el editor de esta bomba, con cada velocidad invertida: el 30 % de allí pasa a ser 70 % aquí. Los periodos de parada y de alimentación se quedan como están. Elige la otra bomba en **¿En oposición a qué bomba?** No se envía nada a esta bomba hasta que toques **Aplicar**. Si ninguna otra bomba Jecod del acuario tiene un horario, Cora dice *Ninguna otra bomba Jecod de este acuario tiene un horario que invertir.*
 
+Una dosificadora Jecod abre una página que muestra el plan de cada cabezal, solo para leer, y una tarjeta **Consumo**: **Usar la dosificadora para el consumo** es un solo interruptor para la dosificadora, y cada cabezal tiene su propio producto en **Cuenta como**. Reef Buddy cuenta el volumen diario del horario de un cabezal mientras su programa está activo y dosifica cada día. Consulta [Consumo](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ Si tu unidad sigue su recipiente, Cora te avisa cuando el suplemento se está ac
 
 Una regla o escena puede pedir una lectura nueva con el paso **Leer el AquaWiz ahora**. Lee como máximo una vez cada 15 minutos por AquaWiz, y una regla que se ejecute antes omite la lectura.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor y cámaras {#ecotech-inkbird-cameras}
+
+Tienen sus propias páginas:
+
+- Luces EcoTech Radion y dosificadoras Versa: [Luces y dosificadoras EcoTech](/help/mobile-ecotech)
+- Luces GNC (BluRay X): [Luces GNC](/help/mobile-gnc)
+- Luces ATI Straton X: [Luces ATI Straton X](/help/mobile-straton)
+- Bombas de circulación Hydor Koralia Wi-Fi: [Bombas Hydor Koralia Wi-Fi](/help/mobile-hydor)
+- Los monitores de aire de habitación Inkbird solo informan de lecturas, así que no hay nada que controlar: [Conectar tus equipos](/help/mobile-connections#inkbird-room-air-monitor)
+- Cámaras y vigilancia del skimmer: [Cámaras y vigilancia del skimmer](/help/mobile-cameras)
 
 
 ## Qué pasa después de cambiar algo {#what-happens-after-you-change-something}

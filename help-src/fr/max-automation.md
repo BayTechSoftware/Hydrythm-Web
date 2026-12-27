@@ -3,7 +3,7 @@ title: Scènes sur Cora Max
 description: Créez, lancez, modifiez et supprimez des scènes sur Cora Max, depuis Paramètres, Scènes ou une tuile de scène du tableau de bord, avec tous les types d’étapes.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Touchez une scène pour la modifier, ou touchez **Nouvelle scène** pour en cré
    - **Lancer une scène** : lancer une autre scène depuis celle-ci.
    - **Activer ou désactiver une automatisation ou une scène** : activer ou désactiver une autre automatisation ou scène.
    - **Créer une tâche d’entretien** : ajouter une tâche à la liste d’entretien de l’aquarium. Donnez-lui un **Nom de la tâche**, ou rendez une tâche existante due.
+   - **Commander une prise Meross** : choisissez la **Prise** et mettez-la sur **Allumée** ou **Éteinte**. Elle n’a pas de mode automatique.
+   - **Contrôler une pompe de brassage Hydor** : régler un mode et un débit, éteindre, lancer le programme enregistré ou mettre en pause pour le nourrissage.
+   - **Contrôler un appareil EcoTech** : l’intensité ou la scène d’une Radion, **Radion : clair de lune activé ou désactivé**, une dose Versa, **Versa : réservoir rempli** (remet le niveau restant au réservoir plein sans rien doser, donc utilisez-le le jour où vous le remplissez), **Versa : régler la taille du réservoir**, ou retour au programme.
+   - **Contrôler une lampe GNC** : **GNC : lancer un orage** (1 à 60 minutes) ou **GNC : arrêter l’orage**.
+   - **Contrôler une lampe ATI Straton X** : choisissez la lampe, puis **ATI : lancer Tamisé, Photo ou Poissons** (1 à 60 minutes), **ATI : retour au programme**, **ATI : utiliser un programme** (un programme intégré ou enregistré), **ATI : régler la luminosité** ou **ATI : régler son horloge** (Cora Max règle la lampe sur sa propre heure et son propre fuseau).
 3. Ajoutez d’autres étapes de la même façon. Vous pouvez les réordonner ou les retirer. Une étape que cet écran ne peut pas modifier indique **Non modifiable ici**. Modifiez-la sur votre téléphone.
 4. Choisissez combien de temps elle dure. **Minutée** tourne pendant les minutes réglées dans **Durée (minutes)**, de 1 à 1440. **Permanente** tourne jusqu’à ce que vous l’arrêtiez. Quand une scène minutée se termine, Cora remet ses prises comme elles étaient. *Seules les étapes de prise sont restaurées à la fin.*
 5. Laissez **Demander avant d’exécuter** activé, sauf si vous êtes sûr que la scène ne touche jamais à quelque chose qui mérite une vérification.
@@ -71,7 +76,7 @@ Chaque tête de dosage a aussi sa propre limite quotidienne pour les scènes, le
 4. Créez une seconde scène qui remet tout en marche, et choisissez **Fin du repas** pour elle.
 5. Balayez vers le haut sur le tableau de bord et touchez votre scène de début. Touchez votre scène de fin quand vous avez terminé.
 
-Une scène peut démarrer et arrêter une pause ReefRun (pompe arrêtée et relancée) et un cycle de nourrissage Apex. Un nourrissage Jecod se termine tout seul après la durée réglée.
+Une scène peut démarrer et arrêter une pause ReefRun (pompe arrêtée et relancée) et un cycle de nourrissage Apex. Elle peut faire de même pour EcoTech et Hydor. Un nourrissage Jecod se termine tout seul après la durée réglée.
 
 :::warning Rallumez la pompe de remontée et le chauffage
 Si **Début du repas** coupe la pompe de remontée ou le chauffage, **Fin du repas** doit les rallumer. Pour une prise Apex, remettez-la sur **Auto**. Gardez la scène **Début du repas** **Minutée** : quand le temps est écoulé, Cora rétablit d’elle-même les prises. Les autres équipements restent comme la scène les a laissés, **Fin du repas** doit donc quand même les relancer.

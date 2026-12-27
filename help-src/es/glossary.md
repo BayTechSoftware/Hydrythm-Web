@@ -32,6 +32,9 @@ Cuánto hace que se tomó una lectura, que se muestra en cada widget de parámet
 
 El AquaWiz KH Controller, un analizador de alcalinidad. Cora lo lee a través de la nube propia de AquaWiz. Consulta [Equipos por marca](/help/equipment-by-brand).
 
+## ATI
+
+El fabricante de la luz de arrecife Straton X. Un Cora Max cerca de la luz la lee y la controla por Bluetooth. Puedes ver su horario, iniciar Atenuación, Foto o Peces, ajustar colores y cambiar horarios desde el teléfono o el Cora Max, y automatizarla. Mira [Luces ATI Straton X](/help/mobile-straton).
 
 ## Asignación de parámetros {#parameter-mapping}
 
@@ -120,6 +123,13 @@ La etiqueta de la barra superior de Cora Max que dice cómo recibe sus datos est
 De dónde vino una lectura: una sonda, un controlador, un resultado de laboratorio o tú con un kit de pruebas. Cada lectura tiene una, así que Cora puede avisarte cuando dos fuentes no coinciden. Si más de una fuente informa de la misma lectura, [Asignación de parámetros](/help/mobile-probes) es donde eliges en cuál confiar, o te quedas con la lectura más reciente.
 
 
+## GNC {#gnc}
+
+El fabricante de las luces para acuario BluRay X. Un Cora Max junto a la luz la lee por Bluetooth, y tu cuenta GNC añade su programa. Puedes iniciar una tormenta desde el teléfono, Cora Max, una automatización o por voz. Consulta [Luces GNC](/help/mobile-gnc).
+
+## Hydor {#hydor}
+
+El fabricante de las bombas de circulación Koralia Wi-Fi. Cora las controla mediante un Cora Max en la misma Wi-Fi. Consulta [Bombas Hydor Koralia Wi-Fi](/help/mobile-hydor).
 
 
 ## ICP {#icp}
@@ -182,6 +192,9 @@ La familia de equipos conectados de Red Sea: ReefDose, ReefRun, ReefMat y ReefAT
 
 Tu resumen diario. Tiene un titular, dos puntuaciones (**Estabilidad** sobre 100 y **Datos** como porcentaje) y los análisis en los que se basan. Forma parte de los planes de pago. Consulta [Reef Buddy](/help/mobile-reef-buddy).
 
+## Requiere Cora Max {#requires-cora-max}
+
+Una etiqueta en una marca de **Agregar dispositivo**. Ese equipo lo lee un Cora Max, así que el acuario necesita uno primero. Consulta [Equipos por marca](/help/equipment-by-brand).
 
 ## Resultado de una orden {#command-outcome}
 
@@ -211,7 +224,10 @@ El analizador de Neptune para alcalinidad, calcio y magnesio. Funciona con un Ne
 
 El rango con el que estás conforme para un parámetro. Puede ser un rango, un máximo o un mínimo. Lo fijas tú, y los valores predeterminados son solo un punto de partida. Consulta [Alertas y umbrales](/help/mobile-alerts).
 
+## Vigilancia del skimmer {#skimmer-watch}
+
+Una función de las cámaras que vigila el vaso colector del skimmer y te avisa antes de que se desborde. Cora Max comprueba el vaso cada 15 minutos. También te avisa cuando el skimmer se para o cambia su producción. Consulta [Cámaras y vigilancia del skimmer](/help/mobile-cameras).
 
 ## Widget {#widget}
 
-Una casilla de un panel que muestra una sola cosa, como un valor, un medidor, un gráfico o una toma. Consulta [Referencia de widgets](/help/mobile-widgets).
+Una casilla de un panel que muestra una sola cosa, como un valor, un medidor, un gráfico, una cámara o una toma. Consulta [Referencia de widgets](/help/mobile-widgets).

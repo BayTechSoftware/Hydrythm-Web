@@ -3,7 +3,7 @@ title: Paramètres de Cora Mobile
 description: Où tout se trouve dans les Paramètres de Cora Mobile : compte et forfait, aquariums, Cora Assistant, langue, mode sombre, notifications et assistance.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 36
+order: 42
 group: Settings and account
 twin: max-settings
 ---

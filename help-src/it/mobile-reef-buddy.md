@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Il tuo briefing quotidiano di Reef Buddy, cosa contiene, quando arriva, come leggere i punteggi e perché un briefing potrebbe non arrivare.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Poi c'è un riassunto, un breve paragrafo che spiega il titolo usando i tuoi val
 Poi viene **Oggi in breve** e sotto ogni riscontro come una scheda: un'osservazione, una lettura che si è mossa o l'osservazione del giorno. Ogni scheda dice che cosa ha visto Cora, mostra i numeri e un piccolo grafico. Un riscontro che si ripete mostra *Ancora: ..., dal 12 ott*. Un chip accanto al titolo **Le scoperte di oggi** mostra il tipo di vasca e quanto è completo il suo profilo. Entrambi influenzano ciò che Cora può concludere.
 
 
+Se usi il Controllo schiumatoio, il briefing guarda anche la produzione dello schiumatoio accanto a nitrati, fosfati e alimentazione: i tuoi bicchieri al giorno negli ultimi 7 giorni rispetto al solito. **Oggi in breve** la mostra come una riga tipo *Produzione dello schiumatoio: 2,4 bicchieri/giorno (media su 7 giorni).*
+
+
 Cora filtra le osservazioni prima che arrivino a te. Un'osservazione deve reggere su più letture. Una sola non basta. Deve anche dirti qualcosa che un singolo grafico non mostrerebbe già.
 
 Tocca la riga sulla dashboard, o la notifica giornaliera, per aprire la pagina Reef Buddy di quella vasca.
@@ -52,8 +55,7 @@ Le letture di sonde e controller non fanno comparire questa proposta, perché ar
 
 Sotto un'osservazione, tocca **Perché vedo questo?** Il pannello **Perché lo vedi** elenca le **Misurazioni usate**, l'**Obiettivo di confronto** (il tuo obiettivo, o un intervallo di riferimento), tutto quello **Dal tuo diario** di cui ha tenuto conto e il periodo in giorni che ha guardato. Se il ragionamento non si adatta alla tua vasca, rispondi all'osservazione come spiegato in [Correggere un'osservazione](#correcting-an-insight).
 
-I briefing usano anche altro oltre ai valori dei parametri. Possono usare le programmazioni delle tue luci, la velocità di un rotolo ReefMat, la tua alcalinità registrata a mano accanto a quella di un dispositivo e i totali delle tue teste DŌS.
-
+I briefing usano anche altro oltre ai valori dei parametri. Possono usare le programmazioni delle tue luci, la velocità di un rotolo ReefMat, la tua alcalinità registrata a mano accanto a quella di un dispositivo, la temperatura e l'umidità della stanza se hai un monitor dell'aria della stanza Inkbird e i totali delle tue teste DŌS.
 
 ## Quando arriva {#when-it-arrives}
 

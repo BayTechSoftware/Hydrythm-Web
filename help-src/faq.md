@@ -14,7 +14,7 @@ Short answers, with links to the full pages. If something isn't working, go stra
 
 You don't need to buy anything to start. Cora Mobile on its own tracks your tanks, logs tests, sends alerts and runs Cora Assistant.
 
-A Cora Max at the tank adds a few things. Without one, your phone reads a Neptune Apex, Red Sea or Jecod device only while Cora Mobile is open on the same Wi-Fi. A Cora Max reads them around the clock, keeps your readings current while you're away, and passes on commands you send from away. More in [Equipment by brand](/help/equipment-by-brand).
+A Cora Max at the tank adds a few things. Without one, your phone reads a Neptune Apex, Red Sea or Jecod device only while Cora Mobile is open on the same Wi-Fi. A Cora Max reads them around the clock, keeps your readings current while you're away, and passes on commands you send from away. EcoTech, GNC, ATI, Inkbird, Hydor and cameras need a Cora Max to work at all. More in [Equipment by brand](/help/equipment-by-brand).
 
 ### How do I add my first tank? {#how-do-i-add-my-first-tank}
 
@@ -104,11 +104,16 @@ Yes. Removing a tank only hides it. Open **Settings → Manage tanks → Removed
 
 ### What equipment does Cora work with? {#what-equipment-does-cora-work-with}
 
-Neptune Apex (with DŌS and Trident), Red Sea ReefBeat equipment, Jecod and Jebao pumps and the AquaWiz KH Controller. For anything else, you can log readings by hand. Every brand, with links to its pages, is in [Equipment by brand](/help/equipment-by-brand).
+Neptune Apex (with DŌS and Trident), Red Sea ReefBeat equipment, Jecod and Jebao pumps and the AquaWiz KH Controller. Also EcoTech Radion lights and Versa dosers, GNC lights, ATI Straton X lights, Inkbird, Hydor Koralia Wi-Fi pumps, Meross power strips and cameras. For anything else, you can log readings by hand. Every brand, with links to its pages, is in [Equipment by brand](/help/equipment-by-brand).
 
 
 
-### Is Cora affiliated with Neptune, Red Sea, Jecod, Jebao or AquaWiz? {#is-cora-affiliated}
+### Why is a brand greyed out with "Requires Cora Max"? {#why-requires-cora-max}
+
+Cora Max reads that equipment, not your phone. Add a Cora Max to the tank first, and the brand opens up. More in [Equipment by brand](/help/equipment-by-brand).
+
+
+### Is Cora affiliated with Neptune, Red Sea, EcoTech, GNC, ATI, Inkbird, Hydor, Meross, Jecod, Jebao or AquaWiz? {#is-cora-affiliated}
 
 No. Cora isn't affiliated with, endorsed by, or partnered with any manufacturer it connects to. Cora talks to their accounts, their cloud services or their local network protocols. Some of these are not officially supported by the manufacturer. A manufacturer's own app or firmware update can change or break that connection at any time, without notice. More in [Connecting your equipment](/help/mobile-connections).
 

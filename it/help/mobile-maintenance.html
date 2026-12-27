@@ -95,6 +95,13 @@
 <li><a href="/it/help/mobile-schedules">Programmare l&#x27;attrezzatura</a></li>
 <li><a href="/it/help/mobile-probes">Mappatura parametri e sonde</a></li>
 <li><a href="/it/help/mobile-consumables">Materiali di consumo e avvisi di rifornimento</a></li>
+<li><a href="/it/help/mobile-cameras">Telecamere e Controllo schiumatoio</a></li>
+<li><a href="/it/help/mobile-ecotech">Plafoniere e pompe dosometriche EcoTech</a></li>
+<li><a href="/it/help/mobile-gnc">Plafoniere GNC</a></li>
+<li><a href="/it/help/mobile-straton">Plafoniere ATI Straton X</a></li>
+<li><a href="/it/help/mobile-hydor">Pompe Hydor Koralia Wi-Fi</a></li>
+<li><a href="/it/help/mobile-meross">Ciabatte Meross</a></li>
+<li><a href="/it/help/mobile-lights">Gruppi di luci, mappa della luce e disposizione</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Avvisi e automazione</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/it/help/mobile-maintenance" class="cur" aria-current="page">Manutenzione</a></li>
 <li><a href="/it/help/mobile-livestock">Popolazione</a></li>
 <li><a href="/it/help/mobile-activity">Registro attività e cronologia</a></li>
+<li><a href="/it/help/mobile-stocking">Prima di comprare un animale</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenza</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/it/help/mobile-assistant">Fare domande a Cora</a></li>
 <li><a href="/it/help/mobile-icp-health">ICP e report di salute</a></li>
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
+<li><a href="/it/help/mobile-library">La libreria di pesci, coralli e invertebrati</a></li>
+<li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/it/help/max-controls">Prese e comandi</a></li>
 <li><a href="/it/help/max-device-control">Controllare l&#x27;attrezzatura da Cora Max</a></li>
 <li><a href="/it/help/max-devices">Dispositivi e salute dei dispositivi</a></li>
+<li><a href="/it/help/max-meross">Ciabatte Meross su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Avvisi e automazione</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligenza</summary><ul>
 <li><a href="/it/help/max-intelligence">Reef Buddy e report</a></li>
 <li><a href="/it/help/max-voice">Parlare con Cora</a></li>
+<li><a href="/it/help/max-knowledge">Cora Knowledge su Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -212,7 +225,7 @@
 <aside class="cal cal-warning"><p class="cal-t">Segna un'attività come fatta solo quando l'hai fatta</p><p>La prossima scadenza viene calcolata dall'ora in cui hai fatto l'attività. Se segni come fatta un'attività ancora aperta, tutte le scadenze successive si spostano. Se l'hai fatta prima, usa <strong>Fatto prima…</strong> e scegli l'ora reale. Se non l'hai fatta, rinviala invece.</p></aside>
 <p>Non c'è modo di mettere in pausa un'attività. Per un lavoro che in questa stagione non serve, rinvialo di <strong>1 mese</strong>, oppure eliminalo e aggiungilo di nuovo più avanti.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-dosing"><span>Precedente</span><b>Prodotti di dosaggio e calcolatore di dosaggio</b></a><a class="pn-n" href="/it/help/mobile-livestock"><span>Successivo</span><b>Popolazione</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.428 e Cora Mobile 1.4.77. Ultimo controllo il 2026-12-22.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -603,7 +616,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=af9d8cce9f').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

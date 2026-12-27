@@ -3,7 +3,7 @@ title: Automations on Cora Max
 description: Build, switch on, edit and delete automations on Cora Max under Settings, Automations: triggers, conditions, If and Anytime branches, steps, hours and the Run history.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Tap **Add trigger**. Pick a **Type**, fill in its fields, and tap **Add**. You c
 | **When a feed starts** | A feed begins on the tank. Pick **Feed from**: **Any feed**, **Neptune Apex feed cycle**, **Jecod pump feed** or **A feed Cora started** (from Cora Mobile, an automation or Cora Assistant). Use it to switch a pump or skimmer off for every feed |
 
 **When a socket turns on or off** runs when Cora sees the outlet change, so it can follow the switch by a little. An outlet going between auto and manual without switching doesn't count. An automation that switches the same outlet it watches waits at least 2 minutes before it can run again. With nothing to pick, it says *No socket to watch yet.*
+It also works for Meross sockets. Apex outlets are open to everyone.
 
 :::tip Hear about it when a Cora device drops off
 An automation with **When a Cora device goes offline or online** and the step **Send me a notification** tells you when the Cora Max that reads your equipment loses power or Wi-Fi. For another brand's equipment (Neptune Apex, Red Sea and so on), choose **When an alert fires** and then **A device stops reporting**.
@@ -79,6 +80,7 @@ With **When an alert fires**, the **Alert** list offers:
 | **A specific device problem** | One problem you pick from the next list |
 | **An alert on one reading** | An alert on a single reading you pick |
 
+Skimmer Watch adds two more choices: **Skimmer cup full** and **Skimmer output changed**. For **A device stops reporting**, you also see EcoTech (network, light, doser), Camera, Inkbird, Hydor, GNC and ATI.
 
 The device problems you can pick:
 
@@ -87,6 +89,10 @@ The device problems you can pick:
 - A Jecod wavemaker fault
 - **AquaWiz pump fault**, **AquaWiz water level**, **AquaWiz pH probe failed** and **AquaWiz pH probe near end of life**
 - **ReefATO+ fault**, **ReefMat fault**, **ReefDose fault** and **ReefRun fault**
+- **EcoTech device fault**, **EcoTech light too hot** and **EcoTech clock is off**
+- **GNC light too hot**
+- **ATI Straton too hot** and **ATI Straton clock is wrong**
+- **Versa still paused after a feed**
 
 ## Conditions {#conditions}
 
@@ -98,12 +104,14 @@ Conditions decide whether a block's steps run. Under **If** (or **Else if**), ta
 | **Reading inside or outside a range** | A **Reading** against a **Min** and a **Max**. Turn on **Inside the range** for "between", off for "outside". Min must be lower than Max |
 | **Alert active or clear** | Whether an **Alert** is active right now (**Is active**) or not |
 | **Apex outlet is on or off** | An Apex **Outlet**, **Is on** or off |
+| **A Meross socket is on or off** | That socket, on or off |
 | **Cora device is online or offline** | A **Device**, **Is online** or offline |
 | **Device is running, filling, feeding, paused or in a mode** | Pick a **Device and state**, then whether it is in that state or not. The states are **Running**, **Filling**, **Feed mode on** and **Paused**, each with its opposite. A device that has not reported recently counts as unknown, and the condition is then not met. If no device on the tank reports what it is doing, the list says *No device on this tank reports what it is doing yet.* |
 | **Time of day** | A window, **From** and **To**. The two times must differ |
 
 When a block has more than one condition, choose how they combine: **All of these** or **Any of these**.
 
+A device-state condition also covers an ATI Straton controller in a timed mode (**In a timed mode**, or **In Dim mode**, **In Photo mode** and so on).
 
 ## If, Else if and Anytime {#branches}
 

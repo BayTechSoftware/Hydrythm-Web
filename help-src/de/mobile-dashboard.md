@@ -87,6 +87,7 @@ Manche Karten erscheinen nur, wenn es etwas zu sagen gibt. Die meisten sitzen un
 
 | Karte | Wann sie erscheint | Worauf du tippst |
 |---|---|---|
+| **Neue Version** | Im App Store oder bei Google Play gibt es eine neuere Version von Cora. Die Zeile steht unter dem Logo, bei jedem Becken | **Aktualisieren**. Auf dem iPhone öffnet sich der App Store. Auf Android lädt das Update im Hintergrund, danach tippst du auf **Neu starten**. Das **X** blendet die Zeile eine Woche lang aus |
 | **Trage deinen ersten Wassertest ein** | Keine Messwerte und keine verknüpfte Ausrüstung | Die Karte. Siehe [Cora Mobile einrichten](/help/mobile-setup#the-first-test-card) |
 | **Startest du ein neues Becken?** | Bei einem Becken ganz ohne Messwerte. Hast du angefangen, wird daraus **Einfahren fortsetzen** | Die Karte, um das geführte Einfahren zu starten. Siehe [Geführte Journeys](/help/mobile-journeys) |
 | **Laborergebnis von {lab} wartet auf dich.** | Ein Labor hat ein Ergebnis geschickt, und Cora muss wissen, für welches Becken es ist | **Becken wählen**. Siehe [ICP und Gesundheitsberichte](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Manche Karten erscheinen nur, wenn es etwas zu sagen gibt. Die meisten sitzen un
 | *Noch keine Messwerte* (unter **Wasserwerte**) | Das Becken hat noch keine Messwerte | **Becken konfigurieren** |
 | *Deine Messwerte waren nicht erreichbar: Zeigt zwischengespeicherte Daten.* (unter **Wasserwerte**) | Cora kann die neuesten Messwerte nicht laden, oft ohne Verbindung | **Erneut versuchen** |
 
+Ein Becken mit Kamera hat auch einen Bereich **Kameras**. Tippe auf **Live ansehen**, um das Bild zu sehen.
 
 ## Mehr für dieses Becken {#below-the-widgets}
 

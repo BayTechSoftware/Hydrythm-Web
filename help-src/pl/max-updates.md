@@ -3,7 +3,7 @@ title: Aktualizacje i odzyskiwanie
 description: Jak Cora Max sam się aktualizuje, okno instalacji i kanał aktualizacji, sprawdzanie wersji, PIN odzyskiwania i co zrobić, gdy Cora Max się nie uruchamia.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ W **Ustawieniach aktualizacji** na tym samym ekranie:
 Żeby sprawdzić, czy ten ekran odczytuje Twoje urządzenia i zapisuje do Cora Cloud, przejdź do **Ustawienia → Ten ekran → Stan**. Dla każdego akwarium pokazuje, ile urządzeń się zgłasza i kiedy przyszedł ostatni odczyt; akwarium z Apex pokazuje też **Odpytywanie Apex**, **Ostatnie odpytanie** i **Ostatni zapis do chmury**, a **Zapis w chmurze** pojawia się, gdy zapis zostanie odrzucony.
 
 Jeśli aktualizacja pobiera się wolno, sprawdź połączenie za pomocą **Testu prędkości sieci** na tym samym ekranie. **Uruchom test** pobiera do 16 MB pliku aktualizacji z Cora Cloud, przez najwyżej 20 sekund, i pokazuje prędkość w MB/s.
+
+Kafelki i strony kamer są wstrzymywane na czas pobierania aktualizacji i pokazują **Wstrzymano na czas aktualizacji**. **Porównaj z wstrzymanymi kamerami** uruchamia test dwa razy, z działającymi, a potem ze wstrzymanymi kamerami, i pokazuje obie prędkości.
+
 
 ## Gdy jest dostępna aktualizacja
 

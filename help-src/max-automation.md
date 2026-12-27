@@ -3,7 +3,7 @@ title: Scenes on Cora Max
 description: Build, run, edit and delete scenes on Cora Max, from Settings, Scenes or a scene tile on the dashboard, with every kind of step a scene can hold.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Tap a scene to edit it, or tap **New scene** to build one. If you have more than
    - **Run a scene**: run another scene from inside this one.
    - **Turn an automation or scene on or off**: switch another automation or scene on or off.
    - **Create a maintenance task**: put a job on the tank's maintenance list. Give it a **Task name**, or make an existing task due.
+   - **Control a Meross socket**: pick the **Socket** and set it **On** or **Off**. It has no automatic mode.
+   - **Control a Hydor wavemaker**: set a mode and flow, turn off, run the saved program, or pause for feeding.
+   - **Control an EcoTech device**: a Radion's intensity or scene, **Radion: moonlight on or off**, a Versa dose, **Versa: container refilled** (sets the amount left to the full container and doses nothing, so use it on the day you refill), **Versa: set the container size**, or back to schedule.
+   - **Control a GNC light**: **GNC: start a storm** (1 to 60 minutes) or **GNC: stop the storm**.
+   - **Control an ATI Straton X light**: pick the light, then **ATI: start Dim, Photo or Fish** (1 to 60 minutes), **ATI: back to its schedule**, **ATI: use a schedule** (a built-in or saved one), **ATI: set the brightness** or **ATI: set its clock** (Cora Max sets the light to its own time and zone).
 3. Add more steps the same way. You can reorder or remove them. A step this screen can't edit says **Not editable here**. Edit that one on your phone.
 4. Choose how long it runs. **Timed** runs for the minutes you set in **Run for (minutes)**, from 1 to 1440. **Permanent** runs until you stop it. When a timed scene ends, Cora switches its outlets back to how they were. *Only outlet steps are restored at the end.*
 5. Leave **Ask before running** on unless you're sure the scene never touches anything that needs a second look.
@@ -71,7 +76,7 @@ Every dosing head also has its own daily limit for scenes, automations and Cora 
 4. Make a second scene that turns everything back, and pick **Feed stop** for it.
 5. Swipe up on the dashboard and tap your start scene. Tap your stop scene when you're done.
 
-A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. A Jecod feed ends by itself after its set time.
+A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. It can do the same for EcoTech and Hydor. A Jecod feed ends by itself after its set time.
 
 :::warning Turn the return pump and heater back on
 If **Feed start** turns off the return pump or the heater, **Feed stop** must turn them back on. For an Apex outlet, set it back to **Auto**. Keep the **Feed start** scene **Timed**: when the time is up, Cora puts outlets back by itself. Other equipment stays as the scene left it, so **Feed stop** still has to restart it.

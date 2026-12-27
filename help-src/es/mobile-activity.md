@@ -3,12 +3,17 @@ title: Registro de actividad y línea de tiempo
 description: Ve cada cambio enviado a tus equipos, quién o qué lo pidió y si funcionó, y lee la línea de tiempo del acuario alrededor de una fecha.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-El Registro de actividad muestra los intentos de cambiar algo en tus equipos: tomas que se encienden o apagan, ciclos de alimentación, dosis, ajustes de bombas y luces, horarios, planes de dosificación y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron. Si hay un valor, un cabezal o un puerto, la fila lo muestra.
+El Registro de actividad muestra los intentos de cambiar algo en tus equipos: tomas que se encienden o apagan, ciclos de alimentación, dosis, ajustes de bombas y luces, horarios y todo lo que haya hecho una escena o una automatización. Cada fila muestra qué lo pidió y qué pasó después, incluidas las solicitudes que no funcionaron. Si hay un valor, un cabezal o un puerto, la fila lo muestra.
+
+Los comandos de Hydor aparecen en el Registro de actividad, en el teléfono y en Cora Max, como filas **Bomba de circulación**: por ejemplo *Apagado*, *Ajustado a Suave 35-45%*, *Horario iniciado*, *Horario cambiado*, *Pausado para alimentar (10 min)*, *Alimentación finalizada*. Cada fila también dice qué los pidió.
+
+Las acciones de las luces GNC también aparecen en el Registro de actividad, en el teléfono y en Cora Max: iniciar o detener una tormenta (con su duración) e iniciar o terminar los colores manuales. Cada fila también dice qué la pidió, por ejemplo tú, una automatización o Cora por voz.
+Las acciones de la luz ATI Straton X también aparecen en el Registro de actividad, bajo **ATI**, en tu teléfono y en el Cora Max. Cada fila indica además qué las pidió.
 
 
 Ve a **Ajustes** y toca el mosaico **Registro de actividad**, o abre el panel y toca **Registro de actividad** en **Más para este acuario → Control**. Desde el panel se abre en ese acuario. Elige qué mostrar con las etiquetas de arriba: **Todo**, **Casa** o uno de tus acuarios (mira [Todo, Casa y acuarios](#scopes)).
@@ -31,6 +36,7 @@ Sin ningún acuario, Casa es la única lista y las etiquetas no se muestran.
 ## Cambios hechos fuera de Cora {#outside-changes}
 
 Algunos equipos también se pueden conmutar en el propio dispositivo o en la app de su fabricante. En las tomas de Neptune Apex y en las bombas ReefRun de Red Sea, Cora también lo registra, como **Cambiado en el dispositivo**. Una toma del Apex cuenta cuando se pone a mano en encendido o apagado. Lo que hace el programa del Apex en Auto no se registra.
+Lo mismo vale para las tomas Meross.
 
 Solo se registran el encendido y el apagado, no las velocidades ni los modos. Cora ve el cambio en su siguiente lectura, así que la hora de la fila puede llegar unos minutos tarde. Las bombas Jecod también se registran. Se leen con menos frecuencia, cada 30 minutos si no lo cambias, así que su fila puede llegar con ese retraso. No se registra nada si el cambio se hizo mientras Cora no estaba leyendo el dispositivo, por ejemplo mientras el Cora Max estaba apagado. Cuando Cora no puede saber quién lo conmutó, no pone la fila.
 
@@ -88,3 +94,10 @@ Usa el Registro de actividad cuando quieras saber *"¿qué hizo algo?"*. Usa la 
 :::note Usa la línea de tiempo con el diario
 La línea de tiempo reúne lo que registró Cora. El diario guarda lo que hiciste tú y por qué. Léelos juntos para ver qué causó qué alrededor de una fecha.
 :::
+
+### Qué pasó en [tu acuario] {#tank-story}
+
+Esta tarjeta está al principio de la línea de tiempo. Cubre los últimos 32 días: la curva de un valor del agua, como la alcalinidad o el calcio, y lo que se registró en esos días, como entradas del diario, órdenes a los equipos, animales, dosificación y mantenimiento. La cercanía en el tiempo no demuestra la causa.
+
+En Cora Max, abre el **Diario** y toca **Qué pasó en [tu acuario]** arriba.
+

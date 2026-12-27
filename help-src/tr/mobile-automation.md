@@ -3,7 +3,7 @@ title: Otomasyonlar ve sahneler
 description: Cora'nın bir ölçüm, uyarı, besleme, saat ya da çevrimdışı kalan cihaz karşısında kendi başına harekete geçmesini sağlayın ve eylemleri tek dokunuşluk sahnelerde toplayın.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Her otomasyonun üç parçası vardır.
 | **Bir besleme başladığında** | Akvaryumda bir besleme başladığında. **Besleme kaynağı**'nı seçin: **Herhangi bir besleme**, **Neptune Apex besleme döngüsü**, **Jecod pompa beslemesi** ya da **Cora'nın başlattığı bir besleme** (Cora Mobile'dan, bir otomasyondan ya da Cora Assistant'tan). Her beslemede bir pompayı ya da skimmer'ı kapatmak için kullanın |
 
 **Bir priz açıldığında veya kapandığında**, Cora prizin değiştiğini gördüğünde çalışır, bu yüzden açma kapamayı biraz geriden izleyebilir. Açma kapama olmadan otomatik ile elle arasında geçen bir priz sayılmaz. İzlediği prizi kendisi açıp kapatan bir kural, yeniden çalışabilmek için en az 2 dakika bekler. Seçilecek bir şey yoksa *Akvaryumlarında henüz priz bulunamadı.* yazar.
+Meross prizleri için de çalışır. Apex prizleri herkese açıktır.
 
 **Bir uyarı tetiklendiğinde** ile **Uyarı türü** şunları sunar:
 
@@ -51,6 +52,7 @@ Her otomasyonun üç parçası vardır.
 - **Bir cihaz rapor vermeyi bırakır**: bir cihaz sustu. Cihaz türünü seçin, örneğin Neptune Apex, Red Sea ya da AquaWiz. [Uyarılar](/help/mobile-alerts#stopped-reporting) sayfasındaki aynı *veri göndermiyor* uyarısını kullanır, bu yüzden tetiklenmeden önceki bekleme kendi uyarı ayarınızdır
 - **Herhangi bir cihaz sorunu** ya da **Belirli bir cihaz sorunu** ve sonra aşağıdaki listeden istediğiniz sorun
 - **Tek bir ölçümle ilgili uyarı**: seçtiğiniz tek bir ölçüm için
+- **Skimmer kabı dolu** ve **Skimmer çıktısı değişti** (Skimmer Gözcüsü). **Bir cihaz veri göndermeyi bırakır** için ayrıca EcoTech (ağ, ışık, dozajlayıcı), Kamera, Inkbird, Hydor, GNC ve ATI görürsünüz.
 
 Seçebileceğiniz cihaz sorunları:
 
@@ -59,6 +61,10 @@ Seçebileceğiniz cihaz sorunları:
 - Bir Jecod dalga pompası arızası
 - **AquaWiz pompa arızası**, **AquaWiz su seviyesi**, **AquaWiz pH probu arızalı** ve **AquaWiz pH probunun ömrü bitmek üzere**
 - **ReefATO+ arızası**, **ReefMat arızası**, **ReefDose arızası** ve **ReefRun arızası**
+- **EcoTech cihaz arızası**, **EcoTech ışığı çok sıcak** ve **EcoTech saati kaymış**
+- **GNC ışığı çok sıcak**
+- **ATI Straton çok sıcak** ve **ATI Straton saati yanlış**
+- **Versa beslemeden sonra hâlâ duraklatılmış**
 
 :::tip Cora Max'iniz düştüğünde haberiniz olsun
 **Bir cihaz çevrimdışı olduğunda** ve **Bana bildirim gönder** içeren bir kural, ekipmanınızı okuyan Cora Max'in elektriği ya da Wi-Fi'si kesildiğinde size haber verir. Başka bir markanın ekipmanı için **Bir uyarı tetiklendiğinde** ve ardından **Bir cihaz rapor vermeyi bırakır** seçeneğini kullanın.
@@ -76,10 +82,15 @@ Türler şunlardır:
 - **Parametre bir aralığın içinde / dışında**
 - **Uyarı etkin**
 - **Priz açık / kapalı**: bir Apex prizi için
+- **Bir Meross prizi açık veya kapalı**
 - **Cihaz çevrimiçi / çevrimdışı**: **Cihaz türü**'nü seçin, **Cora cihazı** ya da **Bir akvaryumdaki başka bir marka**, sonra cihazı
 - **Cihaz çalışıyor, dolduruyor, besleme modunda, duraklatılmış veya bir modda**: bir **Cihaz ve durum** seçin, sonra cihazın o durumda olup olmadığını. Durumlar **Çalışıyor**, **Dolduruyor**, **Besleme modu açık** ve **Duraklatıldı**, her birinin karşıtıyla birlikte. Yakın zamanda rapor vermemiş bir cihaz bilinmiyor sayılır ve koşul o zaman karşılanmaz. Akvaryumdaki hiçbir cihaz ne yaptığını bildirmiyorsa liste *Bu akvaryumdaki hiçbir cihaz henüz ne yaptığını bildirmiyor.* der
 - **Günün saati**: 22:00 ile 06:00 gibi bir zaman aralığı
 - **Önceki bir adımın sonucuna göre**: önceki bir adımın **TAMAM** mı geçtiğini yoksa **Atlandı** mı olduğunu kontrol eder. "Bunu dene, işe yaramadıysa onun yerine şunu yap" için kullanın
+- **Varlık sensörü ışığı**: **Karanlık** ya da **Aydınlık**. Sensör ışık değerini yalnızca birini algıladığı sürece günceller, bu yüzden bir değeri olana kadar koşul karşılanmaz
+- **Varlık sensöründe biri var**: **Şu anda**, sensör birini görüyor ya da kimseyi görmüyor
+- **Cihaz açık / kapalı**: bir IR cihazı için, bir **Mod** ile. Cora cihazın kendisini değil, gönderdiği son komutu kontrol eder
+- Cihaz durumu listesinde ayrıca zamanlı bir modda olan bir ATI Straton kontrolörü (**Zamanlı bir modda**, ya da **Kısık modunda**, **Fotoğraf modunda** gibi) bulunur
 
 Birden fazla koşul varsa **Eşleşme**'yi **Hepsi (VE)** ya da **Herhangi biri (VEYA)** olarak ayarlayın.
 
@@ -113,6 +124,9 @@ Ekipman gerektiren bir eylem, akvaryumlarınızdan birinde o ekipman varsa gör�
 | **Bir Jecod pompasını veya dalga pompasını kontrol et** | Bir Jecod pompasının akışını, dalga modunu ya da gücünü ayarlar ya da **Besleme için duraklat**. Besleme bittiğinde akvaryumdaki Cora Max pompayı eski haline getirir. Yalnızca Bluetooth ile konuşan bir pompa kullanılamaz: *Yalnızca Bluetooth: Cora otomasyonlardan ona ulaşamaz* |
 | **AquaWiz'i şimdi oku** | AquaWiz KH Kontrolörü'nden yeni bir ölçüm ister. AquaWiz başına en fazla 15 dakikada bir. Daha erken çalışan bir kural okumayı atlar |
 | **Cora Assistant'ı başlat** | Bu akvaryumdaki her Cora Max'te ya da birinde sesli oturum başlatır. Yalnızca Cora Max'i olan bir akvaryumda sunulur. Cora Max onu yalnızca istek 2 dakikadan eski değilse başlatır |
+| **Bir Meross prizini kontrol et** | Bir Meross uzatma prizinin prizini **Açık** ya da **Kapalı** yapar. Otomatik modu yoktur |
+| **Bir Hydor dalga pompasını kontrol et** | Bir Hydor pompasının modunu ve akışını ayarlar, onu kapatır, kayıtlı programını çalıştırır ya da besleme için duraklatır. Bkz. [Hydor](/help/mobile-hydor#automations) |
+| **Bir EcoTech, GNC veya ATI cihazını kontrol et** | Bir Radion'un yoğunluğunu ya da sahnesini ayarlar veya **Ay ışığını aç ya da kapat**. Bir Versa'dan dozaj yapar, **kap yeniden dolduruldu** işaretler (kalan miktarı dolu kaba ayarlar ve dozaj yapmaz, bu yüzden yeniden doldurduğunuz gün kullanın) ya da **kap boyutunu ayarlar**. Herhangi birini zamanlamasına döndürür. Bir GNC ışığı için: **Fırtına başlat** (1 ile 60 dakika arası) ya da **Fırtınayı durdur**. Bir ATI Straton X ışığı için adımda ışığı seçin: yerleşik veya kaydedilmiş bir zamanlamaya geçin, **Kısık**, **Fotoğraf** ya da **Balık** modunu 1 ile 60 dakika arasında başlatın veya bitirin, parlaklığı zamanlamanın yüzdesi olarak ayarlayın ya da **Saatini ayarla**. Bkz. [ATI Straton X ışıkları](/help/mobile-straton#automations-voice-activity) |
 | **Bana bildirim gönder** | Kendi **Başlık** ve **Mesaj**'ınızla kendinize bir bildirim gönderir |
 | **Sonraki adımdan önce bekle** | Devam etmeden önce duraklar |
 | **Bir sahne çalıştır** | Bu kuralın içinden bir sahne çalıştırır |
@@ -164,7 +178,7 @@ Bir sahne çalıştıktan sonra, başarısız olan ya da çalışmayan her şey 
 4. Her şeyi geri açan ikinci bir sahne oluşturun ve onun için **Beslemeyi bitir**'i seçin.
 5. Panoda **Besle**'ye, ardından başlangıç sahnenize dokunun. İşiniz bitince bitiş sahnenize dokunun.
 
-Bir sahne bir ReefRun duraklamasını (pompa kapalı ve açık) ve bir Apex besleme döngüsünü başlatıp bitirebilir. Jecod beslemesi ayarlanan süre dolunca kendiliğinden biter.
+Bir sahne bir ReefRun duraklamasını (pompa kapalı ve açık) ve bir Apex besleme döngüsünü başlatıp bitirebilir. Aynısını EcoTech ve Hydor için de yapabilir. Jecod beslemesi ayarlanan süre dolunca kendiliğinden biter.
 
 :::warning Ana pompayı ve ısıtıcıyı yeniden açın
 **Beslemeyi başlat** ana pompayı ya da ısıtıcıyı kapatıyorsa **Beslemeyi bitir** onları yeniden açmalıdır. Bir Apex prizini yeniden **Otomatik** konumuna alın. **Beslemeyi başlat** sahnesinde **Süre**'yi de ayarlayın: süre dolunca Cora prizleri kendiliğinden eski haline getirir. Diğer ekipman sahnenin bıraktığı gibi kalır, bu yüzden onu yine **Beslemeyi bitir**'in yeniden başlatması gerekir.

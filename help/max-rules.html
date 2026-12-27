@@ -95,6 +95,13 @@
 <li><a href="/help/mobile-schedules">Scheduling equipment</a></li>
 <li><a href="/help/mobile-probes">Parameter Mapping and probes</a></li>
 <li><a href="/help/mobile-consumables">Consumables and refill alerts</a></li>
+<li><a href="/help/mobile-cameras">Cameras and Skimmer Watch</a></li>
+<li><a href="/help/mobile-ecotech">EcoTech lights and dosers</a></li>
+<li><a href="/help/mobile-gnc">GNC lights</a></li>
+<li><a href="/help/mobile-straton">ATI Straton X lights</a></li>
+<li><a href="/help/mobile-hydor">Hydor Koralia Wi-Fi pumps</a></li>
+<li><a href="/help/mobile-meross">Meross power strips</a></li>
+<li><a href="/help/mobile-lights">Light groups, light map and layout</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
 <li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
+<li><a href="/help/mobile-stocking">Before you buy an animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/help/mobile-assistant">Asking Cora</a></li>
 <li><a href="/help/mobile-icp-health">ICP and health reports</a></li>
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
+<li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
+<li><a href="/help/mobile-supplements">The Supplement Library</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/help/max-controls">Outlets and controls</a></li>
 <li><a href="/help/max-device-control">Controlling equipment from Cora Max</a></li>
 <li><a href="/help/max-devices">Devices and device health</a></li>
+<li><a href="/help/max-meross">Meross power strips on Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Alerts and automation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/help/max-intelligence">Reef Buddy and reports</a></li>
 <li><a href="/help/max-voice">Talking to Cora</a></li>
+<li><a href="/help/max-knowledge">Cora Knowledge on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -191,17 +204,19 @@
 <h2 id="triggers">What can wake an automation</h2>
 <p>Tap <strong>Add trigger</strong>. Pick a <strong>Type</strong>, fill in its fields, and tap <strong>Add</strong>. You can add several triggers. If you have more than one tank, a trigger that reads a tank also asks for the <strong>Tank</strong>.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Trigger</th><th>Fires when</th></tr></thead><tbody><tr><td data-th="Trigger"><strong>When a reading changes</strong></td><td data-th="Fires when">A <strong>Reading</strong> crosses a value you set. Pick the <strong>Direction</strong>: <strong>Rising</strong>, <strong>Falling</strong> or <strong>Any change</strong></td></tr><tr><td data-th="Trigger"><strong>When an alert fires</strong></td><td data-th="Fires when">An alert is <strong>Raised</strong>, <strong>Cleared</strong>, or either, set in <strong>When it is</strong>. Pick which alert in <strong>Alert</strong>, as the next table shows</td></tr><tr><td data-th="Trigger"><strong>At a time of day</strong></td><td data-th="Fires when">A <strong>Time</strong> of day, on the <strong>Days</strong> you pick (none picked is every day). It runs in your own timezone</td></tr><tr><td data-th="Trigger"><strong>When a Cora device goes offline or online</strong></td><td data-th="Fires when">A Cora device (pick it in <strong>Device</strong>) goes <strong>Offline</strong>, comes back <strong>Online</strong>, or either way, set in <strong>When it goes</strong></td></tr><tr><td data-th="Trigger"><strong>When a socket turns on or off</strong></td><td data-th="Fires when">An outlet switches, whatever switched it. Pick the <strong>Socket</strong> (from every tank on this Cora Max) and the <strong>Change</strong>: <strong>Turns on</strong>, <strong>Turns off</strong> or <strong>Turns on or off</strong></td></tr><tr><td data-th="Trigger"><strong>When a feed starts</strong></td><td data-th="Fires when">A feed begins on the tank. Pick <strong>Feed from</strong>: <strong>Any feed</strong>, <strong>Neptune™ Apex feed cycle</strong>, <strong>Jecod™ pump feed</strong> or <strong>A feed Cora started</strong> (from Cora Mobile, an automation or Cora Assistant). Use it to switch a pump or skimmer off for every feed</td></tr></tbody></table></div>
-<p><strong>When a socket turns on or off</strong> runs when Cora sees the outlet change, so it can follow the switch by a little. An outlet going between auto and manual without switching doesn't count. An automation that switches the same outlet it watches waits at least 2 minutes before it can run again. With nothing to pick, it says <em>No socket to watch yet.</em></p>
+<p><strong>When a socket turns on or off</strong> runs when Cora sees the outlet change, so it can follow the switch by a little. An outlet going between auto and manual without switching doesn't count. An automation that switches the same outlet it watches waits at least 2 minutes before it can run again. With nothing to pick, it says <em>No socket to watch yet.</em> It also works for Meross™ sockets. Apex outlets are open to everyone.</p>
 <aside class="cal cal-tip"><p class="cal-t">Hear about it when a Cora device drops off</p><p>An automation with <strong>When a Cora device goes offline or online</strong> and the step <strong>Send me a notification</strong> tells you when the Cora Max that reads your equipment loses power or Wi-Fi. For another brand's equipment (Neptune Apex, Red Sea™ and so on), choose <strong>When an alert fires</strong> and then <strong>A device stops reporting</strong>.</p></aside>
 <h3 id="which-alert">Which alert</h3>
 <p>With <strong>When an alert fires</strong>, the <strong>Alert</strong> list offers:</p>
 <div class="tw"><table class="stack"><thead><tr><th>Choice</th><th>What it covers</th></tr></thead><tbody><tr><td data-th="Choice"><strong>Any alert</strong></td><td data-th="What it covers">Every alert on the tank</td></tr><tr><td data-th="Choice"><strong>Leak</strong></td><td data-th="What it covers">A leak alert</td></tr><tr><td data-th="Choice"><strong>Threshold</strong></td><td data-th="What it covers">A reading outside its healthy range</td></tr><tr><td data-th="Choice"><strong>Rate of change</strong></td><td data-th="What it covers">A reading moving faster than you allow</td></tr><tr><td data-th="Choice"><strong>A device stops reporting</strong></td><td data-th="What it covers">A device went quiet. Pick the kind of device, for example Neptune Apex, Red Sea or AquaWiz™. Cora uses the same <em>stopped reporting</em> alert as in <a href="/help/mobile-alerts#stopped-reporting">Alerts</a>, so the wait before it fires is your own alert setting</td></tr><tr><td data-th="Choice"><strong>Any device problem</strong></td><td data-th="What it covers">Any of the problems in the next list</td></tr><tr><td data-th="Choice"><strong>A specific device problem</strong></td><td data-th="What it covers">One problem you pick from the next list</td></tr><tr><td data-th="Choice"><strong>An alert on one reading</strong></td><td data-th="What it covers">An alert on a single reading you pick</td></tr></tbody></table></div>
+<p>Skimmer Watch adds two more choices: <strong>Skimmer cup full</strong> and <strong>Skimmer output changed</strong>. For <strong>A device stops reporting</strong>, you also see EcoTech™ (network, light, doser), Camera, Inkbird™, Hydor™, GNC™ and ATI™.</p>
 <p>The device problems you can pick:</p>
-<ul><li><strong>Trident fault</strong> and <strong>Trident NP fault</strong></li><li><strong>DŌS head on hold</strong>, <strong>DŌS missed dose</strong>, <strong>DŌS dosing fault</strong> and <strong>DŌS water change in and out apart</strong></li><li>A Jecod wavemaker fault</li><li><strong>AquaWiz pump fault</strong>, <strong>AquaWiz water level</strong>, <strong>AquaWiz pH probe failed</strong> and <strong>AquaWiz pH probe near end of life</strong></li><li><strong>ReefATO+ fault</strong>, <strong>ReefMat fault</strong>, <strong>ReefDose fault</strong> and <strong>ReefRun fault</strong></li></ul>
+<ul><li><strong>Trident fault</strong> and <strong>Trident NP fault</strong></li><li><strong>DŌS head on hold</strong>, <strong>DŌS missed dose</strong>, <strong>DŌS dosing fault</strong> and <strong>DŌS water change in and out apart</strong></li><li>A Jecod wavemaker fault</li><li><strong>AquaWiz pump fault</strong>, <strong>AquaWiz water level</strong>, <strong>AquaWiz pH probe failed</strong> and <strong>AquaWiz pH probe near end of life</strong></li><li><strong>ReefATO+ fault</strong>, <strong>ReefMat fault</strong>, <strong>ReefDose fault</strong> and <strong>ReefRun fault</strong></li><li><strong>EcoTech device fault</strong>, <strong>EcoTech light too hot</strong> and <strong>EcoTech clock is off</strong></li><li><strong>GNC light too hot</strong></li><li><strong>ATI Straton too hot</strong> and <strong>ATI Straton clock is wrong</strong></li><li><strong>Versa still paused after a feed</strong></li></ul>
 <h2 id="conditions">Conditions</h2>
 <p>Conditions decide whether a block's steps run. Under <strong>If</strong> (or <strong>Else if</strong>), tap <strong>Add condition</strong>, pick a <strong>Type</strong> and fill it in. For a device or an outlet you pick the device itself, from every tank on this Cora Max, listed under each tank's name. If a tank can't be read, Cora Max says <em>Could not check &lt;tank&gt;.</em> and shows <strong>Retry</strong>.</p>
-<div class="tw"><table class="stack"><thead><tr><th>Condition</th><th>Checks</th></tr></thead><tbody><tr><td data-th="Condition"><strong>Reading above or below a value</strong></td><td data-th="Checks">A <strong>Reading</strong>, with <strong>Compare</strong> and a <strong>Value</strong></td></tr><tr><td data-th="Condition"><strong>Reading inside or outside a range</strong></td><td data-th="Checks">A <strong>Reading</strong> against a <strong>Min</strong> and a <strong>Max</strong>. Turn on <strong>Inside the range</strong> for "between", off for "outside". Min must be lower than Max</td></tr><tr><td data-th="Condition"><strong>Alert active or clear</strong></td><td data-th="Checks">Whether an <strong>Alert</strong> is active right now (<strong>Is active</strong>) or not</td></tr><tr><td data-th="Condition"><strong>Apex outlet is on or off</strong></td><td data-th="Checks">An Apex <strong>Outlet</strong>, <strong>Is on</strong> or off</td></tr><tr><td data-th="Condition"><strong>Cora device is online or offline</strong></td><td data-th="Checks">A <strong>Device</strong>, <strong>Is online</strong> or offline</td></tr><tr><td data-th="Condition"><strong>Device is running, filling, feeding, paused or in a mode</strong></td><td data-th="Checks">Pick a <strong>Device and state</strong>, then whether it is in that state or not. The states are <strong>Running</strong>, <strong>Filling</strong>, <strong>Feed mode on</strong> and <strong>Paused</strong>, each with its opposite. A device that has not reported recently counts as unknown, and the condition is then not met. If no device on the tank reports what it is doing, the list says <em>No device on this tank reports what it is doing yet.</em></td></tr><tr><td data-th="Condition"><strong>Time of day</strong></td><td data-th="Checks">A window, <strong>From</strong> and <strong>To</strong>. The two times must differ</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Condition</th><th>Checks</th></tr></thead><tbody><tr><td data-th="Condition"><strong>Reading above or below a value</strong></td><td data-th="Checks">A <strong>Reading</strong>, with <strong>Compare</strong> and a <strong>Value</strong></td></tr><tr><td data-th="Condition"><strong>Reading inside or outside a range</strong></td><td data-th="Checks">A <strong>Reading</strong> against a <strong>Min</strong> and a <strong>Max</strong>. Turn on <strong>Inside the range</strong> for "between", off for "outside". Min must be lower than Max</td></tr><tr><td data-th="Condition"><strong>Alert active or clear</strong></td><td data-th="Checks">Whether an <strong>Alert</strong> is active right now (<strong>Is active</strong>) or not</td></tr><tr><td data-th="Condition"><strong>Apex outlet is on or off</strong></td><td data-th="Checks">An Apex <strong>Outlet</strong>, <strong>Is on</strong> or off</td></tr><tr><td data-th="Condition"><strong>A Meross socket is on or off</strong></td><td data-th="Checks">That socket, on or off</td></tr><tr><td data-th="Condition"><strong>Cora device is online or offline</strong></td><td data-th="Checks">A <strong>Device</strong>, <strong>Is online</strong> or offline</td></tr><tr><td data-th="Condition"><strong>Device is running, filling, feeding, paused or in a mode</strong></td><td data-th="Checks">Pick a <strong>Device and state</strong>, then whether it is in that state or not. The states are <strong>Running</strong>, <strong>Filling</strong>, <strong>Feed mode on</strong> and <strong>Paused</strong>, each with its opposite. A device that has not reported recently counts as unknown, and the condition is then not met. If no device on the tank reports what it is doing, the list says <em>No device on this tank reports what it is doing yet.</em></td></tr><tr><td data-th="Condition"><strong>Time of day</strong></td><td data-th="Checks">A window, <strong>From</strong> and <strong>To</strong>. The two times must differ</td></tr></tbody></table></div>
 <p>When a block has more than one condition, choose how they combine: <strong>All of these</strong> or <strong>Any of these</strong>.</p>
+<p>A device-state condition also covers an ATI Straton controller in a timed mode (<strong>In a timed mode</strong>, or <strong>In Dim mode</strong>, <strong>In Photo mode</strong> and so on).</p>
 <h2 id="branches">If, Else if and Anytime</h2>
 <p>An automation can do different things in different cases. Its first block is <strong>If</strong>. Tap <strong>Add else if</strong> to add another block under it. Cora runs the first block whose conditions hold, and no more.</p>
 <ul><li><strong>Add else if</strong> is greyed out until <strong>If</strong> has a condition: <em>Add a condition to If before adding another branch.</em></li><li>The last block may have no condition. It is called <strong>Otherwise</strong>, and it runs when no block above it matched. Only the last block can be without a condition: <em>Only the last branch can have no condition. Add a condition to it or remove the branches after it.</em></li><li>Tap the trash can on a block to remove it (<strong>Remove this branch</strong>). The <strong>If</strong> block cannot be removed.</li><li>Every block that has conditions needs at least one step: <em>Every branch with conditions needs a step. Add one or remove the branch.</em></li></ul>
@@ -226,7 +241,7 @@
 <h2 id="scenes-and-child-lock">Automations, scenes and child lock</h2>
 <ul><li>An automation can run a scene with the step <strong>Run a scene</strong>, and switch another automation or scene on or off with <strong>Turn an automation or scene on or off</strong>. A scene can also contain those two steps. Cora won't run a scene that calls itself.</li><li>While <a href="/help/max-settings#child-lock">Child lock</a> has locked the screen, every tap is ignored, so you can't open, change or switch an automation from it, like every other control. Unlock it first. Automations keep running while the screen is locked.</li></ul>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-automation"><span>Previous</span><b>Scenes on Cora Max</b></a><a class="pn-n" href="/help/max-records"><span>Next</span><b>Journal, livestock and maintenance</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.428 and Cora Mobile 1.4.77. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -617,7 +632,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=3acb3a9fe0').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

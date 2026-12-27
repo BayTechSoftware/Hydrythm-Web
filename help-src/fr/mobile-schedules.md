@@ -9,7 +9,7 @@ group: Equipment
 
 Cette page explique comment donner à une pompe Jecod un **programme journalier** : un ensemble de périodes, chacune avec sa propre intensité, qui se répète tous les jours. Ouvrez-le depuis **Appareils** → touchez la pompe.
 
-Les lampes et pompes d’autres marques gardent leurs programmes sur leurs propres pages : les ReefDose de Red Sea dans [Contrôler votre équipement](/help/mobile-device-control#red-sea).
+Les lampes et pompes d’autres marques gardent leurs programmes sur leurs propres pages : [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor), et les ReefDose de Red Sea dans [Contrôler votre équipement](/help/mobile-device-control#red-sea).
 
 ![La page d’une pompe Jecod dans Cora Mobile avec son programme](img/mobile-schedules.webp "Mode nourrissage et Mode manuel, ce que fait la pompe en ce moment, puis son programme avec le graphique de la journée.")
 
@@ -49,6 +49,8 @@ Touchez **Appliquer** en bas pour envoyer le programme à la pompe. Cora écrit 
 Le menu ⋮ contient **Copier depuis une autre pompe**, **Anti-sync depuis**, **Copier vers d'autres pompes**, **Charger…** et **Enregistrer sous…**.
 
 
+Une pompe Hydor Koralia Wi-Fi utilise le même éditeur, avec des plages à l’heure ou à la demi-heure qui se répètent chaque jour. La pompe ne fait que recevoir des commandes : sa page affiche donc le programme que Cora a envoyé en dernier, pas ce que la pompe indique. Voir [Pompes Hydor](/help/mobile-hydor#schedule).
+
 :::warning Appliquer écrit le programme dans l’appareil
 Quand vous touchez **Appliquer** dans l’éditeur ou dans **Régler la vitesse**, Cora envoie le programme à l’équipement, qui l’exécute avec sa propre horloge. Il continue de tourner, que Cora puisse le joindre ou non.
 :::
@@ -57,8 +59,8 @@ Quand vous touchez **Appliquer** dans l’éditeur ou dans **Régler la vitesse*
 
 Si plusieurs pompes doivent se comporter de la même façon, créez un programme et copiez-le. Vous pouvez copier dans les deux sens, et rien n’est envoyé avant que vous touchiez **Appliquer**.
 
-- **Copier depuis…** (sous **Programmes** ; dans le menu ⋮ de l’éditeur, c’est **Copier depuis une autre pompe**) reprend le programme d’une autre pompe de brassage, sur n’importe lequel de vos aquariums. Chaque période reçoit le mode le plus proche dont dispose cette pompe, les vitesses sont limitées à ce qu’elle peut faire, et **Ce qui change sur cette pompe** liste chaque changement. **Charger dans l’éditeur** place la copie dans l’éditeur de cette pompe, où vous pouvez l’ajuster puis toucher **Appliquer**. Une pompe dont Cora n’a pas encore lu le programme est grisée, avec la raison.
-- **Copier le programme vers…** donne la journée de cette pompe à d’autres pompes de n’importe lequel de vos aquariums, chacune listée sous la forme *Aquarium · Pompe*. Cochez les pompes et touchez **Vérifier**. Rien n’est encore envoyé. **Vérifier les copies** liste chaque pompe avec son état, **Non enregistré**, **Enregistré sur la pompe** ou **Échec** avec la raison, et le nombre de changements qu’elle reçoit. **Ouvrir l'éditeur** ouvre l’éditeur propre de cette pompe sur la journée copiée, avec son propre **Appliquer**, qui l’envoie à cette pompe seulement. Si un enregistrement échoue, le brouillon est gardé pour que vous puissiez réessayer. Si vous partez alors que certaines pompes ne sont pas enregistrées, Cora demande d’abord *Abandonner les copies non enregistrées ?*
+- **Copier depuis…** (sous **Programmes** ; dans le menu ⋮ de l’éditeur, c’est **Copier depuis une autre pompe**) reprend le programme d’une autre pompe de brassage, sur n’importe lequel de vos aquariums : une pompe Jecod ou Hydor. Chaque période reçoit le mode le plus proche dont dispose cette pompe, les vitesses sont limitées à ce qu’elle peut faire, et **Ce qui change sur cette pompe** liste chaque changement. **Charger dans l’éditeur** place la copie dans l’éditeur de cette pompe, où vous pouvez l’ajuster puis toucher **Appliquer**. Une pompe dont Cora n’a pas encore lu le programme est grisée, avec la raison.
+- **Copier le programme vers…** donne la journée de cette pompe à d’autres pompes de n’importe lequel de vos aquariums (Jecod ou Hydor), chacune listée sous la forme *Aquarium · Pompe*. Cochez les pompes et touchez **Vérifier**. Rien n’est encore envoyé. **Vérifier les copies** liste chaque pompe avec son état, **Non enregistré**, **Enregistré sur la pompe** ou **Échec** avec la raison, et le nombre de changements qu’elle reçoit. **Ouvrir l'éditeur** ouvre l’éditeur propre de cette pompe sur la journée copiée, avec son propre **Appliquer**, qui l’envoie à cette pompe seulement. Si un enregistrement échoue, le brouillon est gardé pour que vous puissiez réessayer. Si vous partez alors que certaines pompes ne sont pas enregistrées, Cora demande d’abord *Abandonner les copies non enregistrées ?*
 
 ## Garder et partager un programme
 

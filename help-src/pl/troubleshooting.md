@@ -13,6 +13,9 @@ Znajdź grupę, do której należy Twój problem, a potem komunikat albo objaw, 
 - [Polecenie nie przeszło](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Alerty, powiadomienia i codzienne podsumowanie](#alerts-and-notifications)
+
+- [Kamery i Monitor odpieniacza](#cameras-and-skimmer-watch)
+
 - [Cora Assistant i głos](#cora-assistant-and-voice)
 - [Wyniki z laboratorium i raporty zdrowia](#lab-results-and-health-reports)
 - [Język, jednostki i logowanie](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Karta z tym tytułem zakrywa ekran: *Cora Max nie może połączyć się z Twoim
 3. Jeśli po dotknięciu **Uruchom ponownie** nic się nie restartuje, uruchom Cora Max ponownie, wyłączając i włączając jego zasilanie.
 
 
+Gdy sieć EcoTech zamilknie, Cora Assistant może zrestartować dla Ciebie Bluetooth tego Cora Max, tak jak **Uruchom ponownie**. Mówi Ci, że to przerywa każde połączenie Bluetooth tego Cora Max, i czeka na Twoje tak. Zwykłe „poszukaj go” pozostaje odczytem.
+
+
 ### Zmiana nazwy Cora Max w telefonie nie zmienia tego, co pokazuje {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 Nazwa ustawiona w telefonie to etykieta tego urządzenia na koncie. Nazwa, którą Cora Max pokazuje na własnym ekranie parowania, może być inna.
@@ -368,6 +374,22 @@ Usunięte akwarium jest zachowane ze względu na historię, ale nie wysyła aler
 
 Więcej w [Zarządzaniu akwariami](/help/mobile-tanks).
 
+## Kamery i Monitor odpieniacza {#cameras-and-skimmer-watch}
+
+Ich konfigurację opisują [Kamery i Monitor odpieniacza](/help/mobile-cameras).
+
+### Monitor odpieniacza pokazuje komunikat zamiast poziomu w kubku {#skimmer-watch-messages}
+
+- **Najpierw zaznacz kubek**: Monitor odpieniacza jeszcze nie wie, gdzie jest kubek. Dotknij **Zaznacz kubek** i przeciągnij na niego ramkę.
+- **Brak kalibracji: opróżnij kubek i dotknij Kubek jest teraz pusty**: zrób dokładnie to, z pustym kubkiem.
+- **Ramka przesunięta: skalibruj ponownie**: przesunięto ramkę, więc skalibruj ponownie z pustym kubkiem.
+- **Niepewne (niska pewność)**: obraz nie był wystarczająco wyraźny. Przeczytaj **Wskazówki dla kamery** na ekranie Monitora odpieniacza, a potem poczekaj na następne sprawdzenie albo dotknij **Sprawdź teraz**.
+- **Niepewne (N%)**: Cora Max widzi drugi poziom prawie tak samo prawdopodobny jak pierwszy i może dalej pokazywać poprzedni. Dotknij **Ustaw poziom** i przeciągnij linię na powierzchnię cieczy. Zobacz [Nauczenie Cory poziomu](/help/mobile-cameras#skimmer-watch-teach).
+- **Zbyt jasne światło za kubkiem**: wyłącz światło za kubkiem albo ustaw widzenie nocne kamery na zawsze włączone.
+- **Cora Max nie mógł pobrać obrazu z kamery.**: sprawdź, czy kamera jest zasilana i online i czy Cora Max, który ją odczytuje, jest włączony.
+- **Ostatnie sprawdzenie nie powiodło się.**: dotknij **Sprawdź teraz**. Jeśli błąd się powtarza, sprawdź kamerę i Cora Max.
+- **Brak odczytu. Cora Max sprawdza co 15 minut.**: poczekaj na pierwsze sprawdzenie.
+- **Monitor odpieniacza wymaga bezpłatnego okresu próbnego lub płatnego planu.**: Monitor odpieniacza jest częścią bezpłatnego okresu próbnego i płatnych planów.
 
 ## Cora Assistant i głos {#cora-assistant-and-voice}
 

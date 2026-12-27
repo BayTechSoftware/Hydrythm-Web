@@ -42,6 +42,7 @@ Ayrıntılar [Cora'ya sorun](/help/mobile-assistant) sayfasında.
 
 Akvaryumu işletirken başvurduğunuz bilgiler. **Takviye Kütüphanesi**, dozladığınız ürünlerin yoğunluğunu tutar; dozaj hesaplayıcı da Assistant da bunu kullanır. Ayrıntılar [Dozaj](/help/mobile-dosing) sayfasında.
 
+Sekmede ayrıca [kartları, araması ve kendi fotoğraflarınızla](/help/mobile-library) **Balık Kütüphanesi**, **Mercan Kütüphanesi** ve **Omurgasızlar Kütüphanesi** vardır. Orada ayrıca [bir canlıyı almadan önce kontrol edebilirsiniz](/help/mobile-stocking).
 
 ## Zeka {#intelligence}
 

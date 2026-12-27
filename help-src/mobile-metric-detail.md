@@ -75,6 +75,14 @@ Readings older than 90 days can't be excluded or brought back.
 Only exclude a reading you know is invalid. If you just don't like a reading but can't find anything wrong with it, it's real data. Removing it makes every later comparison less honest.
 :::
 
+## Where is my alkalinity going? {#alkalinity-use}
+
+With a paid plan or the free trial, the **Daily use** card of alkalinity has the button **Where is my alkalinity going?**. The alkalinity page under [Water chemistry](/help/mobile-library#elements) leads there too.
+
+The page shows how much your alkalinity falls or rises a day, what dosing puts back and your last days in a chart. Under **Where it goes** it says where alkalinity is used: in skeleton, on heaters and pumps, and by bacteria. Cora measures the total and can't split it between the three.
+
+On Cora Max, open it from the **Daily use** card of the alkalinity history.
+
 ## Recording probe care {#recording-probe-care}
 
 Tap **Record probe care** (the sensor icon in the top bar) and pick what you did: calibrate, clean, replace, move or compare. Cora puts the date on that source, so a fresh calibration isn't mistaken for drift. Later, if the probe disagrees with something, you can see when it was last looked after. More in [Parameter Mapping](/help/mobile-probes).

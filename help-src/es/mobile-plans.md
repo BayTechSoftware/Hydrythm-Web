@@ -3,7 +3,7 @@ title: Planes y suscripciones
 description: Qué incluyen los planes Free, prueba gratuita, Essential, Advanced y Expert, cómo suscribirte o mejorar tu plan, dónde ver tu uso y cómo cancelar en iPhone o Android.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Hay tres planes, **Essential**, **Advanced** y **Expert**, cada uno mensual o an
 
 Las sesiones de voz tienen su propio contador, y cada respuesta hablada también gasta de tu cuota de mensajes. Todos los planes de pago incluyen Reef Buddy, la subida y el análisis de ICP de los laboratorios que Cora sabe leer, la comparación con tu propio historial y **Diseñar con IA** para los paneles (hasta 5 diseños correctos al día por acuario; el día se reinicia a medianoche UTC).
 
+La vigilancia del skimmer para una cámara en tu sump necesita un plan de pago o la prueba gratuita. Más información en [Cámaras](/help/mobile-cameras).
 
 :::note El plan Expert no es la pantalla Cora Max
 El **plan Expert** es una suscripción. **Cora Max** es la pantalla que está junto a tu acuario. No necesitas uno para tener el otro.

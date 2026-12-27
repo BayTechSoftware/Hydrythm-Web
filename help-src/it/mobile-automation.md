@@ -3,7 +3,7 @@ title: Automazioni e scene
 description: Fai agire Cora da sola quando cambia una lettura, scatta un avviso, inizia un'alimentazione, arriva un'ora o un dispositivo va offline, e raggruppa le azioni in scene.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Aggiungi uno o più trigger in **Quando: qualsiasi trigger**. Uno qualsiasi di q
 | **Quando inizia un'alimentazione** | Inizia un'alimentazione sulla vasca. Scegli **Alimentazione da**: **Qualsiasi alimentazione**, **Ciclo di alimentazione Neptune Apex**, **Alimentazione pompa Jecod** o **Un'alimentazione avviata da Cora** (da Cora Mobile, da un'automazione o da Cora Assistant). Usalo per spegnere una pompa o uno schiumatoio a ogni alimentazione |
 
 **Quando una presa si accende o si spegne** parte quando Cora vede la presa cambiare, quindi può arrivare un po' dopo la commutazione. Una presa che passa da auto a manuale senza commutarsi non conta. Una regola che commuta la stessa presa che controlla aspetta almeno 2 minuti prima di poter ripartire. Se non c'è nulla da scegliere, dice *Nessuna presa trovata sulle tue vasche.*
+Funziona anche con le prese Meross. Le prese Apex sono aperte a tutti.
 
 Con **Quando un avviso scatta**, **Tipo di avviso** offre:
 
@@ -51,6 +52,7 @@ Con **Quando un avviso scatta**, **Tipo di avviso** offre:
 - **Un dispositivo smette di rispondere**: un dispositivo è rimasto in silenzio. Scegli il tipo di dispositivo, per esempio Neptune Apex, Red Sea o AquaWiz. Usa lo stesso avviso di *dispositivo che non invia più dati* di [Avvisi](/help/mobile-alerts#stopped-reporting), quindi l'attesa prima che scatti è la tua impostazione di avviso
 - **Qualsiasi problema di un dispositivo**, oppure **Un problema specifico di un dispositivo** e poi quello che vuoi, dall'elenco qui sotto
 - **Un avviso su una lettura**, per una singola lettura che scegli
+- **Bicchiere schiumatoio pieno** e **Resa dello schiumatoio cambiata** (Controllo schiumatoio). Per **Un dispositivo smette di inviare dati**, vedi anche EcoTech (rete, luce, dosatore), Telecamera, Inkbird, Hydor, GNC e ATI.
 
 I problemi di un dispositivo che puoi scegliere:
 
@@ -59,6 +61,10 @@ I problemi di un dispositivo che puoi scegliere:
 - Un guasto di una pompa di movimento Jecod
 - **Guasto della pompa AquaWiz**, **Livello dell'acqua AquaWiz**, **Sonda pH AquaWiz guasta** e **Sonda pH AquaWiz a fine vita**
 - **Guasto ReefATO+**, **Guasto ReefMat**, **Guasto ReefDose** e **Guasto ReefRun**
+- **Guasto di un dispositivo EcoTech**, **Luce EcoTech troppo calda** e **L'orologio EcoTech è sfasato**
+- **Luce GNC troppo calda**
+- **ATI Straton troppo caldo** e **Orologio dell'ATI Straton sbagliato**
+- **Versa ancora in pausa dopo un pasto**
 
 :::tip Fatti avvisare quando il tuo Cora Max si scollega
 Una regola con **Quando un dispositivo va offline** e **Inviami una notifica** ti dice quando il Cora Max che legge la tua attrezzatura perde la corrente o il Wi-Fi. Per l'attrezzatura di un altro marchio, usa **Quando un avviso scatta** e poi **Un dispositivo smette di rispondere**.
@@ -76,10 +82,14 @@ I tipi sono:
 - **Parametro dentro / fuori un intervallo**
 - **Avviso attivo**
 - **Presa acceso / spento**, per una presa Apex
+- **Una presa Meross è accesa o spenta**
 - **Il dispositivo è online / offline**: scegli il **Tipo di dispositivo**, **Dispositivo Cora** o **Un altro marchio su una vasca**, poi il dispositivo
 - **Il dispositivo è in funzione, rabbocca, è in alimentazione, in pausa o in una modalità**: scegli **Dispositivo e stato**, poi se è in quello stato oppure no. Gli stati sono **In funzione**, **Sta rabboccando**, **Modalità alimentazione attiva** e **In pausa**, ciascuno con il suo contrario. Un dispositivo che non ha segnalato di recente conta come sconosciuto, e la condizione allora non è soddisfatta. Se nessun dispositivo della vasca segnala cosa sta facendo, l'elenco dice *Nessun dispositivo di questa vasca segnala ancora cosa sta facendo.*
 - **Ora del giorno**, una fascia come dalle 22:00 alle 06:00
 - **Come è andato un passo precedente**, che controlla se un passo precedente è andato **OK** o è stato **Saltato**. Usalo per "prova questo, e se non ha funzionato, fai invece quest'altro"
+- **Luce del sensore di presenza**: **Buio** o **Luminoso**. Il sensore aggiorna la luce solo mentre rileva qualcuno, quindi finché non ne ha una la condizione non è soddisfatta
+- **Qualcuno al sensore di presenza**: **In questo momento**, il sensore rileva qualcuno o non rileva nessuno
+- L'elenco degli stati comprende anche un controller ATI Straton in una modalità a tempo (**In una modalità a tempo**, oppure **In modalità Dim**, **In modalità Photo** e così via)
 
 Con più condizioni, imposta **Corrispondenza** su **Tutte (E)** o **Una qualsiasi (O)**.
 
@@ -113,6 +123,9 @@ Un'azione che richiede un'attrezzatura compare quando una delle tue vasche ce l'
 | **Controlla una pompa Jecod o di movimento** | Imposta flusso, modalità onda o potenza di una pompa Jecod, oppure **Pausa per l’alimentazione**. Il Cora Max nella vasca rimette la pompa com'era quando l'alimentazione finisce. Una pompa che comunica solo via Bluetooth non si può usare: *Solo Bluetooth: Cora non può raggiungerla dalle automazioni* |
 | **Leggi l'AquaWiz ora** | Chiede all'AquaWiz KH Controller una lettura nuova. Al massimo una volta ogni 15 minuti per AquaWiz. Una regola eseguita prima salta la lettura |
 | **Avvia Cora Assistant** | Avvia una sessione vocale su ogni Cora Max di questa vasca, o su uno solo. Viene proposta solo su una vasca che ha un Cora Max. Il Cora Max la avvia solo se la richiesta ha meno di 2 minuti |
+| **Controlla una presa Meross** | Mette una presa di una ciabatta Meross su **Accesa** o **Spenta**. Non ha una modalità automatica |
+| **Controlla una pompa di movimento Hydor** | Imposta modalità e flusso di una pompa Hydor, la spegne, esegue il suo programma salvato o la mette in pausa per l'alimentazione. Vedi [Hydor](/help/mobile-hydor#automations) |
+| **Controlla un dispositivo EcoTech, GNC o ATI** | Imposta intensità o scena di una Radion, oppure **Luce lunare accesa o spenta**. Dosa da un Versa, segna il suo **contenitore riempito** (porta la quantità rimasta al contenitore pieno e non dosa nulla, quindi usalo il giorno in cui lo riempi), oppure **imposta la capacità del contenitore**. Riporta uno qualsiasi di questi alla sua programmazione. Per una luce GNC: **Avvia un temporale** (da 1 a 60 minuti) o **Ferma il temporale**. Per una plafoniera ATI Straton X, scegli la plafoniera nel passo: passa a una programmazione integrata o salvata, avvia **Attenua**, **Foto** o **Pesci** da 1 a 60 minuti o terminalo, imposta la luminosità come % della programmazione, oppure **Imposta l'orologio**. Vedi [Plafoniere ATI Straton X](/help/mobile-straton#automations-voice-activity) |
 | **Inviami una notifica** | Ti invia una notifica push con il tuo **Titolo** e **Messaggio** |
 | **Attendi prima del passo successivo** | Fa una pausa prima di continuare |
 | **Avvia una scena** | Avvia una scena dall'interno di questa regola |
@@ -164,7 +177,7 @@ Dopo che una scena è stata eseguita, vedi cosa è successo passo per passo, com
 4. Crea una seconda scena che riaccende tutto, e per quella scegli **Fine pasto**.
 5. Tocca **Alimenta** sulla dashboard, poi la scena di inizio. Quando hai finito, tocca la scena di fine.
 
-Una scena può avviare e terminare una pausa ReefRun (pompa spenta e accesa) e un ciclo di alimentazione Apex. Un'alimentazione Jecod termina da sola dopo il tempo impostato.
+Una scena può avviare e terminare una pausa ReefRun (pompa spenta e accesa) e un ciclo di alimentazione Apex. Può fare lo stesso con EcoTech e Hydor. Un'alimentazione Jecod termina da sola dopo il tempo impostato.
 
 :::warning Riaccendi la pompa di risalita e il riscaldatore
 Se **Inizio pasto** spegne la pompa di risalita o il riscaldatore, **Fine pasto** deve riaccenderli. Per una presa Apex, rimettila su **Auto**. Imposta anche **Durata** nella scena **Inizio pasto**: quando scade, Cora ripristina da sola le prese. Il resto dell'attrezzatura resta come l'ha lasciato la scena, quindi **Fine pasto** deve comunque riavviarlo.

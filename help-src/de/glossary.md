@@ -24,6 +24,9 @@ Das Cora-Gerät, das antwortet, wenn du "Hey Cora" sagst. Du wählst es unter **
 
 Der AquaWiz KH Controller, ein Alkalinitätstester. Cora liest ihn über die eigene Cloud von AquaWiz. Siehe [Ausrüstung nach Marke](/help/equipment-by-brand).
 
+## ATI
+
+Der Hersteller der Riffleuchte Straton X. Ein Cora Max in der Nähe der Leuchte liest und steuert sie per Bluetooth. Du kannst ihren Zeitplan sehen, Dimmen, Foto oder Fisch starten, Farben einstellen und Zeitpläne wechseln, am Handy oder Cora Max, und sie automatisieren. Siehe [ATI-Straton-X-Leuchten](/help/mobile-straton).
 
 ## Auslöser {#trigger}
 
@@ -75,6 +78,9 @@ Eine Pumpe einer Neptune DŌS-Dosierpumpe. Du kannst jedem Kopf eine Aufgabe geb
 
 Ein Becken, das du entfernt hast. Seine Daten bleiben erhalten, und du kannst es unter **Einstellungen → Becken verwalten → Entfernte Becken** zurückholen. Siehe [Deine Becken verwalten](/help/mobile-tanks). Es wird nie angezeigt, sendet keine Warnungen oder Erinnerungen, und seine Automationen stoppen.
 
+## Erfordert Cora Max {#requires-cora-max}
+
+Ein Hinweis an einer Marke unter **Gerät hinzufügen**. Diese Ausrüstung wird von einem Cora Max abgefragt, das Becken braucht also zuerst eins. Siehe [Ausrüstung nach Marke](/help/equipment-by-brand).
 
 ## Fütterungsmodus {#feed-mode}
 
@@ -99,6 +105,15 @@ Ein gründlicherer, regelmäßiger Blick auf ein ganzes System. Er betrachtet al
 ## Gespeichertes Design {#saved-design}
 
 Ein Cora Max-Dashboard-Layout, das du unter **Meine Dashboards** abgelegt hast. Du kannst es später wieder anwenden oder auf ein anderes Becken oder ein anderes Cora Max laden. Das Handy-Dashboard hat keine gespeicherten Designs. Siehe [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing#saving-layouts).
+
+
+## GNC
+
+Der Hersteller der BluRay X Riffleuchten. Ein Cora Max neben der Leuchte liest sie über Bluetooth, und dein GNC-Konto liefert ihren Zeitplan. Du kannst ein Gewitter vom Handy, vom Cora Max, per Automation oder per Sprache starten. Siehe [GNC-Leuchten](/help/mobile-gnc).
+
+## Hydor
+
+Der Hersteller der Koralia Wi-Fi Strömungspumpen. Cora steuert sie über ein Cora Max im selben WLAN. Siehe [Hydor Koralia Wi-Fi Pumpen](/help/mobile-hydor).
 
 
 ## ICP
@@ -161,6 +176,9 @@ Der Cora Max-Bildschirm, der alle deine Becken nebeneinander zeigt. Auf dem Bild
 
 Der Bereich, mit dem du bei einem Wasserwert zufrieden bist. Das kann ein Bereich sein, eine Obergrenze oder eine Untergrenze. Du legst ihn fest, und die Standardwerte sind nur ein Anfang. Siehe [Warnungen und Schwellenwerte](/help/mobile-alerts).
 
+## Skimmer-Wächter {#skimmer-watch}
+
+Eine Kamerafunktion, die den Auffangbecher des Abschäumers beobachtet und dich warnt, bevor er überläuft. Cora Max prüft den Becher alle 15 Minuten. Außerdem warnt sie dich, wenn der Abschäumer stehen bleibt oder sich sein Ertrag ändert. Siehe [Kameras und Skimmer-Wächter](/help/mobile-cameras).
 
 ## Statusanzeige {#status-tag}
 
@@ -208,7 +226,7 @@ Etwas, das du an deinem Wasser messen kannst, etwa Alkalinität, Calcium, Nitrat
 
 ## Widget
 
-Eine Kachel auf einem Dashboard, die eine Sache zeigt, etwa einen Wert, eine Anzeige, ein Diagramm oder eine Steckdose. Siehe [Widget-Referenz](/help/mobile-widgets).
+Eine Kachel auf einem Dashboard, die eine Sache zeigt, etwa einen Wert, eine Anzeige, ein Diagramm, eine Kamera oder eine Steckdose. Siehe [Widget-Referenz](/help/mobile-widgets).
 
 ## Wiederherstellungs-PIN {#recovery-pin}
 

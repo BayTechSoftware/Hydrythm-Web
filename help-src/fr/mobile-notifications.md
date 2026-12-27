@@ -3,7 +3,7 @@ title: Notifications
 description: Choisissez les notifications reçues sur votre téléphone, gardez des nuits calmes, relisez ce que vous avez manqué sous la cloche et réparez celles qui n’arrivent pas.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 24
+order: 25
 group: Alerts and automation
 ---
 
@@ -19,7 +19,7 @@ La carte en haut indique si ce téléphone autorise les notifications de Cora (*
 |---|---|
 | **Alertes de paramètres** | La chimie de l’eau hors d’une plage que vous avez réglée, et la notification de *retour à la normale* quand elle y revient |
 | **Rappels d’entretien** | Les tâches que vous avez programmées, comme les changements d’eau, et un rappel unique de noter votre premier test quand un nouvel aquarium n’a toujours aucune mesure après trois jours |
-| **Pannes d’équipement** | Un appareil qui signale un problème, par exemple un Trident qui a arrêté de tester. Aussi un appareil qui [ne remonte plus de mesures](/help/mobile-alerts#stopped-reporting), une dose manquée et une automatisation qui a échoué |
+| **Pannes d’équipement** | Un appareil qui signale un problème, par exemple un Trident qui a arrêté de tester. Aussi un appareil qui [ne remonte plus de mesures](/help/mobile-alerts#stopped-reporting), les alertes de la surveillance de l’écumeur (godet plein, écumeur à l’arrêt, production en baisse ou en forte hausse), une dose manquée et une automatisation qui a échoué |
 | **Consommables bientôt épuisés** | Réactif, eau d’appoint, réservoirs de dosage, et un flacon de déchets plein |
 | **Rapport ICP prêt** | Vos résultats ICP sont analysés et prêts à lire |
 

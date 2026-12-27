@@ -3,12 +3,17 @@ title: Journal d’activité et chronologie
 description: Voyez chaque changement envoyé à votre équipement, qui ou quoi l’a demandé et s’il a marché, et lisez la chronologie de l’aquarium autour d’une date.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-Le Journal d’activité liste les tentatives de changer quelque chose sur votre équipement : prises allumées ou éteintes, cycles de nourrissage, dosages, réglages des pompes et des éclairages, programmes, plans de dosage, et tout ce qu’une scène ou une automatisation a fait. Chaque ligne indique ce qui l’a demandé et ce qui s’est passé ensuite, y compris pour les demandes qui n’ont pas marché. Quand il y a une valeur, une tête ou un port, la ligne l’affiche.
+Le Journal d’activité liste les tentatives de changer quelque chose sur votre équipement : prises allumées ou éteintes, cycles de nourrissage, dosages, réglages des pompes et des éclairages, programmes, et tout ce qu’une scène ou une automatisation a fait. Chaque ligne indique ce qui l’a demandé et ce qui s’est passé ensuite, y compris pour les demandes qui n’ont pas marché. Quand il y a une valeur, une tête ou un port, la ligne l’affiche.
+
+Les commandes Hydor apparaissent dans le Journal d’activité, sur le téléphone et sur Cora Max, sous forme de lignes **Pompe de brassage** : par exemple *Éteint*, *Réglé sur Doux 35-45%*, *Programme lancé*, *Programme modifié*, *Mis en pause pour le nourrissage (10 min)*, *Nourrissage terminé*. Chaque ligne indique aussi ce qui l’a demandée.
+
+Les actions sur une lampe GNC apparaissent aussi dans le Journal d’activité, sur le téléphone et sur Cora Max : lancement ou arrêt d’un orage (avec sa durée), début et fin des couleurs manuelles. Chaque ligne indique aussi ce qui l’a demandée, par exemple vous, une automatisation ou Cora à la voix.
+Les actions de la lampe ATI Straton X apparaissent aussi dans le Journal d’activité, sous **ATI**, sur votre téléphone et sur le Cora Max. Chaque ligne indique aussi ce qui les a demandées.
 
 
 Allez dans **Paramètres** et touchez la tuile **Journal d’activité**, ou ouvrez le tableau de bord et touchez **Journal d’activité** sous **Plus pour cet aquarium → Contrôle**. Depuis le tableau de bord, il s’ouvre sur cet aquarium. Choisissez ce qu’il faut afficher avec les puces en haut : **Tout**, **Maison** ou l’un de vos aquariums (voir [Tout, Maison et aquariums](#scopes)).
@@ -31,6 +36,7 @@ Sans aucun aquarium, Maison est la seule liste et les puces ne sont pas affiché
 ## Changements faits en dehors de Cora {#outside-changes}
 
 Certains équipements peuvent aussi être commutés sur l’appareil lui-même ou dans l’application de leur fabricant. Pour les prises Neptune Apex et les pompes Red Sea ReefRun, Cora le note aussi, comme **Modifié sur l’appareil**. Une prise Apex compte quand elle est mise à la main sur On ou Off. Ce que fait le programme Apex en Auto n’est pas noté.
+C’est pareil pour les prises Meross.
 
 Seuls les allumages et les extinctions sont notés, pas les vitesses ni les modes. Cora remarque le changement à sa lecture suivante : l’heure de la ligne peut donc avoir quelques minutes de retard. Les pompes Jecod sont notées aussi. Elles sont lues moins souvent, toutes les 30 minutes sauf réglage différent : leur ligne peut donc avoir ce retard. Rien n’est noté pour une commutation faite pendant que Cora ne lisait pas l’appareil, par exemple pendant que le Cora Max était éteint. Quand Cora ne peut pas dire qui l’a commuté, la ligne n’est pas ajoutée.
 
@@ -88,3 +94,10 @@ Utilisez le Journal d’activité quand vous voulez savoir *« qu’a fait cet 
 :::note Utilisez la chronologie avec le journal
 La chronologie rassemble ce que Cora a enregistré. Le journal contient ce que vous avez fait et pourquoi. Lisez-les côte à côte pour voir les causes et les effets autour d’une date.
 :::
+
+### Ce qui s'est passé dans [votre bac] {#tank-story}
+
+Cette carte est en haut de la chronologie. Elle couvre les 32 derniers jours : la courbe d’une valeur de l’eau, comme l’alcalinité ou le calcium, et ce qui a été enregistré pendant ces jours, comme les entrées du journal, les commandes d’appareils, les animaux, le dosage et l’entretien. La proximité dans le temps ne prouve pas la cause.
+
+Sur Cora Max, ouvrez le **Journal** et touchez **Ce qui s'est passé dans [votre bac]** en haut.
+

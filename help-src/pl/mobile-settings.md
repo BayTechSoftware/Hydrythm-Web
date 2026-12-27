@@ -3,7 +3,7 @@ title: Ustawienia Cora Mobile
 description: Gdzie co jest w Ustawieniach w Cora Mobile, od konta i planu po akwaria, Cora Assistant, język, tryb ciemny, powiadomienia i pomoc.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 36
+order: 42
 group: Settings and account
 twin: max-settings
 ---

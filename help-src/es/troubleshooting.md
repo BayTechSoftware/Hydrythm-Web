@@ -13,6 +13,9 @@ Busca la familia a la que pertenece tu problema, y después el mensaje o el sín
 - [Una orden no llegó](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Alertas, notificaciones y el resumen diario](#alerts-and-notifications)
+
+- [Cámaras y vigilancia del skimmer](#cameras-and-skimmer-watch)
+
 - [Cora Assistant y la voz](#cora-assistant-and-voice)
 - [Resultados de laboratorio e informes de salud](#lab-results-and-health-reports)
 - [Idioma, unidades e inicio de sesión](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Una tarjeta con este título cubre la pantalla: *Cora Max no puede comunicarse c
 3. Si no se reinicia nada al tocar **Reiniciar ahora**, reinicia Cora Max apagando y volviendo a encender su alimentación.
 
 
+Cuando una red EcoTech se queda muda, Cora Assistant puede reiniciar por ti el Bluetooth de este Cora Max, igual que **Reiniciar ahora**. Te dice que eso corta todos los enlaces Bluetooth de ese Cora Max y espera tu sí. Un simple "búscalo" sigue siendo una lectura.
+
+
 ### Cambiar el nombre de un Cora Max en el teléfono no cambia lo que muestra {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 El nombre que pones en tu teléfono es la etiqueta de la cuenta para ese dispositivo. El nombre que Cora Max muestra en su propia pantalla de emparejamiento puede ser otro.
@@ -368,6 +374,22 @@ Un acuario eliminado se conserva por su historial, pero no envía alertas ni rec
 
 Más información en [Gestionar tus acuarios](/help/mobile-tanks).
 
+## Cámaras y vigilancia del skimmer {#cameras-and-skimmer-watch}
+
+Cómo configurarlas se explica en [Cámaras y vigilancia del skimmer](/help/mobile-cameras).
+
+### La vigilancia del skimmer muestra un mensaje en lugar del nivel del vaso {#skimmer-watch-messages}
+
+- **Marca primero el vaso**: la vigilancia del skimmer todavía no sabe dónde está el vaso. Toca **Marcar el vaso** y arrastra el recuadro sobre él.
+- **Sin calibrar: vacía el vaso y toca El vaso está vacío ahora**: haz exactamente eso, con el vaso vacío.
+- **Recuadro movido: calibra de nuevo**: moviste el recuadro, así que vuelve a calibrar con el vaso vacío.
+- **No estoy seguro (poca confianza)**: la imagen no era lo bastante clara. Lee los **Consejos para la cámara** de la pantalla de la vigilancia del skimmer, y después espera a la siguiente comprobación o toca **Comprobar ahora**.
+- **No estoy seguro (N %)**: Cora Max ve un segundo nivel casi tan probable como el primero y puede seguir mostrando el anterior. Toca **Indicar el nivel** y arrastra la línea hasta la superficie del líquido. Consulta [Enseñar el nivel a Cora](/help/mobile-cameras#skimmer-watch-teach).
+- **Luz demasiado fuerte detrás del vaso**: apaga la luz que hay detrás del vaso, o pon la visión nocturna de la cámara siempre activada.
+- **Cora Max no pudo obtener imagen de la cámara.**: comprueba que la cámara está encendida y en línea, y que el Cora Max que la lee está encendido.
+- **La última comprobación falló.**: toca **Comprobar ahora**. Si sigue fallando, revisa la cámara y Cora Max.
+- **Aún no hay lectura. Cora Max comprueba cada 15 minutos.**: espera a la primera comprobación.
+- **La vigilancia del skimmer requiere la prueba gratuita o un plan de pago.**: la vigilancia del skimmer forma parte de la prueba gratuita y de los planes de pago.
 
 ## Cora Assistant y la voz {#cora-assistant-and-voice}
 

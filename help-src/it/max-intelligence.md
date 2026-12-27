@@ -3,7 +3,7 @@ title: Reef Buddy e report
 description: Il briefing mattutino di Reef Buddy su Cora Max, il riscontro sulle osservazioni, la cura delle sonde, i risultati ICP, i report di salute e i grafici dello storico.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Per alcalinità, calcio e magnesio, il pulsante **Calcolatore dose** in alto cal
 
 Un percorso attivo compare come un sottile banner in cima alla dashboard della vasca. Toccalo per vedere i passi e a che punto sei.
 
-Su una vasca nuova in maturazione, puoi registrare le letture qui. **Registra un test** nella schermata della maturazione registra ammoniaca, nitriti e nitrati senza prendere il telefono.
+Su una vasca nuova in maturazione, puoi registrare le letture qui. **Registra un test** nella schermata della maturazione registra ammoniaca, nitriti e nitrati senza prendere il telefono. Lo schermo dà la stessa risposta del telefono: la vasca è pronta o no per i primi animali. Alla domanda su roccia secca o roccia viva rispondi sul telefono, e lì segni anche la vasca come matura.
 
 Un percorso per un **problema** è in sola visualizzazione sullo schermo a parete. Avviarlo, completare un passo, registrare un risultato, e risolverlo o ignorarlo si fa tutto dal telefono. Di più in [Percorsi guidati](/help/mobile-journeys).

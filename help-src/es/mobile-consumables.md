@@ -37,6 +37,7 @@ La mayoría de los umbrales van en días, no en volumen. Cora calcula cuánto te
 | ReefATO+ | **Autonomía del depósito**, calculada según el uso reciente de la reposición | 2 días |
 | ReefMat | **Rollo restante**, calculado según lo rápido que avanza el rodillo | 3 días |
 | AquaWiz | Suplemento de alcalinidad que queda | El nivel de aviso fijado en el controlador (100 mL si no informa de ninguno) |
+| EcoTech Versa | Días de suplemento que quedan, y lo lleno que está el recipiente | 7 días, 10% |
 
 
 Una alerta de consumible funciona como cualquier otra alerta. Aparece en [Umbrales de alerta](/help/mobile-alerts) y puede llegarte como notificación al teléfono. Recibes **una** sola notificación cuando se cruza un nivel, y la alerta desaparece cuando el nivel vuelve a estar por encima del umbral.
@@ -58,5 +59,6 @@ Díselo a Cora en la página del dispositivo, para que la alerta desaparezca y e
 | Cabezal DŌS | **Llenar** y después **Lleno**, o pon el **Volumen restante** |
 | Recipiente de residuos del DŌS | Restablece su espacio libre a lleno después de vaciarlo |
 | Cabezal ReefDose | **Restante en la botella** |
+| EcoTech Versa | **Marcar como rellenado** |
 
 Trident, ReefATO+ y AquaWiz informan de sus propios niveles, así que no hay nada que restablecer en Cora.

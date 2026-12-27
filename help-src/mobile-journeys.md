@@ -3,7 +3,7 @@ title: Guided journeys
 description: Start the guided cycling journey for a new tank, follow it to the end, and work through a dinoflagellate problem step by step.
 section: Cora Mobile
 reviewed: 2026-10-22
-order: 35
+order: 37
 group: Intelligence
 ---
 
@@ -29,15 +29,26 @@ This is for a tank that isn't ready for livestock yet. Cycling grows the bacteri
 
 The journey screen, **New Tank: cycling**, has **Your setup checklist**, with the steps for getting the tank ready and seeding it, and a short why and how for each. Tick them off as you go.
 
+First Cora asks **How do you start this tank?** The answer decides the steps:
+
+- **Dry rock or dry sand**: you add ammonia to feed the bacteria. Ammonia and nitrite must rise and fall back to zero.
+- **Live rock with life on it**: you add no ammonia, because it would harm that life. Ammonia and nitrite must stay at zero for several days.
+
+Some of both? Choose live rock. Tap **Change** to change the answer later. Until you answer, and whenever animals are recorded in the tank, Cora never tells you to add ammonia.
+
 Tap **Log a test** to add an ammonia, nitrite and nitrate test. Enter what your kit read and leave the rest blank, then tap **Save test**. Test every two to three days. Cora works out your stage from those readings:
 
 | Stage | What is happening |
 |---|---|
-| **Log your first test** | Nothing logged yet. The journey needs numbers before it can place you |
-| **Ready to start** | Everything is near zero and there's no nitrate yet. Ammonia hasn't been added, or hasn't started converting |
-| **Ammonia stage** | The first colony is growing and eating ammonia |
-| **Nitrite stage: about halfway** | The second colony is clearing nitrite. This is usually the longest stretch, and the one where people think something's gone wrong because the numbers stop moving |
-| **Looks cycled** | Ammonia and nitrite are both gone and nitrate is present. Do the final check on screen before you mark the tank as cycled |
+| **One question first** | Cora doesn't know yet how you start the tank. Answer the question at the top |
+| **Not started yet** | No test yet, or ammonia has never risen. Zero on day one proves nothing |
+| **The bacteria are still growing** | Ammonia or nitrite still shows, or there is only one low test. The nitrite part is usually the longest |
+| **Zero so far** | With live rock or animals: both are at zero and must stay there for several days |
+| **Waste shows in the water** | With live rock: ammonia or nitrite shows. Something on the rock may be dying. Add no ammonia and no animals |
+| **Ready to confirm** | Your tests show it. Do the last check that the screen names, then confirm |
+| **A fresh test is needed** | A test is missing or older than 4 days. Cora names the test. You also see this if you marked the tank although the tests don't show it |
+| **Look into this first** | Something needs you first, such as a low pH, or ammonia in a tank with animals |
+| **Ready for the first few animals** | You confirmed, and the latest tests are at zero. Add 2 or 3 small, hardy fish |
 
 A row of dots at the top (**Set up**, **Seed**, **Test**, **Confirm**) shows how far along you are. Each stage in the checklist has a short why and how, **Known facts** that most reefers agree on, and a reminder that this is general guidance. Cora gives no product doses here: follow the label of the bacteria product you use.
 
@@ -46,27 +57,32 @@ A row of dots at the top (**Set up**, **Seed**, **Test**, **Confirm**) shows how
 For a second opinion, tap **Ask Cora about cycling**. It opens [Cora Assistant](/help/mobile-assistant) with a question about your latest readings.
 
 :::warning Three things can stall a cycle
-**Ammonia or nitrite above 5 ppm** stalls the bacteria you're trying to grow. If you overshoot, a partial water change brings it back down. **pH under 7** stalls it too. So can **water temperature outside 25 to 30 °C (77 to 86 °F)**, which can also stress animals. The journey warns you if any of these happens, and Cora sends a notification when one trips and another when it is back in range. These safety alerts are free on every plan, and they are advice, not commands.
+**Ammonia or nitrite above 5 ppm** can slow the bacteria you're trying to grow. If you overshoot, a partial water change brings it back down. **pH under 7** stalls it too. So can **water temperature outside 25 to 30 °C (77 to 86 °F)**, which can also stress animals. The journey warns you if any of these happens, and Cora sends a notification when one trips and another when it is back in range. These safety alerts are free on every plan, and they are advice, not commands. With animals in the tank, Cora already warns from 0.5 ppm of ammonia, because it can harm them. If ammonia or nitrite hardly moves for weeks, Cora says so and names what to check.
 :::
 
 :::note Log all three tests
-Cora only shows **Looks cycled** when ammonia and nitrite have each been *measured* at or near zero (0.25 ppm or less) and nitrate is present. Nitrate alone isn't enough. Source water often has some, and on its own it could look like a finished cycle and tempt you to add livestock too early.
+Cora counts ammonia and nitrite as gone only when they are *measured* below 0.2 ppm, and never from one low test alone. On dry rock Cora usually also wants to see nitrate. Nitrate alone isn't enough: source water often has some.
 :::
 
 :::note Readiness comes from your readings
-The journey judges readiness on what you've logged. How many weeks have gone by doesn't count. If you haven't tested for a fortnight, the tank stays where it was. That's why it shows how long it's been since your last test.
+The journey judges readiness on what you've logged. How many weeks have gone by doesn't count. Good news only rests on tests from the last 4 days, so after a break Cora asks for a fresh one.
 :::
 
 ## Your personal read {#your-personal-read}
 
-The stage, the chart, the known facts, the safety alerts and the celebration are free on every plan. On a paid plan (Essential, Advanced or Expert, and during the free trial) the journey also shows **Your cycle, read for you**: a plain-language read of your own readings, such as how long nitrite has been stuck and what is commonly behind it. On the free plan that spot shows **Personal read of your tests**, and tapping it opens the plans. It is an estimate from your readings, not a promise. A card saying **Nice work, the cycle looks complete** also appears at the top as soon as the readings look cycled. After you mark the tank, the journey suggests what to do next: log your livestock as you add it, set alert ranges and link a controller or probe.
+The stage, the chart, the known facts, the safety alerts and the celebration are free on every plan. On a paid plan (Essential, Advanced or Expert, and during the free trial) the journey also shows **Your cycle, read for you**: a plain-language read of your own readings, such as how long nitrite has been stuck and what is commonly behind it. On the free plan that spot shows **Personal read of your tests**, and tapping it opens the plans. It is an estimate from your readings, not a promise. The tank counts as ready only after you confirm it. After you mark the tank, the journey suggests what to do next: log your livestock as you add it, set alert ranges and link a controller or probe.
 
 ## When the cycle is done
 
-When the journey shows **Looks cycled**, do the final check: dose a full ammonia load of about 2 ppm and test again about 24 hours later. If ammonia and nitrite both read zero with nitrate present, you're cycled.
+When the journey shows **Ready to confirm**, do the last check:
+
+- **Dry rock, and only if no animal is in the tank:** add a full dose of ammonia, about 2 ppm, and log a test. Test again the next day. Ammonia and nitrite must both read below 0.2 ppm, with nitrate present.
+- **Live rock, or animals in the tank:** add no ammonia. Both must have read below 0.2 ppm in at least three tests over four days.
 
 1. Tap **Mark my tank as cycled**.
 2. Cora asks **Mark your tank as cycled?** Tap **Yes, cycled**, or **Not yet** to keep going.
+
+If your tests don't show it yet, Cora tells you what is missing and what can happen. You decide: **Go back**, or **Mark it anyway**, for example if you tested without logging. After **Mark it anyway** the tank isn't shown as ready until your tests show it.
 
 The tank switches to normal monitoring and the full reef intelligence turns on. Add livestock slowly, hardiest first.
 

@@ -3,7 +3,7 @@ title: Partner collegati
 description: Consenti a un'azienda di manutenzione di leggere una vasca con un codice monouso, scegli se vede l'analisi di Cora o registra interventi nel diario, e scollegala quando vuoi.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

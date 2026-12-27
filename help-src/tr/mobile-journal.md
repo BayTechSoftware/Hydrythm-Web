@@ -3,7 +3,7 @@ title: Günlük
 description: Akvaryumunuzda yaptıklarınızı yazın ya da sesle kaydedin, beslemeyi kaydedin ve bir kayıt hakkında Cora'ya sorun, böylece ileride neyin neye yol açtığını görün.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 27
+order: 28
 group: Records
 twin: max-records
 ---

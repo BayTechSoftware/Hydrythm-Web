@@ -3,7 +3,7 @@ title: Automationen auf Cora Max
 description: Automationen auf Cora Max anlegen, einschalten, bearbeiten und löschen: Auslöser, Bedingungen, Wenn- und Jederzeit-Zweige, Schritte, Zeiten und Verlauf.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Tippe auf **Auslöser hinzufügen**. Wähl eine **Art**, füll die Felder aus un
 | **Wenn eine Fütterung startet** | Am Becken eine Fütterung beginnt. Wähl **Fütterung von**: **Jede Fütterung**, **Neptune Apex Fütterungszyklus**, **Jecod Pumpen-Fütterung** oder **Eine von Cora gestartete Fütterung** (aus Cora Mobile, einer Automation oder Cora Assistant). Damit schaltest du bei jeder Fütterung eine Pumpe oder einen Abschäumer aus |
 
 **Wenn sich eine Steckdose ein- oder ausschaltet** läuft, wenn Cora die Änderung an der Steckdose sieht, es kann also etwas nach dem Schalten kommen. Wechselt eine Steckdose zwischen Auto und manuell, ohne zu schalten, zählt das nicht. Eine Automation, die dieselbe Steckdose schaltet, die sie beobachtet, wartet mindestens 2 Minuten, bevor sie erneut laufen kann. Gibt es nichts zu wählen, steht dort *Noch keine Steckdose zum Beobachten.*
+Das funktioniert auch für Meross-Steckdosen. Apex-Steckdosen sind für alle offen.
 
 :::tip Erfahre es, wenn ein Cora Gerät wegfällt
 Eine Automation mit **Wenn ein Cora Gerät offline oder online geht** und dem Schritt **Mir eine Benachrichtigung senden** sagt dir, wenn das Cora Max, das deine Ausrüstung abfragt, Strom oder WLAN verliert. Für Ausrüstung einer anderen Marke (Neptune Apex, Red Sea und so weiter) wähl **Wenn ein Alarm auslöst** und dann **Ein Gerät meldet sich nicht mehr**.
@@ -79,6 +80,7 @@ Bei **Wenn ein Alarm auslöst** bietet die Liste **Alarm** an:
 | **Ein bestimmtes Geräteproblem** | Ein Problem, das du aus der nächsten Liste wählst |
 | **Ein Alarm zu einem Messwert** | Ein Alarm zu einem einzelnen Messwert, den du wählst |
 
+Skimmer Watch bringt zwei weitere Auswahlen: **Abschäumerbecher voll** und **Abschäumerleistung geändert**. Bei **Ein Gerät meldet sich nicht mehr** siehst du außerdem EcoTech (Netzwerk, Lampe, Dosierer), Kamera, Inkbird, Hydor, GNC und ATI.
 
 Diese Geräteprobleme kannst du wählen:
 
@@ -87,6 +89,10 @@ Diese Geräteprobleme kannst du wählen:
 - Eine Störung einer Jecod Strömungspumpe
 - **AquaWiz-Pumpenstörung**, **AquaWiz-Wasserstand**, **AquaWiz-pH-Sonde ausgefallen** und **AquaWiz-pH-Sonde bald verbraucht**
 - **ReefATO+-Störung**, **ReefMat-Störung**, **ReefDose-Störung** und **ReefRun-Störung**
+- **EcoTech-Gerätestörung**, **EcoTech-Leuchte zu heiß** und **EcoTech-Uhr geht falsch**
+- **GNC-Leuchte zu heiß**
+- **ATI Straton zu heiß** und **Uhr der ATI Straton geht falsch**
+- **Versa nach einer Fütterung noch pausiert**
 
 ## Bedingungen {#conditions}
 
@@ -98,12 +104,14 @@ Bedingungen entscheiden, ob die Schritte eines Blocks laufen. Tippe unter **Wenn
 | **Messwert innerhalb oder außerhalb eines Bereichs** | Einen **Messwert** gegen **Min** und **Max**. Schalte **Innerhalb des Bereichs** ein für "zwischen", aus für "außerhalb". Min muss kleiner als Max sein |
 | **Alarm aktiv oder aufgehoben** | Ob ein **Alarm** gerade aktiv ist (**Ist aktiv**) oder nicht |
 | **Apex Steckdose ist an oder aus** | Eine Apex-**Steckdose**, **Ist an** oder aus |
+| **Eine Meross-Steckdose ist an oder aus** | Diese Steckdose, an oder aus |
 | **Cora Gerät ist online oder offline** | Ein **Gerät**, **Ist online** oder offline |
 | **Gerät läuft, füllt nach, füttert, ist pausiert oder in einem Modus** | Wähl **Gerät und Zustand**, dann ob es in diesem Zustand ist oder nicht. Die Zustände sind **Läuft**, **Füllt nach**, **Fütterungsmodus an** und **Pausiert**, jeweils mit dem Gegenteil. Ein Gerät, das sich zuletzt nicht gemeldet hat, gilt als unbekannt, und die Bedingung ist dann nicht erfüllt. Meldet kein Gerät am Becken, was es gerade tut, steht in der Liste *Kein Gerät in diesem Becken meldet bisher, was es gerade tut.* |
 | **Uhrzeit** | Ein Zeitfenster, **Von** und **Bis**. Die beiden Zeiten müssen verschieden sein |
 
 Hat ein Block mehr als eine Bedingung, wähl, wie sie zusammenspielen: **Alle davon** oder **Eine davon**.
 
+Eine Gerätezustand-Bedingung deckt auch einen ATI-Straton-Controller in einem zeitlichen Modus ab (**In einem zeitlichen Modus**, oder **Im Modus Dimmen**, **Im Modus Foto** und so weiter).
 
 ## Wenn, Sonst wenn und Jederzeit {#branches}
 

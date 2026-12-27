@@ -75,6 +75,14 @@ Odczytów starszych niż 90 dni nie da się wykluczyć ani przywrócić.
 Wykluczaj tylko odczyt, o którym wiesz, że jest nieprawidłowy. Jeśli odczyt po prostu Ci się nie podoba, ale nie widzisz w nim błędu, to prawdziwe dane. Usunięcie go sprawi, że każde późniejsze porównanie będzie mniej uczciwe.
 :::
 
+## Gdzie znika moja zasadowość? {#alkalinity-use}
+
+W płatnym planie albo w darmowym okresie próbnym karta **Dzienne zużycie** zasadowości ma przycisk **Gdzie znika moja zasadowość?**. Prowadzi tam też strona zasadowości w części [Chemia wody](/help/mobile-library#elements).
+
+Strona pokazuje, o ile zasadowość spada lub rośnie w ciągu dnia, ile oddaje dozowanie i ostatnie dni na wykresie. W części **Gdzie znika** widzisz, gdzie jest zużywana: w szkielety, na grzałkach i pompach oraz przez bakterie. Cora mierzy całość i nie może jej podzielić między te trzy.
+
+Na Cora Max otwórz ją z karty **Dzienne zużycie** w historii zasadowości.
+
 ## Zapisywanie konserwacji sondy {#recording-probe-care}
 
 Dotknij **Zapisz konserwację sondy** (ikona czujnika na górnym pasku) i wybierz, co zrobiono: kalibrację, czyszczenie, wymianę, przestawienie albo porównanie. Cora zapisze datę przy tym źródle, więc świeża kalibracja nie zostanie wzięta za dryf. Później, gdy sonda nie zgodzi się z czymś, zobaczysz, kiedy ostatnio była obsługiwana. Więcej w [Mapowaniu parametrów](/help/mobile-probes).

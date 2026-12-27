@@ -95,6 +95,13 @@
 <li><a href="/es/help/mobile-schedules">Programar equipos</a></li>
 <li><a href="/es/help/mobile-probes">Asignación de parámetros y sondas</a></li>
 <li><a href="/es/help/mobile-consumables">Consumibles y alertas de reposición</a></li>
+<li><a href="/es/help/mobile-cameras">Cámaras y vigilancia del skimmer</a></li>
+<li><a href="/es/help/mobile-ecotech">Luces y dosificadoras EcoTech</a></li>
+<li><a href="/es/help/mobile-gnc">Luces GNC</a></li>
+<li><a href="/es/help/mobile-straton">Luces ATI Straton X</a></li>
+<li><a href="/es/help/mobile-hydor">Bombas Hydor Koralia Wi-Fi</a></li>
+<li><a href="/es/help/mobile-meross">Regletas Meross</a></li>
+<li><a href="/es/help/mobile-lights">Grupos de luces, mapa de luz y disposición</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Alertas y automatización</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/es/help/mobile-maintenance">Mantenimiento</a></li>
 <li><a href="/es/help/mobile-livestock">Fauna</a></li>
 <li><a href="/es/help/mobile-activity">Registro de actividad y línea de tiempo</a></li>
+<li><a href="/es/help/mobile-stocking">Antes de comprar un animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencia</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/es/help/mobile-assistant">Preguntar a Cora</a></li>
 <li><a href="/es/help/mobile-icp-health">ICP e informes de salud</a></li>
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
+<li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
+<li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/es/help/max-controls">Tomas y controles</a></li>
 <li><a href="/es/help/max-device-control">Controlar equipos desde Cora Max</a></li>
 <li><a href="/es/help/max-devices">Dispositivos y estado de los dispositivos</a></li>
+<li><a href="/es/help/max-meross">Regletas Meross en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertas y automatización</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencia</summary><ul>
 <li><a href="/es/help/max-intelligence">Reef Buddy e informes</a></li>
 <li><a href="/es/help/max-voice">Hablar con Cora</a></li>
+<li><a href="/es/help/max-knowledge">Cora Knowledge en Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -211,14 +224,17 @@
 <ul><li>su bomba dosificadora informa de un fallo;</li><li>su sonda de pH ha fallado o está cerca del final de su vida.</li></ul>
 <p>Cuando el suplemento de alcalinidad se acaba, el aviso usa el nivel que fijaste en el controlador. Aún puedes cambiarlo en la página <strong>Umbrales de alerta</strong>. Un nivel de la caja de agua que se queda bajo o alto más de una hora también genera un aviso, pero para eso hace falta la lectura cada hora de Cora Max (mira <a href="/es/help/max-device-control#aquawiz-hourly">Controlar equipos desde Cora Max</a>): la lectura de la nube de AquaWiz cada 12 horas no lo incluye.</p>
 <p>Si Cora Max no puede confirmar que un cabezal DŌS se detuvo después de una dosis manual, recibes una vez una notificación crítica, <em>"[Cabezal]: puede que siga dosificando"</em>. Un banner rojo en la página de ese cabezal, en el móvil y en Cora Max, te dice que abras Apex Fusion y pongas el cabezal otra vez en Auto, y Cora sigue intentando detenerlo. Cuando hayas revisado el cabezal en Apex Fusion, toca <strong>Ya revisé el cabezal en Fusion</strong> en el banner y confirma. En el móvil la solicitud pasa por el Cora Max del acuario, y el móvil dice <em>"Se pidió a Cora Max que borre el aviso. Desaparece aquí en cuanto Cora Max lo haya hecho."</em></p>
+<p>Una luz EcoTech™ Radion puede generar el mismo tipo de alerta: un fallo (calor, ventilador o LED), un reloj desfasado más de 5 minutos o un LED caliente. Elige cuáles en <strong>Alertas</strong>, dentro de <strong>Ajustes de Radion</strong> (mira <a href="/es/help/mobile-ecotech#radion">EcoTech</a>). Las alertas de recarga de un dosificador Versa están en <a href="/es/help/mobile-consumables">Consumibles</a>.</p>
 <h2 id="not-listening">Tu dispositivo que responde deja de escuchar</h2>
 <p>Un Cora Max de tu casa, el <strong>Dispositivo que responde</strong>, escucha "Hey Cora". Si está en línea pero lleva más de 15 minutos sin escuchar, recibes <em>"[Name]: no escucha "Hey Cora""</em>. Reinicia ese Cora Max o elige otro en <strong>Ajustes → Cora Assistant</strong>. Cuando vuelve a escuchar, recibes <em>"[Name]: vuelve a escuchar"</em>. No recibes esta alerta si el interruptor <strong>Palabra de activación</strong> está apagado. Se incluye en <strong>Fallos de equipos</strong> en <strong>Ajustes → Notificaciones</strong>. Un Cora Max sin conexión tiene su propia alerta.</p>
 <h2 id="stopped-reporting">Un dispositivo ha dejado de informar</h2>
 <p>Cuando un dispositivo conectado se queda en silencio, Cora envía <em>"[Dispositivo]: dejó de informar"</em>. No significa que el dispositivo esté averiado, solo que Cora lleva un rato sin saber de él. Recibes una segunda notificación, <em>"[Dispositivo]: vuelve a informar"</em>, cuando vuelve.</p>
 <p>Cuánto espera Cora depende del dispositivo:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Dispositivo</th><th>Cora espera</th></tr></thead><tbody><tr><td data-th="Dispositivo">Neptune™ Apex</td><td data-th="Cora espera">Unos 30 minutos sin actualizaciones</td></tr><tr><td data-th="Dispositivo">Red Sea™ ReefBeat</td><td data-th="Cora espera">Unos 30 minutos</td></tr><tr><td data-th="Dispositivo">AquaWiz</td><td data-th="Cora espera">Unas 25 horas, porque AquaWiz solo deja que Cora lea su nube cada 12 horas</td></tr><tr><td data-th="Dispositivo">Bombas Jecod</td><td data-th="Cora espera">Tres lecturas perdidas seguidas, según el intervalo de lectura de la bomba (90 minutos con el predeterminado de 30)</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Dispositivo</th><th>Cora espera</th></tr></thead><tbody><tr><td data-th="Dispositivo">Neptune™ Apex</td><td data-th="Cora espera">Unos 30 minutos sin actualizaciones</td></tr><tr><td data-th="Dispositivo">Red Sea™ ReefBeat</td><td data-th="Cora espera">Unos 30 minutos</td></tr><tr><td data-th="Dispositivo">AquaWiz</td><td data-th="Cora espera">Unas 25 horas, porque AquaWiz solo deja que Cora lea su nube cada 12 horas</td></tr><tr><td data-th="Dispositivo">Bombas Jecod</td><td data-th="Cora espera">Tres lecturas perdidas seguidas, según el intervalo de lectura de la bomba (90 minutos con el predeterminado de 30)</td></tr><tr><td data-th="Dispositivo">Hydor™</td><td data-th="Cora espera">Tres comprobaciones perdidas seguidas, según el intervalo de comprobación de la bomba (90 minutos con el valor predeterminado de 30)</td></tr><tr><td data-th="Dispositivo">EcoTech Radion y Versa</td><td data-th="Cora espera">Tres lecturas perdidas seguidas, según el intervalo de lectura de la red (90 minutos con el predeterminado de 30). Si fijas un tiempo más largo en <strong>La luz deja de responder</strong>, Cora espera ese tiempo</td></tr><tr><td data-th="Dispositivo">GNC™</td><td data-th="Cora espera">Tres lecturas perdidas seguidas, según el intervalo de lectura de la luz, y nunca menos de una hora (90 minutos con el predeterminado de 30). Cuenta que el Cora Max o tu cuenta GNC vinculada tenga noticias de la luz</td></tr><tr><td data-th="Dispositivo">ATI™ Straton X</td><td data-th="Cora espera"><strong>La luz deja de responder</strong>: tres lecturas perdidas seguidas, según el intervalo de lectura de la luz, y nunca menos de una hora. Los ajustes de la luz también tienen la <strong>Alerta de sobretemperatura</strong> (LED 1, LED 2 o el controlador a 60 °C; se cierra cuando todos bajan de 57 °C) y la alerta del reloj (<strong>Reloj desfasado más de 5 min</strong>; tú eliges los minutos). Las tres están activadas por defecto</td></tr><tr><td data-th="Dispositivo">Cámara</td><td data-th="Cora espera">Cora Max revisa cada cámara de tu red cada 5 minutos. Si no responde en 15 minutos, salta la alerta con el nombre de la cámara, y se borra sola cuando la cámara vuelve a responder. Una cámara solo se vigila cuando Cora Max la ha alcanzado al menos una vez</td></tr><tr><td data-th="Dispositivo">Monitor de aire de habitación Inkbird™</td><td data-th="Cora espera">Tres lecturas perdidas seguidas, según el intervalo propio del monitor (15 minutos con el predeterminado de 5)</td></tr></tbody></table></div>
 <p>Qué revisar depende de cómo lee Cora el dispositivo.</p>
-<ul><li>Apex, ReefBeat y Jecod los lee un Cora Max por Wi-Fi. Revisa la alimentación eléctrica y el Wi-Fi del dispositivo, y que el Cora Max que lo lee esté encendido y en línea.</li><li>AquaWiz se lee a través de tu cuenta con el fabricante. Revisa la conexión de la cuenta en la página del dispositivo en Cora Mobile.</li></ul>
+<ul><li>Apex, ReefBeat, Hydor y Jecod los lee un Cora Max por Wi-Fi. Revisa la alimentación eléctrica y el Wi-Fi del dispositivo, y que el Cora Max que lo lee esté encendido y en línea.</li></ul>
+<ul><li>EcoTech, GNC, ATI e Inkbird los lee un Cora Max por Bluetooth. Revisa la alimentación eléctrica, que el dispositivo esté al alcance del Bluetooth del Cora Max y que el Cora Max esté encendido.</li></ul>
+<ul><li>AquaWiz se lee a través de tu cuenta con el fabricante. Revisa la conexión de la cuenta en la página del dispositivo en Cora Mobile.</li></ul>
 <p>Estas notificaciones pertenecen a <strong>Fallos de equipos</strong> en <strong>Ajustes → Notificaciones</strong>.</p>
 <p>Un acuario Red Sea también puede mostrar un aviso, <em>"Las lecturas de Red Sea han dejado de actualizarse"</em>, cuando ningún teléfono ni Cora Max está leyendo sus equipos ReefBeat. Tócalo para elegir un <strong>Cora Max principal</strong>. La solución completa está en <a href="/es/help/troubleshooting#red-sea-readings-have-stopped-updating">Solución de problemas</a>.</p>
 <h2 id="choosing-what-reaches-you">Elegir qué te llega</h2>
@@ -239,8 +255,8 @@
 <p>Desactiva el interruptor de la fila de la regla en la pestaña <strong>Reglas</strong>. Cora conserva la regla y su rango, así que puedes volver a activarla sin configurarla otra vez.</p>
 <p>Mientras una regla está desactivada, Cora no valora esa lectura. Su widget se queda en gris neutro y nunca genera una alerta.</p>
 <aside class="cal cal-warning"><p class="cal-t">Desactiva un parámetro sin borrar su rango</p><p>Eliminar una regla no siempre impide que Cora valore esa lectura. Las bandas de referencia predeterminadas siguen dando color al valor y pueden seguir influyendo en el resumen. Usa el interruptor de la regla.</p></aside>
-      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-consumables"><span>Anterior</span><b>Consumibles y alertas de reposición</b></a><a class="pn-n" href="/es/help/mobile-notifications"><span>Siguiente</span><b>Notificaciones</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.428 y Cora Mobile 1.4.77. Última revisión el 2026-12-22.</p>
+      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-lights"><span>Anterior</span><b>Grupos de luces, mapa de luz y disposición</b></a><a class="pn-n" href="/es/help/mobile-notifications"><span>Siguiente</span><b>Notificaciones</b></a></nav>
+      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -631,7 +647,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=23fce3b357').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

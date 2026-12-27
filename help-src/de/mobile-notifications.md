@@ -3,7 +3,7 @@ title: Benachrichtigungen
 description: Wähle, welche Benachrichtigungen dein Handy erreichen, halte die Nächte ruhig, lies unter der Glocke nach, was du verpasst hast, und behebe Zustellprobleme.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 24
+order: 25
 group: Alerts and automation
 ---
 
@@ -19,7 +19,7 @@ Die Karte oben sagt, ob dieses Handy überhaupt Benachrichtigungen von Cora erla
 |---|---|
 | **Wasserwert-Warnungen** | Wasserchemie außerhalb eines Bereichs, den du festgelegt hast, und die Benachrichtigung *wieder normal*, wenn sie zurückkommt |
 | **Wartungserinnerungen** | Aufgaben, die du geplant hast, etwa Wasserwechsel, und eine einmalige Erinnerung, deinen ersten Test einzutragen, wenn ein neues Becken nach drei Tagen noch keine Messwerte hat |
-| **Gerätefehler** | Ein Gerät meldet ein Problem, zum Beispiel ein Trident, der nicht mehr testet. Außerdem ein Gerät, das [sich nicht mehr meldet](/help/mobile-alerts#stopped-reporting), eine verpasste Dosierung und eine fehlgeschlagene Automation |
+| **Gerätefehler** | Ein Gerät meldet ein Problem, zum Beispiel ein Trident, der nicht mehr testet. Außerdem ein Gerät, das [sich nicht mehr meldet](/help/mobile-alerts#stopped-reporting), die Meldungen vom Skimmer-Wächter (Becher voll, Abschäumer fördert nichts mehr, Abschäumatmenge gesunken oder stark gestiegen), eine verpasste Dosierung und eine fehlgeschlagene Automation |
 | **Vorräte werden knapp** | Reagenz, Nachfüllwasser, Dosierbehälter und eine volle Abfallflasche |
 | **ICP-Bericht bereit** | Deine ICP-Ergebnisse sind ausgewertet und können gelesen werden |
 

@@ -24,16 +24,22 @@ Los widgets se añaden y se colocan en [el editor del panel](/help/mobile-dashbo
 | **Combinado** | Varias lecturas en una tarjeta |
 | **Dosificación** | Tus cabezales dosificadores en una tarjeta |
 | **Toma** | Un control de tres posiciones: Auto, Apagado, Encendido |
+| **Meross** | Una toma Meross: Encendido o Apagado y su próxima programación |
 | **ReefBeat** | Un equipo Red Sea, con su propio resumen |
 | **Módulo del Apex** | Un módulo Apex instalado, como un Trident o un DŌS |
 | **Jecod** | Una bomba Jecod, con su modo y su intensidad |
+| **Hydor** | Una bomba Hydor Koralia, con lo último que Cora fijó |
+| **Radion** | Una luz EcoTech Radion, una malla de Radion vinculada, una luz GNC o una luz ATI Straton X |
+| **Versa** | Una dosificadora EcoTech Versa, con sus cabezales |
+| **Cámara** | Una vista en directo de una de tus cámaras, de hasta tres columnas de ancho y dos filas de alto |
 
 Las tarjetas que van después de **Toma** son tarjetas de **dispositivo**. Cada una pertenece a un equipo en lugar de a un parámetro, y muestra lo que ese equipo informe. Cora Max también tiene una tarjeta de **Escena**, que se añade en Cora Max. Consulta [Editar el panel de Cora Max](/help/max-dashboard-editing).
 
+Solo ves estas tarjetas cuando ya tienes el dispositivo. Las tarjetas de Radion, Versa, Hydor, GNC y ATI se agregan en el editor del panel desde **Luz**, **Bomba de circulación**, **Bomba**, **Skimmer** o **Dosificadora**. Una toma Meross se añade con **Toma**.
 
 ## Tamaño {#sizing}
 
-**Ancho** y **Alto** pueden ser **1×** o **2×**, así que un widget ocupa una o dos celdas de ancho y una o dos de alto. Las tarjetas **Combinado** y **Dosificación** pueden ser tan anchas como el panel. Las tarjetas de gráfico y combinadas ocupan al menos dos celdas de ancho.
+**Ancho** y **Alto** pueden ser **1×** o **2×**, así que un widget ocupa una o dos celdas de ancho y una o dos de alto. Las tarjetas **Combinado** y **Dosificación** pueden ser tan anchas como el panel. Una cámara puede llegar a **3×** de ancho. Las tarjetas de gráfico y combinadas ocupan al menos dos celdas de ancho.
 
 ## Qué muestra un widget de parámetro {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Qué dispositivos pueden tener tarjeta depende de lo que hayas conectado. Consul
 
 ## Tarjetas de dosificadora {#doser-tiles}
 
-La tarjeta de una dosificadora (un DŌS de Apex o una ReefDose) muestra una fila por cabezal. El nombre de un cabezal nunca se reduce por debajo de un tamaño legible. En una tarjeta alta, la fila ocupa dos líneas, con el nombre en la primera y lo que queda en la segunda, por ejemplo *40d* y *2,8 L*. En una tarjeta baja se quita la línea de detalle y el nombre se mantiene legible.
+La tarjeta de una dosificadora (un DŌS de Apex, una Versa de EcoTech o una ReefDose) muestra una fila por cabezal. El nombre de un cabezal nunca se reduce por debajo de un tamaño legible. En una tarjeta alta, la fila ocupa dos líneas, con el nombre en la primera y lo que queda en la segunda, por ejemplo *40d* y *2,8 L*. En una tarjeta baja se quita la línea de detalle y el nombre se mantiene legible.
 
 Elige qué va primero con **Mostrar lo restante como**: **Días** o **Mililitros (mL)**. Un cabezal ReefDose sin nombre propio se muestra como el nombre del dispositivo seguido de "head" y su número. La tarjeta de una dosificadora Jecod es de solo lectura y muestra el plan diario, porque Jecod no informa de cuánto queda en la botella.
 
+Una base Versa con más de un cabezal, como una VX-4, puede ser una sola tarjeta, como una ReefDose. En el editor, en **Dosificadora**, elige la entrada con el nombre de la base y su número de cabezales, por ejemplo *Base Versa (4 cabezales)*. La tarjeta muestra el nombre de la base y una fila por cabezal: lo que queda, y lo que el cabezal ha dosificado hoy frente a su objetivo, por ejemplo *5 / 12 mL*. El objetivo es la programación del día del propio cabezal. Una insignia junto al nombre cuenta los cabezales que conviene revisar. Toca un cabezal para abrir su página.

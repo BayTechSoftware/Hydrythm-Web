@@ -75,6 +75,14 @@ Belki bir prob sıçradı, bir testi yanlış okudunuz ya da numuneyi su değiş
 Yalnızca geçersiz olduğunu bildiğiniz bir ölçümü hariç tutun. Bir ölçümü beğenmiyor ama onda yanlış bir şey bulamıyorsanız o gerçek veridir. Onu çıkarmak sonraki her karşılaştırmayı daha az dürüst yapar.
 :::
 
+## Alkalinitem nereye gidiyor? {#alkalinity-use}
+
+Ücretli bir planda ya da ücretsiz denemede alkalinitenin **Günlük tüketim** kartında **Alkalinitem nereye gidiyor?** düğmesi vardır. [Su kimyası](/help/mobile-library#elements) altındaki alkalinite sayfası da oraya götürür.
+
+Sayfa, alkalinitenizin günde ne kadar düştüğünü ya da yükseldiğini, dozajın ne kadarını geri koyduğunu ve son günlerinizi bir grafikte gösterir. **Nereye gidiyor** altında alkalinitenin nerede kullanıldığını söyler: iskelette, ısıtıcı ve pompaların üzerinde ve bakterilerde. Cora toplamı ölçer, bunu üçü arasında paylaştıramaz.
+
+Cora Max'te sayfayı alkalinite geçmişindeki **Günlük tüketim** kartından açın.
+
 ## Prob bakımını kaydetme {#recording-probe-care}
 
 **Prob bakımını kaydet**'e (üst çubuktaki sensör simgesi) dokunun ve ne yaptığınızı seçin: kalibrasyon, temizlik, değişim, taşıma ya da karşılaştırma. Cora tarihi o kaynağa işler, böylece yeni bir kalibrasyon kayma sanılmaz. İleride prob bir şeyle uyuşmazsa en son ne zaman bakım gördüğünü görebilirsiniz. Ayrıntılar [Parametre Eşlemesi](/help/mobile-probes) sayfasında.

@@ -13,6 +13,9 @@ Such den Bereich, zu dem dein Problem gehört, und dann die Meldung oder das Sym
 - [Ein Befehl ist nicht durchgekommen](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Warnungen, Benachrichtigungen und das tägliche Briefing](#alerts-and-notifications)
+
+- [Kameras und Skimmer-Wächter](#cameras-and-skimmer-watch)
+
 - [Cora Assistant und Sprache](#cora-assistant-and-voice)
 - [Laborergebnisse und Gesundheitsberichte](#lab-results-and-health-reports)
 - [Sprache, Einheiten und Anmelden](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Eine Karte mit diesem Titel liegt über dem Bildschirm: *Cora Max erreicht deine
 3. Startet nichts neu, wenn du auf **Jetzt neu starten** tippst, starte Cora Max neu, indem du die Stromversorgung aus- und wieder einschaltest.
 
 
+Verstummt ein EcoTech-Netzwerk, kann Cora Assistant das Bluetooth dieses Cora Max für dich neu starten, genau wie **Jetzt neu starten**. Es sagt dir, dass dabei jede Bluetooth-Verbindung dieses Cora Max getrennt wird, und wartet auf dein Ja. Ein einfaches „such es“ bleibt ein Lesen.
+
+
 ### Ein Cora Max auf dem Handy umzubenennen ändert nicht, was es zeigt {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 Der Name, den du auf dem Handy festlegst, ist die Bezeichnung des Kontos für dieses Gerät. Der Name, den Cora Max auf seinem eigenen Kopplungsbildschirm zeigt, kann ein anderer sein.
@@ -368,6 +374,22 @@ Ein entferntes Becken bleibt wegen seines Verlaufs erhalten, sendet aber keine W
 
 Mehr dazu unter [Deine Becken verwalten](/help/mobile-tanks).
 
+## Kameras und Skimmer-Wächter {#cameras-and-skimmer-watch}
+
+Wie du sie einrichtest, steht unter [Kameras und Skimmer-Wächter](/help/mobile-cameras).
+
+### Der Skimmer-Wächter zeigt eine Meldung statt eines Füllstands {#skimmer-watch-messages}
+
+- **Markiere zuerst den Becher**: Der Skimmer-Wächter weiß noch nicht, wo der Becher ist. Tippe auf **Becher markieren** und zieh den Rahmen darüber.
+- **Nicht kalibriert: Becher leeren und auf Becher ist jetzt leer tippen**: Tu genau das, mit leerem Becher.
+- **Rahmen verschoben: erneut kalibrieren**: Du hast den Rahmen verschoben, kalibriere also noch einmal mit leerem Becher.
+- **Nicht sicher (geringe Sicherheit)**: Das Bild war nicht klar genug. Lies die **Kamera-Tipps** auf dem Bildschirm des Skimmer-Wächters und warte dann auf die nächste Prüfung oder tippe auf **Jetzt prüfen**.
+- **Nicht sicher (N %)**: Cora Max sieht einen zweiten Füllstand, der fast so wahrscheinlich ist wie der erste, und zeigt vielleicht weiter den früheren. Tippe auf **Füllstand festlegen** und zieh die Linie auf die Oberfläche der Flüssigkeit. Siehe [Cora den Füllstand beibringen](/help/mobile-cameras#skimmer-watch-teach).
+- **Licht hinter dem Becher zu hell**: Schalte das Licht hinter dem Becher aus oder stell die Nachtsicht der Kamera auf immer an.
+- **Cora Max konnte kein Bild der Kamera abrufen.**: Prüf, ob die Kamera Strom hat und online ist und ob das Cora Max, das sie abfragt, an ist.
+- **Die letzte Prüfung ist fehlgeschlagen.**: Tippe auf **Jetzt prüfen**. Schlägt es weiter fehl, prüf die Kamera und Cora Max.
+- **Noch keine Messung. Cora Max prüft alle 15 Minuten.**: Warte auf die erste Prüfung.
+- **Skimmer-Wächter benötigt die kostenlose Testphase oder einen kostenpflichtigen Plan.**: Der Skimmer-Wächter gehört zur kostenlosen Testphase und zu den kostenpflichtigen Abos.
 
 ## Cora Assistant und Sprache {#cora-assistant-and-voice}
 

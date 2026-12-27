@@ -3,7 +3,7 @@ title: Andare in vacanza: un piano per chi si occupa della vasca
 description: Attiva la modalità vacanza, prepara una lista di controllo per chi cura la vasca e condividila come pagina in sola lettura con letture in tempo reale.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 26
+order: 27
 group: Alerts and automation
 ---
 

@@ -3,7 +3,7 @@ title: Uyarılar ve eşikler
 description: Her ölçüm için sağlıklı aralığı ayarlayın, bir uyarının sizi ne sıklıkla bilgilendirebileceğini seçin ve bir cihazın neden "bildirim yapmıyor" olduğunu öğrenin.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 23
+order: 24
 group: Alerts and automation
 twin: max-alerts
 ---
@@ -97,6 +97,9 @@ Alkalinite takviyesi azaldığında uyarı, kontrolörde belirlediğiniz uyarı 
 Cora Max, manuel dozlamadan sonra bir DŌS kafasının durduğunu doğrulayamazsa bir kez kritik bildirim alırsınız, *"[Kafa]: hâlâ dozluyor olabilir"*. O kafanın sayfasındaki kırmızı bir şerit, telefonda ve Cora Max'te, Apex Fusion'ı açıp kafayı yeniden Auto konumuna almanızı söyler ve Cora onu durdurmayı denemeye devam eder. Kafayı Apex Fusion'da kontrol ettikten sonra şeritteki **Kafayı Fusion'da kontrol ettim** düğmesine dokunup onaylayın. Telefonda istek akvaryumun Cora Max'i üzerinden gider ve telefon *"Cora Max'ten uyarıyı temizlemesi istendi. Cora Max bunu yapınca burada kaybolur."* der.
 
 
+Bir EcoTech Radion ışığı aynı türde bir uyarı verebilir: bir arıza (ısı, fan ya da LED), 5 dakikadan fazla sapan bir saat veya sıcak bir LED. Hangilerini istediğinizi **Radion ayarları** içindeki **Uyarılar** altından seçin ([EcoTech](/help/mobile-ecotech#radion) sayfasına bakın). Bir Versa dozlayıcının dolum uyarıları [Sarf malzemeleri](/help/mobile-consumables) sayfasındadır.
+
+
 ## Yanıtlayan cihazınız dinlemeyi bırakırsa {#not-listening}
 
 Evinizdeki bir Cora Max, **Yanıtlayan cihaz**, "Hey Cora" için dinler. Çevrimiçi olduğu hâlde 15 dakikadan uzun süredir dinlemiyorsa *"[Ad]: "Hey Cora" dinlenmiyor"* bildirimini alırsınız. O Cora Max'i yeniden başlatın ya da **Ayarlar → Cora Assistant** içinden başka birini seçin. Yeniden dinlemeye başladığında *"[Ad]: yeniden dinliyor"* gelir. **Uyandırma sözcüğü** anahtarı kapalıysa bu uyarıyı almazsınız. **Ayarlar → Bildirimler** içinde **Ekipman Arızaları** altındadır. Çevrimdışı bir Cora Max'in kendi uyarısı vardır.
@@ -113,10 +116,19 @@ Cora'nın ne kadar beklediği cihaza bağlıdır:
 | Red Sea ReefBeat | Yaklaşık 30 dakika |
 | AquaWiz | Yaklaşık 25 saat, çünkü AquaWiz Cora'nın bulutunu yalnızca 12 saatte bir okumasına izin verir |
 | Jecod pompaları | Pompanın okuma aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 30 dakikalık aralıkta 90 dakika) |
+| Hydor | Pompanın kontrol aralığına göre üst üste üç kaçırılan kontrol (varsayılan 30 dakikalık aralıkta 90 dakika) |
+| GNC | Işığın okuma aralığına göre üst üste üç kaçırılan ölçüm ve hiçbir zaman bir saatten az değil (varsayılan 30 dakikalık aralıkta 90 dakika). Cora Max'in ya da bağlı GNC hesabınızın ışıktan haber alması yeterlidir |
+| ATI Straton X | **Işık yanıt vermiyor**: ışığın okuma aralığında art arda üç kaçırılan okuma, hiçbir zaman bir saatten az değil. Işığın ayarlarında ayrıca **Aşırı sıcaklık uyarısı** (LED 1, LED 2 veya denetleyici 60 °C'de; hepsi 57 °C'nin altına inince kapanır) ve saat uyarısı (**Saat 5 dk'dan fazla sapmış**; dakikayı siz ayarlarsınız) vardır. Üçü de varsayılan olarak açıktır |
+| Kamera | Cora Max ağınızdaki her kamerayı 5 dakikada bir kontrol eder. 15 dakika yanıt gelmezse uyarı kameranın adıyla birlikte gelir ve kamera yeniden yanıt verince kendiliğinden kapanır. Bir kamera, Cora Max ona en az bir kez ulaştıktan sonra izlenir |
+| EcoTech Radion ve Versa | Ağın okuma aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 30 dakikalık aralıkta 90 dakika). **Işık yanıt vermeyi durdurursa** altında daha uzun bir süre ayarladıysanız Cora o kadar bekler |
+| Inkbird oda havası monitörü | Monitörün kendi aralığına göre üst üste üç kaçırılan ölçüm (varsayılan 5 ile 15 dakika) |
 
 Neyi kontrol edeceğiniz Cora'nın cihazı nasıl okuduğuna bağlıdır.
 
-- Apex, ReefBeat ve Jecod'u bir Cora Max Wi-Fi üzerinden okur. Cihazın gücünü ve Wi-Fi'sini, ayrıca onu okuyan Cora Max'in açık ve çevrimiçi olduğunu kontrol edin.
+- Apex, ReefBeat, Hydor ve Jecod'u bir Cora Max Wi-Fi üzerinden okur. Cihazın gücünü ve Wi-Fi'sini, ayrıca onu okuyan Cora Max'in açık ve çevrimiçi olduğunu kontrol edin.
+
+- EcoTech, GNC, ATI ve Inkbird'ü bir Cora Max Bluetooth üzerinden okur. Gücü, cihazın Cora Max'in Bluetooth menzili içinde olduğunu ve Cora Max'in açık olduğunu kontrol edin.
+
 - AquaWiz, üreticideki hesabınız üzerinden okunur. Cora Mobile'da cihazın sayfasındaki hesap bağlantısını kontrol edin.
 
 

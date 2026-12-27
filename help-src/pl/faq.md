@@ -14,7 +14,7 @@ Krótkie odpowiedzi z linkami do pełnych stron. Jeśli coś nie działa, przejd
 
 Na start nie musisz niczego kupować. Sama Cora Mobile śledzi akwaria, zapisuje testy, wysyła alerty i uruchamia Cora Assistant.
 
-Cora Max przy akwarium dodaje kilka rzeczy. Bez niego telefon odczytuje urządzenie Neptune Apex, Red Sea albo Jecod tylko wtedy, gdy Cora Mobile jest otwarta w tej samej sieci Wi-Fi. Cora Max odczytuje je przez całą dobę, utrzymuje aktualne odczyty, gdy jesteś poza domem, i przekazuje polecenia wysyłane z daleka. Więcej w [Sprzęcie według marki](/help/equipment-by-brand).
+Cora Max przy akwarium dodaje kilka rzeczy. Bez niego telefon odczytuje urządzenie Neptune Apex, Red Sea albo Jecod tylko wtedy, gdy Cora Mobile jest otwarta w tej samej sieci Wi-Fi. Cora Max odczytuje je przez całą dobę, utrzymuje aktualne odczyty, gdy jesteś poza domem, i przekazuje polecenia wysyłane z daleka. EcoTech, GNC, ATI, Inkbird, Hydor i kamery w ogóle wymagają Cora Max. Więcej w [Sprzęcie według marki](/help/equipment-by-brand).
 
 ### Jak dodać pierwsze akwarium? {#how-do-i-add-my-first-tank}
 
@@ -104,11 +104,16 @@ Tak. Usunięcie akwarium tylko je ukrywa. Otwórz **Ustawienia → Zarządzaj ak
 
 ### Z jakim sprzętem współpracuje Cora? {#what-equipment-does-cora-work-with}
 
-Z Neptune Apex (z DŌS i Trident), sprzętem Red Sea ReefBeat, pompami Jecod i Jebao oraz AquaWiz KH Controller. Dla wszystkiego innego możesz zapisywać odczyty ręcznie. Każda marka, z linkami do jej stron, jest w [Sprzęcie według marki](/help/equipment-by-brand).
+Z Neptune Apex (z DŌS i Trident), sprzętem Red Sea ReefBeat, pompami Jecod i Jebao oraz AquaWiz KH Controller. Także lampy EcoTech Radion i dozowniki Versa, lampy GNC, lampy ATI Straton X, Inkbird, pompy Hydor Koralia Wi-Fi, listwy Meross i kamery. Dla wszystkiego innego możesz zapisywać odczyty ręcznie. Każda marka, z linkami do jej stron, jest w [Sprzęcie według marki](/help/equipment-by-brand).
 
 
 
-### Czy Cora jest powiązana z Neptune, Red Sea, Jecod, Jebao albo AquaWiz? {#is-cora-affiliated}
+### Dlaczego marka jest wyszarzona z napisem „Wymaga Cora Max”? {#why-requires-cora-max}
+
+Ten sprzęt odczytuje Cora Max, a nie telefon. Najpierw dodaj Cora Max do akwarium, a marka stanie się dostępna. Więcej w [Sprzęcie według marki](/help/equipment-by-brand).
+
+
+### Czy Cora jest powiązana z Neptune, Red Sea, EcoTech, GNC, ATI, Inkbird, Hydor, Meross, Jecod, Jebao albo AquaWiz? {#is-cora-affiliated}
 
 Nie. Cora nie jest powiązana z żadnym producentem, z którym się łączy, nie jest przez niego popierana ani nie jest jego partnerem. Cora korzysta z ich kont, ich usług w chmurze albo protokołów sieci lokalnej. Część z nich nie jest oficjalnie wspierana przez producenta. Własna aplikacja albo aktualizacja oprogramowania producenta może w każdej chwili, bez uprzedzenia, zmienić albo zepsuć to połączenie. Więcej w [Podłączaniu sprzętu](/help/mobile-connections).
 

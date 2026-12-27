@@ -3,7 +3,7 @@ title: Reef Buddy e informes
 description: El resumen matutino de Reef Buddy en Cora Max, tu opinión sobre los análisis, el cuidado de las sondas, los resultados de ICP, los informes de salud y el historial.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Para la alcalinidad, el calcio y el magnesio, el botón **Calculadora de dosis**
 
 Un itinerario activo aparece como una franja estrecha en la parte de arriba del panel del acuario. Tócala para ver los pasos y cuánto has avanzado.
 
-En un acuario nuevo que está en ciclado, puedes anotar lecturas aquí. **Registrar una prueba** en la pantalla de ciclado registra amoniaco, nitrito y nitrato sin tener que tomar el teléfono.
+En un acuario nuevo que está en ciclado, puedes anotar lecturas aquí. **Registrar una prueba** en la pantalla de ciclado registra amoníaco, nitrito y nitrato sin tener que tomar el teléfono. La pantalla da la misma respuesta que tu teléfono: si el acuario está listo para sus primeros animales. La pregunta de roca seca o roca viva la respondes en el teléfono, y allí también marcas el acuario como ciclado.
 
 Un itinerario de **problema** es solo de consulta en la pantalla de pared. Empezarlo, completar un paso, anotar un resultado y resolverlo o descartarlo se hace en tu teléfono. Más información en [Itinerarios guiados](/help/mobile-journeys).

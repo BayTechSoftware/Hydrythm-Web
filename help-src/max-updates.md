@@ -3,7 +3,7 @@ title: Updates and recovery
 description: How Cora Max updates itself, the install window and update channel, checking the version, the Recovery PIN, and what to do if Cora Max won't start or shows a support code.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ Under **Update settings** on the same screen:
 To see whether this screen is reading your devices and saving to Cora Cloud, go to **Settings → This screen → Status**. For each tank it shows how many devices are reporting and when the last reading arrived; a tank with an Apex also shows **Apex polling**, **Last poll** and **Last cloud write**, and **Cloud save** appears when a save is refused.
 
 If an update downloads slowly, check your connection with the **Network speed test** on the same screen. **Run test** downloads up to 16 MB of the update file from Cora Cloud, for 20 seconds at most, and shows the speed in MB/s.
+
+Camera tiles and pages pause while an update downloads and say **Paused during update**. **Compare with cameras paused** runs the test twice, with the cameras playing and then paused, and shows both speeds.
+
 
 ## When an update is available
 

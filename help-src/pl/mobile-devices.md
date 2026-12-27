@@ -36,11 +36,17 @@ Sekcja pojawia się tylko wtedy, gdy masz urządzenie tego rodzaju. Zawsze idą 
 |---|---|
 | **Huby i sterowniki** | Cora Max i Neptune Apex |
 | **Zasilanie i gniazda** | Gniazda, które możesz przełączać |
-| **Czujniki** | Sondy i czujniki, które podają odczyt, takie jak temperatura, pH, zasolenie czy TDS |
-| **Pompy i przepływ** | Pompy falujące i pompy powrotne, takie jak Jecod i ReefRun |
-| **Dozowanie** | ReefDose, DŌS i karmniki Jecod |
+| **Czujniki** | Sondy i czujniki, które podają odczyt, takie jak temperatura, pH, zasolenie czy TDS, a także monitory powietrza Inkbird |
+| **Pompy i przepływ** | Pompy falujące i pompy powrotne, takie jak Jecod i ReefRun, a także pompy Hydor |
+
+| **Oświetlenie** | Każde oświetlenie, którym steruje Cora |
+
+| **Dozowanie** | ReefDose, DŌS i karmniki Jecod, a także dozowniki Versa |
 | **Dolewka (ATO)** | ReefATO+ |
 | **Testery** | AquaWiz i Trident |
+
+| **Kamery** | Twoje kamery |
+
 
 Każda sekcja to karta z ikoną, nazwą, licznikiem, notatką o stanie po prawej i strzałką. Stuknij kartę, żeby ją otworzyć. Zwinięta karta pokazuje wiersz podglądu z nazwami urządzeń, pierwsze trzy, a dla reszty **+5**, na przykład *Pompa powrotna, Odpieniacz, Grzałka +5*.
 
@@ -73,6 +79,9 @@ Urządzenie offline od ponad 7 dni jest nieaktywne. Jest przygaszone, stoi na ko
 
 Urządzenie wymaga uwagi, gdy zgłasza wyciek lub usterkę, gdy jest offline albo gdy ma słabą baterię. Urządzenie, którego Cora nie może sprawdzić, nigdy nie liczy się jako sprawne ani jako problem.
 
+### Urządzenia Bluetooth {#devices-bluetooth}
+
+Cora Max odczytuje urządzenia EcoTech, GNC, ATI Straton i Inkbird przez Bluetooth według harmonogramu, więc nie są oceniane jak urządzenie stale połączone. Po dwóch pominiętych odczytach plus 5 minutach (około 65 minut przy zwykłym odczycie co 30 minut) wiersz robi się pomarańczowy i mówi **Brak odczytu od 1 godz.**. Jeszcze nie liczy się jako wymagające uwagi. Po 6 godzinach jest offline: czerwony, liczony, i pisze **Offline od 14:20** (dziś) albo **Offline od 21 lip**. Dozownik Versa jest surowszy. Spóźnia się po jednym pominiętym odczycie plus 5 minutach (około 35 minut), a offline jest po 2 godzinach. Gdy każdy Cora Max, który odczytuje urządzenie, sam jest offline, wiersz jest szary, mówi **Nieznany, Cora Max jest offline** i nie jest liczony. Co jest nie tak, mówi wiersz tego Cora Max.
 
 ### Sterowanie urządzeniem z daleka {#remote-control}
 
@@ -82,13 +91,14 @@ Strona urządzenia mówi, czy możesz nim sterować z daleka przez Cora Max akwa
 ## Dodawanie sprzętu {#adding-equipment}
 
 1. W zakładce **Urządzenia** dotknij **+** (**Dodaj urządzenie**) u góry. Gdy na liście nie ma jeszcze nic, strona ma też przycisk **Dodaj urządzenie**.
-2. Wybierz **Produkty Cora** dla urządzeń Cora albo **Inne marki** dla reszty: **Neptune Apex**, **Red Sea**, **Jecod** lub **AquaWiz**.
+2. Wybierz **Produkty Cora** dla urządzeń Cora albo **Inne marki** dla reszty: **Neptune Apex**, **Red Sea**, **Jecod** lub **AquaWiz**. W **Inne marki** są też **Mobius (EcoTech)**, **GNC**, **ATI**, **Inkbird**, **Hydor**, **Meross** i **Kamera**.
 3. Wykonaj kroki dla danej marki. W zależności od marki to skanowanie sieci, adres IP, logowanie albo klucz urządzenia. [Podłączanie sprzętu](/help/mobile-connections) opisuje kroki dla każdej marki.
 4. Wybierz akwarium, do którego należy.
 
 ![Lista marek w Dodaj urządzenie](img/mobile-add-device-brands.webp "Wybierz markę dodawanego urządzenia.")
 
 
+Wiersz, który wymaga Cora Max w akwarium (EcoTech, GNC, ATI, Inkbird, Hydor i Kamera), jest wyszarzony i pokazuje **Wymaga Cora Max**, dopóki akwarium go nie ma.
 
 :::note Bez Cora Max część sprzętu działa tylko lokalnie
 Ze sprzętem Neptune Apex, Red Sea i Jecod łączysz się przez sieć domową albo Bluetooth. Bez Cora Max ekran dodawania pokazuje *Bez Cora Max ta integracja działa tylko lokalnie w aplikacji Mobile.* Telefon odczytuje go i nim steruje tylko wtedy, gdy jest w tej samej sieci (albo w zasięgu Bluetooth). Poza domem widzisz ostatnie odczyty zapisane przez telefon i nie możesz nim sterować. Cora Max przy akwarium odczytuje go przez całą dobę i przekazuje Twoje polecenia. Więcej w [Podłączaniu sprzętu](/help/mobile-connections#local-only).
@@ -98,7 +108,7 @@ Gdy dodajesz sprzęt ze swojej sieci, telefon musi być w tej samej sieci co spr
 
 ### Pojemność Bluetooth {#bluetooth-capacity}
 
-Cora Max dzieli swój Bluetooth między cały sprzęt, który odczytuje, więc nadąży tylko z ograniczoną liczbą urządzeń. Gdy dodajesz pompę Jecod łączącą się przez Bluetooth, Cora najpierw sprawdza, jak bardzo obciążony jest Cora Max akwarium. Zwykle nic nie widzisz. W przeciwnym razie pojawia się jeden z dwóch komunikatów:
+Cora Max dzieli swój Bluetooth między cały sprzęt, który odczytuje, więc nadąży tylko z ograniczoną liczbą urządzeń. Gdy dodajesz sieć EcoTech, lampę GNC, lampę ATI, monitor Inkbird albo pompę Jecod łączącą się przez Bluetooth, Cora najpierw sprawdza, jak bardzo obciążony jest Cora Max akwarium. Zwykle nic nie widzisz. W przeciwnym razie pojawia się jeden z dwóch komunikatów:
 
 - **Bluetooth robi się zajęty**: *Ten Cora Max zbliża się do limitu Bluetooth. Więcej urządzeń może aktualizować się rzadziej. Dodaj drugi Cora Max, jeśli planujesz dodać więcej.* Dotknij **Dalej**, aby mimo to dodać urządzenie, albo **Anuluj**.
 - **Osiągnięto limit Bluetooth**: *Ten Cora Max osiągnął limit Bluetooth. Dodaj drugi Cora Max dla tych urządzeń.* Urządzenie nie zostaje dodane. Dotknij **OK**.
@@ -144,7 +154,7 @@ Zacznij od góry karty Urządzenia. Wiersz stanu mówi **Wszystko działa** albo
 |---|---|
 | Szary | Cora jeszcze nie wie |
 | Zielony | Zgłasza się normalnie |
-| Pomarańczowy | Wymaga uwagi, na przykład słaba bateria |
+| Pomarańczowy | Wymaga uwagi, na przykład słaba bateria albo spóźnione urządzenie Bluetooth |
 | Czerwony | Offline albo alarm, taki jak woda lub usterka |
 
 Więcej zobaczysz po otwarciu urządzenia. Jego sekcja **Stan** pokazuje, kiedy Cora ostatnio miała z nim kontakt. Dobrze, gdy czas jest niedawny i nie ma ostrzeżenia.
@@ -155,6 +165,7 @@ Więcej zobaczysz po otwarciu urządzenia. Jego sekcja **Stan** pokazuje, kiedy 
 | „Zaktualizowano 3 godz. temu” przy czymś, co raportuje tylko co kilka godzin | Wszystko w porządku |
 | „Nie udało się połączyć…” | Problem z siecią albo urządzenie jest wyłączone |
 | „…odmówiło logowania” | Konto producenta trzeba połączyć ponownie. Otwórz urządzenie i zaloguj się jeszcze raz |
+| „Czeka na Cora Max” | Właśnie dodany monitor Inkbird: pojawi się, gdy odczyta go Cora Max |
 | Starsze odczyty, gdy jesteś poza domem | Normalne dla Apex, Red Sea i Jecod bez Cora Max przy akwarium (zobacz wyżej) |
 | Nic | Urządzenie nigdy nie raportowało. Sprawdź przypisanie do akwarium i połączenie |
 

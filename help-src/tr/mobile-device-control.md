@@ -2,7 +2,7 @@
 title: Ekipmanınızı kontrol etme
 description: Canlı durumunu görmek ve prizleri, pompaları, dozaj kafalarını ve test cihazlarını marka marka değiştirmek için bir cihazın sayfasını açın.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ Her Red Sea ünitesinin yaptığı işe uyan bir sayfası vardır:
 
 ![Cora Mobile'da bir ReefDose 4 sayfası](img/mobile-reefdose.webp "Durum, kafalar ve bugünün toplamı, tüketim için dozaj pompasını kullan, ardından her dozaj kafası.")
 
-Her kafa için **Günlük dozaj** ve **Şişede kalan** değerlerini ayarlayabilir, **Şimdi dozajla**'yı çalıştırabilir ve **Zamanlamayı etkinleştir** diyebilirsiniz. Dolum uyarıları, [Dozaj pompası uyarıları](#doser-alerts) bölümünde anlatıldığı gibi üç nokta menüsündeki **Uyarılar** ile kafa başına kurulur.
+Her kafa için **Günlük dozaj** ve **Şişede kalan** değerlerini ayarlayabilir, **Şimdi dozajla**'yı çalıştırabilir ve **Zamanlamayı etkinleştir** diyebilirsiniz. Dolum uyarıları, [Dozaj pompası uyarıları](#doser-alerts) bölümünde anlatıldığı gibi üç nokta menüsündeki **Uyarılar** ile kafa başına kurulur. Bir kafada **Şu olarak sayılır** ürünü varsa, kafadaki **Ürün kartını aç** o ürünün sayfasına götürür.
 
-Her kafanın başlangıçta günde 300 mL olan bir **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın, sesin ve sizin ayarladığınız günlük dozun bir günde en çok ne kadar dozlayabileceğini sınırlar. **En yüksek günlük doz** kutucuğuna dokunun, günlük mL değerini girin (0'dan büyük, en çok 10.000) ve kaydedin ya da **Varsayılanı kullan**'a dokunun. Sınırın üstünde Cora *40 mL, bu kafanın 30 mL'lik en yüksek günlük dozunun üzerinde. Önce bu kafanın ayarlarından en yüksek günlük dozu yükselt.* der. Bir Neptune DŌS'un, başlangıçta 10 mL olan kendi **Otomasyonlar ve Asistan için günlük sınır** değeri vardır.
+Her kafanın başlangıçta günde 300 mL olan bir **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın, sesin ve sizin ayarladığınız günlük dozun bir günde en çok ne kadar dozlayabileceğini sınırlar. **En yüksek günlük doz** kutucuğuna dokunun, günlük mL değerini girin (0'dan büyük, en çok 10.000) ve kaydedin ya da **Varsayılanı kullan**'a dokunun. Sınırın üstünde Cora *40 mL, bu kafanın 30 mL'lik en yüksek günlük dozunun üzerinde. Önce bu kafanın ayarlarından en yüksek günlük dozu yükselt.* der. Diğer dozlayıcılar bu ayarı paylaşır. Bir Versa 500 mL ile başlar. Bir Neptune DŌS'un, başlangıçta 10 mL olan kendi **Otomasyonlar ve Asistan için günlük sınır** değeri vardır.
 
 **Dozaj** bölümü **Yaklaşan dozlar**'ı, her kafanın bugün ne dozladığını (**Bugün şimdiye kadar dozlanan**) ve **Son 7 gün** ya da **Toplam** için **Kafa başına dozlanan**'ı gösterir. Cora bunu bir Cora Max ya da telefonunuz ev ağınızdayken okur.
 
@@ -186,7 +186,7 @@ Varsayılanlar ve diğer sarf malzemeleri [Sarf malzemeleri](/help/mobile-consum
 
 ## Jecod / Jebao pompaları {#jecod}
 
-Pompa sayfası mevcut dalga desenini (mod) ve yoğunluğu gösterir ve ikisini de değiştirebilirsiniz. Cora Mobile'daki her dalga pompası sayfası (Jecod) aynı düzene sahiptir: durum başlık satırında, pompanın adının yanında, ardından güç anahtarı ve **Besleme** bulunan üst kart, ardından **Manuel** ve **Zamanlama** seçenekli bir anahtar ve her biri için bir kart. Anahtar çalışanı *· çalışıyor* ile işaretler ve sayfa onda açılır.
+Pompa sayfası mevcut dalga desenini (mod) ve yoğunluğu gösterir ve ikisini de değiştirebilirsiniz. Cora Mobile'daki her dalga pompası sayfası (Jecod ve Hydor) aynı düzene sahiptir: durum başlık satırında, pompanın adının yanında, ardından güç anahtarı ve **Besleme** bulunan üst kart, ardından **Manuel** ve **Zamanlama** seçenekli bir anahtar ve her biri için bir kart. Anahtar çalışanı *· çalışıyor* ile işaretler ve sayfa onda açılır.
 
 Zamanlamadaki her değişiklik zamanlama düzenleyicisinden geçer ve orada **Uygula**'ya dokunana kadar hiçbir şey gönderilmez. Günlük zamanlama hazırlamak, onu başka pompalardan ya da başka pompalara kopyalamak, kaydetmek ya da paylaşmak [Ekipman zamanlamaları](/help/mobile-schedules) sayfasında.
 
@@ -212,6 +212,7 @@ Bir besleme başlatmak için Bluetooth bir pompanın telefonunuzun menzilinde, b
 
 Program düzenleyicide **Ters senkron al**, aynı akvaryumdaki başka bir Jecod pompasının gününü bu pompanın düzenleyicisine, çalışan her hız ters çevrilmiş olarak yükler: oradaki %30 burada %70 olur. Durma ve besleme dönemleri olduğu gibi kalır. Diğer pompayı **Hangi pompanın tersine çalışsın?** penceresinde seçin. **Uygula**'ya dokunana kadar bu pompaya hiçbir şey gönderilmez. Akvaryumdaki başka hiçbir Jecod pompasının programı yoksa Cora *Bu tanktaki başka hiçbir Jecod pompasının tersine çalışılacak bir programı yok.* der.
 
+Bir Jecod dozaj pompası, her kafanın planını yalnızca okunur olarak gösteren bir sayfa ve bir **Tüketim** kartı açar: **Tüketim için dozaj pompasını kullan** pompa için tek bir anahtardır ve her kafanın kendi **Şu olarak sayılır** ürünü vardır. Reef Buddy, programı açık olduğu ve her gün dozladığı sürece bir kafanın zamanlamasının günlük hacmini sayar. Bkz. [Tüketim](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ Kart ayrıca pompayı ve pH probunu gösterir. Pompa arıza bildirdiğinde, pH p
 
 Bir kural ya da sahne, **AquaWiz'i şimdi oku** adımıyla yeni bir okuma isteyebilir. AquaWiz başına en çok 15 dakikada bir okur ve daha erken çalışan bir kural okumayı atlar.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor ve kameralar {#ecotech-inkbird-cameras}
+
+Bunların kendi sayfaları vardır:
+
+- EcoTech Radion ışıkları ve Versa dozaj pompaları: [EcoTech ışıkları ve dozaj pompaları](/help/mobile-ecotech)
+- GNC ışıkları (BluRay X): [GNC ışıkları](/help/mobile-gnc)
+- ATI Straton X ışıkları: [ATI Straton X ışıkları](/help/mobile-straton)
+- Hydor Koralia Wi-Fi dalga pompaları: [Hydor Koralia Wi-Fi pompaları](/help/mobile-hydor)
+- Inkbird oda havası monitörleri yalnızca ölçüm bildirir, bu yüzden kontrol edilecek bir şey yoktur: [Ekipmanınızı bağlama](/help/mobile-connections#inkbird-room-air-monitor)
+- Kameralar ve Skimmer Gözcüsü: [Kameralar ve Skimmer Gözcüsü](/help/mobile-cameras)
 
 
 ## Bir şeyi değiştirdikten sonra ne olur {#what-happens-after-you-change-something}

@@ -3,12 +3,12 @@ title: Aktivitätsprotokoll auf Cora Max
 description: Prüf auf Cora Max, ob ein Befehl deine Ausrüstung wirklich erreicht hat, wer oder was ihn ausgelöst hat und warum einer abgelehnt wurde.
 section: Cora Max
 reviewed: 2026-12-22
-order: 12
+order: 14
 group: Records
 twin: mobile-activity
 ---
 
-Das Aktivitätsprotokoll ist das Protokoll der Versuche, etwas an deiner Ausrüstung zu ändern, etwa Steckdosen schalten, Dosierungen, Einstellungen von Pumpen und Licht, Zeitpläne und Dosierpläne, und was daraus geworden ist. Es ist dasselbe Protokoll, das dein Handy zeigt. Schau zuerst hier nach, wenn etwas, worum du gebeten hast, anscheinend nicht passiert ist.
+Das Aktivitätsprotokoll ist das Protokoll der Versuche, etwas an deiner Ausrüstung zu ändern, etwa Steckdosen schalten, Dosierungen, Einstellungen von Pumpen und Licht, Zeitpläne, und was daraus geworden ist. Es ist dasselbe Protokoll, das dein Handy zeigt. Schau zuerst hier nach, wenn etwas, worum du gebeten hast, anscheinend nicht passiert ist.
 
 Du öffnest es über das **Beckenmenü** (tippe in der oberen Leiste auf den Beckennamen) oder über **Einstellungen → [dein Becken] → Aktivitätsprotokoll**. Die Kachel **Aktivitätsprotokoll** auf dem Einstellungsbildschirm zeigt dasselbe Protokoll für alle Becken, mit einem Filter für **Alle**, **Zuhause** und jedes Becken.
 
@@ -17,6 +17,12 @@ Du öffnest es über das **Beckenmenü** (tippe in der oberen Leiste auf den Bec
 ## Was dir jeder Eintrag sagt {#what-each-entry-tells-you}
 
 Jede Zeile zeigt die Ausrüstung und was angefragt wurde, zum Beispiel *Rückförderpumpe: Ausgeschaltet*, und die Uhrzeit. Gibt es einen Wert, einen Kopf oder einen Anschluss, zeigt die Zeile ihn. Außerdem sagt sie dir zwei weitere Dinge.
+
+Hydor-Befehle erscheinen im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max, als **Strömungspumpe**-Zeilen: zum Beispiel *Ausgeschaltet*, *Sanft 35-45% eingestellt*, *Zeitplan gestartet*, *Gesamten Zeitplan geändert*, *Für Fütterung pausiert (10 Min.)*, *Fütterung beendet*. Jede Zeile sagt auch, was sie ausgelöst hat.
+
+GNC-Leuchten-Aktionen erscheinen ebenfalls im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max: ein Gewitter starten oder beenden (mit seiner Dauer) und manuelle Farben starten oder beenden. Jede Zeile sagt auch, was sie ausgelöst hat, zum Beispiel du, eine Automation oder Cora per Sprache.
+Aktionen der ATI Straton X erscheinen ebenfalls im Aktivitätsprotokoll, unter **ATI**, auf deinem Handy und am Cora Max. Jede Zeile sagt auch, was sie ausgelöst hat.
+Aktionen an Reef-Factory-Geräten erscheinen ebenfalls im Aktivitätsprotokoll, auf dem Handy und auf dem Cora Max. Jede Zeile sagt auch, was sie ausgelöst hat.
 
 
 Um zu sehen, was eine Szene oder eine Automation getan hat, tippe auf **Zuhause** (oder **Alle**).
@@ -31,6 +37,7 @@ Um zu sehen, was eine Szene oder eine Automation getan hat, tippe auf **Zuhause*
 ## Änderungen außerhalb von Cora {#outside-changes}
 
 Wird eine Neptune Apex-Steckdose oder eine Red Sea ReefRun-Pumpe am Gerät oder in der App des Herstellers geschaltet, erscheint sie als **Am Gerät geändert**. Eine Apex-Steckdose zählt, wenn sie von Hand auf Ein oder Aus geschaltet wird. Was das Apex-Programm in Auto tut, wird nicht protokolliert.
+Dasselbe gilt für Meross-Steckdosen.
 
 Protokolliert werden nur Ein und Aus, keine Geschwindigkeiten oder Modi. Cora bemerkt die Änderung beim nächsten Ablesen, die Uhrzeit in der Zeile kann also ein paar Minuten später liegen. Auch Jecod-Pumpen werden protokolliert. Sie werden seltener gelesen, alle 30 Minuten, wenn du nichts änderst. Ihre Zeile kann also so viel später kommen. Für ein Schalten, während Cora das Gerät nicht gelesen hat, etwa während dieses Cora Max aus war, wird nichts protokolliert. Kann Cora nicht sagen, wer geschaltet hat, lässt es die Zeile weg.
 

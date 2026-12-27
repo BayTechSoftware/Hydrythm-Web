@@ -3,7 +3,7 @@ title: Connected partners
 description: Let a maintenance company read one tank with a one-time code, choose whether it sees Cora's analysis or logs services in your Journal, and disconnect it any time.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

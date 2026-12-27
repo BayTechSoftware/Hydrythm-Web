@@ -3,12 +3,12 @@ title: Registro de actividad en Cora Max
 description: Comprueba en Cora Max si una orden llegó de verdad a tu equipo, quién o qué la pidió y por qué se rechazó.
 section: Cora Max
 reviewed: 2026-12-22
-order: 12
+order: 14
 group: Records
 twin: mobile-activity
 ---
 
-El Registro de actividad es el registro de los intentos de cambiar algo en tu equipo, como conmutar tomas, dosis, ajustes de bombas y luces, horarios y planes de dosificación, y de lo que pasó con cada uno. Es el mismo registro que muestra tu teléfono. Mira aquí primero cuando algo que pediste no parece haber pasado.
+El Registro de actividad es el registro de los intentos de cambiar algo en tu equipo, como conmutar tomas, dosis, ajustes de bombas y luces, horarios, y de lo que pasó con cada uno. Es el mismo registro que muestra tu teléfono. Mira aquí primero cuando algo que pediste no parece haber pasado.
 
 Ábrelo desde el **menú del acuario** (toca el nombre del acuario en la barra superior) o desde **Ajustes → [tu acuario] → Registro de actividad**. El mosaico **Registro de actividad** de la pantalla de ajustes muestra el mismo registro de todos los acuarios, con un filtro para **Todo**, **Casa** y cada acuario.
 
@@ -17,6 +17,11 @@ El Registro de actividad es el registro de los intentos de cambiar algo en tu eq
 ## Qué indica cada entrada {#what-each-entry-tells-you}
 
 Cada fila muestra el equipo y lo que se pidió, por ejemplo *Retorno: Apagado*, y la hora. Si hay un valor, un cabezal o un puerto, la fila lo muestra. También te dice dos cosas más.
+
+Los comandos de Hydor aparecen en el Registro de actividad, en el teléfono y en Cora Max, como filas **Bomba de circulación**: por ejemplo *Apagado*, *Ajustado a Suave 35-45%*, *Horario iniciado*, *Horario cambiado*, *Pausado para alimentar (10 min)*, *Alimentación finalizada*. Cada fila también dice qué los pidió.
+
+Las acciones de las luces GNC también aparecen en el Registro de actividad, en el teléfono y en Cora Max: iniciar o detener una tormenta (con su duración) e iniciar o terminar los colores manuales. Cada fila también dice qué la pidió, por ejemplo tú, una automatización o Cora por voz.
+Las acciones de la luz ATI Straton X también aparecen en el Registro de actividad, bajo **ATI**, en tu teléfono y en el Cora Max. Cada fila indica además qué las pidió.
 
 
 Para ver qué hizo una escena o una automatización, toca **Casa** (o **Todo**).
@@ -31,6 +36,7 @@ Para ver qué hizo una escena o una automatización, toca **Casa** (o **Todo**).
 ## Cambios hechos fuera de Cora {#outside-changes}
 
 Una toma de Neptune Apex o una bomba ReefRun de Red Sea que se conmuta en el propio dispositivo o en la app de su fabricante aparece como **Cambiado en el dispositivo**. Una toma del Apex cuenta cuando se pone a mano en encendido o apagado. Lo que hace el programa del Apex en Auto no se registra.
+Lo mismo vale para las tomas Meross.
 
 Solo se registran el encendido y el apagado, no las velocidades ni los modos. Cora ve el cambio en su siguiente lectura, así que la hora de la fila puede llegar unos minutos tarde. Las bombas Jecod también se registran. Se leen con menos frecuencia, cada 30 minutos si no lo cambias, así que su fila puede llegar con ese retraso. No se registra nada si el cambio se hizo mientras Cora no estaba leyendo el dispositivo, por ejemplo mientras este Cora Max estaba apagado. Cuando Cora no puede saber quién lo conmutó, no pone la fila.
 

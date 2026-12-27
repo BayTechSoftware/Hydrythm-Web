@@ -12,6 +12,9 @@ Le parole che incontri in Cora Mobile e su Cora Max, in ordine alfabetico. Ognun
 
 Il controller KH AquaWiz, un tester di alcalinità. Cora lo legge attraverso il cloud di AquaWiz. Vedi [Attrezzatura per marca](/help/equipment-by-brand).
 
+## ATI
+
+Il produttore della plafoniera per reef Straton X. Un Cora Max vicino alla plafoniera la legge e la comanda via Bluetooth. Puoi vedere la sua programmazione, avviare Attenua, Foto o Pesci, impostare i colori e cambiare programmazione dal telefono o dal Cora Max, e automatizzarla. Vedi [Plafoniere ATI Straton X](/help/mobile-straton).
 
 ## Attesa {#cooldown}
 
@@ -42,6 +45,9 @@ La CO₂ nell'acqua, in mg/L, come la riporta un report ICP. Non è la CO₂ del
 
 Un controllo in più su un'[automazione](#automation), come una lettura sopra un certo valore. Le azioni vengono eseguite solo quando le condizioni sono soddisfatte. Vedi [Automazioni e scene](/help/mobile-automation).
 
+## Controllo schiumatoio {#skimmer-watch}
+
+Una funzione della telecamera che guarda il bicchiere di raccolta dello schiumatoio e ti avvisa prima che trabocchi. Cora Max controlla il bicchiere ogni 15 minuti. Ti avvisa anche quando lo schiumatoio si ferma o la sua resa cambia. Vedi [Telecamere e Controllo schiumatoio](/help/mobile-cameras).
 
 ## Cora Assistant
 
@@ -97,6 +103,13 @@ L'etichetta nella barra in alto di Cora Max che dice come questo schermo riceve 
 Da dove arriva una lettura: una sonda, un controller, un risultato di laboratorio, oppure tu con un test. Ogni lettura ne ha una, così Cora può dirti quando due fonti non concordano. Se più di una fonte riporta la stessa lettura, [Mappatura parametri](/help/mobile-probes) è dove scegli di quale fidarti, oppure resti sulla lettura più recente.
 
 
+## GNC
+
+Il produttore delle plafoniere per reef BluRay X. Un Cora Max accanto alla plafoniera la legge via Bluetooth, e il tuo account GNC ne aggiunge la programmazione. Puoi avviare un temporale dal telefono, da Cora Max, da un'automazione o a voce. Vedi [Plafoniere GNC](/help/mobile-gnc).
+
+## Hydor
+
+Il produttore delle pompe di movimento Koralia Wi-Fi. Cora le comanda tramite un Cora Max sullo stesso Wi-Fi. Vedi [Pompe Hydor Koralia Wi-Fi](/help/mobile-hydor).
 
 
 ## ICP
@@ -175,6 +188,9 @@ La schermata di Cora Max che mostra tutte le tue vasche una accanto all'altra. S
 
 Uno sguardo più approfondito e periodico a tutto un impianto. Tiene conto insieme di ogni parametro, fonte, dose e risultato di laboratorio recente. Vedi [ICP e report di salute](/help/mobile-icp-health).
 
+## Richiede Cora Max {#requires-cora-max}
+
+Un'etichetta su una marca in **Aggiungi dispositivo**. Quell'attrezzatura viene letta da un Cora Max, quindi la vasca ne ha bisogno prima. Vedi [Attrezzatura per marca](/help/equipment-by-brand).
 
 ## Rinvia {#snooze}
 
@@ -214,4 +230,4 @@ Una vasca che hai rimosso. I suoi dati vengono conservati, e puoi ripristinarla 
 
 ## Widget
 
-Un riquadro di una dashboard che mostra una cosa, come un valore, un indicatore, un grafico o una presa. Vedi [Guida ai widget](/help/mobile-widgets).
+Un riquadro di una dashboard che mostra una cosa, come un valore, un indicatore, un grafico, una telecamera o una presa. Vedi [Guida ai widget](/help/mobile-widgets).

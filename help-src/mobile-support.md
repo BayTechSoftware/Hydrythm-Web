@@ -3,7 +3,7 @@ title: Reporting a problem
 description: Report a bug or send feedback from inside Cora Mobile, see what gets sent with it, turn on crash reports, or email support.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 40
+order: 46
 group: Settings and account
 ---
 

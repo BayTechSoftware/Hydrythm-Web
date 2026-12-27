@@ -3,7 +3,7 @@ title: Reef Buddy and reports
 description: The morning Reef Buddy briefing on Cora Max, giving feedback on insights, recording probe care, ICP results, health reports and history charts.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ For alkalinity, calcium and magnesium, the **Dose calculator** button at the top
 
 An active journey shows as a slim banner at the top of the tank's dashboard. Tap it to see the steps and how far along you are.
 
-On a new tank that's cycling, you can take readings here. **Log a test** on the cycling screen records ammonia, nitrite and nitrate without reaching for your phone.
+On a new tank that's cycling, you can take readings here. **Log a test** on the cycling screen records ammonia, nitrite and nitrate without reaching for your phone. The screen gives the same answer as your phone on whether the tank is ready for its first animals. You answer the dry rock or live rock question, and mark the tank as cycled, on your phone.
 
 An **issue** journey is view only at the wall. Starting one, completing a step, recording an outcome, and resolving or dismissing it all happen on your phone. More about this in [Guided journeys](/help/mobile-journeys).

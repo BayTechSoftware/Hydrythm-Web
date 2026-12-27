@@ -3,7 +3,7 @@ title: Hablar con Cora
 description: Usa la voz y "Hey Cora" en Cora Max, qué puede y qué no puede hacer por voz, el uso compartido de datos con la IA y tu cuota mensual, y qué hacer cuando Cora no responde.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ No hace falta que te repitas en las preguntas siguientes. Después de una pregun
 - Apagar un enchufe Apex, una bomba Jecod o una bomba Red Sea durante un tiempo: *"Apaga la bomba de retorno durante 20 minutos."* Se vuelve a encender sola pasados 1 a 120 minutos.
 - Rellenar con un ReefATO+ durante 1 a 60 segundos: *"Rellena durante 20 segundos."* Cora Max detiene la bomba cuando se acaba el tiempo.
 - Ejecutar una automatización o una escena por su nombre, como Cora Assistant en tu teléfono: *"Ejecuta la escena de cambio de agua."*
+- Ajustar el modo y el flujo de una bomba Hydor, apagarla, ejecutar su programa guardado o pausarla para alimentar.
+- Iniciar o detener una tormenta en una luz GNC: *"Inicia una tormenta en la luz del acuario durante 10 minutos."* *"Detén la tormenta."* Esto necesita Cora Max 0.28.192 o más reciente.
+- Controlar una luz ATI Straton X: leerla y, después de que confirmes, iniciar o detener **Atenuación**, **Foto** o **Peces**, cambiar a un horario integrado o ajustar el brillo.
+- Poner el reloj de una ATI Straton X en la hora de este Cora Max.
 
 ## Qué no puede hacer Cora por voz en Cora Max
 
-- Dosificar con un cabezal Neptune DŌS. Usa la página del dispositivo en Cora Max.
+- Dosificar con un cabezal Neptune DŌS, o dosificar con una EcoTech Versa. Usa la página del dispositivo en Cora Max.
+- Controlar una EcoTech Radion. Usa la página del dispositivo. Los colores y los programas de una luz GNC también necesitan su página.
+- Cambiar el horario de una bomba Hydor. Usa la página de la bomba.
 - Activar o desactivar una automatización o escena, leer un AquaWiz ahora o decir que se rellenó un depósito DŌS. Pídeselo a Cora Assistant en tu móvil.
 - Cambiar los ajustes propios de Cora Max, añadir dispositivos o editar el panel.
 

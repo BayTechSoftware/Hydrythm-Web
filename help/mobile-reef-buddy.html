@@ -95,6 +95,13 @@
 <li><a href="/help/mobile-schedules">Scheduling equipment</a></li>
 <li><a href="/help/mobile-probes">Parameter Mapping and probes</a></li>
 <li><a href="/help/mobile-consumables">Consumables and refill alerts</a></li>
+<li><a href="/help/mobile-cameras">Cameras and Skimmer Watch</a></li>
+<li><a href="/help/mobile-ecotech">EcoTech lights and dosers</a></li>
+<li><a href="/help/mobile-gnc">GNC lights</a></li>
+<li><a href="/help/mobile-straton">ATI Straton X lights</a></li>
+<li><a href="/help/mobile-hydor">Hydor Koralia Wi-Fi pumps</a></li>
+<li><a href="/help/mobile-meross">Meross power strips</a></li>
+<li><a href="/help/mobile-lights">Light groups, light map and layout</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
 <li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
+<li><a href="/help/mobile-stocking">Before you buy an animal</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/help/mobile-assistant">Asking Cora</a></li>
 <li><a href="/help/mobile-icp-health">ICP and health reports</a></li>
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
+<li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
+<li><a href="/help/mobile-supplements">The Supplement Library</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/help/max-controls">Outlets and controls</a></li>
 <li><a href="/help/max-device-control">Controlling equipment from Cora Max</a></li>
 <li><a href="/help/max-devices">Devices and device health</a></li>
+<li><a href="/help/max-meross">Meross power strips on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/help/max-intelligence">Reef Buddy and reports</a></li>
 <li><a href="/help/max-voice">Talking to Cora</a></li>
+<li><a href="/help/max-knowledge">Cora Knowledge on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -183,6 +196,7 @@
 <p>A low Data score means Cora had fewer readings to work with than it wanted. Look at it first. When Data is low, take the Stability number next to it as a first guess.</p>
 <p>Next is a summary, a short paragraph that explains the headline using your real values and ranges.</p>
 <p>Then comes <strong>Today at a glance</strong>, and below it every finding as one card: an insight, a reading that moved, or the daily observation. Each card says what Cora saw, shows the numbers and a small chart. A finding that repeats shows <em>Still: ..., since 12 Oct</em>. A chip next to the <strong>Today's findings</strong> heading shows the tank type and how complete its profile is. Both affect what Cora can conclude.</p>
+<p>If you use Skimmer Watch, the briefing also looks at skimmer output next to nitrate, phosphate and feeding: your cups per day over the last 7 days against the usual. <strong>Today at a glance</strong> shows it as a line such as <em>Skimmer output: 2.4 cups/day (7-day average).</em></p>
 <p>Cora filters insights before they reach you. An insight has to hold up over several readings. One isn't enough. It also has to tell you something a single chart wouldn't already show.</p>
 <p>Tap the line on the dashboard, or the daily notification, to open the Reef Buddy page for that tank.</p>
 <h2 id="dismissing-the-card">Opening the briefing again</h2>
@@ -194,7 +208,7 @@
 <p>Probe and controller readings don't trigger this offer, because they come in all day.</p>
 <h2 id="why-youre-seeing-an-insight">Why you're seeing an insight</h2>
 <p>Under an insight, tap <strong>Why am I seeing this?</strong> The sheet <strong>Why you're seeing this</strong> lists the <strong>Readings it used</strong>, the <strong>Target it compared against</strong> (your own target, or a reference range), anything <strong>From your journal</strong> that it took into account, and the time window in days it looked at. If the reasoning doesn't fit your tank, answer the insight as described in <a href="#correcting-an-insight">Correcting an insight</a>.</p>
-<p>Briefings also draw on more than parameter readings. They can use the light schedules on your lights, the speed of a ReefMat roll, your hand-logged alkalinity next to a device's and the totals of your DŌS heads.</p>
+<p>Briefings also draw on more than parameter readings. They can use the light schedules on your lights, the speed of a ReefMat roll, your hand-logged alkalinity next to a device's, the room's temperature and humidity if you have an Inkbird™ room air monitor and the totals of your DŌS heads.</p>
 <h2 id="when-it-arrives">When it arrives</h2>
 <p>Once a day for each tank, at the hour you choose. Set it in <strong>Settings → Briefing time</strong>, just below <strong>Notifications</strong>. The briefing arrives within about 15 minutes of that hour, in your own time zone. If you never choose, it comes at 8:00.</p>
 <p>Pick an hour after your usual morning test, so today's result is in the briefing.</p>
@@ -218,8 +232,8 @@
 <div class="tw"><table class="stack"><thead><tr><th>Response</th><th>Means</th></tr></thead><tbody><tr><td data-th="Response"><strong>Valuable</strong></td><td data-th="Means">Right, and useful</td></tr><tr><td data-th="Response"><strong>Not useful</strong></td><td data-th="Means">Right, but not for you. Hides that finding for 14 days</td></tr><tr><td data-th="Response"><strong>Already knew</strong></td><td data-th="Means">Right, but you were aware. Hides it for 7 days, except on a reading that moved</td></tr><tr><td data-th="Response"><strong>Doesn't match</strong></td><td data-th="Means">It doesn't match what you're seeing. Hides it for 14 days, except on a reading that moved</td></tr></tbody></table></div>
 <p>On a reading that moved, only <strong>Not useful</strong> hides the card (for 14 days). <strong>Already knew</strong> is only noted, and <strong>Doesn't match</strong> hides nothing: it offers to exclude the wrong readings, so Cora stops counting them. Hiding only lasts for a while. If the problem is still there afterwards, the finding comes back.</p>
 <aside class="cal cal-note"><p class="cal-t">Serious findings are never hidden</p><p>Warning and critical findings keep showing up, whatever you've answered before.</p></aside>
-      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-activity"><span>Previous</span><b>Activity Log and timeline</b></a><a class="pn-n" href="/help/mobile-assistant"><span>Next</span><b>Asking Cora</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.428 and Cora Mobile 1.4.77. Last checked 2026-12-22.</p>
+      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-stocking"><span>Previous</span><b>Before you buy an animal</b></a><a class="pn-n" href="/help/mobile-assistant"><span>Next</span><b>Asking Cora</b></a></nav>
+      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -610,7 +624,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=3acb3a9fe0').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -28,6 +28,9 @@ L’appareil Cora qui répond quand vous dites "Hey Cora". Vous le choisissez da
 
 L’AquaWiz KH Controller, un testeur d’alcalinité. Cora le lit par le cloud d’AquaWiz. Voir [L’équipement par marque](/help/equipment-by-brand).
 
+## ATI
+
+Le fabricant de la lampe récifale Straton X. Un Cora Max près de la lampe la lit et la commande en Bluetooth. Vous pouvez voir son programme, lancer Tamisé, Photo ou Poissons, régler les couleurs et changer de programme depuis le téléphone ou le Cora Max, et l’automatiser. Voir [Lampes ATI Straton X](/help/mobile-straton).
 
 ## Automatisation {#automation}
 
@@ -96,7 +99,13 @@ Une pause pour nourrir. **Nourrir** ouvre vos scènes liées comme **Début du r
 Votre façon habituelle de nourrir, réglée une fois pour l’aquarium (par exemple, des flocons deux fois par jour). Ensuite, vous ne notez que les jours qui diffèrent, et Reef Buddy tient compte des deux. Voir [Le journal](/help/mobile-journal).
 
 
+## GNC
 
+Le fabricant des lampes de récif BluRay X. Un Cora Max placé à côté de la lampe la lit en Bluetooth, et votre compte GNC ajoute son programme. Vous pouvez lancer un orage depuis le téléphone, Cora Max, une automatisation ou à la voix. Voir [Lampes GNC](/help/mobile-gnc).
+
+## Hydor
+
+Le fabricant des pompes de brassage Koralia Wi-Fi. Cora les contrôle via un Cora Max sur le même Wi-Fi. Voir [Pompes Hydor Koralia Wi-Fi](/help/mobile-hydor).
 
 ## Parcours guidé {#guided-journey}
 
@@ -163,6 +172,9 @@ L’écran de Cora Max qui montre tous vos aquariums côte à côte. À l’écr
 
 Un aquarium que vous avez retiré. Ses données sont conservées, et vous pouvez le faire revenir depuis **Paramètres → Gérer les aquariums → Aquariums supprimés**. Voir [Gérer vos aquariums](/help/mobile-tanks). Il n’est jamais affiché, n’envoie ni alertes ni rappels, et ses automatisations s’arrêtent.
 
+## Nécessite Cora Max {#requires-cora-max}
+
+Une étiquette sur une marque dans **Ajouter un appareil**. Cet équipement est lu par un Cora Max, l’aquarium doit donc d’abord en avoir un. Voir [L’équipement par marque](/help/equipment-by-brand).
 
 ## Design enregistré {#saved-design}
 
@@ -172,6 +184,9 @@ Une disposition de tableau de bord Cora Max que vous avez gardée sous **Mes tab
 
 Un groupe d’actions qui porte un nom, comme « Changement d’eau » ou « Nuit ». Vous pouvez la lancer quand vous voulez, selon un horaire, ou depuis une autre [automatisation](#automation). Les scènes sont partagées entre Cora Mobile et Cora Max. Voir [Automatisations et scènes](/help/mobile-automation).
 
+## Surveillance de l’écumeur {#skimmer-watch}
+
+Une fonction de caméra qui surveille le godet de l’écumeur et vous prévient avant qu’il ne déborde. Cora Max vérifie le godet toutes les 15 minutes. Elle vous prévient aussi quand l’écumeur s’arrête ou que sa production change. Voir [Caméras et surveillance de l’écumeur](/help/mobile-cameras).
 
 ## Reporter {#snooze}
 
@@ -215,4 +230,4 @@ Le mode pour la personne qui garde votre aquarium. Vous créez un plan daté ave
 
 ## Widget
 
-Une tuile d’un tableau de bord qui affiche une seule chose, comme une valeur, une jauge, un graphique ou une prise. Voir [Référence des widgets](/help/mobile-widgets).
+Une tuile d’un tableau de bord qui affiche une seule chose, comme une valeur, une jauge, un graphique, une caméra ou une prise. Voir [Référence des widgets](/help/mobile-widgets).

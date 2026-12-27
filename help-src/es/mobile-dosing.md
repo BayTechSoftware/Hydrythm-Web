@@ -3,7 +3,7 @@ title: Productos de dosificación y la calculadora de dosis
 description: Comprueba la concentración de tus productos de alcalinidad, calcio y magnesio, añade los tuyos y usa la calculadora de dosis para saber cuánto añadir.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Aquí importa el volumen. Si se desvía un 20%, las dosis también se desvían u
 
 Cuando Cora ve tus dosis y tus lecturas, puede calcular cuánto consume tu acuario y avisarte cuando eso cambia.
 
-Tu dosificadora también puede contar. En la página de un ReefDose, activa **Usar la dosificadora para el consumo** y fija **Cuenta como** para cada cabezal: toca **Seleccionar producto…** y elige el producto que contiene ese cabezal. Reef Buddy usa entonces el volumen diario que la dosificadora está programada para dosificar en lugar de la estimación de tu horario de dosificación, y lo mismo hacen el consejo de dosificación ICP y el Assistant. Un cabezal detenido se deja fuera; un cabezal en pausa hasta medianoche sigue contando. La [calculadora de dosis](/help/mobile-dosing#the-dose-calculator) también se abre con el producto de un cabezal que dosifica el parámetro, aunque el interruptor esté apagado.
+Tu dosificadora también puede contar. En la página de un ReefDose o de una Versa, activa **Usar la dosificadora para el consumo** y fija **Cuenta como** para cada cabezal: toca **Seleccionar producto…** y elige el producto que contiene ese cabezal. Reef Buddy usa entonces el volumen diario que la dosificadora está programada para dosificar en lugar de la estimación de tu horario de dosificación, y lo mismo hacen el consejo de dosificación ICP y el Assistant. Un cabezal detenido se deja fuera; un cabezal en pausa hasta medianoche sigue contando. La [calculadora de dosis](/help/mobile-dosing#the-dose-calculator) también se abre con el producto de un cabezal que dosifica el parámetro, aunque el interruptor esté apagado.
 
+El mismo interruptor está en la página de una Neptune DŌS, de una dosificadora Jebao o Jecod y de una EcoTech Versa.
 
 Si cambia el consumo, míralo con calma antes de sacar conclusiones. Un mayor consumo de alcalinidad suele significar crecimiento, pero una variación brusca, en cualquier dirección, también puede deberse a una dosis omitida, un error al medir, precipitación, un cambio de agua o un cambio en el equipo. Comprueba qué más cambió por esas fechas.
 
@@ -77,4 +78,24 @@ Si tienes una dosificadora conectada, como una Neptune DŌS o una Red Sea ReefDo
 Una automatización también puede dosificar con un cabezal DŌS, con un máximo de 10 mL por cabezal al día, salvo que fijes un límite diario propio para ese cabezal en sus ajustes. Consulta [Automatizaciones y escenas](/help/mobile-automation#actions).
 
 Un cabezal ReefDose tiene su propia **Dosis diaria máxima**, de 300 mL al día para empezar. Limita lo que pueden dosificar las automatizaciones, el Asistente y la voz, y la cambias en los ajustes del cabezal. Consulta [ReefDose](/help/mobile-device-control#reefdose).
+
+## Revisar tus productos juntos {#check-products}
+
+Cora puede comparar los productos que has configurado para un acuario con las instrucciones de sus fabricantes y con advertencias de seguridad.
+
+Abre el [perfil](/help/mobile-tank-profile) del acuario, ve a **Dosificación** y toca **Revisar mis productos de dosificación**. Incluye los productos que has asignado a los cabezales de tus dosificadores con **Cuenta como**. Los horarios de tus dosificadores no se revisan.
+
+La línea de arriba cuenta tus productos, por ejemplo **Productos reconocidos: 3 de 4. Contenido conocido por completo: 2. Sin información suficiente: 2.** Reconocido significa que Cora conoce el producto por su nombre. Contenido conocido por completo significa que el fabricante dice todo lo que lleva. Sin información suficiente cuenta los demás, y Cora no puede comprobar todas sus parejas. La línea no dice que tus productos sean seguros juntos.
+
+- **Peligro** aparece primero: un riesgo para personas o animales.
+- **No usar juntos** y **Mantener separados** indican los productos y lo que dicen las instrucciones.
+- **Misma función** muestra los productos que suben o bajan lo mismo. Cuéntalos juntos.
+- **Analiza el agua** muestra qué pruebas piden los fabricantes.
+- **Cora no puede revisar** muestra los productos que Cora no conoce o de los que no tiene instrucciones.
+
+:::warning Que no haya advertencia no es un sí
+Cora advierte de lo que sabe. Que no haya advertencia no significa que dos productos sean seguros juntos. Lee cada etiqueta.
+:::
+
+La revisión nunca sugiere una dosis, no comprueba cantidades ni horas y no cambia tu programación.
 

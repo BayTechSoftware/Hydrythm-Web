@@ -3,7 +3,7 @@ title: Mit Cora sprechen
 description: Sprache und "Hey Cora" auf Cora Max nutzen, was per Sprache geht, Teilen von Daten mit der KI, dein Monatskontingent und was du tust, wenn Cora nicht antwortet.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ Bei Nachfragen musst du dich nicht wiederholen. Nach einer Frage zum Hauptbecken
 - Eine Apex-Steckdose, eine Jecod-Pumpe oder eine Red-Sea-Pumpe für eine bestimmte Zeit ausschalten: *„Schalte die Förderpumpe für 20 Minuten aus.“* Sie geht nach 1 bis 120 Minuten von selbst wieder an.
 - Eine ReefATO+ 1 bis 60 Sekunden lang nachfüllen lassen: *„Fülle 20 Sekunden lang nach.“* Cora Max stoppt die Pumpe, wenn die Zeit um ist.
 - Eine Automation oder Szene beim Namen starten, wie Cora Assistant auf deinem Telefon: *"Starte die Szene Wasserwechsel."*
+- Bei einer Hydor-Pumpe Modus und Strömung einstellen, sie ausschalten, ihr gespeichertes Programm starten oder sie für die Fütterung pausieren.
+- Ein Gewitter auf einer GNC-Leuchte starten oder beenden: *"Starte ein Gewitter auf der Riffleuchte für 10 Minuten."* *"Beende das Gewitter."* Dafür brauchst du Cora Max 0.28.192 oder neuer.
+- Eine ATI Straton X steuern: sie lesen und nach deiner Bestätigung **Dimmen**, **Foto** oder **Fisch** starten oder beenden, zu einem eingebauten Zeitplan wechseln oder die Helligkeit einstellen.
+- Die Uhr einer ATI Straton X auf die Zeit dieses Cora Max stellen.
 
 ## Was Cora auf Cora Max nicht per Sprache tun kann
 
-- Aus einem Neptune DŌS-Kopf dosieren. Nutze die Seite des Geräts auf Cora Max.
+- Aus einem Neptune DŌS-Kopf dosieren oder einen EcoTech Versa dosieren lassen. Nutze die Seite des Geräts auf Cora Max.
+- Eine EcoTech Radion steuern. Nutze die Seite des Geräts. Auch Farben und Programme einer GNC-Leuchte brauchen ihre Seite.
+- Den Zeitplan einer Hydor-Pumpe ändern. Nutze die Seite der Pumpe.
 - Eine Automation oder Szene ein- oder ausschalten, einen AquaWiz jetzt auslesen oder sagen, dass ein DŌS-Behälter aufgefüllt wurde. Frag dafür Cora Assistant auf deinem Handy.
 - Die eigenen Einstellungen von Cora Max ändern, Geräte hinzufügen oder das Dashboard bearbeiten.
 

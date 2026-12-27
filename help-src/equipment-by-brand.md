@@ -12,6 +12,7 @@ Find your brand to see every page about it: how to add it, how to control it on 
 - [Red Sea ReefBeat](#red-sea)
 - [Jecod and Jebao](#jecod)
 - [AquaWiz KH Controller](#aquawiz)
+- [EcoTech](#ecotech) · [GNC](#gnc) · [ATI](#ati) · [Inkbird](#inkbird) · [Hydor](#hydor) · [Cameras](#cameras) · [Meross](#meross)
 
 You add every brand on your phone, from **Devices → Add device**, or on Cora Max, from **Add device** (see [Adding and removing devices](/help/max-devices#adding-and-removing-devices)). Neptune Apex, Red Sea and Jecod are read on your home network: without a Cora Max, your phone reads them only while Cora Mobile is open on the same Wi-Fi. More in [Connecting your equipment](/help/mobile-connections#local-only).
 
@@ -56,6 +57,73 @@ Cora reads it through AquaWiz's own cloud every 12 hours, and whenever you open 
 - Alerts: [stopped reporting](/help/mobile-alerts#stopped-reporting)
 - Fixes: [a reading is stale](/help/troubleshooting#a-reading-is-stale), [sign-in refused](/help/troubleshooting#a-device-says-the-sign-in-was-refused)
 
+
+EcoTech, GNC, ATI, Inkbird, Hydor and cameras are read by a Cora Max, so they show **Requires Cora Max** until the tank has one.
+
+## EcoTech {#ecotech}
+
+Radion lights and Versa dosers, read by a Cora Max over Bluetooth.
+
+- Add it and control it on your phone: [EcoTech lights and dosers](/help/mobile-ecotech), [on the device page](/help/mobile-device-control#ecotech-inkbird-cameras)
+- Add it on Cora Max: [Adding and removing devices](/help/max-devices#adding-and-removing-devices)
+- On Cora Max: [EcoTech](/help/max-device-control#ecotech)
+- Alerts: [stopped reporting](/help/mobile-alerts#stopped-reporting)
+
+## GNC {#gnc}
+
+GNC BluRay X lights, read by a Cora Max next to the light over Bluetooth. Your GNC account adds the schedule. Start a storm or set colours from the phone or Cora Max, and automate or voice-control a storm.
+
+- Add it and control it on your phone: [GNC lights](/help/mobile-gnc)
+- Add it on Cora Max: [Adding and removing devices](/help/max-devices#adding-and-removing-devices)
+- On Cora Max: [GNC](/help/max-device-control#gnc)
+- Alerts: [over-temperature and stopped reporting](/help/mobile-gnc#alerts)
+- Fixes: [GNC troubleshooting](/help/mobile-gnc#troubleshooting), [Bluetooth limit reached](/help/mobile-devices#bluetooth-capacity)
+
+## ATI Straton X {#ati}
+
+ATI Straton X reef lights, Bluetooth only, read and controlled by a Cora Max near the light. Add it from the phone or Cora Max (close the Reef Pilot app first), then see today's schedule, start Dim, Photo or Fish, set colours and switch schedules from the phone or Cora Max, and automate it or use Cora Assistant.
+
+- Add it and control it on your phone: [ATI Straton X lights](/help/mobile-straton)
+- Add it on Cora Max: [Adding and removing devices](/help/max-devices#adding-and-removing-devices)
+- On Cora Max: [ATI Straton X](/help/max-device-control#ati-straton-x)
+- Alerts: [Settings and alerts](/help/mobile-straton#settings-and-alerts)
+- Fixes: [Troubleshooting](/help/mobile-straton#troubleshooting)
+
+## Inkbird {#inkbird}
+
+The Inkbird room air monitor, read by a Cora Max.
+
+- Add it: [Connecting your equipment](/help/mobile-connections#inkbird-room-air-monitor)
+- On your phone: [Inkbird](/help/mobile-device-control#ecotech-inkbird-cameras)
+- On Cora Max: [Inkbird](/help/max-device-control#inkbird)
+- Alerts: [stopped reporting](/help/mobile-alerts#stopped-reporting)
+
+## Hydor {#hydor}
+
+Hydor Koralia Wi-Fi wavemakers, controlled through a Cora Max on the same Wi-Fi.
+
+- Add it and control it on your phone: [Hydor Koralia Wi-Fi pumps](/help/mobile-hydor)
+- Add it on Cora Max: [Adding and removing devices](/help/max-devices#adding-and-removing-devices)
+- On Cora Max: [Hydor](/help/max-device-control#hydor)
+- Automations: [Control a Hydor Wavemaker](/help/mobile-hydor#automations)
+- Alerts: [stopped reporting](/help/mobile-hydor#alerts)
+- Fixes: [Hydor troubleshooting](/help/mobile-hydor#troubleshooting)
+
+## Cameras and Skimmer Watch {#cameras}
+
+Watch the tank live, and let Skimmer Watch warn you before the skimmer cup overflows. Skimmer Watch needs a paid plan or the free trial.
+
+- Add a camera and set up Skimmer Watch: [Cameras and Skimmer Watch](/help/mobile-cameras)
+- On Cora Max: [Cameras and Skimmer Watch](/help/max-device-control#cameras)
+- Fixes: [Skimmer Watch messages](/help/troubleshooting#skimmer-watch-messages)
+
+
+## Meross power strips {#meross}
+
+Wi-Fi power strips, run by a Cora Max on the same network. Each socket is its own outlet.
+
+- Add it and control it on your phone: [Meross power strips](/help/mobile-meross)
+- On Cora Max: [Meross power strips on Cora Max](/help/max-meross)
 
 ## Anything else {#anything-else}
 

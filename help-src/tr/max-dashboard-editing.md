@@ -53,10 +53,15 @@ Telefonunuzda yeni eşlediğiniz bir parametre, **Bu ölçümü şu olarak göst
 
 Hareketler düzenleyicinin üstünde listelenir: **düzenlemek için bir kutucuğa dokunun**, **taşımak için uzun basın** ve **kaldırmak için ✕**. **Tümünü temizle**, baştan başlayabilmeniz için ızgarayı boşaltır.
 
-Kutucuk türleri şunlardır: Değer, Gösterge, Grafik, Durum, Priz, Sahne, ReefBeat, Apex modülü ve Jecod. **Işık**, **Dalga pompası** ve **Pompa**, markası ne olursa olsun akvaryumdaki tüm ışıkları, dalga pompalarını ve pompaları listeler; her biri yalnızca akvaryumda böyle bir cihaz varsa görünür. Kutucukları [Widget rehberi](/help/mobile-widgets) sayfasında bulursunuz. **Sahne** kutucuğu yalnızca Cora Max'te vardır. Tek dokunuşla bir [sahne](/help/max-automation) çalıştırır.
+Kutucuk türleri şunlardır: Değer, Gösterge, Grafik, Durum, Priz, Sahne, ReefBeat, Apex modülü, Versa, Kamera ve Jecod. **Işık**, **Dalga pompası** ve **Pompa**, markası ne olursa olsun akvaryumdaki tüm ışıkları, dalga pompalarını ve pompaları listeler; her biri yalnızca akvaryumda böyle bir cihaz varsa görünür. Kutucukları [Widget rehberi](/help/mobile-widgets) sayfasında bulursunuz. **Sahne** kutucuğu yalnızca Cora Max'te vardır. Tek dokunuşla bir [sahne](/help/max-automation) çalıştırır.
 
+Birden fazla kafası olan bir Versa tabanı, örneğin bir VX-4, tıpkı bir ReefDose kutucuğu gibi her kafayı gösteren tek bir kutucuk olabilir. Tabanın adını ve kafa sayısını taşıyan girişi seç, örneğin *Versa tabanı (4 kafa)*. Her kafa tek başına da sunulmaya devam eder.
 
+GNC, ATI, EcoTech ve Hydor dahil ışıklar, dalga pompaları ve pompalar **Işık**, **Dalga pompası** ve **Pompa** altındadır.
 
+### Meross priz kutucukları {#meross-tile}
+
+Bir Meross prizini ızgaraya koymak için **Bileşen ekle** içinde **TÜR** altından **Meross**'u, sonra prizi seçin. **Priz** kutucuğunun listesinde Meross prizleri yoktur. Daha önce priz kutucuğu olarak eklenmiş bir priz Meross kutucuğu olarak görünür. Kutucuk prizin adını, **Açık** ya da **Kapalı** durumunu ve bir sonraki zamanlamasını gösterir. [Cora Max'te Meross uzatma prizleri](/help/max-meross#switching) sayfasına bakın.
 
 ## Besleme ve prizler {#outlets-feed}
 
@@ -73,6 +78,7 @@ Bu akvaryumun bildirdiklerinden ve bağladıklarından oluşturulan birkaç haz�
 - **Genel bakış**: temel parametreler gösterge olarak ve ana cihazlarınızla, az sayıda büyük kutucuk
 - **Ekipman**: önce her cihaz için bir kutucuk, ardından prizler ve temel parametreler
 - **Parametreler**: önce grafikler ve ölçümler, cihazlar ve prizler en sonda
+- **Kamera**: sol üstte büyük bir canlı görüntü ve yanında temel parametreler. Yalnızca akvaryumda bir kamera varsa görünür.
 
 Her biri bir önizleme ve hangi ızgarada kaç kutucuğu olduğunu gösterir. **Bunu kullan**'a dokunun. Cora önce **Panonuz değiştirilsin mi?** diye sorar. Mevcut düzeninizi saklamak istiyorsanız **Önce mevcut olanı ön ayar olarak kaydet**'e, istemiyorsanız **Değiştir**'e dokunun. **Kaydet**'e basana kadar hiçbir şey kaydedilmez.
 

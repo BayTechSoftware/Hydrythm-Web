@@ -19,6 +19,12 @@ This page shows how to connect each brand of equipment to Cora and what each con
 | Red Sea | A scan on your network, then which tank each unit belongs to | Local only |
 | Jecod / Jebao | A scan on your network, or Bluetooth | Local only |
 | AquaWiz | Your AquaWiz sign-in | Works |
+| EcoTech | A Bluetooth scan for Radion lights and Versa dosers. See [EcoTech lights and dosers](/help/mobile-ecotech) | **Requires Cora Max** |
+| GNC | A Bluetooth scan for the light, then a choice of GNC account (optional). See [GNC lights](/help/mobile-gnc) | **Requires Cora Max** |
+| ATI | A Bluetooth scan for the light, with the Reef Pilot app closed. See [ATI Straton X lights](/help/mobile-straton) | **Requires Cora Max** |
+| Inkbird | A Bluetooth scan for your room air monitor | **Requires Cora Max** |
+| Hydor | Your Hydor sign-in or the pump's address, then a scan by Cora Max on its Wi-Fi. See [Hydor Koralia Wi-Fi pumps](/help/mobile-hydor) | **Requires Cora Max** |
+| Camera | Wyze, Tapo, Sonoff or another RTSP camera. See [Cameras and Skimmer Watch](/help/mobile-cameras) | **Requires Cora Max** |
 
 ## Without a Cora Max: local only {#local-only}
 
@@ -27,7 +33,7 @@ Neptune Apex, Red Sea and Jecod equipment is on your home network (or Bluetooth)
 - Your phone reads and controls the equipment while Cora Mobile is open on the same network, or in Bluetooth range.
 - Away from home you see the last readings your phone saved, and you can't control it.
 
-A Cora Max at the tank reads this equipment around the clock and passes on your commands when you're away. AquaWiz is reached through the maker's own service, so it works from anywhere without a Cora Max. More in [More than one Cora device](/help/mobile-multi-device).
+A Cora Max at the tank reads this equipment around the clock and passes on your commands when you're away. AquaWiz is reached through the maker's own service, so it works from anywhere without a Cora Max. Rows marked **Requires Cora Max** are greyed out until the tank has one. More in [More than one Cora device](/help/mobile-multi-device).
 
 ## Neptune Apex {#neptune-apex}
 
@@ -57,6 +63,11 @@ Cora talks to ReefBeat equipment on your local network. It supports **ReefDose**
 A Red Sea unit serves one tank. Picking a different one moves it there.
 
 Each unit gets its own device page, and its readings become sources. ReefDose reports its heads and containers, ReefATO+ its reservoir and fills, ReefMat the days it has left, and ReefRun its pump state. What each page lets you do is in [Controlling your equipment](/help/mobile-device-control#red-sea).
+
+
+## Meross power strips {#meross}
+
+Cora can switch the sockets of a Meross power strip through your Cora Max. Set the strip up in the Meross app first, then go to **Devices → Add device → Other brands → Meross** and sign in with your Meross account. See [Meross power strips](/help/mobile-meross). Cora is not affiliated with Meross.
 
 
 ## Jecod / Jebao {#jecod}
@@ -115,6 +126,15 @@ The device card shows where each reading came from: **Hourly from your Cora Max*
 
 Cora keeps the full hourly history of your controller. When you link, it back-fills up to 30 days, so your charts don't start empty.
 
+
+## Inkbird room air monitor {#inkbird-room-air-monitor}
+
+Cora reads an Inkbird IAM-T1 or IAM-T2 room air monitor. A Cora Max in the tank reads it over Bluetooth, and Cora never writes anything to the monitor. The row shows **Requires Cora Max** until the tank has one.
+
+1. Go to **Devices → Add device → Inkbird**. Cora scans for monitors nearby. Bluetooth has to be on, with permission for Cora.
+2. Pick yours and tap **Link to tank**. If none appears, move closer and tap **Scan again**.
+
+The monitor's page shows its last reading. **Sampling interval** sets how often a Cora Max reads it. Until a Cora Max has read it, the page says **Waiting for Cora Max**. If it goes quiet it shows **Not reporting** and Cora warns you. Room readings also feed [Reef Buddy](/help/mobile-reef-buddy). To stop, tap **Remove device** in its three-dot menu. Cora Max stops reading it and the history stays.
 
 ## Logging by hand {#logging-by-hand}
 

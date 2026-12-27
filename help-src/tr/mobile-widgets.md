@@ -24,16 +24,22 @@ Widget'ları [pano düzenleyicisinde](/help/mobile-dashboard-editing) ekler ve y
 | **Birleşik** | Tek kutucukta birkaç ölçüm |
 | **Dozaj** | Dozaj kafalarınız tek kutucukta |
 | **Priz** | Üç konumlu bir kontrol: Otomatik, Kapalı, Açık |
+| **Meross** | Tek bir Meross prizi: Açık ya da Kapalı ve bir sonraki zamanlaması |
 | **ReefBeat** | Kendi özetiyle tek bir Red Sea ünitesi |
 | **Apex modülü** | Trident ya da DŌS gibi takılı tek bir Apex modülü |
 | **Jecod** | Modu ve yoğunluğuyla tek bir Jecod pompası |
+| **Hydor** | Cora'nın en son ayarladığını gösteren tek bir Hydor Koralia pompası |
+| **Radion** | Tek bir EcoTech Radion ışığı, bağlı bir Radion ağı, bir GNC ışığı ya da bir ATI Straton X ışığı |
+| **Versa** | Kafalarıyla tek bir EcoTech Versa dozaj pompası |
+| **Kamera** | Kameralarınızdan birinin canlı görüntüsü, en fazla üç sütun genişliğinde ve iki satır yüksekliğinde |
 
 **Priz**'den sonra listelenen kutucuklar **cihaz** kutucuklarıdır. Her biri bir parametreye değil bir ekipmana aittir ve o ünite ne bildiriyorsa onu gösterir. Cora Max'te ayrıca Cora Max'te eklediğiniz bir **Sahne** kutucuğu vardır. [Cora Max panosunu düzenleme](/help/max-dashboard-editing) sayfasına bakın.
 
+Bu kutucukları ancak cihaza sahip olduğunuzda görürsünüz. Radion, Versa, Hydor, GNC ve ATI kutucuklarını pano düzenleyicisinde **Işık**, **Dalga pompası**, **Pompa**, **Skimmer** ya da **Dozaj pompası** altından eklersiniz. Meross prizi **Priz** ile eklenir.
 
 ## Boyut {#sizing}
 
-**Genişlik** ve **Yükseklik** her biri **1×** ya da **2×** olabilir, yani bir widget bir ya da iki hücre genişliğinde ve bir ya da iki hücre yüksekliğindedir. **Birleşik** ve **Dozaj** kutucukları pano kadar geniş olabilir. Grafik ve birleşik kutucuklar en az iki hücre genişliğindedir.
+**Genişlik** ve **Yükseklik** her biri **1×** ya da **2×** olabilir, yani bir widget bir ya da iki hücre genişliğinde ve bir ya da iki hücre yüksekliğindedir. **Birleşik** ve **Dozaj** kutucukları pano kadar geniş olabilir. Bir kamera **3×** genişliğe kadar çıkabilir. Grafik ve birleşik kutucuklar en az iki hücre genişliğindedir.
 
 ## Parametre widget'ı neler gösterir {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Hangi cihazların kutucuğu olabileceği neleri bağladığınıza bağlıdır. 
 
 ## Dozaj pompası kutucukları {#doser-tiles}
 
-Bir dozaj pompasının (Apex DŌS ya da ReefDose) kutucuğu her kafa için bir satır gösterir. Bir kafa adı hiçbir zaman okunabilir boyutun altına küçültülmez. Uzun bir kutucukta satır iki satır kaplar: ilkinde ad, ikincisinde kalan miktar, örneğin *40g* ve *2.8 L*. Kısa bir kutucukta ayrıntı satırı çıkarılır ve ad okunabilir kalır.
+Bir dozaj pompasının (Apex DŌS, EcoTech Versa ya da ReefDose) kutucuğu her kafa için bir satır gösterir. Bir kafa adı hiçbir zaman okunabilir boyutun altına küçültülmez. Uzun bir kutucukta satır iki satır kaplar: ilkinde ad, ikincisinde kalan miktar, örneğin *40g* ve *2.8 L*. Kısa bir kutucukta ayrıntı satırı çıkarılır ve ad okunabilir kalır.
 
 Neyin önce geleceğini **Kalanı şu şekilde göster** ile ayarlayın: **Gün** ya da **Mililitre (mL)**. Kendi adı olmayan bir ReefDose kafası, cihaz adı, ardından "kafa" ve numarasıyla gösterilir. Jecod dozaj pompası kutucuğu salt okunurdur ve günlük planı gösterir, çünkü Jecod şişede ne kadar kaldığını bildirmez.
 
+Birden fazla kafası olan bir Versa tabanı, örneğin bir VX-4, tıpkı bir ReefDose gibi tek bir kutucuk olabilir. Düzenleyicide **Dozaj pompası** altında tabanın adını ve kafa sayısını taşıyan girişi seç, örneğin *Versa tabanı (4 kafa)*. Kutucuk tabanın adını ve her kafa için bir satır gösterir: kalan miktar ve kafanın bugün hedefine göre ne kadar dozladığı, örneğin *5 / 12 mL*. Hedef, kafanın o günkü kendi programıdır. Adın yanındaki rozet, bakılması gereken kafaları sayar. Sayfasını açmak için bir kafaya dokun.

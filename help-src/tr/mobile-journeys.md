@@ -3,7 +3,7 @@ title: Rehberli yolculuklar
 description: Yeni bir akvaryum için rehberli döngü yolculuğunu başlatın, sonuna kadar izleyin ve bir dinoflagellat sorununu adım adım çözün.
 section: Cora Mobile
 reviewed: 2026-10-22
-order: 35
+order: 37
 group: Intelligence
 ---
 
@@ -29,15 +29,26 @@ Bu, henüz canlılara hazır olmayan bir akvaryum içindir. Döngü, zehirli amo
 
 Yolculuk ekranı **Yeni Akvaryum: döngü**, akvaryumu hazırlama ve aşılama adımlarını her biri için kısa bir neden ve nasıl açıklamasıyla içeren **Kurulum kontrol listeniz**'i barındırır. İlerledikçe işaretleyin.
 
+Cora önce **Bu akvaryumu nasıl başlatıyorsunuz?** diye sorar. Yanıt, adımları belirler:
+
+- **Kuru kaya veya kuru kum**: bakterileri beslemek için amonyak eklersiniz. Amonyak ve nitrit yükselip tekrar sıfıra düşmelidir.
+- **Üzerinde yaşam olan canlı kaya**: amonyak eklemezsiniz, çünkü bu yaşama zarar verir. Amonyak ve nitrit birkaç gün sıfırda kalmalıdır.
+
+İkisinden de mi var? Canlı kayayı seçin. Yanıtı daha sonra değiştirmek için **Değiştir** düğmesine dokunun. Siz yanıtlayana kadar ve akvaryumda kayıtlı canlı olduğu sürece Cora size asla amonyak eklemenizi söylemez.
+
 Amonyak, nitrit ve nitrat testi eklemek için **Bir test kaydet**'e dokunun. Kitinizin gösterdiğini girin, gerisini boş bırakın ve **Testi kaydet**'e dokunun. İki üç günde bir test edin. Cora bu ölçümlerden aşamanızı hesaplar:
 
 | Aşama | Ne oluyor |
 |---|---|
-| **İlk testinizi kaydedin** | Henüz kayıt yok. Yolculuğun sizi bir yere yerleştirebilmesi için sayılara ihtiyacı var |
-| **Başlamaya hazır** | Her şey sıfıra yakın ve henüz nitrat yok. Amonyak eklenmemiş ya da dönüşmeye başlamamış |
-| **Amonyak aşaması** | İlk koloni büyüyor ve amonyağı tüketiyor |
-| **Nitrit aşaması: yaklaşık yarı yolda** | İkinci koloni nitriti temizliyor. Genellikle en uzun süren dönem budur ve sayılar kıpırdamadığı için insanların bir şeylerin ters gittiğini düşündüğü dönemdir |
-| **Döngü tamamlanmış görünüyor** | Amonyak ve nitrit tükendi, nitrat var. Akvaryumu döngüsü tamamlanmış olarak işaretlemeden önce ekrandaki son kontrolü yapın |
+| **Önce bir soru** | Cora akvaryumu nasıl başlattığınızı henüz bilmiyor. Üstteki soruyu yanıtlayın |
+| **Henüz başlamadı** | Henüz test yok ya da amonyak hiç yükselmedi. İlk gündeki sıfır hiçbir şey kanıtlamaz |
+| **Bakteriler hâlâ çoğalıyor** | Amonyak veya nitrit hâlâ görünüyor ya da yalnızca bir düşük test var. Nitrit bölümü genellikle en uzun sürer |
+| **Şimdiye kadar sıfır** | Canlı kaya veya canlılar varsa: ikisi de sıfır ve birkaç gün orada kalmalı |
+| **Suda atık görünüyor** | Canlı kaya varsa: amonyak veya nitrit görünüyor. Kayada bir şey ölüyor olabilir. Amonyak ve canlı eklemeyin |
+| **Onaylamaya hazır** | Testleriniz bunu gösteriyor. Ekranda yazan son kontrolü yapın, sonra onaylayın |
+| **Yeni bir test gerekli** | Bir test eksik ya da 4 günden eski. Cora hangisi olduğunu söyler. Testler göstermediği hâlde akvaryumu işaretlediyseniz de bunu görürsünüz |
+| **Önce buna bakın** | Önce ilgilenmeniz gereken bir şey var; örneğin düşük pH ya da içinde canlı olan akvaryumda amonyak |
+| **İlk birkaç canlı için hazır** | Onayladınız ve son testler sıfır. 2 veya 3 küçük, dayanıklı balık ekleyin |
 
 Üstteki bir nokta sırası (**Kurulum**, **Aşılama**, **Test**, **Onayla**) ne kadar ilerlediğinizi gösterir. Kontrol listesindeki her aşamanın kısa bir neden ve nasıl bölümü, çoğu resif sahibinin hemfikir olduğu **Bilinen bilgiler** ve bunun genel bir yönlendirme olduğunu belirten bir hatırlatma vardır. Cora burada ürün dozu vermez: kullandığınız bakteri ürününün etiketine uyun.
 
@@ -46,27 +57,32 @@ Amonyak, nitrit ve nitrat testi eklemek için **Bir test kaydet**'e dokunun. Kit
 İkinci bir görüş için **Döngü hakkında Cora'ya sor**'a dokunun. En son ölçümlerinizle ilgili bir soruyla [Cora Assistant](/help/mobile-assistant)'ı açar.
 
 :::warning Üç şey döngüyü durdurabilir
-**5 ppm üzerinde amonyak veya nitrit**, yetiştirmeye çalıştığınız bakterileri durdurur. Aşarsanız kısmi su değişimi onu tekrar düşürür. **7'nin altındaki pH** da durdurur. **25 ile 30 °C (77 ile 86 °F) dışındaki su sıcaklığı** da öyledir ve ayrıca canlıları strese sokabilir. Bunlardan biri olursa yolculuk sizi uyarır; Cora bir değer aralığın dışına çıktığında bir bildirim, aralığa döndüğünde bir bildirim daha gönderir. Bu güvenlik uyarıları her planda ücretsizdir ve emir değil, tavsiyedir.
+**5 ppm üzerinde amonyak veya nitrit**, yetiştirmeye çalıştığınız bakterileri yavaşlatabilir. Aşarsanız kısmi su değişimi onu tekrar düşürür. **7'nin altındaki pH** da durdurur. **25 ile 30 °C (77 ile 86 °F) dışındaki su sıcaklığı** da öyledir ve ayrıca canlıları strese sokabilir. Bunlardan biri olursa yolculuk sizi uyarır; Cora bir değer aralığın dışına çıktığında bir bildirim, aralığa döndüğünde bir bildirim daha gönderir. Bu güvenlik uyarıları her planda ücretsizdir ve emir değil, tavsiyedir. Akvaryumda canlı varsa Cora 0,5 ppm amonyaktan itibaren uyarır, çünkü onlara zarar verebilir. Amonyak veya nitrit haftalarca neredeyse hiç değişmezse Cora bunu söyler ve neyi kontrol edeceğinizi belirtir.
 :::
 
 :::note Üç testi de kaydedin
-Cora **Döngü tamamlanmış görünüyor**'u ancak amonyak ve nitritin her biri sıfır ya da sıfıra yakın (0,25 ppm veya altı) *ölçüldüğünde* ve nitrat bulunduğunda gösterir. Tek başına nitrat yetmez. Kaynak suda çoğu zaman biraz bulunur ve tek başına bitmiş bir döngü gibi görünüp sizi canlıları çok erken eklemeye yöneltebilir.
+Cora, amonyak ve nitriti ancak 0,2 ppm’in altında *ölçüldüğünde* bitmiş sayar, asla tek bir düşük teste dayanmaz. Kuru kayada Cora genellikle nitrat da görmek ister. Tek başına nitrat yetmez: kaynak suda çoğu zaman biraz bulunur.
 :::
 
 :::note Hazır olma durumu ölçümlerinizden gelir
-Yolculuk hazır olup olmadığını kaydettiklerinize göre değerlendirir. Kaç hafta geçtiği sayılmaz. İki haftadır test etmediyseniz akvaryum olduğu yerde kalır. Bu yüzden son testinizden bu yana ne kadar zaman geçtiğini gösterir.
+Yolculuk hazır olup olmadığını kaydettiklerinize göre değerlendirir. Kaç hafta geçtiği sayılmaz. İyi haber yalnızca son 4 günün testlerine dayanır; bu yüzden Cora bir aradan sonra yeni bir test ister.
 :::
 
 ## Kişisel yorumunuz {#your-personal-read}
 
-Aşama, grafik, bilinen bilgiler, güvenlik uyarıları ve kutlama her planda ücretsizdir. Ücretli bir planda (Essential, Advanced veya Expert, ve ücretsiz deneme sırasında) yolculuk ayrıca **Döngünüz, sizin için yorumlandı** bölümünü gösterir: kendi değerlerinizin sade bir dille yorumu, örneğin nitritin ne kadardır takılı kaldığı ve bunun arkasında sık görülen nedenler. Ücretsiz planda bu yerde **Testlerinizin kişisel yorumu** görünür ve ona dokunmak planları açar. Değerlerinize dayalı bir tahmindir, söz değildir. Değerler döngüsü tamamlanmış gibi göründüğü anda üstte **Tebrikler, döngü tamamlanmış görünüyor** yazan bir kart da çıkar. Akvaryumu işaretledikten sonra yolculuk sıradakini önerir: canlıları eklerken kaydetmek, uyarı aralıkları belirlemek ve bir kontrolör veya prob bağlamak.
+Aşama, grafik, bilinen bilgiler, güvenlik uyarıları ve kutlama her planda ücretsizdir. Ücretli bir planda (Essential, Advanced veya Expert, ve ücretsiz deneme sırasında) yolculuk ayrıca **Döngünüz, sizin için yorumlandı** bölümünü gösterir: kendi değerlerinizin sade bir dille yorumu, örneğin nitritin ne kadardır takılı kaldığı ve bunun arkasında sık görülen nedenler. Ücretsiz planda bu yerde **Testlerinizin kişisel yorumu** görünür ve ona dokunmak planları açar. Değerlerinize dayalı bir tahmindir, söz değildir. Akvaryum ancak siz onayladıktan sonra hazır sayılır. Akvaryumu işaretledikten sonra yolculuk sıradakini önerir: canlıları eklerken kaydetmek, uyarı aralıkları belirlemek ve bir kontrolör veya prob bağlamak.
 
 ## Döngü bittiğinde
 
-Yolculuk **Döngü tamamlanmış görünüyor** gösterdiğinde son kontrolü yapın: yaklaşık 2 ppm'lik tam bir amonyak yükü dozlayın ve yaklaşık 24 saat sonra yeniden test edin. Amonyak ve nitrit sıfır, nitrat varsa döngünüz tamamlanmıştır.
+Yolculuk **Onaylamaya hazır** gösterdiğinde son kontrolü yapın:
+
+- **Kuru kaya, yalnızca akvaryumda hiç canlı yoksa:** tam bir doz amonyak ekleyin, yaklaşık 2 ppm, ve bir test kaydedin. Ertesi gün yeniden test edin. Amonyak ve nitritin ikisi de 0,2 ppm’in altında olmalı, nitrat da görünmelidir.
+- **Canlı kaya ya da akvaryumda canlılar:** amonyak eklemeyin. İkisi de dört güne yayılan en az üç testte 0,2 ppm’in altında çıkmış olmalıdır.
 
 1. **Akvaryumumu döngü tamamlandı olarak işaretle**'ye dokunun.
 2. Cora **Akvaryumunuz döngü tamamlanmış olarak işaretlensin mi?** diye sorar. **Evet, döngü tamamlandı**'ya ya da devam etmek için **Henüz değil**'e dokunun.
+
+Testleriniz bunu henüz göstermiyorsa Cora neyin eksik olduğunu ve ne olabileceğini söyler. Karar sizindir: **Geri dön** ya da, örneğin test edip kaydetmediyseniz, **Yine de işaretle**. **Yine de işaretle** seçildikten sonra akvaryum, testleriniz gösterene kadar hazır olarak görünmez.
 
 Akvaryum normal izlemeye geçer ve tam resif zekası açılır. Canlıları yavaş yavaş, en dayanıklılardan başlayarak ekleyin.
 

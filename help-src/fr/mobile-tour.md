@@ -42,6 +42,7 @@ Plus de détails dans [Interroger Cora](/help/mobile-assistant).
 
 Des références à consulter pendant que vous gérez l’aquarium. La **Bibliothèque des suppléments** contient la concentration de ce que vous dosez, que le calculateur de dose et l’Assistant utilisent tous les deux. Plus de détails dans [Dosage](/help/mobile-dosing).
 
+L’onglet contient aussi la **Bibliothèque des poissons**, la **Bibliothèque des coraux** et la **Bibliothèque des invertébrés**, avec [des fiches, la recherche et vos propres photos](/help/mobile-library). Vous pouvez aussi y [vérifier un animal avant de l’acheter](/help/mobile-stocking).
 
 ## Intelligence {#intelligence}
 

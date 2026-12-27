@@ -53,10 +53,15 @@ En una tarjeta **Valor**, **Medidor**, **Gráfico** o **Estado**, la línea bajo
 
 Los gestos aparecen arriba en el editor: **toca una tarjeta para editar**, **mantén pulsado para mover** y **✕ para eliminar**. **Vaciar todo** vacía la cuadrícula para que empieces de nuevo.
 
-Los tipos de tarjeta son Valor, Medidor, Gráfico, Estado, Toma, Escena, ReefBeat, Módulo del Apex y Jecod. **Luz**, **Bomba de circulación** y **Bomba** enumeran todas las luces, bombas de circulación y bombas del acuario, sea cual sea la marca, y cada una aparece solo cuando el acuario tiene una. Las encontrarás en la [Referencia de widgets](/help/mobile-widgets). La tarjeta **Escena** solo existe en Cora Max. Ejecuta una [escena](/help/max-automation) con un toque.
+Los tipos de tarjeta son Valor, Medidor, Gráfico, Estado, Toma, Escena, ReefBeat, Módulo del Apex, Versa, Cámara y Jecod. **Luz**, **Bomba de circulación** y **Bomba** enumeran todas las luces, bombas de circulación y bombas del acuario, sea cual sea la marca, y cada una aparece solo cuando el acuario tiene una. Las encontrarás en la [Referencia de widgets](/help/mobile-widgets). La tarjeta **Escena** solo existe en Cora Max. Ejecuta una [escena](/help/max-automation) con un toque.
 
+Una base Versa con más de un cabezal, como una VX-4, puede ser una sola tarjeta que muestra cada cabezal, como una tarjeta ReefDose. Elige la entrada con el nombre de la base y su número de cabezales, por ejemplo *Base Versa (4 cabezales)*. Cada cabezal suelto se sigue ofreciendo también.
 
+Las luces, bombas de circulación y bombas, incluidas las de GNC, ATI, EcoTech y Hydor, están en **Luz**, **Bomba de circulación** y **Bomba**.
 
+### Mosaicos de tomas Meross {#meross-tile}
+
+Para poner una toma Meross en la cuadrícula, elige **Meross** en **TIPO** dentro de **Añadir widget** y después la toma. La lista del mosaico **Toma** no incluye las tomas Meross. Una toma que se añadió antes como mosaico de toma aparece como mosaico Meross. El mosaico muestra el nombre de la toma, **Encendido** o **Apagado** y su próxima programación. Mira [Regletas Meross en Cora Max](/help/max-meross#switching).
 
 ## Alimentación y tomas {#outlets-feed}
 
@@ -73,6 +78,7 @@ Abre **Plantillas de panel**, unos cuantos diseños ya hechos a partir de lo que
 - **Resumen**: pocas tarjetas grandes, con los parámetros principales como medidores y tus dispositivos principales
 - **Equipo**: primero una tarjeta por dispositivo, y después las tomas y los parámetros principales
 - **Parámetros**: primero los gráficos y las lecturas, y al final los dispositivos y las tomas
+- **Cámara**: una vista grande en directo arriba a la izquierda con los parámetros principales al lado. Solo aparece cuando el acuario tiene una cámara.
 
 Cada una muestra una vista previa y cuántas tarjetas tiene y en qué cuadrícula. Toca **Usar este**. Cora pregunta antes **¿Sustituir tu panel?** Toca **Guardar antes el actual como preajuste** si quieres conservar el diseño que tienes, o **Sustituir**. No se guarda nada hasta que pulsas **Guardar**.
 

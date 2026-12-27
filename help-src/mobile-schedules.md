@@ -9,7 +9,7 @@ group: Equipment
 
 Use this page to give a Jecod pump a **schedule**: a set of periods, each with its own intensity, that repeats every day. Open it from **Devices** → tap the pump.
 
-Lights and pumps from other brands keep their schedules in their own pages: Red Sea's ReefDose in [Controlling your equipment](/help/mobile-device-control#red-sea).
+Lights and pumps from other brands keep their schedules in their own pages: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor), and Red Sea's ReefDose in [Controlling your equipment](/help/mobile-device-control#red-sea).
 
 ![A Jecod pump page in Cora Mobile with its schedule](img/mobile-schedules.webp "Feed Mode and Manual Mode, what the pump does right now, then its schedule with the day graph.")
 
@@ -49,6 +49,8 @@ Tap **Apply** at the bottom to send the schedule to the pump. Cora writes the wh
 The ⋮ menu has **Copy from another pump**, **Anti-sync from**, **Copy to other pumps**, **Load…** and **Save As…**.
 
 
+A Hydor Koralia Wi-Fi pump uses the same editor, with plans on the hour or half hour that repeat every day. The pump only receives commands, so its page shows the schedule Cora last sent, not what the pump reports. See [Hydor pumps](/help/mobile-hydor#schedule).
+
 :::warning Apply writes the schedule to the device
 When you tap **Apply** in the editor or in **Set speed**, Cora sends the program to the equipment, and the equipment runs it on its own clock. It keeps running whether Cora can reach it or not.
 :::
@@ -57,8 +59,8 @@ When you tap **Apply** in the editor or in **Set speed**, Cora sends the program
 
 If you have several pumps that should behave the same way, build one program and copy it. You can copy in either direction, and nothing is sent until you tap **Apply**.
 
-- **Copy from…** (under **Schedules**; in the editor's ⋮ menu it is **Copy from another pump**) takes the schedule of another wavemaker on any of your tanks. Each period gets the closest mode this pump has, speeds are kept to what it can run, and **What changes on this pump** lists every change. **Load in editor** puts the copy in this pump's editor, where you can adjust it and then tap **Apply**. A pump whose schedule Cora hasn't read yet is greyed out, with the reason.
-- **Copy schedule to…** gives this pump's day to other pumps on any of your tanks, each listed as *Tank · Pump*. Tick the pumps and tap **Review**. Nothing is sent yet. **Review copies** lists each pump with its state, **Not saved**, **Saved to pump** or **Failed** with the reason, and how many changes it gets. **Open editor** opens that pump's own editor on the copied day, with its own **Apply**, which sends it to that pump only. If a save fails, the draft is kept so you can try again. If you leave while some pumps are not saved, Cora asks *Discard unsaved copies?* first.
+- **Copy from…** (under **Schedules**; in the editor's ⋮ menu it is **Copy from another pump**) takes the schedule of another wavemaker on any of your tanks: a Jecod or Hydor pump. Each period gets the closest mode this pump has, speeds are kept to what it can run, and **What changes on this pump** lists every change. **Load in editor** puts the copy in this pump's editor, where you can adjust it and then tap **Apply**. A pump whose schedule Cora hasn't read yet is greyed out, with the reason.
+- **Copy schedule to…** gives this pump's day to other pumps on any of your tanks (Jecod or Hydor), each listed as *Tank · Pump*. Tick the pumps and tap **Review**. Nothing is sent yet. **Review copies** lists each pump with its state, **Not saved**, **Saved to pump** or **Failed** with the reason, and how many changes it gets. **Open editor** opens that pump's own editor on the copied day, with its own **Apply**, which sends it to that pump only. If a save fails, the draft is kept so you can try again. If you leave while some pumps are not saved, Cora asks *Discard unsaved copies?* first.
 
 ## Keeping and sharing a schedule
 

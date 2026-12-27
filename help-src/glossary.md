@@ -28,6 +28,9 @@ The Cora device that answers when you say "Hey Cora". You pick it in **Settings 
 
 The AquaWiz KH Controller, an alkalinity tester. Cora reads it through AquaWiz's own cloud. See [Equipment by brand](/help/equipment-by-brand).
 
+## ATI
+
+The maker of the Straton X reef light. A Cora Max near the light reads and controls it over Bluetooth. You can see its schedule, start Dim, Photo or Fish, set colours and switch schedules from the phone or Cora Max, and automate it. See [ATI Straton X lights](/help/mobile-straton).
 
 ## Automation
 
@@ -96,6 +99,9 @@ A pause for feeding. **Feed** opens your scenes linked as **Feed start** and **F
 How you usually feed, set once for the tank (for example, flakes twice a day). After that you only log the days that differ, and Reef Buddy takes both into account. See [The journal](/help/mobile-journal).
 
 
+## GNC
+
+The maker of the BluRay X reef lights. A Cora Max next to the light reads it over Bluetooth, and your GNC account adds its schedule. You can start a storm from the phone, Cora Max, an automation or by voice. See [GNC lights](/help/mobile-gnc).
 
 ## Guided journey
 
@@ -104,6 +110,10 @@ A step-by-step plan Cora walks you through, such as cycling a new tank or workin
 ## Health report
 
 A deeper, periodic look at a whole system. It takes every parameter, source, dose and recent lab result into account together. See [ICP and health reports](/help/mobile-icp-health).
+
+## Hydor
+
+The maker of the Koralia Wi-Fi wavemakers. Cora controls them through a Cora Max on the same Wi-Fi. See [Hydor Koralia Wi-Fi pumps](/help/mobile-hydor).
 
 
 ## ICP
@@ -162,6 +172,9 @@ The Cora Max screen that shows all your tanks side by side. On screen it's calle
 
 A tank you removed. Its data is kept, and you can bring it back from **Settings → Manage tanks → Removed tanks**. See [Managing your tanks](/help/mobile-tanks). It is never shown, sends no alerts or reminders, and its automations stop.
 
+## Requires Cora Max
+
+A tag on a brand in **Add device**. That equipment is read by a Cora Max, so the tank needs one first. See [Equipment by brand](/help/equipment-by-brand).
 
 ## Saved design
 
@@ -171,6 +184,9 @@ A Cora Max dashboard layout you've kept under **My dashboards**. You can apply i
 
 A named group of actions, like "Water change" or "Night". You can run it when you want, on a schedule, or from inside another [automation](#automation). Scenes are shared by Cora Mobile and Cora Max. See [Automations and scenes](/help/mobile-automation).
 
+## Skimmer Watch
+
+A camera feature that watches the skimmer collection cup and warns you before it overflows. Cora Max checks the cup every 15 minutes. It also warns you when the skimmer stops or its output changes. See [Cameras and Skimmer Watch](/help/mobile-cameras).
 
 ## Snooze
 
@@ -214,4 +230,4 @@ Tank-sitter mode. You make a dated plan with a checklist of jobs, and Cora turns
 
 ## Widget
 
-One tile on a dashboard that shows one thing, such as a value, a gauge, a graph or an outlet. See [Widget reference](/help/mobile-widgets).
+One tile on a dashboard that shows one thing, such as a value, a gauge, a graph, a camera or an outlet. See [Widget reference](/help/mobile-widgets).

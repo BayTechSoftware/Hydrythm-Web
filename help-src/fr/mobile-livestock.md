@@ -2,8 +2,8 @@
 title: Population
 description: Ajoutez les coraux, poissons et invertébrés de votre aquarium, gardez photos et détails d’achat, et notez pertes, boutures, ventes et déplacements.
 section: Cora Mobile
-reviewed: 2026-12-22
-order: 30
+reviewed: 2026-12-27
+order: 31
 group: Records
 twin: max-records
 ---
@@ -31,6 +31,11 @@ Chaque ligne montre l’image, le nom, la quantité et le temps passé dans l’
 Si votre liste est très longue, Cora affiche d’abord les entrées les plus récentes. Touchez **Afficher les animaux et coraux plus anciens** pour en voir plus.
 
 
+Une entrée peut être liée à une fiche de la Cora Library. Les entrées liées affichent **Bibliothèque**. Les autres affichent **Lier à la bibliothèque**. Pour les coraux, **Grouper par fiche** rassemble les colonies d’une même fiche.
+
+En haut de la liste, **Compatibilité du bac** et **Plan de peuplement** vérifient vos animaux entre eux et avec votre aquarium. Plus de détails dans [Avant d’acheter un animal](/help/mobile-stocking).
+
+
 ## Ajouter un habitant {#adding-something}
 
 Touchez **Ajouter un habitant**. Seul **Nom \*** est obligatoire.
@@ -43,6 +48,9 @@ Touchez **Ajouter un habitant**. Seul **Nom \*** est obligatoire.
 
 Enregistrez ensuite. Si Cora indique que l’entrée n’a pas pu être ajoutée ou enregistrée, vérifiez votre connexion et réessayez.
 
+Vous pouvez aussi toucher **Choisir dans la Bibliothèque** pour remplir une entrée à partir d’une fiche de la Cora Library. Pour un corail, vous pouvez choisir la variante de couleur sous laquelle il a été vendu.
+
+Si vous avez ajouté des emplacements dans [Placement des coraux](/help/mobile-stocking#coral-placement), vous pouvez en choisir un pour un corail.
 
 ## La page d’une entrée {#item}
 
@@ -50,7 +58,12 @@ Le haut de la page montre l’état, la quantité et le temps passé dans l’aq
 
 - **Aperçu** montre le prix payé, les jours dans l’aquarium, les notes de journal, **Détails**, **Dernière note du journal** et vos **Notes**.
 - **Photos** contient les images de l’entrée. Vous pouvez en ajouter ou en supprimer ici.
-- **Historique** liste ce qui s’est passé, comme l’ajout, les photos, les notes de journal et les changements d’état. Utilisez les pastilles pour n’afficher qu’un seul genre.
+- **Historique** liste ce qui s’est passé, comme l’ajout, les photos, les notes de journal et les changements d’état. Utilisez les pastilles pour n’afficher qu’un seul genre. **Vu** ne montre que ce que vous avez remarqué vous-même : les changements enregistrés depuis **Un animal a changé d’aspect** et les découvertes marquées avec **Je l’ai vu**. Sous un changement, **Cette semaine-là :** peut nommer un nouvel animal, un produit ou une modification notés les mêmes jours. Ce n’est pas une cause.
+
+Un animal lié à une fiche peut afficher **À observer dans votre récif** dans **Aperçu** : quelque chose à guetter. Touchez **Je l’ai vu** pour le garder dans **Historique**, ou **Ajouter une photo**.
+
+
+Il y a aussi un onglet **Bibliothèque**. Quand l’entrée est liée, il montre la fiche et, quand Cora peut le vérifier, **Pour mon aquarium**. Quand elle ne l’est pas, vous pouvez la lier ici.
 
 
 Les boutons du bas sont **Note**, **Photo**, **Demander à Cora** et **Plus**. **Demander à Cora** ouvre Cora Assistant avec une question sur cet animal déjà saisie. Rien n’est envoyé tant que vous ne l’envoyez pas. Pour une entrée passée, vous voyez **Restaurer** et **Ajouter à nouveau** à la place de **Note** et **Photo**. Le crayon en haut modifie l’entrée.
@@ -65,6 +78,9 @@ Touchez **Plus**, ou faites un appui long sur la ligne dans la liste. Vous y tro
 - **Supprimer** retire définitivement l’entrée et ses photos. Vos entrées de journal restent.
 
 
+Le même menu propose **Ouvrir la fiche de la bibliothèque**, **Lier à une fiche de la bibliothèque** ou **Changer de fiche**, et **Comparer avec une autre espèce** (poissons liés seulement).
+
+
 Si vous notez chaque perte, des tendances peuvent apparaître plus tard, comme des pertes qui suivent un événement précis.
 
 :::note « Inconnue » est une raison valable
@@ -77,3 +93,7 @@ Cora Assistant lit cette liste : vous pouvez lui demander par exemple *« Quand 
 
 Les pertes et les changements d’état sont aussi écrits dans le [journal](/help/mobile-journal), et les changements de population apparaissent sur la [chronologie de l’aquarium](/help/mobile-activity#tank-timeline).
 
+
+## Partager une photo avec la bibliothèque {#share-photo}
+
+Pour les poissons et les coraux, vous pouvez voir un choix pour partager une photo avec la Cora Library. Lisez le texte à l’écran avant de l’activer. Une photo partagée affiche son état, comme **En cours d’examen**, **Dans la bibliothèque** ou **Non acceptée**.

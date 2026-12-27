@@ -3,7 +3,7 @@ title: Parlare con Cora
 description: Usa la voce e "Hey Cora" su Cora Max, cosa può e non può fare a voce, la condivisione dei dati con l'IA e la tua quota mensile, e cosa fare quando Cora non risponde.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ Non serve ripeterti per le domande successive. Dopo una domanda sulla vasca prin
 - Spegnere una presa Apex, una pompa Jecod o una pompa Red Sea per un tempo stabilito: *"Spegni la pompa di risalita per 20 minuti."* Si riaccende da sola dopo 1-120 minuti.
 - Far rabboccare un ReefATO+ per 1-60 secondi: *"Rabbocca per 20 secondi."* Cora Max ferma la pompa quando il tempo è scaduto.
 - Avviare un'automazione o una scena per nome, come Cora Assistant sul telefono: *"Avvia la scena cambio acqua."*
+- Impostare modalità e flusso di una pompa Hydor, spegnerla, eseguire il suo programma salvato o metterla in pausa per l'alimentazione.
+- Avviare o fermare un temporale su una luce GNC: *"Avvia un temporale sulla luce della vasca per 10 minuti."* *"Ferma il temporale."* Serve Cora Max 0.28.192 o più recente.
+- Controllare una plafoniera ATI Straton X: leggerla e, dopo la tua conferma, avviare o fermare **Attenua**, **Foto** o **Pesci**, passare a una programmazione integrata o impostare la luminosità.
+- Impostare l'orologio di una ATI Straton X sull'ora di questo Cora Max.
 
 ## Cosa Cora non può fare a voce su Cora Max
 
-- Dosare da una testa Neptune DŌS. Usa la pagina del dispositivo su Cora Max.
+- Dosare da una testa Neptune DŌS, o dosare con un EcoTech Versa. Usa la pagina del dispositivo su Cora Max.
+- Comandare una EcoTech Radion. Usa la pagina del dispositivo. Anche i colori e i programmi di una luce GNC richiedono la sua pagina.
+- Cambiare la programmazione di una pompa Hydor. Usa la pagina della pompa.
 - Attivare o disattivare un'automazione o una scena, leggere subito un AquaWiz o dire che un contenitore DŌS è stato riempito. Chiedilo a Cora Assistant sul telefono.
 - Cambiare le impostazioni di Cora Max, aggiungere dispositivi o modificare la dashboard.
 

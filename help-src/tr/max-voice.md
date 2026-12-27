@@ -3,7 +3,7 @@ title: Cora ile konuşma
 description: Cora Max'te sesi ve "Hey Cora"yı kullanın; sesle neler yapılabildiğini, yapay zeka veri paylaşımını, aylık hakkınızı ve Cora yanıt vermezse ne yapacağınızı öğrenin.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ Devam soruları için kendinizi tekrarlamanız gerekmez. Ana akvaryumla ilgili b
 - Bir Apex prizini, bir Jecod pompasını ya da bir Red Sea pompasını belirli bir süre kapatmak: *"Dönüş pompasını 20 dakikalığına kapat."* 1 ile 120 dakika sonra kendiliğinden yeniden açılır.
 - Bir ReefATO+ ile 1 ile 60 saniye su tamamlamak: *"20 saniye boyunca su tamamla."* Süre dolunca Cora Max pompayı durdurur.
 - Bir otomasyonu ya da sahneyi adıyla çalıştırır, telefonunuzdaki Cora Assistant gibi: *"Su değişimi sahnesini çalıştır."*
+- Bir Hydor pompasının modunu ve akışını ayarlamak, onu kapatmak, kayıtlı programını çalıştırmak ya da besleme için duraklatmak.
+- Bir GNC ışığında fırtına başlatmak ya da durdurmak: *"Resif ışığında 10 dakikalık fırtına başlat."* *"Fırtınayı durdur."* Bunun için Cora Max 0.28.192 veya daha yenisi gerekir.
+- Bir ATI Straton X ışığını kontrol edin: ışığı okuyun ve onayınızdan sonra **Kısık**, **Fotoğraf** ya da **Balık** modunu başlatın veya durdurun, yerleşik bir zamanlamaya geçin ya da parlaklığı ayarlayın.
+- Bir ATI Straton X ışığının saatini bu Cora Max'in saatine ayarlamak.
 
 ## Cora'nın Cora Max'te sesle yapamadıkları
 
-- Bir Neptune DŌS kafasından dozaj yapmak. Cora Max'te cihazın sayfasını kullanın.
+- Bir Neptune DŌS kafasından dozaj yapmak ya da bir EcoTech Versa ile dozaj yapmak. Cora Max'te cihazın sayfasını kullanın.
+- Bir EcoTech Radion'u kontrol etmek. Cihazın sayfasını kullanın. Bir GNC ışığının renkleri ve programları için de sayfası gerekir.
+- Bir Hydor pompasının zamanlamasını değiştirmek. Pompanın sayfasını kullanın.
 - Bir otomasyonu ya da sahneyi açıp kapatmak, bir AquaWiz'i şimdi okumak ya da bir DŌS kabının doldurulduğunu söylemek. Bunun için telefonunuzdaki Cora Assistant'a sorun.
 - Cora Max'in kendi ayarlarını değiştirmek, cihaz eklemek ya da panoyu düzenlemek.
 

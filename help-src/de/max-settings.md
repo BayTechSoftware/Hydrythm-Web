@@ -3,7 +3,7 @@ title: Cora Max-Einstellungen
 description: Jede Cora Max-Einstellung, vom Umbenennen über Helligkeit, Nachtdimmung, Lautsprecher und Weckwort bis zu Kindersicherung, Sprache, WLAN, neu koppeln und Werksreset.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Jedes Becken hat im Menü eine Zeile, die seine eigene Seite öffnet.
 | **Pflege** | **Werte erfassen**, **Wartung**, **Besatz** |
 | **Aufzeichnungen** | **Tagebuch**, **Werteverlauf**, **Aktivitätsprotokoll** |
 | **Berichte** | **Reef Buddy**, **Gesundheitsberichte**, **ICP-Berichte** |
-| **Beckeneinstellungen** | Beckengröße und Glas, **Einheiten**, **Warnschwellen**, **Primäres Cora Max**, **Dashboard-Layout** |
+| **Beckeneinstellungen** | Beckengröße und Glas, **Einheiten**, **Warnschwellen**, **Primäres Cora Max**, **Kamera-Warnungen** (nur mit Kamera), **Dashboard-Layout** |
 
 - **Warnschwellen** legt den gesunden Bereich für jeden Messwert fest. Mehr dazu unter [Warnungen auf Cora Max](/help/max-alerts#editing-thresholds).
 - **Einheiten** wählt die Einheiten, die dieses Becken für Salinität, Temperatur, Alkalinität, Volumen, Phosphat und Nitrat nutzt. Mit **Auto** erscheint jeder Messwert in der Einheit, in der seine Quelle ihn erfasst hat. Wählst du eine bestimmte Einheit, wird alles an diesem Becken darin umgerechnet, auf jedem Bildschirm und wenn der Assistent spricht.

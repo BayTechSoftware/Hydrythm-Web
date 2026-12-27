@@ -3,7 +3,7 @@ title: Asking Cora
 description: Use Cora Assistant by typing or talking, what it can see, what it can do for you, the data sharing switch, and memory.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ Equipment control works away from home only when a Cora Max at the tank can reac
 
 When Cora switches something off for a set time, it comes back on by itself after the minutes you gave, from 1 to 120. A timed top-off runs for 1 to 60 seconds, and Cora Max stops the pump when the time is up. Cora reads an AquaWiz at most once every 15 minutes. A dose you ask for counts toward that head's daily limit.
 
+:::note Equipment
+Cora can switch a Radion's moonlight on or off, tell a Versa its container was refilled or set the container size, and set an ATI Straton X light's clock to the Cora Max's time. It can restart a Cora Max's Bluetooth when an EcoTech network goes silent. It explains that this cuts every Bluetooth link of that Cora Max, and waits for your yes.
+
+Cora can also control EcoTech Radion lights and Versa dosers, and Hydor Koralia Wi-Fi pumps (mode, flow, off, saved program and feeding pause). On a GNC light it can start a storm for 1 to 60 minutes or stop one (*"Start a storm on the reef light for 10 minutes"*); colours and programs stay in the app. On an ATI Straton X light it can read the light and, after you confirm, start or stop a mode, switch to a built-in schedule or set the brightness.
+:::
 
 :::warning Cora advises. You decide
 Check anything important with your own testing. Treat big changes the way you'd treat advice from anyone else, and sanity-check them before you act. The line under the message box says the same.
 :::
+
+## Reef questions and Cora Knowledge {#knowledge-answers}
+
+When you ask a reef question, Cora Assistant looks in Cora Knowledge before it answers: guides, equipment, water values, problems, reef words and animal cards. If Cora Knowledge has no page on it, Cora says so. The same pages are on the [Knowledge tab](/help/mobile-library).
 
 ## Help answers {#help-answers}
 

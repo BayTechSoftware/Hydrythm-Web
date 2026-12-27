@@ -2,8 +2,8 @@
 title: Tagebuch, Besatz und Wartung
 description: Auf Cora Max einen Test eintragen, einen Tagebucheintrag hinzufügen, eine Fütterung festhalten und Wartung abhaken, und was du weiterhin auf dem Handy machst.
 section: Cora Max
-reviewed: 2026-12-22
-order: 11
+reviewed: 2026-12-27
+order: 13
 group: Records
 twin: mobile-journal
 ---
@@ -56,6 +56,8 @@ Aufgaben fügst du auf dem Handy hinzu und änderst sie dort. Mehr dazu unter [W
 ## Besatz
 
 Das ist der vollständige Bestand, mit dem, was **Im Becken** ist, und dem, was **Nicht mehr im Becken** ist. Hier kannst du ihn nur ansehen. Besatz fügst du in Cora Mobile hinzu und bearbeitest ihn dort, und was du dort hinzufügst, erscheint sofort auf diesem Bildschirm. Mehr dazu unter [Besatz](/help/mobile-livestock).
+
+Tippe auf ein Tier, um seine Seite zu öffnen: deine Fotos, deine Notiz und **Dein Verlauf**, das Neueste zuerst. **Bibliothekskarte** oben öffnet seine Karte. Hier kannst du nur ansehen; Fotos und Notizen fügst du auf dem Handy hinzu.
 
 :::note Ein Satz Aufzeichnungen
 Jedes Becken hat ein Tagebuch, einen Besatzbestand und eine Wartungsliste. Cora Max und dein Handy zeigen dieselben Aufzeichnungen.

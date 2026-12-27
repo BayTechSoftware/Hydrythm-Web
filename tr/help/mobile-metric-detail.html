@@ -95,6 +95,13 @@
 <li><a href="/tr/help/mobile-schedules">Ekipman zamanlamaları</a></li>
 <li><a href="/tr/help/mobile-probes">Parametre Eşlemesi ve problar</a></li>
 <li><a href="/tr/help/mobile-consumables">Sarf malzemeleri ve dolum uyarıları</a></li>
+<li><a href="/tr/help/mobile-cameras">Kameralar ve Skimmer Gözcüsü</a></li>
+<li><a href="/tr/help/mobile-ecotech">EcoTech ışıkları ve dozaj pompaları</a></li>
+<li><a href="/tr/help/mobile-gnc">GNC ışıkları</a></li>
+<li><a href="/tr/help/mobile-straton">ATI Straton X ışıkları</a></li>
+<li><a href="/tr/help/mobile-hydor">Hydor Koralia Wi-Fi pompaları</a></li>
+<li><a href="/tr/help/mobile-meross">Meross uzatma prizleri</a></li>
+<li><a href="/tr/help/mobile-lights">Işık grupları, ışık haritası ve yerleşim</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Uyarılar ve otomasyon</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/tr/help/mobile-maintenance">Bakım</a></li>
 <li><a href="/tr/help/mobile-livestock">Canlılar</a></li>
 <li><a href="/tr/help/mobile-activity">Etkinlik günlüğü ve zaman çizelgesi</a></li>
+<li><a href="/tr/help/mobile-stocking">Bir canlı almadan önce</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Zeka</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/tr/help/mobile-assistant">Cora&#x27;ya sorun</a></li>
 <li><a href="/tr/help/mobile-icp-health">ICP ve sağlık raporları</a></li>
 <li><a href="/tr/help/mobile-journeys">Rehberli yolculuklar</a></li>
+<li><a href="/tr/help/mobile-library">Balık, mercan ve omurgasız kütüphanesi</a></li>
+<li><a href="/tr/help/mobile-supplements">Takviye Kütüphanesi</a></li>
+<li><a href="/tr/help/mobile-pests">Zararlılar, yosunlar ve bilinmeyen misafirler</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ayarlar ve hesap</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/tr/help/max-controls">Prizler ve kontroller</a></li>
 <li><a href="/tr/help/max-device-control">Cora Max&#x27;ten ekipman kontrolü</a></li>
 <li><a href="/tr/help/max-devices">Cihazlar ve cihaz sağlığı</a></li>
+<li><a href="/tr/help/max-meross">Cora Max&#x27;te Meross uzatma prizleri</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Uyarılar ve otomasyon</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Zeka</summary><ul>
 <li><a href="/tr/help/max-intelligence">Reef Buddy ve raporlar</a></li>
 <li><a href="/tr/help/max-voice">Cora ile konuşma</a></li>
+<li><a href="/tr/help/max-knowledge">Cora Max üzerinde Cora Knowledge</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ayarlar ve hesap</summary><ul>
@@ -173,7 +186,7 @@
       <nav class="crumbs" aria-label="Gezinme yolu"><ol><li><a href="/tr/help/">Yardım</a></li><li><a href="/tr/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/tr/help/mobile-dashboard">Panonuz</a></li></ol></nav>
       <h1>Bir parametreyi inceleme</h1>
       
-      <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#what-you-get">Neler görürsünüz</a></li><li><a href="#reading-the-chart">Grafiği okuma</a></li><li><a href="#choosing-a-range">Zaman aralığı seçme</a></li><li><a href="#comparing-sources">Kaynakları karşılaştırma</a></li><li><a href="#choosing-which-source-a-widget-trusts">Bir ölçümün hangi kaynağı izleyeceğini seçme</a></li><li><a href="#excluding-a-bad-reading">Hatalı bir ölçümü hariç tutma</a></li><li><a href="#recording-probe-care">Prob bakımını kaydetme</a></li><li><a href="#logging-a-reading-by-hand">Ölçümü elle kaydetme</a></li></ul></nav>
+      <nav class="toc" aria-label="Bu sayfada"><p>Bu sayfada</p><ul><li><a href="#what-you-get">Neler görürsünüz</a></li><li><a href="#reading-the-chart">Grafiği okuma</a></li><li><a href="#choosing-a-range">Zaman aralığı seçme</a></li><li><a href="#comparing-sources">Kaynakları karşılaştırma</a></li><li><a href="#choosing-which-source-a-widget-trusts">Bir ölçümün hangi kaynağı izleyeceğini seçme</a></li><li><a href="#excluding-a-bad-reading">Hatalı bir ölçümü hariç tutma</a></li><li><a href="#alkalinity-use">Alkalinitem nereye gidiyor?</a></li><li><a href="#recording-probe-care">Prob bakımını kaydetme</a></li><li><a href="#logging-a-reading-by-hand">Ölçümü elle kaydetme</a></li></ul></nav>
 <p>Widget size bir sayı gösterir. O sayının arkasındaki hikayeyi görmek için ona dokunun.</p>
 <p>İki yoldan girebilirsiniz. Panoda bir widget'a dokunun ya da <strong>Bu akvaryum için daha fazlası → Kayıtlar</strong> altında <strong>Geçmiş</strong>'e dokunup bir parametre seçin. <strong>Geçmiş</strong>, panoda widget'ı olmasa bile verisi olan her parametreyi listeler.</p>
 <h2 id="what-you-get">Neler görürsünüz</h2>
@@ -200,13 +213,17 @@
 <p>Üst çubukta <strong>Ölçümler</strong>'e, ardından bir ölçüme dokunun. Cora <strong>Bu ölçüm hariç tutulsun mu?</strong> diye sorar ve ölçümün kaydınızda kalacağını ama ortalamalara, eğilimlere, içgörülere ve asistana sayılmayacağını açıklar. <strong>Hariç Tut</strong>'a dokunun. Hiçbir şey silinmez ve ölçümü aynı yoldan geri getirebilirsiniz.</p>
 <p>90 günden eski ölçümler hariç tutulamaz ya da geri getirilemez.</p>
 <aside class="cal cal-warning"><p class="cal-t">Hoşa gitmeyen ölçümleri değil, yanlış ölçümleri hariç tutun</p><p>Yalnızca geçersiz olduğunu bildiğiniz bir ölçümü hariç tutun. Bir ölçümü beğenmiyor ama onda yanlış bir şey bulamıyorsanız o gerçek veridir. Onu çıkarmak sonraki her karşılaştırmayı daha az dürüst yapar.</p></aside>
+<h2 id="alkalinity-use">Alkalinitem nereye gidiyor?</h2>
+<p>Ücretli bir planda ya da ücretsiz denemede alkalinitenin <strong>Günlük tüketim</strong> kartında <strong>Alkalinitem nereye gidiyor?</strong> düğmesi vardır. <a href="/tr/help/mobile-library#elements">Su kimyası</a> altındaki alkalinite sayfası da oraya götürür.</p>
+<p>Sayfa, alkalinitenizin günde ne kadar düştüğünü ya da yükseldiğini, dozajın ne kadarını geri koyduğunu ve son günlerinizi bir grafikte gösterir. <strong>Nereye gidiyor</strong> altında alkalinitenin nerede kullanıldığını söyler: iskelette, ısıtıcı ve pompaların üzerinde ve bakterilerde. Cora toplamı ölçer, bunu üçü arasında paylaştıramaz.</p>
+<p>Cora Max'te sayfayı alkalinite geçmişindeki <strong>Günlük tüketim</strong> kartından açın.</p>
 <h2 id="recording-probe-care">Prob bakımını kaydetme</h2>
 <p><strong>Prob bakımını kaydet</strong>'e (üst çubuktaki sensör simgesi) dokunun ve ne yaptığınızı seçin: kalibrasyon, temizlik, değişim, taşıma ya da karşılaştırma. Cora tarihi o kaynağa işler, böylece yeni bir kalibrasyon kayma sanılmaz. İleride prob bir şeyle uyuşmazsa en son ne zaman bakım gördüğünü görebilirsiniz. Ayrıntılar <a href="/tr/help/mobile-probes">Parametre Eşlemesi</a> sayfasında.</p>
 <h2 id="logging-a-reading-by-hand">Ölçümü elle kaydetme</h2>
 <p>Ölçümleri bu ekrandan değil, panodan kaydedersiniz. Akvaryum adının altındaki <strong>Test kaydet</strong>'e dokunun ve test kitinizin gösterdiğini girin. Liste gruplanmıştır ve <strong>İz Elementler</strong> grubu iyot, demir ve bakırı µg/L, potasyumu mg/L cinsinden kapsar. Elle kaydedilen ölçümler diğerleri kadar sayılır. Kendi kaynakları ve zamanları olur, grafikte görünürler ve Reef Buddy'yi beslerler. Cora'nın ekipmanınızı karşılaştırdığı da onlardır. Bir test kiti sonucunun, bir probunkinden ayrı olarak kendi parametresi olarak görünmesini istiyorsanız onu <a href="/tr/help/mobile-probes#tests-and-lab-results">Parametre Eşlemesi</a> içindeki <strong>Testler ve laboratuvar sonuçları</strong>'ndan seçin.</p>
 <aside class="cal cal-note"><p class="cal-t">Cora tuhaf görünen girişleri iki kez kontrol eder</p><p>Bir değer akvaryumun olduğu yerden çok uzaksa Cora kaydetmeden önce onaylamanızı ister. Bu, yanlış yere konmuş bir ondalık ayırıcıyı ya da yanlış parametreye girilmiş bir ölçümü yakalar. Onayladığınızda ölçüm her zamanki gibi kaydedilir.</p></aside>
       <nav class="pn" aria-label="Okumaya devam edin"><a class="pn-p" href="/tr/help/mobile-dashboard"><span>Önceki</span><b>Panonuzu okuma</b></a><a class="pn-n" href="/tr/help/mobile-dashboard-editing"><span>Sonraki</span><b>Panonuzu düzenleme</b></a></nav>
-      <p class="stamp">Cora Max 0.28.428 ve Cora Mobile 1.4.77 için yazılmıştır. Son kontrol: 2026-12-22.</p>
+      <p class="stamp">Cora Max 0.28.443 ve Cora Mobile 1.4.87 için yazılmıştır. Son kontrol: 2026-12-22.</p>
       <p class="ask">Sorun devam ediyor mu? <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> adresine yazın, yardımcı olalım.</p>
     </article>
   </main>
@@ -597,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/tr/help/search.json?v=d546b441b6').then(function (r) { return r.json(); })
+    fetch('/tr/help/search.json?v=8f1920b12f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "tr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Arama \u015fu anda kullan\u0131lam\u0131yor. Men\u00fcy\u00fc kullan\u0131n." + '</li>';

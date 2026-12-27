@@ -3,7 +3,7 @@ title: Więcej niż jedno urządzenie Cora
 description: Gdy masz więcej niż jedno urządzenie Cora, wybierz, które odpowiada na Twój głos, a które odpytuje każde akwarium, i sprawdź, co działa poza domem.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 37
+order: 43
 group: Settings and account
 twin: max-reef-room
 ---

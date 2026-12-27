@@ -24,16 +24,22 @@ Vous ajoutez et disposez les widgets dans [l’éditeur de tableau de bord](/hel
 | **Combiné** | Plusieurs mesures dans une tuile |
 | **Dosage** | Vos têtes de dosage dans une tuile |
 | **Prise** | Une commande à trois positions : Auto, Off, On |
+| **Meross** | Une prise Meross : Allumée ou Éteinte et son prochain horaire |
 | **ReefBeat** | Un appareil Red Sea, avec son propre résumé |
 | **Module Apex** | Un module Apex installé, comme un Trident ou un DŌS |
 | **Jecod** | Une pompe Jecod, avec son mode et son intensité |
+| **Hydor** | Une pompe Hydor Koralia, avec ce que Cora a réglé en dernier |
+| **Radion** | Une lampe EcoTech Radion, un réseau maillé Radion associé, une lampe GNC ou une lampe ATI Straton X |
+| **Versa** | Un doseur EcoTech Versa, avec ses têtes |
+| **Caméra** | Une vue en direct de l’une de vos caméras, jusqu’à trois colonnes de large et deux lignes de haut |
 
 Les tuiles listées après **Prise** sont des tuiles d’**appareil**. Chacune appartient à un équipement plutôt qu’à un paramètre, et affiche ce que cet appareil remonte. Cora Max a aussi une tuile **Scène**, que vous ajoutez sur Cora Max. Voir [Modifier le tableau de bord Cora Max](/help/max-dashboard-editing).
 
+Vous ne voyez ces tuiles qu’une fois l’appareil ajouté. Les tuiles Radion, Versa, Hydor, GNC et ATI s’ajoutent depuis **Éclairage**, **Pompe de brassage**, **Pompe**, **Écumeur** ou **Doseur** dans l’éditeur de tableau de bord. Une prise Meross s’ajoute avec **Prise**.
 
 ## Taille {#sizing}
 
-**Largeur** et **Hauteur** peuvent chacune valoir **1×** ou **2×** : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord. Les tuiles graphique et combinées font au moins deux cases de large.
+**Largeur** et **Hauteur** peuvent chacune valoir **1×** ou **2×** : un widget fait donc une ou deux cases de large et une ou deux cases de haut. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord. Une caméra peut faire jusqu’à **3×** de large. Les tuiles graphique et combinées font au moins deux cases de large.
 
 ## Ce qu’affiche un widget de paramètre {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Les appareils qui peuvent avoir une tuile dépendent de ce que vous avez connect
 
 ## Tuiles de doseur {#doser-tiles}
 
-Une tuile de doseur (un DŌS Apex ou un ReefDose) affiche une ligne par tête. Un nom de tête n’est jamais réduit en dessous d’une taille lisible. Sur une tuile haute, la ligne prend deux lignes, avec le nom sur la première et ce qui reste sur la seconde, par exemple *40 j* et *2,8 L*. Sur une tuile basse, la ligne de détail disparaît et le nom reste lisible.
+Une tuile de doseur (un DŌS Apex, un EcoTech Versa ou un ReefDose) affiche une ligne par tête. Un nom de tête n’est jamais réduit en dessous d’une taille lisible. Sur une tuile haute, la ligne prend deux lignes, avec le nom sur la première et ce qui reste sur la seconde, par exemple *40 j* et *2,8 L*. Sur une tuile basse, la ligne de détail disparaît et le nom reste lisible.
 
 Choisissez ce qui vient en premier avec **Afficher le reste en** : **Jours** ou **Millilitres (mL)**. Une tête ReefDose sans nom propre est affichée avec le nom de l’appareil suivi de « tête » et de son numéro. Une tuile de doseur Jecod est en lecture seule et affiche le plan quotidien, car Jecod n’indique pas combien il reste dans le flacon.
 
+Une base Versa avec plus d'une tête, comme une VX-4, peut être une seule tuile, comme un ReefDose. Dans l'éditeur, sous **Doseur**, choisissez l'entrée qui porte le nom de la base et son nombre de têtes, par exemple *Base Versa (4 têtes)*. La tuile affiche le nom de la base et une ligne par tête : ce qui reste, et ce que la tête a dosé aujourd'hui par rapport à son objectif, par exemple *5 / 12 mL*. L'objectif est le programme du jour de la tête. Un badge à côté du nom compte les têtes à vérifier. Touchez une tête pour ouvrir sa page.

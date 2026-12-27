@@ -95,6 +95,13 @@
 <li><a href="/fr/help/mobile-schedules">Programmer l’équipement</a></li>
 <li><a href="/fr/help/mobile-probes">Association des paramètres et sondes</a></li>
 <li><a href="/fr/help/mobile-consumables">Consommables et alertes de réapprovisionnement</a></li>
+<li><a href="/fr/help/mobile-cameras">Caméras et surveillance de l’écumeur</a></li>
+<li><a href="/fr/help/mobile-ecotech">Lampes et doseurs EcoTech</a></li>
+<li><a href="/fr/help/mobile-gnc">Lampes GNC</a></li>
+<li><a href="/fr/help/mobile-straton">Lampes ATI Straton X</a></li>
+<li><a href="/fr/help/mobile-hydor">Pompes Hydor Koralia Wi-Fi</a></li>
+<li><a href="/fr/help/mobile-meross">Multiprises Meross</a></li>
+<li><a href="/fr/help/mobile-lights">Groupes de lampes, carte de lumière et disposition</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/fr/help/mobile-maintenance">Entretien</a></li>
 <li><a href="/fr/help/mobile-livestock">Population</a></li>
 <li><a href="/fr/help/mobile-activity">Journal d’activité et chronologie</a></li>
+<li><a href="/fr/help/mobile-stocking">Avant d’acheter un animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/fr/help/mobile-assistant">Interroger Cora</a></li>
 <li><a href="/fr/help/mobile-icp-health">Rapports ICP et de santé</a></li>
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
+<li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
+<li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Paramètres et compte</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/fr/help/max-controls">Prises et commandes</a></li>
 <li><a href="/fr/help/max-device-control">Contrôler l’équipement depuis Cora Max</a></li>
 <li><a href="/fr/help/max-devices">Appareils et état des appareils</a></li>
+<li><a href="/fr/help/max-meross">Multiprises Meross sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alertes et automatisation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/fr/help/max-intelligence">Reef Buddy et rapports</a></li>
 <li><a href="/fr/help/max-voice">Parler à Cora</a></li>
+<li><a href="/fr/help/max-knowledge">Cora Knowledge sur Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -203,7 +216,7 @@
 <ul><li>la copie anonymisée pour la recherche, si vous avez laissé cet interrupteur activé</li><li>votre abonnement par une boutique, que seule la boutique peut résilier</li><li>votre fiche client chez notre prestataire de gestion des abonnements, supprimée 120 jours après la suppression de votre compte pour qu’un remboursement ou un litige de paiement auprès de la boutique puisse encore être traité</li></ul>
 <p>Se reconnecter sur un autre téléphone, ou changer de mode de connexion, est expliqué dans <a href="/fr/help/mobile-account">Connexion et récupération de compte</a>. Les forfaits et la facturation sont dans <a href="/fr/help/mobile-plans">Forfaits et abonnements</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-plans"><span>Précédent</span><b>Forfaits et abonnements</b></a><a class="pn-n" href="/fr/help/mobile-support"><span>Suivant</span><b>Signaler un problème</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.428 et Cora Mobile 1.4.77. Vérifié pour la dernière fois le 2026-12-22.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -594,7 +607,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=4b1c8bba45').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

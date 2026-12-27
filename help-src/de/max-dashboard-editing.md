@@ -53,10 +53,15 @@ Auf einer Kachel **Wert**, **Anzeige**, **Diagramm** oder **Status** sagt die Ze
 
 Die Gesten stehen oben im Editor: **Tippen zum Bearbeiten**, **Lange drücken zum Verschieben** und **✕ zum Entfernen**. **Alles löschen** leert das Raster, damit du neu anfangen kannst.
 
-Die Kacheltypen sind Wert, Anzeige, Diagramm, Status, Steckdose, Szene, ReefBeat, Apex-Modul und Jecod. **Licht**, **Strömungspumpe** und **Pumpe** listen alle Leuchten, Strömungspumpen und Pumpen des Beckens auf, egal von welcher Marke, und jede erscheint nur, wenn das Becken so ein Gerät hat. Du findest die Kacheln in der [Widget-Referenz](/help/mobile-widgets). Die Kachel **Szene** gibt es nur auf Cora Max. Sie startet eine [Szene](/help/max-automation) mit einem Tippen.
+Die Kacheltypen sind Wert, Anzeige, Diagramm, Status, Steckdose, Szene, ReefBeat, Apex-Modul, Versa, Kamera und Jecod. **Licht**, **Strömungspumpe** und **Pumpe** listen alle Leuchten, Strömungspumpen und Pumpen des Beckens auf, egal von welcher Marke, und jede erscheint nur, wenn das Becken so ein Gerät hat. Du findest die Kacheln in der [Widget-Referenz](/help/mobile-widgets). Die Kachel **Szene** gibt es nur auf Cora Max. Sie startet eine [Szene](/help/max-automation) mit einem Tippen.
 
+Eine Versa-Basis mit mehr als einem Kopf, etwa eine VX-4, kann eine einzige Kachel sein, die jeden Kopf zeigt, wie eine ReefDose-Kachel. Wähl den Eintrag mit dem Namen der Basis und der Zahl ihrer Köpfe, zum Beispiel *Versa-Basis (4 Köpfe)*. Jeder einzelne Kopf wird weiterhin auch angeboten.
 
+Leuchten, Strömungspumpen und Pumpen, auch von GNC, ATI, EcoTech und Hydor, findest du unter **Licht**, **Strömungspumpe** und **Pumpe**.
 
+### Meross-Steckdosenkacheln {#meross-tile}
+
+Um eine Meross-Steckdose aufs Raster zu setzen, wähl in **Widget hinzufügen** unter **TYP** den Eintrag **Meross**, dann die Steckdose. Die Liste der Kachel **Steckdose** enthält keine Meross-Steckdosen. Eine Steckdose, die früher als Steckdosenkachel hinzugefügt wurde, erscheint als Meross-Kachel. Die Kachel zeigt den Namen der Steckdose, **Ein** oder **Aus** und ihren nächsten Zeitplan. Siehe [Meross-Steckdosenleisten auf Cora Max](/help/max-meross#switching).
 
 ## Füttern und Steckdosen {#outlets-feed}
 
@@ -73,6 +78,7 @@ Es öffnet **Dashboard-Vorlagen**, ein paar fertige Layouts, gebaut aus dem, was
 - **Übersicht**: wenige große Kacheln, mit den wichtigsten Wasserwerten als Anzeigen und deinen Hauptgeräten
 - **Ausrüstung**: zuerst eine Kachel pro Gerät, dann Steckdosen und die wichtigsten Wasserwerte
 - **Wasserwerte**: Diagramme und Messwerte zuerst, Geräte und Steckdosen zuletzt
+- **Kamera**: eine große Live-Ansicht oben links mit den wichtigsten Wasserwerten daneben. Sie erscheint nur, wenn das Becken eine Kamera hat.
 
 Jede zeigt eine Vorschau und wie viele Kacheln sie auf welchem Raster hat. Tippe auf **Verwenden**. Cora fragt zuerst **Dashboard ersetzen?** Tippe auf **Aktuelles zuerst sichern**, wenn du dein jetziges Layout behalten willst, oder auf **Ersetzen**. Gespeichert wird erst, wenn du auf **Speichern** drückst.
 

@@ -24,16 +24,22 @@ I widget si aggiungono e si dispongono nell'[editor della dashboard](/help/mobil
 | **Combinato** | Più letture in un solo riquadro |
 | **Dosaggio** | Le tue teste di dosaggio in un solo riquadro |
 | **Presa** | Un comando a tre posizioni: Auto, Off, On |
+| **Meross** | Una presa Meross: Accesa o Spenta e la prossima programmazione |
 | **ReefBeat** | Un'unità Red Sea, con il suo riepilogo |
 | **Modulo Apex** | Un modulo Apex installato, come un Trident o un DŌS |
 | **Jecod** | Una pompa Jecod, con modalità e intensità |
+| **Hydor** | Una pompa Hydor Koralia, con l'ultima impostazione di Cora |
+| **Radion** | Una luce EcoTech Radion, una rete Radion collegata, una luce GNC o una luce ATI Straton X |
+| **Versa** | Una pompa dosometrica EcoTech Versa, con le sue teste |
+| **Telecamera** | Una vista in diretta da una delle tue telecamere, larga fino a tre colonne e alta due righe |
 
 I riquadri elencati dopo **Presa** sono riquadri **dispositivo**. Ognuno appartiene a un apparecchio invece che a un parametro, e mostra quello che l'unità riporta. Cora Max ha anche un riquadro **Scena**, che aggiungi su Cora Max. Vedi [Modificare la dashboard di Cora Max](/help/max-dashboard-editing).
 
+Vedi questi riquadri solo quando hai il dispositivo. I riquadri Radion, Versa, Hydor, GNC e ATI si aggiungono da **Luce**, **Pompa di movimento**, **Pompa**, **Schiumatoio** o **Dosatore** nell'editor della dashboard. Una presa Meross si aggiunge con **Presa**.
 
 ## Dimensioni {#sizing}
 
-**Larghezza** e **Altezza** possono essere ciascuna **1×** o **2×**, quindi un widget è largo una o due celle e alto una o due celle. I riquadri **Combinato** e **Dosaggio** possono essere larghi quanto la dashboard. I riquadri Grafico e combinati sono larghi almeno due celle.
+**Larghezza** e **Altezza** possono essere ciascuna **1×** o **2×**, quindi un widget è largo una o due celle e alto una o due celle. I riquadri **Combinato** e **Dosaggio** possono essere larghi quanto la dashboard. Una telecamera può essere larga fino a **3×**. I riquadri Grafico e combinati sono larghi almeno due celle.
 
 ## Cosa mostra un widget di parametro {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Quali dispositivi possono avere un riquadro dipende da cosa hai collegato. Vedi 
 
 ## Riquadri delle pompe dosometriche {#doser-tiles}
 
-Il riquadro di una pompa dosometrica (un Apex DŌS o un ReefDose) mostra una riga per testa. Il nome di una testa non viene mai rimpicciolito sotto una dimensione leggibile. Su un riquadro alto la riga occupa due linee, con il nome sulla prima e quello che resta sulla seconda, per esempio *40g* e *2,8 L*. Su un riquadro basso la linea di dettaglio viene tolta e il nome resta leggibile.
+Il riquadro di una pompa dosometrica (un Apex DŌS, un EcoTech Versa o un ReefDose) mostra una riga per testa. Il nome di una testa non viene mai rimpicciolito sotto una dimensione leggibile. Su un riquadro alto la riga occupa due linee, con il nome sulla prima e quello che resta sulla seconda, per esempio *40g* e *2,8 L*. Su un riquadro basso la linea di dettaglio viene tolta e il nome resta leggibile.
 
 Imposta cosa viene prima con **Mostra il rimanente come**: **Giorni** o **Millilitri (mL)**. Una testa ReefDose senza un nome suo viene mostrata con il nome del dispositivo seguito da "testa" e dal suo numero. Il riquadro di una pompa dosometrica Jecod è in sola lettura e mostra il piano giornaliero, perché Jecod non riporta quanto resta nel flacone.
 
+Una base Versa con più di una testa, come una VX-4, può essere un solo riquadro, come un ReefDose. Nell'editor, sotto **Dosatore**, scegli la voce con il nome della base e il numero delle sue teste, per esempio *Base Versa (4 teste)*. Il riquadro mostra il nome della base e una riga per testa: quanto resta, e quanto la testa ha dosato oggi rispetto al suo obiettivo, per esempio *5 / 12 mL*. L'obiettivo è la programmazione del giorno della testa. Un badge accanto al nome conta le teste da controllare. Tocca una testa per aprirne la pagina.

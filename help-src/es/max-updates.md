@@ -3,7 +3,7 @@ title: Actualizaciones y recuperación
 description: Cómo se actualiza solo Cora Max, ventana de instalación y canal de actualización, cómo ver la versión, el PIN de recuperación y qué hacer si Cora Max no arranca.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ En **Ajustes de actualización**, en la misma pantalla:
 Para ver si esta pantalla está leyendo tus dispositivos y guardando en Cora Cloud, ve a **Ajustes → Esta pantalla → Estado**. Para cada acuario muestra cuántos dispositivos informan y cuándo llegó la última lectura; un acuario con un Apex muestra además **Sondeo del Apex**, **Último sondeo** y **Última escritura en la nube**, y **Guardado en la nube** aparece cuando se rechaza un guardado.
 
 Si una actualización se descarga despacio, revisa tu conexión con la **Prueba de velocidad de red** de la misma pantalla. **Iniciar prueba** descarga hasta 16 MB del archivo de actualización desde Cora Cloud, durante 20 segundos como máximo, y muestra la velocidad en MB/s.
+
+Los mosaicos y las páginas de las cámaras se pausan mientras se descarga una actualización y dicen **En pausa durante la actualización**. **Comparar con las cámaras en pausa** hace la prueba dos veces, con las cámaras en marcha y luego en pausa, y muestra las dos velocidades.
+
 
 ## Cuando hay una actualización disponible
 

@@ -80,7 +80,7 @@ Quanto si muove lo schermo è un'impostazione. Apri **Impostazioni → Questo sc
 
 ![Il menu della vasca aperto sopra la dashboard, con Registra parametri, Diario, Reef Buddy e le altre schermate della vasca](img/max-menu.webp "Il menu della vasca, aperto dal nome della vasca nella barra in alto.")
 
-Tocca il nome della vasca per aprire il menu della vasca sullo schermo. Ha quattro gruppi: **Cura**, **Registri**, **Report** e **Impostazioni vasca**.
+Tocca il nome della vasca per aprire il menu della vasca sullo schermo. Ha quattro gruppi: **Cura**, **Registri**, **Report** e **Impostazioni vasca**. Con una telecamera, **Impostazioni vasca** ha anche **Avvisi delle telecamere**.
 
 | Voce | Apre |
 |---|---|

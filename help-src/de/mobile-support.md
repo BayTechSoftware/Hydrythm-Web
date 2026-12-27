@@ -3,7 +3,7 @@ title: Ein Problem melden
 description: Einen Fehler melden oder Feedback aus Cora Mobile heraus schicken, sehen, was mitgeschickt wird, Absturzberichte einschalten oder dem Support schreiben.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 40
+order: 46
 group: Settings and account
 ---
 

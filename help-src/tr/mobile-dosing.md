@@ -3,7 +3,7 @@ title: Dozaj ürünleri ve dozaj hesaplayıcı
 description: Alkalinite, kalsiyum ve magnezyum ürünlerinizin yoğunluğunu kontrol edin, kendi ürünlerinizi ekleyin ve ne kadar ekleyeceğinizi dozaj hesaplayıcısıyla bulun.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Burada hacim önemlidir. Hacim %20 yanlışsa dozlar da %20 yanlış olur.
 
 Cora hem dozlarınızı hem ölçümlerinizi görebildiğinde akvaryumunuzun ne kadar tükettiğini hesaplayabilir ve bu değiştiğinde size söyler.
 
-Dozaj pompanız da sayabilir. Bir ReefDose sayfasında **Tüketim için dozaj pompasını kullan**'ı açın ve her kafa için **Şu olarak sayılır**'ı ayarlayın: **Ürün seçin…**'e dokunun ve o kafanın içerdiği ürünü seçin. Reef Buddy bunun üzerine dozaj zamanlamanıza dayalı tahmin yerine dozaj pompasının dozlamak üzere programlandığı günlük hacmi kullanır; ICP dozaj önerisi ve Assistant da öyle. Durdurulmuş bir kafa dışarıda bırakılır; gece yarısına kadar duraklatılmış bir kafa yine sayılır. [Dozaj hesaplayıcı](/help/mobile-dosing#the-dose-calculator) da ölçümü dozlayan bir kafanın ürünüyle açılır, anahtar kapalı olsa bile.
+Dozaj pompanız da sayabilir. Bir ReefDose veya Versa sayfasında **Tüketim için dozaj pompasını kullan**'ı açın ve her kafa için **Şu olarak sayılır**'ı ayarlayın: **Ürün seçin…**'e dokunun ve o kafanın içerdiği ürünü seçin. Reef Buddy bunun üzerine dozaj zamanlamanıza dayalı tahmin yerine dozaj pompasının dozlamak üzere programlandığı günlük hacmi kullanır; ICP dozaj önerisi ve Assistant da öyle. Durdurulmuş bir kafa dışarıda bırakılır; gece yarısına kadar duraklatılmış bir kafa yine sayılır. [Dozaj hesaplayıcı](/help/mobile-dosing#the-dose-calculator) da ölçümü dozlayan bir kafanın ürünüyle açılır, anahtar kapalı olsa bile.
 
+Aynı anahtar Neptune DŌS, Jebao veya Jecod dozaj pompası ve EcoTech Versa sayfalarında da var.
 
 Tüketim değiştiğinde bir sonuca varmadan önce daha yakından bakın. Alkalinite tüketiminin artması çoğu zaman büyüme demektir, ama iki yöndeki ani bir değişim kaçırılan bir dozdan, test hatasından, çökelmeden, su değişiminden ya da ekipman değişikliğinden de kaynaklanabilir. O tarihin çevresinde başka neyin değiştiğine bakın.
 
@@ -77,4 +78,24 @@ Neptune DŌS ya da Red Sea ReefDose gibi bağlı bir dozaj pompanız varsa kafal
 Bir otomasyon da bir DŌS kafasından dozaj yapabilir. Bu, kafanın ayarlarında kafa için kendi günlük sınırınızı belirlemediğiniz sürece kafa başına günde 10 mL ile sınırlıdır. [Otomasyonlar ve sahneler](/help/mobile-automation#actions) sayfasına bakın.
 
 Bir ReefDose kafasının başlangıçta günde 300 mL olan kendi **En yüksek günlük doz** değeri vardır. Otomasyonların, Asistan'ın ve sesin en çok ne kadar dozlayabileceğini sınırlar ve kafanın ayarlarından değiştirirsiniz. Bkz. [ReefDose](/help/mobile-device-control#reefdose).
+
+## Ürünlerinizi birlikte kontrol etme {#check-products}
+
+Cora, bir akvaryum için ayarladığınız ürünleri üreticilerin talimatlarıyla ve güvenlik uyarılarıyla karşılaştırabilir.
+
+Akvaryumun [profilini](/help/mobile-tank-profile) açın, **Dozaj** bölümüne gidin ve **Dozaj ürünlerimi kontrol et** seçeneğine dokunun. Dozaj cihazı kafalarınıza **Şu olarak sayılır** ile atadığınız ürünler de dahildir. Dozaj cihazlarınızdaki programlar kontrol edilmez.
+
+Üstteki satır ürünlerinizi sayar, örneğin **Tanınan ürün: 3/4. İçeriği tam olarak bilinen: 2. Yeterli bilgi olmayan: 2.** Tanınan, Cora'nın ürünü adından bildiği anlamına gelir. İçeriği tam olarak bilinen, üreticinin içindeki her şeyi belirttiği anlamına gelir. Yeterli bilgi olmayan, geri kalanları sayar; Cora onların bütün eşleşmelerini kontrol edemez. Bu satır, ürünlerinizin birlikte güvenli olduğunu söylemez.
+
+- **Tehlike** en başta gelir: insanlar ya da canlılar için bir risk.
+- **Birlikte kullanmayın** ve **Ayrı tutun**, ürünleri ve talimatların ne dediğini gösterir.
+- **Aynı iş**, aynı şeyi yükselten ya da düşüren ürünleri listeler. Onları birlikte sayın.
+- **Suyunuzu test edin**, üreticilerin hangi testleri istediğini gösterir.
+- **Cora kontrol edemiyor**, Cora'nın tanımadığı ya da talimatı bulunmayan ürünleri listeler.
+
+:::warning Uyarı olmaması onay değildir
+Cora bildikleri konusunda uyarır. Uyarı olmaması iki ürünün birlikte güvenli olduğu anlamına gelmez. Her etiketi okuyun.
+:::
+
+Kontrol hiçbir zaman doz önermez, miktarları ya da saatleri kontrol etmez ve programınızı değiştirmez.
 

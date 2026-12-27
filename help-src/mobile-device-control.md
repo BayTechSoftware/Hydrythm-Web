@@ -2,7 +2,7 @@
 title: Controlling your equipment
 description: Open a device's page to see its live state and switch outlets, pumps, dosing heads and testers, brand by brand.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ When you're away from the unit's network, Cora Mobile sends Red Sea commands thr
 
 ![A ReefDose 4 page in Cora Mobile](img/mobile-reefdose.webp "Status, heads and today's total, Use doser for consumption, then each dosing head.")
 
-For each head you can set **Dose per day** and **Remaining in bottle**, run **Dose now**, and **Activate schedule**. Refill alerts are set per head with **Alerts** in the three-dot menu, as described in [Doser alerts](#doser-alerts).
+For each head you can set **Dose per day** and **Remaining in bottle**, run **Dose now**, and **Activate schedule**. Refill alerts are set per head with **Alerts** in the three-dot menu, as described in [Doser alerts](#doser-alerts). When a head has a **Counts as** product, **Open product card** on the head leads to that product's page.
 
-Each head has a **Maximum daily dose**, 300 mL a day to start with. It limits what automations, the Assistant, voice and the daily dose you set may dose in a day. Tap the **Maximum daily dose** tile, enter mL per day (more than 0, up to 10,000) and save, or tap **Use the default**. Past the limit Cora says *40 mL is above this head's maximum daily dose of 30 mL. Raise the maximum daily dose in this head's settings first.* A Neptune DŌS keeps its own **Daily limit for automations and the Assistant**, 10 mL to start with.
+Each head has a **Maximum daily dose**, 300 mL a day to start with. It limits what automations, the Assistant, voice and the daily dose you set may dose in a day. Tap the **Maximum daily dose** tile, enter mL per day (more than 0, up to 10,000) and save, or tap **Use the default**. Past the limit Cora says *40 mL is above this head's maximum daily dose of 30 mL. Raise the maximum daily dose in this head's settings first.* Other dosers share this setting. A Versa starts at 500 mL. A Neptune DŌS keeps its own **Daily limit for automations and the Assistant**, 10 mL to start with.
 
 The **Dosing** section shows **Upcoming doses**, what each head has dosed today (**Dosed today so far**), and **Dosed per head** for the **Last 7 days** or its **Lifetime**. Cora reads this while a Cora Max or your phone is on your home network.
 
@@ -186,7 +186,7 @@ Defaults and other consumables are in [Consumables](/help/mobile-consumables).
 
 ## Jecod / Jebao pumps {#jecod}
 
-The pump page shows the current wave pattern (mode) and intensity, and you can change both. Every wavemaker page in Cora Mobile (Jecod) has the same layout: the status in the title row, next to the pump's name, then the top card with the power switch and **Feeding**, then a switch with **Manual** and **Schedule** and a card for each. The switch marks the one that is running with *· running*, and the page opens on it.
+The pump page shows the current wave pattern (mode) and intensity, and you can change both. Every wavemaker page in Cora Mobile (Jecod and Hydor) has the same layout: the status in the title row, next to the pump's name, then the top card with the power switch and **Feeding**, then a switch with **Manual** and **Schedule** and a card for each. The switch marks the one that is running with *· running*, and the page opens on it.
 
 Every change to the schedule goes through the schedule editor, and nothing is sent until you tap **Apply** there. Building a schedule, and copying it from or to other pumps, saving or sharing it, is in [Scheduling equipment](/help/mobile-schedules).
 
@@ -212,6 +212,7 @@ A Bluetooth pump has to be in range of your phone to start a feed, and a network
 
 In the schedule editor, **Anti-sync from** loads the day of another Jecod pump on the same tank into this pump's editor with every running speed reversed: 30 % there becomes 70 % here. Stop and feed periods stay as they are. Pick the other pump in **Run opposite to which pump?** Nothing is sent to this pump until you tap **Apply**. If no other Jecod pump on the tank has a schedule, Cora says *No other Jecod pump on this tank has a schedule to run opposite to.*
 
+A Jecod doser opens a page that shows each head's plan, read only, and a **Consumption** card: **Use doser for consumption** is one switch for the doser, and each head has its own **Counts as** product. Reef Buddy counts the daily volume of a head's schedule while its program is on and it doses every day. See [Consumption](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ If your unit tracks its container, Cora warns you when the supplement is running
 
 A rule or scene can ask for a fresh reading with the step **Read the AquaWiz now**. It reads at most once every 15 minutes per AquaWiz, and a rule that runs sooner skips the read.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor and cameras {#ecotech-inkbird-cameras}
+
+These have their own pages:
+
+- EcoTech Radion lights and Versa dosers: [EcoTech lights and dosers](/help/mobile-ecotech)
+- GNC lights (BluRay X): [GNC lights](/help/mobile-gnc)
+- ATI Straton X lights: [ATI Straton X lights](/help/mobile-straton)
+- Hydor Koralia Wi-Fi wavemakers: [Hydor Koralia Wi-Fi pumps](/help/mobile-hydor)
+- Inkbird room air monitors only report readings, so there's nothing to control: [Connecting your equipment](/help/mobile-connections#inkbird-room-air-monitor)
+- Cameras and Skimmer Watch: [Cameras and Skimmer Watch](/help/mobile-cameras)
 
 
 ## What happens after you change something {#what-happens-after-you-change-something}

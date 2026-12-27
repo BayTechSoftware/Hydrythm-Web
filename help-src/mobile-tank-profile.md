@@ -55,7 +55,7 @@ In the profile, the sections are listed like this. Tap one to open it. The info 
 | **Parameter Sources** | Which source each parameter is read from |
 | **Pest & Treatment** | Pests you've dealt with, their status and what you tried |
 
- Sand depth isn't asked for a bare bottom tank. **How coarse is the sand?** is a separate, optional answer: **All fine**, **Fine with coarser pieces** or **Coarse only**. A few animals need fine sand or a mixture. It isn't asked for a bare bottom or crushed coral.
+ n **Water Management** you can also enter the **Sand depth** and answer **Does the tank have a lid or cover net?** and **Are the pump and overflow intakes covered?** The Library uses these when it [checks an animal](/help/mobile-library#for-my-tank) that needs sand, a lid or covered intakes. Sand depth isn't asked for a bare bottom tank. **How coarse is the sand?** is a separate, optional answer: **All fine**, **Fine with coarser pieces** or **Coarse only**. A few animals need fine sand or a mixture. It isn't asked for a bare bottom or crushed coral.
 
 When you add a heater, pump, light or skimmer under **Temperature Control**, **Flow & Filtration** or **Lighting**, Cora suggests brands and models as you type. If yours isn't on the list, type it in anyway. Cora keeps whatever you enter.
 

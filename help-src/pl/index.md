@@ -11,7 +11,7 @@ Wszystko, czego potrzebujesz, żeby prowadzić rafę z Corą. Wybierz zadanie al
 :::tiles
 - [Zaczynasz z Cora Mobile](/help/mobile-setup): Załóż konto, dodaj pierwsze akwarium i zobacz odczyty na ekranie.
 - [Zaczynasz z Cora Max](/help/max-setup): Sparuj go z telefonem i przenieś akwaria na ekran na ścianie.
-- [Podłącz sprzęt](/help/mobile-connections): Neptune Apex, Red Sea, Jecod i AquaWiz.
+- [Podłącz sprzęt](/help/mobile-connections): Neptune Apex, Red Sea, Jecod, EcoTech, GNC, ATI, Inkbird, Hydor, Meross i AquaWiz.
 - [Ustaw alerty](/help/mobile-alerts): Wybierz zakres dla każdego parametru i to, co trafia na telefon.
 - [Ułóż panel](/help/mobile-dashboard-editing): Dodawaj i układaj widżety w telefonie albo na Cora Max.
 - [Porozmawiaj z Corą](/help/mobile-assistant): Pytaj o akwarium, pisząc, albo powiedz „Hey Cora” do Cora Max.
@@ -47,6 +47,13 @@ Nawet jeśli kupujesz Cora Max, najpierw [skonfiguruj akwaria i urządzenia w Co
 - [Red Sea ReefBeat](/help/equipment-by-brand#red-sea)
 - [Jecod i Jebao](/help/equipment-by-brand#jecod)
 - [AquaWiz KH Controller](/help/equipment-by-brand#aquawiz)
+- [EcoTech](/help/equipment-by-brand#ecotech)
+- [GNC](/help/equipment-by-brand#gnc)
+- [ATI Straton X](/help/equipment-by-brand#ati)
+- [Inkbird](/help/equipment-by-brand#inkbird)
+- [Hydor Koralia](/help/equipment-by-brand#hydor)
+- [Meross](/help/equipment-by-brand#meross)
+- [Kamery](/help/equipment-by-brand#cameras)
 
 ## Cora Mobile i Cora Max
 
@@ -64,7 +71,7 @@ Każdy odczyt pokazuje swoje źródło i wiek. Jeśli dwa źródła się nie zga
 |---|---|
 | Pierwsze kroki | [Konfiguracja Cora Mobile](/help/mobile-setup) · [Jak poruszać się po Cora Mobile](/help/mobile-tour) · [Profil akwarium](/help/mobile-tank-profile) · [Zarządzanie akwariami](/help/mobile-tanks) · [Logowanie i odzyskiwanie konta](/help/mobile-account) |
 | Twój panel | [Jak czytać panel](/help/mobile-dashboard) · [Szczegóły parametru](/help/mobile-metric-detail) · [Edytowanie panelu](/help/mobile-dashboard-editing) · [Rodzaje widżetów](/help/mobile-widgets) · [Udostępnianie akwarium](/help/mobile-sharing) |
-| Sprzęt | [Dodawanie, edytowanie i usuwanie urządzeń](/help/mobile-devices) · [Podłączanie sprzętu](/help/mobile-connections) · [Sterowanie sprzętem](/help/mobile-device-control) · [Harmonogramy sprzętu](/help/mobile-schedules) · [Mapowanie parametrów i sondy](/help/mobile-probes) · [Materiały eksploatacyjne i alerty uzupełnienia](/help/mobile-consumables) |
+| Sprzęt | [Dodawanie, edytowanie i usuwanie urządzeń](/help/mobile-devices) · [Podłączanie sprzętu](/help/mobile-connections) · [Sterowanie sprzętem](/help/mobile-device-control) · [Harmonogramy sprzętu](/help/mobile-schedules) · [Mapowanie parametrów i sondy](/help/mobile-probes) · [Materiały eksploatacyjne i alerty uzupełnienia](/help/mobile-consumables) · [Kamery i Monitor odpieniacza](/help/mobile-cameras) · [Lampy i dozowniki EcoTech](/help/mobile-ecotech) · [Lampy GNC](/help/mobile-gnc) · [Lampy ATI Straton X](/help/mobile-straton) · [Pompy Hydor Koralia Wi-Fi](/help/mobile-hydor) · [Listwy zasilające Meross](/help/mobile-meross) · [Grupy lamp, mapa światła i rozmieszczenie](/help/mobile-lights) |
 | Alerty i automatyzacja | [Alerty i progi](/help/mobile-alerts) · [Powiadomienia](/help/mobile-notifications) · [Automatyzacje i sceny](/help/mobile-automation) · [Wyjazd](/help/mobile-vacation) |
 | Zapisy | [Dziennik](/help/mobile-journal) · [Dozowanie](/help/mobile-dosing) · [Konserwacja](/help/mobile-maintenance) · [Obsada](/help/mobile-livestock) · [Dziennik aktywności i oś czasu](/help/mobile-activity) |
 | Inteligencja | [Reef Buddy](/help/mobile-reef-buddy) · [Pytania do Cory](/help/mobile-assistant) · [ICP i raporty zdrowia](/help/mobile-icp-health) · [Ścieżki z przewodnikiem](/help/mobile-journeys) |
@@ -79,7 +86,7 @@ Każdy odczyt pokazuje swoje źródło i wiek. Jeśli dwa źródła się nie zga
 | Sprzęt | [Gniazda i sterowanie](/help/max-controls) · [Sterowanie sprzętem z Cora Max](/help/max-device-control) · [Urządzenia i ich stan](/help/max-devices) |
 | Alerty i automatyzacja | [Alerty na Cora Max](/help/max-alerts) · [Sceny na Cora Max](/help/max-automation) · [Automatyzacje na Cora Max](/help/max-rules) |
 | Zapisy | [Dziennik, obsada i konserwacja](/help/max-records) · [Dziennik aktywności na Cora Max](/help/max-activity) |
-| Inteligencja | [Reef Buddy i raporty](/help/max-intelligence) · [Rozmowa z Corą](/help/max-voice) |
+| Inteligencja | [Reef Buddy i raporty](/help/max-intelligence) · [Rozmowa z Corą](/help/max-voice) · [Cora Knowledge na Cora Max](/help/max-knowledge) |
 | Ustawienia i konto | [Ustawienia Cora Max](/help/max-settings) · [Aktualizacje i odzyskiwanie](/help/max-updates) |
 
 ## Pomoc

@@ -3,7 +3,7 @@ title: Plans and subscriptions
 description: What the Free, trial, Essential, Advanced and Expert plans include, how to subscribe or upgrade, where to see your usage, and how to cancel on iPhone or Android.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ There are three plans, **Essential**, **Advanced** and **Expert**, each monthly 
 
 Voice sessions have their own count, and every spoken reply also uses up your message allowance. Every paid plan includes Reef Buddy, ICP upload and analysis for the labs Cora reads, comparison with your own history, and **Design with AI** for dashboards (up to 5 successful designs a day for each tank; the day resets at midnight UTC).
 
+Skimmer Watch for a camera on your sump needs a paid plan or the free trial. More in [Cameras](/help/mobile-cameras).
 
 :::note The Expert plan isn't the Cora Max screen
 The **Expert plan** is a subscription. **Cora Max** is the screen that sits by your tank. You don't need one to have the other.

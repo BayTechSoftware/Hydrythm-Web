@@ -3,7 +3,7 @@ title: Sorun bildirme
 description: Cora Mobile içinden hata bildirin ya da geri bildirim gönderin, rapora nelerin eklendiğini görün, çökme raporlarını açın ya da desteğe e-posta yazın.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 40
+order: 46
 group: Settings and account
 ---
 

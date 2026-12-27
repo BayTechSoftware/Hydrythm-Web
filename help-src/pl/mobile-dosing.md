@@ -3,7 +3,7 @@ title: Produkty dozujące i kalkulator dawek
 description: Sprawdź stężenie swoich produktów do alkaliczności, wapnia i magnezu, dodaj własne i użyj kalkulatora dawek, żeby policzyć, ile dodać.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Objętość ma tu znaczenie. Jeśli różni się o 20%, dawki też będą o 20% 
 
 Gdy Cora widzi i dawki, i odczyty, potrafi policzyć, co zużywa Twoje akwarium, i dać znać, gdy to się zmienia.
 
-Twój dozownik też może liczyć. Na stronie ReefDose włącz **Użyj dozownika do śledzenia zużycia** i ustaw **Liczy się jako** dla każdej głowicy: dotknij **Wybierz produkt…** i wybierz produkt, który zawiera ta głowica. Reef Buddy używa wtedy dziennej objętości, jaką dozownik ma zaprogramowaną do podania, zamiast szacunku z Twojego harmonogramu dozowania, tak samo jak porada dozowania ICP i Assistant. Zatrzymana głowica jest pomijana; głowica wstrzymana do północy nadal się liczy. [Kalkulator dawek](/help/mobile-dosing#the-dose-calculator) otwiera się też na produkcie głowicy, która dozuje dany parametr, nawet przy wyłączonym przełączniku.
+Twój dozownik też może liczyć. Na stronie ReefDose lub Versy włącz **Użyj dozownika do śledzenia zużycia** i ustaw **Liczy się jako** dla każdej głowicy: dotknij **Wybierz produkt…** i wybierz produkt, który zawiera ta głowica. Reef Buddy używa wtedy dziennej objętości, jaką dozownik ma zaprogramowaną do podania, zamiast szacunku z Twojego harmonogramu dozowania, tak samo jak porada dozowania ICP i Assistant. Zatrzymana głowica jest pomijana; głowica wstrzymana do północy nadal się liczy. [Kalkulator dawek](/help/mobile-dosing#the-dose-calculator) otwiera się też na produkcie głowicy, która dozuje dany parametr, nawet przy wyłączonym przełączniku.
 
+Ten sam przełącznik jest na stronie Neptune DŌS, dozownika Jebao lub Jecod i EcoTech Versa.
 
 Gdy zmienia się zapotrzebowanie, przyjrzyj się temu, zanim wyciągniesz wniosek. Rosnące zapotrzebowanie na alkaliczność często oznacza wzrost, ale nagła zmiana w którąkolwiek stronę może też wynikać z pominiętej dawki, błędu testu, wytrącania, podmiany wody albo zmiany sprzętu. Sprawdź, co jeszcze zmieniło się w okolicach tej daty.
 
@@ -77,4 +78,24 @@ Jeśli masz podłączony dozownik, na przykład Neptune DŌS albo Red Sea ReefDo
 Automatyzacja też może dozować z głowicy DŌS, z limitem 10 mL na głowicę dziennie, chyba że ustawisz dla niej własny limit dzienny w jej ustawieniach. Zobacz [Automatyzacje i sceny](/help/mobile-automation#actions).
 
 Głowica ReefDose ma własną **Maksymalną dawkę dzienną**, na początku 300 mL na dobę. Ogranicza ona, ile mogą dozować automatyzacje, Asystent i głos, a zmieniasz ją w ustawieniach głowicy. Zobacz [ReefDose](/help/mobile-device-control#reefdose).
+
+## Sprawdź swoje produkty razem {#check-products}
+
+Cora może porównać produkty ustawione dla akwarium z instrukcjami producentów i z ostrzeżeniami dotyczącymi bezpieczeństwa.
+
+Otwórz [profil](/help/mobile-tank-profile) akwarium, przejdź do **Dozowanie** i dotknij **Sprawdź moje produkty do dozowania**. Obejmuje to też produkty przypisane głowicom dozowników za pomocą **Liczy się jako**. Harmonogramy w Twoich dozownikach nie są sprawdzane.
+
+Linijka na górze liczy Twoje produkty, na przykład **Rozpoznane produkty: 3 z 4. Skład w pełni znany: 2. Za mało informacji: 2.** Rozpoznany znaczy, że Cora zna produkt po nazwie. Skład w pełni znany znaczy, że producent podaje wszystko, co w nim jest. Za mało informacji liczy pozostałe: Cora nie może sprawdzić wszystkich ich par. Ta linijka nie mówi, że Twoje produkty są razem bezpieczne.
+
+- **Niebezpieczeństwo** jest na początku: zagrożenie dla ludzi lub zwierząt.
+- **Nie stosować razem** i **Trzymać osobno** podają produkty i to, co mówią instrukcje.
+- **To samo działanie** pokazuje produkty, które podnoszą lub obniżają to samo. Licz je razem.
+- **Zbadaj wodę** pokazuje, jakich testów wymagają producenci.
+- **Cora nie może sprawdzić** pokazuje produkty, których Cora nie zna albo do których nie ma instrukcji.
+
+:::warning Brak ostrzeżenia to nie zgoda
+Cora ostrzega o tym, co wie. Brak ostrzeżenia nie znaczy, że dwa produkty są razem bezpieczne. Przeczytaj każdą etykietę.
+:::
+
+Sprawdzenie nigdy nie proponuje dawki, nie sprawdza ilości ani godzin i nie zmienia Twojego harmonogramu.
 

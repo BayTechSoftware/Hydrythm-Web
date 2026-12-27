@@ -2,8 +2,8 @@
 title: Journal, population et entretien
 description: Notez un test, ajoutez une entrée de journal, enregistrez un repas et cochez l’entretien sur Cora Max, et ce que vous faites encore sur votre téléphone.
 section: Cora Max
-reviewed: 2026-12-22
-order: 11
+reviewed: 2026-12-27
+order: 13
 group: Records
 twin: mobile-journal
 ---
@@ -56,6 +56,8 @@ Vous ajoutez et modifiez les tâches sur votre téléphone. Plus de détails dan
 ## Population
 
 C’est l’inventaire complet, avec ce qui est **Dans l’aquarium** et ce qui **N’est plus dans l’aquarium**. Ici, il est en lecture seule. Vous ajoutez et modifiez la population dans Cora Mobile, et ce que vous y ajoutez apparaît aussitôt sur cet écran. Plus de détails dans [Population](/help/mobile-livestock).
+
+Touchez un animal pour ouvrir sa page : vos photos, votre note et **Votre historique**, le plus récent d’abord. **Fiche de la bibliothèque**, en haut, ouvre sa fiche. La page est en lecture seule ; vous ajoutez photos et notes sur le téléphone.
 
 :::note Un seul ensemble de suivis
 Chaque aquarium a un seul journal, un seul inventaire de population et une seule liste d’entretien. Cora Max et votre téléphone affichent les mêmes suivis.

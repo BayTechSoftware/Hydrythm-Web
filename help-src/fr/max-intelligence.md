@@ -3,7 +3,7 @@ title: Reef Buddy et rapports
 description: Le briefing Reef Buddy du matin sur Cora Max, votre avis sur les analyses, l’entretien des sondes, les résultats ICP et les rapports de santé.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Pour l’alcalinité, le calcium et le magnésium, le bouton **Calculateur de do
 
 Un parcours actif apparaît sous forme de fin bandeau en haut du tableau de bord de l’aquarium. Touchez-le pour voir les étapes et votre progression.
 
-Sur un nouvel aquarium en cyclage, vous pouvez noter des mesures ici. **Enregistrer un test** sur l’écran de cyclage enregistre l’ammoniac, le nitrite et le nitrate sans sortir votre téléphone.
+Sur un nouvel aquarium en cyclage, vous pouvez noter des mesures ici. **Enregistrer un test** sur l’écran de cyclage enregistre l’ammoniac, le nitrite et le nitrate sans sortir votre téléphone. L’écran donne la même réponse que votre téléphone : l’aquarium est-il prêt pour ses premiers animaux ? C’est sur le téléphone que vous répondez à la question pierre sèche ou pierre vivante, et que vous marquez l’aquarium comme cyclé.
 
 Un parcours **problème** est en lecture seule au mur. Le démarrer, terminer une étape, noter un résultat, et le résoudre ou l’écarter se font tous sur votre téléphone. Plus de détails dans [Parcours guidés](/help/mobile-journeys).

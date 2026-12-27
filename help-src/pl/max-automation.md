@@ -3,7 +3,7 @@ title: Sceny na Cora Max
 description: Twórz, uruchamiaj, edytuj i usuwaj sceny na Cora Max, z Ustawienia, Sceny albo z kafelka sceny na panelu, ze wszystkimi rodzajami kroków, jakie scena może mieć.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Dotknij sceny, żeby ją edytować, albo dotknij **Nowa scena**, żeby utworzyć
    - **Uruchom scenę**: uruchom z wnętrza tej sceny inną scenę.
    - **Włącz lub wyłącz automatyzację lub scenę**: włącz albo wyłącz inną automatyzację lub scenę.
    - **Utwórz zadanie konserwacyjne**: dodaj pracę do listy konserwacji akwarium. Podaj **Nazwę zadania** albo ustaw istniejące zadanie jako do wykonania.
+   - **Steruj gniazdem Meross**: wybierz **Gniazdo** i ustaw je na **Wł.** albo **Wył.**. Nie ma trybu automatycznego.
+   - **Steruj pompą cyrkulacyjną Hydor**: ustaw tryb i przepływ, wyłącz, uruchom zapisany program albo wstrzymaj na czas karmienia.
+   - **Steruj urządzeniem EcoTech**: intensywność lub scena Radion, **Radion: światło księżyca wł. lub wył.**, dawka Versa, **Versa: pojemnik uzupełniony** (ustawia pozostałą ilość na pełny pojemnik i niczego nie dozuje, więc użyj tego w dniu uzupełnienia), **Versa: ustaw rozmiar pojemnika** albo powrót do harmonogramu.
+   - **Steruj lampą GNC**: **GNC: uruchom burzę** (od 1 do 60 minut) lub **GNC: zatrzymaj burzę**.
+   - **Steruj lampą ATI Straton X**: wybierz lampę, a potem **ATI: włącz Przyciemnienie, Zdjęcie lub Ryby** (od 1 do 60 minut), **ATI: wróć do harmonogramu**, **ATI: użyj harmonogramu** (wbudowany lub zapisany), **ATI: ustaw jasność** albo **ATI: ustaw jej zegar** (Cora Max ustawia lampie jej własny czas i strefę).
 3. W ten sam sposób dodaj kolejne kroki. Możesz zmieniać ich kolejność albo je usuwać. Krok, którego ten ekran nie potrafi edytować, ma oznaczenie **Nieedytowalne tutaj**. Edytuj go na telefonie.
 4. Wybierz, jak długo scena działa. **Czasowe** działa przez liczbę minut ustawioną w **Czas trwania (minuty)**, od 1 do 1440. **Stałe** działa, dopóki jej nie zatrzymasz. Gdy scena czasowa się kończy, Cora przełącza jej gniazda z powrotem do stanu sprzed sceny. *Na koniec przywracane są tylko kroki gniazd.*
 5. Zostaw **Pytaj przed uruchomieniem** włączone, chyba że masz pewność, że scena nigdy nie dotyka niczego, co wymaga drugiego spojrzenia.
@@ -71,7 +76,7 @@ Każda głowica dozująca ma też własny dzienny limit dla scen, automatyzacji 
 4. Utwórz drugą scenę, która włącza wszystko z powrotem, i wybierz dla niej **Stop karmienia**.
 5. Przesuń palcem w górę na panelu i dotknij sceny startowej. Po karmieniu dotknij sceny kończącej.
 
-Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. Karmienie Jecod kończy się samo po ustawionym czasie.
+Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. To samo potrafi dla EcoTech i Hydor. Karmienie Jecod kończy się samo po ustawionym czasie.
 
 :::warning Włącz z powrotem pompę powrotną i grzałkę
 Jeśli **Start karmienia** wyłącza pompę powrotną lub grzałkę, **Stop karmienia** musi włączyć je z powrotem. Gniazdo Apex ustaw z powrotem na **Auto**. Scenę **Start karmienia** zostaw jako **Czasowe**: gdy czas minie, Cora sama przywraca gniazda. Pozostały sprzęt zostaje tak, jak zostawiła go scena, więc **Stop karmienia** i tak musi go ponownie uruchomić.

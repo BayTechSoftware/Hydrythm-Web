@@ -3,7 +3,7 @@ title: Socios conectados
 description: Permite que una empresa de mantenimiento vea un acuario con un código de un solo uso, elige qué ve y si registra servicios en tu diario, y desconéctala cuando quieras.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

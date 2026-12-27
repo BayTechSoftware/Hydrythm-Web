@@ -3,7 +3,7 @@ title: Pytania do Cory
 description: Korzystaj z Cora Assistant, pisząc albo mówiąc, i sprawdź, co widzi, co może dla Ciebie zrobić, jak działa przełącznik udostępniania danych i pamięć.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ Sterowanie sprzętem działa poza domem tylko wtedy, gdy Cora Max przy akwarium 
 
 Gdy Cora wyłącza coś na określony czas, włącza się to samo po podanej liczbie minut, od 1 do 120. Dolewka czasowa trwa od 1 do 60 sekund, a Cora Max zatrzymuje pompę, gdy czas minie. Cora odczytuje AquaWiz najwyżej raz na 15 minut. Dawka, o którą prosisz, wlicza się do dziennego limitu tej głowicy.
 
+:::note Sprzęt
+Cora może włączyć lub wyłączyć światło księżycowe Radion, powiedzieć Versa, że jej pojemnik napełniono, albo ustawić rozmiar pojemnika, oraz ustawić zegar ATI Straton X na czas Cora Max. Może zrestartować Bluetooth Cora Max, gdy sieć EcoTech zamilknie. Wyjaśnia wtedy, że to przerywa każde połączenie Bluetooth tego Cora Max, i czeka na Twoje tak.
+
+Cora może też sterować lampami EcoTech Radion, dozownikami Versa i pompami Hydor Koralia Wi-Fi (tryb, przepływ, wyłączenie, zapisany program i przerwa na karmienie). Na lampie GNC może uruchomić burzę na 1 do 60 minut albo ją zatrzymać (*„Uruchom burzę na lampie rafowej na 10 minut”*); kolory i programy zostają w aplikacji. Na lampie ATI Straton X może odczytać lampę i, po Twoim potwierdzeniu, uruchomić lub zatrzymać tryb, przełączyć na wbudowany harmonogram albo ustawić jasność.
+:::
 
 :::warning Cora doradza. Ty decydujesz
 Wszystko ważne sprawdzaj własnymi testami. Do dużych zmian podchodź tak jak do rady od kogokolwiek innego i zweryfikuj je, zanim zaczniesz działać. To samo mówi linijka pod polem wiadomości.
 :::
+
+## Pytania o rafę i Cora Knowledge {#knowledge-answers}
+
+Gdy zadajesz pytanie o rafę, Cora Assistant zagląda do Cora Knowledge, zanim odpowie: poradniki, sprzęt, parametry wody, problemy, słowniczek rafowy i karty zwierząt. Jeśli Cora Knowledge nie ma strony na ten temat, Cora to mówi. Te same strony są w [zakładce Knowledge](/help/mobile-library).
 
 ## Odpowiedzi z Pomocy {#help-answers}
 

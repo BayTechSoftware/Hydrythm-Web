@@ -3,7 +3,7 @@ title: Rozmowa z Corą
 description: Korzystaj z głosu i „Hey Cora” na Cora Max, sprawdź, co można zrobić głosem, jak działa udostępnianie danych AI i limit miesięczny oraz co robić, gdy Cora nie odpowiada.
 section: Cora Max
 reviewed: 2026-12-22
-order: 14
+order: 16
 group: Intelligence
 twin: mobile-assistant
 ---
@@ -69,10 +69,16 @@ Przy pytaniach uzupełniających nie musisz się powtarzać. Po pytaniu o akwari
 - Wyłączyć gniazdo Apex, pompę Jecod albo pompę Red Sea na określony czas: *„Wyłącz pompę powrotną na 20 minut.”* Włącza się sama po 1 do 120 minutach.
 - Dolać wodę z ReefATO+ na 1 do 60 sekund: *„Dolej wodę na 20 sekund.”* Cora Max zatrzymuje pompę, gdy czas minie.
 - Uruchomić automatyzację lub scenę po nazwie, tak jak Cora Assistant w telefonie: *"Uruchom scenę podmiana wody."*
+- Ustawiać tryb i przepływ pompy Hydor, wyłączać ją, uruchamiać jej zapisany program albo wstrzymywać ją na czas karmienia.
+- Uruchomić lub zatrzymać burzę na lampie GNC: *„Uruchom burzę na lampie rafowej na 10 minut.”* *„Zatrzymaj burzę.”* Wymaga to Cora Max 0.28.192 lub nowszego.
+- Steruj lampą ATI Straton X: odczytaj ją i, po Twoim potwierdzeniu, uruchom lub zatrzymaj **Przyciemnienie**, **Zdjęcie** lub **Ryby**, przełącz na wbudowany harmonogram albo ustaw jasność.
+- Ustawić zegar ATI Straton X na czas tego Cora Max.
 
 ## Czego Cora nie może zrobić głosem na Cora Max
 
-- Dozować z głowicy Neptune DŌS. Użyj strony urządzenia na Cora Max.
+- Dozować z głowicy Neptune DŌS ani dozować z EcoTech Versa. Użyj strony urządzenia na Cora Max.
+- Sterować EcoTech Radion. Użyj strony urządzenia. Kolory i programy lampy GNC też wymagają jej strony.
+- Zmieniać harmonogramu pompy Hydor. Użyj strony pompy.
 - Włączyć lub wyłączyć automatyzację albo scenę, odczytać teraz AquaWiz albo powiedzieć, że pojemnik DŌS napełniono. Poproś o to Cora Assistant w telefonie.
 - Zmienić własnych ustawień Cora Max, dodać urządzeń ani edytować panelu.
 

@@ -80,7 +80,7 @@ L’ampleur des mouvements de l’écran est un réglage. Ouvrez **Paramètres �
 
 ![Le menu de l’aquarium ouvert par-dessus le tableau de bord, avec Enregistrer les paramètres, Journal, Reef Buddy et les autres écrans de l’aquarium](img/max-menu.webp "Le menu de l’aquarium, ouvert depuis le nom de l’aquarium dans la barre du haut.")
 
-Touchez le nom de l’aquarium pour ouvrir le menu de l’aquarium affiché. Il a quatre groupes : **Entretien**, **Historique**, **Rapports** et **Paramètres de l’aquarium**.
+Touchez le nom de l’aquarium pour ouvrir le menu de l’aquarium affiché. Il a quatre groupes : **Entretien**, **Historique**, **Rapports** et **Paramètres de l’aquarium**. Avec une caméra, **Paramètres de l’aquarium** contient aussi **Alertes des caméras**.
 
 | Élément | Ouvre |
 |---|---|

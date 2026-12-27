@@ -24,16 +24,22 @@ You add and arrange widgets in [the dashboard editor](/help/mobile-dashboard-edi
 | **Combined** | Several readings in one tile |
 | **Dosing** | Your dosing heads in one tile |
 | **Outlet** | A three-way control: Auto, Off, On |
+| **Meross** | One Meross socket: On or Off and its next schedule |
 | **ReefBeat** | One Red Sea unit, with its own summary |
 | **Apex module** | One fitted Apex module, such as a Trident or DŌS |
 | **Jecod** | One Jecod pump, with its mode and intensity |
+| **Hydor** | One Hydor Koralia pump, with what Cora last set |
+| **Radion** | One EcoTech Radion light, a linked Radion mesh, a GNC light or an ATI Straton X light |
+| **Versa** | One EcoTech Versa doser, with its heads |
+| **Camera** | A live view from one of your cameras, up to three columns wide and two rows tall |
 
 The tiles listed after **Outlet** are **device** tiles. Each one belongs to a piece of equipment instead of a parameter, and shows whatever that unit reports. Cora Max also has a **Scene** tile, which you add on Cora Max. See [Editing the Cora Max dashboard](/help/max-dashboard-editing).
 
+You only see these tiles once you have the device. You add Radion, Versa, Hydor, GNC and ATI tiles from **Light**, **Wavemaker**, **Pump**, **Skimmer** or **Doser** in the dashboard editor. A Meross socket is added with **Outlet**.
 
 ## Sizing {#sizing}
 
-**Width** and **Height** can each be **1×** or **2×**, so a widget is one or two cells wide and one or two cells tall. **Combined** and **Dosing** tiles can be as wide as the dashboard. Graph and combined tiles are at least two cells wide.
+**Width** and **Height** can each be **1×** or **2×**, so a widget is one or two cells wide and one or two cells tall. **Combined** and **Dosing** tiles can be as wide as the dashboard. A camera can be up to **3×** wide. Graph and combined tiles are at least two cells wide.
 
 ## What a parameter widget shows {#what-a-parameter-widget-shows}
 
@@ -125,7 +131,8 @@ Which devices can have a tile depends on what you've connected. See [Connecting 
 
 ## Doser tiles {#doser-tiles}
 
-A tile for a doser (an Apex DŌS or a ReefDose) shows one row per head. A head name is never shrunk below a readable size. On a tall tile the row takes two lines, with the name on the first and what's left on the second, for example *40d* and *2.8 L*. On a short tile the detail line is dropped and the name stays readable.
+A tile for a doser (an Apex DŌS, an EcoTech Versa or a ReefDose) shows one row per head. A head name is never shrunk below a readable size. On a tall tile the row takes two lines, with the name on the first and what's left on the second, for example *40d* and *2.8 L*. On a short tile the detail line is dropped and the name stays readable.
 
 Set what comes first with **Show remaining as**: **Days** or **Milliliters (mL)**. A ReefDose head with no name of its own is shown as the device name followed by "head" and its number. A Jecod doser tile is read only and shows the daily plan, because Jecod doesn't report how much is left in the bottle.
 
+A Versa base with more than one head, such as a VX-4, can be one tile, like a ReefDose. In the editor, under **Doser**, pick the entry with the base's name and its number of heads, for example *Versa base (4 heads)*. The tile shows the base's name and one row per head: what's left, and what the head has dosed today against its target, for example *5 / 12 mL*. The target is the head's own schedule for the day. A badge next to the name counts the heads that need a look. Tap a head to open its page.

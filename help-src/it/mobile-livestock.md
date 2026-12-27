@@ -2,8 +2,8 @@
 title: Popolazione
 description: Aggiungi coralli, pesci e invertebrati della vasca, conserva foto e dati di acquisto, e registra perdite, frag, vendite e trasferimenti.
 section: Cora Mobile
-reviewed: 2026-12-22
-order: 30
+reviewed: 2026-12-27
+order: 31
 group: Records
 twin: max-records
 ---
@@ -31,6 +31,11 @@ Ogni riga mostra immagine, nome, quantità e da quanto tempo è in vasca. Tocca 
 Se l'elenco è molto lungo, Cora mostra prima le voci più recenti. Tocca **Mostra gli animali e i coralli più vecchi** per vederne altre.
 
 
+Una voce si può collegare a una scheda della Libreria Cora. Le voci collegate mostrano **Libreria**. Le altre mostrano **Collega alla Libreria**. Per i coralli, **Raggruppa per scheda** mette insieme le colonie della stessa scheda.
+
+In cima all'elenco, **Compatibilità della vasca** e **Piano di popolamento** controllano i tuoi animali tra loro e rispetto alla tua vasca. Di più in [Prima di comprare un animale](/help/mobile-stocking).
+
+
 ## Aggiungere qualcosa {#adding-something}
 
 Tocca **Aggiungi popolazione**. È obbligatorio solo **Nome \***.
@@ -43,6 +48,9 @@ Tocca **Aggiungi popolazione**. È obbligatorio solo **Nome \***.
 
 Poi salva. Se Cora dice che non è riuscita ad aggiungere o salvare la voce, controlla la connessione e riprova.
 
+Puoi anche toccare **Scegli dalla Libreria** per compilare una voce da una scheda della Libreria Cora. Per un corallo, puoi scegliere la forma di colore con cui è stato venduto.
+
+Se hai aggiunto delle posizioni in [Posizionamento dei coralli](/help/mobile-stocking#coral-placement), puoi sceglierne una per un corallo.
 
 ## La pagina della voce {#item}
 
@@ -50,7 +58,12 @@ In cima alla pagina ci sono stato, quantità e tempo in vasca. Sotto ci sono que
 
 - **Panoramica** mostra il prezzo pagato, i giorni in vasca, le note del diario, **Dettagli**, **Ultima nota del diario** e le tue **Note**.
 - **Foto** contiene le immagini della voce. Qui puoi aggiungerle o eliminarle.
-- **Cronologia** elenca cosa è successo, per esempio quando è stato aggiunto, foto, note del diario e cambi di stato. Usa le etichette per mostrare un solo tipo.
+- **Cronologia** elenca cosa è successo, per esempio quando è stato aggiunto, foto, note del diario e cambi di stato. Usa le etichette per mostrare un solo tipo. **Visto** mostra solo ciò che hai notato tu: i cambiamenti salvati da **Un animale ha un aspetto diverso** e le scoperte segnate con **L’ho visto**. Sotto un cambiamento, **Quella settimana:** può indicare un nuovo animale, un prodotto o una modifica annotati negli stessi giorni. Non è una causa.
+
+Un animale collegato a una scheda può mostrare **Cercalo nella tua vasca** in **Panoramica**: qualcosa da osservare. Tocca **L’ho visto** per tenerlo nella **Cronologia**, oppure **Aggiungi una foto**.
+
+
+C'è anche la scheda **Libreria**. Quando la voce è collegata, mostra la scheda e, dove Cora può controllarlo, **Per la mia vasca**. Quando non lo è, puoi collegarla da lì.
 
 
 I pulsanti in basso sono **Nota**, **Foto**, **Chiedi a Cora** e **Altro**. **Chiedi a Cora** apre Cora Assistant con una domanda su questo animale già scritta. Non viene inviato nulla finché non la invii tu. Per una voce passata vedi **Ripristina** e **Aggiungi di nuovo** invece di **Nota** e **Foto**. La matita in alto modifica la voce.
@@ -65,6 +78,9 @@ Tocca **Altro**, oppure tieni premuta la riga nell'elenco. Trovi **Modifica**, *
 - **Elimina** rimuove per sempre la voce e le sue foto. Le voci del diario restano.
 
 
+Lo stesso menu ha **Apri la scheda della Libreria**, **Collega a una scheda della Libreria** o **Cambia scheda della Libreria**, e **Confronta con un'altra specie** (solo pesci collegati).
+
+
 Se registri ogni perdita, col tempo possono emergere degli schemi, come perdite che seguono un certo evento.
 
 :::note Anche "sconosciuto" va bene come motivo
@@ -77,3 +93,7 @@ Cora Assistant legge questo elenco, quindi puoi chiedergli cose come *"Quando ho
 
 Perdite e cambi di stato finiscono anche nel [diario](/help/mobile-journal), e le modifiche alla popolazione compaiono nella [cronologia della vasca](/help/mobile-activity#tank-timeline).
 
+
+## Condividere una foto con la Libreria {#share-photo}
+
+Per pesci e coralli potresti vedere la possibilità di condividere una foto con la Libreria Cora. Leggi il testo sullo schermo prima di attivarla. Una foto condivisa mostra il suo stato, come **In revisione**, **Nella Libreria** o **Non accettata**.

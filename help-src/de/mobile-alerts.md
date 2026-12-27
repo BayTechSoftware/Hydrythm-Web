@@ -3,7 +3,7 @@ title: Warnungen und Schwellenwerte
 description: Den gesunden Bereich für jeden Messwert festlegen, bestimmen, wie oft eine Warnung dich benachrichtigen darf, und herausfinden, warum ein Gerät "sich nicht mehr meldet".
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 23
+order: 24
 group: Alerts and automation
 twin: max-alerts
 ---
@@ -97,6 +97,9 @@ Geht der Alkalinitäts-Zusatz zur Neige, nutzt die Warnung die Warnstufe, die du
 Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, bekommst du einmal eine kritische Benachrichtigung, *„[Kopf]: dosiert möglicherweise noch“*. Ein roter Banner auf der Seite dieses Kopfes, auf dem Handy und auf Cora Max, sagt dir, dass du Apex Fusion öffnen und den Kopf wieder auf Auto setzen sollst, und Cora versucht weiter, ihn zu stoppen. Hast du den Kopf in Apex Fusion geprüft, tippe im Banner auf **Ich habe den Kopf in Fusion geprüft** und bestätige. Auf dem Handy läuft die Anfrage über das Cora Max des Beckens, und das Handy meldet *„Cora Max wurde gebeten, die Warnung zu löschen. Sie verschwindet hier, sobald Cora Max es erledigt hat.“*
 
 
+Eine EcoTech-Radion-Leuchte kann dieselbe Art Warnung auslösen: einen Fehler (Hitze, Lüfter oder LED), eine Uhr, die mehr als 5 Minuten abweicht, oder eine heiße LED. Wähl unter **Warnungen** in den **Radion-Einstellungen**, welche du willst (siehe [EcoTech](/help/mobile-ecotech#radion)). Die Nachfüll-Warnungen einer Versa-Dosierpumpe stehen unter [Verbrauchsmaterial](/help/mobile-consumables).
+
+
 ## Dein Antwortgerät hört nicht mehr zu {#not-listening}
 
 Ein Cora Max bei dir zu Hause, das **Antwortgerät**, hört auf „Hey Cora“. Ist es online, hat aber seit mehr als 15 Minuten nicht zugehört, bekommst du *"[Name]: hört nicht auf „Hey Cora“"*. Starte dieses Cora Max neu oder wähl ein anderes unter **Einstellungen → Cora Assistant**. Sobald es wieder zuhört, bekommst du *"[Name]: hört wieder zu"*. Diese Warnung bekommst du nicht, wenn der Schalter **Weckwort** aus ist. Sie fällt unter **Gerätefehler** in **Einstellungen → Benachrichtigungen**. Für ein Cora Max, das offline ist, gibt es eine eigene Warnung.
@@ -113,10 +116,19 @@ Wie lange Cora wartet, hängt vom Gerät ab:
 | Red Sea ReefBeat | Etwa 30 Minuten |
 | AquaWiz | Etwa 25 Stunden, weil AquaWiz Cora nur alle 12 Stunden die Cloud abfragen lässt |
 | Jecod-Pumpen | Drei verpasste Messungen in Folge, im Messintervall der Pumpe (90 Minuten beim Standard von 30) |
+| Hydor | Drei verpasste Prüfungen in Folge, im Prüfintervall der Pumpe (90 Minuten beim Standardwert 30) |
+| EcoTech Radion und Versa | Drei verpasste Messungen in Folge, im Messintervall des Netzwerks (90 Minuten beim Standard von 30). Stellst du unter **Leuchte antwortet nicht mehr** eine längere Zeit ein, wartet Cora so lange |
+| Kamera | Cora Max prüft jede Kamera in deinem Netzwerk alle 5 Minuten. Antwortet sie 15 Minuten lang nicht, löst das die Warnung aus, mit dem Namen der Kamera, und sie verschwindet von selbst, sobald die Kamera wieder antwortet. Eine Kamera wird erst überwacht, wenn das Cora Max sie mindestens einmal erreicht hat |
+| GNC | Drei verpasste Messungen in Folge, im Messintervall der Leuchte und nie weniger als eine Stunde (90 Minuten beim Standard von 30). Es zählt, wenn entweder das Cora Max oder dein verknüpftes GNC-Konto von der Leuchte hört |
+| ATI Straton X | **Leuchte antwortet nicht mehr**: drei verpasste Messungen hintereinander, im Ausleseintervall der Leuchte, und nie weniger als eine Stunde. In den Einstellungen der Leuchte gibt es außerdem die **Übertemperatur-Warnung** (LED 1, LED 2 oder der Controller bei 60 °C; sie endet, sobald alle unter 57 °C liegen) und die Uhr-Warnung (**Uhr mehr als 5 Min. falsch**; die Minuten stellst du ein). Alle drei sind standardmäßig eingeschaltet |
+| Inkbird-Raumluftmonitor | Drei verpasste Messungen in Folge, im eigenen Intervall des Monitors (15 Minuten beim Standard von 5) |
 
 Was du prüfst, hängt davon ab, wie Cora das Gerät liest.
 
-- Apex, ReefBeat und Jecod werden von einem Cora Max über WLAN abgefragt. Prüf Strom und WLAN des Geräts und ob das Cora Max, das es abfragt, eingeschaltet und online ist.
+- Apex, ReefBeat, Hydor und Jecod werden von einem Cora Max über WLAN abgefragt. Prüf Strom und WLAN des Geräts und ob das Cora Max, das es abfragt, eingeschaltet und online ist.
+
+- EcoTech, GNC, ATI und Inkbird werden von einem Cora Max über Bluetooth abgefragt. Prüf den Strom, ob das Gerät in Bluetooth-Reichweite des Cora Max ist und ob das Cora Max eingeschaltet ist.
+
 - AquaWiz wird über dein Konto beim Hersteller abgefragt. Prüf die Kontoverbindung auf der Seite des Geräts in Cora Mobile.
 
 

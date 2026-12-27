@@ -48,6 +48,9 @@ Du siehst nur Wasserwerte, die das Becken hat. Ein Wasserwert ohne Quelle ersche
 
 Das Raster fasst bis zu 20 Zeilen. Ist es voll, sagt Cora **Dashboard ist voll: Entferne zuerst eine Kachel.** Ein Diagramm braucht zwei freie Zellen nebeneinander.
 
+Eine Meross-Steckdose fügst du mit **Steckdose** hinzu. Sie bekommt eine eigene Kachel mit dem Namen der Steckdose, **Ein** oder **Aus**, ihrem nächsten Zeitplan und einer Ein/Aus-Taste. Tippe auf die Kachel, um die Seite der Steckdose zu öffnen. Die Ein/Aus-Taste schaltet die Steckdose wirklich, prüf also zuerst, welche es ist.
+
+Sind zwei oder mehr Leuchten derselben Marke im Becken, bietet **Kachel hinzufügen** auch Gruppenkacheln an: **Alle ATI-Leuchten**, **Alle GNC-Leuchten**. Eine Gruppenkachel öffnet die Seite dieser Gruppe.
 
 Entfernst du ein Gerät aus einem Becken, verschwinden seine Kacheln von selbst vom Dashboard, auf deinem Handy und auf jedem Cora Max dieses Beckens. Eine Kachel, deren Gerät weg ist, sagt **Dieses Gerät ist nicht mehr in diesem Becken** und öffnet nichts.
 
@@ -69,7 +72,7 @@ Tippe im Editor auf ein Widget, um seine Einstellungen zu öffnen. Je nach Widge
 | **Wasserwert** | Wasserwert-Widgets: welchen Wasserwert es zeigt |
 | Die Steckdose oder das Gerät | Steckdosen- und Ausrüstungskacheln: welche oder welches sie zeigen |
 | **Restmenge anzeigen als** | Dosierpumpen-Kacheln: **Tage** oder **Milliliter (mL)** |
-| **Breite** | **1×** oder **2×**. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein. Diagramme und kombinierte Kacheln sind mindestens 2 breit |
+| **Breite** | **1×** oder **2×**. Kacheln **Kombiniert** und **Dosierung** können so breit wie das Dashboard sein, eine Kamera bis zu **3×**. Diagramme und kombinierte Kacheln sind mindestens 2 breit |
 | **Höhe** | Jedes Widget: **1×** oder **2×** |
 | **Zeitraum** | Diagramm: 1h, 6h, 24h, 7d, 30d oder 1y |
 
@@ -85,7 +88,7 @@ Es ersetzt deine Messwert-Kacheln und stellt das Dashboard auf 2 Spalten. Deine 
 
 ## Bereiche {#dashboard-sections}
 
-Unter **Bereiche**, oben im Editor, kannst du **Heute**, **Wasserwerte** und **Mehr für dieses Becken** in eine andere Reihenfolge ziehen und einen Teil ausschalten, um ihn auszublenden. **Mehr für dieses Becken** lässt sich verschieben, aber nicht ausschalten. Es ist der Weg zu deinem Tagebuch, Besatz, zur Wartung und mehr.
+Unter **Bereiche**, oben im Editor, kannst du **Heute**, **Wasserwerte** und **Mehr für dieses Becken** in eine andere Reihenfolge ziehen und einen Teil ausschalten, um ihn auszublenden. **Kameras** steht auch in der Liste. **Mehr für dieses Becken** lässt sich verschieben, aber nicht ausschalten. Es ist der Weg zu deinem Tagebuch, Besatz, zur Wartung und mehr.
 
 ## Speichern {#saving}
 
@@ -97,11 +100,13 @@ Ein Dashboard braucht mindestens eine Kachel, um gespeichert zu werden. Der Hand
 
 Das Cora Max-Dashboard bearbeitest du getrennt, über **Geräte →** dein Cora Max **→ Dashboard-Layout**, auf der Karte des Beckens. Es nutzt ein festes Raster, das nicht scrollt, und auf Cora Max kommt nichts an, bis du auf **Speichern & veröffentlichen** tippst.
 
+Dieser Editor listet auch deine Meross-Steckdosen mit Namen auf. Auf Cora Max zeigt die Kachel den Namen, **Ein** oder **Aus**, den nächsten Zeitplan und eine Taste für die Zeitpläne der Steckdose. Siehe [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing).
 
 Dieser Editor hat drei Extras, die das Handy-Dashboard nicht hat:
 
 - **Meine Dashboards** bewahrt bis zu 30 gespeicherte Designs in deinem Konto auf. Jedes Cora Max im Konto kann eins laden. Kacheln, die das Ziel nicht füllen kann, stehen vor dem Laden unter **Zurückgelassen:**.
-- **Vorlagen** öffnet **Dashboard-Vorlagen**: **Übersicht**, **Ausrüstung** und **Wasserwerte**. Es ist in jedem Abo offen und nutzt keine KI.
+- **Vorlagen** öffnet **Dashboard-Vorlagen**: **Übersicht**, **Ausrüstung**, **Kamera** (wenn das Becken eine Kamera hat) und **Wasserwerte**. Es ist in jedem Abo offen und nutzt keine KI.
+
 - **Mit KI gestalten**, mit einem kostenpflichtigen Abo oder während der Testphase, schlägt ein ganzes Layout vor, ausgehend von dem, was das Becken meldet und verknüpft hat. Du kannst 5 Entwürfe pro Becken und Tag erstellen.
 
 Wie jedes davon funktioniert, steht unter [Das Cora Max-Dashboard bearbeiten](/help/max-dashboard-editing).

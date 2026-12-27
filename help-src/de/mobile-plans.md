@@ -3,7 +3,7 @@ title: Pläne und Abos
 description: Was die Pläne Free, Testphase, Essential, Advanced und Expert enthalten, wie du ein Abo abschließt oder upgradest, wo du deine Nutzung siehst und wie du kündigst.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Es gibt drei Pläne, **Essential**, **Advanced** und **Expert**, jeweils monatli
 
 Sprachsitzungen haben ihre eigene Zahl, und jede gesprochene Antwort verbraucht außerdem dein Nachrichtenkontingent. Jeder bezahlte Plan enthält Reef Buddy, ICP-Upload und -Analyse für die Labore, die Cora liest, den Vergleich mit deinem eigenen Verlauf und **Mit KI gestalten** für Dashboards (bis zu 5 erfolgreiche Entwürfe pro Tag für jedes Becken; der Tag beginnt um Mitternacht UTC neu).
 
+Der Skimmer-Wächter für eine Kamera an deinem Technikbecken braucht ein bezahltes Abo oder die kostenlose Testphase. Mehr dazu unter [Kameras](/help/mobile-cameras).
 
 :::note Der Expert-Plan ist nicht der Cora Max-Bildschirm
 Der **Expert-Plan** ist ein Abo. **Cora Max** ist der Bildschirm neben deinem Becken. Für das eine brauchst du das andere nicht.

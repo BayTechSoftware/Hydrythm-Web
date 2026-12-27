@@ -3,7 +3,7 @@ title: Escenas en Cora Max
 description: Crea, ejecuta, edita y elimina escenas en Cora Max, desde Ajustes, Escenas o una tarjeta de escena en el panel, con todos los tipos de paso que puede tener una escena.
 section: Cora Max
 reviewed: 2026-12-23
-order: 9
+order: 11
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -41,6 +41,11 @@ Toca una escena para editarla, o toca **Nueva escena** para crear una. Si tienes
    - **Ejecutar una escena**: ejecuta otra escena desde dentro de esta.
    - **Activar o desactivar una automatización o una escena**: activa o desactiva otra automatización o escena.
    - **Crear una tarea de mantenimiento**: pone una tarea en la lista de mantenimiento del acuario. Ponle un **Nombre de la tarea**, o haz que venza una tarea existente.
+   - **Controlar una toma Meross**: elige la **Toma** y ponla en **Encendido** o **Apagado**. No tiene modo automático.
+   - **Controlar una bomba de circulación Hydor**: fijar un modo y un flujo, apagar, ejecutar el programa guardado o pausar para alimentar.
+   - **Controlar un dispositivo EcoTech**: intensidad o escena de una Radion, **Radion: luz de luna encendida o apagada**, una dosis de Versa, **Versa: recipiente rellenado** (fija la cantidad restante al recipiente lleno y no dosifica nada, así que úsalo el día que lo rellenes), **Versa: fijar el tamaño del recipiente**, o volver al horario.
+   - **Controlar una luz GNC**: **GNC: iniciar una tormenta** (de 1 a 60 minutos) o **GNC: detener la tormenta**.
+   - **Controlar una luz ATI Straton X**: elige la luz y luego **ATI: iniciar Atenuación, Foto o Peces** (de 1 a 60 minutos), **ATI: volver a su horario**, **ATI: usar un horario** (uno integrado o guardado), **ATI: ajustar el brillo** o **ATI: ajustar su reloj** (Cora Max pone la luz en su propia hora y zona).
 3. Añade más pasos de la misma forma. Puedes reordenarlos o quitarlos. Un paso que esta pantalla no puede editar dice **No editable aquí**. Edítalo en tu teléfono.
 4. Elige cuánto dura. **Temporizada** dura los minutos que pongas en **Ejecutar durante (minutos)**, de 1 a 1440. **Permanente** dura hasta que la detienes. Cuando una escena temporizada termina, Cora devuelve sus tomas a como estaban. *Solo se restauran al final los pasos de toma.*
 5. Deja **Preguntar antes de ejecutar** activado salvo que estés seguro de que la escena nunca toca nada que necesite una segunda mirada.
@@ -71,7 +76,7 @@ Además, cada cabezal dosificador tiene su propio límite diario para escenas, a
 4. Crea una segunda escena que lo vuelva a encender todo, y elige **Terminar comida** para ella.
 5. Desliza hacia arriba en el panel y toca tu escena de inicio. Cuando termines, toca tu escena de fin.
 
-Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Una alimentación de Jecod termina sola cuando pasa su tiempo.
+Una escena puede empezar y terminar una pausa de ReefRun (bomba apagada y encendida) y un ciclo de alimentación del Apex. Puede hacer lo mismo con EcoTech y Hydor. Una alimentación de Jecod termina sola cuando pasa su tiempo.
 
 :::warning Vuelve a encender la bomba de retorno y el calentador
 Si **Iniciar comida** apaga la bomba de retorno o el calentador, **Terminar comida** debe volver a encenderlos. En una toma del Apex, vuelve a ponerla en **Auto**. Deja la escena **Iniciar comida** como **Temporizada**: cuando se acaba el tiempo, Cora restaura solo las tomas. El resto de equipos se queda como lo dejó la escena, así que **Terminar comida** todavía tiene que volver a arrancarlo.

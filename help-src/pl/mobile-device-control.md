@@ -2,7 +2,7 @@
 title: Sterowanie sprzętem
 description: Otwórz stronę urządzenia, żeby zobaczyć jego stan na żywo i przełączać gniazda, pompy, głowice dozujące i testery, marka po marce.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ Gdy jesteś poza siecią urządzenia, Cora Mobile wysyła polecenia Red Sea prze
 
 ![Strona ReefDose 4 w Cora Mobile](img/mobile-reefdose.webp "Stan, głowice i dzisiejsza suma, Używaj dozownika do zużycia, a pod nimi każda głowica dozująca.")
 
-Dla każdej głowicy możesz ustawić **Dawka dzienna** i **Pozostało w butelce**, uruchomić **Dozuj teraz** i **Aktywuj harmonogram**. Alerty uzupełnienia ustawiasz dla każdej głowicy pozycją **Alerty** w menu z trzema kropkami, tak jak opisują [Alerty dozownika](#doser-alerts).
+Dla każdej głowicy możesz ustawić **Dawka dzienna** i **Pozostało w butelce**, uruchomić **Dozuj teraz** i **Aktywuj harmonogram**. Alerty uzupełnienia ustawiasz dla każdej głowicy pozycją **Alerty** w menu z trzema kropkami, tak jak opisują [Alerty dozownika](#doser-alerts). Gdy głowica ma produkt w **Liczy się jako**, **Otwórz kartę produktu** przy głowicy prowadzi do strony tego produktu.
 
-Każda głowica ma **Maksymalną dawkę dzienną**, na początku 300 mL na dobę. Ogranicza ona, ile mogą w ciągu doby dozować automatyzacje, Asystent, głos i ustawiona przez Ciebie dawka dzienna. Stuknij kafelek **Maksymalna dawka dzienna**, wpisz mL na dobę (więcej niż 0, do 10 000) i zapisz albo stuknij **Użyj domyślnej**. Powyżej limitu Cora mówi *40 mL przekracza maksymalną dawkę dzienną 30 mL tej głowicy. Najpierw podnieś maksymalną dawkę dzienną w ustawieniach tej głowicy.* Neptune DŌS zachowuje własny **Dzienny limit dla automatyzacji i Asystenta**, na początku 10 mL.
+Każda głowica ma **Maksymalną dawkę dzienną**, na początku 300 mL na dobę. Ogranicza ona, ile mogą w ciągu doby dozować automatyzacje, Asystent, głos i ustawiona przez Ciebie dawka dzienna. Stuknij kafelek **Maksymalna dawka dzienna**, wpisz mL na dobę (więcej niż 0, do 10 000) i zapisz albo stuknij **Użyj domyślnej**. Powyżej limitu Cora mówi *40 mL przekracza maksymalną dawkę dzienną 30 mL tej głowicy. Najpierw podnieś maksymalną dawkę dzienną w ustawieniach tej głowicy.* Pozostałe dozowniki dzielą to ustawienie. Versa startuje od 500 mL. Neptune DŌS zachowuje własny **Dzienny limit dla automatyzacji i Asystenta**, na początku 10 mL.
 
 Sekcja **Dozowanie** pokazuje **Nadchodzące dawki**, to, co każda głowica dozowała dziś (**Dozowano dziś do tej pory**), oraz **Dozowane na głowicę** za **Ostatnie 7 dni** albo **Łącznie**. Cora odczytuje to, gdy Cora Max albo Twój telefon jest w Twojej sieci domowej.
 
@@ -186,7 +186,7 @@ Wartości domyślne i inne materiały eksploatacyjne opisują [Materiały eksplo
 
 ## Pompy Jecod / Jebao {#jecod}
 
-Strona pompy pokazuje bieżący wzór fali (tryb) i intensywność, a Ty możesz zmienić oba. Każda strona pompy cyrkulacyjnej w Cora Mobile (Jecod) ma ten sam układ: stan w wierszu tytułu, obok nazwy pompy, potem górna karta z przełącznikiem zasilania i **Karmienie**, a potem przełącznik z **Ręcznie** i **Harmonogram** oraz karta dla każdego z nich. Przełącznik oznacza działający tryb napisem *· działa*, a strona otwiera się na nim.
+Strona pompy pokazuje bieżący wzór fali (tryb) i intensywność, a Ty możesz zmienić oba. Każda strona pompy cyrkulacyjnej w Cora Mobile (Jecod i Hydor) ma ten sam układ: stan w wierszu tytułu, obok nazwy pompy, potem górna karta z przełącznikiem zasilania i **Karmienie**, a potem przełącznik z **Ręcznie** i **Harmonogram** oraz karta dla każdego z nich. Przełącznik oznacza działający tryb napisem *· działa*, a strona otwiera się na nim.
 
 Każda zmiana harmonogramu przechodzi przez edytor harmonogramu i nic nie jest wysyłane, dopóki nie dotkniesz tam **Zastosuj**. Układanie programu dnia, jego kopiowanie z innych pomp lub na inne pompy, zapisywanie i udostępnianie opisują [Harmonogramy sprzętu](/help/mobile-schedules).
 
@@ -212,6 +212,7 @@ Pompa Bluetooth musi być w zasięgu telefonu, żeby uruchomić karmienie, a pom
 
 W edytorze harmonogramu **Przeciwfaza z** wczytuje dzień innej pompy Jecod z tego samego akwarium do edytora tej pompy, z odwróconą każdą prędkością: 30 % tam staje się 70 % tutaj. Okresy zatrzymania i karmienia zostają bez zmian. Wybierz drugą pompę w **Przeciwnie do której pompy?** Do tej pompy nic nie jest wysyłane, dopóki nie stukniesz **Zastosuj**. Jeśli żadna inna pompa Jecod w akwarium nie ma harmonogramu, Cora mówi *Żadna inna pompa Jecod w tym akwarium nie ma harmonogramu do odwrócenia.*
 
+Dozownik Jecod otwiera stronę, która pokazuje plan każdej głowicy (tylko do odczytu), i sekcję **Zużycie**: **Użyj dozownika do śledzenia zużycia** to jeden przełącznik dla dozownika, a każda głowica ma własny produkt w **Liczy się jako**. Reef Buddy liczy dzienną objętość harmonogramu głowicy, dopóki jej program jest włączony i dozuje ona codziennie. Zobacz [Zużycie](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ Jeśli Twoje urządzenie śledzi pojemnik, Cora ostrzega Cię, gdy kończy się 
 
 Reguła lub scena może poprosić o świeży odczyt krokiem **Odczytaj AquaWiz teraz**. Odczytuje najwyżej raz na 15 minut na AquaWiz, a reguła uruchomiona wcześniej pomija odczyt.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor i kamery {#ecotech-inkbird-cameras}
+
+Mają własne strony:
+
+- Lampy EcoTech Radion i dozowniki Versa: [Lampy i dozowniki EcoTech](/help/mobile-ecotech)
+- Lampy GNC (BluRay X): [Lampy GNC](/help/mobile-gnc)
+- Lampy ATI Straton X: [Lampy ATI Straton X](/help/mobile-straton)
+- Pompy cyrkulacyjne Hydor Koralia Wi-Fi: [Pompy Hydor Koralia Wi-Fi](/help/mobile-hydor)
+- Monitory powietrza w pomieszczeniu Inkbird tylko zgłaszają odczyty, więc nie ma czym sterować: [Podłączanie sprzętu](/help/mobile-connections#inkbird-room-air-monitor)
+- Kamery i Monitor odpieniacza: [Kamery i Monitor odpieniacza](/help/mobile-cameras)
 
 
 ## Co się dzieje po zmianie {#what-happens-after-you-change-something}

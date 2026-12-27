@@ -3,7 +3,7 @@ title: Dziennik
 description: Zapisuj albo dyktuj, co robisz przy akwarium, zapisuj karmienie i pytaj Corę o wpis, żeby później zobaczyć, co było przyczyną czego.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 27
+order: 28
 group: Records
 twin: max-records
 ---

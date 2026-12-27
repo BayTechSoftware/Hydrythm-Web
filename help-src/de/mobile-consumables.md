@@ -37,6 +37,7 @@ Die meisten Schwellenwerte sind in Tagen, nicht in Volumen. Cora rechnet aus, wi
 | ReefATO+ | **Restlaufzeit des Behälters**, geschätzt aus dem jüngsten Nachfüllverbrauch | 2 Tage |
 | ReefMat | **Verbleibende Rolle**, geschätzt aus der Vorschubgeschwindigkeit der Rolle | 3 Tage |
 | AquaWiz | Verbleibender Alkalinitäts-Zusatz | Die am Controller eingestellte Warnstufe (100 ml, wenn er keine meldet) |
+| EcoTech Versa | Tage, die das Supplement noch reicht, und wie voll der Behälter ist | 7 Tage, 10 % |
 
 
 Eine Verbrauchsmaterial-Warnung funktioniert wie jede andere Warnung. Sie erscheint unter [Warnschwellen](/help/mobile-alerts) und kann eine Push-Nachricht an dein Handy schicken. Du bekommst **eine** Benachrichtigung, wenn ein Stand unterschritten wird, und sie verschwindet, wenn der Stand wieder über dem Schwellenwert liegt.
@@ -58,5 +59,6 @@ Sag es Cora auf der Seite des Geräts, damit die Warnung verschwindet und die n�
 | DŌS-Kopf | **Befüllen**, dann **Voll**, oder stell **Verbleibendes Volumen** ein |
 | DŌS-Abfallbehälter | Setz seinen freien Platz nach dem Leeren auf voll zurück |
 | ReefDose-Kopf | **Rest in der Flasche** |
+| EcoTech Versa | **Als nachgefüllt markieren** |
 
 Trident, ReefATO+ und AquaWiz melden ihren Stand selbst, in Cora musst du also nichts zurücksetzen.

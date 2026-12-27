@@ -3,7 +3,7 @@ title: Ajustes de Cora Max
 description: Todos los ajustes de Cora Max, desde el nombre y el brillo hasta el bloqueo infantil, el idioma, el Wi-Fi, volver a emparejar y el restablecimiento de fábrica.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Cada acuario tiene en el menú una fila que abre su propia página.
 | **Cuidado** | **Registrar parámetros**, **Mantenimiento**, **Fauna** |
 | **Registros** | **Diario**, **Historial de parámetros**, **Registro de actividad** |
 | **Informes** | **Reef Buddy**, **Informes de salud**, **Informes ICP** |
-| **Ajustes del acuario** | Tamaño y vidrio del acuario, **Unidades**, **Umbrales de alerta**, **Cora Max principal**, **Diseño del panel** |
+| **Ajustes del acuario** | Tamaño y vidrio del acuario, **Unidades**, **Umbrales de alerta**, **Cora Max principal**, **Alertas de cámara** (solo con cámara), **Diseño del panel** |
 
 - **Umbrales de alerta** fija el rango saludable de cada lectura. Más información en [Alertas en Cora Max](/help/max-alerts#editing-thresholds).
 - **Unidades** elige las unidades que usa este acuario para la salinidad, la temperatura, la alcalinidad, el volumen, el fosfato y el nitrato. Con **Auto**, cada lectura se muestra en la unidad en que la registró su fuente. Si eliges una unidad concreta, todo lo de este acuario se convierte a ella, en todas las pantallas y cuando habla el Asistente.

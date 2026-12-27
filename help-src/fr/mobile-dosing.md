@@ -3,7 +3,7 @@ title: Produits de dosage et calculateur de dose
 description: Vérifiez la concentration de vos produits d’alcalinité, de calcium et de magnésium, ajoutez les vôtres et utilisez le calculateur de dose pour savoir combien ajouter.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Le volume compte ici. S’il est faux de 20 %, les doses sont fausses de 20 % au
 
 Quand Cora voit à la fois vos doses et vos mesures, il peut calculer ce que votre aquarium consomme et vous prévenir quand cela change.
 
-Votre doseur peut aussi compter. Sur la page d'un ReefDose, activez **Utiliser ce doseur pour le suivi de consommation** et réglez **Compte comme** pour chaque tête : touchez **Sélectionner un produit…** et choisissez le produit que contient cette tête. Reef Buddy utilise alors le volume quotidien que le doseur est programmé pour doser, au lieu de votre estimation d'après le programme de dosage, tout comme les conseils de dosage ICP et l'Assistant. Une tête arrêtée est écartée ; une tête en pause jusqu'à minuit compte toujours. Le [calculateur de dose](/help/mobile-dosing#the-dose-calculator) s'ouvre aussi sur le produit d'une tête qui dose le paramètre, même avec l'interrupteur désactivé.
+Votre doseur peut aussi compter. Sur la page d'un ReefDose ou d'un Versa, activez **Utiliser ce doseur pour le suivi de consommation** et réglez **Compte comme** pour chaque tête : touchez **Sélectionner un produit…** et choisissez le produit que contient cette tête. Reef Buddy utilise alors le volume quotidien que le doseur est programmé pour doser, au lieu de votre estimation d'après le programme de dosage, tout comme les conseils de dosage ICP et l'Assistant. Une tête arrêtée est écartée ; une tête en pause jusqu'à minuit compte toujours. Le [calculateur de dose](/help/mobile-dosing#the-dose-calculator) s'ouvre aussi sur le produit d'une tête qui dose le paramètre, même avec l'interrupteur désactivé.
 
+Le même interrupteur se trouve sur la page d’une Neptune DŌS, d’un doseur Jebao ou Jecod et d’un EcoTech Versa.
 
 Quand la consommation change, regardez de plus près avant de conclure. Une hausse de la consommation d’alcalinité vient souvent de la croissance, mais un mouvement brusque dans un sens ou dans l’autre peut aussi venir d’une dose manquée, d’une erreur de test, d’une précipitation, d’un changement d’eau ou d’une modification de l’équipement. Regardez ce qui a changé d’autre autour de cette date.
 
@@ -77,4 +78,24 @@ Si vous avez un doseur connecté, comme un Neptune DŌS ou un Red Sea ReefDose, 
 Une automatisation peut aussi doser depuis une tête DŌS, avec un plafond de 10 mL par tête et par jour, sauf si vous réglez une limite quotidienne propre à cette tête dans ses paramètres. Voir [Automatisations et scènes](/help/mobile-automation#actions).
 
 Une tête ReefDose a sa propre **Dose quotidienne maximale**, de 300 mL par jour au départ. Elle limite ce que les automatisations, l’assistant et la voix peuvent doser, et vous la modifiez dans les réglages de la tête. Voir [ReefDose](/help/mobile-device-control#reefdose).
+
+## Vérifier vos produits ensemble {#check-products}
+
+Cora peut comparer les produits que vous avez configurés pour un aquarium avec les instructions de leurs fabricants et avec des avertissements de sécurité.
+
+Ouvrez le [profil](/help/mobile-tank-profile) de l’aquarium, allez dans **Dosage** et touchez **Vérifier mes produits de dosage**. Les produits que vous avez attribués aux têtes de vos pompes doseuses avec **Compte comme** sont inclus. Les programmes de vos pompes doseuses ne sont pas vérifiés.
+
+La ligne en haut compte vos produits, par exemple **Produits reconnus : 3 sur 4. Contenu entièrement connu : 2. Informations insuffisantes : 2.** Reconnu veut dire que Cora connaît le produit par son nom. Contenu entièrement connu veut dire que le fabricant indique tout ce qu’il contient. Informations insuffisantes compte les autres : Cora ne peut pas vérifier toutes leurs paires. La ligne ne dit pas que vos produits sont sans danger ensemble.
+
+- **Danger** vient en premier : un risque pour les personnes ou les animaux.
+- **À ne pas utiliser ensemble** et **À séparer** nomment les produits et ce que disent les instructions.
+- **Même rôle** liste les produits qui augmentent ou baissent la même chose. Comptez-les ensemble.
+- **Testez votre eau** montre les tests que les fabricants demandent.
+- **Cora ne peut pas vérifier** liste les produits que Cora ne connaît pas ou dont elle n’a pas les instructions.
+
+:::warning L’absence d’avertissement n’est pas un oui
+Cora avertit de ce qu’elle sait. L’absence d’avertissement ne veut pas dire que deux produits sont sans danger ensemble. Lisez chaque étiquette.
+:::
+
+La vérification ne propose jamais de dose, ne contrôle ni les quantités ni les heures, et ne change pas votre programme.
 

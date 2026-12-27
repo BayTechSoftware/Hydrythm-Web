@@ -14,7 +14,7 @@ Tam sayfalara bağlantılarla kısa yanıtlar. Bir şey çalışmıyorsa doğrud
 
 Başlamak için bir şey satın almanız gerekmez. Cora Mobile tek başına akvaryumlarınızı takip eder, testleri kaydeder, uyarı gönderir ve Cora Assistant'ı çalıştırır.
 
-Akvaryumdaki bir Cora Max birkaç şey ekler. O olmadan telefonunuz bir Neptune Apex, Red Sea ya da Jecod cihazını yalnızca Cora Mobile aynı Wi-Fi'de açıkken okur. Bir Cora Max onları gece gündüz okur, siz uzaktayken ölçümlerinizi güncel tutar ve uzaktan gönderdiğiniz komutları iletir. Ayrıntılar [Markaya göre ekipman](/help/equipment-by-brand) sayfasında.
+Akvaryumdaki bir Cora Max birkaç şey ekler. O olmadan telefonunuz bir Neptune Apex, Red Sea ya da Jecod cihazını yalnızca Cora Mobile aynı Wi-Fi'de açıkken okur. Bir Cora Max onları gece gündüz okur, siz uzaktayken ölçümlerinizi güncel tutar ve uzaktan gönderdiğiniz komutları iletir. EcoTech, GNC, ATI, Inkbird, Hydor ve kameraların çalışabilmesi için bir Cora Max gerekir. Ayrıntılar [Markaya göre ekipman](/help/equipment-by-brand) sayfasında.
 
 ### İlk akvaryumumu nasıl eklerim? {#how-do-i-add-my-first-tank}
 
@@ -104,11 +104,16 @@ Evet. Bir akvaryumu kaldırmak onu yalnızca gizler. **Ayarlar → Akvaryumları
 
 ### Cora hangi ekipmanla çalışır? {#what-equipment-does-cora-work-with}
 
-Neptune Apex (DŌS ve Trident ile), Red Sea ReefBeat ekipmanı, Jecod ve Jebao pompaları ve AquaWiz KH Controller. Diğer her şey için ölçümleri elle kaydedebilirsiniz. Sayfalarına bağlantılarıyla her marka [Markaya göre ekipman](/help/equipment-by-brand) sayfasında.
+Neptune Apex (DŌS ve Trident ile), Red Sea ReefBeat ekipmanı, Jecod ve Jebao pompaları ve AquaWiz KH Controller. Ayrıca EcoTech Radion ışıkları ve Versa dozaj pompaları, GNC ışıkları, ATI Straton X ışıkları, Inkbird, Hydor Koralia Wi-Fi pompaları, Meross priz grupları ve kameralar. Diğer her şey için ölçümleri elle kaydedebilirsiniz. Sayfalarına bağlantılarıyla her marka [Markaya göre ekipman](/help/equipment-by-brand) sayfasında.
 
 
 
-### Cora; Neptune, Red Sea, Jecod, Jebao ya da AquaWiz ile bağlantılı mı? {#is-cora-affiliated}
+### Bir marka neden "Cora Max Gerektirir" ile soluk görünüyor? {#why-requires-cora-max}
+
+O ekipmanı telefonunuz değil, Cora Max okur. Önce akvaryuma bir Cora Max ekleyin, marka açılır. Ayrıntılar [Markaya göre ekipman](/help/equipment-by-brand) sayfasında.
+
+
+### Cora; Neptune, Red Sea, EcoTech, GNC, ATI, Inkbird, Hydor, Meross, Jecod, Jebao ya da AquaWiz ile bağlantılı mı? {#is-cora-affiliated}
 
 Hayır. Cora bağlandığı hiçbir üreticiyle bağlantılı değildir, onlar tarafından onaylanmamıştır ve onlarla ortaklığı yoktur. Cora onların hesaplarıyla, bulut hizmetleriyle ya da yerel ağ protokolleriyle konuşur. Bunların bir kısmı üretici tarafından resmî olarak desteklenmez. Bir üreticinin kendi uygulaması ya da yazılım güncellemesi bu bağlantıyı herhangi bir zamanda, haber vermeden değiştirebilir ya da bozabilir. Ayrıntılar [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 

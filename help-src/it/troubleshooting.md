@@ -13,6 +13,9 @@ Trova la famiglia a cui appartiene il tuo problema, poi il messaggio o il sintom
 - [Un comando non è arrivato](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Avvisi, notifiche e briefing giornaliero](#alerts-and-notifications)
+
+- [Telecamere e Controllo schiumatoio](#cameras-and-skimmer-watch)
+
 - [Cora Assistant e voce](#cora-assistant-and-voice)
 - [Risultati di laboratorio e report di salute](#lab-results-and-health-reports)
 - [Lingua, unità e accesso](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Una scheda con questo titolo copre lo schermo: *Cora Max non riesce a raggiunger
 3. Se non si riavvia nulla quando tocchi **Riavvia ora**, riavvia Cora Max spegnendo e riaccendendo l'alimentazione.
 
 
+Quando una rete EcoTech va muta, Cora Assistant può riavviare per te il Bluetooth di questo Cora Max, come **Riavvia ora**. Ti dice che questo interrompe ogni collegamento Bluetooth di quel Cora Max, e aspetta il tuo sì. Un semplice "cercalo" resta una lettura.
+
+
 ### Rinominare un Cora Max dal telefono non cambia quello che mostra {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 Il nome che imposti sul telefono è l'etichetta dell'account per quel dispositivo. Il nome che Cora Max mostra sulla sua schermata di associazione può essere diverso.
@@ -368,6 +374,22 @@ Una vasca rimossa viene conservata per il suo storico, ma non invia avvisi né p
 
 Di più in [Gestire le tue vasche](/help/mobile-tanks).
 
+## Telecamere e Controllo schiumatoio {#cameras-and-skimmer-watch}
+
+La configurazione è spiegata in [Telecamere e Controllo schiumatoio](/help/mobile-cameras).
+
+### Il Controllo schiumatoio mostra un messaggio invece del livello del bicchiere {#skimmer-watch-messages}
+
+- **Segna prima il bicchiere**: il Controllo schiumatoio non sa ancora dov'è il bicchiere. Tocca **Segna il bicchiere** e trascina il riquadro sopra.
+- **Non calibrato: svuota il bicchiere e tocca Il bicchiere è vuoto ora**: fai esattamente questo, con il bicchiere vuoto.
+- **Riquadro spostato: calibra di nuovo**: hai spostato il riquadro, quindi calibra di nuovo con il bicchiere vuoto.
+- **Non sicuro (bassa affidabilità)**: l'immagine non era abbastanza chiara. Leggi i **Consigli per la videocamera** nella schermata del Controllo schiumatoio, poi aspetta il controllo successivo o tocca **Controlla ora**.
+- **Non sicuro (N%)**: Cora Max vede un secondo livello quasi probabile quanto il primo e può continuare a mostrare il precedente. Tocca **Imposta il livello** e trascina la linea sulla superficie del liquido. Vedi [Insegnare il livello a Cora](/help/mobile-cameras#skimmer-watch-teach).
+- **Luce troppo forte dietro il bicchiere**: spegni la luce dietro il bicchiere, oppure imposta la visione notturna della telecamera sempre attiva.
+- **Cora Max non è riuscito a ottenere un'immagine della videocamera.**: controlla che la telecamera sia alimentata e online, e che il Cora Max che la legge sia acceso.
+- **L'ultimo controllo non è riuscito.**: tocca **Controlla ora**. Se continua a non riuscire, controlla la telecamera e Cora Max.
+- **Nessuna lettura per ora. Cora Max controlla ogni 15 minuti.**: aspetta il primo controllo.
+- **Il controllo dello schiumatoio richiede la prova gratuita o un piano a pagamento.**: il Controllo schiumatoio fa parte della prova gratuita e dei piani a pagamento.
 
 ## Cora Assistant e voce {#cora-assistant-and-voice}
 

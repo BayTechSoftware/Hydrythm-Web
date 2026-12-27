@@ -3,7 +3,7 @@ title: Reef Buddy ve raporlar
 description: Cora Max'te sabah Reef Buddy özeti, içgörülere geri bildirim verme, prob bakımını kaydetme, ICP sonuçları, sağlık raporları ve geçmiş grafikleri.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Alkalinite, kalsiyum ve magnezyum için üstteki **Dozaj hesaplayıcı** düğme
 
 Etkin bir yolculuk, akvaryumun panosunun üstünde ince bir şerit olarak görünür. Adımları ve ne kadar ilerlediğinizi görmek için ona dokunun.
 
-Döngüdeki yeni bir akvaryumda ölçümleri burada alabilirsiniz. Döngü ekranındaki **Bir test kaydet**, telefonunuza uzanmadan amonyak, nitrit ve nitratı kaydeder.
+Döngüdeki yeni bir akvaryumda ölçümleri burada alabilirsiniz. Döngü ekranındaki **Bir test kaydet**, telefonunuza uzanmadan amonyak, nitrit ve nitratı kaydeder. Ekran, akvaryumun ilk canlılar için hazır olup olmadığı konusunda telefonunuzla aynı yanıtı verir. Kuru kaya mı canlı kaya mı sorusunu telefonunuzda yanıtlar, akvaryumu da orada döngüsü tamamlanmış olarak işaretlersiniz.
 
 Bir **sorun** yolculuğu duvardaki ekranda yalnızca görüntülenir. Birini başlatmak, bir adımı tamamlamak, bir sonuç kaydetmek ve onu çözmek ya da kapatmak telefonunuzda yapılır. Ayrıntılar [Rehberli yolculuklar](/help/mobile-journeys) sayfasında.

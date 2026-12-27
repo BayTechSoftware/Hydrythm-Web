@@ -3,7 +3,7 @@ title: ICP and health reports
 description: Upload an ICP test PDF or have your lab send it, read the score, track each element over time, and run a Health Report of your whole system.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 34
+order: 36
 group: Intelligence
 twin: max-intelligence
 ---
@@ -89,7 +89,8 @@ If the lab prints *n.d.*, or *not detected*, for an element, Cora records it as 
 If a lab reports **specific gravity** (or relative density) instead of salinity, Cora stores it as salinity, still shown in SG, and grades it against your salinity range.
 
 :::note Dissolved CO2 is not room CO2
-**Dissolved CO₂** in an ICP report is the CO2 in the water, in mg/L. It is a different reading from the CO2 of the air in your room. The two have different ranges and are never mixed.
+**Dissolved CO₂** in an ICP report is the CO2 in the water, in mg/L. It is a different reading from the CO2 of the air in your room, which an Inkbird room air monitor measures. The two have different ranges and are never mixed.
+
 :::
 
 The **Since your last ICP** card shows what changed most since last time. It's usually the quickest way into a new report.
@@ -106,7 +107,7 @@ If you upload RO/DI or other source water, pick **RO/DI water** when you upload.
 
 ## Health reports {#health-reports}
 
-A **Health Report** is a deeper check of the whole system, done from time to time. It looks at every parameter, every source, your dosing, your history and your recent ICP results together.
+A **Health Report** is a deeper check of the whole system, done from time to time. It looks at every parameter, every source, your dosing, your history and your recent ICP results together. If a Skimmer Watch camera is set up, it also looks at skimmer output, your cups per day over the last 7 days against the usual.
 
 Tap **Health Report**, then **Generate**. It usually takes about twenty seconds. Like ICP analysis, it needs **Allow Cora Assistant to use saved tank data**.
 

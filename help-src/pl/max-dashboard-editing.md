@@ -53,10 +53,15 @@ Na kafelku **Wartość**, **Wskaźnik**, **Wykres** lub **Stan** wiersz pod nazw
 
 Gesty są wymienione u góry edytora: **dotknij kafelka, aby edytować**, **przytrzymaj, aby przenieść** i **✕, aby usunąć**. **Wyczyść wszystko** opróżnia siatkę, żeby zacząć od nowa.
 
-Typy kafelków to Wartość, Wskaźnik, Wykres, Stan, Gniazdo, Scena, ReefBeat, Moduł Apex i Jecod. **Oświetlenie**, **Pompa cyrkulacyjna** i **Pompa** wymieniają wszystkie lampy, pompy cyrkulacyjne i pompy w akwarium, niezależnie od marki, a każdy wiersz pojawia się tylko wtedy, gdy akwarium ma takie urządzenie. Znajdziesz je w [Rodzajach widżetów](/help/mobile-widgets). Kafelek **Scena** istnieje tylko na Cora Max. Uruchamia [scenę](/help/max-automation) jednym dotknięciem.
+Typy kafelków to Wartość, Wskaźnik, Wykres, Stan, Gniazdo, Scena, ReefBeat, Moduł Apex, Versa, Kamera i Jecod. **Oświetlenie**, **Pompa cyrkulacyjna** i **Pompa** wymieniają wszystkie lampy, pompy cyrkulacyjne i pompy w akwarium, niezależnie od marki, a każdy wiersz pojawia się tylko wtedy, gdy akwarium ma takie urządzenie. Znajdziesz je w [Rodzajach widżetów](/help/mobile-widgets). Kafelek **Scena** istnieje tylko na Cora Max. Uruchamia [scenę](/help/max-automation) jednym dotknięciem.
 
+Baza Versa z więcej niż jedną głowicą, na przykład VX-4, może być jednym kafelkiem, który pokazuje każdą głowicę, tak jak kafelek ReefDose. Wybierz pozycję z nazwą bazy i liczbą jej głowic, na przykład *Baza Versa (4 głowice)*. Każda pojedyncza głowica jest nadal dostępna.
 
+Lampy, pompy cyrkulacyjne i pompy, także GNC, ATI, EcoTech i Hydor, są w **Oświetlenie**, **Pompa cyrkulacyjna** i **Pompa**.
 
+### Kafelki gniazdek Meross {#meross-tile}
+
+Żeby dodać gniazdko Meross do siatki, w **Dodaj widżet** wybierz **Meross** w sekcji **TYP**, a potem gniazdko. Lista kafelka **Gniazdo** nie obejmuje gniazdek Meross. Gniazdko dodane wcześniej jako kafelek gniazda pokazuje się jako kafelek Meross. Kafelek pokazuje nazwę gniazdka, **Wł.** albo **Wył.** i jego najbliższy harmonogram. Zobacz [Listwy zasilające Meross na Cora Max](/help/max-meross#switching).
 
 ## Karmienie i gniazda {#outlets-feed}
 
@@ -73,6 +78,7 @@ Otwierają **Szablony panelu**, kilka gotowych układów zbudowanych z tego, co 
 - **Przegląd**: mało dużych kafelków, z podstawowymi parametrami jako wskaźnikami i głównymi urządzeniami
 - **Sprzęt**: najpierw po jednym kafelku na urządzenie, potem gniazda i podstawowe parametry
 - **Parametry**: najpierw wykresy i odczyty, a urządzenia i gniazda na końcu
+- **Kamera**: duży podgląd na żywo w lewym górnym rogu, a obok podstawowe parametry. Pojawia się tylko wtedy, gdy akwarium ma kamerę.
 
 Każdy pokazuje podgląd oraz liczbę kafelków i siatkę. Dotknij **Użyj tego**. Cora najpierw zapyta **Zastąpić panel?** Dotknij **Najpierw zapisz obecny projekt**, jeśli chcesz zachować obecny układ, albo **Zastąp**. Nic się nie zapisze, dopóki nie naciśniesz **Zapisz**.
 

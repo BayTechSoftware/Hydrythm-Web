@@ -75,6 +75,14 @@ Les mesures de plus de 90 jours ne peuvent être ni exclues ni rétablies.
 N’excluez qu’une mesure que vous savez invalide. Si une mesure vous déplaît simplement mais que vous n’y trouvez rien d’anormal, ce sont de vraies données. La retirer rend chaque comparaison ultérieure moins honnête.
 :::
 
+## Où passe mon alcalinité ? {#alkalinity-use}
+
+Avec un forfait payant ou l’essai gratuit, la carte **Consommation quotidienne** de l’alcalinité a le bouton **Où passe mon alcalinité ?**. La page de l’alcalinité sous [Chimie de l’eau](/help/mobile-library#elements) y mène aussi.
+
+La page montre de combien votre alcalinité baisse ou monte par jour, ce que le dosage rend et vos derniers jours sur un graphique. Sous **Où elle passe**, elle dit où l’alcalinité est consommée : dans les squelettes, sur les chauffages et les pompes, et par les bactéries. Cora mesure le total et ne peut pas le répartir entre les trois.
+
+Sur Cora Max, ouvrez-la depuis la carte **Consommation quotidienne** de l’historique de l’alcalinité.
+
 ## Noter l’entretien des sondes {#recording-probe-care}
 
 Touchez **Enregistrer l’entretien de la sonde** (l’icône de capteur dans la barre du haut) et choisissez ce que vous avez fait : étalonner, nettoyer, remplacer, déplacer ou comparer. Cora date cette source, pour qu’un étalonnage récent ne soit pas pris pour une dérive. Plus tard, si la sonde n’est pas d’accord avec autre chose, vous voyez quand elle a été entretenue pour la dernière fois. Plus de détails dans [Association des paramètres](/help/mobile-probes).

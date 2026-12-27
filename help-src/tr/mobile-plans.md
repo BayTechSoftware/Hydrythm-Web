@@ -3,7 +3,7 @@ title: Planlar ve abonelikler
 description: Free, deneme, Essential, Advanced ve Expert planlarında neler var, nasıl abone olunur ya da yükseltilir ve iPhone'da ya da Android'de nasıl iptal edilir.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Bittiğinde hesabınız Free'ye döner. **Hiçbir şey silinmez.** Elinizdeki he
 
 Sesli oturumların kendi sayacı vardır ve her sesli yanıt mesaj hakkınızdan da düşer. Her ücretli plan Reef Buddy'yi, Cora'nın okuduğu laboratuvarlar için ICP yükleme ve analizini, kendi geçmişinizle karşılaştırmayı ve panolar için **Yapay zeka ile tasarla**'yı (her akvaryum için günde en fazla 5 başarılı tasarım; gün UTC gece yarısı sıfırlanır) içerir.
 
+Sump'ınızdaki bir kamera için Skimmer Gözcüsü ücretli bir plan ya da ücretsiz deneme gerektirir. Ayrıntılar [Kameralar](/help/mobile-cameras) sayfasında.
 
 :::note Expert planı Cora Max ekranı değildir
 **Expert planı** bir aboneliktir. **Cora Max**, akvaryumunuzun yanında duran ekrandır. Birine sahip olmak için diğerine ihtiyacınız yoktur.

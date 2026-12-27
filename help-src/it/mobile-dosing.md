@@ -3,7 +3,7 @@ title: Prodotti di dosaggio e calcolatore di dosaggio
 description: Controlla la concentrazione dei tuoi prodotti per alcalinità, calcio e magnesio, aggiungi i tuoi e usa il calcolatore di dosaggio per sapere quanto aggiungere.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 28
+order: 29
 group: Records
 ---
 
@@ -65,8 +65,9 @@ Qui conta il volume. Se è sbagliato del 20%, anche le dosi sono sbagliate del 2
 
 Quando Cora vede sia i tuoi dosaggi sia le tue letture, può calcolare quanto consuma la vasca e dirti quando il consumo cambia.
 
-Anche la tua pompa dosometrica può contare. Nella pagina di un ReefDose, attiva **Usa la pompa dosometrica per il consumo** e imposta **Conta come** per ogni testina: tocca **Seleziona prodotto…** e scegli il prodotto che contiene quella testina. Reef Buddy usa allora il volume giornaliero che la pompa è programmata per dosare, al posto della stima dal tuo programma di dosaggio, e lo stesso fanno il consiglio di dosaggio ICP e l'Assistant. Una testina ferma viene esclusa; una testina in pausa fino a mezzanotte conta ancora. Anche il [calcolatore di dosaggio](/help/mobile-dosing#the-dose-calculator) si apre sul prodotto di una testina che dosa il parametro, anche con l'interruttore spento.
+Anche la tua pompa dosometrica può contare. Nella pagina di un ReefDose o di un Versa, attiva **Usa la pompa dosometrica per il consumo** e imposta **Conta come** per ogni testina: tocca **Seleziona prodotto…** e scegli il prodotto che contiene quella testina. Reef Buddy usa allora il volume giornaliero che la pompa è programmata per dosare, al posto della stima dal tuo programma di dosaggio, e lo stesso fanno il consiglio di dosaggio ICP e l'Assistant. Una testina ferma viene esclusa; una testina in pausa fino a mezzanotte conta ancora. Anche il [calcolatore di dosaggio](/help/mobile-dosing#the-dose-calculator) si apre sul prodotto di una testina che dosa il parametro, anche con l'interruttore spento.
 
+Lo stesso interruttore è nella pagina di una Neptune DŌS, di una pompa dosometrica Jebao o Jecod e di un EcoTech Versa.
 
 Quando il consumo cambia, guarda meglio prima di trarre conclusioni. Un maggiore consumo di alcalinità spesso significa crescita, ma uno spostamento improvviso in un senso o nell'altro può venire anche da una dose saltata, un errore nel test, una precipitazione, un cambio d'acqua o una modifica all'attrezzatura. Controlla cos'altro è cambiato intorno a quella data.
 
@@ -77,4 +78,24 @@ Se hai una pompa dosometrica collegata, come un Neptune DŌS o un Red Sea ReefDo
 Anche un'automazione può dosare da una testa DŌS, con un limite di 10 mL per testa al giorno, a meno che tu non imposti un limite giornaliero per quella testa nelle sue impostazioni. Vedi [Automazioni e scene](/help/mobile-automation#actions).
 
 Una testa ReefDose ha una propria **Dose giornaliera massima**, all'inizio 300 mL al giorno. Limita quanto possono dosare le automazioni, l'Assistente e la voce, e la cambi nelle impostazioni della testa. Vedi [ReefDose](/help/mobile-device-control#reefdose).
+
+## Controllare i tuoi prodotti insieme {#check-products}
+
+Cora può confrontare i prodotti che hai impostato per una vasca con le istruzioni dei produttori e con gli avvisi di sicurezza.
+
+Apri il [profilo](/help/mobile-tank-profile) della vasca, vai a **Dosaggio** e tocca **Controlla i miei prodotti di dosaggio**. Sono compresi i prodotti che hai assegnato alle testine dei tuoi dosatori con **Conta come**. I programmi sui tuoi dosatori non vengono controllati.
+
+La riga in alto conta i tuoi prodotti, per esempio **Prodotti riconosciuti: 3 su 4. Contenuto interamente noto: 2. Informazioni insufficienti: 2.** Riconosciuto significa che Cora conosce il prodotto dal nome. Contenuto interamente noto significa che il produttore dice tutto quello che c'è dentro. Informazioni insufficienti conta gli altri: Cora non può controllare tutte le loro coppie. La riga non dice che i tuoi prodotti siano sicuri insieme.
+
+- **Pericolo** viene per primo: un rischio per persone o animali.
+- **Da non usare insieme** e **Da tenere separati** indicano i prodotti e che cosa dicono le istruzioni.
+- **Stessa funzione** elenca i prodotti che alzano o abbassano la stessa cosa. Contali insieme.
+- **Testa l'acqua** mostra quali test chiedono i produttori.
+- **Cora non può controllare** elenca i prodotti che Cora non conosce o di cui non ha le istruzioni.
+
+:::warning Nessun avviso non vuol dire sì
+Cora avvisa di ciò che sa. Nessun avviso non vuol dire che due prodotti siano sicuri insieme. Leggi ogni etichetta.
+:::
+
+Il controllo non suggerisce mai una dose, non verifica quantità o orari e non cambia il tuo programma.
 

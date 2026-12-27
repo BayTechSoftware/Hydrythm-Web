@@ -3,7 +3,7 @@ title: Automatisations sur Cora Max
 description: Créez, activez, modifiez et supprimez des automatisations sur Cora Max : déclencheurs, conditions, branches Si et À tout moment, étapes, heures et historique.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Touchez **Ajouter un déclencheur**. Choisissez un **Type**, remplissez ses cham
 | **Quand un nourrissage commence** | Un nourrissage démarre sur l’aquarium. Choisissez **Nourrissage de** : **N'importe quel nourrissage**, **Cycle de nourrissage Neptune Apex**, **Nourrissage pompe Jecod** ou **Un nourrissage lancé par Cora** (depuis Cora Mobile, une automatisation ou Cora Assistant). Utilisez-le pour couper une pompe ou un écumeur à chaque nourrissage |
 
 **Quand une prise s’allume ou s’éteint** se déclenche quand Cora voit la prise changer : il peut donc suivre la commutation avec un peu de retard. Une prise qui passe entre auto et manuel sans être commutée ne compte pas. Une automatisation qui commute la prise même qu’elle surveille attend au moins 2 minutes avant de pouvoir s’exécuter à nouveau. Quand il n’y a rien à choisir, il est indiqué *Aucune prise à surveiller pour l’instant.*
+Cela marche aussi pour les prises Meross. Les prises Apex sont ouvertes à tous.
 
 :::tip Soyez prévenu quand un appareil Cora décroche
 Une automatisation avec **Quand un appareil Cora se déconnecte ou se reconnecte** et l’étape **M’envoyer une notification** vous prévient quand le Cora Max qui lit votre équipement perd l’alimentation ou le Wi-Fi. Pour l’équipement d’une autre marque (Neptune Apex, Red Sea, etc.), choisissez **Quand une alerte se déclenche** puis **Un appareil ne répond plus**.
@@ -79,6 +80,7 @@ Avec **Quand une alerte se déclenche**, la liste **Alerte** propose :
 | **Un problème d'appareil précis** | Un problème que vous choisissez dans la liste suivante |
 | **Une alerte sur une mesure** | Une alerte sur une seule mesure que vous choisissez |
 
+La surveillance de l’écumeur ajoute deux choix : **Godet de l’écumeur plein** et **Production de l’écumeur modifiée**. Pour **Un appareil ne répond plus**, vous voyez aussi EcoTech (réseau, éclairage, doseur), Caméra, Inkbird, Hydor, GNC et ATI.
 
 Les problèmes d’appareil que vous pouvez choisir :
 
@@ -87,6 +89,10 @@ Les problèmes d’appareil que vous pouvez choisir :
 - Une panne de pompe de brassage Jecod
 - **Panne de pompe AquaWiz**, **Niveau d'eau AquaWiz**, **Sonde pH AquaWiz en panne** et **Sonde pH AquaWiz en fin de vie**
 - **Défaut ReefATO+**, **Défaut ReefMat**, **Défaut ReefDose** et **Défaut ReefRun**
+- **Panne d'un appareil EcoTech**, **Éclairage EcoTech trop chaud** et **L'horloge EcoTech est décalée**
+- **Éclairage GNC trop chaud**
+- **ATI Straton trop chaud** et **Horloge de l'ATI Straton décalée**
+- **Versa toujours en pause après un nourrissage**
 
 ## Conditions {#conditions}
 
@@ -98,12 +104,14 @@ Les conditions décident si les étapes d’un bloc s’exécutent. Sous **Si** 
 | **Mesure dans ou hors d’une plage** | Une **Mesure** par rapport à un **Min** et un **Max**. Activez **Dans la plage** pour « entre », désactivez pour « hors de ». Le min doit être inférieur au max |
 | **Alerte active ou levée** | Si une **Alerte** est active en ce moment (**Est active**) ou non |
 | **Prise Apex allumée ou éteinte** | Une **Prise** Apex, **Est allumé** ou éteinte |
+| **Une prise Meross est allumée ou éteinte** | Cette prise, allumée ou éteinte |
 | **Appareil Cora en ligne ou hors ligne** | Un **Appareil**, **Est en ligne** ou hors ligne |
 | **L'appareil tourne, remplit, est en nourrissage, en pause ou dans un mode** | Choisissez un **Appareil et état**, puis s’il est dans cet état ou non. Les états sont **En marche**, **Remplit**, **Mode nourrissage actif** et **En pause**, chacun avec son contraire. Un appareil qui n’a pas donné de nouvelles récemment est considéré comme inconnu, et la condition n’est alors pas remplie. Si aucun appareil de l’aquarium n’indique ce qu’il fait, la liste dit *Aucun appareil de cet aquarium n'indique encore ce qu'il fait.* |
 | **Heure de la journée** | Une plage, **De** et **À**. Les deux heures doivent être différentes |
 
 Quand un bloc a plusieurs conditions, choisissez comment elles se combinent : **Toutes ces conditions** ou **Une de ces conditions**.
 
+Une condition d’état d’appareil couvre aussi un ATI Straton dans un mode temporisé (**Dans un mode temporisé**, ou **En mode Dim**, **En mode Photo**, etc.).
 
 ## Si, Sinon si et À tout moment {#branches}
 

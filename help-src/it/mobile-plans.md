@@ -3,7 +3,7 @@ title: Piani e abbonamenti
 description: Cosa comprendono i piani Free, prova, Essential, Advanced ed Expert, come abbonarti o passare a un piano superiore, dove vedere i consumi e come annullare.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Ci sono tre piani, **Essential**, **Advanced** e **Expert**, ciascuno mensile o 
 
 Le sessioni vocali hanno un conteggio a parte, e ogni risposta a voce consuma anche la tua quota di messaggi. Ogni piano a pagamento comprende Reef Buddy, il caricamento e l'analisi ICP per i laboratori che Cora sa leggere, il confronto con il tuo storico e **Progetta con l'IA** per le dashboard (fino a 5 design riusciti al giorno per ogni vasca; il giorno si azzera a mezzanotte UTC).
 
+Il Controllo schiumatoio per una telecamera sulla tua sump richiede un piano a pagamento o la prova gratuita. Di più in [Telecamere](/help/mobile-cameras).
 
 :::note Il piano Expert non è lo schermo Cora Max
 Il **piano Expert** è un abbonamento. **Cora Max** è lo schermo che sta accanto alla vasca. Non ti serve l'uno per avere l'altro.

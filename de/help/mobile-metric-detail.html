@@ -95,6 +95,13 @@
 <li><a href="/de/help/mobile-schedules">Ausrüstung planen</a></li>
 <li><a href="/de/help/mobile-probes">Parameterzuordnung und Sonden</a></li>
 <li><a href="/de/help/mobile-consumables">Verbrauchsmaterial und Nachfüllwarnungen</a></li>
+<li><a href="/de/help/mobile-cameras">Kameras und Skimmer-Wächter</a></li>
+<li><a href="/de/help/mobile-ecotech">EcoTech-Leuchten und -Dosierpumpen</a></li>
+<li><a href="/de/help/mobile-gnc">GNC-Leuchten</a></li>
+<li><a href="/de/help/mobile-straton">ATI-Straton-X-Leuchten</a></li>
+<li><a href="/de/help/mobile-hydor">Hydor Koralia Wi-Fi Pumpen</a></li>
+<li><a href="/de/help/mobile-meross">Meross-Steckdosenleisten</a></li>
+<li><a href="/de/help/mobile-lights">Leuchtengruppen, Lichtkarte und Anordnung</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Warnungen und Automatisierung</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/de/help/mobile-maintenance">Wartung</a></li>
 <li><a href="/de/help/mobile-livestock">Besatz</a></li>
 <li><a href="/de/help/mobile-activity">Aktivitätsprotokoll und Zeitleiste</a></li>
+<li><a href="/de/help/mobile-stocking">Bevor du ein Tier kaufst</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligenz</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/de/help/mobile-assistant">Cora fragen</a></li>
 <li><a href="/de/help/mobile-icp-health">ICP und Gesundheitsberichte</a></li>
 <li><a href="/de/help/mobile-journeys">Geführte Journeys</a></li>
+<li><a href="/de/help/mobile-library">Die Bibliothek für Fische, Korallen und Wirbellose</a></li>
+<li><a href="/de/help/mobile-supplements">Die Supplement-Bibliothek</a></li>
+<li><a href="/de/help/mobile-pests">Schädlinge, Algen und unbekannte Gäste</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Einstellungen und Konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/de/help/max-controls">Steckdosen und Steuerung</a></li>
 <li><a href="/de/help/max-device-control">Ausrüstung mit Cora Max steuern</a></li>
 <li><a href="/de/help/max-devices">Geräte und Gerätezustand</a></li>
+<li><a href="/de/help/max-meross">Meross-Steckdosenleisten am Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Warnungen und Automatisierung</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligenz</summary><ul>
 <li><a href="/de/help/max-intelligence">Reef Buddy und Berichte</a></li>
 <li><a href="/de/help/max-voice">Mit Cora sprechen</a></li>
+<li><a href="/de/help/max-knowledge">Cora Knowledge auf Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Einstellungen und Konto</summary><ul>
@@ -173,7 +186,7 @@
       <nav class="crumbs" aria-label="Navigationspfad"><ol><li><a href="/de/help/">Hilfe</a></li><li><a href="/de/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/de/help/mobile-dashboard">Dein Dashboard</a></li></ol></nav>
       <h1>Einen Wasserwert genauer ansehen</h1>
       
-      <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#what-you-get">Was du bekommst</a></li><li><a href="#reading-the-chart">Das Diagramm lesen</a></li><li><a href="#choosing-a-range">Einen Zeitraum wählen</a></li><li><a href="#comparing-sources">Quellen vergleichen</a></li><li><a href="#choosing-which-source-a-widget-trusts">Festlegen, welcher Quelle ein Messwert folgt</a></li><li><a href="#excluding-a-bad-reading">Einen falschen Messwert ausschließen</a></li><li><a href="#recording-probe-care">Sondenpflege erfassen</a></li><li><a href="#logging-a-reading-by-hand">Einen Messwert von Hand eintragen</a></li></ul></nav>
+      <nav class="toc" aria-label="Auf dieser Seite"><p>Auf dieser Seite</p><ul><li><a href="#what-you-get">Was du bekommst</a></li><li><a href="#reading-the-chart">Das Diagramm lesen</a></li><li><a href="#choosing-a-range">Einen Zeitraum wählen</a></li><li><a href="#comparing-sources">Quellen vergleichen</a></li><li><a href="#choosing-which-source-a-widget-trusts">Festlegen, welcher Quelle ein Messwert folgt</a></li><li><a href="#excluding-a-bad-reading">Einen falschen Messwert ausschließen</a></li><li><a href="#alkalinity-use">Wohin geht meine Alkalinität?</a></li><li><a href="#recording-probe-care">Sondenpflege erfassen</a></li><li><a href="#logging-a-reading-by-hand">Einen Messwert von Hand eintragen</a></li></ul></nav>
 <p>Ein Widget zeigt dir eine Zahl. Tippe darauf, um die Geschichte hinter dieser Zahl zu sehen.</p>
 <p>Es gibt zwei Wege hinein. Tippe auf ein Widget auf dem Dashboard, oder tippe unter <strong>Mehr für dieses Becken → Aufzeichnungen</strong> auf <strong>Verlauf</strong> und wähl einen Wasserwert. <strong>Verlauf</strong> listet jeden Wasserwert mit Daten auf, auch einen ohne Widget auf dem Dashboard.</p>
 <h2 id="what-you-get">Was du bekommst</h2>
@@ -200,13 +213,17 @@
 <p>Tippe in der oberen Leiste auf <strong>Messwerte</strong> und dann auf einen Messwert. Cora fragt <strong>Diesen Messwert ausschließen?</strong> und erklärt, dass er in deinem Protokoll bleibt, aber nicht mehr für Durchschnitte, Trends, Erkenntnisse und den Assistenten zählt. Tippe auf <strong>Ausschließen</strong>. Es wird nichts gelöscht, und du kannst ihn auf demselben Weg zurückholen.</p>
 <p>Messwerte, die älter als 90 Tage sind, lassen sich nicht ausschließen oder zurückholen.</p>
 <aside class="cal cal-warning"><p class="cal-t">Schließ falsche Messwerte aus, keine unwillkommenen</p><p>Schließ nur einen Messwert aus, von dem du weißt, dass er ungültig ist. Gefällt dir ein Messwert nur nicht, du findest aber keinen Fehler daran, sind es echte Daten. Ihn zu entfernen, macht jeden späteren Vergleich weniger ehrlich.</p></aside>
+<h2 id="alkalinity-use">Wohin geht meine Alkalinität?</h2>
+<p>Mit einem bezahlten Tarif oder der Testphase hat die Karte <strong>Tagesverbrauch</strong> der Alkalinität die Taste <strong>Wohin geht meine Alkalinität?</strong>. Auch die Seite zur Alkalinität unter <a href="/de/help/mobile-library#elements">Wasserchemie</a> führt dorthin.</p>
+<p>Die Seite zeigt, wie stark deine Alkalinität pro Tag fällt oder steigt, was die Dosierung zurückgibt und deine letzten Tage als Diagramm. Unter <strong>Wohin sie geht</strong> steht, wo Alkalinität verbraucht wird: im Skelett, an Heizern und Pumpen und von Bakterien. Cora misst die Summe und kann sie nicht auf die drei aufteilen.</p>
+<p>Auf Cora Max öffnest du sie über die Karte <strong>Tagesverbrauch</strong> im Verlauf der Alkalinität.</p>
 <h2 id="recording-probe-care">Sondenpflege erfassen</h2>
 <p>Tippe auf <strong>Sondenpflege erfassen</strong> (das Sensorsymbol in der oberen Leiste) und wähl, was du gemacht hast: kalibriert, gereinigt, ersetzt, umgesetzt oder verglichen. Cora versieht diese Quelle mit dem Datum, damit eine frische Kalibrierung nicht für Drift gehalten wird. Widerspricht die Sonde später etwas, siehst du, wann sie zuletzt gepflegt wurde. Mehr dazu unter <a href="/de/help/mobile-probes">Parameterzuordnung und Sonden</a>.</p>
 <h2 id="logging-a-reading-by-hand">Einen Messwert von Hand eintragen</h2>
 <p>Messwerte trägst du auf dem Dashboard ein, nicht auf diesem Bildschirm. Tippe unter dem Beckennamen auf <strong>Test eintragen</strong> und gib ein, was dein Testkit anzeigt. Die Liste ist gruppiert, und die Gruppe <strong>Spurenelemente</strong> umfasst Jod, Eisen und Kupfer in µg/L und Kalium in mg/L. Von Hand eingetragene Messwerte zählen genauso viel wie alle anderen. Sie bekommen ihre eigene Quelle und Zeit, erscheinen im Diagramm und fließen in Reef Buddy ein. Mit ihnen prüft Cora auch deine Ausrüstung. Soll das Ergebnis eines Testkits als eigener Parameter getrennt von dem einer Sonde angezeigt werden, wähl es unter <strong>Tests und Laborergebnisse</strong> in der <a href="/de/help/mobile-probes#tests-and-lab-results">Parameterzuordnung</a> aus.</p>
 <aside class="cal cal-note"><p class="cal-t">Cora prüft seltsam aussehende Eingaben nach</p><p>Liegt ein Wert weit weg von dem, wo das Becken bisher war, bittet Cora dich vor dem Speichern um Bestätigung. Das fängt ein Komma an der falschen Stelle ab oder einen Messwert, der beim falschen Wasserwert eingetragen wurde. Bestätigst du, wird der Messwert wie gewohnt gespeichert.</p></aside>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-dashboard"><span>Zurück</span><b>Dein Dashboard lesen</b></a><a class="pn-n" href="/de/help/mobile-dashboard-editing"><span>Weiter</span><b>Dein Dashboard bearbeiten</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.428 und Cora Mobile 1.4.77. Zuletzt geprüft am 2026-12-22.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.443 und Cora Mobile 1.4.87. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -597,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=3fe2a50e6e').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=8286690f66').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

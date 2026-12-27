@@ -2,7 +2,7 @@
 title: Controllare la tua attrezzatura
 description: Apri la pagina di un dispositivo per vederne lo stato in tempo reale e comandare prese, pompe, teste di dosaggio e tester, marca per marca.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ Quando sei lontano dalla rete dell'unità, Cora Mobile invia i comandi Red Sea t
 
 ![La pagina di un ReefDose 4 in Cora Mobile](img/mobile-reefdose.webp "Lo stato, le teste e il totale di oggi, Usa la pompa dosometrica per i consumi, poi ogni testa di dosaggio.")
 
-Per ogni testa puoi impostare **Dose al giorno** e **Rimanente nella bottiglia**, usare **Dosa ora** e **Attiva programmazione**. Gli avvisi di rifornimento si impostano per testa con **Avvisi** nel menu a tre puntini, come descritto in [Avvisi della pompa dosometrica](#doser-alerts).
+Per ogni testa puoi impostare **Dose al giorno** e **Rimanente nella bottiglia**, usare **Dosa ora** e **Attiva programmazione**. Gli avvisi di rifornimento si impostano per testa con **Avvisi** nel menu a tre puntini, come descritto in [Avvisi della pompa dosometrica](#doser-alerts). Quando una testa ha un prodotto in **Conta come**, **Apri la scheda del prodotto** sulla testa porta alla pagina di quel prodotto.
 
-Ogni testa ha una **Dose giornaliera massima**, all'inizio 300 mL al giorno. Limita quanto possono dosare in un giorno le automazioni, l'Assistente, la voce e la dose giornaliera che imposti. Tocca il riquadro **Dose giornaliera massima**, inserisci i mL al giorno (più di 0, fino a 10.000) e salva, oppure tocca **Usa il valore predefinito**. Oltre il limite Cora dice *40 mL superano la dose giornaliera massima di 30 mL di questa testa. Alza prima la dose giornaliera massima nelle impostazioni di questa testa.* Un Neptune DŌS mantiene il proprio **Limite giornaliero per automazioni e Assistente**, all'inizio 10 mL.
+Ogni testa ha una **Dose giornaliera massima**, all'inizio 300 mL al giorno. Limita quanto possono dosare in un giorno le automazioni, l'Assistente, la voce e la dose giornaliera che imposti. Tocca il riquadro **Dose giornaliera massima**, inserisci i mL al giorno (più di 0, fino a 10.000) e salva, oppure tocca **Usa il valore predefinito**. Oltre il limite Cora dice *40 mL superano la dose giornaliera massima di 30 mL di questa testa. Alza prima la dose giornaliera massima nelle impostazioni di questa testa.* Gli altri dosatori condividono questa impostazione. Un Versa parte da 500 mL. Un Neptune DŌS mantiene il proprio **Limite giornaliero per automazioni e Assistente**, all'inizio 10 mL.
 
 La sezione **Dosaggio** mostra le **Prossime dosi**, quanto ha dosato oggi ogni testa (**Dosato oggi finora**) e **Dosato per testa** negli **Ultimi 7 giorni** o in **Totale**. Cora legge questi dati mentre un Cora Max o il tuo telefono è sulla rete di casa.
 
@@ -186,7 +186,7 @@ I valori predefiniti e gli altri materiali di consumo sono in [Materiali di cons
 
 ## Pompe Jecod / Jebao {#jecod}
 
-La pagina della pompa mostra lo schema d'onda attuale (modalità) e l'intensità, e puoi cambiarli entrambi. Ogni pagina di pompa di movimento in Cora Mobile (Jecod) ha la stessa struttura: lo stato nella riga del titolo, accanto al nome della pompa, poi la scheda in alto con l'interruttore e **Alimentazione**, poi un selettore con **Manuale** e **Programmazione** e una scheda per ciascuno. Il selettore segna quello in corso con *· in corso*, e la pagina si apre su di esso.
+La pagina della pompa mostra lo schema d'onda attuale (modalità) e l'intensità, e puoi cambiarli entrambi. Ogni pagina di pompa di movimento in Cora Mobile (Jecod e Hydor) ha la stessa struttura: lo stato nella riga del titolo, accanto al nome della pompa, poi la scheda in alto con l'interruttore e **Alimentazione**, poi un selettore con **Manuale** e **Programmazione** e una scheda per ciascuno. Il selettore segna quello in corso con *· in corso*, e la pagina si apre su di esso.
 
 Ogni modifica alla programmazione passa dall'editor della programmazione, e non viene inviato nulla finché non tocchi **Applica** lì. Creare una programmazione giornaliera, e copiarla da altre pompe o su altre pompe, salvarla o condividerla, è spiegato in [Programmare l'attrezzatura](/help/mobile-schedules).
 
@@ -212,6 +212,7 @@ Una pompa Bluetooth deve essere a portata del telefono per avviare un'alimentazi
 
 Nell'editor del programma, **Anti-sync da** carica la giornata di un'altra pompa Jecod della stessa vasca nell'editor di questa pompa, con ogni velocità invertita: il 30 % di là diventa 70 % qui. I periodi di arresto e di alimentazione restano come sono. Scegli l'altra pompa in **In opposizione a quale pompa?** A questa pompa non viene inviato nulla finché non tocchi **Applica**. Se nessun'altra pompa Jecod della vasca ha un programma, Cora dice *Nessun'altra pompa Jecod di questa vasca ha un programma da invertire.*
 
+Una pompa dosometrica Jecod apre una pagina che mostra il piano di ogni testina, in sola lettura, e una sezione **Consumo**: **Usa la pompa dosometrica per il consumo** è un solo interruttore per la pompa, e ogni testina ha il proprio prodotto **Conta come**. Reef Buddy conta il volume giornaliero della programmazione di una testina finché il suo programma è attivo e dosa ogni giorno. Vedi [Consumo](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ Se la tua unità segue il suo contenitore, Cora ti avvisa quando l'integratore s
 
 Una regola o una scena può chiedere una lettura fresca con il passo **Leggi l'AquaWiz ora**. Legge al massimo una volta ogni 15 minuti per AquaWiz, e una regola eseguita prima salta la lettura.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor e telecamere {#ecotech-inkbird-cameras}
+
+Hanno le loro pagine:
+
+- Luci EcoTech Radion e pompe dosometriche Versa: [Plafoniere e pompe dosometriche EcoTech](/help/mobile-ecotech)
+- Plafoniere GNC (BluRay X): [Plafoniere GNC](/help/mobile-gnc)
+- Plafoniere ATI Straton X: [Plafoniere ATI Straton X](/help/mobile-straton)
+- Pompe di movimento Hydor Koralia Wi-Fi: [Pompe Hydor Koralia Wi-Fi](/help/mobile-hydor)
+- I monitor dell'aria della stanza Inkbird riportano solo letture, quindi non c'è niente da comandare: [Collegare la tua attrezzatura](/help/mobile-connections#inkbird-room-air-monitor)
+- Telecamere e Controllo schiumatoio: [Telecamere e Controllo schiumatoio](/help/mobile-cameras)
 
 
 ## Cosa succede dopo che hai cambiato qualcosa {#what-happens-after-you-change-something}

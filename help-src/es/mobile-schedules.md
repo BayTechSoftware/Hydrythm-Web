@@ -9,7 +9,7 @@ group: Equipment
 
 Usa esta página para darle a una bomba Jecod un **programa diario**: un conjunto de periodos, cada uno con su intensidad, que se repite todos los días. Ábrela desde **Dispositivos** → toca la bomba.
 
-Las luces y bombas de otras marcas tienen sus horarios en sus propias páginas: ReefDose de Red Sea en [Controlar tus equipos](/help/mobile-device-control#red-sea).
+Las luces y bombas de otras marcas tienen sus horarios en sus propias páginas: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor), y ReefDose de Red Sea en [Controlar tus equipos](/help/mobile-device-control#red-sea).
 
 ![La página de una bomba Jecod en Cora Mobile con su horario](img/mobile-schedules.webp "Modo alimentación y Modo manual, lo que hace la bomba ahora mismo y después su horario con el gráfico del día.")
 
@@ -49,6 +49,8 @@ Toca **Aplicar** abajo para enviar el horario a la bomba. Cora escribe todo el d
 El menú ⋮ tiene **Copiar de otra bomba**, **Anti-sync desde**, **Copiar a otras bombas**, **Cargar…** y **Guardar como…**.
 
 
+Una bomba Hydor Koralia Wi-Fi usa el mismo editor, con planes a la hora en punto o y media que se repiten cada día. La bomba Hydor solo recibe órdenes, así que su página muestra el horario que Cora envió por última vez, no lo que la bomba informa. Mira [Bombas Hydor](/help/mobile-hydor#schedule).
+
 :::warning Aplicar escribe el horario en el propio equipo
 Al tocar **Aplicar** en el editor o en **Ajustar velocidad**, el programa se envía al equipo, que lo sigue con su propio reloj. Sigue funcionando aunque Cora no pueda conectarse con él.
 :::
@@ -57,8 +59,8 @@ Al tocar **Aplicar** en el editor o en **Ajustar velocidad**, el programa se env
 
 Si tienes varias bombas que deben funcionar igual, crea un programa y cópialo. Puedes copiar en los dos sentidos, y no se envía nada hasta que tocas **Aplicar**.
 
-- **Copiar de…** (en **Horarios**; en el menú ⋮ del editor es **Copiar de otra bomba**) toma el horario de otra bomba de circulación de cualquiera de tus acuarios. Cada periodo recibe el modo más parecido que tenga esta bomba, las velocidades se ajustan a lo que puede dar, y **Qué cambia en esta bomba** muestra cada cambio. **Cargar en el editor** pone la copia en el editor de esta bomba, donde puedes ajustarla y luego tocar **Aplicar**. Una bomba cuyo horario Cora aún no ha leído aparece en gris, con el motivo.
-- **Copiar horario a…** pasa el día de esta bomba a otras bombas de cualquiera de tus acuarios, cada una listada como *Acuario · Bomba*. Marca las bombas y toca **Revisar**. Todavía no se envía nada. **Revisar copias** muestra cada bomba con su estado, **Sin guardar**, **Guardado en la bomba** o **Error** con el motivo, y cuántos cambios recibe. **Abrir editor** abre el editor propio de esa bomba con el día copiado, con su propio **Aplicar**, que lo envía solo a esa bomba. Si un guardado falla, el borrador se conserva para que puedas intentarlo de nuevo. Si sales con bombas sin guardar, Cora pregunta primero *¿Descartar las copias sin guardar?*
+- **Copiar de…** (en **Horarios**; en el menú ⋮ del editor es **Copiar de otra bomba**) toma el horario de otra bomba de circulación de cualquiera de tus acuarios: una bomba Jecod o Hydor. Cada periodo recibe el modo más parecido que tenga esta bomba, las velocidades se ajustan a lo que puede dar, y **Qué cambia en esta bomba** muestra cada cambio. **Cargar en el editor** pone la copia en el editor de esta bomba, donde puedes ajustarla y luego tocar **Aplicar**. Una bomba cuyo horario Cora aún no ha leído aparece en gris, con el motivo.
+- **Copiar horario a…** pasa el día de esta bomba a otras bombas de cualquiera de tus acuarios (Jecod o Hydor), cada una listada como *Acuario · Bomba*. Marca las bombas y toca **Revisar**. Todavía no se envía nada. **Revisar copias** muestra cada bomba con su estado, **Sin guardar**, **Guardado en la bomba** o **Error** con el motivo, y cuántos cambios recibe. **Abrir editor** abre el editor propio de esa bomba con el día copiado, con su propio **Aplicar**, que lo envía solo a esa bomba. Si un guardado falla, el borrador se conserva para que puedas intentarlo de nuevo. Si sales con bombas sin guardar, Cora pregunta primero *¿Descartar las copias sin guardar?*
 
 ## Guardar y compartir un horario
 

@@ -87,6 +87,7 @@ Some cards only show when there's something to say. Most of them sit under the f
 
 | Card | When it shows | What to tap |
 |---|---|---|
+| **New version** | A newer version of Cora is in the App Store or on Google Play. It sits under the logo, on every tank | **Update**. On iPhone it opens the App Store. On Android the update downloads in the background, then tap **Restart**. The **X** hides the line for a week |
 | **Log your first water test** | No readings and no linked equipment | The card. See [Setting up Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **Starting a new tank?** | On a tank with no readings at all. Once you've started, it becomes **Continue cycling** | The card, to start guided cycling. See [Guided journeys](/help/mobile-journeys) |
 | **Lab result from {lab} is waiting.** | A lab sent a result and Cora needs to know which tank it's for | **Choose tank**. See [ICP and health reports](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Some cards only show when there's something to say. Most of them sit under the f
 | *No readings yet* (under **Parameters**) | The tank has no readings yet | **Configure tank** |
 | *Couldn't reach your readings: showing what's cached.* (under **Parameters**) | Cora can't load the latest readings, often with no connection | **Retry** |
 
+A tank with a camera also has a **Cameras** section. Tap **Watch live** to see the picture.
 
 ## More for this tank {#below-the-widgets}
 

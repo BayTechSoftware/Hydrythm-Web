@@ -3,7 +3,7 @@ title: Ścieżki z przewodnikiem
 description: Rozpocznij ścieżkę cyklowania nowego akwarium, przejdź ją do końca i krok po kroku uporaj się z problemem dinoflagellatów.
 section: Cora Mobile
 reviewed: 2026-10-22
-order: 35
+order: 37
 group: Intelligence
 ---
 
@@ -29,15 +29,26 @@ To ścieżka dla akwarium, które nie jest jeszcze gotowe na obsadę. Podczas cy
 
 Ekran ścieżki, **Nowe akwarium: cyklowanie**, ma **Twoją listę kontrolną konfiguracji** z krokami przygotowania akwarium i zaszczepienia go bakteriami oraz krótkim wyjaśnieniem dlaczego i jak przy każdym z nich. Odhaczaj je na bieżąco.
 
+Najpierw Cora pyta: **Jak startujesz to akwarium?** Odpowiedź decyduje o krokach:
+
+- **Sucha skała lub suchy piasek**: dodajesz amoniak, żeby nakarmić bakterie. Amoniak i azotyny muszą wzrosnąć i spaść z powrotem do zera.
+- **Żywa skała z życiem na niej**: nie dodajesz amoniaku, bo zaszkodziłby temu życiu. Amoniak i azotyny muszą pozostać na zerze przez kilka dni.
+
+Trochę obu? Wybierz żywą skałę. Dotknij **Zmień**, żeby później zmienić odpowiedź. Dopóki nie odpowiesz, a także zawsze, gdy w akwarium zapisano zwierzęta, Cora nigdy nie każe dodawać amoniaku.
+
 Dotknij **Zapisz test**, żeby dodać test na amoniak, azotyny i azotany. Wpisz to, co pokazał test, resztę zostaw pustą i dotknij **Zapisz test**. Testuj co dwa, trzy dni. Na podstawie tych odczytów Cora ustala Twój etap:
 
 | Etap | Co się dzieje |
 |---|---|
-| **Zapisz swój pierwszy test** | Nic jeszcze nie zapisano. Ścieżka potrzebuje liczb, żeby ustalić etap |
-| **Gotowe do rozpoczęcia** | Wszystko jest blisko zera i nie ma jeszcze azotanów. Amoniaku nie dodano albo jeszcze nie zaczął się przekształcać |
-| **Etap amoniaku** | Pierwsza kolonia rośnie i zjada amoniak |
-| **Etap azotynu: w połowie drogi** | Druga kolonia usuwa azotyny. To zwykle najdłuższy odcinek i ten, przy którym ludzie myślą, że coś poszło nie tak, bo liczby przestają się zmieniać |
-| **Wygląda na zacyklowane** | Amoniaku i azotynów już nie ma, a azotany są obecne. Zanim oznaczysz akwarium jako zacyklowane, zrób końcowe sprawdzenie z ekranu |
+| **Najpierw jedno pytanie** | Cora jeszcze nie wie, jak startujesz akwarium. Odpowiedz na pytanie u góry |
+| **Jeszcze nie rozpoczęto** | Nie ma jeszcze testu albo amoniak nigdy nie wzrósł. Zero pierwszego dnia niczego nie dowodzi |
+| **Bakterie jeszcze się namnażają** | Amoniak lub azotyny są nadal widoczne albo jest dopiero jeden niski test. Etap azotynów trwa zwykle najdłużej |
+| **Na razie zero** | Przy żywej skale lub zwierzętach: oba są na zerze i muszą tam pozostać przez kilka dni |
+| **W wodzie widać zanieczyszczenia** | Przy żywej skale: widać amoniak lub azotyny. Być może coś na skale obumiera. Nie dodawaj amoniaku ani zwierząt |
+| **Gotowe do potwierdzenia** | Twoje testy to pokazują. Zrób ostatnie sprawdzenie podane na ekranie, a potem potwierdź |
+| **Potrzebny jest nowy test** | Brakuje testu albo ma on ponad 4 dni. Cora mówi, którego. Zobaczysz to też, gdy akwarium oznaczono, choć testy tego nie pokazują |
+| **Najpierw to sprawdź** | Coś najpierw wymaga uwagi, na przykład niskie pH albo amoniak w akwarium ze zwierzętami |
+| **Gotowe na kilka pierwszych zwierząt** | Gotowość jest potwierdzona, a ostatnie testy wynoszą zero. Dodaj 2 lub 3 małe, odporne ryby |
 
 Rząd kropek u góry (**Start**, **Zaszczepić**, **Testuj**, **Potwierdź**) pokazuje, jak daleko jesteś. Każdy etap listy ma krótkie dlaczego i jak, **Znane fakty**, co do których zgadza się większość akwarystów morskich, oraz przypomnienie, że to ogólne wskazówki. Cora nie podaje tu dawek produktów: kieruj się etykietą używanego preparatu z bakteriami.
 
@@ -46,27 +57,32 @@ Rząd kropek u góry (**Start**, **Zaszczepić**, **Testuj**, **Potwierdź**) po
 Żeby poznać drugą opinię, dotknij **Zapytaj Cora o cyklowanie**. Otworzy się [Cora Assistant](/help/mobile-assistant) z pytaniem o Twoje ostatnie odczyty.
 
 :::warning Trzy rzeczy mogą zatrzymać cykl
-**Amoniak lub azotyny powyżej 5 ppm** hamują bakterie, które próbujesz wyhodować. Jeśli przesadzisz, częściowa podmiana wody je obniży. **pH poniżej 7** też je hamuje. Podobnie **temperatura wody poza zakresem 25 do 30 °C (77 do 86 °F)**, która może też stresować zwierzęta. Ścieżka ostrzega, gdy któraś z tych rzeczy się zdarzy, a Cora wysyła powiadomienie, gdy wartość wychodzi poza zakres, i kolejne, gdy do niego wraca. Te alerty bezpieczeństwa są bezpłatne w każdym planie i są radą, nie poleceniem.
+**Amoniak lub azotyny powyżej 5 ppm** mogą spowolnić bakterie, które próbujesz wyhodować. Jeśli przesadzisz, częściowa podmiana wody je obniży. **pH poniżej 7** też je hamuje. Podobnie **temperatura wody poza zakresem 25 do 30 °C (77 do 86 °F)**, która może też stresować zwierzęta. Ścieżka ostrzega, gdy któraś z tych rzeczy się zdarzy, a Cora wysyła powiadomienie, gdy wartość wychodzi poza zakres, i kolejne, gdy do niego wraca. Te alerty bezpieczeństwa są bezpłatne w każdym planie i są radą, nie poleceniem. Gdy w akwarium są zwierzęta, Cora ostrzega już od 0,5 ppm amoniaku, bo może im zaszkodzić. Jeśli amoniak lub azotyny prawie się nie zmieniają przez tygodnie, Cora o tym mówi i podaje, co sprawdzić.
 :::
 
 :::note Zapisuj wszystkie trzy testy
-Cora pokazuje **Wygląda na zacyklowane** dopiero wtedy, gdy amoniak i azotyny zostały *zmierzone* na zerze lub blisko zera (0,25 ppm albo mniej), a azotany są obecne. Same azotany nie wystarczą. Woda wyjściowa często je zawiera, a same mogłyby wyglądać jak zakończony cykl i skusić do zbyt wczesnego wpuszczenia obsady.
+Dla Cora amoniak i azotyny zniknęły dopiero wtedy, gdy *zmierzono* je poniżej 0,2 ppm, i nigdy na podstawie jednego niskiego testu. Przy suchej skale Cora zwykle chce zobaczyć także azotany. Same azotany nie wystarczą: woda wyjściowa często je zawiera.
 :::
 
 :::note O gotowości decydują odczyty
-Ścieżka ocenia gotowość na podstawie tego, co zapisano. Liczba tygodni się nie liczy. Jeśli nie testujesz przez dwa tygodnie, akwarium zostaje tam, gdzie było. Dlatego ścieżka pokazuje, ile czasu minęło od ostatniego testu.
+Ścieżka ocenia gotowość na podstawie tego, co zapisano. Liczba tygodni się nie liczy. Dobra wiadomość opiera się tylko na testach z ostatnich 4 dni, więc po przerwie Cora prosi o nowy.
 :::
 
 ## Twoja osobista interpretacja {#your-personal-read}
 
-Etap, wykres, znane fakty, alerty bezpieczeństwa i świętowanie są bezpłatne w każdym planie. W płatnym planie (Essential, Advanced lub Expert, oraz w bezpłatnym okresie próbnym) ścieżka pokazuje też **Twój cykl, odczytany dla ciebie**: opis twoich odczytów prostym językiem, na przykład jak długo azotyny stoją w miejscu i co często za tym stoi. W planie bezpłatnym w tym miejscu jest **Osobista interpretacja twoich testów**, a dotknięcie jej otwiera plany. To szacunek na podstawie twoich odczytów, nie obietnica. Karta **Dobra robota, cykl wygląda na zakończony** pojawia się też u góry, gdy tylko odczyty wyglądają na zacyklowane. Po oznaczeniu akwarium ścieżka podpowiada, co dalej: zapisuj obsadę, gdy ją dodajesz, ustaw zakresy alertów i połącz kontroler lub sondę.
+Etap, wykres, znane fakty, alerty bezpieczeństwa i świętowanie są bezpłatne w każdym planie. W płatnym planie (Essential, Advanced lub Expert, oraz w bezpłatnym okresie próbnym) ścieżka pokazuje też **Twój cykl, odczytany dla ciebie**: opis twoich odczytów prostym językiem, na przykład jak długo azotyny stoją w miejscu i co często za tym stoi. W planie bezpłatnym w tym miejscu jest **Osobista interpretacja twoich testów**, a dotknięcie jej otwiera plany. To szacunek na podstawie twoich odczytów, nie obietnica. Akwarium uznaje się za gotowe dopiero po twoim potwierdzeniu. Po oznaczeniu akwarium ścieżka podpowiada, co dalej: zapisuj obsadę, gdy ją dodajesz, ustaw zakresy alertów i połącz kontroler lub sondę.
 
 ## Gdy cykl się zakończy
 
-Gdy ścieżka pokaże **Wygląda na zacyklowane**, zrób końcowe sprawdzenie: podaj pełną dawkę amoniaku, około 2 ppm, i przetestuj ponownie po około 24 godzinach. Jeśli amoniak i azotyny są na zerze, a azotany są obecne, cykl jest zakończony.
+Gdy ścieżka pokaże **Gotowe do potwierdzenia**, zrób ostatnie sprawdzenie:
+
+- **Sucha skała, i tylko jeśli w akwarium nie ma żadnego zwierzęcia:** dodaj pełną dawkę amoniaku, około 2 ppm, i zapisz test. Zbadaj ponownie następnego dnia. Amoniak i azotyny muszą być poniżej 0,2 ppm, a azotany obecne.
+- **Żywa skała albo zwierzęta w akwarium:** nie dodawaj amoniaku. Oba muszą wyjść poniżej 0,2 ppm w co najmniej trzech testach w ciągu czterech dni.
 
 1. Dotknij **Oznacz moje akwarium jako zacyklowane**.
 2. Cora zapyta **Oznaczyć akwarium jako zacyklowane?** Dotknij **Tak, zacyklowane** albo **Jeszcze nie**, żeby kontynuować.
+
+Jeśli testy jeszcze tego nie pokazują, Cora mówi, czego brakuje i co może się stać. Decyzja należy do ciebie: **Wróć** albo **Oznacz mimo to**, na przykład po teście, którego nie zapisano. Po wybraniu **Oznacz mimo to** akwarium nie jest pokazywane jako gotowe, dopóki testy tego nie pokażą.
 
 Akwarium przełączy się na normalne monitorowanie i włączy się pełna analiza rafowa. Wpuszczaj obsadę powoli, zaczynając od najbardziej odpornych.
 

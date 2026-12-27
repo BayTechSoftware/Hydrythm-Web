@@ -3,7 +3,7 @@ title: Warnungen auf Cora Max
 description: Was du tust, wenn auf Cora Max eine Warnung erscheint, wie du sie verschiebst oder verwirfst, Warnschwellen an der Wand änderst und den Warnton einstellst.
 section: Cora Max
 reviewed: 2026-12-22
-order: 8
+order: 10
 group: Alerts and automation
 twin: mobile-alerts
 ---
@@ -18,7 +18,9 @@ Wenn ein Messwert den Bereich verlässt, ein Gerät einen Fehler meldet, eine Do
 2. **Verschieben** macht die Warnung auf diesem Cora Max eine Weile still. Die Taste zeigt, wie lange, zum Beispiel **1 Std. schlummern**. Das ist die Abklingzeit, die für diese Warnung in den Warneinstellungen von Cora Mobile festgelegt ist, und sie kann bis zu 1 Woche dauern (praktisch etwa bei einem niedrigen Reagenzstand, der sich tagelang nicht ändert).
 3. **Verwerfen** schließt die Warnung sofort. Sie bleibt auf diesem Bildschirm still, bis das Problem vorbei ist. Kommt es später zurück, bekommst du eine neue Warnung.
 
-Geht es bei der Warnung um eine Dosierpumpe, etwa einen DŌS- oder ReefDose-Kopf, der zur Neige geht, oder eine verpasste Dosierung, hat die Karte zusätzlich eine Taste **DŌS öffnen** oder **ReefDose öffnen**. Sie bringt dich zur Seite dieser Dosierpumpe, wo ihre Warnungen eingestellt werden.
+Geht es bei der Warnung um eine Dosierpumpe, etwa einen DŌS- oder ReefDose-Kopf, der zur Neige geht, oder eine verpasste Dosierung, hat die Karte zusätzlich eine Taste **DŌS öffnen** oder **ReefDose öffnen** (**Versa öffnen** bei einem EcoTech Versa). Sie bringt dich zur Seite dieser Dosierpumpe, wo ihre Warnungen eingestellt werden.
+
+Auch Kameras bekommen eine Warnung *meldet keine Daten mehr*. Cora Max prüft jede Kamera in deinem Netzwerk alle 5 Minuten. Hat eine Kamera 15 Minuten lang nicht geantwortet, bekommst du eine Warnung mit dem Namen der Kamera, und sie verschwindet von selbst, sobald die Kamera wieder antwortet. Die Kamera erscheint unter **Geräte** als online oder offline. Eine Kamera wird erst überwacht, wenn das Cora Max sie mindestens einmal erreicht hat.
 
 
 Zeigt Verschieben oder Verwerfen einen Fehler, versuch es noch einmal. Klappt es weiterhin nicht, siehe [Eine Warnung verschwindet nicht](/help/troubleshooting#an-alert-is-not-clearing).
@@ -56,12 +58,11 @@ Das Schwellenwert-Fenster hat denselben Schalter oben, neben **Warnung an** oder
 
 ## Geräte- und Vorratswarnungen {#doser-alerts}
 
-Ausrüstung mit etwas, das zur Neige geht, hat auf Cora Max im Drei-Punkte-Menü oben rechts auf ihrer Seite den Eintrag **Warnungen**. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea ReefDose, ReefATO+ und ReefMat. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir **Warnungen bei verpasster Dosierung** außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.
+Ausrüstung mit etwas, das zur Neige geht, hat auf Cora Max im Drei-Punkte-Menü oben rechts auf ihrer Seite den Eintrag **Warnungen**. Das sind ein Trident (Reagenzien und Abfall), DŌS-Köpfe, Red Sea ReefDose, ReefATO+ und ReefMat sowie die EcoTech Versa. Bei einer Radion stehen die Warnungen in diesem Menü unter **Einstellungen**. Wähl den Stand, bei dem du Bescheid bekommen willst, und du bekommst eine Benachrichtigung, sobald er unterschritten ist. Bei einem DŌS-Kopf meldet dir **Warnungen bei verpasster Dosierung** außerdem, wenn der Kopf seine geplanten Dosierungen auslässt.
 
 Was jede Dosierpumpen-Warnung bedeutet, steht unter [Dosierpumpen-Warnungen](/help/mobile-device-control#doser-alerts).
 
 Kann Cora Max nach einer manuellen Dosierung nicht bestätigen, dass ein DŌS-Kopf gestoppt hat, steht auf der Seite dieses Kopfes ein roter Banner: Er dosiert vielleicht noch, öffne Apex Fusion und setze ihn wieder auf Auto. Cora Max versucht weiter, ihn zu stoppen, und **Jetzt versuchen zu stoppen** probiert es sofort noch einmal. Du bekommst außerdem einmal eine kritische Benachrichtigung, *„[Kopf]: dosiert möglicherweise noch“*. Hast du den Kopf in Apex Fusion geprüft, tippe auf **Ich habe den Kopf in Fusion geprüft** und bestätige mit **Löschen**. Cora Max hört dann auf, es zu versuchen, und an den Apex wird nichts gesendet.
-
 
 ## Warnton, gesprochene Warnungen und Aufwecken des Bildschirms
 

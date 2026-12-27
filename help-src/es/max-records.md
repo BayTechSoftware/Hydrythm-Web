@@ -2,8 +2,8 @@
 title: Diario, fauna y mantenimiento
 description: Anota una prueba, añade una entrada al diario, registra una comida y marca el mantenimiento en Cora Max, y qué sigues haciendo en el teléfono.
 section: Cora Max
-reviewed: 2026-12-22
-order: 11
+reviewed: 2026-12-27
+order: 13
 group: Records
 twin: mobile-journal
 ---
@@ -56,6 +56,8 @@ Las tareas se añaden y se cambian en el teléfono. Más información en [Manten
 ## Fauna
 
 Es el inventario completo, con lo que está **En el acuario** y lo que **Ya no está en el acuario**. Aquí es solo de consulta. La fauna se añade y se edita en Cora Mobile, y lo que añadas allí aparece enseguida en esta pantalla. Más información en [Fauna](/help/mobile-livestock).
+
+Toca un animal para abrir su página: tus fotos, tu nota y **Tu historial**, lo más reciente primero. **Ficha de la biblioteca**, arriba, abre su ficha. La página es solo para ver; las fotos y notas se añaden en el teléfono.
 
 :::note Un solo registro para todo
 Cada acuario tiene un único diario, un único inventario de fauna y una única lista de mantenimiento. Cora Max y tu teléfono muestran los mismos registros.

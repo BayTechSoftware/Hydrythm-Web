@@ -3,7 +3,7 @@ title: Güncellemeler ve kurtarma
 description: Cora Max kendini nasıl günceller, yükleme penceresi ve güncelleme kanalı, sürümü kontrol etme, Kurtarma PIN'i ve Cora Max açılmazsa ne yapılacağı.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ Aynı ekranda **Güncelleme ayarları** altında:
 Bu ekranın cihazlarınızı okuyup okumadığını ve Cora Cloud'a kaydedip kaydetmediğini görmek için **Ayarlar → Bu ekran → Durum**'a gidin. Her akvaryum için kaç cihazın veri gönderdiği ve son okumanın ne zaman geldiği gösterilir; Apex olan bir akvaryumda ayrıca **Apex yoklaması**, **Son yoklama** ve **Son bulut yazımı** görünür, bir kayıt reddedildiğinde de **Bulut kaydı** çıkar.
 
 Bir güncelleme yavaş iniyorsa aynı ekrandaki **Ağ hız testi** ile bağlantınızı kontrol edin. **Testi başlat**, güncelleme dosyasının en fazla 16 MB'ını Cora Cloud'dan en çok 20 saniye boyunca indirir ve hızı MB/s olarak gösterir.
+
+Bir güncelleme inerken kamera kutucukları ve sayfaları duraklar ve **Güncelleme sırasında duraklatıldı** yazar. **Kameralar duraklatılmış haliyle karşılaştır** testi iki kez çalıştırır, önce kameralar oynarken sonra duraklatılmışken, ve iki hızı da gösterir.
+
 
 ## Bir güncelleme olduğunda
 

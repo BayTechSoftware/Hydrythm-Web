@@ -3,7 +3,7 @@ title: Plany i subskrypcje
 description: Co obejmują plany Free, okres próbny, Essential, Advanced i Expert, jak wykupić subskrypcję albo przejść na wyższy plan, gdzie sprawdzić wykorzystanie i jak anulować.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 38
+order: 44
 group: Settings and account
 ---
 
@@ -62,6 +62,7 @@ Są trzy plany, **Essential**, **Advanced** i **Expert**, każdy z płatnością
 
 Sesje głosowe mają własny licznik, a każda odpowiedź głosowa zużywa też limit wiadomości. Każdy płatny plan obejmuje Reef Buddy, przesyłanie i analizę ICP z laboratoriów, które odczytuje Cora, porównanie z Twoją własną historią oraz **Zaprojektuj z AI** dla paneli (do 5 udanych projektów dziennie dla każdego akwarium; dzień zaczyna się od nowa o północy UTC).
 
+Monitor odpieniacza dla kamery przy sumpie wymaga płatnego planu albo bezpłatnego okresu próbnego. Więcej w [Kamerach](/help/mobile-cameras).
 
 :::note Plan Expert to nie ekran Cora Max
 **Plan Expert** to subskrypcja. **Cora Max** to ekran, który stoi przy akwarium. Jedno nie wymaga drugiego.

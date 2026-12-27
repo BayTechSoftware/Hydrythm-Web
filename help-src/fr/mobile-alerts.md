@@ -3,7 +3,7 @@ title: Alertes et seuils
 description: Réglez la plage saine de chaque mesure, choisissez à quelle fréquence une alerte peut vous prévenir, et découvrez pourquoi un appareil "ne remonte plus de mesures".
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 23
+order: 24
 group: Alerts and automation
 twin: max-alerts
 ---
@@ -97,6 +97,9 @@ Quand le supplément d’alcalinité s’épuise, l’alerte utilise le seuil r�
 Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, vous recevez une fois une notification critique, *« [Tête] : dose peut-être encore »*. Une bannière rouge sur la page de cette tête, sur le téléphone et sur Cora Max, vous dit d’ouvrir Apex Fusion et de remettre la tête sur Auto, et Cora continue d’essayer de l’arrêter. Une fois la tête vérifiée dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** sur la bannière et confirmez. Sur le téléphone, la demande passe par le Cora Max de l’aquarium, et le téléphone indique *« Cora Max a été invité à effacer l’avertissement. Il disparaît ici dès que Cora Max l’a fait. »*
 
 
+Une lampe EcoTech Radion peut déclencher le même genre d’alerte : un défaut (chaleur, ventilateur ou LED), une horloge décalée de plus de 5 minutes, ou une LED trop chaude. Choisissez lesquelles sous **Alertes** dans les **Paramètres Radion** (voir [EcoTech](/help/mobile-ecotech#radion)). Les alertes de recharge d’un doseur Versa sont dans [Consommables](/help/mobile-consumables).
+
+
 ## Votre appareil répondant n’écoute plus {#not-listening}
 
 Un Cora Max de votre maison, l’**Appareil répondant**, écoute « Hey Cora ». S’il est en ligne mais n’écoute plus depuis plus de 15 minutes, vous recevez *« [Nom] : n’écoute plus « Hey Cora » »*. Redémarrez ce Cora Max, ou choisissez-en un autre dans **Paramètres → Cora Assistant**. Quand il écoute de nouveau, vous recevez *« [Nom] : écoute de nouveau »*. Vous ne recevez pas cette alerte si l’interrupteur **Mot d’activation** est désactivé. Elle relève de **Pannes d’équipement** dans **Paramètres → Notifications**. Un Cora Max hors ligne a sa propre alerte.
@@ -113,10 +116,19 @@ Le temps d’attente de Cora dépend de l’appareil :
 | Red Sea ReefBeat | Environ 30 minutes |
 | AquaWiz | Environ 25 heures, car AquaWiz ne laisse Cora lire son cloud que toutes les 12 heures |
 | Pompes Jecod | Trois lectures manquées d’affilée, à l’intervalle de lecture de la pompe (90 minutes avec les 30 par défaut) |
+| Hydor | Trois vérifications manquées d’affilée, à l’intervalle de vérification de la pompe (90 minutes avec les 30 par défaut) |
+| EcoTech Radion et Versa | Trois lectures manquées d’affilée, à l’intervalle de lecture du réseau (90 minutes avec les 30 par défaut). Si vous réglez un délai plus long sous **La lampe ne répond plus**, Cora attend ce délai |
+| GNC | Trois lectures manquées d’affilée, à l’intervalle de lecture de la lampe, et jamais moins d’une heure (90 minutes avec les 30 par défaut). Que le Cora Max ou votre compte GNC associé ait des nouvelles de la lampe compte dans les deux cas |
+| ATI Straton X | **La lampe ne répond plus** : trois lectures manquées d’affilée, selon l’intervalle de lecture de la lampe, et jamais moins d’une heure. Les réglages de la lampe ont aussi l’**Alerte de surchauffe** (LED 1, LED 2 ou le contrôleur à 60 °C ; elle se lève quand tous sont sous 57 °C) et l’alerte d’horloge (**Horloge décalée de plus de 5 min** ; vous réglez les minutes). Les trois sont activées par défaut |
+| Caméra | Cora Max vérifie chaque caméra de votre réseau toutes les 5 minutes. Sans réponse pendant 15 minutes, l’alerte se déclenche, avec le nom de la caméra, et elle s’efface toute seule quand la caméra répond de nouveau. Une caméra n’est surveillée qu’une fois que Cora Max l’a jointe au moins une fois |
+| Moniteur d’air ambiant Inkbird | Trois lectures manquées d’affilée, à l’intervalle propre du moniteur (15 minutes avec les 5 par défaut) |
 
 Ce qu’il faut vérifier dépend de la façon dont Cora lit l’appareil.
 
-- Apex, ReefBeat et Jecod sont lus par un Cora Max en Wi-Fi. Vérifiez l’alimentation et le Wi-Fi de l’appareil, et que le Cora Max qui le lit est allumé et en ligne.
+- Apex, ReefBeat, Hydor et Jecod sont lus par un Cora Max en Wi-Fi. Vérifiez l’alimentation et le Wi-Fi de l’appareil, et que le Cora Max qui le lit est allumé et en ligne.
+
+- EcoTech, GNC, ATI et Inkbird sont lus par un Cora Max en Bluetooth. Vérifiez l’alimentation, que l’appareil est à portée Bluetooth du Cora Max, et que le Cora Max est allumé.
+
 - AquaWiz est lu par votre compte chez le fabricant. Vérifiez la connexion du compte sur la page de l’appareil dans Cora Mobile.
 
 

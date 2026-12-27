@@ -36,11 +36,17 @@ A section only shows up when you have a device of that kind. They always come in
 |---|---|
 | **Hubs & controllers** | Cora Max and Neptune Apex |
 | **Power & outlets** | Outlets you can switch |
-| **Sensors** | Probes and sensors that report a reading, such as temperature, pH, salinity or TDS |
-| **Pumps & flow** | Wavemakers and return pumps, such as Jecod and ReefRun |
-| **Dosing** | ReefDose, DŌS and Jecod feeders |
+| **Sensors** | Probes and sensors that report a reading, such as temperature, pH, salinity or TDS, plus Inkbird air monitors |
+| **Pumps & flow** | Wavemakers and return pumps, such as Jecod and ReefRun, plus Hydor pumps |
+
+| **Lights** | Every light Cora controls |
+
+| **Dosing** | ReefDose, DŌS and Jecod feeders, plus Versa dosers |
 | **Top-off (ATO)** | ReefATO+ |
 | **Testers** | AquaWiz and Trident |
+
+| **Cameras** | Your cameras |
+
 
 Each section is a card with an icon, its name, a count, a status note on the right and an arrow. Tap the card to open it. A closed card shows a preview line of device names, the first three and then **+5** for the rest, for example *Return pump, Skimmer, Heater +5*.
 
@@ -73,6 +79,9 @@ A device that's been offline for more than 7 days is inactive. It's dimmed, sits
 
 A device needs attention when it reports a leak or a fault, when it's offline, or when its battery is low. A device Cora has no way to check is never counted as fine, and never as a problem.
 
+### Bluetooth devices {#devices-bluetooth}
+
+A Cora Max reads EcoTech, GNC, ATI Straton and Inkbird devices over Bluetooth on a schedule, so they aren't judged like a device that's always connected. After two missed reads plus 5 minutes (about 65 minutes at the usual 30-minute read), the row turns amber and says **Not heard for 1 h**. It isn't counted as needing attention yet. After 6 hours it's offline: red, counted, and it says **Offline since 14:20** (today) or **Offline since 21 Jul**. A Versa doser is stricter. It's late after one missed read plus 5 minutes (about 35 minutes) and offline after 2 hours. When every Cora Max that reads the device is offline itself, the row is grey and says **Unknown, Cora Max is offline**, and isn't counted. That Cora Max's own row says what's wrong.
 
 ### Controlling a device from away {#remote-control}
 
@@ -81,13 +90,14 @@ A device's page says whether you can control it from away, through the tank's Co
 ## Adding equipment {#adding-equipment}
 
 1. On the **Devices** tab, tap **+** (**Add device**) at the top. With nothing listed yet, the page also has an **Add device** button.
-2. Pick **Cora products** for Cora's own devices, or **Other brands** for the rest: **Neptune Apex**, **Red Sea**, **Jecod** or **AquaWiz**.
+2. Pick **Cora products** for Cora's own devices, or **Other brands** for the rest: **Neptune Apex**, **Red Sea**, **Jecod** or **AquaWiz**. **Other brands** also has **Mobius (EcoTech)**, **GNC**, **ATI**, **Inkbird**, **Hydor**, **Meross** and **Camera**.
 3. Follow the brand's steps. Depending on the brand that's a network scan, an IP address, a sign-in or a device key. [Connecting your equipment](/help/mobile-connections) has the steps for each brand.
 4. Choose the tank it belongs to.
 
 ![The Add device brand list](img/mobile-add-device-brands.webp "Pick the brand of the equipment you are adding.")
 
 
+A row that needs a Cora Max in the tank (EcoTech, GNC, ATI, Inkbird, Hydor and Camera) is greyed out and says **Requires Cora Max** until the tank has one.
 
 :::note Without a Cora Max, some equipment is local only
 Neptune Apex, Red Sea and Jecod equipment is reached over your home network or Bluetooth. Without a Cora Max, the add screen says *This integration works only locally on the Mobile app without Cora Max.* Your phone reads and controls it only while it's on the same network (or in Bluetooth range). Away from home you see the last readings your phone saved and can't control it. A Cora Max at the tank reads it around the clock and passes your commands on. More in [Connecting your equipment](/help/mobile-connections#local-only).
@@ -97,7 +107,7 @@ When you add equipment from your network, your phone has to be on the same netwo
 
 ### Bluetooth capacity {#bluetooth-capacity}
 
-A Cora Max shares its Bluetooth between all the equipment it reads, so it can only keep up with so much. When you add a Jecod pump that connects over Bluetooth, Cora checks how busy the tank's Cora Max is first. Usually you see nothing. Otherwise one of two messages appears:
+A Cora Max shares its Bluetooth between all the equipment it reads, so it can only keep up with so much. When you add an EcoTech network, a GNC light, an ATI light, an Inkbird monitor, or a Jecod pump that connects over Bluetooth, Cora checks how busy the tank's Cora Max is first. Usually you see nothing. Otherwise one of two messages appears:
 
 - **Bluetooth is getting busy**: *This Cora Max is close to its Bluetooth limit. More devices may update less often. Add a second Cora Max if you plan to add more.* Tap **Continue** to add the device anyway, or **Cancel**.
 - **Bluetooth limit reached**: *This Cora Max is at its Bluetooth limit. Add a second Cora Max for these devices.* The device isn't added. Tap **OK**.
@@ -143,7 +153,7 @@ Start at the top of the Devices tab. The health line says **All working** or how
 |---|---|
 | Grey | Cora doesn't know yet |
 | Green | Reporting normally |
-| Amber | It needs attention, such as a low battery |
+| Amber | It needs attention, such as a low battery or a Bluetooth device that's late |
 | Red | Offline, or an alarm such as water or a fault |
 
 For more, open the device. Its **Status** section shows when Cora last heard from it. You want a recent time and no warning.
@@ -154,6 +164,7 @@ For more, open the device. Its **Status** section shows when Cora last heard fro
 | "Updated 3 h ago" on something that only reports every few hours | Fine |
 | "Could not reach…" | A network problem, or the device is off |
 | "…refused the sign-in" | The manufacturer's account needs reconnecting. Open the device and sign in again |
+| "Waiting for Cora Max" | An Inkbird monitor you just added: it shows up once a Cora Max has read it |
 | Older readings while you're away | Normal for Apex, Red Sea and Jecod without a Cora Max at the tank (see above) |
 | Nothing at all | It's never reported. Check the tank assignment and the connection |
 

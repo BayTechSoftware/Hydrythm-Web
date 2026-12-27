@@ -75,6 +75,14 @@ Messwerte, die älter als 90 Tage sind, lassen sich nicht ausschließen oder zur
 Schließ nur einen Messwert aus, von dem du weißt, dass er ungültig ist. Gefällt dir ein Messwert nur nicht, du findest aber keinen Fehler daran, sind es echte Daten. Ihn zu entfernen, macht jeden späteren Vergleich weniger ehrlich.
 :::
 
+## Wohin geht meine Alkalinität? {#alkalinity-use}
+
+Mit einem bezahlten Tarif oder der Testphase hat die Karte **Tagesverbrauch** der Alkalinität die Taste **Wohin geht meine Alkalinität?**. Auch die Seite zur Alkalinität unter [Wasserchemie](/help/mobile-library#elements) führt dorthin.
+
+Die Seite zeigt, wie stark deine Alkalinität pro Tag fällt oder steigt, was die Dosierung zurückgibt und deine letzten Tage als Diagramm. Unter **Wohin sie geht** steht, wo Alkalinität verbraucht wird: im Skelett, an Heizern und Pumpen und von Bakterien. Cora misst die Summe und kann sie nicht auf die drei aufteilen.
+
+Auf Cora Max öffnest du sie über die Karte **Tagesverbrauch** im Verlauf der Alkalinität.
+
 ## Sondenpflege erfassen {#recording-probe-care}
 
 Tippe auf **Sondenpflege erfassen** (das Sensorsymbol in der oberen Leiste) und wähl, was du gemacht hast: kalibriert, gereinigt, ersetzt, umgesetzt oder verglichen. Cora versieht diese Quelle mit dem Datum, damit eine frische Kalibrierung nicht für Drift gehalten wird. Widerspricht die Sonde später etwas, siehst du, wann sie zuletzt gepflegt wurde. Mehr dazu unter [Parameterzuordnung und Sonden](/help/mobile-probes).

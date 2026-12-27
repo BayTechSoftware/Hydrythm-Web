@@ -80,7 +80,7 @@ Cuánto se mueve la pantalla es un ajuste. Abre **Ajustes → Esta pantalla → 
 
 ![El menú del acuario abierto sobre el panel, con Registrar parámetros, Diario, Reef Buddy y las demás pantallas del acuario](img/max-menu.webp "El menú del acuario, abierto desde el nombre del acuario en la barra superior.")
 
-Toca el nombre del acuario para abrir el menú del acuario que hay en pantalla. Tiene cuatro grupos: **Cuidado**, **Registros**, **Informes** y **Ajustes del acuario**.
+Toca el nombre del acuario para abrir el menú del acuario que hay en pantalla. Tiene cuatro grupos: **Cuidado**, **Registros**, **Informes** y **Ajustes del acuario**. Con una cámara, **Ajustes del acuario** también tiene **Alertas de las cámaras**.
 
 | Elemento | Abre |
 |---|---|

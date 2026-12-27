@@ -3,7 +3,7 @@ title: Partenaires connectés
 description: Laissez une société d’entretien consulter un aquarium avec un code à usage unique, choisissez ce qu’elle voit et si elle enregistre des interventions, et déconnectez-la.
 section: Cora Mobile
 reviewed: 2026-11-29
-order: 41
+order: 47
 group: Settings and account
 ---
 

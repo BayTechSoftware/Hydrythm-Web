@@ -36,11 +36,17 @@ Una sección solo aparece si tienes un dispositivo de ese tipo. Siempre van en e
 |---|---|
 | **Hubs y controladores** | Cora Max y Neptune Apex |
 | **Energía y enchufes** | Enchufes que puedes conmutar |
-| **Sensores** | Sondas y sensores que dan una lectura, como temperatura, pH, salinidad o TDS |
-| **Bombas y flujo** | Bombas de oleaje y bombas de retorno, como Jecod y ReefRun |
-| **Dosificación** | ReefDose, DŌS y comederos Jecod |
+| **Sensores** | Sondas y sensores que dan una lectura, como temperatura, pH, salinidad o TDS, más los monitores de aire Inkbird |
+| **Bombas y flujo** | Bombas de oleaje y bombas de retorno, como Jecod y ReefRun, más las bombas Hydor |
+
+| **Luces** | Todas las luces que Cora controla |
+
+| **Dosificación** | ReefDose, DŌS y comederos Jecod, más los dosificadores Versa |
 | **Relleno (ATO)** | ReefATO+ |
 | **Analizadores** | AquaWiz y Trident |
+
+| **Cámaras** | Tus cámaras |
+
 
 Cada sección es una tarjeta con un icono, su nombre, un contador, una nota de estado a la derecha y una flecha. Toca la tarjeta para abrirla. Una tarjeta cerrada muestra una línea de vista previa con nombres de dispositivos, los tres primeros y luego **+5** para el resto, por ejemplo *Bomba de retorno, Skimmer, Calentador +5*.
 
@@ -73,6 +79,9 @@ Un dispositivo sin conexión desde hace más de 7 días está inactivo. Se ve at
 
 Un dispositivo requiere atención cuando avisa de una fuga o un fallo, cuando está sin conexión o cuando tiene la batería baja. Un dispositivo que Cora no puede comprobar nunca cuenta como correcto, ni tampoco como un problema.
 
+### Dispositivos Bluetooth {#devices-bluetooth}
+
+Un Cora Max lee los dispositivos EcoTech, GNC, ATI Straton e Inkbird por Bluetooth según un calendario, así que no se juzgan como un dispositivo siempre conectado. Tras dos lecturas perdidas más 5 minutos (unos 65 minutos con la lectura habitual cada 30 minutos), la fila se pone naranja y dice **Sin noticias desde hace 1 h**. Todavía no cuenta como que requiere atención. A las 6 horas está sin conexión: roja, contada, y dice **Sin conexión desde las 14:20** (hoy) o **Sin conexión desde el 21 jul**. Un dosificador Versa es más estricto. Va con retraso tras una lectura perdida más 5 minutos (unos 35 minutos) y está sin conexión a las 2 horas. Cuando todos los Cora Max que leen el dispositivo están a su vez sin conexión, la fila es gris, dice **Desconocido, Cora Max está sin conexión** y no se cuenta. La fila de ese Cora Max dice qué pasa.
 
 ### Controlar un dispositivo a distancia {#remote-control}
 
@@ -82,13 +91,14 @@ La página de un dispositivo dice si puedes controlarlo a distancia, a través d
 ## Añadir equipos {#adding-equipment}
 
 1. En la pestaña **Dispositivos**, toca **+** (**Agregar dispositivo**) arriba. Cuando todavía no hay nada en la lista, la página tiene además un botón **Agregar dispositivo**.
-2. Elige **Productos Cora** para los dispositivos de Cora, u **Otras marcas** para el resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**.
+2. Elige **Productos Cora** para los dispositivos de Cora, u **Otras marcas** para el resto: **Neptune Apex**, **Red Sea**, **Jecod** o **AquaWiz**. En **Otras marcas** también están **Mobius (EcoTech)**, **GNC**, **ATI**, **Inkbird**, **Hydor**, **Meross** y **Cámara**.
 3. Sigue los pasos de la marca. Según la marca, es un escaneo de red, una dirección IP, un inicio de sesión o una clave de dispositivo. [Conectar tus equipos](/help/mobile-connections) tiene los pasos de cada marca.
 4. Elige el acuario al que pertenece.
 
 ![La lista de marcas de Agregar dispositivo](img/mobile-add-device-brands.webp "Elige la marca del equipo que vas a agregar.")
 
 
+Una fila que necesita un Cora Max en el acuario (EcoTech, GNC, ATI, Inkbird, Hydor y Cámara) aparece en gris y dice **Requiere Cora Max** hasta que el acuario tiene uno.
 
 :::note Sin un Cora Max, algunos equipos son solo locales
 A los equipos Neptune Apex, Red Sea y Jecod se llega por tu red doméstica o por Bluetooth. Sin un Cora Max, la pantalla de añadir dice *Sin Cora Max, esta integración solo funciona localmente en la app Mobile.* Tu teléfono solo los lee y los controla mientras está en la misma red (o al alcance del Bluetooth). Fuera de casa ves las últimas lecturas que guardó tu teléfono y no puedes controlarlos. Un Cora Max en el acuario los lee a todas horas y transmite tus órdenes. Más información en [Conectar tus equipos](/help/mobile-connections#local-only).
@@ -98,7 +108,7 @@ Cuando añades un equipo de tu red, tu teléfono tiene que estar en la misma red
 
 ### Capacidad de Bluetooth {#bluetooth-capacity}
 
-Un Cora Max reparte su Bluetooth entre todos los equipos que lee, así que solo puede con una cantidad limitada. Cuando agregas una bomba Jecod que se conecta por Bluetooth, Cora comprueba antes cuánto trabajo tiene el Cora Max del acuario. Normalmente no ves nada. Si no, aparece uno de dos mensajes:
+Un Cora Max reparte su Bluetooth entre todos los equipos que lee, así que solo puede con una cantidad limitada. Cuando agregas una red EcoTech, una luz GNC, una luz ATI, un monitor Inkbird o una bomba Jecod que se conecta por Bluetooth, Cora comprueba antes cuánto trabajo tiene el Cora Max del acuario. Normalmente no ves nada. Si no, aparece uno de dos mensajes:
 
 - **El Bluetooth se está saturando**: *Este Cora Max está cerca de su límite de Bluetooth. Más dispositivos podrían actualizarse con menos frecuencia. Añade un segundo Cora Max si piensas añadir más.* Toca **Continuar** para agregar el dispositivo de todos modos, o **Cancelar**.
 - **Límite de Bluetooth alcanzado**: *Este Cora Max ha alcanzado su límite de Bluetooth. Añade un segundo Cora Max para estos dispositivos.* El dispositivo no se agrega. Toca **Aceptar**.
@@ -144,7 +154,7 @@ Empieza por la parte de arriba de la pestaña Dispositivos. La línea de estado 
 |---|---|
 | Gris | Cora todavía no lo sabe |
 | Verde | Informa con normalidad |
-| Naranja | Requiere atención, por ejemplo una batería baja |
+| Naranja | Requiere atención, por ejemplo una batería baja o un dispositivo Bluetooth con retraso |
 | Roja | Sin conexión, o una alarma como agua o un fallo |
 
 Para ver más, abre el dispositivo. Su sección **Estado** muestra cuándo supo Cora de él por última vez. Lo que quieres ver es una hora reciente y ningún aviso.
@@ -155,6 +165,7 @@ Para ver más, abre el dispositivo. Su sección **Estado** muestra cuándo supo 
 | "Actualizado hace 3 h" en algo que solo informa cada pocas horas | Todo bien |
 | "No se pudo contactar…" | Un problema de red, o el dispositivo está apagado |
 | "…rechazó el inicio de sesión" | Hay que volver a conectar la cuenta del fabricante. Abre el dispositivo e inicia sesión otra vez |
+| "Esperando a Cora Max" | Un monitor Inkbird que acabas de añadir: aparece en cuanto un Cora Max lo haya leído |
 | Lecturas más antiguas cuando estás fuera | Normal en Apex, Red Sea y Jecod sin un Cora Max en el acuario (mira más arriba) |
 | Nada | Nunca ha informado. Revisa el acuario asignado y la conexión |
 

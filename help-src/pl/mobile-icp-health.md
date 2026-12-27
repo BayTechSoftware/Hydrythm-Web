@@ -3,7 +3,7 @@ title: ICP i raporty zdrowia
 description: Prześlij PDF z testem ICP albo pozwól, żeby laboratorium go wysłało, przeczytaj ocenę, śledź każdy pierwiastek w czasie i uruchom Raport zdrowia całego systemu.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 34
+order: 36
 group: Intelligence
 twin: max-intelligence
 ---
@@ -89,7 +89,8 @@ Jeśli laboratorium drukuje dla pierwiastka *n.d.* albo *not detected*, Cora zap
 Jeśli laboratorium podaje **ciężar właściwy** (lub gęstość względną) zamiast zasolenia, Cora zapisuje go jako zasolenie, nadal pokazane w SG, i ocenia według Twojego zakresu zasolenia.
 
 :::note Rozpuszczony CO2 to nie CO2 w pomieszczeniu
-**Rozpuszczony CO₂** w raporcie ICP to CO2 w wodzie, w mg/L. To inny odczyt niż CO2 w powietrzu w pomieszczeniu. Mają różne zakresy i nigdy nie są mieszane.
+**Rozpuszczony CO₂** w raporcie ICP to CO2 w wodzie, w mg/L. To inny odczyt niż CO2 w powietrzu w pomieszczeniu, który mierzy monitor powietrza w pomieszczeniu Inkbird. Mają różne zakresy i nigdy nie są mieszane.
+
 :::
 
 Karta **Od Twojego ostatniego ICP** pokazuje, co zmieniło się najbardziej od ostatniego razu. To zwykle najszybsza droga do nowego raportu.
@@ -106,7 +107,7 @@ Jeśli przesyłasz wodę RO/DI albo inną wodę źródłową, wybierz przy przes
 
 ## Raporty zdrowia {#health-reports}
 
-**Raport zdrowia** to głębsze sprawdzenie całego systemu, robione od czasu do czasu. Bierze pod uwagę razem każdy parametr, każde źródło, dozowanie, historię i ostatnie wyniki ICP.
+**Raport zdrowia** to głębsze sprawdzenie całego systemu, robione od czasu do czasu. Bierze pod uwagę razem każdy parametr, każde źródło, dozowanie, historię i ostatnie wyniki ICP. Jeśli skonfigurowano kamerę z Monitorem odpieniacza, patrzy też na wydajność odpieniacza: Twoje kubki na dobę z ostatnich 7 dni na tle zwykłych.
 
 Dotknij **Raport zdrowia**, a potem **Generuj**. Zwykle trwa to około dwudziestu sekund. Tak jak analiza ICP, wymaga **Pozwól Cora Assistant korzystać z zapisanych danych akwarium**.
 

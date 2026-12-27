@@ -55,7 +55,7 @@ Nel profilo le sezioni sono elencate così. Toccane una per aprirla. L'icona del
 | **Fonti dei parametri** | Da quale fonte viene letto ogni parametro |
 | **Parassiti e trattamento** | I parassiti che hai affrontato, il loro stato e cosa hai provato |
 
- In una vasca senza fondo lo spessore della sabbia non viene chiesto. **Quanto è grossa la sabbia?** è una risposta a parte e facoltativa: **Tutta fine**, **Fine con pezzi più grossi** o **Solo grossa**. Alcuni animali hanno bisogno di sabbia fine o di un misto. Non viene chiesto in una vasca senza fondo né con corallo frantumato.
+ n **Gestione dell’acqua** puoi anche inserire lo **Spessore della sabbia** e rispondere a **La vasca ha un coperchio o una rete?** e **Le prese delle pompe e del tracimatore sono coperte?** La Libreria usa questi dati quando [controlla un animale](/help/mobile-library#for-my-tank) che ha bisogno di sabbia, di un coperchio o di prese protette. In una vasca senza fondo lo spessore della sabbia non viene chiesto. **Quanto è grossa la sabbia?** è una risposta a parte e facoltativa: **Tutta fine**, **Fine con pezzi più grossi** o **Solo grossa**. Alcuni animali hanno bisogno di sabbia fine o di un misto. Non viene chiesto in una vasca senza fondo né con corallo frantumato.
 
 Quando aggiungi un riscaldatore, una pompa, una luce o uno schiumatoio in **Controllo della temperatura**, **Flusso e filtrazione** o **Illuminazione**, Cora ti suggerisce marche e modelli mentre scrivi. Se il tuo non è nell'elenco, scrivilo lo stesso. Cora tiene quello che inserisci.
 

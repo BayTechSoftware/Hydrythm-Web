@@ -2,8 +2,8 @@
 title: Fauna
 description: Añade corales, peces e invertebrados, guarda sus fotos y datos de compra, y registra pérdidas, esquejes, ventas y traslados.
 section: Cora Mobile
-reviewed: 2026-12-22
-order: 30
+reviewed: 2026-12-27
+order: 31
 group: Records
 twin: max-records
 ---
@@ -31,6 +31,11 @@ Cada fila muestra la imagen, el nombre, la cantidad y el tiempo en el acuario. T
 Si tu lista es muy larga, Cora muestra primero las entradas más recientes. Toca **Mostrar animales y corales más antiguos** para ver más.
 
 
+Un ejemplar se puede vincular a una ficha de la Cora Library. Los vinculados muestran **Biblioteca**. Los demás muestran **Vincular a la Biblioteca**. En los corales, **Agrupar por ficha** junta las colonias de la misma ficha.
+
+Arriba de la lista, **Compatibilidad del acuario** y **Plan de población** comprueban tus animales entre sí y con tu acuario. Más sobre esto en [Antes de comprar un animal](/help/mobile-stocking).
+
+
 ## Añadir un ejemplar {#adding-something}
 
 Toca **Agregar animal o coral**. Solo **Nombre \*** es obligatorio.
@@ -43,6 +48,9 @@ Toca **Agregar animal o coral**. Solo **Nombre \*** es obligatorio.
 
 Después guarda. Si Cora dice que no pudo añadir o guardar el ejemplar, revisa tu conexión y vuelve a intentarlo.
 
+También puedes tocar **Elegir de la Biblioteca** para rellenar un ejemplar desde una ficha de la Cora Library. En un coral puedes elegir la forma de color con la que se vendió.
+
+Si has añadido lugares en [Colocación de corales](/help/mobile-stocking#coral-placement), puedes elegir uno para un coral.
 
 ## La página del ejemplar {#item}
 
@@ -50,7 +58,12 @@ Arriba de la página se ve el estado, la cantidad y el tiempo en el acuario. Deb
 
 - **Resumen** muestra el precio pagado, los días en el acuario, las notas del diario, **Detalles**, **Última nota del diario** y tus **Notas**.
 - **Fotos** guarda las imágenes del ejemplar. Aquí puedes añadirlas o borrarlas.
-- **Historial** enumera lo que ha pasado, como cuándo se añadió, las fotos, las notas del diario y los cambios de estado. Usa las etiquetas para ver un solo tipo.
+- **Historial** enumera lo que ha pasado, como cuándo se añadió, las fotos, las notas del diario y los cambios de estado. Usa las etiquetas para ver un solo tipo. **Visto** muestra solo lo que has notado tú: los cambios guardados desde **Un animal se ve diferente** y los hallazgos marcados con **Lo he visto**. Bajo un cambio, **Esa semana:** puede nombrar un animal nuevo, un producto o una modificación anotados en esos días. Eso no es una causa.
+
+Un animal vinculado a una ficha puede mostrar **Búscalo en tu arrecife** en **Resumen**: algo en lo que fijarse. Toca **Lo he visto** para guardarlo en el **Historial**, o **Añadir una foto**.
+
+
+También hay una pestaña **Biblioteca**. Cuando el ejemplar está vinculado, muestra la ficha y, donde Cora puede comprobarlo, **Para mi acuario**. Cuando no lo está, puedes vincularlo ahí.
 
 
 Los botones de abajo son **Nota**, **Foto**, **Preguntar a Cora** y **Más**. **Preguntar a Cora** abre Cora Assistant con una pregunta sobre este animal ya escrita. No se envía nada hasta que tú lo envías. En un ejemplar pasado verás **Restaurar** y **Añadir de nuevo** en lugar de **Nota** y **Foto**. El lápiz de arriba edita el ejemplar.
@@ -65,6 +78,9 @@ Toca **Más**, o mantén pulsada la fila en la lista. Encontrarás **Editar**, *
 - **Eliminar** borra el ejemplar y sus fotos para siempre. Tus entradas del diario se quedan.
 
 
+El mismo menú tiene **Abrir la ficha de la Biblioteca**, **Vincular a una ficha de la Biblioteca** o **Cambiar ficha de la Biblioteca**, y **Comparar con otra especie** (solo peces vinculados).
+
+
 Si registras todas las pérdidas, más adelante pueden aparecer patrones, como pérdidas que llegan después de algo concreto.
 
 :::note "Desconocido" también vale como motivo
@@ -77,3 +93,7 @@ Cora Assistant lee esta lista, así que puedes preguntarle cosas como *"¿Cuánd
 
 Las pérdidas y los cambios de estado también se escriben en el [diario](/help/mobile-journal), y los cambios en tu fauna aparecen en la [línea de tiempo del acuario](/help/mobile-activity#tank-timeline).
 
+
+## Compartir una foto con la Biblioteca {#share-photo}
+
+En peces y corales puede aparecer la opción de compartir una foto con la Cora Library. Lee el texto de la pantalla antes de activarla. Una foto compartida muestra su estado, como **En revisión**, **En la Biblioteca** o **No aceptada**.

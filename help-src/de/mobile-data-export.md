@@ -3,7 +3,7 @@ title: Daten exportieren und Konto löschen
 description: Deine Messwerte, dein Tagebuch und deine Warnungen als Tabellendateien exportieren, dich abmelden oder dein Cora-Konto löschen, und was das entfernt.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 39
+order: 45
 group: Settings and account
 ---
 

@@ -87,6 +87,7 @@ Bazı kartlar yalnızca söylenecek bir şey olduğunda görünür. Çoğu dört
 
 | Kart | Ne zaman görünür | Neye dokunulur |
 |---|---|---|
+| **Yeni sürüm** | App Store'da veya Google Play'de Cora'nın daha yeni bir sürümü var. Satır, her akvaryumda logonun altında durur | **Güncelle**. iPhone'da App Store açılır. Android'de güncelleme arka planda iner, ardından **Yeniden başlat**'a dokunun. **X** satırı bir hafta gizler |
 | **İlk su testini kaydet** | Ölçüm ve bağlı ekipman yok | Karta. [Cora Mobile'ı kurma](/help/mobile-setup#the-first-test-card) sayfasına bakın |
 | **Yeni bir akvaryum mu kuruyorsunuz?** | Hiç ölçümü olmayan bir akvaryumda. Başladıktan sonra **Döngüye devam et** olur | Rehberli döngüyü başlatmak için karta. [Rehberli yolculuklar](/help/mobile-journeys) sayfasına bakın |
 | **{lab} laboratuvarından bir sonuç sizi bekliyor.** | Bir laboratuvar bir sonuç gönderdi ve Cora'nın hangi akvaryum için olduğunu bilmesi gerekiyor | **Akvaryum seç**. [ICP ve sağlık raporları](/help/mobile-icp-health) sayfasına bakın |
@@ -97,6 +98,7 @@ Bazı kartlar yalnızca söylenecek bir şey olduğunda görünür. Çoğu dört
 | *Henüz ölçüm yok* (**Parametreler** altında) | Akvaryumun henüz ölçümü yok | **Akvaryumu yapılandır** |
 | *Ölçümlerinize ulaşılamadı: önbellekteki gösteriliyor.* (**Parametreler** altında) | Cora en son ölçümleri yükleyemiyor, çoğu zaman bağlantı olmadığında | **Tekrar dene** |
 
+Kamerası olan bir akvaryumda ayrıca bir **Kameralar** bölümü vardır. Görüntüyü izlemek için **Canlı izle**'ye dokunun.
 
 ## Bu akvaryum için daha fazlası {#below-the-widgets}
 

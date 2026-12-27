@@ -87,6 +87,7 @@ Algunas tarjetas solo aparecen cuando hay algo que decir. La mayoría están deb
 
 | Tarjeta | Cuándo aparece | Qué tocar |
 |---|---|---|
+| **Nueva versión** | Hay una versión más reciente de Cora en el App Store o en Google Play. La línea está debajo del logotipo, en todos los acuarios | **Actualizar**. En iPhone se abre el App Store. En Android la actualización se descarga en segundo plano y después tocas **Reiniciar**. La **X** oculta la línea durante una semana |
 | **Registra tu primera prueba de agua** | Sin lecturas y sin equipos vinculados | La tarjeta. Consulta [Configurar Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **¿Estás empezando un acuario nuevo?** | En un acuario sin ninguna lectura. Cuando empiezas, pasa a ser **Continuar el ciclado** | La tarjeta, para empezar el ciclado guiado. Consulta [Itinerarios guiados](/help/mobile-journeys) |
 | **Un resultado de laboratorio de {lab} te está esperando.** | Un laboratorio envió un resultado y Cora necesita saber de qué acuario es | **Elegir acuario**. Consulta [ICP e informes de salud](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Algunas tarjetas solo aparecen cuando hay algo que decir. La mayoría están deb
 | *Aún no hay lecturas* (bajo **Parámetros**) | El acuario todavía no tiene lecturas | **Configurar acuario** |
 | *No se pudo acceder a tus lecturas: mostrando lo que hay en caché.* (bajo **Parámetros**) | Cora no puede cargar las últimas lecturas, a menudo por falta de conexión | **Reintentar** |
 
+Un acuario con una cámara tiene además una sección **Cámaras**. Toca **Ver en vivo** para ver la imagen.
 
 ## Más para este acuario {#below-the-widgets}
 

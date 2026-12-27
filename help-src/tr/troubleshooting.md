@@ -13,6 +13,9 @@ Sorununuzun ait olduğu grubu, ardından gördüğünüz mesajı ya da belirtiyi
 - [Bir komut ulaşmadı](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Uyarılar, bildirimler ve günlük özet](#alerts-and-notifications)
+
+- [Kameralar ve Skimmer Gözcüsü](#cameras-and-skimmer-watch)
+
 - [Cora Assistant ve ses](#cora-assistant-and-voice)
 - [Laboratuvar sonuçları ve sağlık raporları](#lab-results-and-health-reports)
 - [Dil, birimler ve giriş yapma](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Bu başlıklı bir kart ekranı kaplar: *Cora Max, Bluetooth cihazlarınıza (ı
 3. **Şimdi yeniden başlat**'a dokunduğunuzda hiçbir şey yeniden başlamazsa, gücünü kapatıp açarak Cora Max'i yeniden başlatın.
 
 
+Bir EcoTech ağı sessizleştiğinde Cora Assistant, **Şimdi yeniden başlat** ile aynı şekilde bu Cora Max'in Bluetooth'unu sizin için yeniden başlatabilir. Bunun o Cora Max'in tüm Bluetooth bağlantılarını keseceğini söyler ve onayınızı bekler. Düz bir "onu ara" yalnızca okumadır.
+
+
 ### Telefonda bir Cora Max'in adını değiştirmek gösterdiğini değiştirmiyor {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 Telefonunuzda ayarladığınız ad, hesabın o cihaz için kullandığı etikettir. Cora Max'in kendi eşleştirme ekranında gösterdiği ad farklı olabilir.
@@ -368,6 +374,22 @@ Kaldırılan bir akvaryum geçmişi için saklanır, ama uyarı ya da hatırlat�
 
 Ayrıntılar [Akvaryumlarınızı yönetme](/help/mobile-tanks) sayfasında.
 
+## Kameralar ve Skimmer Gözcüsü {#cameras-and-skimmer-watch}
+
+Kurulumları [Kameralar ve Skimmer Gözcüsü](/help/mobile-cameras) sayfasında.
+
+### Skimmer Gözcüsü kap seviyesi yerine bir mesaj gösteriyor {#skimmer-watch-messages}
+
+- **Önce kabı işaretleyin**: Skimmer Gözcüsü kabın nerede olduğunu henüz bilmiyor. **Kabı işaretle**'ye dokunun ve çerçeveyi kabın üstüne sürükleyin.
+- **Kalibre edilmedi: kabı boşaltın ve Kap şu an boş düğmesine dokunun**: kap boşken tam olarak bunu yapın.
+- **Çerçeve taşındı: yeniden kalibre edin**: çerçeveyi taşıdınız, bu yüzden boş bir kapla yeniden kalibre edin.
+- **Emin değil (düşük güven)**: görüntü yeterince net değildi. Skimmer Gözcüsü ekranındaki **Kamera ipuçları**'nı okuyun, sonra bir sonraki kontrolü bekleyin ya da **Şimdi kontrol et**'e dokunun.
+- **Emin değil (%N)**: Cora Max birincisi kadar olası ikinci bir seviye görüyor ve öncekini göstermeyi sürdürebilir. **Seviyeyi ayarla**'ya dokunun ve çizgiyi sıvının yüzeyine sürükleyin. Bkz. [Cora'ya seviyeyi öğretme](/help/mobile-cameras#skimmer-watch-teach).
+- **Kabın arkasındaki ışık çok parlak**: kabın arkasındaki ışığı kapatın ya da kameranın gece görüşünü her zaman açık yapın.
+- **Cora Max kameradan görüntü alamadı.**: kameranın açık ve çevrimiçi olduğunu ve onu okuyan Cora Max'in açık olduğunu kontrol edin.
+- **Son kontrol başarısız oldu.**: **Şimdi kontrol et**'e dokunun. Başarısız olmaya devam ederse kamerayı ve Cora Max'i kontrol edin.
+- **Henüz ölçüm yok. Cora Max 15 dakikada bir kontrol eder.**: ilk kontrolü bekleyin.
+- **Skimmer Gözcüsü için ücretsiz deneme veya ücretli plan gerekir.**: Skimmer Gözcüsü ücretsiz denemenin ve ücretli planların bir parçasıdır.
 
 ## Cora Assistant ve ses {#cora-assistant-and-voice}
 

@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -207,7 +220,7 @@
 <h2 id="signing-out">Wylogowanie</h2>
 <p><strong>Ustawienia → karta konta → Wyloguj się</strong> wylogowuje to urządzenie. Nic nie zostaje usunięte, a po ponownym zalogowaniu Twoje akwaria, odczyty i urządzenia będą na miejscu. <a href="/pl/help/mobile-data-export">Twoje dane</a> wyjaśniają, czym wylogowanie różni się od usunięcia konta.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-tanks"><span>Poprzedni</span><b>Zarządzanie akwariami</b></a><a class="pn-n" href="/pl/help/mobile-dashboard"><span>Następny</span><b>Jak czytać panel</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-22.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -598,7 +611,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

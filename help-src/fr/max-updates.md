@@ -3,7 +3,7 @@ title: Mises à jour et récupération
 description: Comment Cora Max se met à jour tout seul, la plage d’installation, le canal de mise à jour, la version, le PIN de récupération, et que faire s’il ne démarre pas.
 section: Cora Max
 reviewed: 2026-12-22
-order: 16
+order: 19
 group: Settings and account
 ---
 
@@ -30,6 +30,9 @@ Sous **Paramètres de mise à jour**, sur le même écran :
 Pour voir si cet écran lit vos appareils et enregistre dans Cora Cloud, allez dans **Paramètres → Cet écran → État**. Pour chaque aquarium, la section indique combien d’appareils transmettent et quand la dernière mesure est arrivée ; un aquarium avec un Apex affiche aussi **Interrogation de l’Apex**, **Dernière interrogation** et **Dernière écriture cloud**, et **Enregistrement cloud** apparaît quand un enregistrement est refusé.
 
 Si une mise à jour se télécharge lentement, vérifiez votre connexion avec le **Test de débit réseau** sur le même écran. **Lancer le test** télécharge jusqu’à 16 Mo du fichier de mise à jour depuis Cora Cloud, pendant 20 secondes au plus, et affiche le débit en Mo/s.
+
+Les tuiles et les pages de caméra se mettent en pause pendant le téléchargement d’une mise à jour et affichent **En pause pendant la mise à jour**. **Comparer avec les caméras en pause** lance le test deux fois, caméras actives puis en pause, et affiche les deux débits.
+
 
 ## Quand une mise à jour est disponible
 

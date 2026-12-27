@@ -3,7 +3,7 @@ title: Automatyzacje i sceny
 description: Spraw, żeby Cora działała sama po zmianie odczytu, alercie, karmieniu, o ustalonej godzinie albo gdy urządzenie przejdzie offline, i łącz akcje w sceny.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Dodaj jeden albo więcej wyzwalaczy w **Gdy: dowolny wyzwalacz**. Każdy z nich 
 | **Gdy zaczyna się karmienie** | Na akwarium zaczyna się karmienie. Wybierz **Karmienie z**: **Dowolne karmienie**, **Cykl karmienia Neptune Apex**, **Karmienie pompy Jecod** albo **Karmienie uruchomione przez Cora** (z Cora Mobile, automatyzacji albo Cora Assistant). Użyj tego, żeby przy każdym karmieniu wyłączyć pompę albo odpieniacz |
 
 **Gdy gniazdo się włączy lub wyłączy** działa, gdy Cora zobaczy zmianę gniazda, więc może nastąpić chwilę po przełączeniu. Przejście gniazda między trybem automatycznym a ręcznym bez przełączenia się nie liczy. Reguła, która przełącza to samo gniazdo, które obserwuje, czeka co najmniej 2 minuty, zanim może zadziałać ponownie. Gdy nie ma czego wybrać, pojawia się *Nie znaleziono jeszcze gniazda w Twoich zbiornikach.*
+Działa też z gniazdkami Meross. Gniazda Apex są dostępne dla wszystkich.
 
 Przy **Gdy alert się aktywuje** **Typ alertu** oferuje:
 
@@ -51,6 +52,7 @@ Przy **Gdy alert się aktywuje** **Typ alertu** oferuje:
 - **Urządzenie przestaje raportować**: urządzenie ucichło. Wybierz rodzaj urządzenia, na przykład Neptune Apex, Red Sea albo AquaWiz. Używa tego samego alertu *przestało raportować* co w [Alertach](/help/mobile-alerts#stopped-reporting), więc czas do jego uruchomienia to Twoje własne ustawienie alertu
 - **Dowolny problem z urządzeniem** albo **Konkretny problem z urządzeniem**, a potem ten, który chcesz, z listy niżej
 - **Alert dotyczący jednego odczytu**, dla jednego wybranego odczytu
+- **Kubek odpieniacza pełny** i **Wydajność odpieniacza zmieniona** (Monitor odpieniacza). Przy **Urządzenie przestaje raportować** widzisz też EcoTech (sieć, lampa, dozownik), kamery, Inkbird, Hydor, GNC i ATI.
 
 Problemy z urządzeniami, które możesz wybrać:
 
@@ -59,6 +61,10 @@ Problemy z urządzeniami, które możesz wybrać:
 - Usterka pompy cyrkulacyjnej Jecod
 - **Usterka pompy AquaWiz**, **Poziom wody AquaWiz**, **Sonda pH AquaWiz uszkodzona** i **Sonda pH AquaWiz bliska końca żywotności**
 - **Usterka ReefATO+**, **Usterka ReefMat**, **Usterka ReefDose** i **Usterka ReefRun**
+- **Usterka urządzenia EcoTech**, **Lampa EcoTech za gorąca** i **Zegar EcoTech się rozjechał**
+- **Lampa GNC za gorąca**
+- **ATI Straton zbyt gorący** i **Zegar ATI Straton jest niedokładny**
+- **Versa nadal wstrzymana po karmieniu**
 
 :::tip Dowiedz się, gdy Cora Max zniknie
 Reguła z **Gdy urządzenie traci połączenie** i **Wyślij mi powiadomienie** powie Ci, gdy Cora Max, który odczytuje Twój sprzęt, straci zasilanie albo Wi-Fi. Dla sprzętu innej marki użyj **Gdy alert się aktywuje**, a potem **Urządzenie przestaje raportować**.
@@ -76,10 +82,15 @@ Typy to:
 - **Parametr w / poza zakresem**
 - **Alert aktywny**
 - **Gniazdo jest wł. / wył.**, dla gniazda Apex
+- **Gniazdo Meross jest włączone lub wyłączone**
 - **Urządzenie jest online / offline**: wybierz **Rodzaj urządzenia**, **Urządzenie Cora** albo **Inna marka przy zbiorniku**, a potem urządzenie
 - **Urządzenie pracuje, uzupełnia, jest w trybie karmienia, wstrzymane lub w trybie**: wybierz **Urządzenie i stan**, a potem czy jest w tym stanie, czy nie. Stany to **Pracuje**, **Uzupełnia**, **Tryb karmienia włączony** i **Wstrzymana**, każdy z przeciwieństwem. Urządzenie, które niedawno się nie zgłosiło, liczy się jako nieznane i warunek nie jest wtedy spełniony. Jeśli żadne urządzenie w akwarium nie zgłasza, co robi, lista mówi *Żadne urządzenie w tym akwarium nie zgłasza jeszcze, co robi.*
 - **Godzina dnia**, czyli okno, na przykład od 22:00 do 06:00
 - **Jak przebiegł wcześniejszy krok**, który sprawdza, czy wcześniejszy krok poszedł **OK**, czy został **Pominięto**. Użyj go do „spróbuj tego, a jeśli nie zadziała, zrób zamiast tego tamto”
+- **Światło czujnika obecności**: **Ciemno** albo **Jasno**. Czujnik aktualizuje światło tylko wtedy, gdy kogoś widzi, więc dopóki go nie ma, warunek nie jest spełniony
+- **Ktoś przy czujniku obecności**: **W tej chwili**, czujnik wykrywa kogoś albo nikogo
+- **Urządzenie jest wł. / wył.**, dla urządzenia IR, z **Tryb**. Cora sprawdza ostatnie wysłane polecenie, a nie samo urządzenie
+- Lista stanów urządzeń obejmuje też kontroler ATI Straton w trybie czasowym (**W trybie czasowym**, albo **W trybie Dim**, **W trybie Photo** i tak dalej)
 
 Przy kilku warunkach ustaw **Dopasowanie** na **Wszystkie (I)** albo **Którykolwiek (LUB)**.
 
@@ -113,6 +124,9 @@ Akcja, która wymaga sprzętu, pojawia się, gdy któreś z Twoich akwariów go 
 | **Steruj pompą Jecod lub cyrkulacyjną** | Ustawia przepływ, tryb fali albo zasilanie pompy Jecod albo **Wstrzymaj na czas karmienia**. Cora Max przy akwarium przywraca pompę, gdy karmienie się skończy. Pompy, która łączy się tylko przez Bluetooth, nie można użyć: *Tylko Bluetooth: Cora nie może jej obsłużyć z automatyzacji* |
 | **Odczytaj AquaWiz teraz** | Prosi AquaWiz KH Controller o świeży odczyt. Najwyżej raz na 15 minut na AquaWiz. Reguła uruchomiona wcześniej pomija odczyt |
 | **Uruchom Cora Assistant** | Uruchamia sesję głosową na każdym Cora Max w tym akwarium albo na jednym z nich. Dostępne tylko w akwarium, które ma Cora Max. Cora Max uruchamia ją tylko wtedy, gdy żądanie ma mniej niż 2 minuty |
+| **Steruj gniazdem Meross** | Przełącza gniazdko listwy Meross na **Wł.** albo **Wył.**. Nie ma trybu automatycznego |
+| **Steruj pompą cyrkulacyjną Hydor** | Ustawia tryb i przepływ pompy Hydor, wyłącza ją, uruchamia jej zapisany program albo wstrzymuje ją na czas karmienia. Zobacz [Hydor](/help/mobile-hydor#automations) |
+| **Steruj urządzeniem EcoTech, GNC lub ATI** | Ustawia intensywność albo scenę Radion albo **Światło księżyca wł. lub wył.**. Dozuje z Versa, oznacza **pojemnik uzupełniony** (ustawia pozostałą ilość na pełny pojemnik i niczego nie dozuje, więc użyj tego w dniu uzupełnienia) albo **ustawia rozmiar pojemnika**. Przywraca dowolne z nich do harmonogramu. Dla lampy GNC: **Uruchom burzę** (od 1 do 60 minut) lub **Zatrzymaj burzę**. Dla lampy ATI Straton X wybierz lampę w kroku: przełącz na wbudowany lub zapisany harmonogram, uruchom albo zakończ **Przyciemnienie**, **Zdjęcie** lub **Ryby** na 1 do 60 minut, ustaw jasność jako % harmonogramu albo **Ustaw jej zegar**. Zobacz [Lampy ATI Straton X](/help/mobile-straton#automations-voice-activity) |
 | **Wyślij mi powiadomienie** | Wysyła Ci powiadomienie z własnym **Tytułem** i **Wiadomością** |
 | **Poczekaj przed następnym krokiem** | Robi przerwę przed kontynuacją |
 | **Uruchom scenę** | Uruchamia scenę z wnętrza tej reguły |
@@ -164,7 +178,7 @@ Po uruchomieniu sceny zobaczysz krok po kroku, co się stało, w tym wszystko, c
 4. Utwórz drugą scenę, która włącza wszystko z powrotem, i wybierz dla niej **Stop karmienia**.
 5. Dotknij **Karmienie** na pulpicie, a potem sceny startowej. Po karmieniu dotknij sceny kończącej.
 
-Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. Karmienie Jecod kończy się samo po ustawionym czasie.
+Scena może rozpocząć i zakończyć pauzę ReefRun (pompa wyłączona i włączona) oraz cykl karmienia Apex. To samo potrafi dla EcoTech i Hydor. Karmienie Jecod kończy się samo po ustawionym czasie.
 
 :::warning Włącz z powrotem pompę powrotną i grzałkę
 Jeśli **Start karmienia** wyłącza pompę powrotną lub grzałkę, **Stop karmienia** musi włączyć je z powrotem. Gniazdo Apex ustaw z powrotem na **Auto**. Ustaw też **Czas działania** w scenie **Start karmienia**: gdy minie, Cora sama przywraca gniazda. Pozostały sprzęt zostaje tak, jak zostawiła go scena, więc **Stop karmienia** i tak musi go ponownie uruchomić.

@@ -37,6 +37,7 @@ La plupart des seuils se règlent en jours, pas en volume. Cora calcule combien 
 | ReefATO+ | **Autonomie du réservoir**, estimée d’après la consommation récente de l’osmolateur | 2 jours |
 | ReefMat | **Rouleau restant**, estimé d’après la vitesse d’avancement du rouleau | 3 jours |
 | AquaWiz | Produit d’alcalinité restant | Le seuil d’alerte réglé sur le contrôleur (100 mL s’il n’en signale pas) |
+| EcoTech Versa | Jours de produit restants, et niveau de remplissage du réservoir | 7 jours, 10 % |
 
 
 Une alerte de consommable fonctionne comme les autres alertes. Elle apparaît dans [Seuils d’alerte](/help/mobile-alerts) et peut arriver sur votre téléphone. Vous recevez **une seule** notification quand un niveau passe le seuil, et l’alerte se ferme quand le niveau repasse au-dessus du seuil.
@@ -58,5 +59,6 @@ Indiquez-le à Cora sur la page de l’appareil, pour que l’alerte se ferme et
 | Tête DŌS | **Remplir**, puis **Plein**, ou réglez **Volume restant** |
 | Réservoir d’eau usée DŌS | Remettez son espace libre à plein après l’avoir vidé |
 | Tête ReefDose | **Restant dans le flacon** |
+| EcoTech Versa | **Marquer comme rempli** |
 
 Trident, ReefATO+ et AquaWiz indiquent eux-mêmes leurs niveaux, il n’y a donc rien à réinitialiser dans Cora.

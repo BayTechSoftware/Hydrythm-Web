@@ -3,12 +3,12 @@ title: Dziennik aktywności na Cora Max
 description: Sprawdź na Cora Max, czy polecenie naprawdę dotarło do sprzętu, kto albo co o nie poprosiło i dlaczego zostało odrzucone.
 section: Cora Max
 reviewed: 2026-12-22
-order: 12
+order: 14
 group: Records
 twin: mobile-activity
 ---
 
-Dziennik aktywności to rejestr prób zmiany czegoś w Twoim sprzęcie, takich jak przełączenia gniazd, dawki, ustawienia pomp i lamp, harmonogramy i plany dozowania, oraz tego, co się z każdą stało. To ten sam rejestr, który pokazuje telefon. Zajrzyj tu najpierw, gdy coś, o co prosisz, chyba się nie wykonało.
+Dziennik aktywności to rejestr prób zmiany czegoś w Twoim sprzęcie, takich jak przełączenia gniazd, dawki, ustawienia pomp i lamp, harmonogramy, oraz tego, co się z każdą stało. To ten sam rejestr, który pokazuje telefon. Zajrzyj tu najpierw, gdy coś, o co prosisz, chyba się nie wykonało.
 
 Otworzysz go z **menu akwarium** (dotknij nazwy akwarium na górnym pasku) albo przez **Ustawienia → [Twoje akwarium] → Dziennik aktywności**. Kafelek **Dziennik aktywności** na ekranie Ustawień pokazuje ten sam dziennik dla wszystkich akwariów, z filtrem **Wszystko**, **Dom** i każde akwarium.
 
@@ -17,6 +17,11 @@ Otworzysz go z **menu akwarium** (dotknij nazwy akwarium na górnym pasku) albo 
 ## Co mówi każdy wpis {#what-each-entry-tells-you}
 
 Każdy wiersz pokazuje sprzęt i to, o co poproszono, na przykład *Pompa powrotna: Wyłączono*, oraz godzinę. Jeśli jest wartość, głowica albo port, wiersz też je pokazuje. Mówi też dwie inne rzeczy.
+
+Polecenia Hydor pojawiają się w Dzienniku aktywności, w telefonie i w Cora Max, jako wiersze **Pompa cyrkulacyjna**: na przykład *Wyłączono*, *Ustawiono Płynny 35-45%*, *Uruchomiono harmonogram*, *Zmieniono harmonogram*, *Wstrzymano na czas karmienia (10 min)*, *Zakończono karmienie*. Każdy wiersz mówi też, co o nie poprosiło.
+
+Akcje lampy GNC też pokazują się w Dzienniku aktywności, w telefonie i w Cora Max: uruchomienie lub zatrzymanie burzy (z jej długością) oraz rozpoczęcie lub zakończenie kolorów ręcznych. Każdy wiersz mówi też, co o to poprosiło, na przykład Ty, automatyzacja albo Cora głosem.
+Akcje lampy ATI Straton X pojawiają się też w Dzienniku aktywności, pod **ATI**, na telefonie i na Cora Max. Każdy wiersz mówi też, co je wywołało.
 
 
 Aby zobaczyć, co zrobiła scena lub automatyzacja, dotknij **Dom** (albo **Wszystko**).
@@ -31,6 +36,7 @@ Aby zobaczyć, co zrobiła scena lub automatyzacja, dotknij **Dom** (albo **Wszy
 ## Zmiany zrobione poza Corą {#outside-changes}
 
 Gniazdo Neptune Apex albo pompa Red Sea ReefRun przełączona na urządzeniu lub w aplikacji producenta pojawia się jako **Zmieniono na urządzeniu**. Gniazdo Apex liczy się wtedy, gdy przełączono je ręcznie na włączone lub wyłączone. Tego, co program Apex robi w trybie Auto, dziennik nie zapisuje.
+Tak samo jest z gniazdkami Meross.
 
 Zapisywane jest tylko włączenie i wyłączenie, bez prędkości i trybów. Cora zauważa zmianę przy następnym odczycie, więc godzina w wierszu może być o kilka minut późniejsza. Pompy Jecod też są zapisywane. Są odczytywane rzadziej, co 30 minut, jeśli tego nie zmienisz, więc ich wiersz może pojawić się z takim opóźnieniem. Nic nie zostaje zapisane, jeśli przełączenie nastąpiło, gdy Cora nie odczytywała urządzenia, na przykład gdy ten Cora Max był wyłączony. Gdy Cora nie potrafi ustalić, kto przełączył, pomija wiersz.
 

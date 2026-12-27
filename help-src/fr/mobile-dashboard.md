@@ -87,6 +87,7 @@ Certaines cartes n’apparaissent que quand il y a quelque chose à dire. La plu
 
 | Carte | Quand elle apparaît | Que toucher |
 |---|---|---|
+| **Nouvelle version** | Une version plus récente de Cora est disponible dans l’App Store ou sur Google Play. La ligne se trouve sous le logo, pour chaque aquarium | **Mettre à jour**. Sur iPhone, l’App Store s’ouvre. Sur Android, la mise à jour se télécharge en arrière-plan, puis touchez **Redémarrer**. Le **X** masque la ligne pendant une semaine |
 | **Enregistrez votre premier test d’eau** | Aucune mesure et aucun équipement associé | La carte. Voir [Configurer Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **Vous démarrez un nouvel aquarium ?** | Sur un aquarium sans aucune mesure. Une fois lancé, elle devient **Continuer le cyclage** | La carte, pour lancer le cyclage guidé. Voir [Parcours guidés](/help/mobile-journeys) |
 | **Un résultat de laboratoire de {lab} vous attend.** | Un laboratoire a envoyé un résultat et Cora doit savoir à quel aquarium il correspond | **Choisir l'aquarium**. Voir [Rapports ICP et de santé](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Certaines cartes n’apparaissent que quand il y a quelque chose à dire. La plu
 | *Pas encore de mesures* (sous **Paramètres**) | L’aquarium n’a encore aucune mesure | **Configurer l’aquarium** |
 | *Impossible de joindre vos mesures : affichage des données en cache.* (sous **Paramètres**) | Cora ne peut pas charger les dernières mesures, souvent faute de connexion | **Réessayer** |
 
+Un aquarium avec une caméra a aussi une section **Caméras**. Touchez **Voir en direct** pour voir l’image.
 
 ## Plus pour cet aquarium {#below-the-widgets}
 

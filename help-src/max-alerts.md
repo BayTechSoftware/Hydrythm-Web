@@ -3,7 +3,7 @@ title: Alerts on Cora Max
 description: What to do when an alert pops up on Cora Max, how to snooze or dismiss it, change alert thresholds at the wall, and set the alert sound.
 section: Cora Max
 reviewed: 2026-12-22
-order: 8
+order: 10
 group: Alerts and automation
 twin: mobile-alerts
 ---
@@ -18,7 +18,9 @@ When a reading goes out of range, a device reports a fault, a dose is missed or 
 2. **Snooze** silences the alert on this Cora Max for a while. The button shows how long, for example **Snooze 1 h**. That's the cooldown set for this alert in Cora Mobile's alert settings, and it can be as long as 1 week (handy for something like a low reagent level that won't change for days).
 3. **Dismiss** closes the alert now. It stays quiet on this screen until the problem is gone. If it comes back later, you'll get a new alert.
 
-When the alert is about a doser, such as a DŌS or ReefDose head running low or a missed dose, the card also has an **Open DŌS** or **Open ReefDose** button. It takes you to that doser's page, where its alerts are set.
+When the alert is about a doser, such as a DŌS or ReefDose head running low or a missed dose, the card also has an **Open DŌS** or **Open ReefDose** button (**Open Versa** for an EcoTech Versa). It takes you to that doser's page, where its alerts are set.
+
+Cameras get a *Stopped reporting* alert too. Cora Max checks each camera on your network every 5 minutes. If a camera has not answered for 15 minutes, you get a Stopped reporting alert with the camera's name, and it clears by itself when the camera answers again. The camera shows online or offline in **Devices**. A camera is only watched once Cora Max has reached it at least once.
 
 
 If Snooze or Dismiss shows an error, try once more. If it keeps failing, see [An alert is not clearing](/help/troubleshooting#an-alert-is-not-clearing).
@@ -56,12 +58,11 @@ The threshold sheet has the same switch at the top, next to **Alert on** or **Al
 
 ## Device and supply alerts {#doser-alerts}
 
-Equipment with something that runs out has **Alerts** in the three-dot menu at the top right of its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea ReefDose, ReefATO+ and ReefMat. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, **Missed dose alerts** also tells you when the head misses its scheduled doses.
+Equipment with something that runs out has **Alerts** in the three-dot menu at the top right of its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea ReefDose, ReefATO+ and ReefMat, and the EcoTech Versa. A Radion has its alerts under **Settings** in that menu. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, **Missed dose alerts** also tells you when the head misses its scheduled doses.
 
 What each doser alert means is in [Doser alerts](/help/mobile-device-control#doser-alerts).
 
 If Cora Max can't confirm that a DŌS head stopped after a manual dose, a red banner on that head's page says it may still be dosing and tells you to open Apex Fusion and set the head back to Auto. Cora Max keeps trying to stop it, and **Try to stop it now** tries again at once. You also get a critical notification, *"[Head]: may still be dosing"*, once. After you've checked the head in Apex Fusion, tap **I checked the head in Fusion** and confirm with **Clear it**. Cora Max then stops trying, and nothing is sent to the Apex.
-
 
 ## Alert sound, spoken alerts and waking the screen
 

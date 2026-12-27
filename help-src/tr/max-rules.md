@@ -3,7 +3,7 @@ title: Cora Max'te otomasyonlar
 description: Cora Max'te Ayarlar, Otomasyonlar altında otomasyon oluşturun, açın, düzenleyin ve silin: tetikleyiciler, koşullar, Eğer ve Her zaman dalları, adımlar, Çalışma geçmişi.
 section: Cora Max
 reviewed: 2026-12-22
-order: 10
+order: 12
 group: Alerts and automation
 twin: mobile-automation
 ---
@@ -59,6 +59,7 @@ Altta **Kaydet**'e dokunun. Cora Max **Otomasyon kaydedildi.** der ve listeye d�
 | **Bir besleme başladığında** | Akvaryumda bir besleme başladığında. **Besleme kaynağı**'nı seçin: **Herhangi bir besleme**, **Neptune Apex besleme döngüsü**, **Jecod pompa beslemesi** ya da **Cora'nın başlattığı bir besleme** (Cora Mobile'dan, bir otomasyondan ya da Cora Assistant'tan). Her beslemede bir pompayı ya da skimmer'ı kapatmak için kullanın |
 
 **Bir priz açıldığında veya kapandığında**, Cora prizin değiştiğini gördüğünde çalışır, bu yüzden açma kapamayı biraz geriden izleyebilir. Açma kapama olmadan otomatik ile elle arasında geçen bir priz sayılmaz. İzlediği prizi kendisi açıp kapatan bir otomasyon, yeniden çalışabilmek için en az 2 dakika bekler. Seçilecek bir şey yoksa *İzlenecek priz henüz yok.* yazar.
+Meross prizleri için de çalışır. Apex prizleri herkese açıktır.
 
 :::tip Bir Cora cihazı düştüğünde haberiniz olsun
 **Bir Cora cihazı çevrimdışı veya çevrimiçi olduğunda** ve **Bana bildirim gönder** adımını içeren bir otomasyon, ekipmanınızı okuyan Cora Max'in elektriği ya da Wi-Fi'si kesildiğinde size haber verir. Başka bir markanın ekipmanı için (Neptune Apex, Red Sea ve benzeri) **Bir uyarı tetiklendiğinde** ve ardından **Bir cihaz veri göndermeyi bırakır** seçeneğini kullanın.
@@ -79,6 +80,7 @@ Altta **Kaydet**'e dokunun. Cora Max **Otomasyon kaydedildi.** der ve listeye d�
 | **Belirli bir cihaz sorunu** | Sonraki listeden seçtiğiniz tek bir sorun |
 | **Tek bir ölçümle ilgili uyarı** | Seçtiğiniz tek bir ölçüm için uyarı |
 
+Skimmer Gözcüsü iki seçenek daha ekler: **Skimmer kabı dolu** ve **Skimmer çıktısı değişti**. **Bir cihaz veri göndermeyi bırakır** için ayrıca EcoTech (ağ, ışık, dozajlayıcı), Kamera, Inkbird, Hydor, GNC ve ATI görürsünüz.
 
 Seçebileceğiniz cihaz sorunları:
 
@@ -87,6 +89,10 @@ Seçebileceğiniz cihaz sorunları:
 - Bir Jecod dalga pompası arızası
 - **AquaWiz pompa arızası**, **AquaWiz su seviyesi**, **AquaWiz pH probu arızalı** ve **AquaWiz pH probunun ömrü bitmek üzere**
 - **ReefATO+ arızası**, **ReefMat arızası**, **ReefDose arızası** ve **ReefRun arızası**
+- **EcoTech cihaz arızası**, **EcoTech ışığı çok sıcak** ve **EcoTech saati kaymış**
+- **GNC ışığı çok sıcak**
+- **ATI Straton çok sıcak** ve **ATI Straton saati yanlış**
+- **Versa beslemeden sonra hâlâ duraklatılmış**
 
 ## Koşullar {#conditions}
 
@@ -98,12 +104,14 @@ Koşullar, bir bloğun adımlarının çalışıp çalışmayacağına karar ver
 | **Ölçüm bir aralığın içinde veya dışında** | Bir **Ölçüm**, bir **Min** ve bir **Maks**'a karşı. "Arasında" için **Aralığın içinde**'yi açın, "dışında" için kapatın. Min, Maks'tan düşük olmalıdır |
 | **Uyarı etkin veya temizlenmiş** | Bir **Uyarı**'nın şu anda etkin olup olmadığı (**Etkin**) |
 | **Apex prizi açık veya kapalı** | Bir Apex **Priz**'i, **Açık** ya da kapalı |
+| **Bir Meross prizi açık veya kapalı** | O priz, açık ya da kapalı |
 | **Cora cihazı çevrimiçi veya çevrimdışı** | Bir **Cihaz**, **Çevrimiçi** ya da çevrimdışı |
 | **Cihaz çalışıyor, dolduruyor, besleme modunda, duraklatılmış veya bir modda** | Bir **Cihaz ve durum** seçin, sonra cihazın o durumda olup olmadığını. Durumlar **Çalışıyor**, **Dolduruyor**, **Besleme modu açık** ve **Duraklatıldı**, her birinin karşıtıyla birlikte. Yakın zamanda rapor vermemiş bir cihaz bilinmiyor sayılır ve koşul o zaman karşılanmaz. Akvaryumdaki hiçbir cihaz ne yaptığını bildirmiyorsa liste *Bu akvaryumdaki hiçbir cihaz henüz ne yaptığını bildirmiyor.* der |
 | **Günün saati** | Bir aralık, **Başlangıç** ve **Bitiş**. İki saat farklı olmalıdır |
 
 Bir bloğun birden fazla koşulu varsa nasıl birleşeceklerini seçin: **Bunların hepsi** ya da **Bunlardan biri**.
 
+Bir cihaz durumu koşulu ayrıca zamanlı bir modda olan bir ATI Straton kontrolörünü (**Zamanlı bir modda**, ya da **Kısık modunda**, **Fotoğraf modunda** gibi) kapsar.
 
 ## Eğer, Değilse ve Her zaman {#branches}
 

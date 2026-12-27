@@ -3,7 +3,7 @@ title: Reef Buddy und Berichte
 description: Das morgendliche Reef Buddy-Briefing auf Cora Max, Rückmeldung zu Insights, Sondenpflege erfassen, ICP-Ergebnisse, Gesundheitsberichte und Verlaufsdiagramme.
 section: Cora Max
 reviewed: 2026-12-22
-order: 13
+order: 15
 group: Intelligence
 twin: mobile-reef-buddy
 ---
@@ -79,6 +79,6 @@ Bei Alkalinität, Calcium und Magnesium berechnet die Taste **Dosierrechner** ob
 
 Eine aktive Journey erscheint als schmales Banner oben auf dem Dashboard des Beckens. Tippe darauf, um die Schritte zu sehen und wie weit du bist.
 
-Bei einem neuen Becken, das einfährt, kannst du hier Messwerte eintragen. **Test erfassen** auf dem Einfahr-Bildschirm hält Ammoniak, Nitrit und Nitrat fest, ohne dass du zum Handy greifen musst.
+Bei einem neuen Becken, das einfährt, kannst du hier Messwerte eintragen. **Test erfassen** auf dem Einfahr-Bildschirm hält Ammoniak, Nitrit und Nitrat fest, ohne dass du zum Handy greifen musst. Der Bildschirm gibt dieselbe Antwort wie dein Handy, ob das Becken bereit für die ersten Tiere ist. Die Frage nach Trockengestein oder Lebendgestein beantwortest du auf dem Handy, und dort markierst du das Becken auch als eingefahren.
 
 Eine **Problem**-Journey kannst du an der Wand nur ansehen. Eine starten, einen Schritt abschließen, ein Ergebnis festhalten und sie lösen oder verwerfen machst du alles auf dem Handy. Mehr dazu unter [Geführte Journeys](/help/mobile-journeys).

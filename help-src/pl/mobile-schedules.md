@@ -9,7 +9,7 @@ group: Equipment
 
 Na tej stronie nadasz pompie Jecod **harmonogram**: zestaw okresów, każdy z własną intensywnością, powtarzany codziennie. Otwórz go z **Urządzenia** → dotknij pompy.
 
-Lampy i pompy innych marek mają harmonogramy na własnych stronach: ReefDose od Red Sea w [Sterowaniu sprzętem](/help/mobile-device-control#red-sea).
+Lampy i pompy innych marek mają harmonogramy na własnych stronach: [EcoTech](/help/mobile-ecotech), [Hydor](/help/mobile-hydor), a ReefDose od Red Sea w [Sterowaniu sprzętem](/help/mobile-device-control#red-sea).
 
 ![Strona pompy Jecod w Cora Mobile z jej harmonogramem](img/mobile-schedules.webp "Tryb karmienia i Tryb ręczny, co pompa robi w tej chwili, a pod nimi jej harmonogram z wykresem dnia.")
 
@@ -49,6 +49,8 @@ Dotknij **Zastosuj** na dole, aby wysłać harmonogram do pompy. Cora zapisuje c
 Menu ⋮ ma **Kopiuj z innej pompy**, **Przeciwfaza z**, **Kopiuj do innych pomp**, **Wczytaj…** i **Zapisz jako…**.
 
 
+Pompa Hydor Koralia Wi-Fi używa tego samego edytora, z planami o pełnych godzinach lub w połowie godziny, które powtarzają się codziennie. Pompa tylko odbiera polecenia, więc jej strona pokazuje harmonogram, który Cora wysłała jako ostatni, a nie to, co zgłasza pompa. Zobacz [Pompy Hydor](/help/mobile-hydor#schedule).
+
 :::warning Zastosuj wysyła harmonogram do urządzenia
 Gdy dotkniesz **Zastosuj** w edytorze albo w **Ustaw prędkość**, Cora wysyła program do sprzętu, a sprzęt realizuje go według własnego zegara. Działa dalej niezależnie od tego, czy Cora może się z nim połączyć.
 :::
@@ -57,8 +59,8 @@ Gdy dotkniesz **Zastosuj** w edytorze albo w **Ustaw prędkość**, Cora wysyła
 
 Jeśli masz kilka pomp, które powinny pracować tak samo, ułóż jeden program i go skopiuj. Możesz kopiować w obie strony, a nic nie jest wysyłane, dopóki nie dotkniesz **Zastosuj**.
 
-- **Kopiuj z…** (pod **Harmonogramy**; w menu ⋮ edytora to **Kopiuj z innej pompy**) pobiera harmonogram innej pompy cyrkulacyjnej z dowolnego Twojego akwarium. Każdy okres dostaje najbliższy tryb, jaki ma ta pompa, prędkości są ograniczane do tego, co może ona uruchomić, a **Co zmieni się w tej pompie** wymienia każdą zmianę. **Wczytaj do edytora** umieszcza kopię w edytorze tej pompy, gdzie możesz ją dopracować, a potem dotknąć **Zastosuj**. Pompa, której harmonogramu Cora jeszcze nie odczytała, jest wyszarzona, z podanym powodem.
-- **Skopiuj harmonogram do…** przekazuje dobę tej pompy innym pompom w dowolnym z Twoich akwariów, każda opisana jako *Akwarium · Pompa*. Zaznacz pompy i dotknij **Przejrzyj**. Nic nie jest jeszcze wysyłane. **Przejrzyj kopie** wymienia każdą pompę z jej stanem, **Nie zapisano**, **Zapisano na pompie** albo **Niepowodzenie** z powodem, oraz z liczbą zmian, które dostaje. **Otwórz edytor** otwiera własny edytor tej pompy ze skopiowaną dobą, z jego własnym przyciskiem **Zastosuj**, który wysyła ją tylko do tej pompy. Jeśli zapis się nie uda, wersja robocza zostaje, więc możesz spróbować ponownie. Jeśli wychodzisz, gdy część pomp nie jest zapisana, Cora najpierw pyta: *Odrzucić niezapisane kopie?*
+- **Kopiuj z…** (pod **Harmonogramy**; w menu ⋮ edytora to **Kopiuj z innej pompy**) pobiera harmonogram innej pompy cyrkulacyjnej z dowolnego Twojego akwarium: pompy Jecod lub Hydor. Każdy okres dostaje najbliższy tryb, jaki ma ta pompa, prędkości są ograniczane do tego, co może ona uruchomić, a **Co zmieni się w tej pompie** wymienia każdą zmianę. **Wczytaj do edytora** umieszcza kopię w edytorze tej pompy, gdzie możesz ją dopracować, a potem dotknąć **Zastosuj**. Pompa, której harmonogramu Cora jeszcze nie odczytała, jest wyszarzona, z podanym powodem.
+- **Skopiuj harmonogram do…** przekazuje dobę tej pompy innym pompom w dowolnym z Twoich akwariów (Jecod lub Hydor), każda opisana jako *Akwarium · Pompa*. Zaznacz pompy i dotknij **Przejrzyj**. Nic nie jest jeszcze wysyłane. **Przejrzyj kopie** wymienia każdą pompę z jej stanem, **Nie zapisano**, **Zapisano na pompie** albo **Niepowodzenie** z powodem, oraz z liczbą zmian, które dostaje. **Otwórz edytor** otwiera własny edytor tej pompy ze skopiowaną dobą, z jego własnym przyciskiem **Zastosuj**, który wysyła ją tylko do tej pompy. Jeśli zapis się nie uda, wersja robocza zostaje, więc możesz spróbować ponownie. Jeśli wychodzisz, gdy część pomp nie jest zapisana, Cora najpierw pyta: *Odrzucić niezapisane kopie?*
 
 ## Zachowywanie i udostępnianie harmonogramu
 

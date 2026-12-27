@@ -19,6 +19,12 @@ Questa pagina mostra come collegare a Cora ogni marca di attrezzatura e cosa ser
 | Red Sea | Una ricerca sulla tua rete, poi a quale vasca appartiene ogni unità | Solo locale |
 | Jecod / Jebao | Una ricerca sulla tua rete, oppure Bluetooth | Solo locale |
 | AquaWiz | Il tuo accesso AquaWiz | Funziona |
+| EcoTech | Una ricerca Bluetooth di luci Radion e pompe dosometriche Versa. Vedi [Plafoniere e pompe dosometriche EcoTech](/help/mobile-ecotech) | **Richiede Cora Max** |
+| GNC | Una ricerca Bluetooth della luce, poi la scelta dell'account GNC (facoltativo). Vedi [Plafoniere GNC](/help/mobile-gnc) | **Richiede Cora Max** |
+| ATI | Una ricerca Bluetooth della plafoniera, con l'app Reef Pilot chiusa. Vedi [Plafoniere ATI Straton X](/help/mobile-straton) | **Richiede Cora Max** |
+| Inkbird | Una ricerca Bluetooth del tuo monitor dell'aria della stanza | **Richiede Cora Max** |
+| Hydor | Il tuo accesso Hydor o l'indirizzo della pompa, poi una ricerca del Cora Max sul suo Wi-Fi. Vedi [Pompe Hydor Koralia Wi-Fi](/help/mobile-hydor) | **Richiede Cora Max** |
+| Telecamera | Wyze, Tapo, Sonoff o un'altra telecamera RTSP. Vedi [Telecamere e Controllo schiumatoio](/help/mobile-cameras) | **Richiede Cora Max** |
 
 ## Senza un Cora Max: solo locale {#local-only}
 
@@ -27,7 +33,7 @@ L'attrezzatura Neptune Apex, Red Sea e Jecod sta sulla tua rete di casa (o in Bl
 - Il telefono legge e comanda l'attrezzatura mentre Cora Mobile è aperta sulla stessa rete, o a portata Bluetooth.
 - Lontano da casa vedi le ultime letture che il telefono ha salvato, e non puoi comandarla.
 
-Un Cora Max nella vasca legge questa attrezzatura giorno e notte e le passa i tuoi comandi quando sei via. AquaWiz si raggiunge tramite il servizio del produttore, quindi funziona ovunque senza un Cora Max. Di più in [Più di un dispositivo Cora](/help/mobile-multi-device).
+Un Cora Max nella vasca legge questa attrezzatura giorno e notte e le passa i tuoi comandi quando sei via. AquaWiz si raggiunge tramite il servizio del produttore, quindi funziona ovunque senza un Cora Max. Le righe con **Richiede Cora Max** restano disattivate finché la vasca non ne ha uno. Di più in [Più di un dispositivo Cora](/help/mobile-multi-device).
 
 ## Neptune Apex {#neptune-apex}
 
@@ -57,6 +63,11 @@ Cora comunica con l'attrezzatura ReefBeat sulla tua rete locale. Supporta **Reef
 Un'unità Red Sea serve una sola vasca. Sceglierne una diversa la sposta lì.
 
 Ogni unità ha la sua pagina dispositivo, e le sue letture diventano fonti. ReefDose riporta le sue teste e i contenitori, ReefATO+ il serbatoio e i rabbocchi, ReefMat i giorni che gli restano e ReefRun lo stato della pompa. Cosa ti permette di fare ogni pagina è spiegato in [Controllare la tua attrezzatura](/help/mobile-device-control#red-sea).
+
+
+## Ciabatte Meross {#meross}
+
+Cora può comandare le prese di una ciabatta Meross tramite il tuo Cora Max. Configura prima la ciabatta nell'app Meross, poi vai su **Dispositivi → Aggiungi dispositivo → Altre marche → Meross** e accedi con il tuo account Meross. Vedi [Ciabatte Meross](/help/mobile-meross). Cora non è affiliata a Meross.
 
 
 ## Jecod / Jebao {#jecod}
@@ -115,6 +126,15 @@ La scheda del dispositivo mostra da dove viene ogni lettura: **Ogni ora dal tuo 
 
 Cora conserva tutto lo storico orario del tuo controller. Quando colleghi, recupera fino a 30 giorni indietro, così i grafici non partono vuoti.
 
+
+## Monitor dell'aria della stanza Inkbird {#inkbird-room-air-monitor}
+
+Cora legge un monitor dell'aria della stanza Inkbird IAM-T1 o IAM-T2. Un Cora Max nella vasca lo legge via Bluetooth, e Cora non scrive mai niente sul monitor. La riga mostra **Richiede Cora Max** finché la vasca non ne ha uno.
+
+1. Vai in **Dispositivi → Aggiungi dispositivo → Inkbird**. Cora cerca i monitor nelle vicinanze. Il Bluetooth deve essere attivo, con il permesso per Cora.
+2. Scegli il tuo e tocca **Collega alla vasca**. Se non ne compare nessuno, avvicinati e tocca **Cerca di nuovo**.
+
+La pagina del monitor mostra la sua ultima lettura. **Intervallo di campionamento** imposta ogni quanto un Cora Max lo legge. Finché un Cora Max non l'ha letto, la pagina dice **In attesa di Cora Max**. Se tace mostra **Non risponde** e Cora ti avvisa. Le letture della stanza alimentano anche [Reef Buddy](/help/mobile-reef-buddy). Per smettere, tocca **Rimuovi dispositivo** nel suo menu a tre puntini. Cora Max smette di leggerlo e lo storico resta.
 
 ## Registrare a mano {#logging-by-hand}
 

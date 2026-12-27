@@ -87,6 +87,7 @@ Alcune schede compaiono solo quando c'è qualcosa da dire. La maggior parte sta 
 
 | Scheda | Quando compare | Cosa toccare |
 |---|---|---|
+| **Nuova versione** | Nell'App Store o su Google Play c'è una versione più recente di Cora. La riga sta sotto il logo, per ogni vasca | **Aggiorna**. Su iPhone si apre l'App Store. Su Android l'aggiornamento si scarica in background, poi tocca **Riavvia**. La **X** nasconde la riga per una settimana |
 | **Registra il tuo primo test dell’acqua** | Nessuna lettura e nessuna attrezzatura collegata | La scheda. Vedi [Configurare Cora Mobile](/help/mobile-setup#the-first-test-card) |
 | **Stai avviando una nuova vasca?** | Su una vasca senza nessuna lettura. Dopo che hai iniziato, diventa **Continua la maturazione** | La scheda, per avviare la maturazione guidata. Vedi [Percorsi guidati](/help/mobile-journeys) |
 | **Un risultato di laboratorio da {lab} ti sta aspettando.** | Un laboratorio ha inviato un risultato e Cora deve sapere per quale vasca è | **Scegli vasca**. Vedi [ICP e report di salute](/help/mobile-icp-health) |
@@ -97,6 +98,7 @@ Alcune schede compaiono solo quando c'è qualcosa da dire. La maggior parte sta 
 | *Nessuna lettura ancora* (sotto **Parametri**) | La vasca non ha ancora letture | **Configura vasca** |
 | *Impossibile raggiungere le tue letture: vengono mostrati i dati in cache.* (sotto **Parametri**) | Cora non riesce a caricare le ultime letture, spesso per mancanza di connessione | **Riprova** |
 
+Una vasca con una telecamera ha anche una sezione **Telecamere**. Tocca **Guarda dal vivo** per vedere l'immagine.
 
 ## Altro per questa vasca {#below-the-widgets}
 

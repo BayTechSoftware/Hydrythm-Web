@@ -2,7 +2,7 @@
 title: Deine Ausrüstung steuern
 description: Die Seite eines Geräts öffnen, um seinen Live-Zustand zu sehen und Steckdosen, Pumpen, Dosierköpfe und Tester zu schalten, Marke für Marke.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 13
 group: Equipment
 twin: max-device-control
@@ -124,9 +124,9 @@ Bist du nicht im Netzwerk des Geräts, schickt Cora Mobile Red Sea-Befehle über
 
 ![Eine ReefDose 4-Seite in Cora Mobile](img/mobile-reefdose.webp "Status, Köpfe und heutige Gesamtmenge, Dosierpumpe für Verbrauch nutzen, dann jeder Dosierkopf.")
 
-Für jeden Kopf kannst du **Dosierung pro Tag** und **Rest in der Flasche** einstellen, **Jetzt dosieren** ausführen und **Zeitplan aktivieren**. Nachfüllwarnungen legst du pro Kopf mit **Warnungen** im Drei-Punkte-Menü fest, wie unter [Dosierpumpen-Warnungen](#doser-alerts) beschrieben.
+Für jeden Kopf kannst du **Dosierung pro Tag** und **Rest in der Flasche** einstellen, **Jetzt dosieren** ausführen und **Zeitplan aktivieren**. Nachfüllwarnungen legst du pro Kopf mit **Warnungen** im Drei-Punkte-Menü fest, wie unter [Dosierpumpen-Warnungen](#doser-alerts) beschrieben. Hat ein Kopf unter **Zählt als** ein Produkt, führt **Produktkarte öffnen** am Kopf zur Seite dieses Produkts.
 
-Jeder Kopf hat eine **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent, Sprache und die von dir eingestellte Tagesdosis an einem Tag dosieren dürfen. Tippe auf die Kachel **Maximale Tagesdosis**, gib mL pro Tag ein (mehr als 0, bis 10.000) und speichere, oder tippe auf **Standard verwenden**. Darüber sagt Cora *40 mL liegen über der maximalen Tagesdosis von 30 mL dieses Kopfes. Erhöhe zuerst die maximale Tagesdosis in den Einstellungen dieses Kopfes.* Ein Neptune DŌS behält sein eigenes **Tageslimit für Automationen und den Assistenten**, anfangs 10 mL.
+Jeder Kopf hat eine **Maximale Tagesdosis**, anfangs 300 mL am Tag. Sie begrenzt, was Automationen, der Assistent, Sprache und die von dir eingestellte Tagesdosis an einem Tag dosieren dürfen. Tippe auf die Kachel **Maximale Tagesdosis**, gib mL pro Tag ein (mehr als 0, bis 10.000) und speichere, oder tippe auf **Standard verwenden**. Darüber sagt Cora *40 mL liegen über der maximalen Tagesdosis von 30 mL dieses Kopfes. Erhöhe zuerst die maximale Tagesdosis in den Einstellungen dieses Kopfes.* Andere Dosierer teilen sich diese Einstellung. Ein Versa startet bei 500 mL. Ein Neptune DŌS behält sein eigenes **Tageslimit für Automationen und den Assistenten**, anfangs 10 mL.
 
 Der Bereich **Dosierung** zeigt **Anstehende Dosierungen**, was jeder Kopf heute dosiert hat (**Heute bisher dosiert**) und **Dosiert pro Kopf** für die **Letzte 7 Tage** oder **Gesamt**. Cora liest das, solange ein Cora Max oder dein Handy in deinem Heimnetz ist.
 
@@ -186,7 +186,7 @@ Standardwerte und anderes Verbrauchsmaterial stehen unter [Verbrauchsmaterial un
 
 ## Jecod / Jebao-Pumpen {#jecod}
 
-Die Pumpenseite zeigt das aktuelle Wellenmuster (Modus) und die Intensität, und du kannst beides ändern. Jede Strömungspumpen-Seite in Cora Mobile (Jecod) hat denselben Aufbau: der Status in der Titelzeile neben dem Namen der Pumpe, dann die obere Karte mit dem Ein/Aus-Schalter und **Füttern**, dann ein Schalter mit **Manuell** und **Zeitplan** und je eine Karte dafür. Der Schalter markiert den laufenden Modus mit *· läuft*, und die Seite öffnet sich auf ihm.
+Die Pumpenseite zeigt das aktuelle Wellenmuster (Modus) und die Intensität, und du kannst beides ändern. Jede Strömungspumpen-Seite in Cora Mobile (Jecod und Hydor) hat denselben Aufbau: der Status in der Titelzeile neben dem Namen der Pumpe, dann die obere Karte mit dem Ein/Aus-Schalter und **Füttern**, dann ein Schalter mit **Manuell** und **Zeitplan** und je eine Karte dafür. Der Schalter markiert den laufenden Modus mit *· läuft*, und die Seite öffnet sich auf ihm.
 
 Jede Änderung am Zeitplan läuft über den Zeitplan-Editor, und nichts wird gesendet, bis du dort auf **Anwenden** tippst. Wie du einen Zeitplan baust, ihn von anderen Pumpen oder auf andere Pumpen kopierst, speicherst oder teilst, steht unter [Ausrüstung planen](/help/mobile-schedules).
 
@@ -212,6 +212,7 @@ Eine Bluetooth-Pumpe muss in Reichweite deines Handys sein, um eine Fütterung z
 
 Im Zeitplan-Editor lädt **Gegenlauf von** den Tag einer anderen Jecod-Pumpe desselben Beckens in den Editor dieser Pumpe, mit umgekehrter Geschwindigkeit in jeder Laufperiode: 30 % dort werden zu 70 % hier. Stopp- und Futterperioden bleiben, wie sie sind. Wähl die andere Pumpe unter **Gegenläufig zu welcher Pumpe?** An diese Pumpe wird erst etwas gesendet, wenn du auf **Anwenden** tippst. Hat keine andere Jecod-Pumpe des Beckens einen Zeitplan, sagt Cora *Keine andere Jecod-Pumpe in diesem Becken hat einen Zeitplan, zu dem diese gegenläufig laufen kann.*
 
+Eine Jecod-Dosierpumpe öffnet eine Seite, die den Plan jedes Kopfes zeigt (nur zum Lesen), und eine Karte **Verbrauch**: **Dosierpumpe für Verbrauch verwenden** ist ein einziger Schalter für die Dosierpumpe, und jeder Kopf hat sein eigenes Produkt unter **Zählt als**. Reef Buddy zählt die Tagesmenge des Zeitplans eines Kopfes, solange sein Programm läuft und er jeden Tag dosiert. Siehe [Verbrauch](/help/mobile-dosing#consumption).
 
 ## AquaWiz {#aquawiz}
 
@@ -233,6 +234,17 @@ Erfasst dein Gerät seinen Behälter, warnt dich Cora, wenn der Zusatz zur Neige
 
 Eine Regel oder Szene kann mit dem Schritt **AquaWiz jetzt auslesen** einen frischen Messwert anfordern. Das passiert höchstens alle 15 Minuten pro AquaWiz, und eine Regel, die früher läuft, überspringt das Auslesen.
 
+
+## EcoTech, GNC, ATI, Inkbird, Hydor und Kameras {#ecotech-inkbird-cameras}
+
+Diese haben ihre eigenen Seiten:
+
+- EcoTech Radion-Leuchten und Versa-Dosierpumpen: [EcoTech-Leuchten und -Dosierpumpen](/help/mobile-ecotech)
+- GNC-Leuchten (BluRay X): [GNC-Leuchten](/help/mobile-gnc)
+- ATI-Straton-X-Leuchten: [ATI-Straton-X-Leuchten](/help/mobile-straton)
+- Hydor Koralia Wi-Fi Strömungspumpen: [Hydor Koralia Wi-Fi Pumpen](/help/mobile-hydor)
+- Inkbird-Raumluftmonitore melden nur Messwerte, es gibt also nichts zu steuern: [Deine Ausrüstung verbinden](/help/mobile-connections#inkbird-room-air-monitor)
+- Kameras und Skimmer-Wächter: [Kameras und Skimmer-Wächter](/help/mobile-cameras)
 
 
 ## Was passiert, nachdem du etwas geändert hast {#what-happens-after-you-change-something}

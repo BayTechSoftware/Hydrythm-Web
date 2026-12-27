@@ -48,6 +48,9 @@ Vous ne voyez que les paramètres de l’aquarium. Un paramètre sans source app
 
 La grille contient jusqu’à 20 lignes. Quand elle est pleine, Cora indique **Le tableau de bord est plein : retirez une tuile d’abord.** Un graphique a besoin de deux cases libres côte à côte.
 
+Une prise Meross s’ajoute avec **Prise**. Elle a sa propre tuile avec le nom de la prise, **Allumée** ou **Éteinte**, son prochain horaire et un bouton d’alimentation. Touchez la tuile pour ouvrir la page de la prise. Le bouton d’alimentation commute réellement la prise : vérifiez d’abord de laquelle il s’agit.
+
+Avec au moins deux lampes de la même marque dans l’aquarium, **Ajouter une tuile** propose aussi des tuiles de groupe : **Toutes les lampes ATI**, **Toutes les lampes GNC**. Une tuile de groupe ouvre la page de ce groupe.
 
 Quand vous retirez un appareil d’un aquarium, ses tuiles quittent le tableau de bord toutes seules, sur votre téléphone et sur chaque Cora Max de cet aquarium. Une tuile dont l’appareil a disparu affiche **Cet appareil n'est plus dans cet aquarium** et n’ouvre rien.
 
@@ -69,7 +72,7 @@ Touchez un widget dans l’éditeur pour ouvrir ses réglages. Selon le widget, 
 | **Paramètre** | Widgets de paramètre : le paramètre affiché |
 | La prise ou l’appareil | Tuiles de prise et d’équipement : celle ou celui qui est affiché |
 | **Afficher le reste en** | Tuiles de doseur : **Jours** ou **Millilitres (mL)** |
-| **Largeur** | **1×** ou **2×**. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord. Les tuiles graphique et combinées font au moins 2 de large |
+| **Largeur** | **1×** ou **2×**. Les tuiles **Combiné** et **Dosage** peuvent être aussi larges que le tableau de bord, et une caméra aller jusqu’à **3×**. Les tuiles graphique et combinées font au moins 2 de large |
 | **Hauteur** | Tous les widgets : **1×** ou **2×** |
 | **Plage de temps** | Graphique : 1 h, 6 h, 24 h, 7 j, 30 j ou 1 an |
 
@@ -85,7 +88,7 @@ Il remplace vos tuiles de mesure et passe le tableau de bord à 2 colonnes. Vos 
 
 ## Sections {#dashboard-sections}
 
-Sous **Sections**, en haut de l’éditeur, vous pouvez faire glisser **Aujourd’hui**, **Paramètres** et **Plus pour cet aquarium** dans un autre ordre, et désactiver une partie pour la masquer. **Plus pour cet aquarium** peut être déplacé, mais pas désactivé. C’est le chemin vers votre journal, votre population, l’entretien et plus encore.
+Sous **Sections**, en haut de l’éditeur, vous pouvez faire glisser **Aujourd’hui**, **Paramètres** et **Plus pour cet aquarium** dans un autre ordre, et désactiver une partie pour la masquer. **Caméras** figure aussi dans la liste. **Plus pour cet aquarium** peut être déplacé, mais pas désactivé. C’est le chemin vers votre journal, votre population, l’entretien et plus encore.
 
 ## Enregistrer {#saving}
 
@@ -97,11 +100,13 @@ Un tableau de bord a besoin d’au moins une tuile pour être enregistré. L’�
 
 Vous modifiez le tableau de bord Cora Max à part, depuis **Appareils →** votre Cora Max **→ Disposition du tableau de bord**, sur la carte de l’aquarium. Il utilise une grille fixe qui ne défile pas, et rien n’arrive sur Cora Max tant que vous ne touchez pas **Enregistrer et publier**.
 
+Cet éditeur liste aussi vos prises Meross par leur nom. Sur Cora Max, la tuile montre le nom, **Allumée** ou **Éteinte**, le prochain horaire et un bouton pour les programmes de la prise. Voir [Modifier le tableau de bord Cora Max](/help/max-dashboard-editing).
 
 Cet éditeur a trois atouts que le tableau de bord du téléphone n’a pas :
 
 - **Mes tableaux de bord** garde jusqu’à 30 designs enregistrés sur votre compte. N’importe quel Cora Max du compte peut en charger un. Les tuiles que la cible ne peut pas remplir sont listées sous **Laissées de côté :** avant le chargement.
-- **Modèles** ouvre **Modèles de tableau de bord** : **Vue d'ensemble**, **Équipement** et **Paramètres**. C’est ouvert avec tous les forfaits et n’utilise pas l’IA.
+- **Modèles** ouvre **Modèles de tableau de bord** : **Vue d'ensemble**, **Équipement**, **Caméra** (si l’aquarium a une caméra) et **Paramètres**. C’est ouvert avec tous les forfaits et n’utilise pas l’IA.
+
 - **Concevoir avec l'IA**, avec un forfait payant ou pendant l’essai, propose une disposition complète à partir de ce que l’aquarium remonte et a associé. Vous pouvez créer 5 designs par aquarium et par jour.
 
 Le fonctionnement de chacun est expliqué dans [Modifier le tableau de bord Cora Max](/help/max-dashboard-editing).

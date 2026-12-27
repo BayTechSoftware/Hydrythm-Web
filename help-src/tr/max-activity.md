@@ -3,12 +3,12 @@ title: Cora Max'te etkinlik günlüğü
 description: Bir komutun ekipmanınıza gerçekten ulaşıp ulaşmadığını, onu kimin ya da neyin istediğini ve neden reddedildiğini Cora Max'te kontrol edin.
 section: Cora Max
 reviewed: 2026-12-22
-order: 12
+order: 14
 group: Records
 twin: mobile-activity
 ---
 
-Etkinlik günlüğü, ekipmanınızda bir şeyi değiştirme denemelerinin ve her birinin sonucunun kaydıdır: priz açıp kapatma, dozajlar, pompa ve ışık ayarları, zamanlamalar ve dozaj planları gibi. Telefonunuzun gösterdiği kayıtla aynıdır. İstediğiniz bir şey olmamış gibi görünüyorsa ilk buraya bakın.
+Etkinlik günlüğü, ekipmanınızda bir şeyi değiştirme denemelerinin ve her birinin sonucunun kaydıdır: priz açıp kapatma, dozajlar, pompa ve ışık ayarları, zamanlamalar gibi. Telefonunuzun gösterdiği kayıtla aynıdır. İstediğiniz bir şey olmamış gibi görünüyorsa ilk buraya bakın.
 
 **Akvaryum menüsünden** (üst çubukta akvaryum adına dokunun) ya da **Ayarlar → [akvaryumunuz] → Etkinlik günlüğü** yolundan açın.
 
@@ -17,6 +17,11 @@ Etkinlik günlüğü, ekipmanınızda bir şeyi değiştirme denemelerinin ve he
 ## Her kayıt size ne söyler {#what-each-entry-tells-you}
 
 Her satırda ekipman ve istenen şey (örneğin *Ana pompa: Kapatıldı*) ile saat yazar. Bir değer, kafa ya da port varsa satır onu da gösterir. Ayrıca iki bilgi daha verir.
+
+Hydor komutları, telefonda ve Cora Max'te Etkinlik günlüğünde **Dalga pompası** satırları olarak görünür: örneğin *Kapatıldı*, *Yumuşak %35-45 olarak ayarlandı*, *Zamanlama çalıştırıldı*, *Zamanlama değiştirildi*, *Besleme için duraklatıldı (10 dk)*, *Besleme sonlandırıldı*. Her satır ayrıca neyin istediğini de gösterir.
+
+GNC ışığı eylemleri de telefonda ve Cora Max'te Etkinlik günlüğünde görünür: bir fırtınayı (süresiyle) başlatma ya da durdurma ve manuel renkleri başlatma ya da bitirme. Her satır ayrıca neyin istediğini de gösterir, örneğin siz, bir otomasyon ya da sesle Cora.
+ATI Straton X ışığının eylemleri de Etkinlik günlüğü içinde, **ATI** altında, telefonunuzda ve Cora Max'te görünür. Her satır ayrıca eylemi neyin istediğini de söyler.
 
 
 Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ev**'e (ya da **Tümü**'ne) dokunun.
@@ -31,6 +36,7 @@ Bir sahnenin ya da otomasyonun ne yaptığını görmek için **Ev**'e (ya da **
 ## Cora dışında yapılan değişiklikler {#outside-changes}
 
 Cihazın üzerinde ya da üreticinin uygulamasında açılıp kapatılan bir Neptune Apex prizi veya Red Sea ReefRun pompası **Cihazda değiştirildi** olarak görünür. Bir Apex prizi elle Açık ya da Kapalı yapıldığında sayılır. Apex programının Otomatik modda yaptıkları günlüğe yazılmaz.
+Aynısı Meross prizleri için de geçerlidir.
 
 Yalnızca açma ve kapama kaydedilir, hızlar ve modlar kaydedilmez. Cora değişikliği bir sonraki okumasında fark eder, bu yüzden satırdaki saat birkaç dakika geç olabilir. Jecod pompaları da kaydedilir. Daha seyrek okunurlar, siz değiştirmedikçe 30 dakikada bir, bu yüzden satırları o kadar geç gelebilir. Cora cihazı okumazken yapılan bir açma kapama kaydedilmez, örneğin bu Cora Max kapalıyken. Cora kimin açıp kapattığını bilemediğinde satırı yazmaz.
 

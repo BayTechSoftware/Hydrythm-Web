@@ -11,7 +11,7 @@ Tout ce qu’il vous faut pour gérer votre récif avec Cora. Choisissez une tâ
 :::tiles
 - [Nouveau sur Cora Mobile](/help/mobile-setup): Créez votre compte, ajoutez votre premier aquarium et affichez vos mesures à l’écran.
 - [Nouveau sur Cora Max](/help/max-setup): Associez-le à votre téléphone et affichez vos aquariums sur l’écran mural.
-- [Connecter votre équipement](/help/mobile-connections): Neptune Apex, Red Sea, Jecod et AquaWiz.
+- [Connecter votre équipement](/help/mobile-connections): Neptune Apex, Red Sea, Jecod, EcoTech, GNC, ATI, Inkbird, Hydor, Meross et AquaWiz.
 - [Régler les alertes](/help/mobile-alerts): Choisissez la plage de chaque paramètre et ce qui arrive sur votre téléphone.
 - [Créer votre tableau de bord](/help/mobile-dashboard-editing): Ajoutez des widgets et disposez-les, sur votre téléphone ou sur Cora Max.
 - [Parler à Cora](/help/mobile-assistant): Posez vos questions sur votre aquarium par écrit, ou dites "Hey Cora" à Cora Max.
@@ -47,6 +47,13 @@ Même si vous avez acheté Cora Max, [configurez d’abord vos aquariums et vos 
 - [Red Sea ReefBeat](/help/equipment-by-brand#red-sea)
 - [Jecod et Jebao](/help/equipment-by-brand#jecod)
 - [AquaWiz KH Controller](/help/equipment-by-brand#aquawiz)
+- [EcoTech](/help/equipment-by-brand#ecotech)
+- [GNC](/help/equipment-by-brand#gnc)
+- [ATI Straton X](/help/equipment-by-brand#ati)
+- [Inkbird](/help/equipment-by-brand#inkbird)
+- [Hydor Koralia](/help/equipment-by-brand#hydor)
+- [Meross](/help/equipment-by-brand#meross)
+- [Caméras](/help/equipment-by-brand#cameras)
 
 ## Cora Mobile et Cora Max
 
@@ -64,7 +71,7 @@ Chaque mesure indique sa source et son âge. Si deux sources ne sont pas d’acc
 |---|---|
 | Premiers pas | [Configurer Cora Mobile](/help/mobile-setup) · [Se repérer](/help/mobile-tour) · [Le profil de votre aquarium](/help/mobile-tank-profile) · [Gérer vos aquariums](/help/mobile-tanks) · [Connexion et récupération de compte](/help/mobile-account) |
 | Votre tableau de bord | [Lire votre tableau de bord](/help/mobile-dashboard) · [Examiner un paramètre](/help/mobile-metric-detail) · [Modifier votre tableau de bord](/help/mobile-dashboard-editing) · [Référence des widgets](/help/mobile-widgets) · [Partager votre aquarium](/help/mobile-sharing) |
-| Équipement | [Ajouter, modifier et retirer des appareils](/help/mobile-devices) · [Connecter votre équipement](/help/mobile-connections) · [Contrôler votre équipement](/help/mobile-device-control) · [Programmer l’équipement](/help/mobile-schedules) · [Association des paramètres et sondes](/help/mobile-probes) · [Consommables et alertes de réapprovisionnement](/help/mobile-consumables) |
+| Équipement | [Ajouter, modifier et retirer des appareils](/help/mobile-devices) · [Connecter votre équipement](/help/mobile-connections) · [Contrôler votre équipement](/help/mobile-device-control) · [Programmer l’équipement](/help/mobile-schedules) · [Association des paramètres et sondes](/help/mobile-probes) · [Consommables et alertes de réapprovisionnement](/help/mobile-consumables) · [Caméras et surveillance de l’écumeur](/help/mobile-cameras) · [Lampes et doseurs EcoTech](/help/mobile-ecotech) · [Lampes GNC](/help/mobile-gnc) · [Lampes ATI Straton X](/help/mobile-straton) · [Pompes Hydor Koralia Wi-Fi](/help/mobile-hydor) · [Multiprises Meross](/help/mobile-meross) · [Groupes de lampes, carte de lumière et disposition](/help/mobile-lights) |
 | Alertes et automatisation | [Alertes et seuils](/help/mobile-alerts) · [Notifications](/help/mobile-notifications) · [Automatisations et scènes](/help/mobile-automation) · [Partir en vacances](/help/mobile-vacation) |
 | Suivi | [Le journal](/help/mobile-journal) · [Dosage](/help/mobile-dosing) · [Entretien](/help/mobile-maintenance) · [Population](/help/mobile-livestock) · [Journal d’activité et chronologie](/help/mobile-activity) |
 | Intelligence | [Reef Buddy](/help/mobile-reef-buddy) · [Interroger Cora](/help/mobile-assistant) · [Rapports ICP et de santé](/help/mobile-icp-health) · [Parcours guidés](/help/mobile-journeys) |
@@ -79,7 +86,7 @@ Chaque mesure indique sa source et son âge. Si deux sources ne sont pas d’acc
 | Équipement | [Prises et commandes](/help/max-controls) · [Contrôler l’équipement depuis Cora Max](/help/max-device-control) · [Appareils et état des appareils](/help/max-devices) |
 | Alertes et automatisation | [Alertes sur Cora Max](/help/max-alerts) · [Scènes sur Cora Max](/help/max-automation) · [Automatisations sur Cora Max](/help/max-rules) |
 | Suivi | [Journal, population et entretien](/help/max-records) · [Journal d’activité sur Cora Max](/help/max-activity) |
-| Intelligence | [Reef Buddy et rapports](/help/max-intelligence) · [Parler à Cora](/help/max-voice) |
+| Intelligence | [Reef Buddy et rapports](/help/max-intelligence) · [Parler à Cora](/help/max-voice) · [Cora Knowledge sur Cora Max](/help/max-knowledge) |
 | Paramètres et compte | [Paramètres de Cora Max](/help/max-settings) · [Mises à jour et récupération](/help/max-updates) |
 
 ## Aide

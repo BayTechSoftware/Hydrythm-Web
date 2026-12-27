@@ -3,7 +3,7 @@ title: ICP und Gesundheitsberichte
 description: Ein ICP-Test-PDF hochladen oder vom Labor schicken lassen, die Bewertung lesen, jedes Element über die Zeit verfolgen und einen Gesundheitsbericht erstellen.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 34
+order: 36
 group: Intelligence
 twin: max-intelligence
 ---
@@ -89,7 +89,8 @@ Druckt das Labor für ein Element *n.d.* oder *not detected*, erfasst Cora es al
 Gibt ein Labor die **spezifische Dichte** (oder relative Dichte) statt der Salinität an, speichert Cora sie als Salinität, weiter in SG angezeigt, und bewertet sie nach deinem Salinitätsbereich.
 
 :::note Gelöstes CO2 ist nicht das CO2 im Raum
-**Gelöstes CO₂** in einem ICP-Bericht ist das CO2 im Wasser, in mg/L. Es ist ein anderer Messwert als das CO2 der Luft in deinem Raum. Die beiden haben unterschiedliche Bereiche und werden nie vermischt.
+**Gelöstes CO₂** in einem ICP-Bericht ist das CO2 im Wasser, in mg/L. Es ist ein anderer Messwert als das CO2 der Luft in deinem Raum, das ein Inkbird-Raumluftmonitor misst. Die beiden haben unterschiedliche Bereiche und werden nie vermischt.
+
 :::
 
 Die Karte **Seit deinem letzten ICP** zeigt, was sich seit dem letzten Mal am stärksten geändert hat. Sie ist meist der schnellste Weg in einen neuen Bericht.
@@ -106,7 +107,7 @@ Lädst du RO/DI- oder anderes Quellwasser hoch, wähl beim Hochladen **RO/DI-Was
 
 ## Gesundheitsberichte {#health-reports}
 
-Ein **Gesundheitsbericht** ist eine gründlichere Prüfung des ganzen Systems, von Zeit zu Zeit gemacht. Er betrachtet jeden Wasserwert, jede Quelle, deine Dosierung, deinen Verlauf und deine letzten ICP-Ergebnisse zusammen.
+Ein **Gesundheitsbericht** ist eine gründlichere Prüfung des ganzen Systems, von Zeit zu Zeit gemacht. Er betrachtet jeden Wasserwert, jede Quelle, deine Dosierung, deinen Verlauf und deine letzten ICP-Ergebnisse zusammen. Ist eine Kamera mit Skimmer-Wächter eingerichtet, schaut er auch auf die Abschäumatmenge, also deine Becher pro Tag in den letzten 7 Tagen im Vergleich zum Üblichen.
 
 Tippe auf **Gesundheitsbericht** und dann auf **Erstellen**. Das dauert meist etwa zwanzig Sekunden. Wie die ICP-Analyse braucht er **Cora Assistant erlauben, gespeicherte Beckendaten zu nutzen**.
 

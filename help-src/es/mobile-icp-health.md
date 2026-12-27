@@ -3,7 +3,7 @@ title: ICP e informes de salud
 description: Sube el PDF de una prueba ICP o haz que tu laboratorio lo envíe, lee la puntuación, sigue cada elemento a lo largo del tiempo y genera un informe de salud de todo tu sistema.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 34
+order: 36
 group: Intelligence
 twin: max-intelligence
 ---
@@ -89,7 +89,8 @@ Si el laboratorio imprime *n.d.*, o *no detectado*, para un elemento, Cora lo re
 Si un laboratorio informa la **gravedad específica** (o densidad relativa) en lugar de la salinidad, Cora la guarda como salinidad, mostrada igualmente en SG, y la evalúa con tu rango de salinidad.
 
 :::note El CO2 disuelto no es el CO2 de la habitación
-**CO₂ disuelto** en un informe de ICP es el CO2 del agua, en mg/L. Es una lectura distinta del CO2 del aire de tu habitación. Los dos tienen rangos distintos y nunca se mezclan.
+**CO₂ disuelto** en un informe de ICP es el CO2 del agua, en mg/L. Es una lectura distinta del CO2 del aire de tu habitación, que mide un monitor de aire de habitación Inkbird. Los dos tienen rangos distintos y nunca se mezclan.
+
 :::
 
 La tarjeta **Desde tu último ICP** muestra lo que más ha cambiado desde la última vez. Suele ser la forma más rápida de entrar en un informe nuevo.
@@ -106,7 +107,7 @@ Si subes agua RO/DI u otra agua de origen, elige **Agua RO/DI** al subirla. Cora
 
 ## Informes de salud {#health-reports}
 
-Un **Informe de salud** es una revisión más a fondo de todo el sistema, que se hace de vez en cuando. Mira a la vez todos los parámetros, todas las fuentes, tu dosificación, tu historial y tus resultados de ICP recientes.
+Un **Informe de salud** es una revisión más a fondo de todo el sistema, que se hace de vez en cuando. Mira a la vez todos los parámetros, todas las fuentes, tu dosificación, tu historial y tus resultados de ICP recientes. Si hay una cámara con vigilancia del skimmer configurada, también mira la producción del skimmer: tus vasos por día en los últimos 7 días frente a lo habitual.
 
 Toca **Informe de salud** y después **Generar**. Normalmente tarda unos veinte segundos. Como el análisis de ICP, necesita **Permitir que el Cora Assistant use los datos guardados del acuario**.
 

@@ -95,6 +95,13 @@
 <li><a href="/help/mobile-schedules">Scheduling equipment</a></li>
 <li><a href="/help/mobile-probes">Parameter Mapping and probes</a></li>
 <li><a href="/help/mobile-consumables">Consumables and refill alerts</a></li>
+<li><a href="/help/mobile-cameras">Cameras and Skimmer Watch</a></li>
+<li><a href="/help/mobile-ecotech">EcoTech lights and dosers</a></li>
+<li><a href="/help/mobile-gnc">GNC lights</a></li>
+<li><a href="/help/mobile-straton">ATI Straton X lights</a></li>
+<li><a href="/help/mobile-hydor">Hydor Koralia Wi-Fi pumps</a></li>
+<li><a href="/help/mobile-meross">Meross power strips</a></li>
+<li><a href="/help/mobile-lights">Light groups, light map and layout</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
 <li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
+<li><a href="/help/mobile-stocking">Before you buy an animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/help/mobile-assistant">Asking Cora</a></li>
 <li><a href="/help/mobile-icp-health">ICP and health reports</a></li>
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
+<li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
+<li><a href="/help/mobile-supplements">The Supplement Library</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/help/max-controls">Outlets and controls</a></li>
 <li><a href="/help/max-device-control">Controlling equipment from Cora Max</a></li>
 <li><a href="/help/max-devices">Devices and device health</a></li>
+<li><a href="/help/max-meross">Meross power strips on Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Alerts and automation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/help/max-intelligence">Reef Buddy and reports</a></li>
 <li><a href="/help/max-voice">Talking to Cora</a></li>
+<li><a href="/help/max-knowledge">Cora Knowledge on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -178,7 +191,8 @@
 <h2 id="when-an-alert-appears">When an alert appears</h2>
 <p>When a reading goes out of range, a device reports a fault, a dose is missed or a supply runs low, Cora Max shows the alert in the middle of the screen. There are three buttons under it.</p>
 <ol><li><strong>Respond by voice</strong> starts a conversation with Cora about this alert, so you don't have to tap anything else. More about this in <a href="/help/max-voice">Talking to Cora</a>.</li><li><strong>Snooze</strong> silences the alert on this Cora Max for a while. The button shows how long, for example <strong>Snooze 1 h</strong>. That's the cooldown set for this alert in Cora Mobile's alert settings, and it can be as long as 1 week (handy for something like a low reagent level that won't change for days).</li><li><strong>Dismiss</strong> closes the alert now. It stays quiet on this screen until the problem is gone. If it comes back later, you'll get a new alert.</li></ol>
-<p>When the alert is about a doser, such as a DŌS or ReefDose head running low or a missed dose, the card also has an <strong>Open DŌS</strong> or <strong>Open ReefDose</strong> button. It takes you to that doser's page, where its alerts are set.</p>
+<p>When the alert is about a doser, such as a DŌS or ReefDose head running low or a missed dose, the card also has an <strong>Open DŌS</strong> or <strong>Open ReefDose</strong> button (<strong>Open Versa</strong> for an EcoTech™ Versa). It takes you to that doser's page, where its alerts are set.</p>
+<p>Cameras get a <em>Stopped reporting</em> alert too. Cora Max checks each camera on your network every 5 minutes. If a camera has not answered for 15 minutes, you get a Stopped reporting alert with the camera's name, and it clears by itself when the camera answers again. The camera shows online or offline in <strong>Devices</strong>. A camera is only watched once Cora Max has reached it at least once.</p>
 <p>If Snooze or Dismiss shows an error, try once more. If it keeps failing, see <a href="/help/troubleshooting#an-alert-is-not-clearing">An alert is not clearing</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Snooze only affects this Cora Max</p><p>While an alert is snoozed or dismissed, this Cora Max stops popping it up, sounding it and speaking it, and it leaves the top bar. Your phone still gets its notifications, other Cora Max screens still show the alert, it stays in <strong>Notification history</strong>, and your alert settings don't change.</p></aside>
 <p>If your <strong>Answering device</strong> is online but hasn't listened for "Hey Cora" for over 15 minutes, you also get an alert. See <a href="/help/mobile-alerts#not-listening">Your answering device stops listening</a>.</p>
@@ -195,7 +209,7 @@
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: The Alert thresholds list on Cora Max"><img src="/help/img/max-alerts.webp" alt="The Alert thresholds list on Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>Each reading has its own switch. A reading with no alert shows No alert set and an Add alert button.</figcaption></figure>
 <p>The threshold sheet has the same switch at the top, next to <strong>Alert on</strong> or <strong>Alert off</strong>. If you save a new range on an alert that's off, Cora asks <strong>Turn this alert on?</strong> Tap <strong>Turn on</strong> to switch it on with the new values, or <strong>Keep off</strong> to save them and leave it off.</p>
 <h2 id="doser-alerts">Device and supply alerts</h2>
-<p>Equipment with something that runs out has <strong>Alerts</strong> in the three-dot menu at the top right of its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea™ ReefDose, ReefATO+ and ReefMat. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, <strong>Missed dose alerts</strong> also tells you when the head misses its scheduled doses.</p>
+<p>Equipment with something that runs out has <strong>Alerts</strong> in the three-dot menu at the top right of its page on Cora Max. That's a Trident (reagents and waste), DŌS heads, Red Sea™ ReefDose, ReefATO+ and ReefMat, and the EcoTech Versa. A Radion has its alerts under <strong>Settings</strong> in that menu. Pick the level you want to hear about, and you get one notification when it's passed. On a DŌS head, <strong>Missed dose alerts</strong> also tells you when the head misses its scheduled doses.</p>
 <p>What each doser alert means is in <a href="/help/mobile-device-control#doser-alerts">Doser alerts</a>.</p>
 <p>If Cora Max can't confirm that a DŌS head stopped after a manual dose, a red banner on that head's page says it may still be dosing and tells you to open Apex Fusion and set the head back to Auto. Cora Max keeps trying to stop it, and <strong>Try to stop it now</strong> tries again at once. You also get a critical notification, <em>"[Head]: may still be dosing"</em>, once. After you've checked the head in Apex Fusion, tap <strong>I checked the head in Fusion</strong> and confirm with <strong>Clear it</strong>. Cora Max then stops trying, and nothing is sent to the Apex.</p>
 <h2 id="alert-sound-spoken-alerts-and-waking-the-screen">Alert sound, spoken alerts and waking the screen</h2>
@@ -203,8 +217,8 @@
 <ul><li><strong>Alert sound</strong> (on the <strong>Sound and voice</strong> tab) plays a tone when a new alert arrives. Its slider sets the volume.</li><li><strong>Spoken alerts</strong> (on the <strong>Sound and voice</strong> tab) has Cora say the alert out loud.</li><li><strong>Wake screen on alarm</strong> (on the <strong>Display</strong> tab) lights up a dimmed screen when an alert arrives. Critical alerts always wake it.</li></ul>
 <p>To stop a Cora Max showing alerts on its screen at all, open Cora Mobile, go to <strong>Devices →</strong> your Cora Max, and turn off <strong>Alerts</strong>. Notification history and your phone's notifications don't change.</p>
 <aside class="cal cal-note"><p class="cal-t">One alert for the whole account</p><p>Each device doesn't raise its own copy of an alert. Cora Max, your phone and any other screen show the same one, and it clears on all of them once the reading is back inside the range by a small margin. A device that reports all the time needs two out-of-range readings in a row before a new alert fires.</p></aside>
-      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-devices"><span>Previous</span><b>Devices and device health</b></a><a class="pn-n" href="/help/max-automation"><span>Next</span><b>Scenes on Cora Max</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.428 and Cora Mobile 1.4.77. Last checked 2026-12-22.</p>
+      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-meross"><span>Previous</span><b>Meross power strips on Cora Max</b></a><a class="pn-n" href="/help/max-automation"><span>Next</span><b>Scenes on Cora Max</b></a></nav>
+      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -595,7 +609,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=3acb3a9fe0').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -48,6 +48,9 @@ Widzisz tylko parametry, które ma akwarium. Parametr bez źródła pojawi się,
 
 Siatka mieści do 20 rzędów. Gdy jest pełna, Cora pokaże **Panel jest pełny: najpierw usuń jakiś kafelek.** Wykres potrzebuje dwóch wolnych komórek obok siebie.
 
+Gniazdko Meross dodajesz przez **Gniazdo**. Dostaje własny kafelek z nazwą gniazdka, **Wł.** albo **Wył.**, najbliższym harmonogramem i przyciskiem zasilania. Dotknij kafelka, żeby otworzyć stronę gniazdka. Przycisk zasilania naprawdę przełącza gniazdko, więc najpierw sprawdź, które to jest.
+
+Gdy w akwarium są dwie lub więcej lamp tej samej marki, **Dodaj kafelek** oferuje też kafelki grup: **Wszystkie lampy ATI**, **Wszystkie lampy GNC**. Kafelek grupy otwiera stronę tej grupy.
 
 Gdy usuniesz urządzenie z akwarium, jego kafelki same znikają z panelu, w telefonie i na każdym Cora Max tego akwarium. Kafelek, którego urządzenia już nie ma, pokazuje **To urządzenie nie jest już w tym akwarium** i niczego nie otwiera.
 
@@ -69,7 +72,7 @@ Dotknij widżetu w edytorze, żeby otworzyć jego ustawienia. W zależności od 
 | **Parametr** | Widżetów parametrów: który parametr pokazuje |
 | Gniazdo albo urządzenie | Kafelków gniazd i sprzętu: które pokazuje |
 | **Pokaż pozostałe jako** | Kafelków dozowników: **Dni** albo **Mililitry (mL)** |
-| **Szerokość** | **1×** albo **2×**. Kafelki **Połączony** i **Dozowanie** mogą być tak szerokie jak panel. Wykresy i kafelki **Połączony** mają co najmniej 2 szerokości |
+| **Szerokość** | **1×** albo **2×**. Kafelki **Połączony** i **Dozowanie** mogą być tak szerokie jak panel, a kamera do **3×**. Wykresy i kafelki **Połączony** mają co najmniej 2 szerokości |
 | **Wysokość** | Każdego widżetu: **1×** albo **2×** |
 | **Zakres czasu** | Wykresu: 1h, 6h, 24h, 7d, 30d albo 1y |
 
@@ -85,7 +88,7 @@ Zastępuje on Twoje kafelki odczytów i ustawia panel na 2 kolumny. Kafelki urz�
 
 ## Sekcje {#dashboard-sections}
 
-W części **Sekcje**, na górze edytora, możesz przeciągnąć **Dziś**, **Parametry** i **Więcej dla tego akwarium** w inną kolejność i wyłączyć część, żeby ją ukryć. **Więcej dla tego akwarium** można przesunąć, ale nie można wyłączyć. To droga do dziennika, obsady, konserwacji i nie tylko.
+W części **Sekcje**, na górze edytora, możesz przeciągnąć **Dziś**, **Parametry** i **Więcej dla tego akwarium** w inną kolejność i wyłączyć część, żeby ją ukryć. Na liście są też **Kamery**. **Więcej dla tego akwarium** można przesunąć, ale nie można wyłączyć. To droga do dziennika, obsady, konserwacji i nie tylko.
 
 ## Zapisywanie {#saving}
 
@@ -97,11 +100,13 @@ Panel musi mieć co najmniej jeden kafelek, żeby dało się go zapisać. Edytor
 
 Pulpit Cora Max edytujesz osobno, z **Urządzenia →** Twój Cora Max **→ Układ panelu**, na karcie akwarium. Ma stałą siatkę, która się nie przewija, i nic nie trafi na Cora Max, dopóki nie dotkniesz **Zapisz i opublikuj**.
 
+Ten edytor wymienia też po nazwie Twoje gniazdka Meross. Na Cora Max kafelek pokazuje nazwę, **Wł.** albo **Wył.**, najbliższy harmonogram i przycisk harmonogramów gniazdka. Zobacz [Edytowanie panelu Cora Max](/help/max-dashboard-editing).
 
 Ten edytor ma trzy dodatki, których nie ma panel w telefonie:
 
 - **Moje panele** przechowuje na Twoim koncie do 30 zapisanych projektów. Każdy Cora Max na koncie może wczytać dowolny z nich. Kafelki, których docelowy panel nie wypełni, są wymienione pod **Pozostawione:** przed wczytaniem.
-- **Szablony** otwiera **Szablony panelu**: **Przegląd**, **Sprzęt** i **Parametry**. Działają w każdym planie i nie używają AI.
+- **Szablony** otwiera **Szablony panelu**: **Przegląd**, **Sprzęt**, **Kamera** (gdy akwarium ma kamerę) i **Parametry**. Działają w każdym planie i nie używają AI.
+
 - **Zaprojektuj z AI**, w płatnym planie albo w okresie próbnym, proponuje cały układ na podstawie tego, co akwarium zgłasza i co ma podłączone. Możesz zrobić 5 projektów na akwarium dziennie.
 
 Jak działa każdy z nich, opisuje [Edytowanie panelu Cora Max](/help/max-dashboard-editing).

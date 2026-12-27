@@ -3,7 +3,7 @@ title: Alertes sur Cora Max
 description: Que faire quand une alerte apparaît sur Cora Max, comment la reporter ou l’ignorer, changer les seuils d’alerte au mur et régler le son d’alerte.
 section: Cora Max
 reviewed: 2026-12-22
-order: 8
+order: 10
 group: Alerts and automation
 twin: mobile-alerts
 ---
@@ -18,7 +18,9 @@ Quand une mesure sort de sa plage, qu’un appareil signale une panne, qu’une 
 2. **Reporter** fait taire l’alerte sur ce Cora Max pendant un moment. Le bouton indique combien de temps, par exemple **Reporter 1 h**. C’est le délai réglé pour cette alerte dans les réglages d’alerte de Cora Mobile, et il peut aller jusqu’à 1 semaine (pratique pour un niveau de réactif bas qui ne changera pas avant des jours).
 3. **Ignorer** ferme l’alerte maintenant. Elle reste silencieuse sur cet écran jusqu’à ce que le problème disparaisse. S’il revient plus tard, vous recevez une nouvelle alerte.
 
-Quand l’alerte concerne un doseur, comme une tête DŌS ou ReefDose presque vide ou une dose manquée, la carte a aussi un bouton **Ouvrir DŌS** ou **Ouvrir ReefDose**. Il vous mène à la page de ce doseur, où se règlent ses alertes.
+Quand l’alerte concerne un doseur, comme une tête DŌS ou ReefDose presque vide ou une dose manquée, la carte a aussi un bouton **Ouvrir DŌS** ou **Ouvrir ReefDose** (**Ouvrir Versa** pour un EcoTech Versa). Il vous mène à la page de ce doseur, où se règlent ses alertes.
+
+Les caméras reçoivent aussi une alerte *« ne remonte plus de mesures »*. Cora Max vérifie chaque caméra de votre réseau toutes les 5 minutes. Si une caméra n’a pas répondu pendant 15 minutes, vous recevez une alerte avec le nom de la caméra, et elle s’efface toute seule quand la caméra répond de nouveau. La caméra apparaît en ligne ou hors ligne dans **Appareils**. Une caméra n’est surveillée qu’une fois que Cora Max l’a jointe au moins une fois.
 
 
 Si Reporter ou Ignorer affiche une erreur, réessayez une fois. Si cela échoue encore, voir [Une alerte ne disparaît pas](/help/troubleshooting#an-alert-is-not-clearing).
@@ -56,12 +58,11 @@ La feuille du seuil a le même interrupteur en haut, à côté de **Alerte activ
 
 ## Alertes d’appareils et de consommables {#doser-alerts}
 
-Un équipement qui consomme quelque chose a **Alertes** dans le menu à trois points en haut à droite de sa page dans Cora Max. C’est le cas d’un Trident (réactifs et déchets), des têtes DŌS, des Red Sea ReefDose, ReefATO+ et ReefMat. Choisissez le niveau dont vous voulez être averti, et vous recevez une seule notification quand il est franchi. Sur une tête DŌS, **Alertes de dose manquée** vous prévient aussi quand la tête manque ses doses programmées.
+Un équipement qui consomme quelque chose a **Alertes** dans le menu à trois points en haut à droite de sa page dans Cora Max. C’est le cas d’un Trident (réactifs et déchets), des têtes DŌS, des Red Sea ReefDose, ReefATO+ et ReefMat, et de l’EcoTech Versa. Une Radion a ses alertes sous **Paramètres** dans ce menu. Choisissez le niveau dont vous voulez être averti, et vous recevez une seule notification quand il est franchi. Sur une tête DŌS, **Alertes de dose manquée** vous prévient aussi quand la tête manque ses doses programmées.
 
 La signification de chaque alerte de doseur est dans [Alertes des doseurs](/help/mobile-device-control#doser-alerts).
 
 Si Cora Max ne peut pas confirmer qu’une tête DŌS s’est arrêtée après un dosage manuel, une bannière rouge sur la page de cette tête indique qu’elle dose peut-être encore et vous dit d’ouvrir Apex Fusion et de la remettre sur Auto. Cora Max continue d’essayer de l’arrêter, et **Essayer de l’arrêter maintenant** réessaie tout de suite. Vous recevez aussi une fois une notification critique, *« [Tête] : dose peut-être encore »*. Après avoir vérifié la tête dans Apex Fusion, touchez **J’ai vérifié la tête dans Fusion** et confirmez avec **Effacer**. Cora Max cesse alors d’essayer, et rien n’est envoyé à l’Apex.
-
 
 ## Son d’alerte, alertes vocales et réveil de l’écran
 

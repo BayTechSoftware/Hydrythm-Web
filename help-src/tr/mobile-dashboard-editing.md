@@ -48,6 +48,9 @@ Yalnızca akvaryumda bulunan parametreleri görürsünüz. Kaynağı olmayan bir
 
 Izgara en fazla 20 satır alır. Dolduğunda Cora **Pano dolu: önce bir kutucuk kaldırın.** der. Bir grafik yan yana iki boş hücre ister.
 
+Bir Meross prizi **Priz** ile eklenir. Prizin adını, **Açık** ya da **Kapalı** durumunu, bir sonraki zamanlamasını ve bir güç düğmesini gösteren kendi kutucuğunu alır. Prizin sayfasını açmak için kutucuğa dokunun. Güç düğmesi prizi gerçekten açıp kapatır, bu yüzden önce hangisi olduğunu kontrol edin.
+
+Akvaryumda aynı markadan iki ya da daha fazla ışık varsa **Kutucuk ekle** ayrıca grup kutucukları sunar: **Tüm ATI ışıkları**, **Tüm GNC ışıkları**. Bir grup kutucuğu, o grubun sayfasını açar.
 
 Bir cihazı akvaryumdan çıkardığınızda kutucukları panodan kendiliğinden kalkar, telefonunuzda ve o akvaryumdaki her Cora Max'te. Cihazı gitmiş bir kutucuk **Bu cihaz artık bu akvaryumda değil** yazar ve hiçbir şey açmaz.
 
@@ -69,7 +72,7 @@ Ayarlarını açmak için düzenleyicide bir widget'a dokunun. Widget'a göre ş
 | **Parametre** | Metrik widget'ları: hangi parametreyi gösterdiği |
 | Priz ya da cihaz | Priz ve ekipman kutucukları: hangisini gösterdiği |
 | **Kalanı şu şekilde göster** | Dozaj pompası kutucukları: **Gün** ya da **Mililitre (mL)** |
-| **Genişlik** | **1×** ya da **2×**. **Birleşik** ve **Dozaj** kutucukları pano kadar geniş olabilir. Grafik ve birleşik kutucuklar en az 2 genişliktedir |
+| **Genişlik** | **1×** ya da **2×**. **Birleşik** ve **Dozaj** kutucukları pano kadar geniş olabilir, kamera da **3×**'e kadar. Grafik ve birleşik kutucuklar en az 2 genişliktedir |
 | **Yükseklik** | Her widget: **1×** ya da **2×** |
 | **Zaman aralığı** | Grafik: 1 sa, 6 sa, 24 sa, 7 g, 30 g ya da 1 y |
 
@@ -85,7 +88,7 @@ Izgaranın altındaki **Hazır düzenler**'e dokunun, **Genel bakış**, **Su ki
 
 ## Bölümler {#dashboard-sections}
 
-Düzenleyicinin en üstündeki **Bölümler** altında **Bugün**, **Parametreler** ve **Bu akvaryum için daha fazlası** bölümlerini sürükleyerek sıralayabilir, bir bölümü kapatarak gizleyebilirsiniz. **Bu akvaryum için daha fazlası** taşınabilir ama kapatılamaz. Günlüğünüze, canlılarınıza, bakıma ve daha fazlasına giden yol budur.
+Düzenleyicinin en üstündeki **Bölümler** altında **Bugün**, **Parametreler** ve **Bu akvaryum için daha fazlası** bölümlerini sürükleyerek sıralayabilir, bir bölümü kapatarak gizleyebilirsiniz. **Kameralar** da listededir. **Bu akvaryum için daha fazlası** taşınabilir ama kapatılamaz. Günlüğünüze, canlılarınıza, bakıma ve daha fazlasına giden yol budur.
 
 ## Kaydetme {#saving}
 
@@ -97,11 +100,13 @@ Bir panonun kaydedilebilmesi için en az bir kutucuğu olmalıdır. Telefon düz
 
 Cora Max panosunu ayrı olarak, akvaryumun kartındaki **Cihazlar →** Cora Max'iniz **→ Pano düzeni** yolundan düzenlersiniz. Kaymayan sabit bir ızgara kullanır ve siz **Kaydet ve Yayınla**'ya dokunana kadar Cora Max'e hiçbir şey ulaşmaz.
 
+O düzenleyici Meross prizlerinizi de adıyla listeler. Cora Max'te kutucuk adı, **Açık** ya da **Kapalı** durumunu, bir sonraki zamanlamayı ve prizin zamanlamaları için bir düğme gösterir. [Cora Max panosunu düzenleme](/help/max-dashboard-editing) sayfasına bakın.
 
 Bu düzenleyicide telefon panosunda olmayan üç ek özellik vardır:
 
 - **Panolarım**, hesabınızda en fazla 30 kayıtlı tasarım tutar. Hesaptaki her Cora Max bunlardan birini yükleyebilir. Hedefin dolduramayacağı kutucuklar, yüklemeden önce **Geride kalanlar:** altında listelenir.
-- **Şablonlar**, **Pano şablonları**'nı açar: **Genel bakış**, **Ekipman** ve **Parametreler**. Her planda açıktır ve yapay zeka kullanmaz.
+- **Şablonlar**, **Pano şablonları**'nı açar: **Genel bakış**, **Ekipman**, **Kamera** (akvaryumda kamera varsa) ve **Parametreler**. Her planda açıktır ve yapay zeka kullanmaz.
+
 - **Yapay zeka ile tasarla**, ücretli bir planda ya da deneme süresinde, akvaryumun bildirdiği ve bağladığı şeylerden komple bir düzen önerir. Her akvaryum için günde 5 tasarım yapabilirsiniz.
 
 Her birinin nasıl çalıştığı [Cora Max panosunu düzenleme](/help/max-dashboard-editing) sayfasında.

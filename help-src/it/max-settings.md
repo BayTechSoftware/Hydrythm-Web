@@ -3,7 +3,7 @@ title: Impostazioni di Cora Max
 description: Ogni impostazione di Cora Max, da nome, luminosità e attenuazione notturna a blocco bambini, lingua, Wi-Fi e ripristino di fabbrica.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Ogni vasca ha nel menu una riga che apre la sua pagina.
 | **Cura** | **Registra parametri**, **Manutenzione**, **Popolazione** |
 | **Registri** | **Diario**, **Cronologia dei parametri**, **Registro attività** |
 | **Report** | **Reef Buddy**, **Report di salute**, **Report ICP** |
-| **Impostazioni vasca** | Misure e vetro della vasca, **Unità**, **Soglie di avviso**, **Cora Max principale**, **Layout della dashboard** |
+| **Impostazioni vasca** | Misure e vetro della vasca, **Unità**, **Soglie di avviso**, **Cora Max principale**, **Avvisi fotocamera** (solo con una fotocamera), **Layout della dashboard** |
 
 - **Soglie di avviso** imposta l'intervallo ideale di ogni lettura. Di più in [Avvisi su Cora Max](/help/max-alerts#editing-thresholds).
 - **Unità** sceglie le unità che questa vasca usa per salinità, temperatura, alcalinità, volume, fosfati e nitrati. Con **Auto**, ogni lettura compare nell'unità in cui l'ha registrata la sua fonte. Se scegli un'unità precisa, tutto in questa vasca viene convertito in quella, su ogni schermo e quando parla l'Assistente.

@@ -3,7 +3,7 @@ title: Cora'ya sorun
 description: Cora Assistant'ı yazarak ya da konuşarak kullanın; neleri görebildiğini, sizin için neler yapabildiğini, veri paylaşım anahtarını ve hafızayı öğrenin.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ Ekipman kontrolü evden uzaktayken yalnızca akvaryumdaki bir Cora Max ekipmana 
 
 Cora bir şeyi belirli bir süre kapattığında, verdiğiniz dakika sonra, 1 ile 120 arasında, kendiliğinden yeniden açılır. Süreli bir dolum 1 ile 60 saniye sürer ve süre dolunca Cora Max pompayı durdurur. Cora bir AquaWiz'i en fazla 15 dakikada bir okur. İstediğiniz bir doz, o kafanın günlük sınırına sayılır.
 
+:::note Ekipman
+Cora bir Radion'un ay ışığını açıp kapatabilir, bir Versa'ya kabının doldurulduğunu söyleyebilir ya da kap boyutunu ayarlayabilir ve bir ATI Straton X ışığının saatini Cora Max'in saatine ayarlayabilir. Bir EcoTech ağı sessizleştiğinde bir Cora Max'in Bluetooth'unu yeniden başlatabilir. Bunun o Cora Max'in tüm Bluetooth bağlantılarını keseceğini açıklar ve onayınızı bekler.
+
+Cora ayrıca EcoTech Radion ışıklarını, Versa dozaj pompalarını ve Hydor Koralia Wi-Fi pompalarını (mod, akış, kapatma, kayıtlı program ve besleme duraklaması) kontrol edebilir. Bir GNC ışığında 1 ile 60 dakikalık bir fırtına başlatabilir ya da durdurabilir (*"Resif ışığında 10 dakikalık fırtına başlat"*), renkler ve programlar uygulamada kalır. Bir ATI Straton X ışığında ışığı okuyabilir ve onayınızdan sonra bir modu başlatabilir ya da durdurabilir, yerleşik bir zamanlamaya geçebilir veya parlaklığı ayarlayabilir.
+:::
 
 :::warning Cora tavsiye verir, karar sizindir
 Önemli olan her şeyi kendi testlerinizle kontrol edin. Büyük değişikliklere başka birinden gelen bir tavsiyeye nasıl yaklaşıyorsanız öyle yaklaşın ve harekete geçmeden önce mantıklı olup olmadığını kontrol edin. Mesaj kutusunun altındaki satır da aynı şeyi söyler.
 :::
+
+## Resif soruları ve Cora Knowledge {#knowledge-answers}
+
+Resif hakkında bir soru sorduğunuzda Cora Assistant yanıtlamadan önce Cora Knowledge'a bakar: rehberler, ekipman, su değerleri, sorunlar, resif sözcükleri ve canlı kartları. Cora Knowledge'da o konuda bir sayfa yoksa Cora bunu söyler. Aynı sayfalar [Knowledge sekmesindedir](/help/mobile-library).
 
 ## Yardım yanıtları {#help-answers}
 

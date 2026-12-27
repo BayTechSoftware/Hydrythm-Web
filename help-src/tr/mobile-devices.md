@@ -36,11 +36,17 @@ Bir bölüm yalnızca o türden bir cihazınız varsa görünür. Sıra her zama
 |---|---|
 | **Merkezler ve kontrolcüler** | Cora Max ve Neptune Apex |
 | **Güç ve prizler** | Açıp kapatabildiğiniz prizler |
-| **Sensörler** | Ölçüm bildiren problar ve sensörler, örneğin sıcaklık, pH, tuzluluk ya da TDS |
-| **Pompalar ve akış** | Dalga pompaları ve dönüş pompaları, örneğin Jecod ve ReefRun |
-| **Dozlama** | ReefDose, DŌS ve Jecod yemlikleri |
+| **Sensörler** | Ölçüm bildiren problar ve sensörler, örneğin sıcaklık, pH, tuzluluk ya da TDS, ayrıca Inkbird hava monitörleri |
+| **Pompalar ve akış** | Dalga pompaları ve dönüş pompaları, örneğin Jecod ve ReefRun, ayrıca Hydor pompaları |
+
+| **Işıklar** | Cora'nın kontrol ettiği her ışık |
+
+| **Dozlama** | ReefDose, DŌS ve Jecod yemlikleri, ayrıca Versa dozlayıcıları |
 | **Su tamamlama (ATO)** | ReefATO+ |
 | **Test cihazları** | AquaWiz ve Trident |
+
+| **Kameralar** | Kameralarınız |
+
 
 Her bölüm; bir simge, adı, bir sayı, sağda bir durum notu ve bir okla gelen karttır. Açmak için karta dokunun. Kapalı bir kart, cihaz adlarından oluşan bir önizleme satırı gösterir: ilk üçü, kalanı için de **+5**, örneğin *Dönüş pompası, Skimmer, Isıtıcı +5*.
 
@@ -73,6 +79,9 @@ Hiçbir akvaryuma ait olmayan cihazda **Akvaryum yok** yazar. Cihaz her akvaryum
 
 Bir cihaz sızıntı ya da arıza bildirdiğinde, çevrimdışı olduğunda ya da pili zayıf olduğunda dikkat gerektirir. Cora'nın kontrol edemediği bir cihaz hiçbir zaman sorunsuz sayılmaz, sorun da sayılmaz.
 
+### Bluetooth cihazları {#devices-bluetooth}
+
+Cora Max, EcoTech, GNC, ATI Straton ve Inkbird cihazlarını Bluetooth üzerinden bir takvime göre okur, bu yüzden bunlar sürekli bağlı bir cihaz gibi değerlendirilmez. İki kaçırılan okumadan ve 5 dakikadan sonra (olağan 30 dakikalık okumada yaklaşık 65 dakika) satır turuncuya döner ve **1 saattir duyulmadı** der. Henüz dikkat gerektiren sayılmaz. 6 saat sonra çevrimdışıdır: kırmızı, sayılır ve **14:20 itibarıyla çevrimdışı** (bugün) ya da **21 Tem tarihinden beri çevrimdışı** yazar. Bir Versa dozlayıcı daha sıkı değerlendirilir. Bir kaçırılan okumadan ve 5 dakikadan sonra (yaklaşık 35 dakika) gecikmiştir, 2 saat sonra çevrimdışıdır. Cihazı okuyan her Cora Max'in kendisi çevrimdışıysa satır gri olur, **Bilinmiyor, Cora Max çevrimdışı** der ve sayılmaz. Neyin yanlış olduğunu o Cora Max'in kendi satırı söyler.
 
 ### Bir cihazı uzaktan kontrol etme {#remote-control}
 
@@ -82,13 +91,14 @@ Bir cihazın sayfası, onu akvaryumun Cora Max'i üzerinden uzaktan kontrol edip
 ## Ekipman ekleme {#adding-equipment}
 
 1. **Cihazlar** sekmesinde üstteki **+** (**Cihaz ekle**) düğmesine dokunun. Henüz listede bir şey yoksa sayfada ayrıca bir **Cihaz ekle** düğmesi bulunur.
-2. Cora'nın kendi cihazları için **Cora ürünleri**'ni, geri kalanı için **Diğer markalar**'ı seçin: **Neptune Apex**, **Red Sea**, **Jecod** ya da **AquaWiz**.
+2. Cora'nın kendi cihazları için **Cora ürünleri**'ni, geri kalanı için **Diğer markalar**'ı seçin: **Neptune Apex**, **Red Sea**, **Jecod** ya da **AquaWiz**. **Diğer markalar** altında ayrıca **Mobius (EcoTech)**, **GNC**, **ATI**, **Inkbird**, **Hydor**, **Meross** ve **Kamera** vardır.
 3. Markanın adımlarını izleyin. Markaya göre bu bir ağ taraması, bir IP adresi, bir giriş ya da bir cihaz anahtarıdır. Her markanın adımları [Ekipmanınızı bağlama](/help/mobile-connections) sayfasında.
 4. Ait olduğu akvaryumu seçin.
 
 ![Cihaz ekle'deki marka listesi](img/mobile-add-device-brands.webp "Eklediğiniz cihazın markasını seçin.")
 
 
+Akvaryumda bir Cora Max gerektiren bir satır (EcoTech, GNC, ATI, Inkbird, Hydor ve Kamera), akvaryumda bir Cora Max olana kadar soluk görünür ve **Cora Max Gerektirir** yazar.
 
 :::note Cora Max olmadan bazı ekipmanlar yalnızca yereldir
 Neptune Apex, Red Sea ve Jecod ekipmanına ev ağınız ya da Bluetooth üzerinden ulaşılır. Cora Max yoksa ekleme ekranında *Bu entegrasyon, Cora Max olmadan yalnızca Mobile uygulamasında yerel olarak çalışır.* yazar. Telefonunuz onu yalnızca aynı ağdayken (ya da Bluetooth menzilindeyken) okur ve kontrol eder. Evden uzaktayken telefonunuzun kaydettiği son ölçümleri görürsünüz ve onu kontrol edemezsiniz. Akvaryumdaki bir Cora Max onu gece gündüz okur ve komutlarınızı iletir. Ayrıntılar [Ekipmanınızı bağlama](/help/mobile-connections#local-only) sayfasında.
@@ -98,7 +108,7 @@ Ağınızdan ekipman eklerken telefonunuzun ekipmanla aynı ağda olması gereki
 
 ### Bluetooth kapasitesi {#bluetooth-capacity}
 
-Bir Cora Max, okuduğu tüm ekipman arasında Bluetooth'unu paylaşır, bu yüzden ancak belli bir miktarı yetiştirebilir. Bluetooth üzerinden bağlanan bir Jecod pompası eklediğinizde Cora önce akvaryumdaki Cora Max'in ne kadar meşgul olduğunu kontrol eder. Genellikle hiçbir şey görmezsiniz. Aksi halde iki mesajdan biri çıkar:
+Bir Cora Max, okuduğu tüm ekipman arasında Bluetooth'unu paylaşır, bu yüzden ancak belli bir miktarı yetiştirebilir. Bir EcoTech ağı, bir GNC ışığı, bir ATI ışığı, bir Inkbird monitörü ya da Bluetooth üzerinden bağlanan bir Jecod pompası eklediğinizde Cora önce akvaryumdaki Cora Max'in ne kadar meşgul olduğunu kontrol eder. Genellikle hiçbir şey görmezsiniz. Aksi halde iki mesajdan biri çıkar:
 
 - **Bluetooth yoğunlaşıyor**: *Bu Cora Max Bluetooth sınırına yaklaştı. Daha fazla cihaz daha seyrek güncellenebilir. Daha fazla cihaz eklemeyi planlıyorsanız ikinci bir Cora Max ekleyin.* Cihazı yine de eklemek için **Devam et**'e ya da **İptal**'e dokunun.
 - **Bluetooth sınırına ulaşıldı**: *Bu Cora Max Bluetooth sınırına ulaştı. Bu cihazlar için ikinci bir Cora Max ekleyin.* Cihaz eklenmez. **TAMAM**'a dokunun.
@@ -144,7 +154,7 @@ Cihazlar sekmesinin en üstünden başlayın. Sağlık satırı **Hepsi çalış
 |---|---|
 | Gri | Cora henüz bilmiyor |
 | Yeşil | Normal çalışıyor |
-| Turuncu | Dikkat gerekiyor, örneğin zayıf bir pil |
+| Turuncu | Dikkat gerekiyor, örneğin zayıf bir pil ya da geç kalmış bir Bluetooth cihazı |
 | Kırmızı | Çevrimdışı ya da su veya arıza gibi bir alarm |
 
 Daha fazlası için cihazı açın. **Durum** bölümü Cora'nın ondan en son ne zaman haber aldığını gösterir. Görmek istediğiniz şey yakın bir saat ve hiç uyarı olmamasıdır.
@@ -155,6 +165,7 @@ Daha fazlası için cihazı açın. **Durum** bölümü Cora'nın ondan en son n
 | Yalnızca birkaç saatte bir bildiren bir şeyde "3 sa önce güncellendi" | Sorun yok |
 | "… ulaşılamadı" | Bir ağ sorunu var ya da cihaz kapalı |
 | "… girişi reddetti" | Üretici hesabının yeniden bağlanması gerekiyor. Cihazı açın ve yeniden giriş yapın |
+| "Cora Max bekleniyor" | Yeni eklediğiniz bir Inkbird monitörü: bir Cora Max onu okuduğunda görünür |
 | Uzaktayken daha eski ölçümler | Akvaryumda Cora Max olmayan Apex, Red Sea ve Jecod için normal (yukarıya bakın) |
 | Hiçbir şey | Hiç bildirmedi. Akvaryum atamasını ve bağlantıyı kontrol edin |
 

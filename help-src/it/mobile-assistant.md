@@ -3,7 +3,7 @@ title: Fare domande a Cora
 description: Usa Cora Assistant scrivendo o parlando, scopri cosa vede, cosa può fare per te, l'interruttore di condivisione dei dati e la memoria.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 33
+order: 35
 group: Intelligence
 twin: max-voice
 ---
@@ -65,10 +65,19 @@ Il controllo dell'attrezzatura funziona fuori casa solo quando un Cora Max nella
 
 Quando Cora spegne qualcosa per un tempo stabilito, si riaccende da solo dopo i minuti indicati, da 1 a 120. Un rabbocco a tempo dura da 1 a 60 secondi, e Cora Max ferma la pompa quando il tempo è scaduto. Cora legge un AquaWiz al massimo una volta ogni 15 minuti. Un dosaggio che chiedi conta nel limite giornaliero di quella testa.
 
+:::note Attrezzatura
+Cora può accendere o spegnere la luce lunare di una Radion, dire a una Versa che il suo contenitore è stato riempito o impostare la capacità del contenitore, e impostare l'orologio di una ATI Straton X sull'ora del Cora Max. Può riavviare il Bluetooth di un Cora Max quando una rete EcoTech va muta. Spiega che questo interrompe ogni collegamento Bluetooth di quel Cora Max, e aspetta il tuo sì.
+
+Cora può comandare anche le luci EcoTech Radion, i dosatori Versa e le pompe Hydor Koralia Wi-Fi (modalità, flusso, spegnimento, programma salvato e pausa per l'alimentazione). Su una luce GNC può avviare un temporale da 1 a 60 minuti o fermarlo (*"Avvia un temporale sulla luce della vasca per 10 minuti"*); i colori e i programmi restano nell'app. Su una plafoniera ATI Straton X può leggere la plafoniera e, dopo la tua conferma, avviare o fermare una modalità, passare a una programmazione integrata o impostare la luminosità.
+:::
 
 :::warning Cora consiglia. Decidi tu
 Verifica le cose importanti con i tuoi test. Tratta i cambiamenti grandi come faresti con il consiglio di chiunque altro, e controllali con buon senso prima di agire. Lo dice anche la riga sotto la casella dei messaggi.
 :::
+
+## Domande sul reef e Cora Knowledge {#knowledge-answers}
+
+Quando fai una domanda sul reef, Cora Assistant cerca in Cora Knowledge prima di rispondere: guide, attrezzatura, valori dell'acqua, problemi, parole del reef e schede degli animali. Se Cora Knowledge non ha una pagina sull'argomento, Cora lo dice. Le stesse pagine sono nella [scheda Knowledge](/help/mobile-library).
 
 ## Risposte dalla Guida {#help-answers}
 

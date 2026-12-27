@@ -13,6 +13,9 @@ Trouvez la famille à laquelle appartient votre problème, puis le message ou le
 - [Une commande n’est pas passée](#command-did-not-go-through)
 - [Cora Max](#cora-max)
 - [Alertes, notifications et briefing quotidien](#alerts-and-notifications)
+
+- [Caméras et surveillance de l’écumeur](#cameras-and-skimmer-watch)
+
 - [Cora Assistant et voix](#cora-assistant-and-voice)
 - [Résultats de laboratoire et rapports de santé](#lab-results-and-health-reports)
 - [Langue, unités et connexion](#language-units-and-signing-in)
@@ -292,6 +295,9 @@ Une carte portant ce titre recouvre l’écran : *Cora Max ne peut plus joindre 
 3. Si rien ne redémarre quand vous touchez **Redémarrer maintenant**, redémarrez Cora Max en coupant puis en rétablissant son alimentation.
 
 
+Quand un réseau EcoTech devient muet, Cora Assistant peut redémarrer le Bluetooth de ce Cora Max pour vous, comme **Redémarrer maintenant**. Il vous dit que cela coupe toutes les liaisons Bluetooth de ce Cora Max, et attend votre accord. Un simple « cherche-le » reste une lecture.
+
+
 ### Renommer un Cora Max sur le téléphone ne change pas ce qu’il affiche {#renaming-a-cora-max-on-the-phone-doesnt-change-what-the-tabl}
 
 Le nom que vous réglez sur votre téléphone est l’étiquette de cet appareil dans le compte. Le nom que Cora Max affiche sur son propre écran d’association peut être différent.
@@ -368,6 +374,22 @@ Un aquarium retiré est conservé pour son historique, mais il n’envoie ni ale
 
 Plus de détails dans [Gérer vos aquariums](/help/mobile-tanks).
 
+## Caméras et surveillance de l’écumeur {#cameras-and-skimmer-watch}
+
+Leur configuration est dans [Caméras et surveillance de l’écumeur](/help/mobile-cameras).
+
+### La surveillance de l’écumeur affiche un message au lieu d’un niveau de godet {#skimmer-watch-messages}
+
+- **Marquez d'abord le godet** : la surveillance de l’écumeur ne sait pas encore où est le godet. Touchez **Marquer le godet** et faites glisser le cadre dessus.
+- **Non étalonné : videz le godet et touchez Le godet est vide maintenant** : faites exactement cela, avec le godet vide.
+- **Cadre déplacé : étalonnez à nouveau** : vous avez déplacé le cadre, étalonnez donc à nouveau avec un godet vide.
+- **Pas sûr (faible confiance)** : l’image n’était pas assez nette. Lisez les **Conseils pour la caméra** sur l’écran de la surveillance de l’écumeur, puis attendez la vérification suivante ou touchez **Vérifier maintenant**.
+- **Pas sûr (N %)** : Cora Max voit un second niveau presque aussi probable que le premier et peut continuer d’afficher le précédent. Touchez **Définir le niveau** et faites glisser la ligne jusqu’à la surface du liquide. Voir [Apprendre le niveau à Cora](/help/mobile-cameras#skimmer-watch-teach).
+- **Lumière trop forte derrière le godet** : éteignez la lumière derrière le godet, ou réglez la vision nocturne de la caméra sur toujours activée.
+- **Cora Max n'a pas pu obtenir d'image de la caméra.** : vérifiez que la caméra est alimentée et en ligne, et que le Cora Max qui la lit est allumé.
+- **La dernière vérification a échoué.** : touchez **Vérifier maintenant**. Si cela échoue encore, vérifiez la caméra et Cora Max.
+- **Pas encore de mesure. Cora Max vérifie toutes les 15 minutes.** : attendez la première vérification.
+- **La surveillance de l’écumeur nécessite l’essai gratuit ou un forfait payant.** : la surveillance de l’écumeur fait partie de l’essai gratuit et des forfaits payants.
 
 ## Cora Assistant et voix {#cora-assistant-and-voice}
 

@@ -3,7 +3,7 @@ title: Ajustes de Cora Mobile
 description: Dónde está cada cosa en los Ajustes de Cora Mobile: tu cuenta y tu plan, los acuarios, Cora Assistant, el idioma, el modo oscuro, las notificaciones y el soporte.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 36
+order: 42
 group: Settings and account
 twin: max-settings
 ---

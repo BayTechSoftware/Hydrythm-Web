@@ -3,7 +3,7 @@ title: Automations and scenes
 description: Make Cora act on its own when a reading, an alert, a feed, a time or a device goes offline, and group actions into scenes you run with one tap.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Add one or more triggers under **When: any trigger**. Any one of them starts the
 | **When a feed starts** | A feed begins on the tank. Pick **Feed from**: **Any feed**, **Neptune Apex feed cycle**, **Jecod pump feed** or **A feed Cora started** (from Cora Mobile, an automation or Cora Assistant). Use it to switch a pump or skimmer off for every feed |
 
 **When a socket turns on or off** runs when Cora sees the outlet change, so it can follow the switch by a little. An outlet going between auto and manual without switching doesn't count. A rule that switches the same outlet it watches waits at least 2 minutes before it can run again. With nothing to pick, it says *No socket found on your tanks yet.*
+It also works for Meross sockets. Apex outlets are open to everyone.
 
 With **When an alert fires**, **Alert type** offers:
 
@@ -51,6 +52,7 @@ With **When an alert fires**, **Alert type** offers:
 - **A device stops reporting**: a device went quiet. Pick the kind of device, for example Neptune Apex, Red Sea or AquaWiz. It uses the same *stopped reporting* alert as in [Alerts](/help/mobile-alerts#stopped-reporting), so the wait before it fires is your own alert setting
 - **Any device problem**, or **A specific device problem** and then the one you want, from the list below
 - **An alert on one reading**, for a single reading you pick
+- **Skimmer cup full** and **Skimmer output changed** (Skimmer Watch). For **A device stops reporting**, you also see EcoTech (network, light, doser), Camera, Inkbird, Hydor, GNC and ATI.
 
 The device problems you can pick:
 
@@ -59,6 +61,10 @@ The device problems you can pick:
 - A Jecod wavemaker fault
 - **AquaWiz pump fault**, **AquaWiz water level**, **AquaWiz pH probe failed** and **AquaWiz pH probe near end of life**
 - **ReefATO+ fault**, **ReefMat fault**, **ReefDose fault** and **ReefRun fault**
+- **EcoTech device fault**, **EcoTech light too hot** and **EcoTech clock is off**
+- **GNC light too hot**
+- **ATI Straton too hot** and **ATI Straton clock is wrong**
+- **Versa still paused after a feed**
 
 :::tip Hear about it when your Cora Max drops off
 A rule with **When a device goes offline** and **Send me a notification** tells you when the Cora Max that reads your equipment loses power or Wi-Fi. For another brand's equipment, use **When an alert fires** and then **A device stops reporting**.
@@ -76,10 +82,15 @@ The types are:
 - **Metric inside / outside a range**
 - **Alert active**
 - **Outlet is on / off**, for an Apex outlet
+- **A Meross socket is on or off**
 - **Device is online / offline**: pick the **Kind of device**, **Cora device** or **Another brand on a tank**, then the device
 - **Device is running, filling, feeding, paused or in a mode**: pick a **Device and state**, then whether it is in that state or not. The states are **Running**, **Filling**, **Feed mode on** and **Paused**, each with its opposite. A device that has not reported recently counts as unknown, and the condition is then not met. If no device on the tank reports what it is doing, the list says *No device on this tank reports what it is doing yet.*
 - **Time of day**, a window such as 22:00 to 06:00
 - **How an earlier step went**, which checks whether an earlier step went **OK** or was **Skipped**. Use it for "try this, and if it didn't work, do that instead"
+- **Presence sensor light**: **Dark** or **Bright**. The sensor updates its light only while it sees someone, so until it has one the condition is not met
+- **Someone at a presence sensor**: **Right now**, the sensor sees someone or sees no one
+- **Appliance is on / off**, for an IR device, with a **Mode**. Cora checks the last command it sent, not the appliance itself
+- The device-state list also holds an ATI Straton controller in a timed mode (**In a timed mode**, or **In Dim mode**, **In Photo mode** and so on)
 
 With several conditions, set **Match** to **All (AND)** or **Any (OR)**.
 
@@ -113,6 +124,9 @@ An action that needs equipment shows up when one of your tanks has it. You pick 
 | **Control a Jecod pump or wavemaker** | Set a Jecod pump's flow, wave mode or power, or **Pause for feeding**. The Cora Max at the tank puts the pump back when the feed ends. A pump that only talks over Bluetooth can't be used: *Bluetooth only: Cora cannot reach it from automations* |
 | **Read the AquaWiz now** | Ask the AquaWiz KH Controller for a fresh reading. At most once every 15 minutes per AquaWiz. A rule that runs sooner skips the read |
 | **Start Cora Assistant** | Start a voice session on every Cora Max on this tank, or on one. Offered only on a tank that has a Cora Max. The Cora Max starts it only if the request is under 2 minutes old |
+| **Control a Meross socket** | Switch a Meross strip socket **On** or **Off**. It has no automatic mode |
+| **Control a Hydor wavemaker** | Set a Hydor pump's mode and flow, turn it off, run its saved program, or pause it for feeding. See [Hydor](/help/mobile-hydor#automations) |
+| **Control an EcoTech, GNC or ATI device** | Set a Radion's intensity or scene, or **Moonlight on or off**. Dose from a Versa, mark its **container refilled** (it sets the amount left to the full container and doses nothing, so use it on the day you refill), or **set the container size**. Return any of them to schedule. For a GNC light: **Start a storm** (1 to 60 minutes) or **Stop the storm**. For an ATI Straton X light, pick the light in the step: switch to a built-in or saved schedule, start **Dim**, **Photo** or **Fish** for 1 to 60 minutes or end it, set the brightness as a % of the schedule, or **Set its clock**. See [ATI Straton X lights](/help/mobile-straton#automations-voice-activity) |
 | **Send me a notification** | Send yourself a push with your own **Title** and **Message** |
 | **Wait before the next step** | Pause before carrying on |
 | **Run a scene** | Run a scene from inside this rule |
@@ -164,7 +178,7 @@ After a scene runs, you see what happened step by step, including anything that 
 4. Make a second scene that turns everything back, and pick **Feed stop** for it.
 5. Tap **Feed** on the dashboard, then your start scene. Tap your stop scene when you're done.
 
-A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. A Jecod feed ends by itself after its set time.
+A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. It can do the same for EcoTech and Hydor. A Jecod feed ends by itself after its set time.
 
 :::warning Turn the return pump and heater back on
 If **Feed start** turns off the return pump or the heater, **Feed stop** must turn them back on. For an Apex outlet, set it back to **Auto**. Also set **Run for** on the **Feed start** scene: when it is up, Cora puts outlets back by itself. Other equipment stays as the scene left it, so **Feed stop** still has to restart it.

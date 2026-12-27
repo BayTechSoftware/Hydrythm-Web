@@ -37,6 +37,7 @@ Eşiklerin çoğu hacim olarak değil gün olarak girilir. Cora, kalan miktarın
 | ReefATO+ | Son su tamamlama kullanımından tahmin edilen **Depo süresi** | 2 gün |
 | ReefMat | Rulonun ilerleme hızından tahmin edilen **Kalan rulo** | 3 gün |
 | AquaWiz | Kalan alkalinite takviyesi | Kontrolörde belirlenen uyarı seviyesi (kontrolör bildirmiyorsa 100 mL) |
+| EcoTech Versa | Takviyenin kaç gün yeteceği ve kabın ne kadar dolu olduğu | 7 gün, %10 |
 
 
 Sarf malzemesi uyarısı diğer uyarılar gibi çalışır. [Uyarı eşikleri](/help/mobile-alerts) sayfasında görünür ve telefonunuza bildirim gönderebilir. Bir seviye aşıldığında **tek** bildirim alırsınız. Seviye yeniden eşiğin üstüne çıkınca uyarı kapanır.
@@ -58,5 +59,6 @@ Uyarının kapanması ve bir sonraki uyarının doğru seviyeden hesaplanması i
 | DŌS kafası | **Doldur**, ardından **Dolu**, ya da **Kalan Hacim**'i ayarlayın |
 | DŌS atık kabı | Boşalttıktan sonra boş alanını tam olarak sıfırlayın |
 | ReefDose kafası | **Şişede kalan** |
+| EcoTech Versa | **Dolduruldu olarak işaretle** |
 
 Trident, ReefATO+ ve AquaWiz kendi seviyelerini bildirir, bu yüzden Cora'da sıfırlanacak bir şey yoktur.

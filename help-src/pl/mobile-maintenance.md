@@ -3,7 +3,7 @@ title: Konserwacja
 description: Dodawaj powtarzalne prace, np. czyszczenie odpieniacza albo wymianę skarpet filtracyjnych, dostawaj przypomnienia i oznaczaj zadania jako wykonane albo je odkładaj.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 29
+order: 30
 group: Records
 twin: max-records
 ---

@@ -3,12 +3,17 @@ title: Registro attività e cronologia
 description: Guarda ogni modifica inviata alla tua attrezzatura, chi o cosa l'ha chiesta e se ha funzionato, e leggi la cronologia della vasca intorno a una data.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-Il Registro attività elenca i tentativi di cambiare qualcosa sulla tua attrezzatura: accensione e spegnimento delle prese, cicli di alimentazione, dosaggi, impostazioni di pompe e luci, programmazioni, piani di dosaggio e tutto quello che ha fatto una scena o un'automazione. Ogni riga mostra cosa l'ha chiesto e cosa è successo dopo, comprese le richieste che non hanno funzionato. Quando c'è un valore, una testa o una porta, la riga li mostra.
+Il Registro attività elenca i tentativi di cambiare qualcosa sulla tua attrezzatura: accensione e spegnimento delle prese, cicli di alimentazione, dosaggi, impostazioni di pompe e luci, programmazioni e tutto quello che ha fatto una scena o un'automazione. Ogni riga mostra cosa l'ha chiesto e cosa è successo dopo, comprese le richieste che non hanno funzionato. Quando c'è un valore, una testa o una porta, la riga li mostra.
+
+I comandi Hydor compaiono nel Registro attività, sul telefono e su Cora Max, come righe **Pompa di movimento**: per esempio *Spenta*, *Impostato su Morbido 35-45%*, *Programmazione avviata*, *Programmazione modificata*, *In pausa per l'alimentazione (10 min)*, *Alimentazione terminata*. Ogni riga dice anche cosa li ha richiesti.
+
+Le azioni sulle luci GNC compaiono anche nel Registro attività, sul telefono e su Cora Max: avviare o fermare un temporale (con la sua durata) e avviare o terminare i colori manuali. Ogni riga dice anche cosa le ha richieste, per esempio tu, un'automazione o Cora a voce.
+Anche le azioni della plafoniera ATI Straton X compaiono nel Registro attività, sotto **ATI**, sul telefono e sul Cora Max. Ogni riga dice anche cosa le ha richieste.
 
 
 Vai in **Impostazioni** e tocca il riquadro **Registro attività**, oppure apri la dashboard e tocca **Registro attività** sotto **Altro per questa vasca → Controllo**. Dalla dashboard si apre su quella vasca. Scegli cosa mostrare con le etichette in alto: **Tutto**, **Casa** o una delle tue vasche (vedi [Tutto, Casa e vasche](#scopes)).
@@ -31,6 +36,7 @@ Se non hai nessuna vasca, Casa è l’unico elenco e le etichette non vengono mo
 ## Cambi fatti fuori da Cora {#outside-changes}
 
 Una parte dell'attrezzatura si può commutare anche sul dispositivo stesso o nell'app del produttore. Per le prese Neptune Apex e le pompe Red Sea ReefRun, Cora registra anche questo, come **Modificato sul dispositivo**. Una presa Apex conta quando viene messa a mano su On o Off. Quello che il programma Apex fa in Auto non viene registrato.
+Lo stesso vale per le prese Meross.
 
 Vengono registrati solo accensioni e spegnimenti, non velocità o modalità. Cora si accorge del cambio alla lettura successiva, quindi l'orario sulla riga può essere in ritardo di qualche minuto. Vengono registrate anche le pompe Jecod. Sono lette meno spesso, ogni 30 minuti se non lo cambi, quindi la loro riga può arrivare con questo ritardo. Non viene registrato nulla per una commutazione fatta mentre Cora non leggeva il dispositivo, per esempio mentre il Cora Max era spento. Quando Cora non riesce a capire chi l'ha commutato, la riga non la scrive.
 
@@ -88,3 +94,10 @@ Usa il Registro attività quando vuoi sapere *"cosa ha fatto questa cosa?"* Usa 
 :::note Usa la cronologia insieme al diario
 La cronologia raccoglie quello che ha registrato Cora. Il diario contiene quello che hai fatto tu e perché. Leggili fianco a fianco per vedere cause ed effetti intorno a una data.
 :::
+
+### Cosa è successo in [la tua vasca] {#tank-story}
+
+Questa scheda è in cima alla cronologia. Copre gli ultimi 32 giorni: la curva di un valore dell'acqua, come alcalinità o calcio, e ciò che è stato registrato in quei giorni, come voci di diario, comandi agli apparecchi, animali, dosaggio e manutenzione. La vicinanza nel tempo non prova la causa.
+
+Su Cora Max apri il **Diario** e tocca **Cosa è successo in [la tua vasca]** in alto.
+

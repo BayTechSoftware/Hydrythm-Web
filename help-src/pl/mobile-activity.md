@@ -3,12 +3,17 @@ title: Dziennik aktywności i oś czasu
 description: Zobacz każdą zmianę wysłaną do sprzętu, kto albo co o nią poprosiło i czy zadziałała, oraz przeczytaj oś czasu akwarium wokół danej daty.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 31
+order: 32
 group: Records
 twin: max-activity
 ---
 
-Dziennik aktywności to lista prób zmiany czegoś w Twoim sprzęcie: przełączeń gniazd, cykli karmienia, dawek, ustawień pomp i lamp, harmonogramów, planów dozowania i wszystkiego, co zrobiła scena albo automatyzacja. Każdy wiersz pokazuje, co o to poprosiło i co działo się dalej, także przy żądaniach, które nie zadziałały. Jeśli jest wartość, głowica albo port, wiersz też je pokazuje.
+Dziennik aktywności to lista prób zmiany czegoś w Twoim sprzęcie: przełączeń gniazd, cykli karmienia, dawek, ustawień pomp i lamp, harmonogramów i wszystkiego, co zrobiła scena albo automatyzacja. Każdy wiersz pokazuje, co o to poprosiło i co działo się dalej, także przy żądaniach, które nie zadziałały. Jeśli jest wartość, głowica albo port, wiersz też je pokazuje.
+
+Polecenia Hydor pojawiają się w Dzienniku aktywności, w telefonie i w Cora Max, jako wiersze **Pompa cyrkulacyjna**: na przykład *Wyłączono*, *Ustawiono Płynny 35-45%*, *Uruchomiono harmonogram*, *Zmieniono harmonogram*, *Wstrzymano na czas karmienia (10 min)*, *Zakończono karmienie*. Każdy wiersz mówi też, co o nie poprosiło.
+
+Akcje lampy GNC też pokazują się w Dzienniku aktywności, w telefonie i w Cora Max: uruchomienie lub zatrzymanie burzy (z jej długością) oraz rozpoczęcie lub zakończenie kolorów ręcznych. Każdy wiersz mówi też, co o to poprosiło, na przykład Ty, automatyzacja albo Cora głosem.
+Akcje lampy ATI Straton X pojawiają się też w Dzienniku aktywności, pod **ATI**, na telefonie i na Cora Max. Każdy wiersz mówi też, co je wywołało.
 
 
 Przejdź do **Ustawień** i dotknij kafelka **Dziennik aktywności** albo otwórz pulpit i dotknij **Dziennik aktywności** w **Więcej dla tego akwarium → Sterowanie**. Z pulpitu dziennik otwiera się dla tego akwarium. Wybierz, co pokazać, chipami na górze: **Wszystko**, **Dom** albo jedno z Twoich akwariów (zobacz [Wszystko, Dom i akwaria](#scopes)).
@@ -31,6 +36,7 @@ Gdy nie masz żadnego akwarium, Dom jest jedyną listą i chipy się nie pokazuj
 ## Zmiany zrobione poza Corą {#outside-changes}
 
 Część sprzętu można przełączyć także na samym urządzeniu lub w aplikacji producenta. Dla gniazd Neptune Apex i pomp Red Sea ReefRun Cora zapisuje również to, jako **Zmieniono na urządzeniu**. Gniazdo Apex liczy się wtedy, gdy przełączono je ręcznie na włączone lub wyłączone. Tego, co program Apex robi w trybie Auto, dziennik nie zapisuje.
+Tak samo jest z gniazdkami Meross.
 
 Zapisywane jest tylko włączenie i wyłączenie, bez prędkości i trybów. Cora zauważa zmianę przy następnym odczycie, więc godzina w wierszu może być o kilka minut późniejsza. Pompy Jecod też są zapisywane. Są odczytywane rzadziej, co 30 minut, jeśli tego nie zmienisz, więc ich wiersz może pojawić się z takim opóźnieniem. Nic nie zostaje zapisane, jeśli przełączenie nastąpiło, gdy Cora nie odczytywała urządzenia, na przykład gdy Cora Max był wyłączony. Gdy Cora nie potrafi ustalić, kto przełączył, pomija wiersz.
 
@@ -88,3 +94,10 @@ Do Dziennika aktywności zaglądaj, gdy chcesz wiedzieć *„co coś zrobiło?�
 :::note Czytaj oś czasu razem z dziennikiem
 Oś czasu zbiera to, co zapisała Cora. W dzienniku jest to, co robisz i dlaczego. Czytane obok siebie pokazują przyczynę i skutek w okolicach danej daty.
 :::
+
+### Co się działo w [twoje akwarium] {#tank-story}
+
+Ta karta jest na górze osi czasu. Obejmuje ostatnie 32 dni: krzywą jednego parametru wody, na przykład zasadowości albo wapnia, oraz to, co zapisano w tych dniach, na przykład wpisy w dzienniku, polecenia dla urządzeń, zwierzęta, dozowanie i konserwację. Bliskość w czasie nie dowodzi przyczyny.
+
+Na Cora Max otwórz **Dziennik** i dotknij **Co się działo w [twoje akwarium]** na górze.
+

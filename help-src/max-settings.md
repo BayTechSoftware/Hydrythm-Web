@@ -3,7 +3,7 @@ title: Cora Max settings
 description: Every Cora Max setting, from rename, brightness, night dimming, speaker and wake word to child lock, language, Wi-Fi, re-pairing and factory reset.
 section: Cora Max
 reviewed: 2026-12-22
-order: 15
+order: 18
 group: Settings and account
 twin: mobile-settings
 ---
@@ -41,7 +41,7 @@ Each tank has a row in the menu that opens its own page.
 | **Care** | **Log parameters**, **Maintenance**, **Livestock** |
 | **Records** | **Journal**, **Parameter History**, **Activity Log** |
 | **Reports** | **Reef Buddy**, **Health Reports**, **ICP Reports** |
-| **Tank settings** | Tank size and glass, **Units**, **Alert thresholds**, **Primary Cora Max**, **Dashboard layout** |
+| **Tank settings** | Tank size and glass, **Units**, **Alert thresholds**, **Primary Cora Max**, **Camera alerts** (only with a camera), **Dashboard layout** |
 
 - **Alert thresholds** sets the healthy range for each reading. More in [Alerts on Cora Max](/help/max-alerts#editing-thresholds).
 - **Units** picks the units this tank uses for salinity, temperature, alkalinity, volume, phosphate and nitrate. With **Auto**, each reading shows in the unit its source recorded it in. If you pick a specific unit, everything on this tank is converted to it, on every screen and when the Assistant speaks.

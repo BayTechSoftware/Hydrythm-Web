@@ -3,7 +3,7 @@ title: Automatisations et scènes
 description: Faites agir Cora tout seul selon une mesure, une alerte, un nourrissage, une heure ou un appareil qui se déconnecte, et regroupez des actions en scènes lancées d’un appui.
 section: Cora Mobile
 reviewed: 2026-12-23
-order: 25
+order: 26
 group: Alerts and automation
 twin: max-automation
 ---
@@ -44,6 +44,7 @@ Ajoutez un ou plusieurs déclencheurs sous **Quand : n’importe quel déclenche
 | **Quand un nourrissage commence** | Un nourrissage démarre sur l’aquarium. Choisissez **Nourrissage de** : **N'importe quel nourrissage**, **Cycle de nourrissage Neptune Apex**, **Nourrissage pompe Jecod** ou **Un nourrissage lancé par Cora** (depuis Cora Mobile, une automatisation ou Cora Assistant). Utilisez-le pour couper une pompe ou un écumeur à chaque nourrissage |
 
 **Quand une prise s’allume ou s’éteint** se déclenche quand Cora voit la prise changer : il peut donc suivre la commutation avec un peu de retard. Une prise qui passe entre auto et manuel sans être commutée ne compte pas. Une règle qui commute la prise même qu’elle surveille attend au moins 2 minutes avant de pouvoir s’exécuter à nouveau. Quand il n’y a rien à choisir, il est indiqué *Aucune prise trouvée sur tes bacs.*
+Cela marche aussi pour les prises Meross. Les prises Apex sont ouvertes à tous.
 
 Avec **Quand une alerte se déclenche**, **Type d’alerte** propose :
 
@@ -51,6 +52,7 @@ Avec **Quand une alerte se déclenche**, **Type d’alerte** propose :
 - **Un appareil ne répond plus** : un appareil est devenu muet. Choisissez le type d’appareil, par exemple Neptune Apex, Red Sea ou AquaWiz. Cela utilise la même alerte *appareil muet* que dans [Alertes](/help/mobile-alerts#stopped-reporting), donc le délai avant son déclenchement est votre propre réglage d’alerte
 - **N'importe quel problème d'appareil**, ou **Un problème d'appareil précis** puis celui que vous voulez, dans la liste ci-dessous
 - **Une alerte sur une mesure**, pour une seule mesure que vous choisissez
+- **Godet d’écumeur plein** et **Production de l’écumeur modifiée** (surveillance de l’écumeur). Pour **Un appareil ne répond plus**, vous voyez aussi EcoTech (réseau, éclairage, doseur), Caméra, Inkbird, Hydor, GNC et ATI.
 
 Les problèmes d’appareil que vous pouvez choisir :
 
@@ -59,6 +61,10 @@ Les problèmes d’appareil que vous pouvez choisir :
 - Une panne de pompe de brassage Jecod
 - **Panne de pompe AquaWiz**, **Niveau d'eau AquaWiz**, **Sonde pH AquaWiz en panne** et **Sonde pH AquaWiz en fin de vie**
 - **Défaut ReefATO+**, **Défaut ReefMat**, **Défaut ReefDose** et **Défaut ReefRun**
+- **Panne d'un appareil EcoTech**, **Éclairage EcoTech trop chaud** et **L'horloge EcoTech est décalée**
+- **Éclairage GNC trop chaud**
+- **ATI Straton trop chaud** et **Horloge de l'ATI Straton décalée**
+- **Versa toujours en pause après un nourrissage**
 
 :::tip Soyez prévenu quand votre Cora Max décroche
 Une règle avec **Quand un appareil passe hors ligne** et **M’envoyer une notification** vous prévient quand le Cora Max qui lit votre équipement perd l’alimentation ou le Wi-Fi. Pour l’équipement d’une autre marque, utilisez **Quand une alerte se déclenche** puis **Un appareil ne répond plus**.
@@ -76,10 +82,15 @@ Les types sont :
 - **Valeur dans / hors d’une plage**
 - **Alerte active**
 - **Prise activée / désactivée**, pour une prise Apex
+- **Une prise Meross est allumée ou éteinte**
 - **L'appareil est en ligne / hors ligne** : choisissez le **Type d'appareil**, **Appareil Cora** ou **Une autre marque sur un aquarium**, puis l’appareil
 - **L'appareil tourne, remplit, est en nourrissage, en pause ou dans un mode** : choisissez un **Appareil et état**, puis s’il est dans cet état ou non. Les états sont **En marche**, **Remplit**, **Mode nourrissage actif** et **En pause**, chacun avec son contraire. Un appareil qui n’a pas donné de nouvelles récemment est considéré comme inconnu, et la condition n’est alors pas remplie. Si aucun appareil de l’aquarium n’indique ce qu’il fait, la liste dit *Aucun appareil de cet aquarium n'indique encore ce qu'il fait.*
 - **Heure de la journée**, une plage comme 22:00 à 06:00
 - **Résultat d’une étape précédente**, qui vérifie si une étape précédente s’est terminée **OK** ou a été **Ignorée**. Utilisez-le pour « essayer ceci, et si cela n’a pas marché, faire plutôt cela »
+- **Luminosité du capteur de présence** : **Sombre** ou **Lumineux**. Le capteur ne met à jour sa luminosité que lorsqu’il détecte quelqu’un ; tant qu’il n’en a pas, la condition n’est pas remplie
+- **Quelqu'un devant un détecteur de présence** : **En ce moment**, le capteur détecte quelqu’un ou ne détecte personne
+- **Appareil activé / désactivé**, pour un appareil IR, avec un **Mode**. Cora vérifie la dernière commande qu’elle a envoyée, pas l’appareil lui-même
+- La liste des états d’appareil contient aussi un ATI Straton dans un mode temporisé (**Dans un mode temporisé**, ou **En mode Dim**, **En mode Photo**, etc.)
 
 Avec plusieurs conditions, réglez **Correspondance** sur **Toutes (ET)** ou **Au moins une (OU)**.
 
@@ -113,6 +124,9 @@ Une action qui nécessite un équipement apparaît quand l’un de vos aquariums
 | **Contrôler une pompe Jecod ou de brassage** | Régler le débit, le mode de vague ou l’alimentation d’une pompe Jecod, ou **Mettre en pause pour le nourrissage**. Le Cora Max de l’aquarium remet la pompe en marche à la fin du nourrissage. Une pompe qui ne communique qu’en Bluetooth ne peut pas être utilisée : *Bluetooth uniquement : Cora ne peut pas l’atteindre depuis les automatisations* |
 | **Lire l'AquaWiz maintenant** | Demander une mesure à jour au contrôleur de KH AquaWiz. Au plus une fois toutes les 15 minutes par AquaWiz. Une règle exécutée plus tôt saute la lecture |
 | **Lancer Cora Assistant** | Démarrer une session vocale sur chaque Cora Max de cet aquarium, ou sur un seul. Proposé uniquement sur un aquarium qui a un Cora Max. Le Cora Max ne la démarre que si la demande a moins de 2 minutes |
+| **Commander une prise Meross** | Mettre une prise de multiprise Meross sur **Allumée** ou **Éteinte**. Elle n’a pas de mode automatique |
+| **Contrôler une pompe de brassage Hydor** | Régler le mode et le débit d’une pompe Hydor, l’éteindre, lancer son programme enregistré ou la mettre en pause pour le nourrissage. Voir [Hydor](/help/mobile-hydor#automations) |
+| **Contrôler un appareil EcoTech, GNC ou ATI** | Régler l’intensité ou la scène d’une Radion, ou **Clair de lune activé ou désactivé**. Doser avec un Versa, marquer son **réservoir rempli** (cela remet le niveau restant au réservoir plein sans rien doser, donc utilisez-le le jour où vous le remplissez), ou **régler la taille du réservoir**. Remettre n’importe lequel sur son programme. Pour une lampe GNC : **Lancer un orage** (1 à 60 minutes) ou **Arrêter l’orage**. Pour une lampe ATI Straton X, choisissez la lampe dans l’étape : passer à un programme intégré ou enregistré, lancer **Tamisé**, **Photo** ou **Poissons** pendant 1 à 60 minutes ou l’arrêter, régler la luminosité en % du programme, ou **Régler son horloge**. Voir [Lampes ATI Straton X](/help/mobile-straton#automations-voice-activity) |
 | **M’envoyer une notification** | Vous envoyer une notification avec votre propre **Titre** et votre **Message** |
 | **Attendre avant l’étape suivante** | Faire une pause avant de continuer |
 | **Lancer une scène** | Lancer une scène depuis cette règle |
@@ -164,7 +178,7 @@ Après l’exécution d’une scène, vous voyez ce qui s’est passé étape pa
 4. Créez une seconde scène qui remet tout en marche, et choisissez **Fin du repas** pour elle.
 5. Touchez **Nourrir** sur le tableau de bord, puis votre scène de début. Touchez votre scène de fin quand vous avez terminé.
 
-Une scène peut démarrer et arrêter une pause ReefRun (pompe arrêtée et relancée) et un cycle de nourrissage Apex. Un nourrissage Jecod se termine tout seul après la durée réglée.
+Une scène peut démarrer et arrêter une pause ReefRun (pompe arrêtée et relancée) et un cycle de nourrissage Apex. Elle peut faire de même pour EcoTech et Hydor. Un nourrissage Jecod se termine tout seul après la durée réglée.
 
 :::warning Rallumez la pompe de remontée et le chauffage
 Si **Début du repas** coupe la pompe de remontée ou le chauffage, **Fin du repas** doit les rallumer. Pour une prise Apex, remettez-la sur **Auto**. Réglez aussi **Durée** sur la scène **Début du repas** : quand elle est écoulée, Cora rétablit d’elle-même les prises. Les autres équipements restent comme la scène les a laissés, **Fin du repas** doit donc quand même les relancer.

@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Günlük Reef Buddy özetiniz, neleri kapsadığı, ne zaman geldiği, puanların nasıl okunduğu ve bir özetin neden gelmeyebileceği.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Sonra bir özet gelir: başlığı gerçek değerlerinizi ve aralıklarınızı 
 Sonra **Bugün bir bakışta** gelir, altında da her bulgu tek bir kart olarak yer alır: bir içgörü, değişen bir ölçüm ya da günlük gözlem. Her kart Cora'nın ne gördüğünü söyler, sayıları ve küçük bir grafik gösterir. Tekrar eden bir bulgu *Hâlâ: ..., 12 Eki tarihinden beri* şeklinde görünür. **Bugünün bulguları** başlığının yanındaki bir çip akvaryum türünü ve profilinin ne kadar tamamlandığını gösterir. İkisi de Cora'nın ne sonuç çıkarabileceğini etkiler.
 
 
+Skimmer Gözcüsü kullanıyorsanız özet, nitrat, fosfat ve beslemenin yanında skimmer çıktısına da bakar: son 7 gündeki günlük kap sayınız, olağan değerle karşılaştırılarak. **Bugüne genel bakış** bunu *Skimmer çıktısı: günde 2,4 kap (7 günlük ortalama).* gibi bir satır olarak gösterir.
+
+
 Cora içgörüleri size ulaşmadan önce süzer. Bir içgörünün birkaç ölçüm boyunca geçerli kalması gerekir. Tek bir ölçüm yetmez. Ayrıca tek bir grafiğin zaten göstermeyeceği bir şey söylemesi gerekir.
 
 O akvaryumun Reef Buddy sayfasını açmak için panodaki satıra ya da günlük bildirime dokunun.
@@ -52,8 +55,7 @@ Prob ve kontrolör ölçümleri bu teklifi tetiklemez, çünkü gün boyu gelirl
 
 Bir içgörünün altında **Bunu neden görüyorum?**'a dokunun. **Bunu neden görüyorsunuz** sayfası **Kullanılan ölçümler**'i, **Karşılaştırılan hedef**'i (kendi hedefiniz ya da bir referans aralığı), dikkate aldığı her şeyi **Günlüğünüzden** ve baktığı gün cinsinden zaman aralığını listeler. Gerekçe akvaryumunuza uymuyorsa içgörüyü [Bir içgörüyü düzeltme](#correcting-an-insight) bölümünde anlatıldığı gibi yanıtlayın.
 
-Özetler parametre ölçümlerinden fazlasına da dayanır. Işıklarınızdaki ışık zamanlamalarını, bir ReefMat rulosunun hızını, elle kaydettiğiniz alkaliniteyi bir cihazınkinin yanında ve DŌS kafalarınızın toplamlarını kullanabilirler.
-
+Özetler parametre ölçümlerinden fazlasına da dayanır. Işıklarınızdaki ışık zamanlamalarını, bir ReefMat rulosunun hızını, elle kaydettiğiniz alkaliniteyi bir cihazınkinin yanında, bir Inkbird oda havası monitörünüz varsa odanın sıcaklığını ve nemini ve DŌS kafalarınızın toplamlarını kullanabilirler.
 
 ## Ne zaman gelir {#when-it-arrives}
 

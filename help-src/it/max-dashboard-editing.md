@@ -53,10 +53,15 @@ Su un riquadro **Valore**, **Indicatore**, **Grafico** o **Stato**, la riga sott
 
 I gesti sono elencati in alto nell'editor: **tocca un riquadro per modificarlo**, **tieni premuto per spostarlo** e **✕ per rimuoverlo**. **Svuota tutto** svuota la griglia così puoi ricominciare.
 
-I tipi di riquadro sono Valore, Indicatore, Grafico, Stato, Presa, Scena, ReefBeat, Modulo Apex e Jecod. **Luce**, **Pompa di movimento** e **Pompa** elencano tutte le luci, le pompe di movimento e le pompe della vasca, di qualsiasi marca, e ciascuna compare solo quando la vasca ne ha una. Li trovi nella [Guida ai widget](/help/mobile-widgets). Il riquadro **Scena** esiste solo su Cora Max. Avvia una [scena](/help/max-automation) con un tocco.
+I tipi di riquadro sono Valore, Indicatore, Grafico, Stato, Presa, Scena, ReefBeat, Modulo Apex, Versa, Telecamera e Jecod. **Luce**, **Pompa di movimento** e **Pompa** elencano tutte le luci, le pompe di movimento e le pompe della vasca, di qualsiasi marca, e ciascuna compare solo quando la vasca ne ha una. Li trovi nella [Guida ai widget](/help/mobile-widgets). Il riquadro **Scena** esiste solo su Cora Max. Avvia una [scena](/help/max-automation) con un tocco.
 
+Una base Versa con più di una testa, come una VX-4, può essere un solo riquadro che mostra ogni testa, come un riquadro ReefDose. Scegli la voce con il nome della base e il numero delle sue teste, per esempio *Base Versa (4 teste)*. Ogni singola testa resta comunque disponibile.
 
+Luci, pompe di movimento e pompe, comprese quelle GNC, ATI, EcoTech e Hydor, sono sotto **Luce**, **Pompa di movimento** e **Pompa**.
 
+### Riquadri delle prese Meross {#meross-tile}
+
+Per mettere una presa Meross nella griglia, scegli **Meross** sotto **TIPO** in **Aggiungi widget**, poi la presa. L'elenco del riquadro **Presa** non include le prese Meross. Una presa aggiunta in passato come riquadro Presa compare come riquadro Meross. Il riquadro mostra il nome della presa, **Accesa** o **Spenta** e la prossima programmazione. Vedi [Ciabatte Meross su Cora Max](/help/max-meross#switching).
 
 ## Alimentazione e prese {#outlets-feed}
 
@@ -73,6 +78,7 @@ Apre **Modelli di dashboard**, alcuni layout pronti costruiti in base a quello c
 - **Panoramica**: pochi riquadri grandi, con i parametri principali come indicatori e i tuoi dispositivi principali
 - **Attrezzatura**: prima un riquadro per dispositivo, poi le prese e i parametri principali
 - **Parametri**: prima grafici e letture, con dispositivi e prese per ultimi
+- **Fotocamera**: una grande vista in diretta in alto a sinistra con i parametri principali accanto. Compare solo quando la vasca ha una telecamera.
 
 Ognuno mostra un'anteprima e quanti riquadri ha su quale griglia. Tocca **Usa questo**. Cora chiede prima **Sostituire la dashboard?** Tocca **Salva prima l'attuale come preset** se vuoi tenere il layout che hai, oppure **Sostituisci**. Non viene salvato niente finché non premi **Salva**.
 

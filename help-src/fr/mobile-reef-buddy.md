@@ -3,7 +3,7 @@ title: Reef Buddy
 description: Votre briefing quotidien Reef Buddy, ce qu’il couvre, quand il arrive, comment lire les scores, et pourquoi un briefing peut ne pas arriver.
 section: Cora Mobile
 reviewed: 2026-12-22
-order: 32
+order: 34
 group: Intelligence
 twin: max-intelligence
 ---
@@ -30,6 +30,9 @@ Vient ensuite un résumé, un court paragraphe qui explique le titre avec vos vr
 Vient ensuite **Aujourd’hui en un coup d’œil**, puis chaque constat sous forme d’une carte : une analyse, une mesure qui a bougé ou l’observation du jour. Chaque carte dit ce que Cora a vu, montre les chiffres et un petit graphique. Un constat qui se répète affiche *Toujours : ..., depuis le 12 oct.* Une puce à côté du titre **Constats du jour** indique le type d’aquarium et la complétude de son profil. Les deux influencent ce que Cora peut conclure.
 
 
+Si vous utilisez la surveillance de l’écumeur, le briefing regarde aussi la production de l’écumeur à côté des nitrates, des phosphates et du nourrissage : vos godets par jour sur les 7 derniers jours comparés à l’habituel. **Aujourd’hui en un coup d’œil** l’affiche sous la forme d’une ligne comme *Production de l’écumeur : 2,4 godets/jour (moyenne sur 7 jours).*
+
+
 Cora filtre les analyses avant qu’elles ne vous parviennent. Une analyse doit tenir sur plusieurs mesures. Une seule ne suffit pas. Elle doit aussi vous apprendre quelque chose qu’un simple graphique ne montrerait pas déjà.
 
 Touchez la ligne du tableau de bord, ou la notification quotidienne, pour ouvrir la page Reef Buddy de cet aquarium.
@@ -52,8 +55,7 @@ Les mesures des sondes et des contrôleurs ne déclenchent pas cette proposition
 
 Sous une analyse, touchez **Pourquoi je vois ceci ?** La feuille **Pourquoi vous voyez ceci** liste les **Mesures utilisées**, la **Cible de comparaison** (votre propre cible, ou une plage de référence), tout ce qui vient **Dans votre journal** et qu’elle a pris en compte, et la période en jours qu’elle a examinée. Si le raisonnement ne correspond pas à votre aquarium, répondez à l’analyse comme décrit dans [Corriger une analyse](#correcting-an-insight).
 
-Les briefings s’appuient aussi sur plus que les mesures de paramètres. Ils peuvent utiliser les programmes de vos lampes, la vitesse d’un rouleau ReefMat, votre alcalinité notée à la main à côté de celle d’un appareil et les totaux de vos têtes DŌS.
-
+Les briefings s’appuient aussi sur plus que les mesures de paramètres. Ils peuvent utiliser les programmes de vos lampes, la vitesse d’un rouleau ReefMat, votre alcalinité notée à la main à côté de celle d’un appareil, la température et l’humidité de la pièce si vous avez un moniteur d’air ambiant Inkbird et les totaux de vos têtes DŌS.
 
 ## Quand il arrive {#when-it-arrives}
 

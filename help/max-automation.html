@@ -95,6 +95,13 @@
 <li><a href="/help/mobile-schedules">Scheduling equipment</a></li>
 <li><a href="/help/mobile-probes">Parameter Mapping and probes</a></li>
 <li><a href="/help/mobile-consumables">Consumables and refill alerts</a></li>
+<li><a href="/help/mobile-cameras">Cameras and Skimmer Watch</a></li>
+<li><a href="/help/mobile-ecotech">EcoTech lights and dosers</a></li>
+<li><a href="/help/mobile-gnc">GNC lights</a></li>
+<li><a href="/help/mobile-straton">ATI Straton X lights</a></li>
+<li><a href="/help/mobile-hydor">Hydor Koralia Wi-Fi pumps</a></li>
+<li><a href="/help/mobile-meross">Meross power strips</a></li>
+<li><a href="/help/mobile-lights">Light groups, light map and layout</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerts and automation</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/help/mobile-maintenance">Maintenance</a></li>
 <li><a href="/help/mobile-livestock">Livestock</a></li>
 <li><a href="/help/mobile-activity">Activity Log and timeline</a></li>
+<li><a href="/help/mobile-stocking">Before you buy an animal</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Intelligence</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/help/mobile-assistant">Asking Cora</a></li>
 <li><a href="/help/mobile-icp-health">ICP and health reports</a></li>
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
+<li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
+<li><a href="/help/mobile-supplements">The Supplement Library</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/help/max-controls">Outlets and controls</a></li>
 <li><a href="/help/max-device-control">Controlling equipment from Cora Max</a></li>
 <li><a href="/help/max-devices">Devices and device health</a></li>
+<li><a href="/help/max-meross">Meross power strips on Cora Max</a></li>
 </ul></details>
 <details class="nav-g" open>
 <summary>Alerts and automation</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Intelligence</summary><ul>
 <li><a href="/help/max-intelligence">Reef Buddy and reports</a></li>
 <li><a href="/help/max-voice">Talking to Cora</a></li>
+<li><a href="/help/max-knowledge">Cora Knowledge on Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -183,7 +196,7 @@
 <h2 id="building-a-scene">Building a scene</h2>
 <p><strong>How do I start Cora Assistant from an automation?</strong> Add the step <strong>Start Cora Assistant</strong> to the scene or automation: it starts a voice session on your Cora Max.</p>
 <figure class="shot"><button type="button" class="zoom" aria-label="Enlarge: An empty New scene form on Cora Max"><img src="/help/img/max-scene-builder.webp" alt="An empty New scene form on Cora Max" width="1280" height="800" loading="lazy" decoding="async"></button><figcaption>A new scene: a name, Permanent or Timed, Ask before running, then Add Step.</figcaption></figure>
-<ol><li>Type a <strong>Scene name</strong>.</li><li>Tap <strong>Add Step</strong> and pick what the step does. You see the kinds of equipment that any tank on this Cora Max has. For a device step you pick the device from all those tanks, listed under each tank's name, so one scene can use several tanks. If a tank can't be read, Cora Max says <em>Could not check &lt;tank&gt;.</em> and shows <strong>Retry</strong>. The kinds of step are:</li><li><strong>Control Apex equipment</strong>: switch a Neptune™ Apex outlet to <strong>ON</strong>, <strong>OFF</strong> or <strong>AUTO</strong>.</li><li><strong>Control Red Sea™ equipment</strong>: pick a <strong>Red Sea device</strong> and what to <strong>Do</strong>. See the list below.</li><li><strong>Control a Jecod™ pump or wavemaker</strong>: set a Jecod pump's flow, wave mode or frequency, turn it on or off, or <strong>Pause for feeding</strong>. The Cora Max at the tank puts the pump back when the feed ends. A pump that only talks over Bluetooth can't be used from a scene or automation.</li><li><strong>Start or end an Apex feed cycle</strong>: pick the <strong>Cycle</strong> (Feed A, B and so on) and <strong>Start the feed cycle</strong>, or <strong>End the feed cycle now</strong>. The Apex runs the feed timer and resumes by itself.</li><li><strong>Run a Trident test</strong>: alkalinity, combined or nutrients. Each run uses reagent.</li><li><strong>Dose a DŌS head</strong>: pick the <strong>DŌS head</strong> and <strong>Do what</strong>: <strong>Dose now</strong> (with an amount), <strong>Pause the head's schedule</strong>, <strong>Resume the head's schedule</strong>, or <strong>Set the container volume</strong> (the volume in the container now, and optionally its size).</li><li><strong>Wait before the next step</strong>: pause for up to 60 seconds. A scene may wait 60 seconds in total.</li><li><strong>Send me a notification</strong>: a push to you, with an optional <strong>Title</strong> and <strong>Message</strong>.</li><li><strong>Start Cora Assistant</strong>: starts a voice session on <strong>Every Cora Max on this tank</strong> or on <strong>This Cora Max</strong>. It is offered only on a tank that has a Cora Max, and the Cora Max starts it only if the request is under 2 minutes old.</li><li><strong>Read the AquaWiz™ now</strong>: asks the AquaWiz KH Controller for a fresh reading, the same as <strong>Read now</strong> on its page. It reads at most once every 15 minutes per AquaWiz. A scene or automation that runs sooner skips the read.</li><li><strong>Run a scene</strong>: run another scene from inside this one.</li><li><strong>Turn an automation or scene on or off</strong>: switch another automation or scene on or off.</li><li><strong>Create a maintenance task</strong>: put a job on the tank's maintenance list. Give it a <strong>Task name</strong>, or make an existing task due.</li><li>Add more steps the same way. You can reorder or remove them. A step this screen can't edit says <strong>Not editable here</strong>. Edit that one on your phone.</li><li>Choose how long it runs. <strong>Timed</strong> runs for the minutes you set in <strong>Run for (minutes)</strong>, from 1 to 1440. <strong>Permanent</strong> runs until you stop it. When a timed scene ends, Cora switches its outlets back to how they were. <em>Only outlet steps are restored at the end.</em></li><li>Leave <strong>Ask before running</strong> on unless you're sure the scene never touches anything that needs a second look.</li><li>Tap <strong>Save</strong>.</li></ol>
+<ol><li>Type a <strong>Scene name</strong>.</li><li>Tap <strong>Add Step</strong> and pick what the step does. You see the kinds of equipment that any tank on this Cora Max has. For a device step you pick the device from all those tanks, listed under each tank's name, so one scene can use several tanks. If a tank can't be read, Cora Max says <em>Could not check &lt;tank&gt;.</em> and shows <strong>Retry</strong>. The kinds of step are:</li><li><strong>Control Apex equipment</strong>: switch a Neptune™ Apex outlet to <strong>ON</strong>, <strong>OFF</strong> or <strong>AUTO</strong>.</li><li><strong>Control Red Sea™ equipment</strong>: pick a <strong>Red Sea device</strong> and what to <strong>Do</strong>. See the list below.</li><li><strong>Control a Jecod™ pump or wavemaker</strong>: set a Jecod pump's flow, wave mode or frequency, turn it on or off, or <strong>Pause for feeding</strong>. The Cora Max at the tank puts the pump back when the feed ends. A pump that only talks over Bluetooth can't be used from a scene or automation.</li><li><strong>Start or end an Apex feed cycle</strong>: pick the <strong>Cycle</strong> (Feed A, B and so on) and <strong>Start the feed cycle</strong>, or <strong>End the feed cycle now</strong>. The Apex runs the feed timer and resumes by itself.</li><li><strong>Run a Trident test</strong>: alkalinity, combined or nutrients. Each run uses reagent.</li><li><strong>Dose a DŌS head</strong>: pick the <strong>DŌS head</strong> and <strong>Do what</strong>: <strong>Dose now</strong> (with an amount), <strong>Pause the head's schedule</strong>, <strong>Resume the head's schedule</strong>, or <strong>Set the container volume</strong> (the volume in the container now, and optionally its size).</li><li><strong>Wait before the next step</strong>: pause for up to 60 seconds. A scene may wait 60 seconds in total.</li><li><strong>Send me a notification</strong>: a push to you, with an optional <strong>Title</strong> and <strong>Message</strong>.</li><li><strong>Start Cora Assistant</strong>: starts a voice session on <strong>Every Cora Max on this tank</strong> or on <strong>This Cora Max</strong>. It is offered only on a tank that has a Cora Max, and the Cora Max starts it only if the request is under 2 minutes old.</li><li><strong>Read the AquaWiz™ now</strong>: asks the AquaWiz KH Controller for a fresh reading, the same as <strong>Read now</strong> on its page. It reads at most once every 15 minutes per AquaWiz. A scene or automation that runs sooner skips the read.</li><li><strong>Run a scene</strong>: run another scene from inside this one.</li><li><strong>Turn an automation or scene on or off</strong>: switch another automation or scene on or off.</li><li><strong>Create a maintenance task</strong>: put a job on the tank's maintenance list. Give it a <strong>Task name</strong>, or make an existing task due.</li><li><strong>Control a Meross™ socket</strong>: pick the <strong>Socket</strong> and set it <strong>On</strong> or <strong>Off</strong>. It has no automatic mode.</li><li><strong>Control a Hydor™ wavemaker</strong>: set a mode and flow, turn off, run the saved program, or pause for feeding.</li><li><strong>Control an EcoTech™ device</strong>: a Radion's intensity or scene, <strong>Radion: moonlight on or off</strong>, a Versa dose, <strong>Versa: container refilled</strong> (sets the amount left to the full container and doses nothing, so use it on the day you refill), <strong>Versa: set the container size</strong>, or back to schedule.</li><li><strong>Control a GNC™ light</strong>: <strong>GNC: start a storm</strong> (1 to 60 minutes) or <strong>GNC: stop the storm</strong>.</li><li><strong>Control an ATI™ Straton X light</strong>: pick the light, then <strong>ATI: start Dim, Photo or Fish</strong> (1 to 60 minutes), <strong>ATI: back to its schedule</strong>, <strong>ATI: use a schedule</strong> (a built-in or saved one), <strong>ATI: set the brightness</strong> or <strong>ATI: set its clock</strong> (Cora Max sets the light to its own time and zone).</li><li>Add more steps the same way. You can reorder or remove them. A step this screen can't edit says <strong>Not editable here</strong>. Edit that one on your phone.</li><li>Choose how long it runs. <strong>Timed</strong> runs for the minutes you set in <strong>Run for (minutes)</strong>, from 1 to 1440. <strong>Permanent</strong> runs until you stop it. When a timed scene ends, Cora switches its outlets back to how they were. <em>Only outlet steps are restored at the end.</em></li><li>Leave <strong>Ask before running</strong> on unless you're sure the scene never touches anything that needs a second look.</li><li>Tap <strong>Save</strong>.</li></ol>
 <p><strong>What a Red Sea step can do.</strong> Only what the devices on your tank have is listed:</p>
 <ul><li><strong>ReefDose:</strong> <strong>dose now</strong>, <strong>set daily dose</strong>, <strong>schedule on/off</strong>, <strong>set bottle volume</strong>, <strong>reset head</strong> (a rule does it at most once every 30 minutes).</li><li><strong>ReefRun:</strong> <strong>pump on/off</strong>, <strong>set pump speed</strong> (5 to 100 %), <strong>sensor control</strong>, <strong>Over-Skim and Full Cup</strong>, <strong>reset pump after a fault</strong>, and <strong>clear emergency stop</strong> (this restarts the pump, and a rule clears it at most once every 30 minutes).</li><li><strong>ReefMat:</strong> <strong>advance the roll</strong>, <strong>auto advance</strong>, <strong>resume after a jam</strong>, <strong>sensor cleaned</strong>, <strong>scheduled advance</strong>. A rule resumes the ReefMat at most once every 30 minutes.</li><li><strong>ReefATO+:</strong> <strong>ATO: start a manual fill</strong>, <strong>stop filling</strong>, <strong>auto fill</strong>, <strong>set reservoir volume</strong>, <strong>clear fault / resume</strong>, and <strong>top off for a set time</strong> (1 to 60 seconds, and Cora Max stops the pump when the time is up).</li></ul>
 <aside class="cal cal-note"><p class="cal-t">Doses in a scene</p><p>A Neptune DŌS head is a scene step: use <strong>Dose a DŌS head</strong>. A <strong>ReefDose: dose now</strong> step is one too, and it has its own <strong>Max per dose (mL)</strong>. Leave it empty for 10 mL. A dose above that ceiling is refused, never made smaller.</p>
@@ -191,7 +204,7 @@
 <h3 id="pause-for-feeding">Pause everything for feeding</h3>
 <p><strong>How do I pause everything while I feed?</strong> Make two scenes and link them to Feed.</p>
 <ol><li>Make a scene for the start of feeding. Make it <strong>Timed</strong>, a few minutes longer than you usually need.</li><li>Add the steps: set your pumps to feed, switch the skimmer and other outlets you don't want running to <strong>Off</strong>, and start an Apex feed cycle if you have an Apex.</li><li>Under <strong>Show in Feed menu</strong>, pick <strong>Feed start</strong>.</li><li>Make a second scene that turns everything back, and pick <strong>Feed stop</strong> for it.</li><li>Swipe up on the dashboard and tap your start scene. Tap your stop scene when you're done.</li></ol>
-<p>A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. A Jecod feed ends by itself after its set time.</p>
+<p>A scene can start and end a ReefRun pause (pump off and on) and an Apex feed cycle. It can do the same for EcoTech and Hydor. A Jecod feed ends by itself after its set time.</p>
 <aside class="cal cal-warning"><p class="cal-t">Turn the return pump and heater back on</p><p>If <strong>Feed start</strong> turns off the return pump or the heater, <strong>Feed stop</strong> must turn them back on. For an Apex outlet, set it back to <strong>Auto</strong>. Keep the <strong>Feed start</strong> scene <strong>Timed</strong>: when the time is up, Cora puts outlets back by itself. Other equipment stays as the scene left it, so <strong>Feed stop</strong> still has to restart it.</p></aside>
 <h2 id="running-a-scene">Running a scene</h2>
 <p>Scenes show up as tiles on the dashboard. Tap <strong>Run</strong> to start one.</p>
@@ -206,7 +219,7 @@
 <p>To change a scene, open it from <strong>Settings → Scenes</strong> or long-press its tile on the dashboard. Change what you need and tap <strong>Save</strong>. To remove it, tap <strong>Delete Scene</strong>. This can't be undone.</p>
 <aside class="cal cal-note"><p class="cal-t">An older Cora Max can run a scene but not edit it</p><p>Older Cora Max versions still show and run every scene, but can't change one. Update Cora Max (<a href="/help/max-updates">Updates and recovery</a>), or edit the scene on your phone.</p></aside>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-alerts"><span>Previous</span><b>Alerts on Cora Max</b></a><a class="pn-n" href="/help/max-rules"><span>Next</span><b>Automations on Cora Max</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.428 and Cora Mobile 1.4.77. Last checked 2026-12-23.</p>
+      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-23.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -597,7 +610,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=3acb3a9fe0').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -95,6 +95,13 @@
 <li><a href="/pl/help/mobile-schedules">Harmonogramy sprzętu</a></li>
 <li><a href="/pl/help/mobile-probes">Mapowanie parametrów i sondy</a></li>
 <li><a href="/pl/help/mobile-consumables">Materiały eksploatacyjne i alerty uzupełnienia</a></li>
+<li><a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></li>
+<li><a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></li>
+<li><a href="/pl/help/mobile-gnc">Lampy GNC</a></li>
+<li><a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></li>
+<li><a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></li>
+<li><a href="/pl/help/mobile-meross">Listwy zasilające Meross</a></li>
+<li><a href="/pl/help/mobile-lights">Grupy lamp, mapa światła i rozmieszczenie</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -110,6 +117,7 @@
 <li><a href="/pl/help/mobile-maintenance">Konserwacja</a></li>
 <li><a href="/pl/help/mobile-livestock">Obsada</a></li>
 <li><a href="/pl/help/mobile-activity">Dziennik aktywności i oś czasu</a></li>
+<li><a href="/pl/help/mobile-stocking">Zanim kupisz zwierzę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Inteligencja</summary><ul>
@@ -117,6 +125,9 @@
 <li><a href="/pl/help/mobile-assistant">Pytania do Cory</a></li>
 <li><a href="/pl/help/mobile-icp-health">ICP i raporty zdrowia</a></li>
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
+<li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
+<li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -143,6 +154,7 @@
 <li><a href="/pl/help/max-controls">Gniazda i sterowanie</a></li>
 <li><a href="/pl/help/max-device-control">Sterowanie sprzętem z Cora Max</a></li>
 <li><a href="/pl/help/max-devices">Urządzenia i ich stan</a></li>
+<li><a href="/pl/help/max-meross">Listwy zasilające Meross w Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Alerty i automatyzacja</summary><ul>
@@ -159,6 +171,7 @@
 <summary>Inteligencja</summary><ul>
 <li><a href="/pl/help/max-intelligence">Reef Buddy i raporty</a></li>
 <li><a href="/pl/help/max-voice">Rozmowa z Corą</a></li>
+<li><a href="/pl/help/max-knowledge">Cora Knowledge na Cora Max</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -173,14 +186,14 @@
       <nav class="crumbs" aria-label="Ścieżka nawigacji"><ol><li><a href="/pl/help/">Pomoc</a></li><li><a href="/pl/help/mobile-setup" lang="en">Cora Mobile</a></li><li><a href="/pl/help/mobile-devices">Sprzęt</a></li></ol></nav>
       <h1>Podłączanie sprzętu</h1>
       
-      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#local-only">Bez Cora Max: tylko lokalnie</a></li><li><a href="#neptune-apex">Neptune Apex</a></li><li><a href="#red-sea-reefbeat">Red Sea ReefBeat</a></li><li><a href="#jecod">Jecod / Jebao</a></li><li><a href="#aquawiz-kh-controller">AquaWiz KH Controller</a></li><li><a href="#logging-by-hand">Ręczne zapisywanie</a></li><li><a href="#if-a-connection-stops-working">Gdy połączenie przestaje działać</a></li></ul></nav>
+      <nav class="toc" aria-label="Na tej stronie"><p>Na tej stronie</p><ul><li><a href="#local-only">Bez Cora Max: tylko lokalnie</a></li><li><a href="#neptune-apex">Neptune Apex</a></li><li><a href="#red-sea-reefbeat">Red Sea ReefBeat</a></li><li><a href="#meross">Listwy zasilające Meross</a></li><li><a href="#jecod">Jecod / Jebao</a></li><li><a href="#aquawiz-kh-controller">AquaWiz KH Controller</a></li><li><a href="#inkbird-room-air-monitor">Monitor powietrza w pomieszczeniu Inkbird</a></li><li><a href="#logging-by-hand">Ręczne zapisywanie</a></li><li><a href="#if-a-connection-stops-working">Gdy połączenie przestaje działać</a></li></ul></nav>
 <p>Ta strona pokazuje, jak podłączyć do Cory sprzęt każdej marki i czego potrzebuje każde połączenie. Wszystkie zaczynają się tak samo: <strong>Urządzenia → Dodaj urządzenie</strong>, a potem wybór <strong>Produkty Cora</strong> lub <strong>Inne marki</strong> i na końcu marki.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Lista marek w Dodaj urządzenie"><img src="/help/img/mobile-add-device-brands.webp" alt="Lista marek w Dodaj urządzenie" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Lista marek.</figcaption></figure>
-<div class="tw"><table class="stack"><thead><tr><th>Marka</th><th>Co otwiera</th><th>Bez Cora Max</th></tr></thead><tbody><tr><td data-th="Marka">Cora</td><td data-th="Co otwiera">Wyszukiwanie nowego Cora Max przez Wi-Fi albo Bluetooth</td><td data-th="Bez Cora Max"></td></tr><tr><td data-th="Marka">Neptune™ Apex</td><td data-th="Co otwiera">Skanowanie sieci albo jego adres IP, a potem wybór akwariów, które obsługuje</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">Red Sea™</td><td data-th="Co otwiera">Skanowanie Twojej sieci, a potem wybór akwarium dla każdego urządzenia</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">Jecod™ / Jebao™</td><td data-th="Co otwiera">Skanowanie Twojej sieci albo Bluetooth</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">AquaWiz™</td><td data-th="Co otwiera">Logowanie do AquaWiz</td><td data-th="Bez Cora Max">Działa</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Marka</th><th>Co otwiera</th><th>Bez Cora Max</th></tr></thead><tbody><tr><td data-th="Marka">Cora</td><td data-th="Co otwiera">Wyszukiwanie nowego Cora Max przez Wi-Fi albo Bluetooth</td><td data-th="Bez Cora Max"></td></tr><tr><td data-th="Marka">Neptune™ Apex</td><td data-th="Co otwiera">Skanowanie sieci albo jego adres IP, a potem wybór akwariów, które obsługuje</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">Red Sea™</td><td data-th="Co otwiera">Skanowanie Twojej sieci, a potem wybór akwarium dla każdego urządzenia</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">Jecod™ / Jebao™</td><td data-th="Co otwiera">Skanowanie Twojej sieci albo Bluetooth</td><td data-th="Bez Cora Max">Tylko lokalnie</td></tr><tr><td data-th="Marka">AquaWiz™</td><td data-th="Co otwiera">Logowanie do AquaWiz</td><td data-th="Bez Cora Max">Działa</td></tr><tr><td data-th="Marka">EcoTech™</td><td data-th="Co otwiera">Wyszukiwanie przez Bluetooth lamp Radion i dozowników Versa. Zobacz <a href="/pl/help/mobile-ecotech">Lampy i dozowniki EcoTech</a></td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr><tr><td data-th="Marka">GNC™</td><td data-th="Co otwiera">Wyszukiwanie lampy przez Bluetooth, potem wybór konta GNC (opcjonalnie). Zobacz <a href="/pl/help/mobile-gnc">Lampy GNC</a></td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr><tr><td data-th="Marka">ATI™</td><td data-th="Co otwiera">Wyszukiwanie lampy przez Bluetooth, przy zamkniętej aplikacji Reef Pilot. Zobacz <a href="/pl/help/mobile-straton">Lampy ATI Straton X</a></td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr><tr><td data-th="Marka">Inkbird™</td><td data-th="Co otwiera">Wyszukiwanie przez Bluetooth monitora powietrza w pomieszczeniu</td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr><tr><td data-th="Marka">Hydor™</td><td data-th="Co otwiera">Logowanie do Hydor albo adres pompy, a potem skanowanie przez Cora Max w jego sieci Wi-Fi. Zobacz <a href="/pl/help/mobile-hydor">Pompy Hydor Koralia Wi-Fi</a></td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr><tr><td data-th="Marka">Kamera</td><td data-th="Co otwiera">Wyze™, Tapo™, Sonoff™ albo inna kamera RTSP. Zobacz <a href="/pl/help/mobile-cameras">Kamery i Monitor odpieniacza</a></td><td data-th="Bez Cora Max"><strong>Wymaga Cora Max</strong></td></tr></tbody></table></div>
 <h2 id="local-only">Bez Cora Max: tylko lokalnie</h2>
 <p>Sprzęt Neptune Apex, Red Sea i Jecod jest w Twojej sieci domowej (albo na Bluetooth). Jeśli nie masz Cora Max (albo nie ma go przy akwarium, do którego dodajesz sprzęt), ekran dodawania tych marek pokazuje <em>Bez Cora Max ta integracja działa tylko lokalnie w aplikacji Mobile.</em> To oznacza, że:</p>
 <ul><li>Telefon odczytuje sprzęt i nim steruje, gdy Cora Mobile jest otwarta w tej samej sieci albo w zasięgu Bluetooth.</li><li>Poza domem widzisz ostatnie odczyty zapisane przez telefon i nie możesz nim sterować.</li></ul>
-<p>Cora Max przy akwarium odczytuje ten sprzęt przez całą dobę i przekazuje Twoje polecenia, gdy jesteś poza domem. Z AquaWiz Cora łączy się przez własną usługę producenta, więc działa z każdego miejsca bez Cora Max. Więcej w <a href="/pl/help/mobile-multi-device">Więcej niż jedno urządzenie Cora</a>.</p>
+<p>Cora Max przy akwarium odczytuje ten sprzęt przez całą dobę i przekazuje Twoje polecenia, gdy jesteś poza domem. Z AquaWiz Cora łączy się przez własną usługę producenta, więc działa z każdego miejsca bez Cora Max. Wiersze oznaczone <strong>Wymaga Cora Max</strong> są wyszarzone, dopóki akwarium go nie ma. Więcej w <a href="/pl/help/mobile-multi-device">Więcej niż jedno urządzenie Cora</a>.</p>
 <h2 id="neptune-apex">Neptune Apex</h2>
 <p>Cora odczytuje Twój Apex przez sieć lokalną, w tym sondy, gniazda i zamontowane moduły rozszerzeń.</p>
 <ol><li>Przejdź do <strong>Urządzenia → Dodaj urządzenie → Neptune Apex</strong>.</li><li>Dotknij <strong>Skanuj sieć w poszukiwaniu APEX</strong> i wybierz swój Apex albo wpisz jego adres w <strong>Lub wpisz IP ręcznie:</strong>.</li><li>Wypełnij <strong>Login Apex (tylko jeśli został ustawiony w Apex):</strong>. Zostaw hasło puste, jeśli go nie ustawiono.</li><li>Dotknij <strong>Wczytaj parametry z APEX</strong> i zaznacz te, które chcesz, w <strong>Parametry do śledzenia</strong>.</li><li>Ustaw <strong>Częstotliwość odpytywania</strong>. Nie zostawiaj jej wyłączonej: przy wyłączonym odpytywaniu nic nie odczytuje Apex, a jego odczyty stają się nieaktualne.</li><li>Dotknij <strong>Dalej</strong>. Cora najpierw sprawdza login. Jeśli Apex odpowie i go odrzuci, komunikat mówi <strong>Apex odrzucił ten login</strong>: dotknij <strong>Anuluj</strong>, żeby poprawić nazwę użytkownika lub hasło, albo <strong>Zapisz mimo to</strong>, żeby iść dalej. Jeśli Cora nie może połączyć się z Apex (na przykład nie ma Cię w domu), pomija test. Potem zaznacz każde akwarium w <strong>Którym akwariom służy ten Apex?</strong> i dotknij <strong>Zapisz</strong>. Apex może obsługiwać więcej niż jedno akwarium.</li></ol>
@@ -192,6 +205,8 @@
 <ol><li>Najpierw skonfiguruj urządzenie w aplikacji ReefBeat od Red Sea i sprawdź, czy jest w tej samej sieci co telefon.</li><li>Przejdź do <strong>Urządzenia → Dodaj urządzenie → Red Sea</strong>. Cora przeskanuje Twoją sieć.</li><li>Wybierz, do którego akwarium należy każde urządzenie.</li></ol>
 <p>Urządzenie Red Sea obsługuje jedno akwarium. Wybranie innego przenosi je tam.</p>
 <p>Każde urządzenie dostaje własną stronę, a jego odczyty stają się źródłami. ReefDose zgłasza swoje głowice i pojemniki, ReefATO+ swój zbiornik i dolewki, ReefMat liczbę pozostałych dni, a ReefRun stan pomp. Co pozwala robić każda strona, opisuje <a href="/pl/help/mobile-device-control#red-sea">Sterowanie sprzętem</a>.</p>
+<h2 id="meross">Listwy zasilające Meross™</h2>
+<p>Cora może przełączać gniazdka listwy zasilającej Meross przez Twój Cora Max. Najpierw skonfiguruj listwę w aplikacji Meross, potem przejdź do <strong>Urządzenia → Dodaj urządzenie → Inne marki → Meross</strong> i zaloguj się na konto Meross. Zobacz <a href="/pl/help/mobile-meross">Listwy zasilające Meross</a>. Cora nie jest powiązana z Meross.</p>
 <h2 id="jecod">Jecod / Jebao</h2>
 <p>Cora łączy się z pompami Jecod i może je odczytywać i nimi sterować. Dodaj pompę z <strong>Urządzenia → Dodaj urządzenie → Jecod</strong>. Pompa Jecod łączy się z Corą na jeden z dwóch sposobów i od tego zależy, co możesz z nią robić.</p>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Powiększ: Ekran dodawania pompy w Cora Mobile, bez znalezionych jeszcze pomp"><img src="/help/img/mobile-connections.webp" alt="Ekran dodawania pompy w Cora Mobile, bez znalezionych jeszcze pomp" width="620" height="921" loading="lazy" decoding="async"></button><figcaption>Jeszcze nic nie znaleziono: skanowanie wyjaśnia, czego potrzebuje i dlaczego pompa może nie odpowiedzieć na jedno wyszukiwanie.</figcaption></figure>
@@ -214,13 +229,17 @@
 <p>Bez Cora Max odczyty przychodzą co 12 godzin, taki jest limit AquaWiz, więc odczyt może mieć nawet pół doby. <strong>Chcesz odczyty co godzinę? Dodaj Cora Max przy akwarium.</strong> <a href="https://coraiq.tech/pl/#max">Zobacz Cora Max</a> i <a href="/pl/help/max-setup">skonfiguruj go</a>. Wymaga kontrolera w zasięgu Wi-Fi Cora Max oraz oprogramowania kontrolera z dostępem lokalnym. Szczegóły są w <a href="/pl/help/max-device-control#aquawiz-hourly">Odczyt co godzinę z Cora Max</a>.</p>
 <p>Karta urządzenia pokazuje, skąd pochodzi każdy odczyt: <strong>Co godzinę z Twojego Cora Max</strong> albo <strong>Z chmury AquaWiz, co 12 godzin</strong>.</p>
 <p>Cora zachowuje pełną godzinową historię Twojego kontrolera. Po połączeniu uzupełnia ją wstecz nawet do 30 dni, więc wykresy nie zaczynają się puste.</p>
+<h2 id="inkbird-room-air-monitor">Monitor powietrza w pomieszczeniu Inkbird</h2>
+<p>Cora odczytuje monitor powietrza w pomieszczeniu Inkbird IAM-T1 albo IAM-T2. Odczytuje go przez Bluetooth Cora Max przy akwarium, a Cora nigdy niczego nie zapisuje w monitorze. Wiersz pokazuje <strong>Wymaga Cora Max</strong>, dopóki akwarium go nie ma.</p>
+<ol><li>Przejdź do <strong>Urządzenia → Dodaj urządzenie → Inkbird</strong>. Cora szuka monitorów w pobliżu. Bluetooth musi być włączony, z uprawnieniem dla Cory.</li><li>Wybierz swój i dotknij <strong>Połącz z akwarium</strong>. Jeśli żaden się nie pojawi, podejdź bliżej i dotknij <strong>Szukaj ponownie</strong>.</li></ol>
+<p>Strona monitora pokazuje jego ostatni odczyt. <strong>Interwał pomiaru</strong> ustala, jak często odczytuje go Cora Max. Dopóki Cora Max go nie odczyta, strona pokazuje <strong>Oczekiwanie na Cora Max</strong>. Jeśli ucichnie, pokazuje <strong>Brak danych</strong>, a Cora Cię ostrzega. Odczyty z pomieszczenia trafiają też do <a href="/pl/help/mobile-reef-buddy">Reef Buddy</a>. Żeby zakończyć, dotknij <strong>Usuń urządzenie</strong> w jego menu z trzema kropkami. Cora Max przestaje go odczytywać, a historia zostaje.</p>
 <h2 id="logging-by-hand">Ręczne zapisywanie</h2>
 <p>Niektóre parametry pochodzą z testu kropelkowego, a nie ze sprzętu. Żeby wpisać wynik, dotknij <strong>Zapisz test</strong> pod nazwą akwarium na panelu.</p>
 <p>Odczyty zapisane ręcznie liczą się tak samo jak inne. Pokazują się na widżetach z własnym źródłem i wiekiem i trafiają do Reef Buddy. Cora porównuje też z nimi Twoje sondy, gdy mówi, że dwa źródła się nie zgadzają.</p>
 <h2 id="if-a-connection-stops-working">Gdy połączenie przestaje działać</h2>
 <p>Wiersz urządzenia mówi, jaki to rodzaj problemu. Znajdź go w tabeli w <a href="/pl/help/mobile-devices#health">Dodawaniu, edytowaniu i usuwaniu urządzeń</a>. We wszystkim, czego tam nie ma, zobacz <a href="/pl/help/troubleshooting">Rozwiązywanie problemów</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-devices"><span>Poprzedni</span><b>Dodawanie, edytowanie i usuwanie urządzeń</b></a><a class="pn-n" href="/pl/help/mobile-device-control"><span>Następny</span><b>Sterowanie sprzętem</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.428 i Cora Mobile 1.4.77. Ostatnio sprawdzono 2026-12-22.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-22.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -611,7 +630,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=200a97c0d8').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

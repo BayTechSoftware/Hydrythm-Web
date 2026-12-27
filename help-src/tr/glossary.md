@@ -16,6 +16,9 @@ Takip ettiğiniz bir su sistemi. Bir frag sistemi ya da karantina akvaryumu ayr�
 
 Bir alkalinite test cihazı olan AquaWiz KH Controller. Cora onu AquaWiz'in kendi bulutu üzerinden okur. [Markaya göre ekipman](/help/equipment-by-brand) sayfasına bakın.
 
+## ATI
+
+Straton X resif ışığının üreticisi. Işığın yakınındaki bir Cora Max onu Bluetooth ile okur ve kontrol eder. Zamanlamasını görebilir, Kısık, Fotoğraf ya da Balık modunu başlatabilir, renkleri ayarlayabilir ve zamanlamaları telefondan veya Cora Max'ten değiştirebilir, ayrıca otomatikleştirebilirsiniz. Bkz. [ATI Straton X ışıkları](/help/mobile-straton).
 
 ## Bekleme süresi {#cooldown}
 
@@ -47,6 +50,9 @@ Telefonunuzu, Cora Max'inizi ve ekipmanınızı uyum içinde tutan ve geçmişin
 
 Resif odası için duvar ekranı. Akvaryumlarınızı canlı gösterir, ekipmanınızı gece gündüz okur ve onunla konuşabilirsiniz. [Cora Max'i kurma](/help/max-setup) sayfasına bakın.
 
+## Cora Max Gerektirir {#requires-cora-max}
+
+**Cihaz ekle** içinde bir markadaki etiket. O ekipmanı bir Cora Max okur, bu yüzden akvaryumda önce bir Cora Max olması gerekir. [Markaya göre ekipman](/help/equipment-by-brand) sayfasına bakın.
 
 ## Cora Mobile
 
@@ -85,6 +91,9 @@ Bir Cora Max uyarısındaki düğme. Uyarıyı kapatmadan o Cora Max'te kuralın
 Bir parametre için memnun olduğunuz aralık. Bir aralık, bir üst sınır ya da bir alt sınır olabilir. Onu siz belirlersiniz, varsayılanlar yalnızca bir başlangıç noktasıdır. [Uyarılar ve eşikler](/help/mobile-alerts) sayfasına bakın.
 
 
+## GNC
+
+BluRay X resif ışıklarının üreticisi. Işığın yanındaki bir Cora Max onu Bluetooth üzerinden okur ve GNC hesabınız programını ekler. Fırtınayı telefondan, Cora Max'ten, bir otomasyonla ya da sesle başlatabilirsiniz. Bkz. [GNC ışıkları](/help/mobile-gnc).
 
 ## Günlük {#journal}
 
@@ -93,6 +102,10 @@ Akvaryuma ne yaptığınızın kaydı. Cora da onu okur, böylece "Alkalinite d�
 ## Hesap dili {#account-language}
 
 Tüm Cora hesabınızın kullandığı tek dil: English, Deutsch, Français, Türkçe, Italiano, Español ya da Polski. Kişi ya da cihaz başına ayarlanmaz. Onu telefonunuzda ya da herhangi bir Cora Max'te **Ayarlar → Dil** içinde değiştirin, her cihaz kısa süre içinde bu dile geçer. Zaten yazılmış olan her şey kendi dilinde kalır. [Cora Mobile ayarları](/help/mobile-settings) sayfasına bakın.
+
+## Hydor
+
+Koralia Wi-Fi dalga pompalarının üreticisi. Cora onları aynı Wi-Fi'deki bir Cora Max üzerinden kontrol eder. Bkz. [Hydor Koralia Wi-Fi pompaları](/help/mobile-hydor).
 
 
 ## ICP
@@ -179,6 +192,9 @@ Bütün bir sisteme dönemsel olarak daha derin bir bakış. Her parametreyi, ka
 
 "Su değişimi" ya da "Gece" gibi adı olan bir eylem grubu. Onu istediğinizde, bir zamanlamaya göre ya da başka bir [otomasyonun](#automation) içinden çalıştırabilirsiniz. Sahneler Cora Mobile ve Cora Max tarafından paylaşılır. [Otomasyonlar ve sahneler](/help/mobile-automation) sayfasına bakın.
 
+## Skimmer Gözcüsü {#skimmer-watch}
+
+Skimmer toplama kabını izleyen ve taşmadan önce sizi uyaran bir kamera özelliği. Cora Max kabı 15 dakikada bir kontrol eder. Skimmer durduğunda ya da çıktısı değiştiğinde de sizi uyarır. [Kameralar ve Skimmer Gözcüsü](/help/mobile-cameras) sayfasına bakın.
 
 ## Tatil modu {#vacation-mode}
 
@@ -202,7 +218,7 @@ Cora'nın size bir şeyin ilgi gerektirdiğini söylemesi. Genellikle belirledi�
 
 ## Widget
 
-Bir panoda tek bir şeyi gösteren kutucuk, örneğin bir değer, bir gösterge, bir grafik ya da bir priz. [Widget rehberi](/help/mobile-widgets) sayfasına bakın.
+Bir panoda tek bir şeyi gösteren kutucuk, örneğin bir değer, bir gösterge, bir grafik, bir kamera ya da bir priz. [Widget rehberi](/help/mobile-widgets) sayfasına bakın.
 
 ## Yanıtlayan cihaz {#answering-device}
 

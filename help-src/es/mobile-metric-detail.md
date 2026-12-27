@@ -75,6 +75,14 @@ Las lecturas de hace más de 90 días no se pueden excluir ni recuperar.
 Excluye solo una lectura que sepas que no es válida. Si una lectura no te gusta pero no le encuentras nada raro, es un dato real. Quitarla hace que todas las comparaciones posteriores sean menos honestas.
 :::
 
+## ¿Adónde va mi alcalinidad? {#alkalinity-use}
+
+Con un plan de pago o la prueba gratuita, la tarjeta **Consumo diario** de la alcalinidad tiene el botón **¿Adónde va mi alcalinidad?**. La página de la alcalinidad en [Química del agua](/help/mobile-library#elements) también lleva allí.
+
+La página muestra cuánto baja o sube tu alcalinidad al día, cuánto repone la dosificación y tus últimos días en un gráfico. En **Adónde va** dice dónde se consume: en los esqueletos, en calentadores y bombas y por las bacterias. Cora mide el total y no puede repartirlo entre los tres.
+
+En Cora Max, ábrela desde la tarjeta **Consumo diario** del historial de alcalinidad.
+
 ## Registrar el cuidado de una sonda {#recording-probe-care}
 
 Toca **Registrar cuidado de sonda** (el icono del sensor en la barra superior) y elige lo que hiciste: calibrar, limpiar, cambiar, mover o comparar. Cora pone la fecha en esa fuente, para que una calibración reciente no se confunda con una desviación. Más adelante, si la sonda no coincide con algo, puedes ver cuándo se revisó por última vez. Más información en [Asignación de parámetros](/help/mobile-probes).

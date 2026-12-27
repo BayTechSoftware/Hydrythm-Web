@@ -14,7 +14,7 @@ Kurze Antworten, mit Links zu den ausführlichen Seiten. Wenn etwas nicht funkti
 
 Für den Anfang musst du nichts kaufen. Cora Mobile allein verwaltet deine Becken, trägt Tests ein, schickt Warnungen und betreibt Cora Assistant.
 
-Ein Cora Max am Becken bringt ein paar Dinge dazu. Ohne Cora Max liest dein Handy ein Neptune Apex-, Red Sea- oder Jecod-Gerät nur, solange Cora Mobile im selben WLAN geöffnet ist. Ein Cora Max fragt sie rund um die Uhr ab, hält deine Messwerte aktuell, während du weg bist, und leitet Befehle weiter, die du von unterwegs schickst. Mehr dazu unter [Ausrüstung nach Marke](/help/equipment-by-brand).
+Ein Cora Max am Becken bringt ein paar Dinge dazu. Ohne Cora Max liest dein Handy ein Neptune Apex-, Red Sea- oder Jecod-Gerät nur, solange Cora Mobile im selben WLAN geöffnet ist. Ein Cora Max fragt sie rund um die Uhr ab, hält deine Messwerte aktuell, während du weg bist, und leitet Befehle weiter, die du von unterwegs schickst. EcoTech, GNC, ATI, Inkbird, Hydor und Kameras funktionieren überhaupt nur mit einem Cora Max. Mehr dazu unter [Ausrüstung nach Marke](/help/equipment-by-brand).
 
 ### Wie füge ich mein erstes Becken hinzu? {#how-do-i-add-my-first-tank}
 
@@ -104,11 +104,16 @@ Ja. Entfernen blendet ein Becken nur aus. Öffne **Einstellungen → Becken verw
 
 ### Mit welcher Ausrüstung arbeitet Cora? {#what-equipment-does-cora-work-with}
 
-Neptune Apex (mit DŌS und Trident), Red Sea ReefBeat-Ausrüstung, Jecod- und Jebao-Pumpen und der AquaWiz KH Controller. Für alles andere kannst du Messwerte von Hand eintragen. Jede Marke mit Links zu ihren Seiten steht unter [Ausrüstung nach Marke](/help/equipment-by-brand).
+Neptune Apex (mit DŌS und Trident), Red Sea ReefBeat-Ausrüstung, Jecod- und Jebao-Pumpen und der AquaWiz KH Controller. Außerdem EcoTech Radion-Leuchten und Versa-Dosierpumpen, GNC-Leuchten, ATI-Straton-X-Leuchten, Inkbird, Hydor Koralia Wi-Fi Pumpen, Meross-Steckdosenleisten und Kameras. Für alles andere kannst du Messwerte von Hand eintragen. Jede Marke mit Links zu ihren Seiten steht unter [Ausrüstung nach Marke](/help/equipment-by-brand).
 
 
 
-### Gehört Cora zu Neptune, Red Sea, Jecod, Jebao oder AquaWiz? {#is-cora-affiliated}
+### Warum ist eine Marke ausgegraut und zeigt "Erfordert Cora Max"? {#why-requires-cora-max}
+
+Diese Ausrüstung fragt Cora Max ab, nicht dein Handy. Füg dem Becken zuerst ein Cora Max hinzu, dann wird die Marke freigeschaltet. Mehr dazu unter [Ausrüstung nach Marke](/help/equipment-by-brand).
+
+
+### Gehört Cora zu Neptune, Red Sea, EcoTech, GNC, ATI, Inkbird, Hydor, Meross, Jecod, Jebao oder AquaWiz? {#is-cora-affiliated}
 
 Nein. Cora gehört zu keinem der Hersteller, mit denen es sich verbindet, wird von keinem empfohlen und arbeitet mit keinem als Partner zusammen. Cora nutzt ihre Konten, ihre Cloud-Dienste oder ihre lokalen Netzwerkprotokolle. Manche davon werden vom Hersteller nicht offiziell unterstützt. Ein Update der App oder Firmware eines Herstellers kann diese Verbindung jederzeit und ohne Vorwarnung ändern oder unterbrechen. Mehr dazu unter [Deine Ausrüstung verbinden](/help/mobile-connections).
 
