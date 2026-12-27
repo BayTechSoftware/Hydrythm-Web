@@ -1,0 +1,7 @@
+/* without JavaScript the menu button cannot open the menu, so the links wrap under the logo */
+@media (max-width: 900px) {
+  .kn .nav-toggle { display: none; }
+  .kn .nav-inner { height: auto; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .kn .nav-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+  .kn .nav { position: static; }
+}
