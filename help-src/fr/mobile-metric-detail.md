@@ -2,7 +2,7 @@
 title: Examiner un paramètre
 description: Touchez un widget pour voir tout l’historique d’un paramètre, comparer des sources et des paramètres, exclure une mesure erronée et noter l’entretien d’une sonde.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ La densité (SG) s’affiche toujours avec trois ou quatre décimales : 1,022 ne
 - **Max. 30 j** et **Min. 30 j** sont des lignes pointillées qui montrent les extrêmes des 30 derniers jours.
 - Un point creux est une mesure que vous avez exclue.
 - Avec **Comparer** activé, le deuxième paramètre utilise l’axe de droite.
+- Sur le **pH** en **24h**, les heures d'éclairage sont grisées, avec la mention **Lumière allumée**. Cora les prend dans le profil du bac, sinon dans le programme de vos lampes.
 
 ## Choisir une période {#choosing-a-range}
 

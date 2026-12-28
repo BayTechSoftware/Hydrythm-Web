@@ -133,6 +133,17 @@ Na karcie **Wiedza** dotknij **Sprzęt** w części **Odkrywaj**. Karty, na przy
 
 Karty są po angielsku. Ramka **Woda i prąd** jest w języku aplikacji.
 
+### Skąd wiem, że mój działa? {#is-it-working}
+
+Niektóre karty sprzętu odpowiadają na to na podstawie tego, co Twoje akwarium zapisało w ostatnich 7 dniach. Ta część pojawia się, gdy zapisów jest dość.
+
+- Dolewka, filtr rolkowy i grzałka: woda dolana przez Red Sea ReefATO+, włóknina zużyta przez ReefMat, moc grzałki.
+- Pompa obiegowa, falownik i chłodziarka: kiedy gniazdko, które Cora dla niego rejestruje, było włączone lub wyłączone. Przy chłodziarce obok temperatury wody.
+- Odpieniacz: o ile podniósł się kubek każdego dnia, z [Monitora odpieniacza](/help/mobile-cameras#skimmer-watch), oraz jego gniazdko.
+- Dozowniki (Red Sea ReefDose, Neptune DŌS): mL zapisane przez każdą głowicę na dzień, obok jej planu.
+
+Cora widzi gniazdko lub mL, a nie to, czy pompa się kręci albo chłodziarka chłodzi. Zajrzyj też samodzielnie. Pompa bez rejestrowanego gniazdka nie pokazuje nic.
+
 ## Woda i prąd {#water-and-power}
 
 Jedna strona dla wszystkich urządzeń. Otwórz ją z listy **Sprzęt**, z ramki na karcie albo przez wyszukiwanie. Działa offline.
@@ -160,6 +171,8 @@ Co znaczą ULNS, frag i dKH? Otwórz **Słownik rafowy od A do Z** z części **
 ## Chemia wody {#elements}
 
 Na karcie **Wiedza**, w sekcji **Odkrywaj**, **Chemia wody** ma stronę dla każdej wartości wody i każdego pierwiastka śladowego. Mówi ona, do czego służy, dlaczego się zmienia i co pomaga, oraz pokazuje Twoje ostatnie wartości obok Twojego zakresu alertów albo zakresu Cora, jeśli własnego nie masz. Objaśnienia są po angielsku.
+
+Strona pH podaje też godziny, w których świeci światło, jeśli Cora zna je z profilu akwarium albo z harmonogramu lamp.
 
 ## Porównywanie {#compare}
 

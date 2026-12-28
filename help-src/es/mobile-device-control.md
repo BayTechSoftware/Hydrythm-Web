@@ -113,7 +113,7 @@ Cada unidad Red Sea tiene una página adaptada a lo que hace:
 |---|---|---|
 | [ReefDose](#reefdose) | Cada cabezal, su recipiente y lo que ha dosificado | Dosificar, cambiar la dosis diaria |
 | [ReefRun](#reefrun) | La velocidad y el estado de las bombas de retorno y del skimmer | Cambiar la velocidad, encender o apagar una bomba |
-| [ReefMat](#reefmat) | El rollo restante, en días y metros | Avanzar el fieltro |
+| [ReefMat](#reefmat) | El rollo restante, en días y metros | Avanzar el fieltro, fijar los **Ajustes de ReefMat**, registrar un rollo nuevo |
 | [ReefATO+](#reefato) | El nivel del depósito y la actividad de reposición | Fijar una alerta del depósito |
 
 
@@ -140,6 +140,12 @@ ReefRun controla bombas de retorno y de skimmer. No es una bomba de circulación
 
 La página de ReefMat muestra cuánto rollo queda, en días y metros. Toca **Avanzar ahora** para mover el fieltro a mano. Cora pregunta antes **¿Avanzar el tapete ahora?** También puedes fijar una alerta de reposición para el rollo.
 
+Abre **Ajustes** en el menú de tres puntos y toca **Ajustes de ReefMat**:
+
+- **Avance programado** activa un avance a una hora fija, aparte del sensor de avance automático que ya está en la página. Actívalo y fija cada cuánto, y cuánto mueve el fieltro cada avance.
+- **Modelo de ReefMat** y **Posición del motor** (**Izquierda** o **Derecha**) le dicen a Cora qué unidad y qué orientación tienes.
+
+Después de poner un rollo nuevo, díselo a Cora con **Nuevo rollo**: su grosor y, si lo sabes, su diámetro exterior. **Avanzar ahora** solo mueve el fieltro que ya tienes puesto.
 
 ## ReefATO+ {#reefato}
 

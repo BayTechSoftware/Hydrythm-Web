@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -221,7 +221,7 @@
 <p>This card is at the top of the timeline. It covers the last 32 days: a curve of a water value, such as alkalinity or calcium, and what was recorded in those days, such as journal entries, equipment commands, animals, dosing and maintenance. Close in time doesn't prove the cause.</p>
 <p>On Cora Max, open the <strong>Journal</strong> and tap <strong>What happened in [your tank]</strong> at the top.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-livestock"><span>Previous</span><b>Livestock</b></a><a class="pn-n" href="/help/mobile-stocking"><span>Next</span><b>Before you buy an animal</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

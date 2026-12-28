@@ -2,7 +2,7 @@
 title: Approfondire un parametro
 description: Tocca un widget per vedere lo storico completo di un parametro, confrontare fonti e parametri, escludere una lettura sbagliata e registrare la cura delle sonde.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ Il peso specifico (SG) mostra sempre tre o quattro decimali, quindi 1,022 non di
 - **massimo 30g** e **minimo 30g** sono linee tratteggiate con gli estremi degli ultimi 30 giorni.
 - Un pallino vuoto è una lettura che hai escluso.
 - Con **Confronta** attivo, il secondo parametro usa l'asse di destra.
+- Su **pH** a **24h** le ore in cui le luci sono accese sono ombreggiate come **Luci accese**. Cora le prende dal profilo della vasca, altrimenti dal programma delle lampade.
 
 ## Scegliere il periodo {#choosing-a-range}
 

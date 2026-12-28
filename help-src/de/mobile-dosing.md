@@ -2,7 +2,7 @@
 title: Dosierprodukte und Dosierrechner
 description: Die Stärke deiner Alkalinitäts-, Calcium- und Magnesiumprodukte prüfen, eigene hinzufügen und mit dem Dosierrechner ausrechnen, wie viel du zugeben musst.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora warnt vor dem, was sie weiß. Keine Warnung heißt nicht, dass zwei Produkt
 :::
 
 Die Prüfung schlägt nie eine Dosis vor, prüft keine Mengen oder Zeiten und ändert deinen Zeitplan nicht.
+
+Die Prüfung nennt auch deine gefährdeten Tiere, nach **In deinem Becken gefährdet:**.
 

@@ -44,6 +44,8 @@ El recuadro **Con lo que dosificas en …** compara el producto con los producto
 
 Cora no muestra ninguna cantidad en estas páginas. **Abrir la etiqueta del fabricante**, debajo de los pasos, abre la etiqueta donde la encuentras. Los textos de los productos están en inglés.
 
+La página también nombra los animales de tu acuario que un producto pone en riesgo, tras **En riesgo en tu acuario:**.
+
 ## Abrir un producto desde otras páginas {#links}
 
 - **Abrir la ficha del producto** aparece bajo un producto en la configuración de dosificación de tu acuario, bajo **Cuenta como** de un cabezal.

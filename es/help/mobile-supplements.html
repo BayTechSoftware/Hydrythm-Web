@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements" class="cur" aria-current="page">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -200,6 +200,7 @@
 <p>Toca <strong>Qué certeza hay y de dónde viene</strong> para ver si lo respaldan estudios, expertos, otros acuaristas o solo el fabricante.</p>
 <p>El recuadro <strong>Con lo que dosificas en …</strong> compara el producto con los productos de dosificación configurados y con los productos que has asignado a los cabezales de tus dosificadores: de qué mantenerlo separado, qué leer antes y cuál de tus productos ya cumple la misma función. Los horarios de tus dosificadores no se comparan. Si Cora no encuentra nada, eso no demuestra que el producto sea seguro con ellos.</p>
 <p>Cora no muestra ninguna cantidad en estas páginas. <strong>Abrir la etiqueta del fabricante</strong>, debajo de los pasos, abre la etiqueta donde la encuentras. Los textos de los productos están en inglés.</p>
+<p>La página también nombra los animales de tu acuario que un producto pone en riesgo, tras <strong>En riesgo en tu acuario:</strong>.</p>
 <h2 id="links">Abrir un producto desde otras páginas</h2>
 <ul><li><strong>Abrir la ficha del producto</strong> aparece bajo un producto en la configuración de dosificación de tu acuario, bajo <strong>Cuenta como</strong> de un cabezal.</li><li>Un valor bajo en un informe de laboratorio (ICP), o una lectura baja de calcio, alcalinidad, magnesio, nitrato o fosfato, ofrece <strong>Productos que aumentan:</strong> seguido del parámetro. Con los valores altos no aparece.</li><li>La página de un pez, un coral o un invertebrado nombra los tipos de medicamentos, baños y productos contra plagas que pueden ser un peligro para él. Toca <strong>Ver estos productos</strong> para ver la lista.</li><li>Cora Assistant también puede buscar productos. Pregunta, por ejemplo, «¿Qué puedo usar contra la Bryopsis?» Nunca da una cantidad.</li><li>En Cora Max, un cabezal dosificador cuyo producto tiene ficha muestra <strong>En la biblioteca de suplementos</strong>. Abre la página del producto.</li></ul>
 <h2 id="check-pair">Comprobarlo con otro producto</h2>
@@ -209,8 +210,8 @@
 <h2 id="mine">Tus propios productos y concentraciones</h2>
 <p>Toca <strong>Mis productos y concentraciones</strong> para añadir un producto o cambiar la concentración que usa la calculadora de dosis. Consulta <a href="/es/help/mobile-dosing">Productos de dosificación y la calculadora de dosis</a>.</p>
 <p>¿Falta algo o hay un error? Toca <strong>¿Falta un producto? Sugiérelo</strong> en una lista, o <strong>Informar de un problema</strong> en la página de un producto.</p>
-      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-library"><span>Anterior</span><b>La biblioteca de peces, corales e invertebrados</b></a><a class="pn-n" href="/es/help/mobile-pests"><span>Siguiente</span><b>Plagas, algas y huéspedes desconocidos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-27.</p>
+      <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-library"><span>Anterior</span><b>La biblioteca de peces, corales e invertebrados</b></a><a class="pn-n" href="/es/help/mobile-pests"><span>Siguiente</span><b>Plagas, algas y polizones</b></a></nav>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-27.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -601,7 +602,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

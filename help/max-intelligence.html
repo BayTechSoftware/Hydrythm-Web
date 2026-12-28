@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -209,6 +209,7 @@
 <p>This screen shows your uploaded results with the score and summary for each, plus trends across all your reports.</p>
 <p>The score out of 100 comes from comparing your results with their ranges. If any parameter is out of range, the score can't go above 70. If one is far out of range, it can't go above 40. The colour shows the band. Green (healthy) is above 70, amber (needs attention) is 40 to 70, and red (critical) is below 40.</p>
 <p>You upload results from your phone. More about this in <a href="/help/mobile-icp-health">ICP and health reports</a>.</p>
+<p><strong>ICP Trends</strong>, on the <strong>ICP Reports</strong> screen and under <strong>Cora Knowledge → Tools</strong>, shows one element across your reports with its range, and what moved most. It needs two reports of your aquarium water.</p>
 <h2 id="health-reports">Health reports</h2>
 <p>You can run and read a health report at the wall. Open <strong>Health Reports</strong> and tap <strong>Generate</strong>. It's the same assessment your phone makes from your parameters, ICP results and journal, and its score works the same way as an ICP score.</p>
 <ul><li>Health reports need AI data sharing. If it's off, Cora Max shows <strong>Data sharing needed</strong>. Turn it on in Cora Mobile under <strong>Settings → Cora Assistant</strong>.</li><li>Each plan has a number of health reports a month. When they're used up, you see <strong>Monthly limit reached</strong> until next month. More in <a href="/help/mobile-plans">Plans</a>.</li></ul>
@@ -217,12 +218,13 @@
 <ul><li>The parameter name in the header is a dropdown, so you can switch parameters and keep the timeframe.</li><li><strong>Timeframe</strong> sets the period.</li><li><strong>Source</strong> shows <strong>All sources</strong> or one source this parameter comes from, such as <strong>Apex</strong>, <strong>Manual</strong>, <strong>ICP</strong> or <strong>ReefBeat</strong>. Only sources this parameter has are listed.</li><li><strong>Compare</strong> draws a second parameter on the same chart.</li></ul>
 <p>Each source has its own colour. Device readings such as ReefBeat and AquaWiz™ are squares, and readings someone took by hand (Manual and ICP) are larger dots. <strong>All sources</strong> shows every source side by side and never averages one source's readings with another's. Dashed lines mark logged doses. Under the chart you'll see <strong>Latest</strong>, <strong>Avg</strong>, <strong>Min</strong>, <strong>Max</strong> and the <strong>30d low</strong> and <strong>30d high</strong>.</p>
 <p>For alkalinity, calcium and magnesium, the <strong>Dose calculator</strong> button at the top works out a correction dose. More in <a href="/help/mobile-metric-detail">Looking into a parameter</a>.</p>
+<p>On the 24h pH chart, the hours your lights are on are shaded, marked <strong>Lights on</strong>, when Cora knows them.</p>
 <h2 id="guided-journeys">Guided journeys</h2>
 <p>An active journey shows as a slim banner at the top of the tank's dashboard. Tap it to see the steps and how far along you are.</p>
 <p>On a new tank that's cycling, you can take readings here. <strong>Log a test</strong> on the cycling screen records ammonia, nitrite and nitrate without reaching for your phone. The screen gives the same answer as your phone on whether the tank is ready for its first animals. You answer the dry rock or live rock question, and mark the tank as cycled, on your phone.</p>
 <p>An <strong>issue</strong> journey is view only at the wall. Starting one, completing a step, recording an outcome, and resolving or dismissing it all happen on your phone. More about this in <a href="/help/mobile-journeys">Guided journeys</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/max-activity"><span>Previous</span><b>Activity Log on Cora Max</b></a><a class="pn-n" href="/help/max-voice"><span>Next</span><b>Talking to Cora</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-27.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -613,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

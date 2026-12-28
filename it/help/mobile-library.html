@@ -127,7 +127,7 @@
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
 <li><a href="/it/help/mobile-library" class="cur" aria-current="page">La libreria di pesci, coralli e invertebrati</a></li>
 <li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
-<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e clandestini</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -243,6 +243,10 @@
 <h2 id="how-to">Attrezzatura</h2>
 <p>Tocca <strong>Attrezzatura</strong> sotto <strong>Esplora</strong> nella scheda <strong>Conoscenza</strong>. Le schede, come riscaldatore o schiumatoio, spiegano installazione, cura e <strong>Come si guasta, e cosa fare</strong>. Dove c'è di mezzo la corrente, la scheda ha il riquadro <strong>Acqua e corrente</strong>.</p>
 <p>Le schede sono in inglese. Il riquadro <strong>Acqua e corrente</strong> è nella lingua dell'app.</p>
+<h3 id="is-it-working">Come capisco che il mio funziona?</h3>
+<p>Alcune schede dell'attrezzatura rispondono in base a ciò che la tua vasca ha registrato negli ultimi 7 giorni. La parte compare quando c'è abbastanza da leggere.</p>
+<ul><li>Rabbocco, filtro a rullo e riscaldatore: l'acqua aggiunta dal Red Sea™ ReefATO+, il tessuto usato dal ReefMat, la potenza del riscaldatore.</li><li>Pompa di risalita, pompa di movimento e refrigeratore: quando la presa che Cora registra per quell'apparecchio era accesa o spenta. Per il refrigeratore, accanto alla temperatura dell'acqua.</li><li>Schiumatoio: di quanto è salito il bicchiere ogni giorno, con il <a href="/it/help/mobile-cameras#skimmer-watch">Controllo schiumatoio</a>, e la sua presa.</li><li>Pompe dosometriche (Red Sea ReefDose, Neptune™ DŌS): i mL registrati al giorno da ogni testina, accanto al suo piano.</li></ul>
+<p>Cora vede la presa o i mL, non se la pompa gira o il refrigeratore raffredda. Controlla anche tu. Una pompa senza presa registrata non mostra nulla.</p>
 <h2 id="water-and-power">Acqua e corrente</h2>
 <p>Una pagina per tutti gli apparecchi. Aprila dall'elenco <strong>Attrezzatura</strong>, dal riquadro di una scheda o con la ricerca. Funziona anche offline.</p>
 <p>Comincia da cosa fare per una persona che ha preso la scossa. Poi vengono <strong>Senti un formicolio</strong>, <strong>Danno formicolio anche rubinetti o altro metallo</strong>, <strong>Solo la vasca dà formicolio, o un apparecchio è danneggiato o bagnato dentro</strong> e <strong>Fumo o fuoco</strong>. Più sotto ci sono le abitudini in <strong>Prima di metterci le mani</strong> e ciò che è in <strong>Da sistemare una volta</strong>.</p>
@@ -256,6 +260,7 @@
 <p>La <a href="/it/help/mobile-pests">libreria Parassiti e alghe</a> ha anche alghe che si coltivano di proposito. Lì tocca <strong>Filtri</strong> e scegli <strong>Coltivata di proposito</strong>. Una scheda ha <strong>Come coltivarla</strong> e, dove Cora conosce un divieto, <strong>Dove è vietata</strong>, con il giorno in cui sono stati letti i testi ufficiali. Non è una consulenza legale. Anche un luogo non elencato può avere un divieto, quindi chiedi all'autorità locale.</p>
 <h2 id="elements">Chimica dell’acqua</h2>
 <p>Nella scheda <strong>Conoscenza</strong>, sotto <strong>Esplora</strong>, <strong>Chimica dell’acqua</strong> ha una pagina per ogni valore dell'acqua e ogni oligoelemento. Dice a cosa serve, perché cambia e cosa aiuta, e mostra i tuoi ultimi valori accanto al tuo intervallo di avviso, o a quello di Cora se non ne hai uno. Le spiegazioni sono in inglese.</p>
+<p>La pagina del pH indica anche le ore in cui le luci sono accese, se Cora le conosce dal profilo della vasca o dal programma delle lampade.</p>
 <h2 id="compare">Confrontare</h2>
 <p>Tocca <strong>Confronta</strong> in un elenco o in una scheda, poi scegline due o tre dello stesso tipo. I dati principali compaiono affiancati. Il confronto tra pesci controlla anche ognuno rispetto alla tua vasca.</p>
 <p>Tocca <strong>Come distinguerli</strong> per vedere cosa dice ogni scheda su segni, aspetto da giovane e da adulto e quale foto aiuterebbe. A volte una foto non basta, e Cora lo dice. Tocca <strong>Mostra tutti i dati</strong> per tornare indietro.</p>
@@ -275,7 +280,7 @@
 <p>Le schede nuove arrivano senza riavviare l'app. Cora le cerca quando torni nell'app o apri la scheda <strong>Conoscenza</strong>. Una scheda che hai aperta non cambia mentre la leggi.</p>
 <p> Per controllare un animale rispetto alla tua vasca prima di comprarlo, vedi <a href="/it/help/mobile-stocking">Prima di comprare un animale</a>.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-journeys"><span>Precedente</span><b>Percorsi guidati</b></a><a class="pn-n" href="/it/help/mobile-supplements"><span>Successivo</span><b>La Biblioteca degli integratori</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-12-27.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.444 e Cora Mobile 1.4.88. Ultimo controllo il 2026-12-27.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -666,7 +671,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=ff00d60ec1').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -1,5 +1,5 @@
 ---
-title: Nuisibles, algues et hôtes inconnus
+title: Nuisibles, algues et passagers clandestins
 description: Consultez nuisibles, algues et hôtes inoffensifs dans Cora Mobile, et cherchez ce que pourrait être une chose vue dans votre aquarium.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-**Nuisibles et algues** couvre ce qui apparaît dans un aquarium récifal sans avoir été acheté : nuisibles, algues et hôtes qui ne font pas de mal.
+**Nuisibles, algues et passagers clandestins** couvre ce qui apparaît dans un aquarium récifal sans avoir été acheté : nuisibles, algues et hôtes qui ne font pas de mal.
 
 Vous la trouvez sous **Explorer** dans l’onglet **Savoir**. Le champ de recherche en haut de cet onglet trouve aussi ces fiches.
 
@@ -30,7 +30,7 @@ La fiche commence par l’étiquette, puis les consignes de sécurité. Plus bas
 - **Quoi photographier** indique ce qu’une photo utile doit montrer.
 - **Premier geste sûr** est ce qu’il faut faire d’abord, et **À ne pas faire** ce qu’il faut éviter.
 
-Certaines fiches mènent à une page de [Résoudre un problème](/help/mobile-stocking#solve-a-problem). Les fiches des poissons, coraux et invertébrés peuvent y renvoyer sous **Nuisibles et algues à connaître**.
+Certaines fiches mènent à une page de [Résoudre un problème](/help/mobile-stocking#solve-a-problem). Les fiches des poissons, coraux et invertébrés peuvent y renvoyer sous **Nuisibles, algues et passagers clandestins à connaître**.
 
 ## Identifier un nuisible {#finder}
 

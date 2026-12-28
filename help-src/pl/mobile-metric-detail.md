@@ -2,7 +2,7 @@
 title: Szczegóły parametru
 description: Dotknij widżetu, żeby zobaczyć pełną historię parametru, porównać źródła i parametry, wykluczyć błędny odczyt i zapisać konserwację sondy.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ Ciężar właściwy (SG) zawsze pokazuje trzy lub cztery miejsca po przecinku, w
 - **Maks. 30 dni** i **Min. 30 dni** to linie przerywane z wartościami skrajnymi z ostatnich 30 dni.
 - Pusta kropka to odczyt, który wykluczono.
 - Gdy **Porównaj** jest włączone, drugi parametr używa prawej osi.
+- Przy **pH** i **24h** godziny, w których świeci światło, są zacienione jako **Światło włączone**. Cora bierze je z profilu akwarium, a jeśli ich tam nie ma, z harmonogramu lamp.
 
 ## Jaki okres wybrać {#choosing-a-range}
 

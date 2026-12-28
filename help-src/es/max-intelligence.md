@@ -2,7 +2,7 @@
 title: Reef Buddy e informes
 description: El resumen matutino de Reef Buddy en Cora Max, tu opinión sobre los análisis, el cuidado de las sondas, los resultados de ICP, los informes de salud y el historial.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 15
 group: Intelligence
 twin: mobile-reef-buddy
@@ -55,6 +55,8 @@ La puntuación sobre 100 sale de comparar tus resultados con sus rangos. Si alg�
 
 Los resultados se suben desde tu teléfono. Más información en [ICP e informes de salud](/help/mobile-icp-health).
 
+**Tendencias ICP**, en la pantalla **Informes ICP** y en **Cora Knowledge → Herramientas**, muestra un elemento a lo largo de tus informes con su rango y lo que más ha cambiado. Hacen falta dos informes del agua de tu acuario.
+
 ## Informes de salud
 
 Puedes generar y leer un informe de salud en la pantalla de pared. Abre **Informes de salud** y toca **Generar**. Es la misma evaluación que hace tu teléfono a partir de tus parámetros, tus resultados de ICP y tu diario, y su puntuación funciona igual que la de un ICP.
@@ -74,6 +76,8 @@ Abre el **menú del acuario** y toca **Historial de parámetros**, y después el
 Cada fuente tiene su propio color. Las lecturas de dispositivos como ReefBeat y AquaWiz son cuadrados, y las lecturas que alguien tomó a mano (Manual e ICP) son puntos más grandes. **Todas las fuentes** muestra todas las fuentes una al lado de la otra y nunca promedia las lecturas de una fuente con las de otra. Las líneas discontinuas marcan dosis registradas. Debajo del gráfico verás **Más reciente**, **Prom**, **Mín**, **Máx** y **Mín. 30 d** y **Máx. 30 d**.
 
 Para la alcalinidad, el calcio y el magnesio, el botón **Calculadora de dosis** de arriba calcula una dosis de corrección. Más información en [Ver un parámetro a fondo](/help/mobile-metric-detail).
+
+En el gráfico de pH de 24 h, las horas en que tus luces están encendidas aparecen sombreadas como **Luces encendidas**, cuando Cora las conoce.
 
 ## Itinerarios guiados
 

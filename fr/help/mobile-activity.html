@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -221,7 +221,7 @@
 <p>Cette carte est en haut de la chronologie. Elle couvre les 32 derniers jours : la courbe d’une valeur de l’eau, comme l’alcalinité ou le calcium, et ce qui a été enregistré pendant ces jours, comme les entrées du journal, les commandes d’appareils, les animaux, le dosage et l’entretien. La proximité dans le temps ne prouve pas la cause.</p>
 <p>Sur Cora Max, ouvrez le <strong>Journal</strong> et touchez <strong>Ce qui s'est passé dans [votre bac]</strong> en haut.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-livestock"><span>Précédent</span><b>Population</b></a><a class="pn-n" href="/fr/help/mobile-stocking"><span>Suivant</span><b>Avant d’acheter un animal</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-22.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-12-22.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -612,7 +612,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

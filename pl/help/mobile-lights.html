@@ -127,7 +127,7 @@
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
 <li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
 <li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
-<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i pasażerowie na gapę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -224,7 +224,7 @@
 <ol><li>Zmierz PAR w wodzie w kilku punktach. Kółka na planie pokazują najlepsze miejsca.</li><li>W części <strong>Gdzie mierzysz</strong> dotknij na planie miejsca, w którym był czujnik.</li><li><strong>Zmierzono o</strong> to godzina pomiaru. Zostaw <strong>Teraz</strong> albo ustaw ją przyciskami − i +. Cora korzysta z barw, jakie lampy miały o tej godzinie.</li><li>Ustaw <strong>Głębokość czujnika</strong> i w części <strong>Twój miernik pokazuje</strong> liczbę (przyciskami − i + albo dotknij, aby ją wpisać). Obok Cora pokazuje <strong>Szacunek Cory tutaj</strong>.</li><li>Dotknij <strong>Dodaj pomiar</strong>. Każdy pomiar zapisuje się przy dodaniu. W części <strong>Pomiary</strong> kolumny <strong>Miernik</strong>, <strong>Przed</strong>, <strong>Po</strong>, <strong>Z innych</strong> i <strong>Błąd</strong> porównują go z dopasowaniem. Kosz usuwa pomiar z dopasowania.</li><li>Sprawdź <strong>Wynik</strong>: jak bardzo dopasowanie odbiega i ile daje każda lampa w porównaniu z opublikowaną wartością. Przy 4 lub więcej pomiarach rozłożonych na boki Cora dopasowuje też kształt wiązki. Jeśli widzisz <em>To dopasowanie nie jest jeszcze wiarygodne</em>, sprawdź pomiary.</li><li>Dotknij <strong>Zastosuj</strong>. Cora pisze <em>Kalibracja zapisana.</em> i mapa pokazuje teraz <strong>Skalibrowano</strong> z datą.</li></ol>
 <p><strong>Usuń kalibrację</strong> wraca do własnego szacunku Cory.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-meross"><span>Poprzedni</span><b>Listwy zasilające Meross</b></a><a class="pn-n" href="/pl/help/mobile-alerts"><span>Następny</span><b>Alerty i progi</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-11-29.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.444 i Cora Mobile 1.4.88. Ostatnio sprawdzono 2026-11-29.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=72de8014d3').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

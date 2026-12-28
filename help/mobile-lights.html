@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -224,7 +224,7 @@
 <ol><li>Measure PAR in the water at a few points. The rings on the plan show the best spots.</li><li>Under <strong>Where you measure</strong>, tap the plan where you held the sensor.</li><li><strong>Taken at</strong> is the time of the reading. Leave it at <strong>Now</strong>, or set it with − and +. Cora uses the colours your lights had at that time.</li><li>Set the <strong>Sensor depth</strong> and, under <strong>Your meter shows</strong>, the number (use − and +, or tap it to type). Cora shows <strong>Cora's estimate here</strong> beside it.</li><li>Tap <strong>Add reading</strong>. Each reading is saved as you add it. Under <strong>Readings</strong>, the columns <strong>Meter</strong>, <strong>Before</strong>, <strong>After</strong>, <strong>From others</strong> and <strong>Error</strong> compare it with the fit. The bin removes a reading from the fit.</li><li>Check <strong>Result</strong>: how far off the fit is, and what each light gives compared with its published figure. With 4 or more readings spread to the side, Cora also fits the beam shape. If you see <em>This fit is not reliable yet</em>, check your readings.</li><li>Tap <strong>Apply</strong>. Cora says <em>Calibration saved.</em> and the map now says <strong>Calibrated</strong> with the date.</li></ol>
 <p><strong>Remove calibration</strong> goes back to Cora's own estimate.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-meross"><span>Previous</span><b>Meross power strips</b></a><a class="pn-n" href="/help/mobile-alerts"><span>Next</span><b>Alerts and thresholds</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-11-29.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-11-29.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

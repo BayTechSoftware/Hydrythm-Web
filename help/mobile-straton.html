@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -239,7 +239,7 @@
 <ul><li>Make sure the Reef Pilot app is closed on every phone.</li><li>Make sure the light has power.</li><li>Make sure the Cora Max is within Bluetooth range of the light.</li><li>If the light does not show up when you add it, close Reef Pilot and scan again.</li></ul>
 <p>The same light on the wall screen is covered in <a href="/help/max-device-control#ati-straton-x">Controlling equipment from Cora Max</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-gnc"><span>Previous</span><b>GNC lights</b></a><a class="pn-n" href="/help/mobile-hydor"><span>Next</span><b>Hydor Koralia Wi-Fi pumps</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -630,7 +630,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

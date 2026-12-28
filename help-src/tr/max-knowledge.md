@@ -28,11 +28,43 @@ Bazı canlı kartlarında **Yan yana karşılaştır** düğmesi vardır. Canlı
 
 ## Resifim {#my-reef}
 
-Bu görünümde **Akvaryum uyumu**, **Canlılarım**, **Cora’nın daha fazlasını kontrol etmesine yardım edin**, günlük ve önerilecek bir şey olduğunda **Resifiniz için okumaya değer** vardır. **Önerilen yeni canlılar** ve **Kaydedilenler ve istek listeleri** telefonunuzdadır.
+Bu görünümde **Akvaryum uyumu**, **Canlılarım**, **Cora’nın daha fazlasını kontrol etmesine yardım edin**, günlük ve önerilecek bir şey olduğunda **Resifiniz için okumaya değer** vardır. **Önerilen yeni canlılar**, **Araçlar** altındadır. **Kaydedilenler ve istek listeleri** telefonunuzdadır.
 
 ## Araçlar {#tools}
 
-Burada acil durumlarla birlikte **Bir sorunu çöz**, **A’dan Z’ye resif sözlüğü**, **Almalı mıyım?**, **Stok planı**, **Akvaryum uyumu**, **Yeni akvaryumu döngüye alma**, **Bakım** ve **ICP Raporları** bulunur. Stok planı yalnızca görüntülenir: telefonunuzdan değiştirirsiniz. **Temizlik ekibi** ve **Dozaj ürünü kontrolü** telefonunuzdadır.
+Burada acil durumlarla birlikte **Bir sorunu çöz**, **A’dan Z’ye resif sözlüğü**, **Almalı mıyım?**, **Stok planı**, **Mercan haritası**, **Temizlik ekibi planlayıcısı**, **Akvaryum uyumu**, **Önerilen yeni canlılar**, **Yeni akvaryumu döngüye alma**, **Bakım**, **ICP Raporları**, **Besleme rutini** ve **ICP Eğilimleri** bulunur. Stok planı yalnızca görüntülenir: telefonunuzdan değiştirirsiniz. İçinde **Planı onsuz karşılaştır** iki planı yan yana gösterir. **Dozaj ürünü kontrolü** telefonunuzdadır.
+
+## Mercan haritası {#coral-map}
+
+**Mercan haritası**, akvaryum fotoğrafınızı telefonunuzda koyduğunuz işaretlerle gösterir. Fotoğraf yokken, örneğin çevrimdışıyken, akvaryumun ön yüzünü işaretlerden çizer. Bir mercanın ışığını, akıntısını ve komşularına mesafesini görmek için mercana dokunun. Işık ve mesafeler tahmindir. İşaretleri telefonunuzdan değiştirirsiniz, bkz. [Mercan haritası](/help/mobile-stocking#coral-map).
+
+## Temizlik ekibi planlayıcısı {#clean-up-crew}
+
+**Ne görüyorsunuz?** altında sorunları işaretleyin ve kumlu ya da kumsuz seçin. Cora hangi işlerin canlısı olmadığını, bu işleri hangi canlıların yapabileceğini ve sizinkilerden hangilerinin zaten yaptığını gösterir. Kartı için bir canlıya dokunun. Plana eklemeyi telefonunuzdan yaparsınız.
+
+## Besleme rutini {#feeding}
+
+**Besleme rutini**, akvaryum için kayıtlı rutini, bugün besleme hakkında not edilenleri ve canlılarınızın ne yediğini gösterir. Yalnızca görüntülenir: telefonunuzdan değiştirirsiniz.
+
+## Önerilen yeni canlılar {#suggested}
+
+**Önerilen yeni canlılar**, ekrandaki akvaryum için balık, mercan ve omurgasız listeler. Kartı için birine dokunun ya da **Daha fazla fikir göster** deyin. **Bana göre değil** olarak işaretlediğiniz canlılar listeye alınmaz. İşaretlemeyi telefonunuzdan yaparsınız. Hiçbiri satın alma tavsiyesi değildir.
+
+## Bir ürünü başka bir ürünle kontrol etme {#check-pair}
+
+**Takviyeler** altında bir ürün açın, **Başka bir ürünle kontrol et** seçeneğine dokunun ve ikincisini seçin. Telefonunuzdakiyle aynı kontrolü görürsünüz. Bir şey bulmaması, ikisinin birlikte güvenli olduğunu kanıtlamaz.
+
+## ICP Eğilimleri {#icp-trends}
+
+**ICP Eğilimleri**, bir elementi laboratuvar raporlarınız boyunca aralığıyla gösterir, ayrıca **En Büyük Değişimler**. Akvaryum suyunuzun iki raporu gerekir.
+
+## pH ve ışıklarınız {#ph-lights}
+
+Cora ışık saatlerinizi biliyorsa, **Su kimyası** altındaki pH sayfası bu saatleri söyler, 24 saatlik pH grafiği de onları **Işıklar açık** olarak gölgeler.
+
+## Benimkinin çalıştığını nasıl anlarım? {#is-it-working}
+
+**Ekipman** altındaki bazı kartlar bunu akvaryumunuzun son 7 gününden yanıtlar: otomatik su tamamlama, rulo filtre, ısıtıcı, skimmer (Skimmer Gözcüsü ile kap) ve dozaj pompaları (ReefDose ve Neptune DŌS, günlük kaydedilen mL). Cora kaydedileni görür, cihazın kendisinin çalışıp çalışmadığını değil. Dönüş pompası, dalga motoru, skimmer prizi ve soğutucu için yanıt prizden gelir: priz açık mıydı, kapalı mı.
 
 ## Rehberler, Resif sözlüğü ve Su ve elektrik {#guides}
 

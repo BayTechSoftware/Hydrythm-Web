@@ -28,11 +28,43 @@ Niektóre karty zwierząt mają przycisk **Porównaj obok siebie**. Stawia zwier
 
 ## Moja rafa {#my-reef}
 
-W tym widoku są **Zgodność w akwarium**, **Moja obsada**, **Pomóż Corze sprawdzić więcej**, dziennik i, gdy jest co zaproponować, **Warto przeczytać dla twojej rafy**. **Proponowane nowe zwierzęta** i **Zapisane i listy życzeń** są na telefonie.
+W tym widoku są **Zgodność w akwarium**, **Moja obsada**, **Pomóż Corze sprawdzić więcej**, dziennik i, gdy jest co zaproponować, **Warto przeczytać dla twojej rafy**. **Proponowane nowe zwierzęta** są w **Narzędzia**. **Zapisane i listy życzeń** są na telefonie.
 
 ## Narzędzia {#tools}
 
-Są tu **Rozwiąż problem** z nagłymi wypadkami, **Słownik rafowy od A do Z**, **Czy to kupić?**, **Plan obsady**, **Zgodność w akwarium**, **Cyklowanie nowego akwarium**, **Konserwacja** i **Raporty ICP**. Plan obsady można tylko oglądać: zmieniasz go na telefonie. **Ekipa sprzątająca** i **Kontrola produktów** są na telefonie.
+Są tu **Rozwiąż problem** z nagłymi wypadkami, **Słownik rafowy od A do Z**, **Czy to kupić?**, **Plan obsady**, **Mapa koralowców**, **Planer ekipy sprzątającej**, **Zgodność w akwarium**, **Proponowane nowe zwierzęta**, **Cyklowanie nowego akwarium**, **Konserwacja**, **Raporty ICP**, **Plan karmienia** i **Trendy ICP**. Plan obsady można tylko oglądać: zmieniasz go na telefonie. Jest w nim **Porównaj plan bez niego**, które pokazuje oba plany obok siebie. **Kontrola produktów** jest na telefonie.
+
+## Mapa koralowców {#coral-map}
+
+**Mapa koralowców** pokazuje zdjęcie Twojego akwarium z oznaczeniami ustawionymi na telefonie. Gdy zdjęcia nie ma, na przykład bez połączenia, rysuje front akwarium z oznaczeń. Dotknij koralowca, aby zobaczyć jego światło, przepływ i odległość od sąsiadów. Światło i odległości to szacunki. Oznaczenia zmieniasz na telefonie, zobacz [Mapa koralowców](/help/mobile-stocking#coral-map).
+
+## Planer ekipy sprzątającej {#clean-up-crew}
+
+W części **Co widzisz?** zaznacz problemy i wybierz z piaskiem lub bez. Cora pokazuje, które zadania nie mają zwierzęcia, które zwierzęta mogłyby je przejąć i które z Twoich już to robią. Dotknij zwierzęcia, aby zobaczyć kartę. Do planu dodajesz je na telefonie.
+
+## Plan karmienia {#feeding}
+
+**Plan karmienia** pokazuje zapisany plan akwarium, co dziś zanotowano o karmieniu i co jedzą Twoje zwierzęta. Można go tylko oglądać: zmieniasz go na telefonie.
+
+## Proponowane nowe zwierzęta {#suggested}
+
+**Proponowane nowe zwierzęta** to ryby, koralowce i bezkręgowce dla pokazanego akwarium. Dotknij jednego, aby zobaczyć kartę, albo **Pokaż więcej pomysłów**. Zwierzęta oznaczone jako **Nie dla mnie** nie są proponowane. Oznaczasz je na telefonie. Żadne z nich nie jest radą zakupu.
+
+## Sprawdzanie produktu z innym produktem {#check-pair}
+
+Otwórz produkt w **Suplementy**, dotknij **Sprawdź z innym produktem** i wybierz drugi. Dostajesz tę samą kontrolę co na telefonie. Gdy nic nie znajdzie, nie dowodzi to, że oba są razem bezpieczne.
+
+## Trendy ICP {#icp-trends}
+
+**Trendy ICP** pokazują jeden pierwiastek w Twoich raportach laboratoryjnych, z jego zakresem, oraz **Największe zmiany**. Potrzebne są dwa raporty wody z Twojego akwarium.
+
+## pH i Twoje światło {#ph-lights}
+
+Gdy Cora zna godziny Twojego światła, strona pH w **Chemia wody** je podaje, a wykres pH z 24 h zacienia je jako **Światło włączone**.
+
+## Skąd wiem, że mój działa? {#is-it-working}
+
+Niektóre karty w **Sprzęt** odpowiadają na to na podstawie ostatnich 7 dni Twojego akwarium: dolewka, filtr rolkowy, grzałka, odpieniacz (kubek, z Monitorem odpieniacza) i dozowniki (ReefDose i Neptune DŌS, zapisane mL na dzień). Cora widzi to, co zapisano, a nie to, czy urządzenie naprawdę się kręci. Dla pompy obiegowej, pompy cyrkulacyjnej, gniazdka odpieniacza i chłodziarki odpowiedź pochodzi z gniazdka: czy było włączone, czy wyłączone.
 
 ## Poradniki, Słownik rafowy i Woda i prąd {#guides}
 

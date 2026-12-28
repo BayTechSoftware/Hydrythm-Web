@@ -133,6 +133,17 @@ Tocca **Attrezzatura** sotto **Esplora** nella scheda **Conoscenza**. Le schede,
 
 Le schede sono in inglese. Il riquadro **Acqua e corrente** è nella lingua dell'app.
 
+### Come capisco che il mio funziona? {#is-it-working}
+
+Alcune schede dell'attrezzatura rispondono in base a ciò che la tua vasca ha registrato negli ultimi 7 giorni. La parte compare quando c'è abbastanza da leggere.
+
+- Rabbocco, filtro a rullo e riscaldatore: l'acqua aggiunta dal Red Sea ReefATO+, il tessuto usato dal ReefMat, la potenza del riscaldatore.
+- Pompa di risalita, pompa di movimento e refrigeratore: quando la presa che Cora registra per quell'apparecchio era accesa o spenta. Per il refrigeratore, accanto alla temperatura dell'acqua.
+- Schiumatoio: di quanto è salito il bicchiere ogni giorno, con il [Controllo schiumatoio](/help/mobile-cameras#skimmer-watch), e la sua presa.
+- Pompe dosometriche (Red Sea ReefDose, Neptune DŌS): i mL registrati al giorno da ogni testina, accanto al suo piano.
+
+Cora vede la presa o i mL, non se la pompa gira o il refrigeratore raffredda. Controlla anche tu. Una pompa senza presa registrata non mostra nulla.
+
 ## Acqua e corrente {#water-and-power}
 
 Una pagina per tutti gli apparecchi. Aprila dall'elenco **Attrezzatura**, dal riquadro di una scheda o con la ricerca. Funziona anche offline.
@@ -160,6 +171,8 @@ La [libreria Parassiti e alghe](/help/mobile-pests) ha anche alghe che si coltiv
 ## Chimica dell’acqua {#elements}
 
 Nella scheda **Conoscenza**, sotto **Esplora**, **Chimica dell’acqua** ha una pagina per ogni valore dell'acqua e ogni oligoelemento. Dice a cosa serve, perché cambia e cosa aiuta, e mostra i tuoi ultimi valori accanto al tuo intervallo di avviso, o a quello di Cora se non ne hai uno. Le spiegazioni sono in inglese.
+
+La pagina del pH indica anche le ore in cui le luci sono accese, se Cora le conosce dal profilo della vasca o dal programma delle lampade.
 
 ## Confrontare {#compare}
 

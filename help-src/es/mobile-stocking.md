@@ -65,6 +65,10 @@ Toca **Guardar plan** para dejarlo en tus listas guardadas. Cuando hayas comprad
 
 Cora Max también muestra el plan guardado, solo para verlo: abre **Cora Knowledge**, **Herramientas** y después **Plan de población** en **Planificar**. Lo cambias en el teléfono. Consulta también [Continuar en el otro dispositivo](/help/mobile-library#continue).
 
+### Comparar dos planes {#compare-plans}
+
+En **Previstos**, toca **Comparar el plan sin este animal** en un animal. **Comparar dos planes** pone tu plan junto al plan sin él: espacio, carga biológica, qué evitar o vigilar y cuál entra en último lugar. **Poner otro animal en su lugar** prueba un cambio. Nada cambia hasta que elijas **Usar este plan** o **Conservar el mío**.
+
 ## Planificador del equipo de limpieza {#clean-up-crew}
 
 En **¿Qué ves?**, marca los problemas que tienes, o **Ningún problema visible**, e indica si el fondo es de arena o desnudo. Cora muestra qué tareas de limpieza no tienen ningún animal y qué animales de tu acuario ya cubren una. También avisa de animales que pueden pasar hambre, competir por la misma comida o ser devorados o acosados.

@@ -113,7 +113,7 @@ Chaque appareil Red Sea a une page adaptée à ce qu’il fait :
 |---|---|---|
 | [ReefDose](#reefdose) | Chaque tête, son réservoir et ce qu’elle a dosé | Doser, changer la dose quotidienne |
 | [ReefRun](#reefrun) | La vitesse et l’état des pompes de remontée et d’écumeur | Changer la vitesse, allumer ou éteindre une pompe |
-| [ReefMat](#reefmat) | Le rouleau restant, en jours et en mètres | Faire avancer le tapis |
+| [ReefMat](#reefmat) | Le rouleau restant, en jours et en mètres | Faire avancer le tapis, régler les **Paramètres ReefMat**, enregistrer un nouveau rouleau |
 | [ReefATO+](#reefato) | Le niveau du réservoir et l’activité de l’osmolateur | Régler une alerte de réservoir |
 
 
@@ -140,6 +140,12 @@ ReefRun commande les pompes de remontée et d’écumeur. Ce n’est pas une pom
 
 La page du ReefMat affiche le rouleau restant, en jours et en mètres. Touchez **Avancer maintenant** pour faire avancer le tapis à la main. Cora demande d’abord **Avancer le tapis maintenant ?** Vous pouvez aussi régler une alerte de réapprovisionnement pour le rouleau.
 
+Ouvrez **Paramètres** dans le menu à trois points et touchez **Paramètres ReefMat** :
+
+- **Avance programmée** active une avance à heure fixe, indépendante du capteur d’avance automatique déjà présent sur la page. Activez-la et réglez la fréquence, et la distance de chaque avance.
+- **Modèle ReefMat** et **Position du moteur** (**Gauche** ou **Droite**) indiquent à Cora quel appareil et quelle orientation vous avez.
+
+Après avoir mis un nouveau rouleau, indiquez-le à Cora avec **Nouveau rouleau** : son épaisseur, et son diamètre extérieur si vous le connaissez. **Avancer maintenant** ne fait que déplacer le tapis déjà chargé.
 
 ## ReefATO+ {#reefato}
 

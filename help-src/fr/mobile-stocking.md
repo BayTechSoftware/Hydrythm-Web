@@ -65,6 +65,10 @@ Touchez **Enregistrer le plan** pour le garder dans vos listes. Quand vous avez 
 
 Cora Max montre aussi le plan enregistré, en lecture seule : ouvrez **Cora Knowledge**, **Outils**, puis **Plan de peuplement** sous **Planifier**. Vous le modifiez sur le téléphone. Voir aussi [Reprendre sur l’autre appareil](/help/mobile-library#continue).
 
+### Comparer deux plans {#compare-plans}
+
+Sous **Prévus**, touchez **Comparer le plan sans cet animal** sur un animal. **Comparer deux plans** met votre plan à côté du plan sans lui : espace, charge biologique, ce qu'il faut éviter ou surveiller, et qui est introduit en dernier. **Mettre un autre animal à sa place** essaie un échange. Rien ne change tant que vous n'avez pas choisi **Utiliser ce plan** ou **Garder le mien**.
+
 ## Planificateur d’équipe de nettoyage {#clean-up-crew}
 
 Sous **Que voyez-vous ?**, cochez les problèmes que vous avez, ou **Aucun problème visible**, et indiquez si le fond est en sable ou nu. Cora montre quelles tâches de nettoyage n’ont aucun animal et quels animaux de votre aquarium en couvrent déjà une. Elle avertit aussi des animaux qui risquent d’avoir faim, de se disputer la même nourriture ou d’être mangés ou harcelés.

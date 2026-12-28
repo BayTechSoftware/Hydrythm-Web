@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -205,7 +205,7 @@
 <h2 id="troubleshooting">Solución de problemas</h2>
 <ul><li><em>No se encuentra la regleta.</em> Comprueba que está encendida, que se configuró primero en la app Meross y que está en la misma red de 2.4 GHz que tu Cora Max. Luego toca <strong>Buscar de nuevo</strong>.</li><li><em>Falla el inicio de sesión.</em> Comprueba el correo y la contraseña iniciando sesión en la app Meross. Si Meross pide un código, escríbelo. Cora no guarda tu contraseña, así que puedes volver a iniciar sesión cuando quieras.</li><li><em>Se rechaza un comando mientras la regleta está sin conexión.</em> No se envió nada. Comprueba que la regleta tiene corriente y Wi-Fi, y que tu Cora Max está encendido y en línea. La regleta vuelve sola cuando informa de nuevo.</li><li><em>La regleta cambió de dirección.</em> No tienes que hacer nada. Cora Max la vuelve a encontrar.</li></ul>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-devices"><span>Anterior</span><b>Dispositivos y estado de los dispositivos</b></a><a class="pn-n" href="/es/help/max-alerts"><span>Siguiente</span><b>Alertas en Cora Max</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-22.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

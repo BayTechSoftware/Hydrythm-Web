@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -234,7 +234,7 @@
 <ul><li><strong>No light found.</strong> Stand closer to the light, check Bluetooth is on and Cora has permission, then tap <strong>Scan again</strong>.</li><li><strong>No Storm or Colours on the page.</strong> No Cora Max reads the light yet. Move a Cora Max closer to the light and check it's on.</li><li><em>No Cora Max reads this GNC light yet. Place a Cora Max near it, then try again. Nothing was sent.</em> Same fix.</li><li><em>Too many changes in a short time, so this one was not sent.</em> Wait a moment and try again.</li><li><em>GNC did not accept that email and password.</em> Use the sign-in from the GNC Neeos app. If the page says <em>Activate your GNC account in the Neeos app, then reconnect.</em>, do that first.</li></ul>
 <p>The same light on the wall screen is covered in <a href="/help/max-device-control#gnc">Controlling equipment from Cora Max</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-ecotech"><span>Previous</span><b>EcoTech lights and dosers</b></a><a class="pn-n" href="/help/mobile-straton"><span>Next</span><b>ATI Straton X lights</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -625,7 +625,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

@@ -44,6 +44,8 @@ Arkasında çalışmaların mı, uzmanların mı, diğer akvaristlerin mi yoksa 
 
 Cora bu sayfalarda miktar göstermez. Adımların altındaki **Üreticinin etiketini aç**, miktarın yazdığı etiketi açar. Ürün metinleri İngilizcedir.
 
+Sayfa, bir ürünün riske attığı akvaryumunuzdaki canlıları da **Akvaryumunuzda risk altında:** ifadesinden sonra yazar.
+
 ## Bir ürünü başka sayfalardan açma {#links}
 
 - **Ürün kartını aç**, akvaryumunuzun dozaj ayarındaki bir ürünün altında, bir dozaj kafasının **Şu olarak sayılır** alanının altında bulunur.

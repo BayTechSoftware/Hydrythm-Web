@@ -127,7 +127,7 @@
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
 <li><a href="/it/help/mobile-library">La libreria di pesci, coralli e invertebrati</a></li>
 <li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
-<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e clandestini</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -205,7 +205,7 @@
 <div class="tw"><table class="stack"><thead><tr><th>Dispositivo</th><th>Tocca</th></tr></thead><tbody><tr><td data-th="Dispositivo">Testa DŌS</td><td data-th="Tocca"><strong>Riempi</strong>, poi <strong>Pieno</strong>, oppure imposta <strong>Volume rimanente</strong></td></tr><tr><td data-th="Dispositivo">Contenitore dei rifiuti DŌS</td><td data-th="Tocca">Riporta lo spazio libero al massimo dopo averlo svuotato</td></tr><tr><td data-th="Dispositivo">Testa ReefDose</td><td data-th="Tocca"><strong>Rimanente nella bottiglia</strong></td></tr><tr><td data-th="Dispositivo">EcoTech Versa</td><td data-th="Tocca"><strong>Segna come riempito</strong></td></tr></tbody></table></div>
 <p>Trident, ReefATO+ e AquaWiz riportano da soli i propri livelli, quindi in Cora non c'è niente da azzerare.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-probes"><span>Precedente</span><b>Mappatura parametri e sonde</b></a><a class="pn-n" href="/it/help/mobile-cameras"><span>Successivo</span><b>Telecamere e Controllo schiumatoio</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-10-13.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.444 e Cora Mobile 1.4.88. Ultimo controllo il 2026-10-13.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=ff00d60ec1').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

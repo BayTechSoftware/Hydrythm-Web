@@ -127,7 +127,7 @@
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
 <li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
 <li><a href="/pl/help/mobile-supplements" class="cur" aria-current="page">Biblioteka suplementów</a></li>
-<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i pasażerowie na gapę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -200,6 +200,7 @@
 <p>Dotknij <strong>Na ile to pewne i skąd to wiadomo</strong>, aby zobaczyć, czy stoją za nim badania, eksperci, inni akwaryści, czy tylko producent.</p>
 <p>Pole <strong>Z tym, co dozujesz w: …</strong> porównuje produkt z produktami do dozowania ustawionymi dla akwarium i z produktami przypisanymi głowicom Twoich dozowników: od czego trzymać go osobno, co przeczytać wcześniej i który z Twoich produktów ma już to samo działanie. Harmonogramy w Twoich dozownikach nie są porównywane. Jeśli Cora nic nie znajdzie, nie dowodzi to, że produkt jest z nimi bezpieczny.</p>
 <p>Cora nie podaje na tych stronach ilości. <strong>Otwórz etykietę producenta</strong> pod krokami otwiera etykietę, na której ją znajdziesz. Teksty o produktach są po angielsku.</p>
+<p>Strona wymienia też zwierzęta w Twoim akwarium, którym produkt zagraża, po <strong>Zagrożone w twoim akwarium:</strong>.</p>
 <h2 id="links">Otwieranie produktu z innych stron</h2>
 <ul><li><strong>Otwórz kartę produktu</strong> znajduje się pod produktem w ustawieniach dozowania akwarium, pod <strong>Liczy się jako</strong> przy głowicy dozownika.</li><li>Niska wartość w raporcie z laboratorium (ICP) albo niski odczyt wapnia, alkaliczności, magnezu, azotanów lub fosforanów proponuje <strong>Produkty podnoszące:</strong> z nazwą parametru. Przy wysokich wartościach tego nie ma.</li><li>Strona ryby, koralowca lub bezkręgowca wymienia rodzaje leków, kąpieli i środków na szkodniki, które mogą być dla niego niebezpieczne. Dotknij <strong>Zobacz te produkty</strong>, aby zobaczyć listę.</li><li>Cora Assistant też może wyszukać produkty. Zapytaj na przykład: „Czego mogę użyć przeciw Bryopsis?” Nigdy nie podaje ilości.</li><li>Na Cora Max głowica dozownika, której produkt ma kartę, pokazuje <strong>W bibliotece suplementów</strong>. To otwiera stronę produktu.</li></ul>
 <h2 id="check-pair">Sprawdź z innym produktem</h2>
@@ -209,8 +210,8 @@
 <h2 id="mine">Twoje własne produkty i stężenia</h2>
 <p>Dotknij <strong>Moje produkty i stężenia</strong>, aby dodać produkt lub zmienić stężenie, którego używa kalkulator dawek. Zobacz <a href="/pl/help/mobile-dosing">Produkty dozujące i kalkulator dawek</a>.</p>
 <p>Czegoś brakuje albo coś jest nie tak? Dotknij <strong>Brakuje produktu? Zaproponuj go</strong> na liście lub <strong>Zgłoś problem</strong> na stronie produktu.</p>
-      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-library"><span>Poprzedni</span><b>Biblioteka ryb, koralowców i bezkręgowców</b></a><a class="pn-n" href="/pl/help/mobile-pests"><span>Następny</span><b>Szkodniki, glony i nieznani goście</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-27.</p>
+      <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-library"><span>Poprzedni</span><b>Biblioteka ryb, koralowców i bezkręgowców</b></a><a class="pn-n" href="/pl/help/mobile-pests"><span>Następny</span><b>Szkodniki, glony i pasażerowie na gapę</b></a></nav>
+      <p class="stamp">Napisano dla Cora Max 0.28.444 i Cora Mobile 1.4.88. Ostatnio sprawdzono 2026-12-27.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -601,7 +602,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=72de8014d3').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

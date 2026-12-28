@@ -113,7 +113,7 @@ Each Red Sea unit has a page that fits what it does:
 |---|---|---|
 | [ReefDose](#reefdose) | Each head, its container and what it has dosed | Dose, change the daily dose |
 | [ReefRun](#reefrun) | Return and skimmer pump speed and state | Change speed, switch a pump |
-| [ReefMat](#reefmat) | Remaining roll, in days and metres | Advance the mat |
+| [ReefMat](#reefmat) | Remaining roll, in days and metres | Advance the mat, set **ReefMat settings**, register a new roll |
 | [ReefATO+](#reefato) | Reservoir level and top-off activity | Set a reservoir alert |
 
 
@@ -140,6 +140,12 @@ ReefRun controls return and skimmer pumps. It isn't a wave pump. You can change 
 
 The ReefMat page shows how much roll is left, in days and metres. Tap **Advance now** to move the mat on by hand. Cora asks **Advance the mat now?** first. You can also set a refill alert for the roll.
 
+Open **Settings** in the three-dot menu and tap **ReefMat settings**:
+
+- **Scheduled advance** turns on a fixed-time advance, separate from the auto-advance sensor already on the page. Turn it on and set how often, and how far each advance moves the mat.
+- **ReefMat model** and **Motor position** (**Left** or **Right**) tell Cora which unit and orientation you have.
+
+After you load a new roll, tell Cora with **New roll**: its thickness, and its outer diameter if you know it. **Advance now** only moves the mat you already have loaded.
 
 ## ReefATO+ {#reefato}
 

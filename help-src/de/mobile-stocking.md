@@ -65,6 +65,10 @@ Tippe auf **Plan speichern**, um ihn bei deinen gemerkten Listen zu behalten. Ha
 
 Auch Cora Max zeigt den gespeicherten Plan, nur zum Ansehen: Öffne **Cora Knowledge**, **Werkzeuge** und unter **Planen** den **Besatzplan**. Ändern kannst du ihn auf dem Handy. Siehe auch [Auf dem anderen Gerät weitermachen](/help/mobile-library#continue).
 
+### Zwei Pläne vergleichen {#compare-plans}
+
+Tippe unter **Geplant** bei einem Tier auf **Den Plan ohne dieses Tier vergleichen**. **Zwei Pläne vergleichen** stellt deinen Plan neben den Plan ohne dieses Tier: Platz, Belastung, was zu vermeiden oder zu beobachten ist und was zuletzt einzieht. Mit **Ein anderes Tier an seine Stelle setzen** probierst du einen Tausch. Nichts ändert sich, bis du **Diesen Plan verwenden** oder **Meinen behalten** wählst.
+
 ## Planer für die Putzkolonne {#clean-up-crew}
 
 Hak unter **Was siehst du?** die Probleme an, die du hast, oder **Kein sichtbares Problem**, und gib an, ob der Boden Sand hat oder nackt ist. Cora zeigt, für welche Putzaufgaben kein Tier da ist und welche Tiere in deinem Becken eine Aufgabe schon abdecken. Es warnt auch vor Tieren, die hungern, um dasselbe Futter konkurrieren oder gefressen oder bedrängt werden könnten.

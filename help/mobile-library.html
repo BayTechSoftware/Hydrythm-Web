@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library" class="cur" aria-current="page">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -243,6 +243,10 @@
 <h2 id="how-to">Equipment</h2>
 <p>Tap <strong>Equipment</strong> under <strong>Explore</strong> on the <strong>Knowledge</strong> tab. The cards, such as heater or protein skimmer, cover setting up, care and <strong>How it fails, and what then</strong>. Where power is involved, the card has the box <strong>Water and power</strong>.</p>
 <p>The cards are in English. The <strong>Water and power</strong> box is in your app language.</p>
+<h3 id="is-it-working">How do I know mine is working?</h3>
+<p>Some equipment cards answer this from what your own tank recorded in the last 7 days. The part appears once there is enough recorded.</p>
+<ul><li>Top off, roller filter and heater: the water the Red Sea™ ReefATO+ added, the fleece the ReefMat used, the heater's power.</li><li>Return pump, wavemaker and chiller: when the socket Cora records for it was on or off. For a chiller, beside the water temperature.</li><li>Skimmer: how much the cup rose each day, from <a href="/help/mobile-cameras#skimmer-watch">Skimmer Watch</a>, and its socket.</li><li>Dosing pumps (Red Sea ReefDose, Neptune™ DŌS): the mL each head recorded per day, beside its plan.</li></ul>
+<p>Cora sees the socket or the mL, not whether the pump turns or the chiller cools. Look for yourself too. A pump with no recorded socket shows nothing.</p>
 <h2 id="water-and-power">Water and power</h2>
 <p>One page for all devices. Open it from the <strong>Equipment</strong> list, from the box on a card, or through search. It works offline.</p>
 <p>It starts with what to do for a person who got a shock. Then come <strong>You feel a tingle</strong>, <strong>Taps or other metal tingle too</strong>, <strong>Only the tank tingles, or a device is damaged or wet inside</strong> and <strong>Smoke or fire</strong>. Below are the habits under <strong>Before your hands go in</strong> and what to <strong>Set up once</strong>.</p>
@@ -256,6 +260,7 @@
 <p>The <a href="/help/mobile-pests">Pests and Algae Library</a> also has algae that people grow on purpose. Tap <strong>Filters</strong> there and choose <strong>Grown on purpose</strong>. A card has <strong>Growing it</strong> and, where Cora knows of a ban, <strong>Where it is banned</strong>, with the day the official texts were read. This is not legal advice. A place that isn't listed can have a ban too, so ask your local authority.</p>
 <h2 id="elements">Water chemistry</h2>
 <p>Under <strong>Explore</strong> on the <strong>Knowledge</strong> tab, <strong>Water chemistry</strong> has a page for each water value and trace element. It says what it does, why it moves and what helps, and shows your last values beside your alert range, or Cora's range if you have none. The explanations are in English.</p>
+<p>The pH page also names the hours your lights are on, if Cora knows them from your tank profile or your lights' schedule.</p>
 <h2 id="compare">Compare</h2>
 <p>Tap <strong>Compare</strong> on a list or a card, then pick two or three of the same kind. The key facts are shown side by side. A fish comparison also checks each one against your tank.</p>
 <p>Tap <strong>How to tell them apart</strong> to see what each card says about marks, young and adult looks and which photo would help. Sometimes a photo can't settle it, and Cora says so. Tap <strong>Show all facts</strong> to go back.</p>
@@ -275,7 +280,7 @@
 <p>New cards arrive without restarting the app. Cora looks for them when you come back to the app or open the <strong>Knowledge</strong> tab. A card you have open stays as it is while you read it.</p>
 <p> To check an animal against your tank before you buy it, see <a href="/help/mobile-stocking">Before you buy an animal</a>.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-journeys"><span>Previous</span><b>Guided journeys</b></a><a class="pn-n" href="/help/mobile-supplements"><span>Next</span><b>The Supplement Library</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-27.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-27.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -666,7 +671,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

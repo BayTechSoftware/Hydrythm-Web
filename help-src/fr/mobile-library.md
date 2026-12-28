@@ -133,6 +133,17 @@ Touchez **Matériel** sous **Explorer** dans l’onglet **Savoir**. Les fiches, 
 
 Les fiches sont en anglais. L’encadré **Eau et électricité** est dans la langue de votre appli.
 
+### Comment savoir si le mien fonctionne ? {#is-it-working}
+
+Certaines fiches de matériel répondent à partir de ce que votre bac a enregistré sur les 7 derniers jours. Cette partie apparaît quand il y a assez de données.
+
+- Osmolateur, filtre à rouleau et chauffage : l'eau ajoutée par le Red Sea ReefATO+, la ouate utilisée par le ReefMat, la puissance du chauffage.
+- Pompe de remontée, pompe de brassage et refroidisseur : quand la prise que Cora enregistre pour lui était allumée ou éteinte. Pour un refroidisseur, à côté de la température de l'eau.
+- Écumeur : de combien le godet a monté chaque jour, avec la [Surveillance de l’écumeur](/help/mobile-cameras#skimmer-watch), et sa prise.
+- Pompes doseuses (Red Sea ReefDose, Neptune DŌS) : les mL que chaque tête a enregistrés par jour, à côté de son plan.
+
+Cora voit la prise ou les mL, pas si la pompe tourne ou si le refroidisseur refroidit. Regardez aussi vous-même. Une pompe sans prise enregistrée n'affiche rien.
+
 ## Eau et électricité {#water-and-power}
 
 Une page pour tous les appareils. Ouvrez-la depuis la liste **Matériel**, depuis l’encadré d’une fiche ou par la recherche. Elle fonctionne hors ligne.
@@ -160,6 +171,8 @@ La [bibliothèque Nuisibles et algues](/help/mobile-pests) contient aussi des al
 ## Chimie de l’eau {#elements}
 
 Dans l’onglet **Savoir**, sous **Explorer**, **Chimie de l’eau** contient une page pour chaque valeur de l’eau et chaque oligo-élément. Elle dit à quoi il sert, pourquoi il varie et ce qui aide, et affiche vos dernières valeurs à côté de votre plage d’alerte, ou de la plage de Cora si vous n’en avez pas. Les explications sont en anglais.
+
+La page du pH indique aussi les heures où votre éclairage est allumé, si Cora les connaît par le profil du bac ou le programme de vos lampes.
 
 ## Comparer {#compare}
 

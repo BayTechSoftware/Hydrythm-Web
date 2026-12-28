@@ -2,7 +2,7 @@
 title: Looking into a parameter
 description: Tap a widget to see a parameter's full history, compare sources and parameters, exclude a bad reading and record probe care.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ Specific gravity always shows three or four decimals, so 1.022 doesn't turn into
 - **30d high** and **30d low** are dashed lines showing the last 30 days' extremes.
 - A hollow dot is a reading you excluded.
 - With **Compare** on, the second parameter uses the right-hand axis.
+- On **pH** at **24h**, the hours your lights are on are shaded, marked **Lights on**. Cora takes them from your tank profile, else from your lights' schedule.
 
 ## Choosing a timeframe {#choosing-a-range}
 

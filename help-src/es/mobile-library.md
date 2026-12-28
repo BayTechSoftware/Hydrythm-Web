@@ -133,6 +133,17 @@ Toca **Equipos** bajo **Explorar** en la pestaña **Saber**. Las fichas, como ca
 
 Las fichas están en inglés. El recuadro **Agua y electricidad** sale en el idioma de tu app.
 
+### ¿Cómo sé si el mío funciona? {#is-it-working}
+
+Algunas fichas de equipos lo responden con lo que tu acuario registró en los últimos 7 días. El apartado aparece cuando hay suficientes datos.
+
+- Rellenador, filtro de rollo y calentador: el agua que añadió el Red Sea ReefATO+, el vellón que usó el ReefMat, la potencia del calentador.
+- Bomba de retorno, bomba de corriente y enfriador: cuándo estuvo encendido o apagado el enchufe que Cora registra para él. En el enfriador, junto a la temperatura del agua.
+- Skimmer: cuánto subió el vaso cada día, con la [Vigilancia del skimmer](/help/mobile-cameras#skimmer-watch), y su enchufe.
+- Bombas dosificadoras (Red Sea ReefDose, Neptune DŌS): los mL que registró cada cabezal al día, junto a su plan.
+
+Cora ve el enchufe o los mL, no si la bomba gira o el enfriador enfría. Míralo también tú. Una bomba sin enchufe registrado no muestra nada.
+
 ## Agua y electricidad {#water-and-power}
 
 Una página para todos los aparatos. Ábrela desde la lista **Equipos**, desde el recuadro de una ficha o con la búsqueda. Funciona sin conexión.
@@ -160,6 +171,8 @@ La [biblioteca de Plagas y algas](/help/mobile-pests) también tiene algas que s
 ## Química del agua {#elements}
 
 En la pestaña **Saber**, en **Explorar**, **Química del agua** tiene una página para cada valor del agua y cada oligoelemento. Dice qué hace, por qué cambia y qué ayuda, y muestra tus últimos valores junto a tu rango de alerta, o al de Cora si no tienes ninguno. Las explicaciones están en inglés.
+
+La página del pH también indica las horas en que tus luces están encendidas, si Cora las conoce por el perfil del acuario o el programa de tus luces.
 
 ## Comparar {#compare}
 

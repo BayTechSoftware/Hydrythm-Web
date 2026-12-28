@@ -127,7 +127,7 @@
 <li><a href="/pl/help/mobile-journeys">Ścieżki z przewodnikiem</a></li>
 <li><a href="/pl/help/mobile-library">Biblioteka ryb, koralowców i bezkręgowców</a></li>
 <li><a href="/pl/help/mobile-supplements">Biblioteka suplementów</a></li>
-<li><a href="/pl/help/mobile-pests">Szkodniki, glony i nieznani goście</a></li>
+<li><a href="/pl/help/mobile-pests">Szkodniki, glony i pasażerowie na gapę</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ustawienia i konto</summary><ul>
@@ -238,7 +238,7 @@
 <ul><li><em>Cora Max nie odpowiedział. Sprawdź, czy jest włączony i online.</em> Cora Max w akwarium nie odebrał polecenia. Sprawdź, czy jest włączony i połączony.</li><li><em>Pompa nie odpowiedziała. Sprawdź, czy jest w sieci Wi-Fi.</em> Polecenie dotarło do Cora Max, ale pompa nie zareagowała. Sprawdź, czy pompa ma zasilanie i jest w tym samym Wi-Fi co Cora Max.</li><li><em>Cora nie mogła tego wysłać do pompy.</em> Spróbuj ponownie. Jeśli to się powtarza, sprawdź pompę w aplikacji Hydor.</li><li><em>Hydor nie zaakceptował tego e-maila i hasła.</em> Użyj logowania z aplikacji Hydor albo wpisz adres ręcznie.</li><li><em>Ta pompa jest już powiązana z akwarium.</em> Najpierw usuń ją z drugiego akwarium.</li><li>Pompa nie robi tego, co pokazuje Cora. Ktoś mógł zapisać harmonogram w aplikacji Hydor, który zastępuje harmonogram Cory. Wybierz ponownie <strong>Harmonogram</strong> lub ustawienie w Corze, aby go wysłać.</li></ul>
 <p>Ta sama pompa na ekranie ściennym jest opisana w <a href="/pl/help/max-device-control#hydor">Sterowanie sprzętem z Cora Max</a>.</p>
       <nav class="pn" aria-label="Czytaj dalej"><a class="pn-p" href="/pl/help/mobile-straton"><span>Poprzedni</span><b>Lampy ATI Straton X</b></a><a class="pn-n" href="/pl/help/mobile-meross"><span>Następny</span><b>Listwy zasilające Meross</b></a></nav>
-      <p class="stamp">Napisano dla Cora Max 0.28.443 i Cora Mobile 1.4.87. Ostatnio sprawdzono 2026-12-23.</p>
+      <p class="stamp">Napisano dla Cora Max 0.28.444 i Cora Mobile 1.4.88. Ostatnio sprawdzono 2026-12-23.</p>
       <p class="ask">Wciąż masz problem? Napisz na <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, pomożemy.</p>
     </article>
   </main>
@@ -629,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/pl/help/search.json?v=d42e3d09ae').then(function (r) { return r.json(); })
+    fetch('/pl/help/search.json?v=72de8014d3').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "pl"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Wyszukiwanie jest niedost\u0119pne. U\u017cyj menu." + '</li>';

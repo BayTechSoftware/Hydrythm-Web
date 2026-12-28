@@ -113,7 +113,7 @@ Ogni unità Red Sea ha una pagina adatta a quello che fa:
 |---|---|---|
 | [ReefDose](#reefdose) | Ogni testa, il suo contenitore e quanto ha dosato | Dosare, cambiare la dose giornaliera |
 | [ReefRun](#reefrun) | Velocità e stato delle pompe di risalita e dello schiumatoio | Cambiare la velocità, accendere o spegnere una pompa |
-| [ReefMat](#reefmat) | Il rotolo rimanente, in giorni e metri | Far avanzare il tappetino |
+| [ReefMat](#reefmat) | Il rotolo rimanente, in giorni e metri | Far avanzare il tappetino, impostare **Impostazioni ReefMat**, registrare un rotolo nuovo |
 | [ReefATO+](#reefato) | Livello del serbatoio e attività di rabbocco | Impostare un avviso per il serbatoio |
 
 
@@ -140,6 +140,12 @@ ReefRun comanda le pompe di risalita e dello schiumatoio. Non è una pompa di mo
 
 La pagina del ReefMat mostra quanto rotolo resta, in giorni e metri. Tocca **Avanza ora** per far avanzare il tappetino a mano. Cora chiede prima **Avanzare il tappetino ora?** Puoi anche impostare un avviso di rifornimento per il rotolo.
 
+Apri **Impostazioni** nel menu a tre puntini e tocca **Impostazioni ReefMat**:
+
+- **Avanzamento programmato** attiva un avanzamento a orari fissi, separato dal sensore di avanzamento automatico già presente nella pagina. Attivalo e imposta ogni quanto, e di quanto ogni avanzamento sposta il tappetino.
+- **Modello ReefMat** e **Posizione motore** (**Sinistra** o **Destra**) dicono a Cora quale unità e quale orientamento hai.
+
+Dopo aver caricato un rotolo nuovo, dillo a Cora con **Nuovo rotolo**: il suo spessore, e il diametro esterno se lo conosci. **Avanza ora** fa solo avanzare il tappetino che hai già caricato.
 
 ## ReefATO+ {#reefato}
 

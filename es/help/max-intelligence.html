@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -209,6 +209,7 @@
 <p>Esta pantalla muestra los resultados que has subido, con la puntuación y el resumen de cada uno, además de las tendencias de todos tus informes.</p>
 <p>La puntuación sobre 100 sale de comparar tus resultados con sus rangos. Si algún parámetro está fuera de rango, la puntuación no puede pasar de 70. Si uno está muy fuera de rango, no puede pasar de 40. El color muestra la franja. Verde (saludable) es por encima de 70, ámbar (necesita atención) de 40 a 70 y rojo (crítico) por debajo de 40.</p>
 <p>Los resultados se suben desde tu teléfono. Más información en <a href="/es/help/mobile-icp-health">ICP e informes de salud</a>.</p>
+<p><strong>Tendencias ICP</strong>, en la pantalla <strong>Informes ICP</strong> y en <strong>Cora Knowledge → Herramientas</strong>, muestra un elemento a lo largo de tus informes con su rango y lo que más ha cambiado. Hacen falta dos informes del agua de tu acuario.</p>
 <h2 id="informes-de-salud">Informes de salud</h2>
 <p>Puedes generar y leer un informe de salud en la pantalla de pared. Abre <strong>Informes de salud</strong> y toca <strong>Generar</strong>. Es la misma evaluación que hace tu teléfono a partir de tus parámetros, tus resultados de ICP y tu diario, y su puntuación funciona igual que la de un ICP.</p>
 <ul><li>Los informes de salud necesitan el uso compartido de datos con la IA. Si está desactivado, Cora Max muestra <strong>Es necesario compartir datos</strong>. Actívalo en Cora Mobile, en <strong>Ajustes → Cora Assistant</strong>.</li><li>Cada plan tiene un número de informes de salud al mes. Cuando se acaban, ves <strong>Límite mensual alcanzado</strong> hasta el mes siguiente. Más información en <a href="/es/help/mobile-plans">Planes</a>.</li></ul>
@@ -217,12 +218,13 @@
 <ul><li>El nombre del parámetro en la cabecera es un desplegable, así que puedes cambiar de parámetro y conservar el periodo.</li><li><strong>Periodo</strong> fija el intervalo de tiempo.</li><li><strong>Fuente</strong> muestra <strong>Todas las fuentes</strong> o una de las fuentes de las que viene este parámetro, como <strong>Apex</strong>, <strong>Manual</strong>, <strong>ICP</strong> o <strong>ReefBeat</strong>. Solo se listan las fuentes que tiene este parámetro.</li><li><strong>Comparar</strong> dibuja un segundo parámetro en el mismo gráfico.</li></ul>
 <p>Cada fuente tiene su propio color. Las lecturas de dispositivos como ReefBeat y AquaWiz™ son cuadrados, y las lecturas que alguien tomó a mano (Manual e ICP) son puntos más grandes. <strong>Todas las fuentes</strong> muestra todas las fuentes una al lado de la otra y nunca promedia las lecturas de una fuente con las de otra. Las líneas discontinuas marcan dosis registradas. Debajo del gráfico verás <strong>Más reciente</strong>, <strong>Prom</strong>, <strong>Mín</strong>, <strong>Máx</strong> y <strong>Mín. 30 d</strong> y <strong>Máx. 30 d</strong>.</p>
 <p>Para la alcalinidad, el calcio y el magnesio, el botón <strong>Calculadora de dosis</strong> de arriba calcula una dosis de corrección. Más información en <a href="/es/help/mobile-metric-detail">Ver un parámetro a fondo</a>.</p>
+<p>En el gráfico de pH de 24 h, las horas en que tus luces están encendidas aparecen sombreadas como <strong>Luces encendidas</strong>, cuando Cora las conoce.</p>
 <h2 id="itinerarios-guiados">Itinerarios guiados</h2>
 <p>Un itinerario activo aparece como una franja estrecha en la parte de arriba del panel del acuario. Tócala para ver los pasos y cuánto has avanzado.</p>
 <p>En un acuario nuevo que está en ciclado, puedes anotar lecturas aquí. <strong>Registrar una prueba</strong> en la pantalla de ciclado registra amoníaco, nitrito y nitrato sin tener que tomar el teléfono. La pantalla da la misma respuesta que tu teléfono: si el acuario está listo para sus primeros animales. La pregunta de roca seca o roca viva la respondes en el teléfono, y allí también marcas el acuario como ciclado.</p>
 <p>Un itinerario de <strong>problema</strong> es solo de consulta en la pantalla de pared. Empezarlo, completar un paso, anotar un resultado y resolverlo o descartarlo se hace en tu teléfono. Más información en <a href="/es/help/mobile-journeys">Itinerarios guiados</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/max-activity"><span>Anterior</span><b>Registro de actividad en Cora Max</b></a><a class="pn-n" href="/es/help/max-voice"><span>Siguiente</span><b>Hablar con Cora</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-22.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-27.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -613,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

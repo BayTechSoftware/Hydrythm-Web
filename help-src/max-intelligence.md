@@ -2,7 +2,7 @@
 title: Reef Buddy and reports
 description: The morning Reef Buddy briefing on Cora Max, giving feedback on insights, recording probe care, ICP results, health reports and history charts.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 15
 group: Intelligence
 twin: mobile-reef-buddy
@@ -55,6 +55,8 @@ The score out of 100 comes from comparing your results with their ranges. If any
 
 You upload results from your phone. More about this in [ICP and health reports](/help/mobile-icp-health).
 
+**ICP Trends**, on the **ICP Reports** screen and under **Cora Knowledge → Tools**, shows one element across your reports with its range, and what moved most. It needs two reports of your aquarium water.
+
 ## Health reports
 
 You can run and read a health report at the wall. Open **Health Reports** and tap **Generate**. It's the same assessment your phone makes from your parameters, ICP results and journal, and its score works the same way as an ICP score.
@@ -74,6 +76,8 @@ Open the **tank menu** and tap **Parameter History**, then pick a parameter. It 
 Each source has its own colour. Device readings such as ReefBeat and AquaWiz are squares, and readings someone took by hand (Manual and ICP) are larger dots. **All sources** shows every source side by side and never averages one source's readings with another's. Dashed lines mark logged doses. Under the chart you'll see **Latest**, **Avg**, **Min**, **Max** and the **30d low** and **30d high**.
 
 For alkalinity, calcium and magnesium, the **Dose calculator** button at the top works out a correction dose. More in [Looking into a parameter](/help/mobile-metric-detail).
+
+On the 24h pH chart, the hours your lights are on are shaded, marked **Lights on**, when Cora knows them.
 
 ## Guided journeys
 

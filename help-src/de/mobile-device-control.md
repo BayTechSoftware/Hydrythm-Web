@@ -113,7 +113,7 @@ Jedes Red Sea-Gerät hat eine Seite, die zu dem passt, was es tut:
 |---|---|---|
 | [ReefDose](#reefdose) | Jeden Kopf, seinen Behälter und was er dosiert hat | Dosieren, die Tagesdosis ändern |
 | [ReefRun](#reefrun) | Geschwindigkeit und Zustand der Rückförder- und Abschäumerpumpe | Geschwindigkeit ändern, eine Pumpe schalten |
-| [ReefMat](#reefmat) | Verbleibende Rolle, in Tagen und Metern | Die Matte weiterspulen |
+| [ReefMat](#reefmat) | Verbleibende Rolle, in Tagen und Metern | Die Matte weiterspulen, **ReefMat-Einstellungen** festlegen, eine neue Rolle eintragen |
 | [ReefATO+](#reefato) | Füllstand des Reservoirs und Nachfüllaktivität | Eine Nachfüllbehälter-Warnung festlegen |
 
 
@@ -140,6 +140,12 @@ ReefRun steuert Rückförder- und Abschäumerpumpen. Es ist keine Strömungspump
 
 Die ReefMat-Seite zeigt, wie viel Rolle übrig ist, in Tagen und Metern. Tippe auf **Jetzt weiterspulen**, um die Matte von Hand weiterzuspulen. Cora fragt zuerst **Die Matte jetzt weiterspulen?** Du kannst auch eine Nachfüllwarnung für die Rolle festlegen.
 
+Öffne **Einstellungen** im Drei-Punkte-Menü und tippe auf **ReefMat-Einstellungen**:
+
+- **Geplanter Vorschub** schaltet einen Vorschub zu festen Zeiten ein, getrennt vom Sensor für den automatischen Vorschub, der schon auf der Seite ist. Schalte ihn ein und leg fest, wie oft und wie weit jeder Vorschub die Matte bewegt.
+- **ReefMat-Modell** und **Motorposition** (**Links** oder **Rechts**) sagen Cora, welches Gerät und welche Ausrichtung du hast.
+
+Nachdem du eine neue Rolle eingelegt hast, sag es Cora mit **Neue Rolle**: ihre Dicke und, wenn du ihn kennst, ihren Außendurchmesser. **Jetzt weiterspulen** bewegt nur die Matte, die schon eingelegt ist.
 
 ## ReefATO+ {#reefato}
 

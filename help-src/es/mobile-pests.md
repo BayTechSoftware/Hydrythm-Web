@@ -1,5 +1,5 @@
 ---
-title: Plagas, algas y huéspedes desconocidos
+title: Plagas, algas y polizones
 description: Consulta plagas, algas y huéspedes inofensivos en Cora Mobile y usa el buscador para saber qué podría ser lo que ves en tu acuario.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-**Plagas y algas** trata de lo que aparece en un acuario de arrecife sin haberlo comprado: plagas, algas y huéspedes que no hacen daño.
+**Plagas, algas y polizones** trata de lo que aparece en un acuario de arrecife sin haberlo comprado: plagas, algas y huéspedes que no hacen daño.
 
 Lo encontrarás en **Explorar**, en la pestaña **Saber**. El cuadro de búsqueda de esa pestaña también encuentra estas fichas.
 
@@ -30,7 +30,7 @@ La ficha empieza con la etiqueta y sigue con los consejos de seguridad. Más aba
 - **Qué fotografiar** enumera lo que debe mostrar una foto útil.
 - **Primer paso seguro** es lo primero que debes hacer, y **No hagas** es lo que debes evitar.
 
-Algunas fichas llevan a una página de [Resolver un problema](/help/mobile-stocking#solve-a-problem). Las fichas de peces, corales e invertebrados pueden enlazar de vuelta en **Plagas y algas que conviene conocer**.
+Algunas fichas llevan a una página de [Resolver un problema](/help/mobile-stocking#solve-a-problem). Las fichas de peces, corales e invertebrados pueden enlazar de vuelta en **Plagas, algas y polizones que conviene conocer**.
 
 ## Identificar una plaga {#finder}
 

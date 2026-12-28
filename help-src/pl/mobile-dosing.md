@@ -2,7 +2,7 @@
 title: Produkty dozujące i kalkulator dawek
 description: Sprawdź stężenie swoich produktów do alkaliczności, wapnia i magnezu, dodaj własne i użyj kalkulatora dawek, żeby policzyć, ile dodać.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora ostrzega o tym, co wie. Brak ostrzeżenia nie znaczy, że dwa produkty są 
 :::
 
 Sprawdzenie nigdy nie proponuje dawki, nie sprawdza ilości ani godzin i nie zmienia Twojego harmonogramu.
+
+Kontrola wymienia też Twoje zagrożone zwierzęta, po **Zagrożone w twoim akwarium:**.
 

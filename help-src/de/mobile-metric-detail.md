@@ -2,7 +2,7 @@
 title: Einen Wasserwert genauer ansehen
 description: Tippe auf ein Widget, um den ganzen Verlauf eines Wasserwerts zu sehen, Quellen zu vergleichen, einen falschen Messwert auszuschließen und Sondenpflege festzuhalten.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ Die spezifische Dichte (SG) zeigt immer drei oder vier Nachkommastellen, aus 1,0
 - **30 T. Hoch** und **30 T. Tief** sind gestrichelte Linien, die die Extreme der letzten 30 Tage zeigen.
 - Ein hohler Punkt ist ein Messwert, den du ausgeschlossen hast.
 - Mit eingeschaltetem **Vergleichen** nutzt der zweite Wasserwert die rechte Achse.
+- Bei **pH** und **24h** sind die Stunden, in denen dein Licht an ist, als **Licht an** hinterlegt. Cora nimmt sie aus deinem Beckenprofil, sonst aus dem Zeitplan deiner Lampen.
 
 ## Einen Zeitraum wählen {#choosing-a-range}
 

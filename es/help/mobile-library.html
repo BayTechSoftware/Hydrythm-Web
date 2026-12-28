@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library" class="cur" aria-current="page">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -243,6 +243,10 @@
 <h2 id="how-to">Equipos</h2>
 <p>Toca <strong>Equipos</strong> bajo <strong>Explorar</strong> en la pestaña <strong>Saber</strong>. Las fichas, como calentador o skimmer, explican instalación, cuidado y <strong>Cómo falla y qué hacer</strong>. Donde hay electricidad, la ficha tiene el recuadro <strong>Agua y electricidad</strong>.</p>
 <p>Las fichas están en inglés. El recuadro <strong>Agua y electricidad</strong> sale en el idioma de tu app.</p>
+<h3 id="is-it-working">¿Cómo sé si el mío funciona?</h3>
+<p>Algunas fichas de equipos lo responden con lo que tu acuario registró en los últimos 7 días. El apartado aparece cuando hay suficientes datos.</p>
+<ul><li>Rellenador, filtro de rollo y calentador: el agua que añadió el Red Sea™ ReefATO+, el vellón que usó el ReefMat, la potencia del calentador.</li><li>Bomba de retorno, bomba de corriente y enfriador: cuándo estuvo encendido o apagado el enchufe que Cora registra para él. En el enfriador, junto a la temperatura del agua.</li><li>Skimmer: cuánto subió el vaso cada día, con la <a href="/es/help/mobile-cameras#skimmer-watch">Vigilancia del skimmer</a>, y su enchufe.</li><li>Bombas dosificadoras (Red Sea ReefDose, Neptune™ DŌS): los mL que registró cada cabezal al día, junto a su plan.</li></ul>
+<p>Cora ve el enchufe o los mL, no si la bomba gira o el enfriador enfría. Míralo también tú. Una bomba sin enchufe registrado no muestra nada.</p>
 <h2 id="water-and-power">Agua y electricidad</h2>
 <p>Una página para todos los aparatos. Ábrela desde la lista <strong>Equipos</strong>, desde el recuadro de una ficha o con la búsqueda. Funciona sin conexión.</p>
 <p>Empieza por qué hacer con una persona que ha recibido una descarga. Luego vienen <strong>Notas un hormigueo</strong>, <strong>Los grifos u otros metales también dan hormigueo</strong>, <strong>Solo el acuario da hormigueo, o un aparato está dañado o mojado por dentro</strong> y <strong>Humo o fuego</strong>. Más abajo están los hábitos de <strong>Antes de meter las manos</strong> y lo que <strong>Se instala una vez</strong>.</p>
@@ -256,6 +260,7 @@
 <p>La <a href="/es/help/mobile-pests">biblioteca de Plagas y algas</a> también tiene algas que se cultivan a propósito. Allí toca <strong>Filtros</strong> y elige <strong>Cultivada a propósito</strong>. Una ficha tiene <strong>Cómo cultivarla</strong> y, cuando Cora conoce una prohibición, <strong>Dónde está prohibida</strong>, con el día en que se leyeron los textos oficiales. No es asesoramiento legal. Un lugar que no aparece también puede tener una prohibición, así que pregunta a la autoridad local.</p>
 <h2 id="elements">Química del agua</h2>
 <p>En la pestaña <strong>Saber</strong>, en <strong>Explorar</strong>, <strong>Química del agua</strong> tiene una página para cada valor del agua y cada oligoelemento. Dice qué hace, por qué cambia y qué ayuda, y muestra tus últimos valores junto a tu rango de alerta, o al de Cora si no tienes ninguno. Las explicaciones están en inglés.</p>
+<p>La página del pH también indica las horas en que tus luces están encendidas, si Cora las conoce por el perfil del acuario o el programa de tus luces.</p>
 <h2 id="compare">Comparar</h2>
 <p>Toca <strong>Comparar</strong> en una lista o en una ficha y elige dos o tres del mismo tipo. Los datos clave se muestran uno al lado del otro. Una comparación de peces también comprueba cada uno con tu acuario.</p>
 <p>Toca <strong>Cómo distinguirlos</strong> para ver lo que dice cada ficha sobre las marcas, el aspecto de joven y de adulto y qué foto ayudaría. A veces una foto no basta, y Cora lo dice. Toca <strong>Ver todos los datos</strong> para volver.</p>
@@ -275,7 +280,7 @@
 <p>Las fichas nuevas llegan sin reiniciar la app. Cora las busca cuando vuelves a la app o abres la pestaña <strong>Saber</strong>. Una ficha que tienes abierta no cambia mientras la lees.</p>
 <p> Para comprobar un animal con tu acuario antes de comprarlo, consulta <a href="/es/help/mobile-stocking">Antes de comprar un animal</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-journeys"><span>Anterior</span><b>Itinerarios guiados</b></a><a class="pn-n" href="/es/help/mobile-supplements"><span>Siguiente</span><b>La Biblioteca de suplementos</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-27.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-27.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -666,7 +671,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -228,7 +228,7 @@
 <p>Each head except a Supplement or Food head also has a <strong>Largest dose by hand</strong> limit, so a typo can't turn a manual dose into something far bigger than you meant. Supplement and Food heads keep a small, fixed ceiling instead. Once that limit is set, the head can also have a <strong>Daily limit for automations and the Assistant</strong>, which replaces the default of 10 mL a day.</p>
 <h2 id="red-sea">Red Sea ReefBeat</h2>
 <p>Each Red Sea unit has a page that fits what it does:</p>
-<div class="tw"><table class="stack"><thead><tr><th>Unit</th><th>Page shows</th><th>You can</th></tr></thead><tbody><tr><td data-th="Unit"><a href="#reefdose">ReefDose</a></td><td data-th="Page shows">Each head, its container and what it has dosed</td><td data-th="You can">Dose, change the daily dose</td></tr><tr><td data-th="Unit"><a href="#reefrun">ReefRun</a></td><td data-th="Page shows">Return and skimmer pump speed and state</td><td data-th="You can">Change speed, switch a pump</td></tr><tr><td data-th="Unit"><a href="#reefmat">ReefMat</a></td><td data-th="Page shows">Remaining roll, in days and metres</td><td data-th="You can">Advance the mat</td></tr><tr><td data-th="Unit"><a href="#reefato">ReefATO+</a></td><td data-th="Page shows">Reservoir level and top-off activity</td><td data-th="You can">Set a reservoir alert</td></tr></tbody></table></div>
+<div class="tw"><table class="stack"><thead><tr><th>Unit</th><th>Page shows</th><th>You can</th></tr></thead><tbody><tr><td data-th="Unit"><a href="#reefdose">ReefDose</a></td><td data-th="Page shows">Each head, its container and what it has dosed</td><td data-th="You can">Dose, change the daily dose</td></tr><tr><td data-th="Unit"><a href="#reefrun">ReefRun</a></td><td data-th="Page shows">Return and skimmer pump speed and state</td><td data-th="You can">Change speed, switch a pump</td></tr><tr><td data-th="Unit"><a href="#reefmat">ReefMat</a></td><td data-th="Page shows">Remaining roll, in days and metres</td><td data-th="You can">Advance the mat, set <strong>ReefMat settings</strong>, register a new roll</td></tr><tr><td data-th="Unit"><a href="#reefato">ReefATO+</a></td><td data-th="Page shows">Reservoir level and top-off activity</td><td data-th="You can">Set a reservoir alert</td></tr></tbody></table></div>
 <p>When you're away from the unit's network, Cora Mobile sends Red Sea commands through a Cora Max on the tank. If no Cora Max can do it, the page says so and nothing is sent.</p>
 <h2 id="reefdose">ReefDose</h2>
 <figure class="shot phone"><button type="button" class="zoom" aria-label="Enlarge: A ReefDose 4 page in Cora Mobile"><img src="/help/img/mobile-reefdose.webp" alt="A ReefDose 4 page in Cora Mobile" width="620" height="1347" loading="lazy" decoding="async"></button><figcaption>Status, heads and today's total, Use doser for consumption, then each dosing head.</figcaption></figure>
@@ -239,6 +239,9 @@
 <p>ReefRun controls return and skimmer pumps. It isn't a wave pump. You can change a pump's speed, switch it on or off, and adjust skimmer settings.</p>
 <h2 id="reefmat">ReefMat</h2>
 <p>The ReefMat page shows how much roll is left, in days and metres. Tap <strong>Advance now</strong> to move the mat on by hand. Cora asks <strong>Advance the mat now?</strong> first. You can also set a refill alert for the roll.</p>
+<p>Open <strong>Settings</strong> in the three-dot menu and tap <strong>ReefMat settings</strong>:</p>
+<ul><li><strong>Scheduled advance</strong> turns on a fixed-time advance, separate from the auto-advance sensor already on the page. Turn it on and set how often, and how far each advance moves the mat.</li><li><strong>ReefMat model</strong> and <strong>Motor position</strong> (<strong>Left</strong> or <strong>Right</strong>) tell Cora which unit and orientation you have.</li></ul>
+<p>After you load a new roll, tell Cora with <strong>New roll</strong>: its thickness, and its outer diameter if you know it. <strong>Advance now</strong> only moves the mat you already have loaded.</p>
 <h2 id="reefato">ReefATO+</h2>
 <p>The ReefATO+ page shows the reservoir level and recent top-offs. Set a reservoir alert with <strong>Alerts</strong> in the three-dot menu. Cora estimates how many days the reservoir has left from recent top-off use, and you can ask the Assistant about it too.</p>
 <h3 id="reefato-timed">Timed top-off</h3>
@@ -283,7 +286,7 @@
 <h2 id="what-happens-after-you-change-something">What happens after you change something</h2>
 <p>Every change is recorded in the <a href="/help/mobile-activity">Activity Log</a>, with the surface it came from. If a device doesn't accept a change, that's recorded there too.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-connections"><span>Previous</span><b>Connecting your equipment</b></a><a class="pn-n" href="/help/mobile-schedules"><span>Next</span><b>Scheduling equipment</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-27.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-27.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -674,7 +677,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

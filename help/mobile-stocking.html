@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -211,6 +211,8 @@
 <ul><li><strong>Space</strong>, with <strong>Swimming space</strong> and <strong>Bioload</strong> for your fish. Bioload is only a guide from adult length and tank size. Filtration and feeding change it.</li><li><strong>Checks to plan for</strong>.</li><li><strong>Suggested order</strong> for adding them.</li><li><strong>Missing data</strong>, so you know what couldn't be checked.</li></ul>
 <p>Tap <strong>Save plan</strong> to keep it in your saved lists. When you've bought an animal, tap <strong>Bought it: add to tank</strong>.</p>
 <p>Cora Max shows the saved plan too, to look at: open <strong>Cora Knowledge</strong>, <strong>Tools</strong>, then <strong>Stocking plan</strong> under <strong>Plan</strong>. You change it on your phone. See also <a href="/help/mobile-library#continue">Continue on the other device</a>.</p>
+<h3 id="compare-plans">Compare two plans</h3>
+<p>Under <strong>Planned</strong>, tap <strong>Compare the plan without it</strong> on an animal. <strong>Compare two plans</strong> shows your plan beside the plan without it: space, bioload, what to avoid or watch, and what goes in last. <strong>Put another animal in its place</strong> tries a swap. Nothing changes until you choose <strong>Use this plan</strong> or <strong>Keep mine</strong>.</p>
 <h2 id="clean-up-crew">Clean-up crew planner</h2>
 <p>Under <strong>What do you see?</strong>, tick the problems you have, or <strong>No visible problem</strong>, and say whether the floor is sand or bare. Cora shows which clean-up jobs have no animal and which animals in your tank already cover a job. It also warns about animals that may go hungry, compete for the same food or be eaten or harassed.</p>
 <p>For a missing job it lists animals to consider, and ones to avoid in your tank. Tap <strong>Add to plan</strong> to check one in the stocking plan.</p>
@@ -241,7 +243,7 @@
 <h3 id="full-tank">When the tank is already full</h3>
 <p>Cora has a stocking guide. It adds up the adult length of all your fish and compares it with your display tank. If your fish are above the guide, or a new fish would take them above it, Cora says so in <strong>Suggested additions</strong>, on the fish's card and in <strong>Should I buy it?</strong>. You still see the fish, because the decision is yours. The guide is an estimate: your filtration and each fish matter too. If the adult size of one of your fish is not known, Cora says that it cannot tell how full the tank is.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-activity"><span>Previous</span><b>Activity Log and timeline</b></a><a class="pn-n" href="/help/mobile-reef-buddy"><span>Next</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-27.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-27.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -632,7 +634,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

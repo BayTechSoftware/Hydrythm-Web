@@ -133,6 +133,17 @@ Diğer sorun sayfaları için [Bir canlı almadan önce](/help/mobile-stocking#s
 
 Kartlar İngilizcedir. **Su ve elektrik** kutusu uygulama dilinizdedir.
 
+### Benimkinin çalıştığını nasıl anlarım? {#is-it-working}
+
+Bazı ekipman kartları bunu akvaryumunuzun son 7 günde kaydettiklerinden yanıtlar. Bu bölüm, yeterli kayıt olunca görünür.
+
+- Otomatik su tamamlama, rulo filtre ve ısıtıcı: Red Sea ReefATO+’nın eklediği su, ReefMat’in kullandığı elyaf, ısıtıcının gücü.
+- Dönüş pompası, dalga motoru ve soğutucu: Cora’nın onun için kaydettiği prizin ne zaman açık ya da kapalı olduğu. Soğutucuda su sıcaklığının yanında.
+- Skimmer: kabın her gün ne kadar yükseldiği ([Skimmer Gözcüsü](/help/mobile-cameras#skimmer-watch)) ve prizi.
+- Dozaj pompaları (Red Sea ReefDose, Neptune DŌS): her kafanın günlük kaydettiği mL, planının yanında.
+
+Cora prizi ya da mL’yi görür, pompanın döndüğünü ya da soğutucunun soğuttuğunu değil. Kendiniz de bakın. Prizi kaydedilmeyen bir pompa için hiçbir şey görünmez.
+
 ## Su ve elektrik {#water-and-power}
 
 Tüm cihazlar için tek sayfa. **Ekipman** listesinden, bir karttaki kutudan ya da aramadan açın. Çevrimdışı da çalışır.
@@ -160,6 +171,8 @@ ULNS, frag veya dKH ne demek? **A’dan Z’ye resif sözlüğü** sayfasını *
 ## Su kimyası {#elements}
 
 **Bilgi** sekmesinde **Keşfet** altındaki **Su kimyası**, her su değeri ve eser element için bir sayfa içerir. Ne işe yaradığını, neden değiştiğini ve neyin yardımcı olduğunu anlatır, son değerlerinizi uyarı aralığınızın, yoksa Cora'nın aralığının yanında gösterir. Açıklamalar İngilizcedir.
+
+Cora, akvaryum profilinizden ya da ışıklarınızın programından biliyorsa, pH sayfası ışıklarınızın açık olduğu saatleri de söyler.
 
 ## Karşılaştırma {#compare}
 

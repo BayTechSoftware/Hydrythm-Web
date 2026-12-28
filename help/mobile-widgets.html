@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -237,7 +237,7 @@
 <p>Set what comes first with <strong>Show remaining as</strong>: <strong>Days</strong> or <strong>Milliliters (mL)</strong>. A ReefDose head with no name of its own is shown as the device name followed by "head" and its number. A Jecod doser tile is read only and shows the daily plan, because Jecod doesn't report how much is left in the bottle.</p>
 <p>A Versa base with more than one head, such as a VX-4, can be one tile, like a ReefDose. In the editor, under <strong>Doser</strong>, pick the entry with the base's name and its number of heads, for example <em>Versa base (4 heads)</em>. The tile shows the base's name and one row per head: what's left, and what the head has dosed today against its target, for example <em>5 / 12 mL</em>. The target is the head's own schedule for the day. A badge next to the name counts the heads that need a look. Tap a head to open its page.</p>
       <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-dashboard-editing"><span>Previous</span><b>Editing your dashboard</b></a><a class="pn-n" href="/help/mobile-sharing"><span>Next</span><b>Sharing your tank</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-22.</p>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-22.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -628,7 +628,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

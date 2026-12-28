@@ -133,6 +133,17 @@ Tap **Equipment** under **Explore** on the **Knowledge** tab. The cards, such as
 
 The cards are in English. The **Water and power** box is in your app language.
 
+### How do I know mine is working? {#is-it-working}
+
+Some equipment cards answer this from what your own tank recorded in the last 7 days. The part appears once there is enough recorded.
+
+- Top off, roller filter and heater: the water the Red Sea ReefATO+ added, the fleece the ReefMat used, the heater's power.
+- Return pump, wavemaker and chiller: when the socket Cora records for it was on or off. For a chiller, beside the water temperature.
+- Skimmer: how much the cup rose each day, from [Skimmer Watch](/help/mobile-cameras#skimmer-watch), and its socket.
+- Dosing pumps (Red Sea ReefDose, Neptune DŌS): the mL each head recorded per day, beside its plan.
+
+Cora sees the socket or the mL, not whether the pump turns or the chiller cools. Look for yourself too. A pump with no recorded socket shows nothing.
+
 ## Water and power {#water-and-power}
 
 One page for all devices. Open it from the **Equipment** list, from the box on a card, or through search. It works offline.
@@ -160,6 +171,8 @@ The [Pests and Algae Library](/help/mobile-pests) also has algae that people gro
 ## Water chemistry {#elements}
 
 Under **Explore** on the **Knowledge** tab, **Water chemistry** has a page for each water value and trace element. It says what it does, why it moves and what helps, and shows your last values beside your alert range, or Cora's range if you have none. The explanations are in English.
+
+The pH page also names the hours your lights are on, if Cora knows them from your tank profile or your lights' schedule.
 
 ## Compare {#compare}
 

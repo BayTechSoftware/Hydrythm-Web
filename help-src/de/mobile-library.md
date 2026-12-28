@@ -133,6 +133,17 @@ Tippe auf dem Tab **Wissen** unter **Entdecken** auf **Technik**. Die Karten, et
 
 Die Karten sind auf Englisch. Der Kasten **Wasser und Strom** ist in deiner App-Sprache.
 
+### Woher weiß ich, dass meins funktioniert? {#is-it-working}
+
+Manche Technikkarten beantworten das aus dem, was dein Becken in den letzten 7 Tagen erfasst hat. Der Teil erscheint, sobald genug erfasst ist.
+
+- Nachfüllanlage, Vliesfilter und Heizer: das Wasser, das die Red Sea ReefATO+ nachgefüllt hat, das Vlies, das der ReefMat verbraucht hat, die Leistung des Heizers.
+- Rückförderpumpe, Strömungspumpe und Kühler: wann die Steckdose, die Cora dafür erfasst, an oder aus war. Beim Kühler neben der Wassertemperatur.
+- Abschäumer: wie viel der Becher pro Tag gestiegen ist, vom [Skimmer-Wächter](/help/mobile-cameras#skimmer-watch), und seine Steckdose.
+- Dosierpumpen (Red Sea ReefDose, Neptune DŌS): die mL, die jeder Kopf pro Tag erfasst hat, neben seinem Plan.
+
+Cora sieht die Steckdose oder die mL, nicht ob die Pumpe dreht oder der Kühler kühlt. Schau auch selbst nach. Eine Pumpe ohne erfasste Steckdose zeigt nichts.
+
 ## Wasser und Strom {#water-and-power}
 
 Eine Seite für alle Geräte. Du öffnest sie aus der Liste **Technik**, über den Kasten auf einer Karte oder über die Suche. Sie funktioniert offline.
@@ -160,6 +171,8 @@ Die [Bibliothek für Schädlinge und Algen](/help/mobile-pests) hat auch Algen, 
 ## Wasserchemie {#elements}
 
 Auf dem Tab **Wissen** unter **Entdecken** hat **Wasserchemie** eine Seite für jeden Wasserwert und jedes Spurenelement. Sie sagt, was es bewirkt, warum es sich ändert und was hilft, und zeigt deine letzten Werte neben deinem Alarmbereich, oder neben Coras Bereich, wenn du keinen hast. Die Erklärungen sind auf Englisch.
+
+Die pH-Seite nennt außerdem die Stunden, in denen dein Licht an ist, wenn Cora sie aus deinem Beckenprofil oder dem Zeitplan deiner Lampen kennt.
 
 ## Vergleichen {#compare}
 

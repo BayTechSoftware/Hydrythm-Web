@@ -1,5 +1,5 @@
 ---
-title: Szkodniki, glony i nieznani goście
+title: Szkodniki, glony i pasażerowie na gapę
 description: Sprawdzaj szkodniki, glony i nieszkodliwych gości w Cora Mobile i ustal, czym może być to, co widzisz w akwarium.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-Część **Szkodniki i glony** opisuje to, co pojawia się w akwarium rafowym, choć nikt tego nie kupił: szkodniki, glony i gości, którzy nie szkodzą.
+Część **Szkodniki, glony i pasażerowie na gapę** opisuje to, co pojawia się w akwarium rafowym, choć nikt tego nie kupił: szkodniki, glony i gości, którzy nie szkodzą.
 
 Znajdziesz ją w sekcji **Odkrywaj** na karcie **Wiedza**. Pole wyszukiwania na górze tej karty też znajduje te karty.
 
@@ -30,7 +30,7 @@ Karta zaczyna się od oznaczenia, potem są zasady bezpieczeństwa. Niżej znajd
 - **Co sfotografować** wymienia, co powinno być widać na przydatnym zdjęciu.
 - **Pierwszy bezpieczny krok** to rzecz, którą robisz najpierw, a **Czego nie robić** to rzeczy, których należy unikać.
 
-Niektóre karty prowadzą do strony w części [Rozwiąż problem](/help/mobile-stocking#solve-a-problem). Karty ryb, korali i bezkręgowców mogą odsyłać z powrotem w części **Szkodniki i glony, o których warto wiedzieć**.
+Niektóre karty prowadzą do strony w części [Rozwiąż problem](/help/mobile-stocking#solve-a-problem). Karty ryb, korali i bezkręgowców mogą odsyłać z powrotem w części **Szkodniki, glony i pasażerowie na gapę, o których warto wiedzieć**.
 
 ## Rozpoznaj szkodnika {#finder}
 

@@ -65,6 +65,10 @@ Planı kaydedilen listelerinizde tutmak için **Planı kaydet**'e dokunun. Bir c
 
 Cora Max de kayıtlı planı yalnızca görüntülemek üzere gösterir: **Cora Knowledge**, **Araçlar**, ardından **Planla** altında **Stok planı**. Planı telefondan değiştirirsiniz. Ayrıca bkz. [Diğer cihazda devam edin](/help/mobile-library#continue).
 
+### İki planı karşılaştır {#compare-plans}
+
+**Planlanan** altında bir canlıda **Planı onsuz karşılaştır** seçeneğine dokunun. **İki planı karşılaştır**, planınızı onsuz planla yan yana gösterir: yer, biyolojik yük, kaçınılacaklar ve izlenecekler, en son eklenecek olan. **Yerine başka bir hayvan koy** ile bir değişimi deneyin. **Bu planı kullan** ya da **Benimkini koru** seçilene kadar hiçbir şey değişmez.
+
 ## Temizlik ekibi planlayıcısı {#clean-up-crew}
 
 **Ne görüyorsunuz?** altında yaşadığınız sorunları ya da **Görünür bir sorun yok** seçeneğini işaretleyin ve tabanın kum mu çıplak mı olduğunu söyleyin. Cora hangi temizlik işlerinin canlısı olmadığını ve akvaryumunuzdaki hangi canlıların bir işi zaten yaptığını gösterir. Aç kalabilecek, aynı yem için yarışacak ya da yenebilecek veya rahatsız edilebilecek canlılar için de uyarır.

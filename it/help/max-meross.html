@@ -127,7 +127,7 @@
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
 <li><a href="/it/help/mobile-library">La libreria di pesci, coralli e invertebrati</a></li>
 <li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
-<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e clandestini</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -205,7 +205,7 @@
 <h2 id="troubleshooting">Risoluzione dei problemi</h2>
 <ul><li><em>La ciabatta non viene trovata.</em> Controlla che sia accesa, che sia stata configurata prima nell'app Meross e che sia sulla stessa rete a 2.4 GHz del tuo Cora Max. Poi tocca <strong>Cerca di nuovo</strong>.</li><li><em>L'accesso non riesce.</em> Controlla e-mail e password accedendo all'app Meross. Se Meross chiede un codice, inseriscilo. Cora non conserva la tua password, quindi puoi accedere di nuovo quando vuoi.</li><li><em>Un comando viene rifiutato mentre la ciabatta è offline.</em> Non è stato inviato nulla. Controlla che la ciabatta abbia corrente e Wi-Fi e che il tuo Cora Max sia acceso e online. La ciabatta torna da sola quando ricomincia a comunicare.</li><li><em>La ciabatta ha cambiato indirizzo.</em> Non devi fare nulla. Cora Max la ritrova.</li></ul>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/max-devices"><span>Precedente</span><b>Dispositivi e salute dei dispositivi</b></a><a class="pn-n" href="/it/help/max-alerts"><span>Successivo</span><b>Avvisi su Cora Max</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-12-22.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.444 e Cora Mobile 1.4.88. Ultimo controllo il 2026-12-22.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=ff00d60ec1').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -65,6 +65,10 @@ Tocca **Salva piano** per tenerlo tra le schede salvate. Quando hai comprato un 
 
 Anche Cora Max mostra il piano salvato, solo da consultare: apri **Cora Knowledge**, **Strumenti**, poi **Piano di popolamento** sotto **Pianifica**. Lo modifichi dal telefono. Vedi anche [Continua sull'altro dispositivo](/help/mobile-library#continue).
 
+### Confronta due piani {#compare-plans}
+
+In **Pianificati**, tocca **Confronta il piano senza questo animale** su un animale. **Confronta due piani** mette il tuo piano accanto a quello senza: spazio, carico organico, cosa evitare o tenere d'occhio e cosa entra per ultimo. **Metti un altro animale al suo posto** prova uno scambio. Non cambia nulla finché non scegli **Usa questo piano** o **Tieni il mio**.
+
 ## La squadra di pulizia {#clean-up-crew}
 
 Sotto **Cosa vedi?**, spunta i problemi che hai, oppure **Nessun problema visibile**, e di' se il fondo è di sabbia o nudo. Cora mostra quali lavori di pulizia non hanno un animale e quali animali della tua vasca ne coprono già uno. Avvisa anche di animali che possono soffrire la fame, competere per lo stesso cibo o essere mangiati o molestati.

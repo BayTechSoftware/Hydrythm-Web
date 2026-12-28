@@ -65,6 +65,10 @@ Dotknij **Zapisz plan**, żeby zachować go na zapisanych listach. Po zakupie zw
 
 Cora Max też pokazuje zapisany plan, tylko do wglądu: otwórz **Cora Knowledge**, **Narzędzia**, potem **Plan obsady** w części **Zaplanuj**. Zmieniasz go na telefonie. Zobacz też [Kontynuuj na drugim urządzeniu](/help/mobile-library#continue).
 
+### Porównaj dwa plany {#compare-plans}
+
+W części **Planowane** dotknij przy zwierzęciu **Porównaj plan bez niego**. **Porównaj dwa plany** stawia Twój plan obok planu bez niego: miejsce, obciążenie biologiczne, czego unikać i co obserwować oraz kto trafia na końcu. **Wstaw inne zwierzę na jego miejsce** pozwala sprawdzić zamianę. Nic się nie zmienia, dopóki nie wybierzesz **Użyj tego planu** lub **Zostaw mój**.
+
 ## Planer ekipy sprzątającej {#clean-up-crew}
 
 W części **Co widzisz?** zaznacz swoje problemy albo **Brak widocznego problemu** i podaj, czy dno to piasek, czy gołe szkło. Cora pokazuje, które zadania sprzątające nie mają zwierzęcia i które Twoje zwierzęta już je wykonują. Ostrzega też o zwierzętach, które mogą głodować, konkurować o ten sam pokarm albo zostać zjedzone lub nękane.

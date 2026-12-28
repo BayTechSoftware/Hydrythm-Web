@@ -1,5 +1,5 @@
 ---
-title: Schädlinge, Algen und unbekannte Gäste
+title: Schädlinge, Algen und blinde Passagiere
 description: Schädlinge, Algen und harmlose Gäste in Cora Mobile nachschlagen und mit der Suche eingrenzen, was etwas in deinem Becken sein könnte.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-**Schädlinge und Algen** behandelt, was in einem Riffbecken auftaucht, ohne dass du es gekauft hast: Schädlinge, Algen und Gäste, die nichts anrichten.
+**Schädlinge, Algen und blinde Passagiere** behandelt, was in einem Riffbecken auftaucht, ohne dass du es gekauft hast: Schädlinge, Algen und Gäste, die nichts anrichten.
 
 Du findest ihn unter **Entdecken** auf dem Tab **Wissen**. Das Suchfeld oben auf diesem Tab findet diese Karten auch.
 
@@ -30,7 +30,7 @@ Die Karte beginnt mit der Einstufung, dann kommen die Sicherheitshinweise. Weite
 - **Was du fotografieren solltest** nennt, was ein nützliches Bild zeigen sollte.
 - **Erster sicherer Schritt** ist das, was du zuerst tust, und **Bitte nicht** das, was du lassen solltest.
 
-Manche Karten führen zu einer Seite in [Ein Problem lösen](/help/mobile-stocking#solve-a-problem). Karten von Fischen, Korallen und Wirbellosen können unter **Wichtige Schädlinge und Algen** zurückverweisen.
+Manche Karten führen zu einer Seite in [Ein Problem lösen](/help/mobile-stocking#solve-a-problem). Karten von Fischen, Korallen und Wirbellosen können unter **Wichtige Schädlinge, Algen und blinde Passagiere** zurückverweisen.
 
 ## Schädling bestimmen {#finder}
 

@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -211,6 +211,8 @@
 <ul><li><strong>Espacio</strong>, con <strong>Espacio para nadar</strong> y <strong>Carga biológica</strong> para tus peces. La carga biológica es solo una orientación según la longitud adulta y el tamaño del acuario. El filtrado y la alimentación la cambian.</li><li><strong>Comprobaciones a tener en cuenta</strong>.</li><li><strong>Orden sugerido</strong> para añadirlos.</li><li><strong>Datos que faltan</strong>, para que sepas qué no se pudo comprobar.</li></ul>
 <p>Toca <strong>Guardar plan</strong> para dejarlo en tus listas guardadas. Cuando hayas comprado un animal, toca <strong>Comprado: añadir al acuario</strong>.</p>
 <p>Cora Max también muestra el plan guardado, solo para verlo: abre <strong>Cora Knowledge</strong>, <strong>Herramientas</strong> y después <strong>Plan de población</strong> en <strong>Planificar</strong>. Lo cambias en el teléfono. Consulta también <a href="/es/help/mobile-library#continue">Continuar en el otro dispositivo</a>.</p>
+<h3 id="compare-plans">Comparar dos planes</h3>
+<p>En <strong>Previstos</strong>, toca <strong>Comparar el plan sin este animal</strong> en un animal. <strong>Comparar dos planes</strong> pone tu plan junto al plan sin él: espacio, carga biológica, qué evitar o vigilar y cuál entra en último lugar. <strong>Poner otro animal en su lugar</strong> prueba un cambio. Nada cambia hasta que elijas <strong>Usar este plan</strong> o <strong>Conservar el mío</strong>.</p>
 <h2 id="clean-up-crew">Planificador del equipo de limpieza</h2>
 <p>En <strong>¿Qué ves?</strong>, marca los problemas que tienes, o <strong>Ningún problema visible</strong>, e indica si el fondo es de arena o desnudo. Cora muestra qué tareas de limpieza no tienen ningún animal y qué animales de tu acuario ya cubren una. También avisa de animales que pueden pasar hambre, competir por la misma comida o ser devorados o acosados.</p>
 <p>Para una tarea sin cubrir enumera animales a considerar, y los que conviene evitar en tu acuario. Toca <strong>Añadir al plan</strong> para comprobar uno en el plan de población.</p>
@@ -241,7 +243,7 @@
 <h3 id="full-tank">Cuando el acuario ya está lleno</h3>
 <p>Cora tiene una guía de población. Suma la longitud adulta de todos tus peces y la compara con tu acuario principal. Si tus peces superan la guía, o un pez nuevo los haría superarla, Cora lo dice en <strong>Incorporaciones sugeridas</strong>, en la ficha del pez y en <strong>¿Lo compro?</strong>. Sigues viendo el pez, porque la decisión es tuya. La guía es una estimación: tu filtrado y cada pez también cuentan. Si no se conoce el tamaño adulto de uno de tus peces, Cora dice que no puede saber lo lleno que está el acuario.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-activity"><span>Anterior</span><b>Registro de actividad y línea de tiempo</b></a><a class="pn-n" href="/es/help/mobile-reef-buddy"><span>Siguiente</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-27.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-27.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -632,7 +634,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

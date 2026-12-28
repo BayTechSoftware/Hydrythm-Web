@@ -1,5 +1,5 @@
 ---
-title: Pests, algae and unknown guests
+title: Pests, algae and hitchhikers
 description: Look up pests, algae and harmless guests in Cora Mobile, and use the finder to work out what something in your tank could be.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-The **Pests and Algae Library** covers things that turn up in a reef tank without being bought: pests, algae and guests that do no harm.
+The **Pests, algae and hitchhikers** covers things that turn up in a reef tank without being bought: pests, algae and guests that do no harm.
 
 You'll find it under **Explore** on the **Knowledge** tab. The search box at the top of that tab finds these cards too.
 
@@ -30,7 +30,7 @@ The card starts with the label, then the safety advice. Further down you'll find
 - **What to photograph** lists what a useful picture should show.
 - **First safe step** is what to do first, and **Do not** is what to avoid.
 
-Some cards link to a page in [Solve a problem](/help/mobile-stocking#solve-a-problem). Cards of fish, corals and invertebrates can link back under **Pests and algae to know about**.
+Some cards link to a page in [Solve a problem](/help/mobile-stocking#solve-a-problem). Cards of fish, corals and invertebrates can link back under **Pests, algae and hitchhikers to know about**.
 
 ## Identify a pest {#finder}
 

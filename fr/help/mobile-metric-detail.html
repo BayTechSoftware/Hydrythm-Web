@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -195,7 +195,7 @@
 <p>L’écran s’ouvre toujours sur 24 h et <strong>Toutes les sources</strong>. Il ne retient pas ce que vous avez choisi la dernière fois.</p>
 <p>La densité (SG) s’affiche toujours avec trois ou quatre décimales : 1,022 ne devient donc pas 1,02. C’est pareil dans Cora Mobile et Cora Max, sur le tableau de bord, dans le graphique et dans la liste des mesures.</p>
 <h2 id="reading-the-chart">Lire le graphique</h2>
-<ul><li>La bande verte est votre plage d’alerte : vous voyez chaque mesure par rapport à elle. Pour changer la plage, faites un appui long sur le widget dans le tableau de bord. Plus de détails dans <a href="/fr/help/mobile-alerts">Alertes et seuils</a>.</li><li>Une ligne pointillée marque une dose notée, pour que vous puissiez rapprocher un changement de ce que vous avez dosé.</li><li><strong>Max. 30 j</strong> et <strong>Min. 30 j</strong> sont des lignes pointillées qui montrent les extrêmes des 30 derniers jours.</li><li>Un point creux est une mesure que vous avez exclue.</li><li>Avec <strong>Comparer</strong> activé, le deuxième paramètre utilise l’axe de droite.</li></ul>
+<ul><li>La bande verte est votre plage d’alerte : vous voyez chaque mesure par rapport à elle. Pour changer la plage, faites un appui long sur le widget dans le tableau de bord. Plus de détails dans <a href="/fr/help/mobile-alerts">Alertes et seuils</a>.</li><li>Une ligne pointillée marque une dose notée, pour que vous puissiez rapprocher un changement de ce que vous avez dosé.</li><li><strong>Max. 30 j</strong> et <strong>Min. 30 j</strong> sont des lignes pointillées qui montrent les extrêmes des 30 derniers jours.</li><li>Un point creux est une mesure que vous avez exclue.</li><li>Avec <strong>Comparer</strong> activé, le deuxième paramètre utilise l’axe de droite.</li><li>Sur le <strong>pH</strong> en <strong>24h</strong>, les heures d'éclairage sont grisées, avec la mention <strong>Lumière allumée</strong>. Cora les prend dans le profil du bac, sinon dans le programme de vos lampes.</li></ul>
 <h2 id="choosing-a-range">Choisir une période</h2>
 <p>Choisissez la période qui correspond à la façon dont le paramètre évolue.</p>
 <div class="tw"><table class="stack"><thead><tr><th>Paramètre</th><th>Période utile</th></tr></thead><tbody><tr><td data-th="Paramètre">pH</td><td data-th="Période utile">24 heures, car il oscille sur un cycle quotidien</td></tr><tr><td data-th="Paramètre">Température</td><td data-th="Période utile">24 heures ou 7 jours</td></tr><tr><td data-th="Paramètre">Alcalinité</td><td data-th="Période utile">7 ou 30 jours</td></tr><tr><td data-th="Paramètre">Oligoéléments</td><td data-th="Période utile">30 jours ou un an</td></tr></tbody></table></div>
@@ -223,7 +223,7 @@
 <p>Vous notez les mesures depuis le tableau de bord, pas depuis cet écran. Touchez <strong>Noter un test</strong>, sous le nom de l’aquarium, et saisissez ce qu’indique votre kit de test. La liste est groupée, et le groupe <strong>Oligoéléments</strong> couvre l’iode, le fer et le cuivre en µg/L, et le potassium en mg/L. Les mesures notées à la main comptent autant que les autres. Elles ont leur propre source et leur propre heure, s’affichent sur le graphique et alimentent Reef Buddy. C’est aussi à elles que Cora compare votre équipement. Si vous voulez qu’un résultat de kit de test s’affiche comme un paramètre à part, distinct de celui d’une sonde, choisissez-le dans <strong>Tests et résultats de laboratoire</strong> de l’<a href="/fr/help/mobile-probes#tests-and-lab-results">Association des paramètres</a>.</p>
 <aside class="cal cal-note"><p class="cal-t">Cora revérifie les saisies qui semblent bizarres</p><p>Si une valeur est loin de là où se trouvait l’aquarium, Cora vous demande de la confirmer avant de l’enregistrer. Cela attrape une virgule mal placée, ou une mesure saisie sous le mauvais paramètre. Une fois confirmée, la mesure est enregistrée comme d’habitude.</p></aside>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-dashboard"><span>Précédent</span><b>Lire votre tableau de bord</b></a><a class="pn-n" href="/fr/help/mobile-dashboard-editing"><span>Suivant</span><b>Modifier votre tableau de bord</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-22.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-12-27.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -614,7 +614,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

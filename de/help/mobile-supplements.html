@@ -127,7 +127,7 @@
 <li><a href="/de/help/mobile-journeys">Geführte Journeys</a></li>
 <li><a href="/de/help/mobile-library">Die Bibliothek für Fische, Korallen und Wirbellose</a></li>
 <li><a href="/de/help/mobile-supplements" class="cur" aria-current="page">Die Supplement-Bibliothek</a></li>
-<li><a href="/de/help/mobile-pests">Schädlinge, Algen und unbekannte Gäste</a></li>
+<li><a href="/de/help/mobile-pests">Schädlinge, Algen und blinde Passagiere</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Einstellungen und Konto</summary><ul>
@@ -200,6 +200,7 @@
 <p>Tippe auf <strong>Wie sicher ist das, und woher es stammt</strong>, um zu sehen, ob Studien, Experten, andere Halter oder nur der Hersteller dahinterstehen.</p>
 <p>Das Feld <strong>Mit dem, was du in … dosierst</strong> vergleicht das Produkt mit den eingerichteten Dosierprodukten des Beckens und den Produkten, die du deinen Dosierköpfen zugeordnet hast: wovon du es getrennt halten sollst, was du vorher lesen sollst und welches deiner Produkte schon dieselbe Aufgabe hat. Die Zeitpläne auf deinen Dosierern werden nicht verglichen. Findet Cora nichts, beweist das nicht, dass das Produkt zusammen mit ihnen sicher ist.</p>
 <p>Cora zeigt auf diesen Seiten keine Menge. <strong>Etikett des Herstellers öffnen</strong> unter den Schritten öffnet das Etikett, dort steht sie. Die Produkttexte sind auf Englisch.</p>
+<p>Die Seite nennt auch die Tiere in deinem Becken, die ein Produkt gefährdet, nach <strong>In deinem Becken gefährdet:</strong>.</p>
 <h2 id="links">Ein Produkt von anderen Seiten aus öffnen</h2>
 <ul><li><strong>Produktkarte öffnen</strong> steht unter einem Produkt in der Dosiereinrichtung deines Beckens, unter <strong>Zählt als</strong> eines Dosierkopfes.</li><li>Ein niedriger Wert in einem Laborbericht (ICP) oder ein niedriger Messwert für Calcium, Alkalinität, Magnesium, Nitrat oder Phosphat bietet <strong>Produkte für mehr …</strong> mit dem Namen des Werts an. Bei hohen Werten erscheint das nicht.</li><li>Die Seite eines Fisches, einer Koralle oder eines Wirbellosen nennt die Arten von Medikamenten, Tauchbädern und Schädlingsmitteln, die für das Tier gefährlich sein können. Tippe auf <strong>Diese Produkte ansehen</strong>, um die Liste zu sehen.</li><li>Auch der Cora Assistant kann Produkte nachschlagen. Frag zum Beispiel: „Was kann ich gegen Bryopsis verwenden?“ Er nennt nie eine Menge.</li><li>Auf Cora Max zeigt ein Dosierkopf, dessen Produkt eine Karte hat, <strong>In der Supplement-Bibliothek</strong>. Das öffnet die Seite des Produkts.</li></ul>
 <h2 id="check-pair">Mit einem anderen Produkt prüfen</h2>
@@ -209,8 +210,8 @@
 <h2 id="mine">Deine eigenen Produkte und Stärken</h2>
 <p>Tippe auf <strong>Meine Produkte und Stärken</strong>, um ein Produkt hinzuzufügen oder die Stärke zu ändern, mit der der Dosierrechner rechnet. Mehr unter <a href="/de/help/mobile-dosing">Dosierprodukte und Dosierrechner</a>.</p>
 <p>Fehlt etwas oder stimmt etwas nicht? Tippe in einer Liste auf <strong>Produkt fehlt? Vorschlagen</strong> oder auf der Seite eines Produkts auf <strong>Problem melden</strong>.</p>
-      <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-library"><span>Zurück</span><b>Die Bibliothek für Fische, Korallen und Wirbellose</b></a><a class="pn-n" href="/de/help/mobile-pests"><span>Weiter</span><b>Schädlinge, Algen und unbekannte Gäste</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.443 und Cora Mobile 1.4.87. Zuletzt geprüft am 2026-12-27.</p>
+      <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-library"><span>Zurück</span><b>Die Bibliothek für Fische, Korallen und Wirbellose</b></a><a class="pn-n" href="/de/help/mobile-pests"><span>Weiter</span><b>Schädlinge, Algen und blinde Passagiere</b></a></nav>
+      <p class="stamp">Geschrieben für Cora Max 0.28.444 und Cora Mobile 1.4.88. Zuletzt geprüft am 2026-12-27.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -601,7 +602,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=8286690f66').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=9128ea181f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -28,11 +28,43 @@ Manche Tierkarten haben die Taste **Nebeneinander vergleichen**. Sie stellt das 
 
 ## Mein Riff {#my-reef}
 
-Diese Ansicht hat **Verträglichkeit im Becken**, **Mein Besatz**, **Hilf Cora, mehr zu prüfen**, das Tagebuch und, wenn es etwas vorzuschlagen gibt, **Lesenswert für dein Riff**. **Vorschläge für neue Tiere** und **Gemerkt und Wunschlisten** findest du auf deinem Handy.
+Diese Ansicht hat **Verträglichkeit im Becken**, **Mein Besatz**, **Hilf Cora, mehr zu prüfen**, das Tagebuch und, wenn es etwas vorzuschlagen gibt, **Lesenswert für dein Riff**. **Vorschläge für neue Tiere** steht unter **Werkzeuge**. **Gemerkt und Wunschlisten** findest du auf deinem Handy.
 
 ## Werkzeuge {#tools}
 
-Hier sind **Ein Problem lösen** mit den Notfällen, **Riffwörter von A bis Z**, **Soll ich es kaufen?**, **Besatzplan**, **Verträglichkeit im Becken**, **Ein neues Becken einfahren**, **Wartung** und **ICP-Berichte**. Den Besatzplan siehst du nur an: Du änderst ihn auf dem Handy. **Putztrupp** und **Dosierprodukte prüfen** findest du auf deinem Handy.
+Hier sind **Ein Problem lösen** mit den Notfällen, **Riffwörter von A bis Z**, **Soll ich es kaufen?**, **Besatzplan**, **Korallenkarte**, **Putztrupp-Planer**, **Verträglichkeit im Becken**, **Vorschläge für neue Tiere**, **Ein neues Becken einfahren**, **Wartung**, **ICP-Berichte**, **Fütterungsroutine** und **ICP-Trends**. Den Besatzplan siehst du nur an: Du änderst ihn auf dem Handy. Darin zeigt **Den Plan ohne dieses Tier vergleichen** beide Pläne nebeneinander. **Dosierprodukte prüfen** findest du auf deinem Handy.
+
+## Korallenkarte {#coral-map}
+
+Die **Korallenkarte** zeigt dein Beckenfoto mit den Markierungen, die du auf dem Handy gesetzt hast. Solange das Foto nicht da ist, zum Beispiel offline, zeichnet sie die Front deines Beckens aus den Markierungen. Tippe auf eine Koralle für ihr Licht, ihre Strömung und den Abstand zu den Nachbarn. Licht und Abstände sind Schätzungen. Markierungen änderst du auf dem Handy, siehe [Korallenkarte](/help/mobile-stocking#coral-map).
+
+## Putztrupp-Planer {#clean-up-crew}
+
+Unter **Was siehst du?** hakst du die Probleme an und wählst mit oder ohne Sand. Cora zeigt, für welche Aufgaben ein Tier fehlt, welche Tiere sie übernehmen könnten und welche deiner Tiere das schon tun. Tippe auf ein Tier für seine Karte. In einen Plan nimmst du es auf dem Handy auf.
+
+## Fütterungsroutine {#feeding}
+
+Die **Fütterungsroutine** zeigt den gespeicherten Plan des Beckens, was heute zum Füttern notiert wurde und was deine Tiere fressen. Hier siehst du nur: Ändern kannst du auf dem Handy.
+
+## Vorschläge für neue Tiere {#suggested}
+
+**Vorschläge für neue Tiere** listet Fische, Korallen und Wirbellose für das gezeigte Becken. Tippe auf eines für seine Karte oder auf **Mehr Ideen zeigen**. Tiere, die du mit **Nichts für mich** markiert hast, fehlen in der Liste. Markiert wird auf dem Handy. Nichts davon ist ein Rat zum Kauf.
+
+## Ein Produkt mit einem anderen prüfen {#check-pair}
+
+Öffne unter **Supplemente** ein Produkt, tippe auf **Mit einem anderen Produkt prüfen** und wähl das zweite. Du bekommst dieselbe Prüfung wie auf dem Handy. Findet sie nichts, heißt das nicht, dass beide zusammen sicher sind.
+
+## ICP-Trends {#icp-trends}
+
+**ICP-Trends** zeigt ein Element über deine Laborberichte, mit seinem Bereich, und **Größte Veränderungen**. Dafür braucht es zwei Berichte deines Beckenwassers.
+
+## pH und dein Licht {#ph-lights}
+
+Kennt Cora deine Lichtzeiten, nennt die pH-Seite unter **Wasserchemie** sie, und das 24-h-Diagramm für pH hinterlegt sie als **Licht an**.
+
+## Woher weiß ich, dass meins funktioniert? {#is-it-working}
+
+Manche Karten unter **Technik** beantworten das aus den letzten 7 Tagen deines Beckens: Nachfüllanlage, Vliesfilter, Heizer, Abschäumer (der Becher, vom Skimmer-Wächter) und Dosierpumpen (ReefDose und Neptune DŌS, die erfassten mL pro Tag). Cora sieht, was erfasst wurde, nicht ob das Gerät selbst läuft. Bei Rückförderpumpe, Strömungspumpe, Abschäumer-Steckdose und Kühler kommt die Antwort aus der Steckdose: ob sie an oder aus war.
 
 ## Anleitungen, Riffwörter und Wasser und Strom {#guides}
 

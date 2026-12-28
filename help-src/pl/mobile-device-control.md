@@ -113,7 +113,7 @@ Każde urządzenie Red Sea ma stronę dopasowaną do tego, co robi:
 |---|---|---|
 | [ReefDose](#reefdose) | Każdą głowicę, jej pojemnik i to, co dozowała | Dozować, zmienić dawkę dzienną |
 | [ReefRun](#reefrun) | Prędkość i stan pompy powrotnej i pompy odpieniacza | Zmienić prędkość, przełączyć pompę |
-| [ReefMat](#reefmat) | Pozostałą rolkę, w dniach i metrach | Przesunąć matę |
+| [ReefMat](#reefmat) | Pozostałą rolkę, w dniach i metrach | Przesunąć matę, ustawić **Ustawienia ReefMat**, zarejestrować nową rolkę |
 | [ReefATO+](#reefato) | Poziom w zbiorniku i aktywność dolewki | Ustawić alert zbiornika |
 
 
@@ -140,6 +140,12 @@ ReefRun steruje pompami powrotnymi i pompami odpieniaczy. To nie jest pompa cyrk
 
 Strona ReefMat pokazuje, ile zostało rolki, w dniach i metrach. Dotknij **Przewiń teraz**, żeby ręcznie przesunąć matę. Cora najpierw zapyta **Przewinąć matę teraz?** Możesz też ustawić alert uzupełnienia rolki.
 
+Otwórz **Ustawienia** w menu z trzema kropkami i dotknij **Ustawienia ReefMat**:
+
+- **Zaplanowane przewijanie** włącza przewijanie o stałych porach, niezależne od czujnika automatycznego przewijania, który już jest na stronie. Włącz go i ustaw, jak często i o ile ma przesuwać matę każde przewinięcie.
+- **Model ReefMat** i **Pozycja silnika** (**Lewa** albo **Prawa**) mówią Corze, jakie masz urządzenie i w jakim ułożeniu.
+
+Po założeniu nowej rolki daj znać Corze przez **Nowa rolka**: podaj jej grubość, a jeśli znasz, także średnicę zewnętrzną. **Przewiń teraz** przesuwa tylko już założoną matę.
 
 ## ReefATO+ {#reefato}
 

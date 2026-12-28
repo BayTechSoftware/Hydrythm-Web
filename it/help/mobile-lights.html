@@ -127,7 +127,7 @@
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
 <li><a href="/it/help/mobile-library">La libreria di pesci, coralli e invertebrati</a></li>
 <li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
-<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e clandestini</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -224,7 +224,7 @@
 <ol><li>Misura il PAR in acqua in alcuni punti. I cerchi sulla pianta mostrano i punti migliori.</li><li>Sotto <strong>Dove misuri</strong>, tocca sulla pianta il punto in cui tenevi il sensore.</li><li><strong>Rilevata alle</strong> è l'ora della lettura. Lascia <strong>Adesso</strong>, oppure impostala con − e +. Cora usa i colori che le tue luci avevano a quell'ora.</li><li>Imposta la <strong>Profondità sensore</strong> e, sotto <strong>Il tuo misuratore indica</strong>, il numero (con − e +, o toccalo per scriverlo). Accanto Cora mostra <strong>Stima di Cora qui</strong>.</li><li>Tocca <strong>Aggiungi lettura</strong>. Ogni lettura è salvata appena la aggiungi. Sotto <strong>Letture</strong>, le colonne <strong>Misura</strong>, <strong>Prima</strong>, <strong>Dopo</strong>, <strong>Dagli altri</strong> e <strong>Errore</strong> la confrontano con l'adattamento. Il cestino toglie una lettura dall'adattamento.</li><li>Controlla <strong>Risultato</strong>: quanto si discosta l'adattamento e quanto dà ogni luce rispetto al valore pubblicato. Con 4 o più letture distribuite di lato, Cora adatta anche la forma del fascio. Se vedi <em>Questo adattamento non è ancora affidabile</em>, controlla le letture.</li><li>Tocca <strong>Applica</strong>. Cora dice <em>Calibrazione salvata.</em> e la mappa ora dice <strong>Calibrato il</strong> con la data.</li></ol>
 <p><strong>Rimuovi calibrazione</strong> torna alla stima propria di Cora.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-meross"><span>Precedente</span><b>Ciabatte Meross</b></a><a class="pn-n" href="/it/help/mobile-alerts"><span>Successivo</span><b>Avvisi e soglie</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-11-29.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.444 e Cora Mobile 1.4.88. Ultimo controllo il 2026-11-29.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=ff00d60ec1').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -224,7 +224,7 @@
 <ol><li>Mesurez le PAR dans l’eau en quelques points. Les cercles sur le plan montrent les meilleurs endroits.</li><li>Sous <strong>Où vous mesurez</strong>, touchez sur le plan l’endroit où vous teniez le capteur.</li><li><strong>Prise à</strong> est l’heure de la mesure. Laissez <strong>Maintenant</strong>, ou réglez-la avec − et +. Cora utilise les couleurs que vos lampes avaient à cette heure.</li><li>Réglez la <strong>Profondeur du capteur</strong> et, sous <strong>Votre PAR-mètre affiche</strong>, la valeur (avec − et +, ou touchez-la pour la saisir). À côté, Cora affiche <strong>Estimation de Cora ici</strong>.</li><li>Touchez <strong>Ajouter la mesure</strong>. Chaque mesure est enregistrée dès son ajout. Sous <strong>Mesures</strong>, les colonnes <strong>Mesure</strong>, <strong>Avant</strong>, <strong>Après</strong>, <strong>Des autres</strong> et <strong>Écart</strong> la comparent à l’ajustement. La corbeille retire une mesure de l’ajustement.</li><li>Vérifiez <strong>Résultat</strong> : l’écart de l’ajustement, et ce que donne chaque lampe par rapport à sa valeur publiée. Avec 4 mesures ou plus réparties sur le côté, Cora ajuste aussi la forme du faisceau. Si vous lisez <em>Cet ajustement n’est pas encore fiable</em>, vérifiez vos mesures.</li><li>Touchez <strong>Appliquer</strong>. Cora dit <em>Étalonnage enregistré.</em> et la carte indique maintenant <strong>Étalonné le</strong> avec la date.</li></ol>
 <p><strong>Supprimer l’étalonnage</strong> revient à l’estimation propre de Cora.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-meross"><span>Précédent</span><b>Multiprises Meross</b></a><a class="pn-n" href="/fr/help/mobile-alerts"><span>Suivant</span><b>Alertes et seuils</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-11-29.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-11-29.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

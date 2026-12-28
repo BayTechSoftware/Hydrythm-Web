@@ -2,7 +2,7 @@
 title: Reef Buddy und Berichte
 description: Das morgendliche Reef Buddy-Briefing auf Cora Max, Rückmeldung zu Insights, Sondenpflege erfassen, ICP-Ergebnisse, Gesundheitsberichte und Verlaufsdiagramme.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 15
 group: Intelligence
 twin: mobile-reef-buddy
@@ -55,6 +55,8 @@ Die Bewertung von 100 entsteht, indem Cora deine Ergebnisse mit ihren Bereichen 
 
 Ergebnisse lädst du vom Handy hoch. Mehr dazu unter [ICP und Gesundheitsberichte](/help/mobile-icp-health).
 
+**ICP-Trends**, auf der Seite **ICP-Berichte** und unter **Cora Knowledge → Werkzeuge**, zeigt ein Element über deine Berichte mit seinem Bereich und was sich am stärksten geändert hat. Dafür braucht es zwei Berichte deines Beckenwassers.
+
 ## Gesundheitsberichte
 
 Du kannst einen Gesundheitsbericht an der Wand erstellen und lesen. Öffne **Gesundheitsberichte** und tippe auf **Erstellen**. Es ist dieselbe Auswertung, die dein Handy aus deinen Wasserwerten, ICP-Ergebnissen und dem Tagebuch macht, und ihre Bewertung funktioniert genauso wie eine ICP-Bewertung.
@@ -74,6 +76,8 @@ Du kannst einen Gesundheitsbericht an der Wand erstellen und lesen. Öffne **Ges
 Jede Quelle hat ihre eigene Farbe. Gerätemesswerte wie ReefBeat und AquaWiz sind Quadrate, und Messwerte, die jemand von Hand genommen hat (Manuell und ICP), sind größere Punkte. **Alle Quellen** zeigt jede Quelle nebeneinander und mittelt nie die Messwerte einer Quelle mit denen einer anderen. Gestrichelte Linien markieren eingetragene Dosierungen. Unter dem Diagramm siehst du **Neuester**, **Ø**, **Min**, **Max** sowie **30-Tage-Tief** und **30-Tage-Hoch**.
 
 Bei Alkalinität, Calcium und Magnesium berechnet die Taste **Dosierrechner** oben eine Korrekturdosis. Mehr dazu unter [Einen Wasserwert genauer ansehen](/help/mobile-metric-detail).
+
+Im 24-h-Diagramm für pH sind die Stunden, in denen dein Licht an ist, als **Licht an** hinterlegt, wenn Cora sie kennt.
 
 ## Geführte Journeys
 

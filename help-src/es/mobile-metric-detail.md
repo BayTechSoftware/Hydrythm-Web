@@ -2,7 +2,7 @@
 title: Ver un parámetro a fondo
 description: Toca un widget para ver todo el historial de un parámetro, comparar fuentes y parámetros, excluir una lectura errónea y registrar el cuidado de una sonda.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ La gravedad específica (SG) siempre muestra tres o cuatro decimales, así que 1
 - **Máximo 30 d** y **Mínimo 30 d** son líneas discontinuas con los extremos de los últimos 30 días.
 - Un punto hueco es una lectura que excluiste.
 - Con **Comparar** activado, el segundo parámetro usa el eje de la derecha.
+- En **pH** con **24h**, las horas en que tus luces están encendidas aparecen sombreadas como **Luces encendidas**. Cora las toma del perfil del acuario y, si no, del programa de tus luces.
 
 ## Elegir un periodo {#choosing-a-range}
 

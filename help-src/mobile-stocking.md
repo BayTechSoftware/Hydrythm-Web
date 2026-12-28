@@ -65,6 +65,10 @@ Tap **Save plan** to keep it in your saved lists. When you've bought an animal, 
 
 Cora Max shows the saved plan too, to look at: open **Cora Knowledge**, **Tools**, then **Stocking plan** under **Plan**. You change it on your phone. See also [Continue on the other device](/help/mobile-library#continue).
 
+### Compare two plans {#compare-plans}
+
+Under **Planned**, tap **Compare the plan without it** on an animal. **Compare two plans** shows your plan beside the plan without it: space, bioload, what to avoid or watch, and what goes in last. **Put another animal in its place** tries a swap. Nothing changes until you choose **Use this plan** or **Keep mine**.
+
 ## Clean-up crew planner {#clean-up-crew}
 
 Under **What do you see?**, tick the problems you have, or **No visible problem**, and say whether the floor is sand or bare. Cora shows which clean-up jobs have no animal and which animals in your tank already cover a job. It also warns about animals that may go hungry, compete for the same food or be eaten or harassed.

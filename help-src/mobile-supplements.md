@@ -44,6 +44,8 @@ The box **With what you dose in …** compares the product with your tank's dosi
 
 Cora shows no amount on these pages. **Open the maker’s label** under the steps opens the label, where you find it. The product texts are in English.
 
+The page also names the animals in your tank that a product puts at risk, after **At risk in your tank:**.
+
 ## Open a product from other pages {#links}
 
 - **Open product card** stands under a product in your tank's dosing setup, under a doser head's **Counts as**.

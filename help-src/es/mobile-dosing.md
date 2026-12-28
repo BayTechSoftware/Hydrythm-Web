@@ -2,7 +2,7 @@
 title: Productos de dosificación y la calculadora de dosis
 description: Comprueba la concentración de tus productos de alcalinidad, calcio y magnesio, añade los tuyos y usa la calculadora de dosis para saber cuánto añadir.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora advierte de lo que sabe. Que no haya advertencia no significa que dos produ
 :::
 
 La revisión nunca sugiere una dosis, no comprueba cantidades ni horas y no cambia tu programación.
+
+La revisión también nombra tus animales en riesgo, tras **En riesgo en tu acuario:**.
 

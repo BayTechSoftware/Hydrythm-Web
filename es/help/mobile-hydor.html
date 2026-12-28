@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -238,7 +238,7 @@
 <ul><li><em>Cora Max no ha respondido. Comprueba que esté encendido y en línea.</em> El Cora Max del acuario no recogió la orden. Comprueba que esté encendido y conectado.</li><li><em>La bomba no ha respondido. Comprueba que esté conectada al Wi-Fi.</em> La orden llegó a Cora Max, pero la bomba no respondió. Comprueba que la bomba tenga corriente y esté en la misma Wi-Fi que Cora Max.</li><li><em>Cora no pudo enviar esto a la bomba.</em> Inténtalo de nuevo. Si sigue pasando, revisa la bomba en la app de Hydor.</li><li><em>Hydor no aceptó ese correo y esa contraseña.</em> Usa el inicio de sesión de la app de Hydor, o introduce la dirección manualmente.</li><li><em>Esta bomba ya está vinculada a un acuario.</em> Quítala primero del otro acuario.</li><li>La bomba no hace lo que muestra Cora. Es posible que alguien haya guardado un horario en la app de Hydor, que sustituye al de Cora. Elige <strong>Horario</strong> o un ajuste en Cora otra vez para enviarlo.</li></ul>
 <p>La misma bomba en la pantalla de pared se explica en <a href="/es/help/max-device-control#hydor">Controlar equipos desde Cora Max</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-straton"><span>Anterior</span><b>Luces ATI Straton X</b></a><a class="pn-n" href="/es/help/mobile-meross"><span>Siguiente</span><b>Regletas Meross</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-23.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-23.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -629,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

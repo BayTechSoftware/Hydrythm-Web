@@ -113,7 +113,7 @@ Her Red Sea ünitesinin yaptığı işe uyan bir sayfası vardır:
 |---|---|---|
 | [ReefDose](#reefdose) | Her kafa, kabı ve ne dozladığı | Dozaj yapma, günlük dozu değiştirme |
 | [ReefRun](#reefrun) | Ana pompa ve skimmer pompası hızı ve durumu | Hızı değiştirme, bir pompayı açıp kapatma |
-| [ReefMat](#reefmat) | Gün ve metre olarak kalan rulo | Matı ilerletme |
+| [ReefMat](#reefmat) | Gün ve metre olarak kalan rulo | Matı ilerletme, **ReefMat ayarları**'nı ayarlama, yeni bir rulo kaydetme |
 | [ReefATO+](#reefato) | Depo seviyesi ve su tamamlama etkinliği | Bir depo uyarısı kurma |
 
 
@@ -140,6 +140,12 @@ ReefRun ana pompaları ve skimmer pompalarını kontrol eder. Bir dalga pompası
 
 ReefMat sayfası gün ve metre olarak ne kadar rulo kaldığını gösterir. Matı elle ilerletmek için **Şimdi ilerlet**'e dokunun. Cora önce **Mat şimdi ilerletilsin mi?** diye sorar. Rulo için bir dolum uyarısı da kurabilirsiniz.
 
+Üç nokta menüsünde **Ayarlar**'ı açın ve **ReefMat ayarları**'ya dokunun:
+
+- **Zamanlanmış ilerletme**, sayfada zaten bulunan otomatik ilerletme sensöründen ayrı, sabit zamanlı bir ilerletmeyi açar. Açın ve ne sıklıkla ve her ilerletmenin matı ne kadar taşıyacağını ayarlayın.
+- **ReefMat modeli** ve **Motor konumu** (**Sol** ya da **Sağ**), Cora'ya hangi üniteye ve yöne sahip olduğunuzu söyler.
+
+Yeni bir rulo taktıktan sonra bunu **Yeni rulo** ile Cora'ya bildirin: kalınlığı ve biliyorsanız dış çapı. **Şimdi ilerlet** yalnızca zaten takılı olan matı ilerletir.
 
 ## ReefATO+ {#reefato}
 

@@ -2,7 +2,7 @@
 title: Bir parametreyi inceleme
 description: Bir parametrenin tüm geçmişini görmek, kaynakları ve parametreleri karşılaştırmak, hatalı bir ölçümü hariç tutmak ve prob bakımını kaydetmek için bir widget'a dokunun.
 section: Cora Mobile
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 7
 group: Your dashboard
 ---
@@ -31,6 +31,7 @@ Ekran her zaman 24 sa ve **Tüm kaynaklar** ile açılır. Son seferki seçimini
 - **30g yüksek** ve **30g düşük**, son 30 günün uç değerlerini gösteren kesikli çizgilerdir.
 - İçi boş bir nokta, hariç tuttuğunuz bir ölçümdür.
 - **Karşılaştır** açıkken ikinci parametre sağ taraftaki ekseni kullanır.
+- **pH** için **24h** seçiliyken, ışıklarınızın açık olduğu saatler **Işıklar açık** olarak gölgelenir. Cora bunları akvaryum profilinizden, yoksa ışıklarınızın programından alır.
 
 ## Zaman aralığı seçme {#choosing-a-range}
 

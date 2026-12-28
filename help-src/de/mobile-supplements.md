@@ -44,6 +44,8 @@ Das Feld **Mit dem, was du in … dosierst** vergleicht das Produkt mit den eing
 
 Cora zeigt auf diesen Seiten keine Menge. **Etikett des Herstellers öffnen** unter den Schritten öffnet das Etikett, dort steht sie. Die Produkttexte sind auf Englisch.
 
+Die Seite nennt auch die Tiere in deinem Becken, die ein Produkt gefährdet, nach **In deinem Becken gefährdet:**.
+
 ## Ein Produkt von anderen Seiten aus öffnen {#links}
 
 - **Produktkarte öffnen** steht unter einem Produkt in der Dosiereinrichtung deines Beckens, unter **Zählt als** eines Dosierkopfes.

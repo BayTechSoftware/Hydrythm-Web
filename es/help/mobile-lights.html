@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -224,7 +224,7 @@
 <ol><li>Mide el PAR en el agua en algunos puntos. Los círculos del plano muestran los mejores sitios.</li><li>En <strong>Dónde mides</strong>, toca en el plano el lugar donde pusiste el sensor.</li><li><strong>Tomada a las</strong> es la hora de la lectura. Deja <strong>Ahora</strong>, o ajústala con − y +. Cora usa los colores que tenían tus luces a esa hora.</li><li>Ajusta la <strong>Profundidad del sensor</strong> y, en <strong>Tu medidor marca</strong>, el número (con − y +, o tócalo para escribirlo). Al lado Cora muestra <strong>Estimación de Cora aquí</strong>.</li><li>Toca <strong>Añadir lectura</strong>. Cada lectura se guarda al añadirla. En <strong>Lecturas</strong>, las columnas <strong>Medidor</strong>, <strong>Antes</strong>, <strong>Después</strong>, <strong>De las demás</strong> y <strong>Error</strong> la comparan con el ajuste. La papelera quita una lectura del ajuste.</li><li>Revisa <strong>Resultado</strong>: cuánto se desvía el ajuste y cuánto da cada luz comparada con su cifra publicada. Con 4 o más lecturas repartidas a los lados, Cora ajusta también la forma del haz. Si ves <em>Este ajuste todavía no es fiable</em>, revisa tus lecturas.</li><li>Toca <strong>Aplicar</strong>. Cora dice <em>Calibración guardada.</em> y el mapa pasa a decir <strong>Calibrado el</strong> con la fecha.</li></ol>
 <p><strong>Quitar calibración</strong> vuelve a la estimación propia de Cora.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-meross"><span>Anterior</span><b>Regletas Meross</b></a><a class="pn-n" href="/es/help/mobile-alerts"><span>Siguiente</span><b>Alertas y umbrales</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-11-29.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-11-29.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -615,7 +615,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

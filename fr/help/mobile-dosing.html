@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -225,8 +225,9 @@
 <ul><li><strong>Danger</strong> vient en premier : un risque pour les personnes ou les animaux.</li><li><strong>À ne pas utiliser ensemble</strong> et <strong>À séparer</strong> nomment les produits et ce que disent les instructions.</li><li><strong>Même rôle</strong> liste les produits qui augmentent ou baissent la même chose. Comptez-les ensemble.</li><li><strong>Testez votre eau</strong> montre les tests que les fabricants demandent.</li><li><strong>Cora ne peut pas vérifier</strong> liste les produits que Cora ne connaît pas ou dont elle n’a pas les instructions.</li></ul>
 <aside class="cal cal-warning"><p class="cal-t">L’absence d’avertissement n’est pas un oui</p><p>Cora avertit de ce qu’elle sait. L’absence d’avertissement ne veut pas dire que deux produits sont sans danger ensemble. Lisez chaque étiquette.</p></aside>
 <p>La vérification ne propose jamais de dose, ne contrôle ni les quantités ni les heures, et ne change pas votre programme.</p>
+<p>La vérification nomme aussi vos animaux en danger, après <strong>En danger dans votre bac :</strong>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-journal"><span>Précédent</span><b>Le journal</b></a><a class="pn-n" href="/fr/help/mobile-maintenance"><span>Suivant</span><b>Entretien</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-23.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-12-27.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -617,7 +618,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

@@ -127,7 +127,7 @@
 <li><a href="/it/help/mobile-journeys">Percorsi guidati</a></li>
 <li><a href="/it/help/mobile-library">La libreria di pesci, coralli e invertebrati</a></li>
 <li><a href="/it/help/mobile-supplements">La Biblioteca degli integratori</a></li>
-<li><a href="/it/help/mobile-pests">Parassiti, alghe e ospiti sconosciuti</a></li>
+<li><a href="/it/help/mobile-pests">Parassiti, alghe e clandestini</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Impostazioni e account</summary><ul>
@@ -211,6 +211,8 @@
 <ul><li><strong>Spazio</strong>, con <strong>Spazio per nuotare</strong> e <strong>Carico organico</strong> per i tuoi pesci. Il carico organico è solo un'indicazione basata sulla lunghezza da adulti e sul volume della vasca. Filtrazione e alimentazione lo cambiano.</li><li><strong>Controlli da considerare</strong>.</li><li><strong>Ordine consigliato</strong> per aggiungerli.</li><li><strong>Dati mancanti</strong>, così sai cosa non si è potuto controllare.</li></ul>
 <p>Tocca <strong>Salva piano</strong> per tenerlo tra le schede salvate. Quando hai comprato un animale, tocca <strong>Comprato: aggiungi alla vasca</strong>.</p>
 <p>Anche Cora Max mostra il piano salvato, solo da consultare: apri <strong>Cora Knowledge</strong>, <strong>Strumenti</strong>, poi <strong>Piano di popolamento</strong> sotto <strong>Pianifica</strong>. Lo modifichi dal telefono. Vedi anche <a href="/it/help/mobile-library#continue">Continua sull'altro dispositivo</a>.</p>
+<h3 id="compare-plans">Confronta due piani</h3>
+<p>In <strong>Pianificati</strong>, tocca <strong>Confronta il piano senza questo animale</strong> su un animale. <strong>Confronta due piani</strong> mette il tuo piano accanto a quello senza: spazio, carico organico, cosa evitare o tenere d'occhio e cosa entra per ultimo. <strong>Metti un altro animale al suo posto</strong> prova uno scambio. Non cambia nulla finché non scegli <strong>Usa questo piano</strong> o <strong>Tieni il mio</strong>.</p>
 <h2 id="clean-up-crew">La squadra di pulizia</h2>
 <p>Sotto <strong>Cosa vedi?</strong>, spunta i problemi che hai, oppure <strong>Nessun problema visibile</strong>, e di' se il fondo è di sabbia o nudo. Cora mostra quali lavori di pulizia non hanno un animale e quali animali della tua vasca ne coprono già uno. Avvisa anche di animali che possono soffrire la fame, competere per lo stesso cibo o essere mangiati o molestati.</p>
 <p>Per un lavoro scoperto elenca animali da considerare, e quelli da evitare nella tua vasca. Tocca <strong>Aggiungi al piano</strong> per controllarne uno nel piano di popolamento.</p>
@@ -241,7 +243,7 @@
 <h3 id="full-tank">Quando la vasca è già piena</h3>
 <p>Cora ha una guida al popolamento. Somma la lunghezza da adulti di tutti i tuoi pesci e la confronta con la tua vasca principale. Se i tuoi pesci superano la guida, o un nuovo pesce li porterebbe a superarla, Cora lo dice in <strong>Aggiunte suggerite</strong>, sulla scheda del pesce e in <strong>Lo compro?</strong>. Vedi comunque il pesce, perché la decisione è tua. La guida è una stima: contano anche la tua filtrazione e ogni singolo pesce. Se la taglia da adulto di uno dei tuoi pesci non è nota, Cora dice che non può dire quanto è piena la vasca.</p>
       <nav class="pn" aria-label="Continua a leggere"><a class="pn-p" href="/it/help/mobile-activity"><span>Precedente</span><b>Registro attività e cronologia</b></a><a class="pn-n" href="/it/help/mobile-reef-buddy"><span>Successivo</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Scritto per Cora Max 0.28.443 e Cora Mobile 1.4.87. Ultimo controllo il 2026-12-27.</p>
+      <p class="stamp">Scritto per Cora Max 0.28.444 e Cora Mobile 1.4.88. Ultimo controllo il 2026-12-27.</p>
       <p class="ask">Ancora bloccato? Scrivi a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, ti aiutiamo.</p>
     </article>
   </main>
@@ -632,7 +634,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/it/help/search.json?v=d8d743b8d3').then(function (r) { return r.json(); })
+    fetch('/it/help/search.json?v=ff00d60ec1').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "it"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La ricerca non \u00e8 disponibile. Usa la navigazione." + '</li>';

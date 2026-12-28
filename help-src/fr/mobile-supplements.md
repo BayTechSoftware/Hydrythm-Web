@@ -44,6 +44,8 @@ L’encadré **Avec ce que vous dosez dans …** compare le produit aux produits
 
 Cora n’indique aucune quantité sur ces pages. **Ouvrir l’étiquette du fabricant**, sous les étapes, ouvre l’étiquette où vous la trouvez. Les textes des produits sont en anglais.
 
+La page nomme aussi les animaux de votre bac qu'un produit met en danger, après **En danger dans votre bac :**.
+
 ## Ouvrir un produit depuis d’autres pages {#links}
 
 - **Ouvrir la fiche produit** se trouve sous un produit dans la configuration de dosage de votre aquarium, sous **Compte comme** d’une tête de pompe doseuse.

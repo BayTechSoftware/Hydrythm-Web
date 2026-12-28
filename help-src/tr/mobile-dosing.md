@@ -2,7 +2,7 @@
 title: Dozaj ürünleri ve dozaj hesaplayıcı
 description: Alkalinite, kalsiyum ve magnezyum ürünlerinizin yoğunluğunu kontrol edin, kendi ürünlerinizi ekleyin ve ne kadar ekleyeceğinizi dozaj hesaplayıcısıyla bulun.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora bildikleri konusunda uyarır. Uyarı olmaması iki ürünün birlikte güve
 :::
 
 Kontrol hiçbir zaman doz önermez, miktarları ya da saatleri kontrol etmez ve programınızı değiştirmez.
+
+Kontrol, risk altındaki canlılarınızı da **Akvaryumunuzda risk altında:** ifadesinden sonra yazar.
 

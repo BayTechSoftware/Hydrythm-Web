@@ -2,7 +2,7 @@
 title: Dosing products and the dose calculator
 description: Check the strength of your alkalinity, calcium and magnesium products, add your own, and use the dose calculator to work out how much to add.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora warns about what it knows. No warning does not mean two products are safe t
 :::
 
 The check never suggests a dose, doesn't check amounts or times, and doesn't change your schedule.
+
+The check also names your animals that are at risk, after **At risk in your tank:**.
 

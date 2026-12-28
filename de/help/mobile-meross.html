@@ -127,7 +127,7 @@
 <li><a href="/de/help/mobile-journeys">Geführte Journeys</a></li>
 <li><a href="/de/help/mobile-library">Die Bibliothek für Fische, Korallen und Wirbellose</a></li>
 <li><a href="/de/help/mobile-supplements">Die Supplement-Bibliothek</a></li>
-<li><a href="/de/help/mobile-pests">Schädlinge, Algen und unbekannte Gäste</a></li>
+<li><a href="/de/help/mobile-pests">Schädlinge, Algen und blinde Passagiere</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Einstellungen und Konto</summary><ul>
@@ -205,7 +205,7 @@
 <h2 id="troubleshooting">Fehlerbehebung</h2>
 <ul><li><em>Die Leiste wird nicht gefunden.</em> Prüfe, dass die Leiste eingeschaltet ist, zuerst in der Meross-App eingerichtet wurde und im selben 2.4 GHz Netzwerk ist wie dein Cora Max. Tippe dann auf <strong>Erneut suchen</strong>.</li><li><em>Die Anmeldung schlägt fehl.</em> Prüfe E-Mail und Passwort, indem du dich in der Meross-App anmeldest. Verlangt Meross einen Code, gib ihn ein. Cora speichert dein Passwort nicht, du kannst dich also jederzeit neu anmelden.</li><li><em>Ein Schalten wird abgelehnt, während die Leiste offline ist.</em> Es wurde nichts gesendet. Prüfe, dass die Leiste Strom und WLAN hat und dein Cora Max an und online ist. Die Leiste kommt von selbst zurück, sobald sie sich wieder meldet.</li><li><em>Die Leiste hat ihre Adresse geändert.</em> Du musst nichts tun. Der Cora Max findet sie wieder.</li></ul>
       <nav class="pn" aria-label="Weiterlesen"><a class="pn-p" href="/de/help/mobile-hydor"><span>Zurück</span><b>Hydor Koralia Wi-Fi Pumpen</b></a><a class="pn-n" href="/de/help/mobile-lights"><span>Weiter</span><b>Leuchtengruppen, Lichtkarte und Anordnung</b></a></nav>
-      <p class="stamp">Geschrieben für Cora Max 0.28.443 und Cora Mobile 1.4.87. Zuletzt geprüft am 2026-12-22.</p>
+      <p class="stamp">Geschrieben für Cora Max 0.28.444 und Cora Mobile 1.4.88. Zuletzt geprüft am 2026-12-22.</p>
       <p class="ask">Kommst du nicht weiter? Schreib eine E-Mail an <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, wir helfen dir.</p>
     </article>
   </main>
@@ -596,7 +596,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/de/help/search.json?v=8286690f66').then(function (r) { return r.json(); })
+    fetch('/de/help/search.json?v=9128ea181f').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "de"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Die Suche ist nicht verf\u00fcgbar. Nutze die Navigation." + '</li>';

@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -238,7 +238,7 @@
 <ul><li><em>Cora Max n’a pas répondu. Vérifiez qu’il est allumé et en ligne.</em> Le Cora Max de l’aquarium n’a pas pris la commande en charge. Vérifiez qu’il est allumé et connecté.</li><li><em>La pompe n’a pas répondu. Vérifiez qu’elle est connectée au Wi-Fi.</em> La commande a atteint le Cora Max, mais la pompe n’a pas réagi. Vérifiez que la pompe est alimentée et sur le même Wi-Fi que le Cora Max.</li><li><em>Cora n’a pas pu envoyer ceci à la pompe.</em> Réessayez. Si cela continue, vérifiez la pompe dans l’application Hydor.</li><li><em>Hydor n’a pas accepté cet e-mail et ce mot de passe.</em> Utilisez l’identifiant de l’application Hydor, ou saisissez l’adresse manuellement.</li><li><em>Cette pompe est déjà associée à un aquarium.</em> Retirez-la d’abord de l’autre aquarium.</li><li>La pompe ne fait pas ce que Cora affiche. Quelqu’un a peut-être enregistré un programme dans l’application Hydor, ce qui remplace celui de Cora. Choisissez de nouveau <strong>Programme</strong> ou un réglage dans Cora pour l’envoyer.</li></ul>
 <p>La même pompe sur l’écran mural est décrite dans <a href="/fr/help/max-device-control#hydor">Contrôler l’équipement depuis Cora Max</a>.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-straton"><span>Précédent</span><b>Lampes ATI Straton X</b></a><a class="pn-n" href="/fr/help/mobile-meross"><span>Suivant</span><b>Multiprises Meross</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-23.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-12-23.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -629,7 +629,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

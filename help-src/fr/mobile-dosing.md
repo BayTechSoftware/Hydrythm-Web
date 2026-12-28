@@ -2,7 +2,7 @@
 title: Produits de dosage et calculateur de dose
 description: Vérifiez la concentration de vos produits d’alcalinité, de calcium et de magnésium, ajoutez les vôtres et utilisez le calculateur de dose pour savoir combien ajouter.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora avertit de ce qu’elle sait. L’absence d’avertissement ne veut pas dir
 :::
 
 La vérification ne propose jamais de dose, ne contrôle ni les quantités ni les heures, et ne change pas votre programme.
+
+La vérification nomme aussi vos animaux en danger, après **En danger dans votre bac :**.
 

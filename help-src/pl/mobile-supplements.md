@@ -44,6 +44,8 @@ Pole **Z tym, co dozujesz w: …** porównuje produkt z produktami do dozowania 
 
 Cora nie podaje na tych stronach ilości. **Otwórz etykietę producenta** pod krokami otwiera etykietę, na której ją znajdziesz. Teksty o produktach są po angielsku.
 
+Strona wymienia też zwierzęta w Twoim akwarium, którym produkt zagraża, po **Zagrożone w twoim akwarium:**.
+
 ## Otwieranie produktu z innych stron {#links}
 
 - **Otwórz kartę produktu** znajduje się pod produktem w ustawieniach dozowania akwarium, pod **Liczy się jako** przy głowicy dozownika.

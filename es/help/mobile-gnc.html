@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -234,7 +234,7 @@
 <ul><li><strong>No se encuentra ninguna luz.</strong> Acércate más a la luz, comprueba que el Bluetooth esté activado y que Cora tenga permiso, y toca <strong>Buscar de nuevo</strong>.</li><li><strong>No aparecen Tormenta ni Colores en la página.</strong> Ningún Cora Max lee todavía la luz. Acerca un Cora Max a la luz y comprueba que esté encendido.</li><li><em>Ningún Cora Max lee todavía esta luz GNC. Coloca un Cora Max cerca y vuelve a intentarlo. No se envió nada.</em> Misma solución.</li><li><em>Demasiados cambios en poco tiempo, así que este no se envió.</em> Espera un momento e inténtalo de nuevo.</li><li><em>GNC no aceptó ese correo y esa contraseña.</em> Usa el inicio de sesión de la app GNC Neeos. Si la página dice <em>Activa tu cuenta de GNC en la app Neeos y luego vuelve a conectar.</em>, hazlo primero.</li></ul>
 <p>La misma luz en la pantalla de pared se explica en <a href="/es/help/max-device-control#gnc">Controlar equipos desde Cora Max</a>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-ecotech"><span>Anterior</span><b>Luces y dosificadoras EcoTech</b></a><a class="pn-n" href="/es/help/mobile-straton"><span>Siguiente</span><b>Luces ATI Straton X</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-22.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-22.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -625,7 +625,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

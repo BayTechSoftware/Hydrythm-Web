@@ -2,7 +2,7 @@
 title: Prodotti di dosaggio e calcolatore di dosaggio
 description: Controlla la concentrazione dei tuoi prodotti per alcalinità, calcio e magnesio, aggiungi i tuoi e usa il calcolatore di dosaggio per sapere quanto aggiungere.
 section: Cora Mobile
-reviewed: 2026-12-23
+reviewed: 2026-12-27
 order: 29
 group: Records
 ---
@@ -98,4 +98,6 @@ Cora avvisa di ciò che sa. Nessun avviso non vuol dire che due prodotti siano s
 :::
 
 Il controllo non suggerisce mai una dose, non verifica quantità o orari e non cambia il tuo programma.
+
+Il controllo nomina anche i tuoi animali a rischio, dopo **A rischio nella tua vasca:**.
 

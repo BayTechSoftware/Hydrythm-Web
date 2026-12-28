@@ -1,5 +1,5 @@
 ---
-title: Parassiti, alghe e ospiti sconosciuti
+title: Parassiti, alghe e clandestini
 description: Cerca parassiti, alghe e ospiti innocui in Cora Mobile e scopri che cosa potrebbe essere quello che vedi nella tua vasca.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-**Parassiti e alghe** riguarda ciò che compare in una vasca di barriera senza essere stato comprato: parassiti, alghe e ospiti che non fanno danni.
+**Parassiti, alghe e clandestini** riguarda ciò che compare in una vasca di barriera senza essere stato comprato: parassiti, alghe e ospiti che non fanno danni.
 
 La trovi sotto **Esplora** nella scheda **Conoscenza**. Anche la casella di ricerca in cima a quella scheda trova queste schede.
 
@@ -30,7 +30,7 @@ La scheda comincia con l'etichetta, poi ci sono i consigli di sicurezza. Più in
 - **Che cosa fotografare** elenca cosa deve mostrare una foto utile.
 - **Primo passo sicuro** è la prima cosa da fare, e **Da non fare** è ciò che va evitato.
 
-Alcune schede portano a una pagina di [Risolvi un problema](/help/mobile-stocking#solve-a-problem). Le schede di pesci, coralli e invertebrati possono rimandare qui sotto **Parassiti e alghe da conoscere**.
+Alcune schede portano a una pagina di [Risolvi un problema](/help/mobile-stocking#solve-a-problem). Le schede di pesci, coralli e invertebrati possono rimandare qui sotto **Parassiti, alghe e clandestini da conoscere**.
 
 ## Identifica un parassita {#finder}
 

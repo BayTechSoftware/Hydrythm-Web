@@ -44,6 +44,8 @@ Il riquadro **Con ciò che dosi in …** confronta il prodotto con i prodotti di
 
 In queste pagine Cora non indica quantità. **Apri l’etichetta del produttore**, sotto i passi, apre l'etichetta dove la trovi. I testi dei prodotti sono in inglese.
 
+La pagina nomina anche gli animali della tua vasca che un prodotto mette a rischio, dopo **A rischio nella tua vasca:**.
+
 ## Aprire un prodotto da altre pagine {#links}
 
 - **Apri la scheda del prodotto** si trova sotto un prodotto nella configurazione di dosaggio della vasca, sotto **Conta come** di una testina.

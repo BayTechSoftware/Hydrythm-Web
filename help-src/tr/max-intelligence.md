@@ -2,7 +2,7 @@
 title: Reef Buddy ve raporlar
 description: Cora Max'te sabah Reef Buddy özeti, içgörülere geri bildirim verme, prob bakımını kaydetme, ICP sonuçları, sağlık raporları ve geçmiş grafikleri.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 15
 group: Intelligence
 twin: mobile-reef-buddy
@@ -55,6 +55,8 @@ Bu ekran yüklediğiniz sonuçları her birinin puanı ve özetiyle, ayrıca tü
 
 Sonuçları telefonunuzdan yüklersiniz. Ayrıntılar [ICP ve sağlık raporları](/help/mobile-icp-health) sayfasında.
 
+**ICP Raporları** ekranında ve **Cora Knowledge → Araçlar** altında bulunan **ICP Eğilimleri**, bir elementi raporlarınız boyunca aralığıyla ve en çok değişenleri gösterir. Akvaryum suyunuzun iki raporu gerekir.
+
 ## Sağlık raporları
 
 Bir sağlık raporunu duvardaki ekranda çalıştırıp okuyabilirsiniz. **Sağlık Raporları**'nı açın ve **Oluştur**'a dokunun. Telefonunuzun parametrelerinizden, ICP sonuçlarınızdan ve günlüğünüzden yaptığı değerlendirmenin aynısıdır ve puanı ICP puanıyla aynı şekilde çalışır.
@@ -74,6 +76,8 @@ Bir sağlık raporunu duvardaki ekranda çalıştırıp okuyabilirsiniz. **Sağl
 Her kaynağın kendi rengi vardır. ReefBeat ve AquaWiz gibi cihaz ölçümleri kare, birinin elle aldığı ölçümler (Manuel ve ICP) daha büyük noktalarla gösterilir. **Tüm kaynaklar** her kaynağı yan yana gösterir ve bir kaynağın ölçümlerinin ortalamasını hiçbir zaman bir başkasınınkiyle almaz. Kesikli çizgiler kaydedilen dozları işaretler. Grafiğin altında **En son**, **Ort**, **Min**, **Maks** ile **30g düşük** ve **30g yüksek** değerlerini görürsünüz.
 
 Alkalinite, kalsiyum ve magnezyum için üstteki **Dozaj hesaplayıcı** düğmesi bir düzeltme dozu hesaplar. Ayrıntılar [Bir parametreyi inceleme](/help/mobile-metric-detail) sayfasında.
+
+24 saatlik pH grafiğinde, Cora biliyorsa ışıklarınızın açık olduğu saatler **Işıklar açık** olarak gölgelenir.
 
 ## Rehberli yolculuklar
 

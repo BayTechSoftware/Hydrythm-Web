@@ -127,7 +127,7 @@
 <li><a href="/es/help/mobile-journeys">Itinerarios guiados</a></li>
 <li><a href="/es/help/mobile-library">La biblioteca de peces, corales e invertebrados</a></li>
 <li><a href="/es/help/mobile-supplements">La Biblioteca de suplementos</a></li>
-<li><a href="/es/help/mobile-pests">Plagas, algas y huéspedes desconocidos</a></li>
+<li><a href="/es/help/mobile-pests">Plagas, algas y polizones</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Ajustes y cuenta</summary><ul>
@@ -225,8 +225,9 @@
 <ul><li><strong>Peligro</strong> aparece primero: un riesgo para personas o animales.</li><li><strong>No usar juntos</strong> y <strong>Mantener separados</strong> indican los productos y lo que dicen las instrucciones.</li><li><strong>Misma función</strong> muestra los productos que suben o bajan lo mismo. Cuéntalos juntos.</li><li><strong>Analiza el agua</strong> muestra qué pruebas piden los fabricantes.</li><li><strong>Cora no puede revisar</strong> muestra los productos que Cora no conoce o de los que no tiene instrucciones.</li></ul>
 <aside class="cal cal-warning"><p class="cal-t">Que no haya advertencia no es un sí</p><p>Cora advierte de lo que sabe. Que no haya advertencia no significa que dos productos sean seguros juntos. Lee cada etiqueta.</p></aside>
 <p>La revisión nunca sugiere una dosis, no comprueba cantidades ni horas y no cambia tu programación.</p>
+<p>La revisión también nombra tus animales en riesgo, tras <strong>En riesgo en tu acuario:</strong>.</p>
       <nav class="pn" aria-label="Seguir leyendo"><a class="pn-p" href="/es/help/mobile-journal"><span>Anterior</span><b>El diario</b></a><a class="pn-n" href="/es/help/mobile-maintenance"><span>Siguiente</span><b>Mantenimiento</b></a></nav>
-      <p class="stamp">Escrito para Cora Max 0.28.443 y Cora Mobile 1.4.87. Última revisión el 2026-12-23.</p>
+      <p class="stamp">Escrito para Cora Max 0.28.444 y Cora Mobile 1.4.88. Última revisión el 2026-12-27.</p>
       <p class="ask">¿Sigues atascado? Escribe a <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> y te ayudamos.</p>
     </article>
   </main>
@@ -617,7 +618,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/es/help/search.json?v=a0ac87ed17').then(function (r) { return r.json(); })
+    fetch('/es/help/search.json?v=a3086193a8').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "es"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La b\u00fasqueda no est\u00e1 disponible. Usa la navegaci\u00f3n." + '</li>';

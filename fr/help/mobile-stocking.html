@@ -127,7 +127,7 @@
 <li><a href="/fr/help/mobile-journeys">Parcours guidés</a></li>
 <li><a href="/fr/help/mobile-library">La bibliothèque des poissons, coraux et invertébrés</a></li>
 <li><a href="/fr/help/mobile-supplements">La bibliothèque des suppléments</a></li>
-<li><a href="/fr/help/mobile-pests">Nuisibles, algues et hôtes inconnus</a></li>
+<li><a href="/fr/help/mobile-pests">Nuisibles, algues et passagers clandestins</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Paramètres et compte</summary><ul>
@@ -211,6 +211,8 @@
 <ul><li><strong>Espace</strong>, avec <strong>Espace de nage</strong> et <strong>Charge biologique</strong> pour vos poissons. La charge biologique n’est qu’un repère tiré de la longueur adulte et de la taille de l’aquarium. La filtration et le nourrissage la changent.</li><li><strong>Points à prévoir</strong>.</li><li><strong>Ordre conseillé</strong> pour les ajouter.</li><li><strong>Données manquantes</strong>, pour que vous sachiez ce qui n’a pas pu être vérifié.</li></ul>
 <p>Touchez <strong>Enregistrer le plan</strong> pour le garder dans vos listes. Quand vous avez acheté un animal, touchez <strong>Acheté : ajouter au bac</strong>.</p>
 <p>Cora Max montre aussi le plan enregistré, en lecture seule : ouvrez <strong>Cora Knowledge</strong>, <strong>Outils</strong>, puis <strong>Plan de peuplement</strong> sous <strong>Planifier</strong>. Vous le modifiez sur le téléphone. Voir aussi <a href="/fr/help/mobile-library#continue">Reprendre sur l’autre appareil</a>.</p>
+<h3 id="compare-plans">Comparer deux plans</h3>
+<p>Sous <strong>Prévus</strong>, touchez <strong>Comparer le plan sans cet animal</strong> sur un animal. <strong>Comparer deux plans</strong> met votre plan à côté du plan sans lui : espace, charge biologique, ce qu'il faut éviter ou surveiller, et qui est introduit en dernier. <strong>Mettre un autre animal à sa place</strong> essaie un échange. Rien ne change tant que vous n'avez pas choisi <strong>Utiliser ce plan</strong> ou <strong>Garder le mien</strong>.</p>
 <h2 id="clean-up-crew">Planificateur d’équipe de nettoyage</h2>
 <p>Sous <strong>Que voyez-vous ?</strong>, cochez les problèmes que vous avez, ou <strong>Aucun problème visible</strong>, et indiquez si le fond est en sable ou nu. Cora montre quelles tâches de nettoyage n’ont aucun animal et quels animaux de votre aquarium en couvrent déjà une. Elle avertit aussi des animaux qui risquent d’avoir faim, de se disputer la même nourriture ou d’être mangés ou harcelés.</p>
 <p>Pour une tâche non couverte, elle liste des animaux à envisager, et ceux à éviter dans votre aquarium. Touchez <strong>Au plan</strong> pour en vérifier un dans le plan de peuplement.</p>
@@ -241,7 +243,7 @@
 <h3 id="full-tank">Quand le bac est déjà plein</h3>
 <p>Cora a un repère de peuplement. Il additionne la longueur adulte de tous vos poissons et la compare à votre bac d’exposition. Si vos poissons dépassent le repère, ou si un nouveau poisson les ferait le dépasser, Cora le dit dans <strong>Ajouts suggérés</strong>, sur la fiche du poisson et dans <strong>Dois-je l'acheter ?</strong>. Vous voyez quand même le poisson, car la décision vous revient. Le repère est une estimation : votre filtration et chaque poisson comptent aussi. Si la taille adulte d’un de vos poissons n’est pas connue, Cora dit qu’elle ne peut pas savoir à quel point le bac est plein.</p>
       <nav class="pn" aria-label="Poursuivre la lecture"><a class="pn-p" href="/fr/help/mobile-activity"><span>Précédent</span><b>Journal d’activité et chronologie</b></a><a class="pn-n" href="/fr/help/mobile-reef-buddy"><span>Suivant</span><b>Reef Buddy</b></a></nav>
-      <p class="stamp">Rédigé pour Cora Max 0.28.443 et Cora Mobile 1.4.87. Vérifié pour la dernière fois le 2026-12-27.</p>
+      <p class="stamp">Rédigé pour Cora Max 0.28.444 et Cora Mobile 1.4.88. Vérifié pour la dernière fois le 2026-12-27.</p>
       <p class="ask">Toujours bloqué ? Écrivez à <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a>, nous vous aiderons.</p>
     </article>
   </main>
@@ -632,7 +634,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/fr/help/search.json?v=d7bf665792').then(function (r) { return r.json(); })
+    fetch('/fr/help/search.json?v=8044f260f6').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "fr"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "La recherche est indisponible. Utilisez la navigation." + '</li>';

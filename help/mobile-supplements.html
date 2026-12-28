@@ -127,7 +127,7 @@
 <li><a href="/help/mobile-journeys">Guided journeys</a></li>
 <li><a href="/help/mobile-library">The fish, coral and invertebrate library</a></li>
 <li><a href="/help/mobile-supplements" class="cur" aria-current="page">The Supplement Library</a></li>
-<li><a href="/help/mobile-pests">Pests, algae and unknown guests</a></li>
+<li><a href="/help/mobile-pests">Pests, algae and hitchhikers</a></li>
 </ul></details>
 <details class="nav-g">
 <summary>Settings and account</summary><ul>
@@ -200,6 +200,7 @@
 <p>Tap <strong>How sure is this, and where it comes from</strong> to see whether studies, experts, other keepers or only the maker stand behind it.</p>
 <p>The box <strong>With what you dose in …</strong> compares the product with your tank's dosing setup and the products you assigned to your doser heads: what to keep it apart from, what to read first, and which of your products already does the same job. The schedules on your dosers aren't compared. When nothing is found, that doesn't prove the product is safe with them.</p>
 <p>Cora shows no amount on these pages. <strong>Open the maker’s label</strong> under the steps opens the label, where you find it. The product texts are in English.</p>
+<p>The page also names the animals in your tank that a product puts at risk, after <strong>At risk in your tank:</strong>.</p>
 <h2 id="links">Open a product from other pages</h2>
 <ul><li><strong>Open product card</strong> stands under a product in your tank's dosing setup, under a doser head's <strong>Counts as</strong>.</li><li>A low value in a lab (ICP) report, or a low calcium, alkalinity, magnesium, nitrate or phosphate reading, offers <strong>Products that raise</strong> it. High values don't.</li><li>The page of a fish, coral or invertebrate names the kinds of medicines, dips and pest killers that can hold a danger for it. Tap <strong>See these products</strong> for the list.</li><li>The Cora Assistant can look products up too. Ask, for example, "What can I use against Bryopsis?" It never gives an amount.</li><li>On Cora Max, a doser head whose product has a card shows <strong>In the Supplement Library</strong>. It opens the product's page.</li></ul>
 <h2 id="check-pair">Check it with another product</h2>
@@ -209,8 +210,8 @@
 <h2 id="mine">Your own products and strengths</h2>
 <p>Tap <strong>My products and strengths</strong> to add a product or change the strength the dose calculator uses. See <a href="/help/mobile-dosing">Dosing products and the dose calculator</a>.</p>
 <p>Is something missing or wrong? Tap <strong>Product missing? Suggest it</strong> in a list, or <strong>Report a problem</strong> on a product's page.</p>
-      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-library"><span>Previous</span><b>The fish, coral and invertebrate library</b></a><a class="pn-n" href="/help/mobile-pests"><span>Next</span><b>Pests, algae and unknown guests</b></a></nav>
-      <p class="stamp">Written for Cora Max 0.28.443 and Cora Mobile 1.4.87. Last checked 2026-12-27.</p>
+      <nav class="pn" aria-label="Continue reading"><a class="pn-p" href="/help/mobile-library"><span>Previous</span><b>The fish, coral and invertebrate library</b></a><a class="pn-n" href="/help/mobile-pests"><span>Next</span><b>Pests, algae and hitchhikers</b></a></nav>
+      <p class="stamp">Written for Cora Max 0.28.444 and Cora Mobile 1.4.88. Last checked 2026-12-27.</p>
       <p class="ask">Still stuck? Email <a href="mailto:cora@coraiq.tech">cora@coraiq.tech</a> and we&#x27;ll help.</p>
     </article>
   </main>
@@ -601,7 +602,7 @@ if (typeof module !== 'undefined') module.exports = CoraSearch;
     if (P) { run(); return; }
     // ⭐ Versioned by content hash: GitHub Pages caches each file for its
     // own 600 s, and a new page reading an old-format index would fail.
-    fetch('/help/search.json?v=4d20e4730c').then(function (r) { return r.json(); })
+    fetch('/help/search.json?v=251eee315d').then(function (r) { return r.json(); })
       .then(function (j) { P = CoraSearch.prep(j, "en"); run(); })
       .catch(function () {
         list.innerHTML = '<li class="snone">' + "Search is unavailable. Use the navigation instead." + '</li>';

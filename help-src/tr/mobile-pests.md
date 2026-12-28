@@ -1,5 +1,5 @@
 ---
-title: Zararlılar, yosunlar ve bilinmeyen misafirler
+title: Zararlılar, yosunlar ve davetsiz misafirler
 description: Cora Mobile'da zararlılara, yosunlara ve zararsız misafirlere bakın, akvaryumunuzda gördüğünüz şeyin ne olabileceğini bulun.
 section: Cora Mobile
 reviewed: 2026-12-27
@@ -7,7 +7,7 @@ order: 41
 group: Intelligence
 ---
 
-**Zararlılar ve Yosunlar**, satın almadığınız hâlde bir resif akvaryumunda ortaya çıkanları anlatır: zararlılar, yosunlar ve zarar vermeyen misafirler.
+**Zararlılar, yosunlar ve davetsiz misafirler**, satın almadığınız hâlde bir resif akvaryumunda ortaya çıkanları anlatır: zararlılar, yosunlar ve zarar vermeyen misafirler.
 
 **Bilgi** sekmesinde **Keşfet** altında bulursunuz. O sekmenin üstündeki arama kutusu bu kartları da bulur.
 
@@ -30,7 +30,7 @@ Kart etiketle başlar, ardından güvenlik önerileri gelir. Daha aşağıda şu
 - **Neyin fotoğrafını çekmeli**, işe yarar bir fotoğrafın neyi göstermesi gerektiğini sıralar.
 - **İlk güvenli adım** önce ne yapacağınızı, **Yapmayın** ise nelerden kaçınacağınızı söyler.
 
-Bazı kartlar [Bir sorunu çöz](/help/mobile-stocking#solve-a-problem) içindeki bir sayfaya götürür. Balık, mercan ve omurgasız kartları **Bilmeniz gereken zararlılar ve yosunlar** altında buraya bağlantı verebilir.
+Bazı kartlar [Bir sorunu çöz](/help/mobile-stocking#solve-a-problem) içindeki bir sayfaya götürür. Balık, mercan ve omurgasız kartları **Bilmeniz gereken zararlılar, yosunlar ve davetsiz misafirler** altında buraya bağlantı verebilir.
 
 ## Zararlı tanı {#finder}
 

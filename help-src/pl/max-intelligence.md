@@ -2,7 +2,7 @@
 title: Reef Buddy i raporty
 description: Poranne podsumowanie Reef Buddy na Cora Max, ocenianie spostrzeżeń, zapisywanie konserwacji sond, wyniki ICP, raporty zdrowia i wykresy historii.
 section: Cora Max
-reviewed: 2026-12-22
+reviewed: 2026-12-27
 order: 15
 group: Intelligence
 twin: mobile-reef-buddy
@@ -55,6 +55,8 @@ Ocena na 100 wynika z porównania Twoich wyników z ich zakresami. Jeśli jakiko
 
 Wyniki przesyłasz z telefonu. Więcej w [ICP i raportach zdrowia](/help/mobile-icp-health).
 
+**Trendy ICP**, na ekranie **Raporty ICP** i w **Cora Knowledge → Narzędzia**, pokazują jeden pierwiastek w Twoich raportach z jego zakresem oraz to, co zmieniło się najbardziej. Potrzebne są dwa raporty wody z Twojego akwarium.
+
 ## Raporty zdrowia
 
 Raport zdrowia możesz uruchomić i przeczytać przy ścianie. Otwórz **Raporty zdrowia** i dotknij **Generuj**. To ta sama ocena, którą telefon przygotowuje z Twoich parametrów, wyników ICP i dziennika, a jej wynik działa tak samo jak ocena ICP.
@@ -74,6 +76,8 @@ Otwórz **menu akwarium** i dotknij **Historia parametrów**, a potem wybierz pa
 Każde źródło ma swój kolor. Odczyty z urządzeń, takich jak ReefBeat i AquaWiz, to kwadraty, a odczyty wykonane ręcznie (Ręczne i ICP) to większe kropki. **Wszystkie źródła** pokazuje wszystkie źródła obok siebie i nigdy nie uśrednia odczytów jednego źródła z odczytami innego. Linie przerywane oznaczają zapisane dawki. Pod wykresem zobaczysz **Najnowszy**, **Śr**, **Min**, **Maks** oraz **Min. 30 dni** i **Maks. 30 dni**.
 
 Dla alkaliczności, wapnia i magnezu przycisk **Kalkulator dawki** na górze liczy dawkę korygującą. Więcej w [Szczegółach parametru](/help/mobile-metric-detail).
+
+Na wykresie pH z 24 h godziny, w których świeci światło, są zacienione jako **Światło włączone**, gdy Cora je zna.
 
 ## Ścieżki z przewodnikiem
 
