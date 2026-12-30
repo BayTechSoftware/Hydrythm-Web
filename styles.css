@@ -652,3 +652,7 @@ footer { border-top: 1px solid var(--line); padding: 54px 0 40px; margin-top: 20
                    box-shadow: 0 .3cqw .8cqw rgba(15,23,42,.10); }
 .beta-tag { font-family: var(--font-mono); font-size: .62cqw; letter-spacing: .1em;
             text-transform: uppercase; color: #8D6116; }
+
+/* The brands that have no spoke in the star, one calm line under the legend (2026-12-30). */
+.more-brands { max-width: 760px; margin: 18px auto 0; text-align: center; font-size: .9rem;
+               line-height: 1.65; color: var(--text-2); }
